@@ -69,3 +69,10 @@ java -jar mt-apk-editor-1.0.0-fat.jar sign -i app.apk -o app-firmado.apk \
 Opciones útiles: `--no-decrypt` (no descifrar assets), `--no-sanitize` (conservar los
 caracteres invisibles en el smali), `--no-re-encrypt` (escribir los assets descifrados),
 `--restore-paths` (restaurar los nombres ofuscados originales de las entradas).
+
+## Artefactos incluidos
+
+- `MT2.26.11-decrypted.apk` — APK extraído y descifrado: assets de MT Protect en claro
+  (ELF/DEX sin cifrar), recursos ARSC/XML y smali legibles, firmado con clave de debug.
+- `MT2.26.11-rebuilt-signed.apk` — APK reconstruido desde la salida decodificada
+  (`x` + `b --sign`): assets re-cifrados con sus claves originales y firma v1+v2 válida.
