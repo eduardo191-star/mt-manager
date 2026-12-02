@@ -40,6 +40,8 @@ por MT Manager:
 
 ### Compilación
 
+Requiere JDK ≤ 21 para ejecutar Gradle 8.5 (los wrappers de `ARSCLib/` y `smali/` usan esa versión):
+
 ```bash
 (cd ARSCLib && gradle jar)
 (cd smali && gradle :baksmali:fatJar :smali:fatJar)

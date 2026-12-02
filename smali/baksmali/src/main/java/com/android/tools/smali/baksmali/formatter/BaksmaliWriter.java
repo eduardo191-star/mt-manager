@@ -192,8 +192,6 @@ public class BaksmaliWriter extends DexFormattedWriter {
     }
 
     /**
-
-    /**
      * Writes the given simple name, potentially quoting it if requested.
      *
      * <p>The simple name will be quoted with backticks if quoted is true
