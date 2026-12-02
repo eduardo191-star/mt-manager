@@ -59,6 +59,7 @@ public class BaksmaliOptions {
     public boolean deodex = false;
     public boolean implicitReferences = false;
     public boolean normalizeVirtualMethods = false;
+    public boolean sanitizeInvisibleChars = true;
 
     // register info values
     public static final int ALL = 1;

@@ -57,6 +57,7 @@ import com.android.tools.smali.dexlib2.iface.value.ShortEncodedValue;
 import com.android.tools.smali.dexlib2.iface.value.StringEncodedValue;
 import com.android.tools.smali.dexlib2.iface.value.TypeEncodedValue;
 import com.android.tools.smali.util.IndentingWriter;
+import com.android.tools.smali.util.InvisibleCharSanitizer;
 
 import javax.annotation.Nonnull;
 import javax.annotation.Nullable;
@@ -74,6 +75,7 @@ import static java.lang.Math.abs;
 public class BaksmaliWriter extends DexFormattedWriter {
 
     @Nullable private final String classContext;
+    private final boolean sanitizeNames;
 
     protected final char[] buffer = new char[24];
 
@@ -89,8 +91,46 @@ public class BaksmaliWriter extends DexFormattedWriter {
      *                     class match this instance's classContext.
      */
     public BaksmaliWriter(Writer writer, @Nullable String classContext) {
+        this(writer, classContext, true);
+    }
+
+    /**
+     * Constructs a new BaksmaliWriter
+     *
+     * @param writer The {@link IndentingWriter} to write to
+     * @param classContext If provided, the class will be elided from any field/method descriptors whose containing
+     *                     class match this instance's classContext.
+     * @param sanitizeNames If true, invisible Unicode characters used by APK protectors are
+     *                      replaced with readable {@code _uXXXX_} escapes.
+     */
+    public BaksmaliWriter(Writer writer, @Nullable String classContext, boolean sanitizeNames) {
         super(writer instanceof IndentingWriter ? writer : new IndentingWriter(writer));
         this.classContext = classContext;
+        this.sanitizeNames = sanitizeNames;
+    }
+
+    @Override
+    public void writeType(CharSequence type) throws IOException {
+        if (sanitizeNames && type != null && InvisibleCharSanitizer.containsInvisible(type)) {
+            super.writeType(InvisibleCharSanitizer.sanitize(type.toString()));
+        } else {
+            super.writeType(type);
+        }
+    }
+
+    @Override
+    public void writeSimpleName(CharSequence simpleName) throws IOException {
+        if (sanitizeNames && simpleName != null && InvisibleCharSanitizer.containsInvisible(simpleName)) {
+            simpleName = InvisibleCharSanitizer.sanitize(simpleName.toString());
+        }
+        boolean hasSpace = false;
+        for (int i = 0; i < simpleName.length(); i++) {
+            if (Character.getType(simpleName.charAt(i)) == Character.SPACE_SEPARATOR) {
+                hasSpace = true;
+                break;
+            }
+        }
+        writeSimpleName(simpleName, hasSpace);
     }
 
     @Override public void writeMethodDescriptor(MethodReference methodReference) throws IOException {
@@ -151,17 +191,7 @@ public class BaksmaliWriter extends DexFormattedWriter {
         }
     }
 
-    @Override
-    public void writeSimpleName(CharSequence simpleName) throws IOException {
-        boolean hasSpace = false;
-        for (int i = 0; i < simpleName.length(); i++) {
-            if (Character.getType(simpleName.charAt(i)) == Character.SPACE_SEPARATOR) {
-                hasSpace = true;
-                break;
-            }
-        }
-        writeSimpleName(simpleName, hasSpace);
-    }
+    /**
 
     /**
      * Writes the given simple name, potentially quoting it if requested.
