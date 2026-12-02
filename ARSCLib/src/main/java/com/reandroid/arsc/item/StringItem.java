@@ -26,6 +26,7 @@ import com.reandroid.json.JSONConvert;
 import com.reandroid.json.JSONObject;
 import com.reandroid.utils.CompareUtil;
 import com.reandroid.utils.HashSetStore;
+import com.reandroid.utils.InvisibleCharCodec;
 import com.reandroid.utils.ObjectsUtil;
 import com.reandroid.utils.collection.ComputeIterator;
 import com.reandroid.xml.SpanSet;
@@ -630,4 +631,26 @@ public class StringItem extends StringBlock implements
 
     private static final Predicate<Object> NON_STYLE_INDEX = item ->
             !(item instanceof StyleItem.StyleIndexReference);
+
+    /**
+     * true when the string carries invisible (zero width) characters,
+     * see {@link InvisibleCharCodec}.
+     */
+    public boolean hasInvisibleChars() {
+        return InvisibleCharCodec.hasInvisible(get());
+    }
+
+    /**
+     * Decodes / strips invisible character protection, returns null when
+     * there is nothing to change.
+     */
+    public InvisibleCharCodec.Result decodeInvisibleChars() {
+        String text = get();
+        InvisibleCharCodec.Result result = InvisibleCharCodec.bestEffort(text);
+        if (result == null || result.decoded.equals(text)) {
+            return null;
+        }
+        set(result.decoded);
+        return result;
+    }
 }
