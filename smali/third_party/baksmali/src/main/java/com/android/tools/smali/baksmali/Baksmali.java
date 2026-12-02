@@ -65,7 +65,8 @@ public class Baksmali {
         //may still change of course
         List<? extends ClassDef> classDefs = Ordering.natural().sortedCopy(dexFile.getClasses());
 
-        final ClassFileNameHandler fileNameHandler = new ClassFileNameHandler(outputDir, ".smali");
+        final ClassFileNameHandler fileNameHandler = new ClassFileNameHandler(outputDir, ".smali",
+                options.sanitizeInvisibleChars);
 
         ExecutorService executor = Executors.newFixedThreadPool(jobs);
         List<Future<Boolean>> tasks = Lists.newArrayList();

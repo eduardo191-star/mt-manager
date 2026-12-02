@@ -64,14 +64,25 @@ public class ClassFileNameHandler {
     private final int CASE_INSENSITIVE = 0;
     private final int CASE_SENSITIVE = 1;
     private int forcedCaseSensitivity = NO_VALUE;
+    private boolean sanitizeFileNames;
 
     private DirectoryEntry top;
     private String fileExtension;
     private boolean modifyWindowsReservedFilenames;
 
     public ClassFileNameHandler(File path, String fileExtension) {
+        this(path, fileExtension, false);
+    }
+
+    /**
+     * @param sanitizeFileNames if true, invisible Unicode characters in class names are
+     *                          replaced with readable {@code _uXXXX_} escapes when
+     *                          building the output file path.
+     */
+    public ClassFileNameHandler(File path, String fileExtension, boolean sanitizeFileNames) {
         this.top = new DirectoryEntry(path);
         this.fileExtension = fileExtension;
+        this.sanitizeFileNames = sanitizeFileNames;
         this.modifyWindowsReservedFilenames = isWindows();
     }
 
@@ -82,6 +93,7 @@ public class ClassFileNameHandler {
         this.fileExtension = fileExtension;
         this.forcedCaseSensitivity = caseSensitive?CASE_SENSITIVE:CASE_INSENSITIVE;
         this.modifyWindowsReservedFilenames = modifyWindowsReservedFilenames;
+        this.sanitizeFileNames = false;
     }
 
     private int getMaxFilenameLength() {
@@ -91,6 +103,9 @@ public class ClassFileNameHandler {
     public File getUniqueFilenameForClass(String className) throws IOException {
         //class names should be passed in the normal dalvik style, with a leading L, a trailing ;, and using
         //'/' as a separator.
+        if (sanitizeFileNames) {
+            className = InvisibleCharSanitizer.sanitize(className);
+        }
         if (className.charAt(0) != 'L' || className.charAt(className.length()-1) != ';') {
             throw new RuntimeException("Not a valid dalvik class name");
         }

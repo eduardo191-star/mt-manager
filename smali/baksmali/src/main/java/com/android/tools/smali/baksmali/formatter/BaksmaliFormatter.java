@@ -38,6 +38,7 @@ import java.io.Writer;
 public class BaksmaliFormatter extends DexFormatter {
 
     @Nullable private final String classContext;
+    private boolean sanitizeNames;
 
     public BaksmaliFormatter() {
         this(null);
@@ -45,10 +46,19 @@ public class BaksmaliFormatter extends DexFormatter {
 
     public BaksmaliFormatter(@Nullable String classContext) {
         this.classContext = classContext;
+        this.sanitizeNames = true;
+    }
+
+    public boolean isSanitizeNames() {
+        return sanitizeNames;
+    }
+
+    public void setSanitizeNames(boolean sanitizeNames) {
+        this.sanitizeNames = sanitizeNames;
     }
 
     @Override
     public BaksmaliWriter getWriter(Writer writer) {
-        return new BaksmaliWriter(writer, classContext);
+        return new BaksmaliWriter(writer, classContext, sanitizeNames);
     }
 }

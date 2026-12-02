@@ -29,6 +29,7 @@ import com.reandroid.json.JSONArray;
 import com.reandroid.json.JSONObject;
 
 import java.io.File;
+import java.io.FileOutputStream;
 import java.io.IOException;
 import java.util.HashSet;
 import java.util.Iterator;
@@ -44,12 +45,16 @@ public abstract class ApkModuleDecoder extends ApkModuleCoder{
     private DecodeFilter mDecodeFilter;
     private boolean mSanitizePaths;
     private boolean mInitialized;
+    private boolean mMtProtectDecryption;
+    private final MtProtect mMtProtect;
 
     public ApkModuleDecoder(ApkModule apkModule) {
         super();
         this.apkModule = apkModule;
         this.mDecodedPaths = new HashSet<>();
         this.mSanitizePaths = true;
+        this.mMtProtectDecryption = true;
+        this.mMtProtect = new MtProtect();
         setApkLogger(apkModule.getApkLogger());
     }
 
@@ -201,7 +206,50 @@ public abstract class ApkModuleDecoder extends ApkModuleCoder{
 
     private void extractRootFile(File rootDir, InputSource inputSource) throws IOException {
         File file = inputSource.toFile(rootDir);
-        inputSource.write(file);
+        if (!mMtProtectDecryption) {
+            inputSource.write(file);
+            return;
+        }
+        byte[] bytes = inputSource.getBytes((int) inputSource.getLength());
+        if (!MtProtect.isEncrypted(bytes)) {
+            inputSource.write(file);
+            return;
+        }
+        String path = inputSource.getAlias();
+        byte[] plain = mMtProtect.decrypt(path, bytes);
+        if (plain == null) {
+            logMessage("MT Protect: key not found, keeping encrypted: " + path);
+            inputSource.write(file);
+            return;
+        }
+        logMessage("MT Protect: decrypted '" + path + "' (key "
+                + mMtProtect.getKeys().get(path) + ", " + plain.length + " bytes)");
+        File dir = file.getParentFile();
+        if (dir != null && !dir.exists()) {
+            dir.mkdirs();
+        }
+        FileOutputStream outputStream = new FileOutputStream(file);
+        outputStream.write(plain);
+        outputStream.close();
+    }
+
+    /**
+     * Whether MT Protect encrypted root entries (magic {@code FB 61 62 B8} + single
+     * byte XOR) are decrypted while extracting. Default true.
+     */
+    public boolean isMtProtectDecryption() {
+        return mMtProtectDecryption;
+    }
+    public void setMtProtectDecryption(boolean decrypt) {
+        this.mMtProtectDecryption = decrypt;
+    }
+
+    /**
+     * Holds the XOR keys recovered during decoding, required to re-encrypt
+     * the entries on build.
+     */
+    public MtProtect getMtProtect() {
+        return mMtProtect;
     }
 
     void logOrThrow(String message, Throwable exception) throws IOException{
