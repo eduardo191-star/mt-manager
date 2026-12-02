@@ -77,6 +77,12 @@ public class BaksmaliWriter extends DexFormattedWriter {
 
     protected final char[] buffer = new char[24];
 
+    /**
+     * When true, non ASCII characters in simple names are written as
+     * readable _uXXXX_ escapes, see {@link com.android.tools.smali.baksmali.BaksmaliOptions#sanitizeNames}.
+     */
+    protected boolean sanitizeNames = false;
+
     public BaksmaliWriter(Writer writer) {
         this(writer, null);
     }
@@ -176,10 +182,40 @@ public class BaksmaliWriter extends DexFormattedWriter {
         if (quoted) {
             writer.write('`');
         }
-        writer.append(simpleName);
+        if (sanitizeNames) {
+            writeSanitizedName(simpleName);
+        } else {
+            writer.append(simpleName);
+        }
         if (quoted) {
             writer.write('`');
         }
+    }
+
+    /**
+     * Writes the given simple name replacing every non ASCII character with a
+     * readable _uXXXX_ escape. Used to make identifiers obfuscated with
+     * invisible/combining unicode characters (e.g. MT Manager) readable,
+     * while keeping the smali reassemblable.
+     */
+    protected void writeSanitizedName(CharSequence simpleName) throws IOException {
+        for (int i = 0; i < simpleName.length(); i++) {
+            char c = simpleName.charAt(i);
+            if (c > 127) {
+                writer.write("_u");
+                writer.write(String.format("%04x", (int) c));
+                writer.write('_');
+            } else {
+                writer.write(c);
+            }
+        }
+    }
+
+    /**
+     * Enables/disables the sanitization of non ASCII characters in simple names.
+     */
+    public void setSanitizeNames(boolean sanitizeNames) {
+        this.sanitizeNames = sanitizeNames;
     }
 
     public void writeEncodedValue(EncodedValue encodedValue) throws IOException {

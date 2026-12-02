@@ -173,14 +173,14 @@ public class MethodDefinition {
                                           ClassDefinition classDef) throws IOException {
         writer.write(".method ");
         writeAccessFlagsAndRestrictions(writer, method.getAccessFlags(), method.getHiddenApiRestrictions());
-        writer.write(method.getName());
+        writer.writeSimpleName(method.getName());
         writer.write("(");
         ImmutableList<MethodParameter> methodParameters = ImmutableList.copyOf(method.getParameters());
         for (MethodParameter parameter: methodParameters) {
             writer.writeType(parameter.getType());
         }
         writer.write(")");
-        writer.write(method.getReturnType());
+        writer.writeType(method.getReturnType());
         writer.write('\n');
 
         writer.indent(4);

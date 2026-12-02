@@ -60,6 +60,18 @@ public class BaksmaliOptions {
     public boolean implicitReferences = false;
     public boolean normalizeVirtualMethods = false;
 
+    /**
+     * When true, any non ASCII character in a class/field/method simple name
+     * is written as a readable _uXXXX_ escape.
+     *
+     * This undoes the "invisible character" obfuscation used by MT Manager
+     * (bin.mt.plus), which renames its classes with combining arabic/thaana
+     * marks that render invisible in most editors. The transformation is
+     * applied consistently to every reference, so the resulting smali can be
+     * reassembled with smali into a valid dex.
+     */
+    public boolean sanitizeNames = false;
+
     // register info values
     public static final int ALL = 1;
     public static final int ALLPRE = 2;

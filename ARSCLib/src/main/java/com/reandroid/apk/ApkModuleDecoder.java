@@ -63,6 +63,7 @@ public abstract class ApkModuleDecoder extends ApkModuleCoder{
         decodeResourceTable(mainDirectory);
         decodeDexFiles(mainDirectory);
         extractRootFiles(mainDirectory);
+        decryptMtProtectedAssets(mainDirectory);
         decodeDexProfile(mainDirectory);
         decodePathMap(mainDirectory);
         dumpSignatures(mainDirectory);
@@ -80,6 +81,25 @@ public abstract class ApkModuleDecoder extends ApkModuleCoder{
             extractRootFile(rootDir, inputSource);
             addDecodedPath(inputSource.getAlias());
         }
+    }
+    /**
+     * Decrypts MT Manager (bin.mt.plus) protected assets extracted under
+     * root/assets. The decrypted content is written to the
+     * DECRYPTED_ASSETS_DIRECTORY directory, the original (encrypted) files
+     * are kept in place so a later build produces a working APK: MT Manager
+     * decrypts these assets itself at runtime.
+     *
+     * @return the amount of decrypted files.
+     */
+    public int decryptMtProtectedAssets(File mainDirectory) throws IOException {
+        File assetsDir = new File(new File(mainDirectory, ApkUtil.ROOT_NAME),
+                MtProtect.ASSETS_DIRECTORY);
+        if (!assetsDir.isDirectory()) {
+            return 0;
+        }
+        File outputDir = new File(mainDirectory, MtProtect.DECRYPTED_ASSETS_DIRECTORY);
+        logMessage("Decrypting MT protected assets ...");
+        return MtProtect.decryptDirectory(assetsDir, outputDir, getApkLogger());
     }
     public void decodeDexProfile(File mainDirectory) throws IOException {
         DexProfileDecoder decoder = getDexProfileDecoder();

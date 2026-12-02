@@ -166,6 +166,7 @@ public class Baksmali {
             writer = new BaksmaliWriter(
                     bufWriter,
                     options.implicitReferences ? classDef.getType() : null);
+            writer.setSanitizeNames(options.sanitizeNames);
             classDefinition.writeTo(writer);
         } catch (Exception ex) {
             System.err.println("\n\nError occurred while disassembling class " + classDescriptor.replace('/', '.') + " - skipping class");

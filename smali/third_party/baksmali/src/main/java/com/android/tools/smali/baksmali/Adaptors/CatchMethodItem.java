@@ -83,7 +83,7 @@ public class CatchMethodItem extends MethodItem {
             writer.write(".catchall");
         } else {
             writer.write(".catch ");
-            writer.write(exceptionType);
+            writer.writeType(exceptionType);
         }
         writer.write(" {");
         tryStartLabel.writeTo(writer);
