@@ -33,8 +33,12 @@ import java.util.List;
 public abstract class ApkModuleEncoder extends ApkModuleCoder{
     private DexEncoder mDexEncoder;
     private DexProfileEncoder mDexProfileEncoder;
+    private boolean mRestoreOriginalPaths;
+    private boolean mRestoreSignatures;
     public ApkModuleEncoder() {
         super();
+        this.mRestoreOriginalPaths = true;
+        this.mRestoreSignatures = true;
     }
 
     public void scanDirectory(File mainDirectory) throws IOException{
@@ -46,8 +50,12 @@ public abstract class ApkModuleEncoder extends ApkModuleCoder{
         encodeDexFiles(mainDirectory);
         encodeDexProfile(mainDirectory);
         scanRootDir(mainDirectory);
-        restorePathMap(mainDirectory);
-        restoreSignatures(mainDirectory);
+        if (mRestoreOriginalPaths) {
+            restorePathMap(mainDirectory);
+        }
+        if (mRestoreSignatures) {
+            restoreSignatures(mainDirectory);
+        }
         sortFiles();
         refreshTable();
         dropEmptyManifest();
@@ -184,6 +192,29 @@ public abstract class ApkModuleEncoder extends ApkModuleCoder{
     void loadArchiveInfo(File mainDirectory) throws IOException {
         ZipEntryMap zipEntryMap = getApkModule().getZipEntryMap();
         zipEntryMap.setArchiveInfo(ArchiveInfo.readJson(mainDirectory));
+    }
+
+    /**
+     * Whether the original (possibly obfuscated with invisible characters) entry
+     * names recorded in path-map.json are restored on build. When false the
+     * sanitized readable names produced on decode are kept. Default true.
+     */
+    public boolean isRestoreOriginalPaths() {
+        return mRestoreOriginalPaths;
+    }
+    public void setRestoreOriginalPaths(boolean restore) {
+        this.mRestoreOriginalPaths = restore;
+    }
+
+    /**
+     * Whether the original APK signature block is restored on build. Keep false
+     * when the APK content changed and it will be signed again. Default true.
+     */
+    public boolean isRestoreSignatures() {
+        return mRestoreSignatures;
+    }
+    public void setRestoreSignatures(boolean restore) {
+        this.mRestoreSignatures = restore;
     }
     void loadUncompressedFiles(File mainDirectory) throws IOException {
         File file = new File(mainDirectory, UncompressedFiles.JSON_FILE);

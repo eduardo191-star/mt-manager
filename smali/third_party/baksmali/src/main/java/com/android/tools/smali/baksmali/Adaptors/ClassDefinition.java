@@ -61,6 +61,7 @@ public class ClassDefinition {
         this.options = options;
         this.classDef = classDef;
         formatter = new BaksmaliFormatter(options.implicitReferences ? classDef.getType() : null);
+        formatter.setSanitizeNames(options.sanitizeInvisibleChars);
         fieldsSetInStaticConstructor = findFieldsSetInStaticConstructor(classDef);
     }
 

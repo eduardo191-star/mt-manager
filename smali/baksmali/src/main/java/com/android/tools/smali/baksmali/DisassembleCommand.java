@@ -104,6 +104,13 @@ public class DisassembleCommand extends DexInputCommand {
                     "originally declared.")
     private boolean normalizeVirtualMethods = false;
 
+    @Parameter(names = {"--sanitize-invisible-chars", "--sic"}, arity = 1,
+            description = "Replace invisible Unicode characters (used by APK protectors such as MT Manager to " +
+                    "obfuscate class, method and field names) with readable _uXXXX_ escapes. True by default, " +
+                    "use --sanitize-invisible-chars=false to keep the original names.")
+    @ExtendedParameter(argumentNames = "boolean")
+    private boolean sanitizeInvisibleChars = true;
+
     @Parameter(names = {"-o", "--output"},
             description = "The directory to write the disassembled files to.")
     @ExtendedParameter(argumentNames = "dir")
@@ -202,6 +209,7 @@ public class DisassembleCommand extends DexInputCommand {
         }
 
         final BaksmaliOptions options = new BaksmaliOptions();
+        options.sanitizeInvisibleChars = sanitizeInvisibleChars;
 
         if (needsClassPath()) {
             try {

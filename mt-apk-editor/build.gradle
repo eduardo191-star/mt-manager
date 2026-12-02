@@ -1,0 +1,45 @@
+plugins {
+    id 'java'
+}
+
+group = 'bin.mt.plus'
+version = '1.0.0'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_1_8
+    targetCompatibility = JavaVersion.VERSION_1_8
+}
+
+repositories {
+    mavenCentral()
+    google() // apksig is published on Google's Maven repository
+}
+
+dependencies {
+    // Built from the sibling sources in this repository:
+    //   (cd ARSCLib && gradle jar)
+    //   (cd smali && gradle :baksmali:fatJar :smali:fatJar)
+    implementation files('../ARSCLib/build/libs/ARSCLib-1.4.1.jar')
+    implementation files('../smali/baksmali/build/libs/baksmali-3.0.10-fat.jar')
+    implementation files('../smali/smali/build/libs/smali-3.0.10-fat.jar')
+    // APK signing (v1 JAR + v2 scheme), self contained library by Android
+    implementation 'com.android.tools.build:apksig:8.5.0'
+}
+
+jar {
+    manifest {
+        attributes 'Main-Class': 'bin.mt.apkeditor.Main'
+    }
+}
+
+// Fat jar with everything needed to run standalone, like APKEditor.jar
+task fatJar(type: Jar) {
+    archiveClassifier = 'fat'
+    manifest {
+        attributes 'Main-Class': 'bin.mt.apkeditor.Main'
+    }
+    duplicatesStrategy = 'exclude'
+    exclude 'META-INF/*.SF', 'META-INF/*.DSA', 'META-INF/*.RSA', 'META-INF/versions/9/module-info.class', 'module-info.class'
+    from sourceSets.main.output
+    from { configurations.runtimeClasspath.collect { it.isDirectory() ? it : zipTree(it) } }
+}
