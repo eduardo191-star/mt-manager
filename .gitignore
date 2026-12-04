@@ -1,0 +1,14 @@
+# Gradle
+.gradle/
+build/
+*/build/
+smali/*/build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Outputs of the toolkit runs
+out/
+*.keystore
