@@ -23,6 +23,7 @@ package com.mt.tool;
  *   build    &lt;dir&gt; -o &lt;apk&gt; [options]          rebuild apk from decoded project
  *   sign     &lt;apk&gt; -o &lt;apk&gt; [options]          sign apk (v1 + v2 + v3)
  *   strings  &lt;apk&gt; [-o report] [--decrypt]     scan / decrypt invisible strings
+ *   patch    &lt;apk|dir&gt; -o &lt;out&gt; [options]      patch native lib instructions
  * </pre>
  */
 public class Main {
@@ -63,6 +64,10 @@ public class Main {
             case "strings":
                 new StringsCommand().run(rest);
                 break;
+            case "patch":
+            case "patch-so":
+                new PatchCommand().run(rest);
+                break;
             case "-h":
             case "--help":
             case "help":
@@ -101,12 +106,23 @@ public class Main {
         System.out.println("  strings <apk> [-o report] [--decrypt]");
         System.out.println("      Scan (and optionally rewrite, with --decrypt plus -o dir) the");
         System.out.println("      invisible character protected strings of arsc and dex pools.");
+        System.out.println("  patch <apk|dir> -o <apk> [--lib libmtprotect.so] [--sig (I)V]");
+        System.out.println("                    [--ret-value N] [--dry-run] [--report file]");
+        System.out.println("      Patch native library instructions so a rebuilt / re-signed apk");
+        System.out.println("      can open: the tamper gate that libmtprotect.so registers on the");
+        System.out.println("      Application class is located through its JNINativeMethod");
+        System.out.println("      relocation triple and its entry is replaced with an immediate");
+        System.out.println("      return on every ABI (arm64-v8a, armeabi-v7a, x86, x86_64).");
+        System.out.println("      On a decoded project the root/lib files are patched in place,");
+        System.out.println("      ready for the build command.");
         System.out.println();
         System.out.println("Examples:");
         System.out.println("  java -jar mt-tool.jar analyze MT2.26.11.apk");
         System.out.println("  java -jar mt-tool.jar decode MT2.26.11.apk -o mt-decoded --decrypt-strings");
         System.out.println("  java -jar mt-tool.jar build mt-decoded -o mt-rebuilt.apk");
         System.out.println("  java -jar mt-tool.jar sign mt-rebuilt.apk -o mt-rebuilt-signed.apk");
+        System.out.println("  java -jar mt-tool.jar patch mt-decoded            # patch .so in place");
+        System.out.println("  java -jar mt-tool.jar patch mt-rebuilt.apk -o mt-patched.apk");
     }
 
     static class CliException extends Exception {

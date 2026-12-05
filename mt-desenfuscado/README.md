@@ -23,6 +23,8 @@ java -jar mt-tool/mt-tool.jar sign   MT2.26.11-rebuilt.apk -o MT2.26.11-rebuilt-
 | `resources/` | Recursos decodificados: `res/values*/strings.xml`, layouts, drawables, `resources.arsc` en forma legible por paquete. |
 | `smali/`, `smali_classes2/` … `smali_classes5/` | Los 5 dex del APK volcados a smali legible (33.489 archivos). |
 | `root/` | Archivos de la raíz del APK (assets, libs, etc. sin modificar, byte a byte). |
+| `root/lib/*/libmtprotect.so` | Excepción: las 4 ABIs llevan **la instrucción de entrada de la compuerta anti-manipulación parcheada** (retorno inmediato), ver `so-patch-report.md` y `ANALYSIS.md` §5–6. |
+| `so-patch-report.md` | Informe del parcheo de las `.so`: función localizada y bytes antes/después por ABI. |
 | `signatures/` | Firmas originales del APK volcadas. |
 | `mt-protection-report.md` | Informe de la protección de MT Manager: las 26 strings con caracteres invisibles detectadas (esquema `\u200bAndroid/data`, ZWNJ/ZWJ, base-4, binario 16 bits) ya descifradas en el smali y en los recursos. |
 | `archive-info.json`, `path-map.json`, `uncompressed-files.json` | Metadatos del proceso de decodificación. |
@@ -37,3 +39,5 @@ java -jar mt-tool/mt-tool.jar sign   MT2.26.11-rebuilt.apk -o MT2.26.11-rebuilt-
   smali/recursos legibles más el descifrado de las strings con caracteres
   invisibles. Ver `ANALYSIS.md` para el análisis completo.
 - El zip equivalente sigue disponible en `output/MT2.26.11-decoded.zip`.
+- El APK con las `.so` parcheadas, reconstruido y firmado, está en
+  `output/MT2.26.11-patched-signed.apk` (instalable, ApkVerifier 0 errores).

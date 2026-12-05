@@ -28,6 +28,8 @@ java -jar mt-tool.jar decode   app.apk -o proyecto --decrypt-strings
 java -jar mt-tool.jar build    proyecto -o reconstruido.apk
 java -jar mt-tool.jar sign     reconstruido.apk -o firmado.apk
 java -jar mt-tool.jar strings  app.apk --decrypt -o strings.md
+java -jar mt-tool.jar patch    proyecto              # parchea .so en el proyecto
+java -jar mt-tool.jar patch    app.apk -o parcheado.apk --dry-run
 ```
 
 ### decode
@@ -67,6 +69,50 @@ debug incluido (`src/main/resources/mt-debug.keystore`, alias `mtdebug`,
 contraseña `mtmanager`), de modo que el APK firmado se instala como app válida.
 Verificado con `ApkVerifier`: `verified=true, v1=true, v2=true, v3=true,
 errors=0`.
+
+### patch (parcheo de instrucciones de las .so)
+
+Cuando el APK de MT Manager se reconstruye y firma con otro certificado, la app
+no llega a abrirse: `libmtprotect.so` registra por JNI, en la clase Application,
+un método nativo con firma `(I)V` (nombre ofuscado) que actúa de **compuerta de
+anti-manipulación**. El código Java la invoca desde decenas de puntos
+(`<clinit>` de `Main`, constructores, etc.) y, si alguna verificación nativa
+falla (firma del APK, debugger, dex modificado…), mata el proceso desde código
+nativo.
+
+El comando `patch` localiza esa compuerta **sin desensamblar**: cada puntero de
+un `JNINativeMethod` (`{name, signature, fnPtr}`) vive en `.data.rel.ro` cubierto
+por una relocalización relativa, así que se busca la cadena de firma en claro
+(`(I)V`), se encuentra el slot que apunta a ella y el slot siguiente contiene el
+puntero a la función registrada. Después se reemplaza la instrucción de entrada
+de esa función por un retorno inmediato, correcto a nivel ABI para un `void`:
+
+| ABI | antes | después |
+|-----|-------|---------|
+| arm64-v8a | `fd 7b ba a9` (`stp x29, x30…`) en `0xf69dc` | `c0 03 5f d6` (`ret`) |
+| armeabi-v7a (Thumb) | `f0 b5` (`push {r4-r7, lr}`) en `0xd57e4` | `70 47` (`bx lr`) |
+| x86 | `55` (`push ebp`) en `0xe9d40` | `c3` (`ret`) |
+| x86_64 | `55` (`push ebp`) en `0xf0ea0` | `c3` (`ret`) |
+
+`JNI_OnLoad` sigue ejecutándose y registrando los métodos nativos (la app sigue
+cargando su stack nativo); solo la compuerta anti-manipulación queda neutralizada.
+
+Modos:
+
+- **Proyecto decodificado** (`patch proyecto`): parchea in-place
+  `root/lib/<abi>/libmtprotect.so` y escribe `so-patch-report.md`; el proyecto
+  queda listo para `build` + `sign`.
+- **APK** (`patch app.apk -o parcheado.apk`): reemplaza las entradas
+  `lib/*/libmtprotect.so` y escribe el APK (sin firmar, usar `sign` después).
+
+Opciones: `--lib <nombre>` (por defecto `libmtprotect.so`), `--sig <firma>`
+(por defecto `(I)V)`), `--ret-value N` (valor de retorno para funciones no
+void), `--dry-run` (solo informe), `--report <file>`.
+
+Implementación: `Elf.java` (parser ELF32/ELF64: headers, PT_DYNAMIC, DT_REL/
+DT_RELA relativas, conversión vaddr↔offset) y `SoPatcher.java` (detección de
+`JNINativeMethod` por relocalizaciones y codificación de las instrucciones de
+retorno inmediato por ABI), ambos sin dependencias externas.
 
 ## Modificaciones realizadas al código vendido
 

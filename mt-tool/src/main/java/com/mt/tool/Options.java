@@ -92,7 +92,8 @@ class Options {
     boolean flag(String name) {
         String value = values.get(name);
         if (value == null) {
-            return false;
+            // a plain --flag with no value is a positive flag
+            return values.containsKey(name);
         }
         return value.isEmpty() || value.equalsIgnoreCase("true") || value.equals("1");
     }
