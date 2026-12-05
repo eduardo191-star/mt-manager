@@ -55,7 +55,7 @@ public class AnnotationFormatter {
         writer.write(".annotation ");
         writer.write(AnnotationVisibility.getVisibility(annotation.getVisibility()));
         writer.write(' ');
-        writer.write(annotation.getType());
+        writer.writeType(annotation.getType());
         writer.write('\n');
 
         writer.writeAnnotationElements(annotation.getElements());

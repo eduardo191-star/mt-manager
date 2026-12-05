@@ -132,6 +132,13 @@ public class DisassembleCommand extends DexInputCommand {
                     "fields from the current class.")
     private boolean implicitReferences = false;
 
+    @Parameter(names = {"--sanitize-names", "--sn"},
+            description = "Replace non ASCII characters in class/field/method names with readable _uXXXX_ " +
+                    "escapes. Useful for apks obfuscated with invisible/combining unicode characters " +
+                    "(e.g. MT Manager). The replacement is consistent across all references, so the " +
+                    "output can be reassembled with smali.")
+    private boolean sanitizeNames = false;
+
     @Parameter(names = "--allow-odex-opcodes",
             description = "Allows odex opcodes to be disassembled, even if the result won't be able to be reassembled.")
     private boolean allowOdex = false;
@@ -252,6 +259,7 @@ public class DisassembleCommand extends DexInputCommand {
         options.codeOffsets = codeOffsets;
         options.accessorComments = accessorComments;
         options.implicitReferences = implicitReferences;
+        options.sanitizeNames = sanitizeNames;
         options.normalizeVirtualMethods = normalizeVirtualMethods;
 
         options.registerInfo = 0;
