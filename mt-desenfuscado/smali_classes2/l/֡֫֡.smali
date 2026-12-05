@@ -1,0 +1,148 @@
+.class public Ll/֡֫֡;
+.super Ljava/lang/Object;
+.source "A52J"
+
+
+# instance fields
+.field public final ֫:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iput-object p1, p0, Ll/֡֫֡;->֫:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public static ֫()Ll/֡֫֡;
+    .registers 2
+
+    new-instance v0, Ll/֡֫֡;
+
+    const/16 v1, 0x2c
+
+    invoke-static {v1}, Ljava/lang/String;->valueOf(C)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ll/֡֫֡;-><init>(Ljava/lang/String;)V
+
+    return-object v0
+.end method
+
+.method public static ֫(Ljava/lang/String;)Ll/֡֫֡;
+    .registers 2
+
+    new-instance v0, Ll/֡֫֡;
+
+    invoke-direct {v0, p0}, Ll/֡֫֡;-><init>(Ljava/lang/String;)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public ֫(Ljava/lang/Object;)Ljava/lang/CharSequence;
+    .registers 3
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    instance-of v0, p1, Ljava/lang/CharSequence;
+
+    if-eqz v0, :cond_a
+
+    check-cast p1, Ljava/lang/CharSequence;
+
+    return-object p1
+
+    :cond_a
+    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(Ljava/lang/Iterable;)Ljava/lang/String;
+    .registers 3
+
+    invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {p0, v0, p1}, Ll/֡֫֡;->֫(Ljava/lang/StringBuilder;Ljava/util/Iterator;)V
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(Ljava/lang/StringBuilder;Ljava/util/Iterator;)V
+    .registers 4
+
+    :try_start_0
+    invoke-interface {p2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_28
+
+    invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Ll/֡֫֡;->֫(Ljava/lang/Object;)Ljava/lang/CharSequence;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/CharSequence;)Ljava/lang/Appendable;
+
+    :goto_11
+    invoke-interface {p2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_28
+
+    iget-object v0, p0, Ll/֡֫֡;->֫:Ljava/lang/String;
+
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/CharSequence;)Ljava/lang/Appendable;
+
+    invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Ll/֡֫֡;->֫(Ljava/lang/Object;)Ljava/lang/CharSequence;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/CharSequence;)Ljava/lang/Appendable;
+    :try_end_27
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_27} :catch_29
+
+    goto :goto_11
+
+    :cond_28
+    return-void
+
+    :catch_29
+    move-exception p1
+
+    new-instance p2, Ljava/lang/AssertionError;
+
+    invoke-direct {p2, p1}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
+
+    throw p2
+.end method

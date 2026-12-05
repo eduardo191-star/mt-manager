@@ -1,0 +1,121 @@
+.class public abstract Ll/۫۟ۡ;
+.super Ljava/lang/Object;
+.source "P9QS"
+
+# interfaces
+.implements Ll/֨ܶۡ;
+
+
+# instance fields
+.field public ۗ:Ll/᩹ᩴ᩻;
+
+.field public ᩹:I
+
+
+# direct methods
+.method public constructor <init>(ILl/᩹ᩴ᩻;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Ll/۫۟ۡ;->᩹:I
+
+    iput-object p2, p0, Ll/۫۟ۡ;->ۗ:Ll/᩹ᩴ᩻;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ll/۫ܶۡ;)V
+    .registers 6
+
+    check-cast p1, Ll/֨ܶۡ;
+
+    iget v0, p0, Ll/۫۟ۡ;->᩹:I
+
+    invoke-interface {p1}, Ll/֨ܶۡ;->۬()I
+
+    move-result v1
+
+    if-ne v0, v1, :cond_3b
+
+    invoke-interface {p1}, Ll/֨ܶۡ;->᩶֫()Ll/ܺ᩶᩻;
+
+    move-result-object p1
+
+    iget-object v0, p0, Ll/۫۟ۡ;->ۗ:Ll/᩹ᩴ᩻;
+
+    invoke-virtual {v0}, Ll/᩹ᩴ᩻;->size()I
+
+    move-result v1
+
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
+    move-result v2
+
+    if-ne v1, v2, :cond_35
+
+    const/4 v1, 0x0
+
+    :goto_1b
+    invoke-virtual {v0}, Ll/᩹ᩴ᩻;->size()I
+
+    move-result v2
+
+    if-ge v1, v2, :cond_34
+
+    invoke-virtual {v0, v1}, Ll/᩹ᩴ᩻;->getInt(I)I
+
+    move-result v2
+
+    invoke-interface {p1, v1}, Ll/ܺ᩶᩻;->getInt(I)I
+
+    move-result v3
+
+    if-ne v2, v3, :cond_2e
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_1b
+
+    :cond_2e
+    new-instance p1, Ljava/lang/RuntimeException;
+
+    invoke-direct {p1}, Ljava/lang/RuntimeException;-><init>()V
+
+    throw p1
+
+    :cond_34
+    return-void
+
+    :cond_35
+    new-instance p1, Ljava/lang/RuntimeException;
+
+    invoke-direct {p1}, Ljava/lang/RuntimeException;-><init>()V
+
+    throw p1
+
+    :cond_3b
+    new-instance p1, Ljava/lang/RuntimeException;
+
+    invoke-direct {p1}, Ljava/lang/RuntimeException;-><init>()V
+
+    throw p1
+.end method
+
+.method public final ۬()I
+    .registers 2
+
+    iget v0, p0, Ll/۫۟ۡ;->᩹:I
+
+    return v0
+.end method
+
+.method public final ᩶֫()Ll/ܺ᩶᩻;
+    .registers 2
+
+    iget-object v0, p0, Ll/۫۟ۡ;->ۗ:Ll/᩹ᩴ᩻;
+
+    return-object v0
+.end method

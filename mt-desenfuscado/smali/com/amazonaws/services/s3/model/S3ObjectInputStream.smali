@@ -1,0 +1,114 @@
+.class public Lcom/amazonaws/services/s3/model/S3ObjectInputStream;
+.super Lcom/amazonaws/internal/SdkFilterInputStream;
+.source "S3ObjectInputStream.java"
+
+
+# direct methods
+.method public constructor <init>(Ljava/io/InputStream;)V
+    .registers 4
+
+    invoke-static {}, Lcom/amazonaws/metrics/AwsSdkMetrics;->᩶()Z
+
+    move-result v0
+
+    if-nez v0, :cond_8
+
+    const/4 v0, 0x0
+
+    goto :goto_17
+
+    :cond_8
+    instance-of v0, p1, Lcom/amazonaws/internal/MetricAware;
+
+    if-eqz v0, :cond_16
+
+    move-object v0, p1
+
+    check-cast v0, Lcom/amazonaws/internal/MetricAware;
+
+    invoke-interface {v0}, Lcom/amazonaws/internal/MetricAware;->֫()Z
+
+    move-result v0
+
+    xor-int/lit8 v0, v0, 0x1
+
+    goto :goto_17
+
+    :cond_16
+    const/4 v0, 0x1
+
+    :goto_17
+    if-eqz v0, :cond_21
+
+    new-instance v0, Lcom/amazonaws/metrics/MetricFilterInputStream;
+
+    sget-object v1, Lcom/amazonaws/services/s3/metrics/S3ServiceMetric;->ۗ:Lcom/amazonaws/services/s3/metrics/S3ServiceMetric$1;
+
+    invoke-direct {v0, v1, p1}, Lcom/amazonaws/metrics/MetricFilterInputStream;-><init>(Lcom/amazonaws/metrics/ThroughputMetricType;Ljava/io/InputStream;)V
+
+    move-object p1, v0
+
+    :cond_21
+    invoke-direct {p0, p1}, Ljava/io/FilterInputStream;-><init>(Ljava/io/InputStream;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final available()I
+    .registers 2
+
+    invoke-super {p0}, Lcom/amazonaws/internal/SdkFilterInputStream;->available()I
+
+    move-result v0
+
+    if-nez v0, :cond_7
+
+    const/4 v0, 0x1
+
+    :cond_7
+    return v0
+.end method
+
+.method public final read([B)I
+    .registers 4
+
+    const/4 v0, 0x0
+
+    array-length v1, p1
+
+    invoke-super {p0, p1, v0, v1}, Lcom/amazonaws/internal/SdkFilterInputStream;->read([BII)I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final ֨()V
+    .registers 4
+
+    :try_start_0
+    invoke-virtual {p0}, Lcom/amazonaws/internal/SdkFilterInputStream;->close()V
+    :try_end_3
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_3} :catch_4
+
+    return-void
+
+    :catch_4
+    move-exception v0
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lcom/amazonaws/logging/LogFactory;->֫(Ljava/lang/Class;)Lcom/amazonaws/logging/Log;
+
+    move-result-object v1
+
+    const-string v2, "FYI"
+
+    invoke-interface {v1, v2, v0}, Lcom/amazonaws/logging/Log;->֫(Ljava/lang/String;Ljava/lang/Exception;)V
+
+    return-void
+.end method

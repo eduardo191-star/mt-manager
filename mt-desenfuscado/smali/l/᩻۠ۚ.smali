@@ -1,0 +1,46 @@
+.class public final Ll/᩻۠ۚ;
+.super Ll/᩶۠ۚ;
+.source "4BJX"
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, ":only-child"
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/᩵ᩴۚ;Ll/᩵ᩴۚ;)Z
+    .registers 3
+
+    invoke-virtual {p2}, Ll/᩵ᩴۚ;->᩸()Ll/᩵ᩴۚ;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_16
+
+    instance-of p1, p1, Ll/֫ᩴۚ;
+
+    if-nez p1, :cond_16
+
+    invoke-virtual {p2}, Ll/᩵ᩴۚ;->ܶ֫()Ll/ۖۘۚ;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/util/AbstractCollection;->isEmpty()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_16
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_16
+    const/4 p1, 0x0
+
+    return p1
+.end method

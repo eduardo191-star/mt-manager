@@ -1,0 +1,21 @@
+.class public final Ll/᩸֫֫;
+.super Ljava/lang/Object;
+.source "Y68P"
+
+
+# direct methods
+.method public static ֫(Landroid/widget/PopupWindow;I)V
+    .registers 2
+
+    invoke-virtual {p0, p1}, Landroid/widget/PopupWindow;->setWindowLayoutType(I)V
+
+    return-void
+.end method
+
+.method public static ֫(Landroid/widget/PopupWindow;Z)V
+    .registers 2
+
+    invoke-virtual {p0, p1}, Landroid/widget/PopupWindow;->setOverlapAnchor(Z)V
+
+    return-void
+.end method

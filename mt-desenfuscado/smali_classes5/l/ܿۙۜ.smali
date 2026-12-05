@@ -1,0 +1,122 @@
+.class public final Ll/ܿۙۜ;
+.super Ljava/lang/Object;
+.source "A7EF"
+
+# interfaces
+.implements Ll/ܿۡۜ;
+
+
+# instance fields
+.field public ᩹:Ljava/util/ArrayList;
+
+
+# virtual methods
+.method public final getLength()I
+    .registers 3
+
+    iget-object v0, p0, Ll/ܿۙۜ;->᩹:Ljava/util/ArrayList;
+
+    invoke-static {v0}, Ll/۠ܶ᩸;->stream(Ljava/util/Collection;)Ll/ۖ۬᩸;
+
+    move-result-object v0
+
+    new-instance v1, Ll/ܶۙۜ;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    invoke-interface {v0, v1}, Ll/ۖ۬᩸;->flatMapToInt(Ljava/util/function/Function;)Ll/֡۬᩸;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ll/֡۬᩸;->sum()I
+
+    move-result v0
+
+    add-int/lit8 v0, v0, 0x3
+
+    return v0
+.end method
+
+.method public final ֫(Ll/᩵ۡۜ;)Ll/᩸ۡۜ;
+    .registers 4
+
+    iget-object v0, p0, Ll/ܿۙۜ;->᩹:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :goto_6
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_16
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/᩸ۡۜ;
+
+    invoke-static {v1, p1}, Ll/ܶۡۜ;->֫(Ll/᩸ۡۜ;Ll/᩵ۡۜ;)Ll/᩸ۡۜ;
+
+    goto :goto_6
+
+    :cond_16
+    return-object p0
+.end method
+
+.method public final ֫(Ll/ܺܳۚ;)V
+    .registers 4
+
+    sget-object v0, Ll/ܰ֫ۜ;->ܽ:Ll/ܰ֫ۜ;
+
+    invoke-virtual {v0}, Ll/ܰ֫ۜ;->۟()C
+
+    move-result v0
+
+    check-cast p1, Ll/ۨ֫ۜ;
+
+    invoke-virtual {p1, v0}, Ll/ۨ֫ۜ;->֫(I)V
+
+    iget-object v0, p0, Ll/ܿۙۜ;->᩹:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v1
+
+    invoke-virtual {p1, v1}, Ll/ۨ֫ۜ;->ۡ(I)V
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :goto_18
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_28
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/᩸ۡۜ;
+
+    invoke-interface {v1, p1}, Ll/᩸ۡۜ;->֫(Ll/ܺܳۚ;)V
+
+    goto :goto_18
+
+    :cond_28
+    return-void
+.end method
+
+.method public final synthetic ۟()Z
+    .registers 2
+
+    const/4 v0, 0x1
+
+    return v0
+.end method

@@ -1,0 +1,31 @@
+.class public final Ll/ۙ;
+.super Ll/ۤۧ;
+.source "N22M"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ll/ۤۧ;-><init>()V
+
+    return-void
+.end method
+
+.method public static ֫(Ll/᩸᩷֨;)Ll/ܺۧ;
+    .registers 1
+
+    invoke-static {p0}, Ll/ۤۧ;->֫(Ll/᩸᩷֨;)Ll/ܺۧ;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(Ll/ܺۧ;Ll/᩸᩷֨;)V
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۤۧ;->֫(Ll/ܺۧ;Ll/᩸᩷֨;)V
+
+    return-void
+.end method

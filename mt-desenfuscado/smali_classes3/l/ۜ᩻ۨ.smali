@@ -1,0 +1,164 @@
+.class public final Ll/ۜ᩻ۨ;
+.super Ljava/lang/Object;
+.source "KAQ1"
+
+
+# instance fields
+.field public final ֨:Ll/ۖ᩸ۨ;
+
+.field public final ֫:Ll/ۚ᩻ۨ;
+
+.field public final ۟:Ll/ۚ᩻᩵;
+
+.field public final ۡ:Ll/֡۫᩸;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۖ᩸ۨ;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ll/֡۫᩸;
+
+    invoke-direct {v0}, Ll/֡۫᩸;-><init>()V
+
+    iput-object v0, p0, Ll/ۜ᩻ۨ;->ۡ:Ll/֡۫᩸;
+
+    new-instance v0, Ll/ۚ᩻ۨ;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1, p0}, Ll/ۚ᩻ۨ;-><init>(ILjava/lang/Object;)V
+
+    iput-object v0, p0, Ll/ۜ᩻ۨ;->֫:Ll/ۚ᩻ۨ;
+
+    iput-object p1, p0, Ll/ۜ᩻ۨ;->֨:Ll/ۖ᩸ۨ;
+
+    :try_start_14
+    invoke-static {}, Ll/ۚ᩻᩵;->֨()Ll/ۚ᩻᩵;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ۜ᩻ۨ;->۟:Ll/ۚ᩻᩵;
+    :try_end_1a
+    .catch Ljava/io/IOException; {:try_start_14 .. :try_end_1a} :catch_1b
+
+    return-void
+
+    :catch_1b
+    move-exception p1
+
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    const-string v1, "Cannot load platform class set"
+
+    invoke-direct {v0, v1, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw v0
+.end method
+
+.method public static ֫(Ll/ۜ᩻ۨ;Ljava/lang/String;)Ll/ۛ᩻ۨ;
+    .registers 4
+
+    const/4 v0, 0x1
+
+    invoke-static {v0, v0, p1}, Ll/۠ۖۙ;->֫(IILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v1, p0, Ll/ۜ᩻ۨ;->֨:Ll/ۖ᩸ۨ;
+
+    invoke-virtual {v1, v0}, Ll/ۖ᩸ۨ;->۟(Ljava/lang/String;)Ll/᩹᩻ۨ;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1c
+
+    check-cast v0, Ll/᩸᩸ۨ;
+
+    invoke-virtual {v0}, Ll/᩸᩸ۨ;->ۙ()Ll/۟ۡۚ;
+
+    move-result-object p0
+
+    if-nez p0, :cond_16
+
+    goto :goto_24
+
+    :cond_16
+    new-instance p1, Ll/ۛ᩻ۨ;
+
+    invoke-direct {p1, p0}, Ll/ۛ᩻ۨ;-><init>(Ll/ۘܶۚ;)V
+
+    return-object p1
+
+    :cond_1c
+    :try_start_1c
+    iget-object p0, p0, Ll/ۜ᩻ۨ;->۟:Ll/ۚ᩻᩵;
+
+    invoke-virtual {p0, p1}, Ll/ۚ᩻᩵;->֫(Ljava/lang/String;)Ll/᩸᩻᩵;
+
+    move-result-object p0
+
+    if-nez p0, :cond_26
+
+    :goto_24
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_26
+    new-instance v0, Ll/ۛ᩻ۨ;
+
+    invoke-direct {v0, p0}, Ll/ۛ᩻ۨ;-><init>(Ll/᩸᩻᩵;)V
+    :try_end_2b
+    .catch Ljava/io/IOException; {:try_start_1c .. :try_end_2b} :catch_2c
+
+    return-object v0
+
+    :catch_2c
+    move-exception p0
+
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    const-string v1, "Cannot read platform class: "
+
+    invoke-virtual {v1, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw v0
+.end method
+
+
+# virtual methods
+.method public final ֫(Ljava/lang/String;)Ll/ۛ᩻ۨ;
+    .registers 4
+
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    const/4 v1, 0x2
+
+    if-gt v0, v1, :cond_9
+
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :cond_9
+    iget-object v0, p0, Ll/ۜ᩻ۨ;->ۡ:Ll/֡۫᩸;
+
+    iget-object v1, p0, Ll/ۜ᩻ۨ;->֫:Ll/ۚ᩻ۨ;
+
+    invoke-static {v0, p1, v1}, Ll/᩻۫᩸;->computeIfAbsent(Ljava/util/concurrent/ConcurrentMap;Ljava/lang/Object;Ljava/util/function/Function;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ۛ᩻ۨ;
+
+    return-object p1
+.end method

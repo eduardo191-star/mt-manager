@@ -1,0 +1,101 @@
+.class public Lcom/google/android/material/color/DynamicColors$2;
+.super Ljava/lang/Object;
+.source "DynamicColors.java"
+
+# interfaces
+.implements Lcom/google/android/material/color/DynamicColors$DeviceSupportCondition;
+
+
+# instance fields
+.field public version:Ljava/lang/Long;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public isSupported()Z
+    .registers 7
+
+    iget-object v0, p0, Lcom/google/android/material/color/DynamicColors$2;->version:Ljava/lang/Long;
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x1
+
+    if-nez v0, :cond_32
+
+    :try_start_6
+    const-class v0, Landroid/os/Build;
+
+    const-string v3, "getLong"
+
+    new-array v4, v2, [Ljava/lang/Class;
+
+    const-class v5, Ljava/lang/String;
+
+    aput-object v5, v4, v1
+
+    invoke-virtual {v0, v3, v4}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+
+    new-array v2, v2, [Ljava/lang/Object;
+
+    const-string v3, "ro.build.version.oneui"
+
+    aput-object v3, v2, v1
+
+    const/4 v3, 0x0
+
+    invoke-virtual {v0, v3, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Long;
+
+    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
+
+    iput-object v0, p0, Lcom/google/android/material/color/DynamicColors$2;->version:Ljava/lang/Long;
+    :try_end_29
+    .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_29} :catch_2a
+
+    goto :goto_32
+
+    :catch_2a
+    const-wide/16 v2, -0x1
+
+    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/google/android/material/color/DynamicColors$2;->version:Ljava/lang/Long;
+
+    :cond_32
+    :goto_32
+    iget-object v0, p0, Lcom/google/android/material/color/DynamicColors$2;->version:Ljava/lang/Long;
+
+    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v2
+
+    const-wide/32 v4, 0x9ca4
+
+    cmp-long v0, v2, v4
+
+    if-ltz v0, :cond_40
+
+    const/4 v1, 0x1
+
+    :cond_40
+    return v1
+.end method

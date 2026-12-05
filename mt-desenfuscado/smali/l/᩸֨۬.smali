@@ -1,0 +1,174 @@
+.class public final Ll/᩸֨۬;
+.super Ljava/lang/Object;
+.source "H540"
+
+
+# instance fields
+.field public ֨:I
+
+.field public ֫:Landroid/util/SparseArray;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Landroid/util/SparseArray;
+
+    invoke-direct {v0}, Landroid/util/SparseArray;-><init>()V
+
+    iput-object v0, p0, Ll/᩸֨۬;->֫:Landroid/util/SparseArray;
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Ll/᩸֨۬;->֨:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨()Ljava/util/ArrayList;
+    .registers 3
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    iget v1, p0, Ll/᩸֨۬;->֨:I
+
+    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
+
+    invoke-virtual {p0, v0}, Ll/᩸֨۬;->֫(Ljava/util/ArrayList;)V
+
+    return-object v0
+.end method
+
+.method public final ֫()I
+    .registers 2
+
+    iget v0, p0, Ll/᩸֨۬;->֨:I
+
+    return v0
+.end method
+
+.method public final ֫(Landroid/text/SpannableString;I)V
+    .registers 6
+
+    iget-object v0, p0, Ll/᩸֨۬;->֫:Landroid/util/SparseArray;
+
+    invoke-virtual {v0, p2}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/᩻֨۬;
+
+    if-nez v1, :cond_13
+
+    new-instance v1, Ll/᩻֨۬;
+
+    const/4 v2, 0x0
+
+    invoke-direct {v1, v2}, Ll/᩻֨۬;-><init>(I)V
+
+    invoke-virtual {v0, p2, v1}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
+
+    :cond_13
+    new-instance p2, Ll/ܰ֨۬;
+
+    invoke-direct {p2}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p2, Ll/ܰ֨۬;->֨:Landroid/text/SpannableString;
+
+    iget-object p1, v1, Ll/᩻֨۬;->֫:Ll/ܰ֨۬;
+
+    if-nez p1, :cond_23
+
+    iput-object p2, v1, Ll/᩻֨۬;->֨:Ll/ܰ֨۬;
+
+    iput-object p2, v1, Ll/᩻֨۬;->֫:Ll/ܰ֨۬;
+
+    goto :goto_29
+
+    :cond_23
+    iget-object p1, v1, Ll/᩻֨۬;->֨:Ll/ܰ֨۬;
+
+    iput-object p2, p1, Ll/ܰ֨۬;->֫:Ll/ܰ֨۬;
+
+    iput-object p2, v1, Ll/᩻֨۬;->֨:Ll/ܰ֨۬;
+
+    :goto_29
+    iget p1, p0, Ll/᩸֨۬;->֨:I
+
+    add-int/lit8 p1, p1, 0x1
+
+    iput p1, p0, Ll/᩸֨۬;->֨:I
+
+    return-void
+.end method
+
+.method public final ֫(Ljava/util/ArrayList;)V
+    .registers 8
+
+    iget-object v0, p0, Ll/᩸֨۬;->֫:Landroid/util/SparseArray;
+
+    invoke-virtual {v0}, Landroid/util/SparseArray;->size()I
+
+    move-result v1
+
+    new-array v2, v1, [I
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    :goto_a
+    if-ge v4, v1, :cond_15
+
+    invoke-virtual {v0, v4}, Landroid/util/SparseArray;->keyAt(I)I
+
+    move-result v5
+
+    aput v5, v2, v4
+
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_a
+
+    :cond_15
+    invoke-static {v2}, Ljava/util/Arrays;->sort([I)V
+
+    :goto_18
+    if-ge v3, v1, :cond_33
+
+    aget v4, v2, v3
+
+    invoke-virtual {v0, v4}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ll/᩻֨۬;
+
+    if-eqz v4, :cond_30
+
+    iget-object v4, v4, Ll/᩻֨۬;->֫:Ll/ܰ֨۬;
+
+    :goto_26
+    if-eqz v4, :cond_30
+
+    iget-object v5, v4, Ll/ܰ֨۬;->֨:Landroid/text/SpannableString;
+
+    invoke-interface {p1, v5}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
+
+    iget-object v4, v4, Ll/ܰ֨۬;->֫:Ll/ܰ֨۬;
+
+    goto :goto_26
+
+    :cond_30
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_18
+
+    :cond_33
+    return-void
+.end method

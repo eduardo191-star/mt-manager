@@ -1,0 +1,15 @@
+.class public final Ll/᩷ܶ۬;
+.super Ljava/lang/Object;
+.source "U7TD"
+
+
+# direct methods
+.method public static ֫(Ljava/lang/String;)Ljava/util/Iterator;
+    .registers 2
+
+    new-instance v0, Ll/ۤܶ۬;
+
+    invoke-direct {v0, p0}, Ll/ۤܶ۬;-><init>(Ljava/lang/String;)V
+
+    return-object v0
+.end method

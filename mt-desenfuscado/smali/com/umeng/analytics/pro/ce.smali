@@ -1,0 +1,16 @@
+.class public abstract Lcom/umeng/analytics/pro/ce;
+.super Ljava/lang/Object;
+.source "75F1"
+
+# interfaces
+.implements Lcom/umeng/analytics/pro/cc;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

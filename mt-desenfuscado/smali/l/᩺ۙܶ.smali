@@ -1,0 +1,65 @@
+.class public final Ll/᩺ۙܶ;
+.super Ll/ۘ᩸᩵;
+.source "2B6A"
+
+
+# virtual methods
+.method public final ۡ(Ll/ܶۚ᩵;)V
+    .registers 5
+
+    const-string v0, "archive"
+
+    invoke-virtual {p1, v0}, Ll/ܶۚ᩵;->֫(Ljava/lang/String;)V
+
+    new-instance v0, Ll/ᩳ۟ܶ;
+
+    invoke-virtual {p1}, Ll/ܶۚ᩵;->ۙ()Ll/᩷᩺᩵;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ll/ᩳ۟ܶ;-><init>(Ll/᩷᩺᩵;)V
+
+    invoke-virtual {p1}, Ll/ܶۚ᩵;->֡()Ljava/util/List;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    if-ne v1, v2, :cond_32
+
+    const/4 v1, 0x0
+
+    invoke-interface {p1, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ۤ᩸᩵;
+
+    invoke-interface {p1}, Ll/ۤ᩸᩵;->isDirectory()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2c
+
+    check-cast p1, Ll/ۘ۟ܶ;
+
+    invoke-virtual {v0, p1}, Ll/ᩳ۟ܶ;->֨(Ll/ۘ۟ܶ;)V
+
+    return-void
+
+    :cond_2c
+    check-cast p1, Ll/ۘ۟ܶ;
+
+    invoke-virtual {v0, p1}, Ll/ᩳ۟ܶ;->֫(Ll/ۘ۟ܶ;)V
+
+    return-void
+
+    :cond_32
+    invoke-virtual {v0, p1}, Ll/ᩳ۟ܶ;->֫(Ljava/util/List;)V
+
+    return-void
+.end method

@@ -1,0 +1,31 @@
+.class public final Ll/۟᩺ۡ;
+.super Ll/᩶᩺ۡ;
+.source "Z6QT"
+
+
+# instance fields
+.field public ֨:Ll/᩶᩺ۡ;
+
+.field public ۙ:Ll/ܺ᩺ۡ;
+
+.field public ۟:I
+
+.field public ۡ:I
+
+
+# direct methods
+.method public constructor <init>(Ll/᩶᩺ۡ;IILl/ܺ᩺ۡ;)V
+    .registers 5
+
+    invoke-direct {p0}, Ll/᩶᩺ۡ;-><init>()V
+
+    iput-object p1, p0, Ll/۟᩺ۡ;->֨:Ll/᩶᩺ۡ;
+
+    iput-object p4, p0, Ll/۟᩺ۡ;->ۙ:Ll/ܺ᩺ۡ;
+
+    iput p2, p0, Ll/۟᩺ۡ;->۟:I
+
+    iput p3, p0, Ll/۟᩺ۡ;->ۡ:I
+
+    return-void
+.end method

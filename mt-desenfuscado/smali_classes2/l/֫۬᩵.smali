@@ -1,0 +1,23 @@
+.class public final Ll/֫۬᩵;
+.super Ljava/lang/Object;
+.source "F6G5"
+
+
+# instance fields
+.field public final ֨:Z
+
+.field public final ֫:Ljava/util/List;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/List;Z)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-boolean p2, p0, Ll/֫۬᩵;->֨:Z
+
+    iput-object p1, p0, Ll/֫۬᩵;->֫:Ljava/util/List;
+
+    return-void
+.end method

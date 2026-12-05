@@ -1,0 +1,105 @@
+.class public Lbin/mt/plugin/api/util/UIUpdater;
+.super Ljava/lang/Object;
+.source "UIUpdater.java"
+
+
+# static fields
+.field public static final NOT_SET:Ljava/lang/Object;
+
+
+# instance fields
+.field public final pendingData:Ljava/util/concurrent/atomic/AtomicReference;
+
+.field public final uiConsumer:Lbin/mt/plugin/api/util/Consumer;
+
+.field public final updaterGroup:Lbin/mt/plugin/api/util/UIUpdaterGroup;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Ljava/lang/Object;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lbin/mt/plugin/api/util/UIUpdater;->NOT_SET:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lbin/mt/plugin/api/util/UIUpdaterGroup;Lbin/mt/plugin/api/util/Consumer;)V
+    .registers 5
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/util/concurrent/atomic/AtomicReference;
+
+    sget-object v1, Lbin/mt/plugin/api/util/UIUpdater;->NOT_SET:Ljava/lang/Object;
+
+    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicReference;-><init>(Ljava/lang/Object;)V
+
+    iput-object v0, p0, Lbin/mt/plugin/api/util/UIUpdater;->pendingData:Ljava/util/concurrent/atomic/AtomicReference;
+
+    iput-object p1, p0, Lbin/mt/plugin/api/util/UIUpdater;->updaterGroup:Lbin/mt/plugin/api/util/UIUpdaterGroup;
+
+    iput-object p2, p0, Lbin/mt/plugin/api/util/UIUpdater;->uiConsumer:Lbin/mt/plugin/api/util/Consumer;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public processPendingUpdate()V
+    .registers 3
+
+    iget-object v0, p0, Lbin/mt/plugin/api/util/UIUpdater;->pendingData:Ljava/util/concurrent/atomic/AtomicReference;
+
+    sget-object v1, Lbin/mt/plugin/api/util/UIUpdater;->NOT_SET:Ljava/lang/Object;
+
+    invoke-virtual {v0, v1}, Ljava/util/concurrent/atomic/AtomicReference;->getAndSet(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eq v0, v1, :cond_f
+
+    iget-object v1, p0, Lbin/mt/plugin/api/util/UIUpdater;->uiConsumer:Lbin/mt/plugin/api/util/Consumer;
+
+    invoke-interface {v1, v0}, Lbin/mt/plugin/api/util/Consumer;->accept(Ljava/lang/Object;)V
+
+    :cond_f
+    return-void
+.end method
+
+.method public submitUpdate(Ljava/lang/Object;)V
+    .registers 4
+
+    invoke-static {}, Lbin/mt/plugin/api/util/ThreadUtil;->isInUiThread()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_13
+
+    iget-object v0, p0, Lbin/mt/plugin/api/util/UIUpdater;->pendingData:Ljava/util/concurrent/atomic/AtomicReference;
+
+    sget-object v1, Lbin/mt/plugin/api/util/UIUpdater;->NOT_SET:Ljava/lang/Object;
+
+    invoke-virtual {v0, v1}, Ljava/util/concurrent/atomic/AtomicReference;->set(Ljava/lang/Object;)V
+
+    iget-object v0, p0, Lbin/mt/plugin/api/util/UIUpdater;->uiConsumer:Lbin/mt/plugin/api/util/Consumer;
+
+    invoke-interface {v0, p1}, Lbin/mt/plugin/api/util/Consumer;->accept(Ljava/lang/Object;)V
+
+    return-void
+
+    :cond_13
+    iget-object v0, p0, Lbin/mt/plugin/api/util/UIUpdater;->pendingData:Ljava/util/concurrent/atomic/AtomicReference;
+
+    invoke-virtual {v0, p1}, Ljava/util/concurrent/atomic/AtomicReference;->set(Ljava/lang/Object;)V
+
+    iget-object p1, p0, Lbin/mt/plugin/api/util/UIUpdater;->updaterGroup:Lbin/mt/plugin/api/util/UIUpdaterGroup;
+
+    invoke-virtual {p1}, Lbin/mt/plugin/api/util/UIUpdaterGroup;->schedulePendingUpdates()V
+
+    return-void
+.end method

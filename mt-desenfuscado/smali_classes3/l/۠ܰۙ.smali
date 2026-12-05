@@ -1,0 +1,1731 @@
+.class public final Ll/۠ܰۙ;
+.super Ljava/lang/Object;
+.source "M701"
+
+
+# static fields
+.field public static final ֨:Ll/۠ܰۙ;
+
+
+# instance fields
+.field public final ֫:Ll/ۧܰۙ;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 2
+
+    new-instance v0, Ll/۠ܰۙ;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Ll/۠ܰۙ;-><init>(Ll/ۧܰۙ;)V
+
+    sput-object v0, Ll/۠ܰۙ;->֨:Ll/۠ܰۙ;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/ۧܰۙ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/۠ܰۙ;->֫:Ll/ۧܰۙ;
+
+    return-void
+.end method
+
+.method public static ֨(Ll/ۧܰۙ;Ll/ۧܰۙ;)Ll/ۛܰۙ;
+    .registers 6
+
+    iget v0, p0, Ll/ۧܰۙ;->֨:I
+
+    iget v1, p1, Ll/ۧܰۙ;->֨:I
+
+    add-int/lit8 v2, v1, 0x1
+
+    if-le v0, v2, :cond_35
+
+    check-cast p0, Ll/ۛܰۙ;
+
+    iget-object v0, p0, Ll/ۛܰۙ;->ۙ:Ll/ۧܰۙ;
+
+    iget v1, v0, Ll/ۧܰۙ;->֨:I
+
+    iget-object p0, p0, Ll/ۛܰۙ;->᩵:Ll/ۧܰۙ;
+
+    iget v2, p0, Ll/ۧܰۙ;->֨:I
+
+    if-lt v1, v2, :cond_1f
+
+    new-instance v1, Ll/ۛܰۙ;
+
+    new-instance v2, Ll/ۛܰۙ;
+
+    invoke-direct {v2, p0, p1}, Ll/ۛܰۙ;-><init>(Ll/ۧܰۙ;Ll/ۧܰۙ;)V
+
+    invoke-direct {v1, v0, v2}, Ll/ۛܰۙ;-><init>(Ll/ۧܰۙ;Ll/ۧܰۙ;)V
+
+    return-object v1
+
+    :cond_1f
+    check-cast p0, Ll/ۛܰۙ;
+
+    new-instance v1, Ll/ۛܰۙ;
+
+    new-instance v2, Ll/ۛܰۙ;
+
+    iget-object v3, p0, Ll/ۛܰۙ;->ۙ:Ll/ۧܰۙ;
+
+    invoke-direct {v2, v0, v3}, Ll/ۛܰۙ;-><init>(Ll/ۧܰۙ;Ll/ۧܰۙ;)V
+
+    new-instance v0, Ll/ۛܰۙ;
+
+    iget-object p0, p0, Ll/ۛܰۙ;->᩵:Ll/ۧܰۙ;
+
+    invoke-direct {v0, p0, p1}, Ll/ۛܰۙ;-><init>(Ll/ۧܰۙ;Ll/ۧܰۙ;)V
+
+    invoke-direct {v1, v2, v0}, Ll/ۛܰۙ;-><init>(Ll/ۧܰۙ;Ll/ۧܰۙ;)V
+
+    return-object v1
+
+    :cond_35
+    add-int/lit8 v0, v0, 0x1
+
+    if-le v1, v0, :cond_66
+
+    check-cast p1, Ll/ۛܰۙ;
+
+    iget-object v0, p1, Ll/ۛܰۙ;->᩵:Ll/ۧܰۙ;
+
+    iget v1, v0, Ll/ۧܰۙ;->֨:I
+
+    iget-object p1, p1, Ll/ۛܰۙ;->ۙ:Ll/ۧܰۙ;
+
+    iget v2, p1, Ll/ۧܰۙ;->֨:I
+
+    if-lt v1, v2, :cond_50
+
+    new-instance v1, Ll/ۛܰۙ;
+
+    new-instance v2, Ll/ۛܰۙ;
+
+    invoke-direct {v2, p0, p1}, Ll/ۛܰۙ;-><init>(Ll/ۧܰۙ;Ll/ۧܰۙ;)V
+
+    invoke-direct {v1, v2, v0}, Ll/ۛܰۙ;-><init>(Ll/ۧܰۙ;Ll/ۧܰۙ;)V
+
+    return-object v1
+
+    :cond_50
+    check-cast p1, Ll/ۛܰۙ;
+
+    new-instance v1, Ll/ۛܰۙ;
+
+    new-instance v2, Ll/ۛܰۙ;
+
+    iget-object v3, p1, Ll/ۛܰۙ;->ۙ:Ll/ۧܰۙ;
+
+    invoke-direct {v2, p0, v3}, Ll/ۛܰۙ;-><init>(Ll/ۧܰۙ;Ll/ۧܰۙ;)V
+
+    new-instance p0, Ll/ۛܰۙ;
+
+    iget-object p1, p1, Ll/ۛܰۙ;->᩵:Ll/ۧܰۙ;
+
+    invoke-direct {p0, p1, v0}, Ll/ۛܰۙ;-><init>(Ll/ۧܰۙ;Ll/ۧܰۙ;)V
+
+    invoke-direct {v1, v2, p0}, Ll/ۛܰۙ;-><init>(Ll/ۧܰۙ;Ll/ۧܰۙ;)V
+
+    return-object v1
+
+    :cond_66
+    new-instance v0, Ll/ۛܰۙ;
+
+    invoke-direct {v0, p0, p1}, Ll/ۛܰۙ;-><init>(Ll/ۧܰۙ;Ll/ۧܰۙ;)V
+
+    return-object v0
+.end method
+
+.method public static ֨(Ll/ۧܰۙ;Z)Ll/ۧܰۙ;
+    .registers 3
+
+    instance-of v0, p0, Ll/ܽܰۙ;
+
+    if-eqz v0, :cond_6
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_6
+    check-cast p0, Ll/ۛܰۙ;
+
+    if-eqz p1, :cond_18
+
+    iget-object p1, p0, Ll/ۛܰۙ;->ۙ:Ll/ۧܰۙ;
+
+    const/4 v0, 0x1
+
+    invoke-static {p1, v0}, Ll/۠ܰۙ;->֨(Ll/ۧܰۙ;Z)Ll/ۧܰۙ;
+
+    move-result-object p1
+
+    iget-object p0, p0, Ll/ۛܰۙ;->᩵:Ll/ۧܰۙ;
+
+    invoke-static {p1, p0}, Ll/۠ܰۙ;->۟(Ll/ۧܰۙ;Ll/ۧܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_18
+    iget-object p1, p0, Ll/ۛܰۙ;->ۙ:Ll/ۧܰۙ;
+
+    iget-object p0, p0, Ll/ۛܰۙ;->᩵:Ll/ۧܰۙ;
+
+    const/4 v0, 0x0
+
+    invoke-static {p0, v0}, Ll/۠ܰۙ;->֨(Ll/ۧܰۙ;Z)Ll/ۧܰۙ;
+
+    move-result-object p0
+
+    invoke-static {p1, p0}, Ll/۠ܰۙ;->۟(Ll/ۧܰۙ;Ll/ۧܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(Ll/ۧܰۙ;Ll/ۧܰۙ;IZ)I
+    .registers 7
+
+    new-instance v0, Ll/ᩴܰۙ;
+
+    invoke-direct {v0, p0, p3}, Ll/ᩴܰۙ;-><init>(Ll/ۧܰۙ;Z)V
+
+    new-instance p0, Ll/ᩴܰۙ;
+
+    invoke-direct {p0, p1, p3}, Ll/ᩴܰۙ;-><init>(Ll/ۧܰۙ;Z)V
+
+    const/4 p1, 0x0
+
+    :goto_b
+    if-ge p1, p2, :cond_a9
+
+    invoke-static {v0}, Ll/ᩴܰۙ;->ۡ(Ll/ᩴܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p3
+
+    invoke-static {p0}, Ll/ᩴܰۙ;->ۡ(Ll/ᩴܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object v1
+
+    if-ne p3, v1, :cond_3d
+
+    invoke-static {v0}, Ll/ᩴܰۙ;->֫(Ll/ᩴܰۙ;)I
+
+    move-result p3
+
+    invoke-static {p0}, Ll/ᩴܰۙ;->֫(Ll/ᩴܰۙ;)I
+
+    move-result v1
+
+    if-ne p3, v1, :cond_3d
+
+    sub-int p3, p2, p1
+
+    invoke-static {v0}, Ll/ᩴܰۙ;->ۡ(Ll/ᩴܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object v1
+
+    iget v1, v1, Ll/ۧܰۙ;->ۡ:I
+
+    invoke-static {v0}, Ll/ᩴܰۙ;->֫(Ll/ᩴܰۙ;)I
+
+    move-result v2
+
+    sub-int/2addr v1, v2
+
+    invoke-static {p3, v1}, Ljava/lang/Math;->min(II)I
+
+    move-result p3
+
+    add-int/2addr p1, p3
+
+    if-ne p1, p2, :cond_36
+
+    return p1
+
+    :cond_36
+    invoke-virtual {v0}, Ll/ᩴܰۙ;->֨()V
+
+    invoke-virtual {p0}, Ll/ᩴܰۙ;->֨()V
+
+    goto :goto_b
+
+    :cond_3d
+    invoke-static {v0}, Ll/ᩴܰۙ;->ۡ(Ll/ᩴܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p3
+
+    instance-of p3, p3, Ll/ۛܰۙ;
+
+    if-eqz p3, :cond_5f
+
+    invoke-static {p0}, Ll/ᩴܰۙ;->ۡ(Ll/ᩴܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p3
+
+    instance-of p3, p3, Ll/ۛܰۙ;
+
+    if-eqz p3, :cond_5b
+
+    invoke-static {v0}, Ll/ᩴܰۙ;->ۡ(Ll/ᩴܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p3
+
+    iget p3, p3, Ll/ۧܰۙ;->ۡ:I
+
+    invoke-static {p0}, Ll/ᩴܰۙ;->ۡ(Ll/ᩴܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object v1
+
+    iget v1, v1, Ll/ۧܰۙ;->ۡ:I
+
+    if-lt p3, v1, :cond_5f
+
+    :cond_5b
+    invoke-virtual {v0}, Ll/ᩴܰۙ;->֫()V
+
+    goto :goto_b
+
+    :cond_5f
+    invoke-static {p0}, Ll/ᩴܰۙ;->ۡ(Ll/ᩴܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p3
+
+    instance-of p3, p3, Ll/ۛܰۙ;
+
+    if-eqz p3, :cond_6b
+
+    invoke-virtual {p0}, Ll/ᩴܰۙ;->֫()V
+
+    goto :goto_b
+
+    :cond_6b
+    invoke-static {v0}, Ll/ᩴܰۙ;->ۡ(Ll/ᩴܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p3
+
+    check-cast p3, Ll/ܽܰۙ;
+
+    invoke-static {p0}, Ll/ᩴܰۙ;->ۡ(Ll/ᩴܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object v1
+
+    check-cast v1, Ll/ܽܰۙ;
+
+    iget-object p3, p3, Ll/ܽܰۙ;->᩵:[Ll/ۨۢۙ;
+
+    invoke-static {v0}, Ll/ᩴܰۙ;->֨(Ll/ᩴܰۙ;)I
+
+    move-result v2
+
+    aget-object p3, p3, v2
+
+    iget-object v1, v1, Ll/ܽܰۙ;->᩵:[Ll/ۨۢۙ;
+
+    invoke-static {p0}, Ll/ᩴܰۙ;->֨(Ll/ᩴܰۙ;)I
+
+    move-result v2
+
+    aget-object v1, v1, v2
+
+    invoke-virtual {p3, v1}, Ll/ۨۢۙ;->equals(Ljava/lang/Object;)Z
+
+    move-result p3
+
+    if-nez p3, :cond_8e
+
+    goto :goto_a9
+
+    :cond_8e
+    sub-int p3, p2, p1
+
+    invoke-static {v0}, Ll/ᩴܰۙ;->۟(Ll/ᩴܰۙ;)I
+
+    move-result v1
+
+    invoke-static {p0}, Ll/ᩴܰۙ;->۟(Ll/ᩴܰۙ;)I
+
+    move-result v2
+
+    invoke-static {v1, v2}, Ljava/lang/Math;->min(II)I
+
+    move-result v1
+
+    invoke-static {p3, v1}, Ljava/lang/Math;->min(II)I
+
+    move-result p3
+
+    add-int/2addr p1, p3
+
+    invoke-virtual {v0, p3}, Ll/ᩴܰۙ;->֫(I)V
+
+    invoke-virtual {p0, p3}, Ll/ᩴܰۙ;->֫(I)V
+
+    goto/16 :goto_b
+
+    :cond_a9
+    :goto_a9
+    return p1
+.end method
+
+.method public static ֫(Ll/ۧܰۙ;I)Ll/ۘܰۙ;
+    .registers 5
+
+    const/4 v0, 0x0
+
+    if-nez p1, :cond_9
+
+    new-instance p1, Ll/ۘܰۙ;
+
+    invoke-direct {p1, v0, p0}, Ll/ۘܰۙ;-><init>(Ll/ۧܰۙ;Ll/ۧܰۙ;)V
+
+    return-object p1
+
+    :cond_9
+    iget v1, p0, Ll/ۧܰۙ;->ۡ:I
+
+    if-ne p1, v1, :cond_13
+
+    new-instance p1, Ll/ۘܰۙ;
+
+    invoke-direct {p1, p0, v0}, Ll/ۘܰۙ;-><init>(Ll/ۧܰۙ;Ll/ۧܰۙ;)V
+
+    return-object p1
+
+    :cond_13
+    instance-of v0, p0, Ll/ܽܰۙ;
+
+    if-eqz v0, :cond_2a
+
+    check-cast p0, Ll/ܽܰۙ;
+
+    new-instance v0, Ll/ۘܰۙ;
+
+    const/4 v1, 0x0
+
+    invoke-static {p0, v1, p1}, Ll/۠ܰۙ;->֫(Ll/ܽܰۙ;II)Ll/ܽܰۙ;
+
+    move-result-object v1
+
+    iget v2, p0, Ll/ۧܰۙ;->ۡ:I
+
+    invoke-static {p0, p1, v2}, Ll/۠ܰۙ;->֫(Ll/ܽܰۙ;II)Ll/ܽܰۙ;
+
+    move-result-object p0
+
+    invoke-direct {v0, v1, p0}, Ll/ۘܰۙ;-><init>(Ll/ۧܰۙ;Ll/ۧܰۙ;)V
+
+    return-object v0
+
+    :cond_2a
+    check-cast p0, Ll/ۛܰۙ;
+
+    iget-object v0, p0, Ll/ۛܰۙ;->ۙ:Ll/ۧܰۙ;
+
+    iget-object p0, p0, Ll/ۛܰۙ;->᩵:Ll/ۧܰۙ;
+
+    iget v1, v0, Ll/ۧܰۙ;->ۡ:I
+
+    if-ne p1, v1, :cond_3a
+
+    new-instance p1, Ll/ۘܰۙ;
+
+    invoke-direct {p1, v0, p0}, Ll/ۘܰۙ;-><init>(Ll/ۧܰۙ;Ll/ۧܰۙ;)V
+
+    return-object p1
+
+    :cond_3a
+    if-ge p1, v1, :cond_52
+
+    invoke-static {v0, p1}, Ll/۠ܰۙ;->֫(Ll/ۧܰۙ;I)Ll/ۘܰۙ;
+
+    move-result-object p1
+
+    new-instance v0, Ll/ۘܰۙ;
+
+    invoke-static {p1}, Ll/ۘܰۙ;->֫(Ll/ۘܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object v1
+
+    invoke-static {p1}, Ll/ۘܰۙ;->֨(Ll/ۘܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p1
+
+    invoke-static {p1, p0}, Ll/۠ܰۙ;->۟(Ll/ۧܰۙ;Ll/ۧܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p0
+
+    invoke-direct {v0, v1, p0}, Ll/ۘܰۙ;-><init>(Ll/ۧܰۙ;Ll/ۧܰۙ;)V
+
+    return-object v0
+
+    :cond_52
+    sub-int/2addr p1, v1
+
+    invoke-static {p0, p1}, Ll/۠ܰۙ;->֫(Ll/ۧܰۙ;I)Ll/ۘܰۙ;
+
+    move-result-object p0
+
+    new-instance p1, Ll/ۘܰۙ;
+
+    invoke-static {p0}, Ll/ۘܰۙ;->֫(Ll/ۘܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Ll/۠ܰۙ;->۟(Ll/ۧܰۙ;Ll/ۧܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object v0
+
+    invoke-static {p0}, Ll/ۘܰۙ;->֨(Ll/ۘܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p0
+
+    invoke-direct {p1, v0, p0}, Ll/ۘܰۙ;-><init>(Ll/ۧܰۙ;Ll/ۧܰۙ;)V
+
+    return-object p1
+.end method
+
+.method public static ֫(ILl/ۨۢۙ;Z)Ll/۠ܰۙ;
+    .registers 6
+
+    if-lez p0, :cond_23
+
+    const-string v0, "style"
+
+    invoke-static {p1, v0}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    const/4 v0, 0x0
+
+    if-eqz p2, :cond_d
+
+    const/high16 p2, -0x80000000
+
+    goto :goto_e
+
+    :cond_d
+    const/4 p2, 0x0
+
+    :goto_e
+    or-int/2addr p0, p2
+
+    new-instance p2, Ll/۠ܰۙ;
+
+    new-instance v1, Ll/ܽܰۙ;
+
+    filled-new-array {p0}, [I
+
+    move-result-object p0
+
+    const/4 v2, 0x1
+
+    new-array v2, v2, [Ll/ۨۢۙ;
+
+    aput-object p1, v2, v0
+
+    invoke-direct {v1, p0, v2}, Ll/ܽܰۙ;-><init>([I[Ll/ۨۢۙ;)V
+
+    invoke-direct {p2, v1}, Ll/۠ܰۙ;-><init>(Ll/ۧܰۙ;)V
+
+    return-object p2
+
+    :cond_23
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    const-string p1, "Non-positive syntax run length"
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public static ֫(Ll/ۧܰۙ;)Ll/۠ܰۙ;
+    .registers 2
+
+    if-nez p0, :cond_5
+
+    sget-object p0, Ll/۠ܰۙ;->֨:Ll/۠ܰۙ;
+
+    return-object p0
+
+    :cond_5
+    new-instance v0, Ll/۠ܰۙ;
+
+    invoke-direct {v0, p0}, Ll/۠ܰۙ;-><init>(Ll/ۧܰۙ;)V
+
+    return-object v0
+.end method
+
+.method public static bridge synthetic ֫(Ll/ۧܰۙ;Ll/ۧܰۙ;)Ll/ۧܰۙ;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/۠ܰۙ;->۟(Ll/ۧܰۙ;Ll/ۧܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(Ll/ۧܰۙ;Z)Ll/ܽܰۙ;
+    .registers 3
+
+    :goto_0
+    instance-of v0, p0, Ll/ۛܰۙ;
+
+    if-eqz v0, :cond_e
+
+    check-cast p0, Ll/ۛܰۙ;
+
+    if-eqz p1, :cond_b
+
+    iget-object p0, p0, Ll/ۛܰۙ;->ۙ:Ll/ۧܰۙ;
+
+    goto :goto_0
+
+    :cond_b
+    iget-object p0, p0, Ll/ۛܰۙ;->᩵:Ll/ۧܰۙ;
+
+    goto :goto_0
+
+    :cond_e
+    check-cast p0, Ll/ܽܰۙ;
+
+    return-object p0
+.end method
+
+.method public static ֫(Ll/ܽܰۙ;II)Ll/ܽܰۙ;
+    .registers 11
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x0
+
+    :goto_2
+    iget-object v2, p0, Ll/ܽܰۙ;->ۙ:[I
+
+    iget-object v3, p0, Ll/ܽܰۙ;->ۙ:[I
+
+    aget v2, v2, v1
+
+    const v4, 0x7fffffff
+
+    and-int v5, v2, v4
+
+    add-int/2addr v5, v0
+
+    if-gt v5, p1, :cond_15
+
+    add-int/lit8 v1, v1, 0x1
+
+    and-int/2addr v2, v4
+
+    add-int/2addr v0, v2
+
+    goto :goto_2
+
+    :cond_15
+    and-int/2addr v2, v4
+
+    add-int/2addr v2, v0
+
+    move v5, v1
+
+    :goto_18
+    if-ge v2, p2, :cond_21
+
+    add-int/lit8 v5, v5, 0x1
+
+    aget v6, v3, v5
+
+    and-int/2addr v6, v4
+
+    add-int/2addr v2, v6
+
+    goto :goto_18
+
+    :cond_21
+    add-int/lit8 v5, v5, 0x1
+
+    invoke-static {v3, v1, v5}, Ljava/util/Arrays;->copyOfRange([III)[I
+
+    move-result-object v2
+
+    iget-object p0, p0, Ll/ܽܰۙ;->᩵:[Ll/ۨۢۙ;
+
+    invoke-static {p0, v1, v5}, Ljava/util/Arrays;->copyOfRange([Ljava/lang/Object;II)[Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, [Ll/ۨۢۙ;
+
+    const/4 v1, 0x0
+
+    :goto_30
+    array-length v3, v2
+
+    if-ge v1, v3, :cond_4f
+
+    aget v3, v2, v1
+
+    and-int v5, v3, v4
+
+    add-int/2addr v5, v0
+
+    invoke-static {p2, v5}, Ljava/lang/Math;->min(II)I
+
+    move-result v6
+
+    invoke-static {p1, v0}, Ljava/lang/Math;->max(II)I
+
+    move-result v7
+
+    sub-int/2addr v6, v7
+
+    if-gt p1, v0, :cond_47
+
+    const/high16 v0, -0x80000000
+
+    and-int/2addr v0, v3
+
+    goto :goto_48
+
+    :cond_47
+    const/4 v0, 0x0
+
+    :goto_48
+    or-int/2addr v0, v6
+
+    aput v0, v2, v1
+
+    add-int/lit8 v1, v1, 0x1
+
+    move v0, v5
+
+    goto :goto_30
+
+    :cond_4f
+    new-instance p1, Ll/ܽܰۙ;
+
+    invoke-direct {p1, v2, p0}, Ll/ܽܰۙ;-><init>([I[Ll/ۨۢۙ;)V
+
+    return-object p1
+.end method
+
+.method public static ֫(Ll/ۧܰۙ;II)Z
+    .registers 10
+
+    iget-boolean v0, p0, Ll/ۧܰۙ;->֫:Z
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_6
+
+    goto :goto_64
+
+    :cond_6
+    const/4 v0, 0x1
+
+    if-nez p1, :cond_e
+
+    iget v2, p0, Ll/ۧܰۙ;->ۡ:I
+
+    if-ne p2, v2, :cond_e
+
+    goto :goto_35
+
+    :cond_e
+    instance-of v2, p0, Ll/ۛܰۙ;
+
+    if-eqz v2, :cond_36
+
+    check-cast p0, Ll/ۛܰۙ;
+
+    iget-object v2, p0, Ll/ۛܰۙ;->ۙ:Ll/ۧܰۙ;
+
+    iget v3, v2, Ll/ۧܰۙ;->ۡ:I
+
+    if-ge p1, v3, :cond_25
+
+    invoke-static {p2, v3}, Ljava/lang/Math;->min(II)I
+
+    move-result v4
+
+    invoke-static {v2, p1, v4}, Ll/۠ܰۙ;->֫(Ll/ۧܰۙ;II)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_25
+
+    goto :goto_35
+
+    :cond_25
+    if-le p2, v3, :cond_64
+
+    iget-object p0, p0, Ll/ۛܰۙ;->᩵:Ll/ۧܰۙ;
+
+    sub-int/2addr p1, v3
+
+    invoke-static {v1, p1}, Ljava/lang/Math;->max(II)I
+
+    move-result p1
+
+    sub-int/2addr p2, v3
+
+    invoke-static {p0, p1, p2}, Ll/۠ܰۙ;->֫(Ll/ۧܰۙ;II)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_64
+
+    :goto_35
+    return v0
+
+    :cond_36
+    check-cast p0, Ll/ܽܰۙ;
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    :goto_3a
+    iget v4, p0, Ll/ۧܰۙ;->۟:I
+
+    if-ge v2, v4, :cond_64
+
+    if-ge v3, p2, :cond_64
+
+    iget-object v4, p0, Ll/ܽܰۙ;->ۙ:[I
+
+    aget v4, v4, v2
+
+    const v5, 0x7fffffff
+
+    and-int/2addr v4, v5
+
+    add-int/2addr v3, v4
+
+    if-le v3, p1, :cond_61
+
+    iget-object v4, p0, Ll/ܽܰۙ;->᩵:[Ll/ۨۢۙ;
+
+    aget-object v4, v4, v2
+
+    invoke-virtual {v4}, Ll/ۨۢۙ;->֨()I
+
+    move-result v5
+
+    ushr-int/lit8 v5, v5, 0x18
+
+    const/4 v6, 0x6
+
+    if-eq v5, v6, :cond_60
+
+    invoke-virtual {v4}, Ll/ۨۢۙ;->᩻()I
+
+    move-result v4
+
+    ushr-int/lit8 v4, v4, 0x18
+
+    if-ne v4, v6, :cond_61
+
+    :cond_60
+    return v0
+
+    :cond_61
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_3a
+
+    :cond_64
+    :goto_64
+    return v1
+.end method
+
+.method public static ۟(Ll/ۧܰۙ;Ll/ۧܰۙ;)Ll/ۧܰۙ;
+    .registers 5
+
+    if-nez p0, :cond_3
+
+    return-object p1
+
+    :cond_3
+    if-nez p1, :cond_6
+
+    return-object p0
+
+    :cond_6
+    iget v0, p0, Ll/ۧܰۙ;->֨:I
+
+    iget v1, p1, Ll/ۧܰۙ;->֨:I
+
+    add-int/lit8 v2, v1, 0x1
+
+    if-le v0, v2, :cond_1d
+
+    check-cast p0, Ll/ۛܰۙ;
+
+    iget-object v0, p0, Ll/ۛܰۙ;->ۙ:Ll/ۧܰۙ;
+
+    iget-object p0, p0, Ll/ۛܰۙ;->᩵:Ll/ۧܰۙ;
+
+    invoke-static {p0, p1}, Ll/۠ܰۙ;->۟(Ll/ۧܰۙ;Ll/ۧܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p0
+
+    invoke-static {v0, p0}, Ll/۠ܰۙ;->֨(Ll/ۧܰۙ;Ll/ۧܰۙ;)Ll/ۛܰۙ;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_1d
+    add-int/lit8 v0, v0, 0x1
+
+    if-le v1, v0, :cond_30
+
+    check-cast p1, Ll/ۛܰۙ;
+
+    iget-object v0, p1, Ll/ۛܰۙ;->ۙ:Ll/ۧܰۙ;
+
+    invoke-static {p0, v0}, Ll/۠ܰۙ;->۟(Ll/ۧܰۙ;Ll/ۧܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p0
+
+    iget-object p1, p1, Ll/ۛܰۙ;->᩵:Ll/ۧܰۙ;
+
+    invoke-static {p0, p1}, Ll/۠ܰۙ;->֨(Ll/ۧܰۙ;Ll/ۧܰۙ;)Ll/ۛܰۙ;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_30
+    new-instance v0, Ll/ۛܰۙ;
+
+    invoke-direct {v0, p0, p1}, Ll/ۛܰۙ;-><init>(Ll/ۧܰۙ;Ll/ۧܰۙ;)V
+
+    return-object v0
+.end method
+
+.method public static ۡ()Ll/۠ܰۙ;
+    .registers 1
+
+    sget-object v0, Ll/۠ܰۙ;->֨:Ll/۠ܰۙ;
+
+    return-object v0
+.end method
+
+.method public static bridge synthetic ۡ(Ll/۠ܰۙ;)Ll/ۧܰۙ;
+    .registers 1
+
+    iget-object p0, p0, Ll/۠ܰۙ;->֫:Ll/ۧܰۙ;
+
+    return-object p0
+.end method
+
+.method public static ۡ(Ll/ۧܰۙ;Ll/ۧܰۙ;)Ll/ۧܰۙ;
+    .registers 22
+
+    move-object/from16 v0, p0
+
+    move-object/from16 v1, p1
+
+    if-nez v0, :cond_7
+
+    return-object v1
+
+    :cond_7
+    if-nez v1, :cond_a
+
+    return-object v0
+
+    :cond_a
+    const/4 v2, 0x0
+
+    invoke-static {v0, v2}, Ll/۠ܰۙ;->֫(Ll/ۧܰۙ;Z)Ll/ܽܰۙ;
+
+    move-result-object v3
+
+    const/4 v4, 0x1
+
+    invoke-static {v1, v4}, Ll/۠ܰۙ;->֫(Ll/ۧܰۙ;Z)Ll/ܽܰۙ;
+
+    move-result-object v5
+
+    iget-object v6, v5, Ll/ܽܰۙ;->ۙ:[I
+
+    aget v6, v6, v2
+
+    if-ltz v6, :cond_2d
+
+    iget-object v6, v3, Ll/ܽܰۙ;->᩵:[Ll/ۨۢۙ;
+
+    iget v7, v3, Ll/ۧܰۙ;->۟:I
+
+    sub-int/2addr v7, v4
+
+    aget-object v6, v6, v7
+
+    iget-object v7, v5, Ll/ܽܰۙ;->᩵:[Ll/ۨۢۙ;
+
+    aget-object v7, v7, v2
+
+    invoke-virtual {v6, v7}, Ll/ۨۢۙ;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_2d
+
+    const/4 v6, 0x1
+
+    goto :goto_2e
+
+    :cond_2d
+    const/4 v6, 0x0
+
+    :goto_2e
+    iget v7, v3, Ll/ۧܰۙ;->۟:I
+
+    iget v8, v5, Ll/ۧܰۙ;->۟:I
+
+    add-int v9, v7, v8
+
+    sub-int/2addr v9, v6
+
+    const/16 v10, 0x80
+
+    const/16 v11, 0x40
+
+    if-nez v6, :cond_46
+
+    if-le v9, v10, :cond_46
+
+    if-lt v7, v11, :cond_46
+
+    if-lt v8, v11, :cond_46
+
+    invoke-static/range {p0 .. p1}, Ll/۠ܰۙ;->۟(Ll/ۧܰۙ;Ll/ۧܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_46
+    const/4 v6, 0x4
+
+    new-array v6, v6, [Ll/ܽܰۙ;
+
+    aput-object v3, v6, v2
+
+    aput-object v5, v6, v4
+
+    invoke-static {v0, v2}, Ll/۠ܰۙ;->֨(Ll/ۧܰۙ;Z)Ll/ۧܰۙ;
+
+    move-result-object v0
+
+    invoke-static {v1, v4}, Ll/۠ܰۙ;->֨(Ll/ۧܰۙ;Z)Ll/ۧܰۙ;
+
+    move-result-object v1
+
+    const/4 v3, 0x2
+
+    :goto_56
+    if-ge v9, v11, :cond_7e
+
+    if-nez v0, :cond_5c
+
+    if-eqz v1, :cond_7e
+
+    :cond_5c
+    if-eqz v0, :cond_6e
+
+    invoke-static {v0, v2}, Ll/۠ܰۙ;->֫(Ll/ۧܰۙ;Z)Ll/ܽܰۙ;
+
+    move-result-object v5
+
+    invoke-static {v6, v2, v6, v4, v3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    aput-object v5, v6, v2
+
+    invoke-static {v0, v2}, Ll/۠ܰۙ;->֨(Ll/ۧܰۙ;Z)Ll/ۧܰۙ;
+
+    move-result-object v0
+
+    iget v5, v5, Ll/ۧܰۙ;->۟:I
+
+    goto :goto_7a
+
+    :cond_6e
+    invoke-static {v1, v4}, Ll/۠ܰۙ;->֫(Ll/ۧܰۙ;Z)Ll/ܽܰۙ;
+
+    move-result-object v5
+
+    aput-object v5, v6, v3
+
+    invoke-static {v1, v4}, Ll/۠ܰۙ;->֨(Ll/ۧܰۙ;Z)Ll/ۧܰۙ;
+
+    move-result-object v1
+
+    iget v5, v5, Ll/ۧܰۙ;->۟:I
+
+    :goto_7a
+    add-int/2addr v9, v5
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_56
+
+    :cond_7e
+    if-gt v9, v10, :cond_82
+
+    move v2, v9
+
+    goto :goto_84
+
+    :cond_82
+    div-int/lit8 v2, v9, 0x2
+
+    :goto_84
+    new-array v4, v2, [I
+
+    new-array v5, v2, [Ll/ۨۢۙ;
+
+    const/4 v7, 0x0
+
+    if-ne v9, v2, :cond_8d
+
+    move-object v8, v7
+
+    goto :goto_91
+
+    :cond_8d
+    sub-int v8, v9, v2
+
+    new-array v8, v8, [I
+
+    :goto_91
+    if-ne v9, v2, :cond_95
+
+    move-object v9, v7
+
+    goto :goto_98
+
+    :cond_95
+    sub-int/2addr v9, v2
+
+    new-array v9, v9, [Ll/ۨۢۙ;
+
+    :goto_98
+    const/4 v10, -0x1
+
+    const/4 v11, 0x0
+
+    :goto_9a
+    if-ge v11, v3, :cond_f1
+
+    aget-object v12, v6, v11
+
+    const/4 v13, 0x0
+
+    :goto_9f
+    iget v14, v12, Ll/ۧܰۙ;->۟:I
+
+    if-ge v13, v14, :cond_ee
+
+    iget-object v14, v12, Ll/ܽܰۙ;->ۙ:[I
+
+    aget v14, v14, v13
+
+    iget-object v15, v12, Ll/ܽܰۙ;->᩵:[Ll/ۨۢۙ;
+
+    aget-object v15, v15, v13
+
+    if-ltz v10, :cond_b7
+
+    if-ltz v14, :cond_b7
+
+    invoke-virtual {v7, v15}, Ll/ۨۢۙ;->equals(Ljava/lang/Object;)Z
+
+    move-result v7
+
+    if-eqz v7, :cond_b7
+
+    const/4 v7, 0x1
+
+    goto :goto_b8
+
+    :cond_b7
+    const/4 v7, 0x0
+
+    :goto_b8
+    if-nez v7, :cond_bc
+
+    add-int/lit8 v10, v10, 0x1
+
+    :cond_bc
+    if-ge v10, v2, :cond_c1
+
+    move/from16 v16, v10
+
+    goto :goto_c3
+
+    :cond_c1
+    sub-int v16, v10, v2
+
+    :goto_c3
+    if-ge v10, v2, :cond_c8
+
+    move-object/from16 v17, v4
+
+    goto :goto_ca
+
+    :cond_c8
+    move-object/from16 v17, v8
+
+    :goto_ca
+    if-ge v10, v2, :cond_cf
+
+    move-object/from16 v18, v5
+
+    goto :goto_d1
+
+    :cond_cf
+    move-object/from16 v18, v9
+
+    :goto_d1
+    if-eqz v7, :cond_e6
+
+    aget v7, v17, v16
+
+    const/high16 v18, -0x80000000
+
+    and-int v18, v7, v18
+
+    const v19, 0x7fffffff
+
+    and-int v7, v7, v19
+
+    and-int v14, v14, v19
+
+    add-int/2addr v7, v14
+
+    or-int v7, v18, v7
+
+    aput v7, v17, v16
+
+    goto :goto_ea
+
+    :cond_e6
+    aput v14, v17, v16
+
+    aput-object v15, v18, v16
+
+    :goto_ea
+    add-int/lit8 v13, v13, 0x1
+
+    move-object v7, v15
+
+    goto :goto_9f
+
+    :cond_ee
+    add-int/lit8 v11, v11, 0x1
+
+    goto :goto_9a
+
+    :cond_f1
+    new-instance v2, Ll/ܽܰۙ;
+
+    invoke-direct {v2, v4, v5}, Ll/ܽܰۙ;-><init>([I[Ll/ۨۢۙ;)V
+
+    if-nez v8, :cond_f9
+
+    goto :goto_104
+
+    :cond_f9
+    new-instance v3, Ll/ۛܰۙ;
+
+    new-instance v4, Ll/ܽܰۙ;
+
+    invoke-direct {v4, v8, v9}, Ll/ܽܰۙ;-><init>([I[Ll/ۨۢۙ;)V
+
+    invoke-direct {v3, v2, v4}, Ll/ۛܰۙ;-><init>(Ll/ۧܰۙ;Ll/ۧܰۙ;)V
+
+    move-object v2, v3
+
+    :goto_104
+    invoke-static {v0, v2}, Ll/۠ܰۙ;->۟(Ll/ۧܰۙ;Ll/ۧܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object v0
+
+    invoke-static {v0, v1}, Ll/۠ܰۙ;->۟(Ll/ۧܰۙ;Ll/ۧܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final ֨()I
+    .registers 2
+
+    iget-object v0, p0, Ll/۠ܰۙ;->֫:Ll/ۧܰۙ;
+
+    if-nez v0, :cond_6
+
+    const/4 v0, 0x0
+
+    return v0
+
+    :cond_6
+    iget v0, v0, Ll/ۧܰۙ;->۟:I
+
+    return v0
+.end method
+
+.method public final ֨(II)Ll/۠ܰۙ;
+    .registers 5
+
+    invoke-virtual {p0}, Ll/۠ܰۙ;->֫()I
+
+    move-result v0
+
+    invoke-static {p1, p2, v0}, Ll/֡ܿ᩸;->checkFromToIndex(III)I
+
+    sget-object v0, Ll/۠ܰۙ;->֨:Ll/۠ܰۙ;
+
+    if-ne p1, p2, :cond_c
+
+    return-object v0
+
+    :cond_c
+    if-nez p1, :cond_15
+
+    invoke-virtual {p0}, Ll/۠ܰۙ;->֫()I
+
+    move-result v1
+
+    if-ne p2, v1, :cond_15
+
+    return-object p0
+
+    :cond_15
+    iget-object v1, p0, Ll/۠ܰۙ;->֫:Ll/ۧܰۙ;
+
+    invoke-static {v1, p2}, Ll/۠ܰۙ;->֫(Ll/ۧܰۙ;I)Ll/ۘܰۙ;
+
+    move-result-object p2
+
+    invoke-static {p2}, Ll/ۘܰۙ;->֫(Ll/ۘܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p2
+
+    invoke-static {p2, p1}, Ll/۠ܰۙ;->֫(Ll/ۧܰۙ;I)Ll/ۘܰۙ;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ll/ۘܰۙ;->֨(Ll/ۘܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p1
+
+    if-nez p1, :cond_2a
+
+    return-object v0
+
+    :cond_2a
+    new-instance p2, Ll/۠ܰۙ;
+
+    invoke-direct {p2, p1}, Ll/۠ܰۙ;-><init>(Ll/ۧܰۙ;)V
+
+    return-object p2
+.end method
+
+.method public final ֨(Ll/۠ܰۙ;)Ll/᩶ܰۙ;
+    .registers 9
+
+    const-string v0, "other"
+
+    invoke-static {p1, v0}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    iget-object v0, p1, Ll/۠ܰۙ;->֫:Ll/ۧܰۙ;
+
+    const/4 v1, 0x0
+
+    iget-object v2, p0, Ll/۠ܰۙ;->֫:Ll/ۧܰۙ;
+
+    if-ne v2, v0, :cond_d
+
+    return-object v1
+
+    :cond_d
+    invoke-virtual {p0}, Ll/۠ܰۙ;->֫()I
+
+    move-result v3
+
+    invoke-virtual {p1}, Ll/۠ܰۙ;->֫()I
+
+    move-result v4
+
+    invoke-static {v3, v4}, Ljava/lang/Math;->min(II)I
+
+    move-result v3
+
+    const/4 v4, 0x0
+
+    if-nez v3, :cond_1d
+
+    goto :goto_21
+
+    :cond_1d
+    invoke-static {v2, v0, v3, v4}, Ll/۠ܰۙ;->֫(Ll/ۧܰۙ;Ll/ۧܰۙ;IZ)I
+
+    move-result v4
+
+    :goto_21
+    invoke-virtual {p0}, Ll/۠ܰۙ;->֫()I
+
+    move-result v5
+
+    invoke-virtual {p1}, Ll/۠ܰۙ;->֫()I
+
+    move-result v6
+
+    if-eq v5, v6, :cond_3d
+
+    new-instance v0, Ll/᩶ܰۙ;
+
+    invoke-virtual {p0}, Ll/۠ܰۙ;->֫()I
+
+    move-result v1
+
+    invoke-virtual {p1}, Ll/۠ܰۙ;->֫()I
+
+    move-result p1
+
+    invoke-static {v1, p1}, Ljava/lang/Math;->max(II)I
+
+    move-result p1
+
+    invoke-direct {v0, v4, p1}, Ll/᩶ܰۙ;-><init>(II)V
+
+    return-object v0
+
+    :cond_3d
+    if-ne v4, v3, :cond_40
+
+    return-object v1
+
+    :cond_40
+    sub-int p1, v3, v4
+
+    const/4 v1, 0x1
+
+    invoke-static {v2, v0, p1, v1}, Ll/۠ܰۙ;->֫(Ll/ۧܰۙ;Ll/ۧܰۙ;IZ)I
+
+    move-result p1
+
+    new-instance v0, Ll/᩶ܰۙ;
+
+    sub-int/2addr v3, p1
+
+    invoke-direct {v0, v4, v3}, Ll/᩶ܰۙ;-><init>(II)V
+
+    return-object v0
+.end method
+
+.method public final ֫()I
+    .registers 2
+
+    iget-object v0, p0, Ll/۠ܰۙ;->֫:Ll/ۧܰۙ;
+
+    if-nez v0, :cond_6
+
+    const/4 v0, 0x0
+
+    return v0
+
+    :cond_6
+    iget v0, v0, Ll/ۧܰۙ;->ۡ:I
+
+    return v0
+.end method
+
+.method public final ֫(IILl/۠ܰۙ;)Ll/۠ܰۙ;
+    .registers 10
+
+    iget-object v0, p3, Ll/۠ܰۙ;->֫:Ll/ۧܰۙ;
+
+    invoke-virtual {p0}, Ll/۠ܰۙ;->֫()I
+
+    move-result v1
+
+    invoke-static {p1, p2, v1}, Ll/֡ܿ᩸;->checkFromToIndex(III)I
+
+    invoke-virtual {p0}, Ll/۠ܰۙ;->֫()I
+
+    move-result v1
+
+    sub-int v2, p2, p1
+
+    sub-int/2addr v1, v2
+
+    invoke-virtual {p3}, Ll/۠ܰۙ;->֫()I
+
+    move-result v2
+
+    int-to-long v3, v1
+
+    int-to-long v1, v2
+
+    add-long/2addr v3, v1
+
+    long-to-int v1, v3
+
+    int-to-long v1, v1
+
+    cmp-long v5, v3, v1
+
+    if-nez v5, :cond_54
+
+    if-ne p1, p2, :cond_22
+
+    if-nez v0, :cond_22
+
+    return-object p0
+
+    :cond_22
+    if-nez p1, :cond_2b
+
+    invoke-virtual {p0}, Ll/۠ܰۙ;->֫()I
+
+    move-result v1
+
+    if-ne p2, v1, :cond_2b
+
+    return-object p3
+
+    :cond_2b
+    iget-object p3, p0, Ll/۠ܰۙ;->֫:Ll/ۧܰۙ;
+
+    invoke-static {p3, p2}, Ll/۠ܰۙ;->֫(Ll/ۧܰۙ;I)Ll/ۘܰۙ;
+
+    move-result-object p2
+
+    invoke-static {p2}, Ll/ۘܰۙ;->֫(Ll/ۘܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p3
+
+    invoke-static {p3, p1}, Ll/۠ܰۙ;->֫(Ll/ۧܰۙ;I)Ll/ۘܰۙ;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ll/ۘܰۙ;->֫(Ll/ۘܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p1
+
+    invoke-static {p1, v0}, Ll/۠ܰۙ;->ۡ(Ll/ۧܰۙ;Ll/ۧܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p1
+
+    invoke-static {p2}, Ll/ۘܰۙ;->֨(Ll/ۘܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p2
+
+    invoke-static {p1, p2}, Ll/۠ܰۙ;->ۡ(Ll/ۧܰۙ;Ll/ۧܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p1
+
+    if-nez p1, :cond_4e
+
+    sget-object p1, Ll/۠ܰۙ;->֨:Ll/۠ܰۙ;
+
+    return-object p1
+
+    :cond_4e
+    new-instance p2, Ll/۠ܰۙ;
+
+    invoke-direct {p2, p1}, Ll/۠ܰۙ;-><init>(Ll/ۧܰۙ;)V
+
+    return-object p2
+
+    :cond_54
+    new-instance p1, Ljava/lang/ArithmeticException;
+
+    invoke-direct {p1}, Ljava/lang/ArithmeticException;-><init>()V
+
+    throw p1
+.end method
+
+.method public final ֫(Ll/۠ܰۙ;)Ll/۠ܰۙ;
+    .registers 8
+
+    const-string v0, "suffix"
+
+    invoke-static {p1, v0}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    iget-object v0, p1, Ll/۠ܰۙ;->֫:Ll/ۧܰۙ;
+
+    if-nez v0, :cond_a
+
+    return-object p0
+
+    :cond_a
+    iget-object v1, p0, Ll/۠ܰۙ;->֫:Ll/ۧܰۙ;
+
+    if-nez v1, :cond_f
+
+    return-object p1
+
+    :cond_f
+    invoke-virtual {p0}, Ll/۠ܰۙ;->֫()I
+
+    move-result v2
+
+    invoke-virtual {p1}, Ll/۠ܰۙ;->֫()I
+
+    move-result p1
+
+    int-to-long v2, v2
+
+    int-to-long v4, p1
+
+    add-long/2addr v2, v4
+
+    long-to-int p1, v2
+
+    int-to-long v4, p1
+
+    cmp-long p1, v2, v4
+
+    if-nez p1, :cond_2f
+
+    invoke-static {v1, v0}, Ll/۠ܰۙ;->ۡ(Ll/ۧܰۙ;Ll/ۧܰۙ;)Ll/ۧܰۙ;
+
+    move-result-object p1
+
+    if-nez p1, :cond_29
+
+    sget-object p1, Ll/۠ܰۙ;->֨:Ll/۠ܰۙ;
+
+    return-object p1
+
+    :cond_29
+    new-instance v0, Ll/۠ܰۙ;
+
+    invoke-direct {v0, p1}, Ll/۠ܰۙ;-><init>(Ll/ۧܰۙ;)V
+
+    return-object v0
+
+    :cond_2f
+    new-instance p1, Ljava/lang/ArithmeticException;
+
+    invoke-direct {p1}, Ljava/lang/ArithmeticException;-><init>()V
+
+    throw p1
+.end method
+
+.method public final ֫(I)Ll/ۨۢۙ;
+    .registers 6
+
+    invoke-virtual {p0}, Ll/۠ܰۙ;->֫()I
+
+    move-result v0
+
+    invoke-static {p1, v0}, Ll/֡ܿ᩸;->checkIndex(II)I
+
+    iget-object v0, p0, Ll/۠ܰۙ;->֫:Ll/ۧܰۙ;
+
+    :goto_9
+    instance-of v1, v0, Ll/ۛܰۙ;
+
+    if-eqz v1, :cond_1b
+
+    check-cast v0, Ll/ۛܰۙ;
+
+    iget-object v1, v0, Ll/ۛܰۙ;->ۙ:Ll/ۧܰۙ;
+
+    iget v2, v1, Ll/ۧܰۙ;->ۡ:I
+
+    if-ge p1, v2, :cond_17
+
+    move-object v0, v1
+
+    goto :goto_9
+
+    :cond_17
+    sub-int/2addr p1, v2
+
+    iget-object v0, v0, Ll/ۛܰۙ;->᩵:Ll/ۧܰۙ;
+
+    goto :goto_9
+
+    :cond_1b
+    check-cast v0, Ll/ܽܰۙ;
+
+    const/4 v1, 0x0
+
+    :goto_1e
+    iget-object v2, v0, Ll/ܽܰۙ;->ۙ:[I
+
+    aget v2, v2, v1
+
+    const v3, 0x7fffffff
+
+    and-int/2addr v2, v3
+
+    if-ge p1, v2, :cond_2d
+
+    iget-object p1, v0, Ll/ܽܰۙ;->᩵:[Ll/ۨۢۙ;
+
+    aget-object p1, p1, v1
+
+    return-object p1
+
+    :cond_2d
+    sub-int/2addr p1, v2
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_1e
+.end method
+
+.method public final ֫(II)Z
+    .registers 4
+
+    invoke-virtual {p0}, Ll/۠ܰۙ;->֫()I
+
+    move-result v0
+
+    invoke-static {p1, p2, v0}, Ll/֡ܿ᩸;->checkFromToIndex(III)I
+
+    if-ge p1, p2, :cond_13
+
+    iget-object v0, p0, Ll/۠ܰۙ;->֫:Ll/ۧܰۙ;
+
+    invoke-static {v0, p1, p2}, Ll/۠ܰۙ;->֫(Ll/ۧܰۙ;II)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_13
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_13
+    const/4 p1, 0x0
+
+    return p1
+.end method

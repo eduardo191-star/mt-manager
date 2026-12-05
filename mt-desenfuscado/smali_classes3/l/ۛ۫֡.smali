@@ -1,0 +1,24 @@
+.class public abstract Ll/ۛ۫֡;
+.super Ljava/lang/Object;
+.source "Y2OD"
+
+
+# virtual methods
+.method public abstract ֨()Ljava/util/Map;
+.end method
+
+.method public final ֫()Ll/ۚ۫֡;
+    .registers 3
+
+    const/4 v0, 0x2
+
+    const-string v1, "expectedValuesPerKey"
+
+    invoke-static {v0, v1}, Ll/ۧۙ֡;->֫(ILjava/lang/String;)V
+
+    new-instance v0, Ll/ۜ۫֡;
+
+    invoke-direct {v0, p0}, Ll/ۜ۫֡;-><init>(Ll/ۛ۫֡;)V
+
+    return-object v0
+.end method

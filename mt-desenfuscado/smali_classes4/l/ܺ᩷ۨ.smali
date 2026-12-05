@@ -1,0 +1,38 @@
+.class public final synthetic Ll/ܺ᩷ۨ;
+.super Ljava/lang/Object;
+.source "19AV"
+
+# interfaces
+.implements Ljava/util/concurrent/Callable;
+
+
+# instance fields
+.field public final synthetic ֫:Ll/۠᩷ۨ;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/۠᩷ۨ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܺ᩷ۨ;->֫:Ll/۠᩷ۨ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final call()Ljava/lang/Object;
+    .registers 2
+
+    iget-object v0, p0, Ll/ܺ᩷ۨ;->֫:Ll/۠᩷ۨ;
+
+    invoke-virtual {v0}, Ll/۠᩷ۨ;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/֫ᩳۨ;
+
+    return-object v0
+.end method

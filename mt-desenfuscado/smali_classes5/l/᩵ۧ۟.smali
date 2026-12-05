@@ -1,0 +1,437 @@
+.class public final Ll/᩵ۧ۟;
+.super Ljava/lang/Object;
+.source "C6RP"
+
+# interfaces
+.implements Ljava/lang/AutoCloseable;
+
+
+# instance fields
+.field public final ۗ:Ll/ۗᩴ۟;
+
+.field public final ᩴ:Ll/ۘۘ۟;
+
+.field public ᩹:Z
+
+
+# direct methods
+.method public constructor <init>(Ll/ۘۘ۟;Ll/ۘۘ۟;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩵ۧ۟;->ᩴ:Ll/ۘۘ۟;
+
+    new-instance v0, Ll/ۗᩴ۟;
+
+    invoke-direct {v0, p1, p2}, Ll/ۗᩴ۟;-><init>(Ll/ۘۘ۟;Ll/ۘۘ۟;)V
+
+    iput-object v0, p0, Ll/᩵ۧ۟;->ۗ:Ll/ۗᩴ۟;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/ۘۘ۟;Ll/ۘۘ۟;I)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩵ۧ۟;->ᩴ:Ll/ۘۘ۟;
+
+    invoke-static {p1, p2}, Ll/ۗᩴ۟;->֫(Ll/ۘۘ۟;Ll/ۘۘ۟;)Ll/ۗᩴ۟;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/᩵ۧ۟;->ۗ:Ll/ۗᩴ۟;
+
+    return-void
+.end method
+
+.method private ֫(Ll/᩺ܽ۟;)Ll/᩺ܽ۟;
+    .registers 15
+
+    if-nez p1, :cond_4
+
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :cond_4
+    iget-object v0, p0, Ll/᩵ۧ۟;->ۗ:Ll/ۗᩴ۟;
+
+    invoke-virtual {v0, p1}, Ll/ۗᩴ۟;->֫(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/᩺ܽ۟;
+
+    if-eqz v1, :cond_f
+
+    return-object v1
+
+    :cond_f
+    invoke-virtual {v0}, Ll/ۗᩴ۟;->֫()V
+
+    iget-object v1, p1, Ll/᩺ܽ۟;->֨:Ll/᩸ۘ۟;
+
+    new-instance v8, Ll/᩸ۘ۟;
+
+    new-instance v3, Ll/ۖܽ۟;
+
+    iget-object v2, v1, Ll/᩸ۘ۟;->۟:Ll/ۖܽ۟;
+
+    iget-object v2, v2, Ll/ۖܽ۟;->᩹:Ll/᩻ܽ۟;
+
+    const/4 v4, 0x1
+
+    invoke-direct {p0, v2, v4}, Ll/᩵ۧ۟;->֫(Ll/᩻ܽ۟;Z)Ll/᩻ܽ۟;
+
+    move-result-object v2
+
+    invoke-direct {v3, v2}, Ll/ۖܽ۟;-><init>(Ll/᩻ܽ۟;)V
+
+    new-instance v5, Ll/ۖܽ۟;
+
+    iget-object v2, v1, Ll/᩸ۘ۟;->ۡ:Ll/ۖܽ۟;
+
+    iget-object v2, v2, Ll/ۖܽ۟;->᩹:Ll/᩻ܽ۟;
+
+    invoke-direct {p0, v2, v4}, Ll/᩵ۧ۟;->֫(Ll/᩻ܽ۟;Z)Ll/᩻ܽ۟;
+
+    move-result-object v2
+
+    invoke-direct {v5, v2}, Ll/ۖܽ۟;-><init>(Ll/᩻ܽ۟;)V
+
+    iget-wide v6, v1, Ll/᩸ۘ۟;->֨:J
+
+    iget-boolean v1, v1, Ll/᩸ۘ۟;->֫:Z
+
+    move-object v2, v8
+
+    move-object v4, v5
+
+    move-wide v5, v6
+
+    move v7, v1
+
+    invoke-direct/range {v2 .. v7}, Ll/᩸ۘ۟;-><init>(Ll/ۖܽ۟;Ll/ۖܽ۟;JZ)V
+
+    new-instance v1, Ll/᩺ܽ۟;
+
+    iget-object v4, p1, Ll/᩺ܽ۟;->ۙ:Ll/ۗۧ۟;
+
+    iget-wide v5, p1, Ll/᩺ܽ۟;->֫:J
+
+    iget-wide v9, p1, Ll/᩺ܽ۟;->۟:J
+
+    iget-wide v11, p1, Ll/᩺ܽ۟;->ۡ:J
+
+    move-object v2, v1
+
+    move-object v3, v8
+
+    move-wide v7, v9
+
+    move-wide v9, v11
+
+    invoke-direct/range {v2 .. v10}, Ll/᩺ܽ۟;-><init>(Ll/᩸ۘ۟;Ll/ۗۧ۟;JJJ)V
+
+    invoke-virtual {v0, p1, v1}, Ll/ۗᩴ۟;->֫(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    return-object v1
+.end method
+
+.method private ֫(Ll/᩻ܽ۟;Z)Ll/᩻ܽ۟;
+    .registers 15
+
+    if-nez p1, :cond_4
+
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :cond_4
+    iget-object v0, p0, Ll/᩵ۧ۟;->ۗ:Ll/ۗᩴ۟;
+
+    invoke-virtual {v0, p1}, Ll/ۗᩴ۟;->֫(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/᩻ܽ۟;
+
+    if-eqz v1, :cond_f
+
+    return-object v1
+
+    :cond_f
+    invoke-virtual {v0}, Ll/ۗᩴ۟;->֫()V
+
+    iget-object v1, p1, Ll/᩻ܽ۟;->֨:Ljava/lang/Object;
+
+    if-nez v1, :cond_28
+
+    new-instance v1, Ll/᩻ܽ۟;
+
+    iget-object v2, p1, Ll/᩻ܽ۟;->ۡ:Ll/᩻ܽ۟;
+
+    invoke-direct {p0, v2, p2}, Ll/᩵ۧ۟;->֫(Ll/᩻ܽ۟;Z)Ll/᩻ܽ۟;
+
+    move-result-object v2
+
+    iget-object v3, p1, Ll/᩻ܽ۟;->᩵:Ll/᩻ܽ۟;
+
+    invoke-direct {p0, v3, p2}, Ll/᩵ۧ۟;->֫(Ll/᩻ܽ۟;Z)Ll/᩻ܽ۟;
+
+    move-result-object p2
+
+    invoke-direct {v1, v2, p2}, Ll/᩻ܽ۟;-><init>(Ll/᩻ܽ۟;Ll/᩻ܽ۟;)V
+
+    goto :goto_87
+
+    :cond_28
+    new-instance v2, Ll/᩻ܽ۟;
+
+    if-eqz p2, :cond_58
+
+    check-cast v1, Ll/ۖۘ۟;
+
+    invoke-virtual {v0, v1}, Ll/ۗᩴ۟;->֫(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, Ll/ۖۘ۟;
+
+    if-eqz p2, :cond_37
+
+    goto :goto_83
+
+    :cond_37
+    invoke-virtual {v0}, Ll/ۗᩴ۟;->֫()V
+
+    new-instance p2, Ll/ۖۘ۟;
+
+    iget-wide v4, v1, Ll/ۖۘ۟;->֨:J
+
+    iget-wide v6, v1, Ll/ۖۘ۟;->᩵:J
+
+    iget-object v8, v1, Ll/ۖۘ۟;->ۡ:Ll/۟ܽ۟;
+
+    new-instance v9, Ll/ۖܽ۟;
+
+    iget-object v3, v1, Ll/ۖۘ۟;->֫:Ll/ۖܽ۟;
+
+    iget-object v3, v3, Ll/ۖܽ۟;->᩹:Ll/᩻ܽ۟;
+
+    const/4 v10, 0x0
+
+    invoke-direct {p0, v3, v10}, Ll/᩵ۧ۟;->֫(Ll/᩻ܽ۟;Z)Ll/᩻ܽ۟;
+
+    move-result-object v3
+
+    invoke-direct {v9, v3}, Ll/ۖܽ۟;-><init>(Ll/᩻ܽ۟;)V
+
+    move-object v3, p2
+
+    invoke-direct/range {v3 .. v9}, Ll/ۖۘ۟;-><init>(JJLl/۟ܽ۟;Ll/ۖܽ۟;)V
+
+    invoke-virtual {v0, v1, p2}, Ll/ۗᩴ۟;->֫(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    goto :goto_83
+
+    :cond_58
+    check-cast v1, Ll/ۡܽ۟;
+
+    invoke-virtual {v0, v1}, Ll/ۗᩴ۟;->֫(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, Ll/ۡܽ۟;
+
+    if-eqz p2, :cond_63
+
+    goto :goto_83
+
+    :cond_63
+    invoke-virtual {v0}, Ll/ۗᩴ۟;->֫()V
+
+    new-instance p2, Ll/ۡܽ۟;
+
+    iget v4, v1, Ll/ۡܽ۟;->ܿ:I
+
+    iget-wide v5, v1, Ll/ۡܽ۟;->ۡ:J
+
+    iget-wide v7, v1, Ll/ۡܽ۟;->֨:J
+
+    iget-object v9, v1, Ll/ۡܽ۟;->ܶ:Ll/ۗۧ۟;
+
+    iget-object v3, v1, Ll/ۡܽ۟;->᩵:Ll/֨᩶۟;
+
+    invoke-virtual {v0, v3}, Ll/ۗᩴ۟;->֫(Ll/֨᩶۟;)Ll/֨᩶۟;
+
+    move-result-object v10
+
+    iget-object v3, v1, Ll/ۡܽ۟;->֫:Ll/֨᩶۟;
+
+    invoke-virtual {v0, v3}, Ll/ۗᩴ۟;->֫(Ll/֨᩶۟;)Ll/֨᩶۟;
+
+    move-result-object v11
+
+    move-object v3, p2
+
+    invoke-direct/range {v3 .. v11}, Ll/ۡܽ۟;-><init>(IJJLl/ۗۧ۟;Ll/֨᩶۟;Ll/֨᩶۟;)V
+
+    invoke-virtual {v0, v1, p2}, Ll/ۗᩴ۟;->֫(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    :goto_83
+    invoke-direct {v2, p2}, Ll/᩻ܽ۟;-><init>(Ljava/lang/Object;)V
+
+    move-object v1, v2
+
+    :goto_87
+    invoke-virtual {v0, p1, v1}, Ll/ۗᩴ۟;->֫(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    return-object v1
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 2
+
+    iget-boolean v0, p0, Ll/᩵ۧ۟;->᩹:Z
+
+    if-eqz v0, :cond_5
+
+    return-void
+
+    :cond_5
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/᩵ۧ۟;->᩹:Z
+
+    iget-object v0, p0, Ll/᩵ۧ۟;->ۗ:Ll/ۗᩴ۟;
+
+    invoke-virtual {v0}, Ll/ۗᩴ۟;->close()V
+
+    return-void
+.end method
+
+.method public final ֫(Ll/ܽܽ۟;)Ll/ܽܽ۟;
+    .registers 12
+
+    iget-boolean v0, p0, Ll/᩵ۧ۟;->᩹:Z
+
+    if-nez v0, :cond_4c
+
+    iget-object v0, p1, Ll/ܽܽ۟;->ܽ:Ll/ᩳᩴ۟;
+
+    invoke-virtual {v0}, Ll/᩷ᩴ۟;->᩵()Ll/֨᩶۟;
+
+    move-result-object v1
+
+    iget-object v1, v1, Ll/֨᩶۟;->۟:Ll/ۘۘ۟;
+
+    iget-object v2, p0, Ll/᩵ۧ۟;->ᩴ:Ll/ۘۘ۟;
+
+    if-ne v1, v2, :cond_44
+
+    :try_start_10
+    invoke-virtual {v0}, Ll/᩷ᩴ۟;->᩵()Ll/֨᩶۟;
+
+    move-result-object v1
+
+    iget-object v2, p0, Ll/᩵ۧ۟;->ۗ:Ll/ۗᩴ۟;
+
+    invoke-virtual {v2, v1}, Ll/ۗᩴ۟;->֫(Ll/֨᩶۟;)Ll/֨᩶۟;
+
+    move-result-object v1
+
+    iget-object v2, p1, Ll/ܽܽ۟;->᩹:Ll/᩺ܽ۟;
+
+    invoke-direct {p0, v2}, Ll/᩵ۧ۟;->֫(Ll/᩺ܽ۟;)Ll/᩺ܽ۟;
+
+    move-result-object v6
+
+    new-instance v2, Ll/ᩳᩴ۟;
+
+    invoke-virtual {v0}, Ll/ᩳᩴ۟;->ܶ()J
+
+    move-result-wide v3
+
+    invoke-direct {v2, v1, v3, v4}, Ll/ᩳᩴ۟;-><init>(Ll/֨᩶۟;J)V
+    :try_end_29
+    .catch Ljava/io/UncheckedIOException; {:try_start_10 .. :try_end_29} :catch_3e
+
+    :try_start_29
+    new-instance v0, Ll/ܽܽ۟;
+
+    iget-object v5, p1, Ll/ܽܽ۟;->᩶:Ll/᩺ۧ۟;
+
+    iget-object v7, p1, Ll/ܽܽ۟;->ۗ:Ll/ۗܽ۟;
+
+    iget-wide v8, p1, Ll/ܽܽ۟;->ᩴ:J
+
+    move-object v3, v0
+
+    move-object v4, v2
+
+    invoke-direct/range {v3 .. v9}, Ll/ܽܽ۟;-><init>(Ll/ᩳᩴ۟;Ll/᩺ۧ۟;Ll/᩺ܽ۟;Ll/ۗܽ۟;J)V
+    :try_end_36
+    .catch Ljava/lang/RuntimeException; {:try_start_29 .. :try_end_36} :catch_39
+    .catch Ljava/lang/Error; {:try_start_29 .. :try_end_36} :catch_37
+
+    return-object v0
+
+    :catch_37
+    move-exception p1
+
+    goto :goto_3a
+
+    :catch_39
+    move-exception p1
+
+    :goto_3a
+    :try_start_3a
+    invoke-virtual {v2}, Ll/᩷ᩴ۟;->close()V
+
+    throw p1
+    :try_end_3e
+    .catch Ljava/io/UncheckedIOException; {:try_start_3a .. :try_end_3e} :catch_3e
+
+    :catch_3e
+    move-exception p1
+
+    invoke-virtual {p1}, Ljava/io/UncheckedIOException;->getCause()Ljava/io/IOException;
+
+    move-result-object p1
+
+    throw p1
+
+    :cond_44
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "Snapshot belongs to another recovery generation"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_4c
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "Recovery graph copy is closed"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֫(Ljava/lang/Runnable;)V
+    .registers 3
+
+    iget-object v0, p0, Ll/᩵ۧ۟;->ۗ:Ll/ۗᩴ۟;
+
+    invoke-virtual {v0, p1}, Ll/ۗᩴ۟;->֫(Ljava/lang/Runnable;)V
+
+    return-void
+.end method

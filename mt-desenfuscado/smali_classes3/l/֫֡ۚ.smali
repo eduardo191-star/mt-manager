@@ -1,0 +1,95 @@
+.class public abstract Ll/֫֡ۚ;
+.super Ll/֨֡ۚ;
+.source "82T8"
+
+# interfaces
+.implements Ll/ۨܿۚ;
+
+
+# instance fields
+.field public final synthetic ܽ:Ll/ۢ֡ۚ;
+
+.field public ᩶:Ll/ܳᩳ᩺;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۢ֡ۚ;Ll/ۨܿۚ;)V
+    .registers 3
+
+    iput-object p1, p0, Ll/֫֡ۚ;->ܽ:Ll/ۢ֡ۚ;
+
+    invoke-direct {p0, p1, p2}, Ll/֨֡ۚ;-><init>(Ll/ۢ֡ۚ;Ll/ۚܿۚ;)V
+
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Ll/֫֡ۚ;->᩶:Ll/ܳᩳ᩺;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ll/᩷ۖۚ;)V
+    .registers 3
+
+    invoke-super {p0, p1}, Ll/֨֡ۚ;->֫(Ll/᩷ۖۚ;)V
+
+    invoke-virtual {p0}, Ll/֫֡ۚ;->۫()Ll/ۡۨۚ;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Ll/᩷ۖۚ;->֫(Ll/ۡۨۚ;)Ll/֡ۖۚ;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ܳᩳ᩺;
+
+    iput-object p1, p0, Ll/֫֡ۚ;->᩶:Ll/ܳᩳ᩺;
+
+    return-void
+.end method
+
+.method public final ۜ()I
+    .registers 2
+
+    iget-object v0, p0, Ll/֨֡ۚ;->᩹:Ll/ۚܿۚ;
+
+    check-cast v0, Ll/ۨܿۚ;
+
+    invoke-interface {v0}, Ll/ۨܿۚ;->ۜ()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final ۫()Ll/ۡۨۚ;
+    .registers 4
+
+    iget-object v0, p0, Ll/֫֡ۚ;->᩶:Ll/ܳᩳ᩺;
+
+    if-eqz v0, :cond_5
+
+    return-object v0
+
+    :cond_5
+    iget-object v0, p0, Ll/֨֡ۚ;->᩹:Ll/ۚܿۚ;
+
+    check-cast v0, Ll/ۨܿۚ;
+
+    invoke-interface {v0}, Ll/ۨܿۚ;->ۜ()I
+
+    move-result v1
+
+    invoke-interface {v0}, Ll/ۨܿۚ;->۫()Ll/ۡۨۚ;
+
+    move-result-object v0
+
+    iget-object v2, p0, Ll/֫֡ۚ;->ܽ:Ll/ۢ֡ۚ;
+
+    invoke-static {v2, v1, v0}, Ll/ۢ֡ۚ;->֫(Ll/ۢ֡ۚ;ILl/ۡۨۚ;)Ll/ۡۨۚ;
+
+    move-result-object v0
+
+    return-object v0
+.end method

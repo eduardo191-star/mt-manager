@@ -1,0 +1,166 @@
+.class public final Ll/ۖۡۙ;
+.super Ljava/lang/Object;
+.source "16QU"
+
+
+# instance fields
+.field public final ֨:J
+
+.field public final ֫:Z
+
+.field public final ۙ:Z
+
+.field public final ۟:J
+
+.field public final ۡ:Ll/᩺֫ۙ;
+
+.field public final ۢ:I
+
+.field public final ۨ:Z
+
+.field public final ۫:I
+
+.field public final ܶ:I
+
+.field public final ܿ:I
+
+.field public final ᩵:I
+
+
+# direct methods
+.method public constructor <init>(IIIZZZLl/᩹ۡۙ;Ll/֡֨ۙ;Ll/֡֨ۙ;)V
+    .registers 10
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Ll/ۖۡۙ;->ܿ:I
+
+    iput p2, p0, Ll/ۖۡۙ;->۫:I
+
+    iput p3, p0, Ll/ۖۡۙ;->ۢ:I
+
+    iput-boolean p4, p0, Ll/ۖۡۙ;->ۨ:Z
+
+    iput-boolean p5, p0, Ll/ۖۡۙ;->֫:Z
+
+    iput-boolean p6, p0, Ll/ۖۡۙ;->ۙ:Z
+
+    iget p1, p7, Ll/᩹ۡۙ;->᩹֨:I
+
+    iput p1, p0, Ll/ۖۡۙ;->ܶ:I
+
+    iget p1, p7, Ll/᩹ۡۙ;->ۛ֨:I
+
+    iput p1, p0, Ll/ۖۡۙ;->᩵:I
+
+    invoke-static {p7}, Ll/᩺֫ۙ;->֨(Ll/᩹ۡۙ;)Ll/᩺֫ۙ;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ۖۡۙ;->ۡ:Ll/᩺֫ۙ;
+
+    invoke-virtual {p8}, Ll/֡֨ۙ;->ۙ()J
+
+    move-result-wide p1
+
+    iput-wide p1, p0, Ll/ۖۡۙ;->֨:J
+
+    invoke-virtual {p9}, Ll/֡֨ۙ;->ۙ()J
+
+    move-result-wide p1
+
+    iput-wide p1, p0, Ll/ۖۡۙ;->۟:J
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ll/ۖۡۙ;)Z
+    .registers 7
+
+    if-eqz p1, :cond_4e
+
+    iget v0, p0, Ll/ۖۡۙ;->ܿ:I
+
+    iget v1, p1, Ll/ۖۡۙ;->ܿ:I
+
+    if-ne v0, v1, :cond_4e
+
+    iget v0, p0, Ll/ۖۡۙ;->۫:I
+
+    iget v1, p1, Ll/ۖۡۙ;->۫:I
+
+    if-ne v0, v1, :cond_4e
+
+    iget v0, p0, Ll/ۖۡۙ;->ۢ:I
+
+    iget v1, p1, Ll/ۖۡۙ;->ۢ:I
+
+    if-ne v0, v1, :cond_4e
+
+    iget v0, p0, Ll/ۖۡۙ;->ܶ:I
+
+    iget v1, p1, Ll/ۖۡۙ;->ܶ:I
+
+    if-ne v0, v1, :cond_4e
+
+    iget v0, p0, Ll/ۖۡۙ;->᩵:I
+
+    iget v1, p1, Ll/ۖۡۙ;->᩵:I
+
+    if-ne v0, v1, :cond_4e
+
+    iget-boolean v0, p0, Ll/ۖۡۙ;->ۨ:Z
+
+    iget-boolean v1, p1, Ll/ۖۡۙ;->ۨ:Z
+
+    if-ne v0, v1, :cond_4e
+
+    iget-boolean v0, p0, Ll/ۖۡۙ;->֫:Z
+
+    iget-boolean v1, p1, Ll/ۖۡۙ;->֫:Z
+
+    if-ne v0, v1, :cond_4e
+
+    iget-boolean v0, p0, Ll/ۖۡۙ;->ۙ:Z
+
+    iget-boolean v1, p1, Ll/ۖۡۙ;->ۙ:Z
+
+    if-ne v0, v1, :cond_4e
+
+    iget-wide v0, p0, Ll/ۖۡۙ;->֨:J
+
+    iget-wide v2, p1, Ll/ۖۡۙ;->֨:J
+
+    cmp-long v4, v0, v2
+
+    if-nez v4, :cond_4e
+
+    iget-wide v0, p0, Ll/ۖۡۙ;->۟:J
+
+    iget-wide v2, p1, Ll/ۖۡۙ;->۟:J
+
+    cmp-long v4, v0, v2
+
+    if-nez v4, :cond_4e
+
+    iget-object v0, p0, Ll/ۖۡۙ;->ۡ:Ll/᩺֫ۙ;
+
+    iget-object p1, p1, Ll/ۖۡۙ;->ۡ:Ll/᩺֫ۙ;
+
+    invoke-virtual {v0, p1}, Ll/᩺֫ۙ;->֫(Ll/᩺֫ۙ;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_4e
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_4e
+    const/4 p1, 0x0
+
+    return p1
+.end method

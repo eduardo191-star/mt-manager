@@ -1,0 +1,755 @@
+.class public final Ll/ۛۖ;
+.super Ljava/lang/Object;
+.source "91C6"
+
+
+# instance fields
+.field public ֨:[F
+
+.field public ֫:[D
+
+.field public ۟:I
+
+.field public ۡ:[D
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    new-array v1, v0, [F
+
+    iput-object v1, p0, Ll/ۛۖ;->֨:[F
+
+    new-array v0, v0, [D
+
+    iput-object v0, p0, Ll/ۛۖ;->ۡ:[D
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .registers 3
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "pos ="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Ll/ۛۖ;->ۡ:[D
+
+    invoke-static {v1}, Ljava/util/Arrays;->toString([D)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, " period="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Ll/ۛۖ;->֨:[F
+
+    invoke-static {v1}, Ljava/util/Arrays;->toString([F)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֨(D)D
+    .registers 15
+
+    const-wide/high16 v0, 0x3ff0000000000000L    # 1.0
+
+    const-wide/16 v2, 0x0
+
+    cmpg-double v4, p1, v2
+
+    if-gez v4, :cond_a
+
+    move-wide p1, v2
+
+    goto :goto_f
+
+    :cond_a
+    cmpl-double v4, p1, v0
+
+    if-lez v4, :cond_f
+
+    move-wide p1, v0
+
+    :cond_f
+    :goto_f
+    iget-object v4, p0, Ll/ۛۖ;->ۡ:[D
+
+    invoke-static {v4, p1, p2}, Ljava/util/Arrays;->binarySearch([DD)I
+
+    move-result v4
+
+    if-lez v4, :cond_18
+
+    return-wide v0
+
+    :cond_18
+    if-eqz v4, :cond_48
+
+    neg-int v0, v4
+
+    add-int/lit8 v1, v0, -0x1
+
+    iget-object v2, p0, Ll/ۛۖ;->֨:[F
+
+    aget v3, v2, v1
+
+    add-int/lit8 v0, v0, -0x2
+
+    aget v2, v2, v0
+
+    sub-float/2addr v3, v2
+
+    float-to-double v3, v3
+
+    iget-object v5, p0, Ll/ۛۖ;->ۡ:[D
+
+    aget-wide v6, v5, v1
+
+    aget-wide v8, v5, v0
+
+    sub-double/2addr v6, v8
+
+    div-double/2addr v3, v6
+
+    iget-object v1, p0, Ll/ۛۖ;->֫:[D
+
+    aget-wide v0, v1, v0
+
+    float-to-double v5, v2
+
+    mul-double v10, v3, v8
+
+    sub-double/2addr v5, v10
+
+    sub-double v10, p1, v8
+
+    mul-double v10, v10, v5
+
+    add-double/2addr v10, v0
+
+    mul-double p1, p1, p1
+
+    mul-double v8, v8, v8
+
+    sub-double/2addr p1, v8
+
+    mul-double p1, p1, v3
+
+    const-wide/high16 v0, 0x4000000000000000L    # 2.0
+
+    div-double/2addr p1, v0
+
+    add-double/2addr p1, v10
+
+    return-wide p1
+
+    :cond_48
+    return-wide v2
+.end method
+
+.method public final ֫(D)D
+    .registers 11
+
+    const-wide/16 v0, 0x0
+
+    cmpg-double v2, p1, v0
+
+    if-gtz v2, :cond_c
+
+    const-wide p1, 0x3ee4f8b588e368f1L    # 1.0E-5
+
+    goto :goto_17
+
+    :cond_c
+    const-wide/high16 v2, 0x3ff0000000000000L    # 1.0
+
+    cmpl-double v4, p1, v2
+
+    if-ltz v4, :cond_17
+
+    const-wide p1, 0x3feffffde7210be9L    # 0.999999
+
+    :cond_17
+    :goto_17
+    iget-object v2, p0, Ll/ۛۖ;->ۡ:[D
+
+    invoke-static {v2, p1, p2}, Ljava/util/Arrays;->binarySearch([DD)I
+
+    move-result v2
+
+    if-lez v2, :cond_20
+
+    return-wide v0
+
+    :cond_20
+    if-eqz v2, :cond_3f
+
+    neg-int v0, v2
+
+    add-int/lit8 v1, v0, -0x1
+
+    iget-object v2, p0, Ll/ۛۖ;->֨:[F
+
+    aget v3, v2, v1
+
+    add-int/lit8 v0, v0, -0x2
+
+    aget v2, v2, v0
+
+    sub-float/2addr v3, v2
+
+    float-to-double v3, v3
+
+    iget-object v5, p0, Ll/ۛۖ;->ۡ:[D
+
+    aget-wide v6, v5, v1
+
+    aget-wide v0, v5, v0
+
+    sub-double/2addr v6, v0
+
+    div-double/2addr v3, v6
+
+    mul-double p1, p1, v3
+
+    float-to-double v5, v2
+
+    mul-double v3, v3, v0
+
+    sub-double/2addr v5, v3
+
+    add-double/2addr v5, p1
+
+    return-wide v5
+
+    :cond_3f
+    return-wide v0
+.end method
+
+.method public final ֫()V
+    .registers 18
+
+    move-object/from16 v0, p0
+
+    const-wide/16 v1, 0x0
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    move-wide v5, v1
+
+    :goto_7
+    iget-object v7, v0, Ll/ۛۖ;->֨:[F
+
+    array-length v8, v7
+
+    if-ge v4, v8, :cond_13
+
+    aget v7, v7, v4
+
+    float-to-double v7, v7
+
+    add-double/2addr v5, v7
+
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_7
+
+    :cond_13
+    const/4 v4, 0x1
+
+    const/4 v7, 0x1
+
+    move-wide v8, v1
+
+    :goto_16
+    iget-object v10, v0, Ll/ۛۖ;->֨:[F
+
+    array-length v11, v10
+
+    const/high16 v12, 0x40000000    # 2.0f
+
+    if-ge v7, v11, :cond_33
+
+    add-int/lit8 v11, v7, -0x1
+
+    aget v13, v10, v11
+
+    aget v10, v10, v7
+
+    add-float/2addr v13, v10
+
+    div-float/2addr v13, v12
+
+    iget-object v10, v0, Ll/ۛۖ;->ۡ:[D
+
+    aget-wide v14, v10, v7
+
+    aget-wide v11, v10, v11
+
+    sub-double/2addr v14, v11
+
+    float-to-double v10, v13
+
+    mul-double v14, v14, v10
+
+    add-double/2addr v8, v14
+
+    add-int/lit8 v7, v7, 0x1
+
+    goto :goto_16
+
+    :cond_33
+    const/4 v7, 0x0
+
+    :goto_34
+    iget-object v10, v0, Ll/ۛۖ;->֨:[F
+
+    array-length v11, v10
+
+    if-ge v7, v11, :cond_46
+
+    aget v11, v10, v7
+
+    float-to-double v13, v11
+
+    div-double v15, v5, v8
+
+    mul-double v13, v13, v15
+
+    double-to-float v11, v13
+
+    aput v11, v10, v7
+
+    add-int/lit8 v7, v7, 0x1
+
+    goto :goto_34
+
+    :cond_46
+    iget-object v5, v0, Ll/ۛۖ;->֫:[D
+
+    aput-wide v1, v5, v3
+
+    :goto_4a
+    iget-object v1, v0, Ll/ۛۖ;->֨:[F
+
+    array-length v2, v1
+
+    if-ge v4, v2, :cond_6b
+
+    add-int/lit8 v2, v4, -0x1
+
+    aget v3, v1, v2
+
+    aget v1, v1, v4
+
+    add-float/2addr v3, v1
+
+    div-float/2addr v3, v12
+
+    iget-object v1, v0, Ll/ۛۖ;->ۡ:[D
+
+    aget-wide v5, v1, v4
+
+    aget-wide v7, v1, v2
+
+    sub-double/2addr v5, v7
+
+    iget-object v1, v0, Ll/ۛۖ;->֫:[D
+
+    aget-wide v7, v1, v2
+
+    float-to-double v2, v3
+
+    mul-double v5, v5, v2
+
+    add-double/2addr v5, v7
+
+    aput-wide v5, v1, v4
+
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_4a
+
+    :cond_6b
+    return-void
+.end method
+
+.method public final ֫(DF)V
+    .registers 8
+
+    iget-object v0, p0, Ll/ۛۖ;->֨:[F
+
+    array-length v0, v0
+
+    add-int/lit8 v0, v0, 0x1
+
+    iget-object v1, p0, Ll/ۛۖ;->ۡ:[D
+
+    invoke-static {v1, p1, p2}, Ljava/util/Arrays;->binarySearch([DD)I
+
+    move-result v1
+
+    if-gez v1, :cond_10
+
+    neg-int v1, v1
+
+    add-int/lit8 v1, v1, -0x1
+
+    :cond_10
+    iget-object v2, p0, Ll/ۛۖ;->ۡ:[D
+
+    invoke-static {v2, v0}, Ljava/util/Arrays;->copyOf([DI)[D
+
+    move-result-object v2
+
+    iput-object v2, p0, Ll/ۛۖ;->ۡ:[D
+
+    iget-object v2, p0, Ll/ۛۖ;->֨:[F
+
+    invoke-static {v2, v0}, Ljava/util/Arrays;->copyOf([FI)[F
+
+    move-result-object v2
+
+    iput-object v2, p0, Ll/ۛۖ;->֨:[F
+
+    new-array v2, v0, [D
+
+    iput-object v2, p0, Ll/ۛۖ;->֫:[D
+
+    iget-object v2, p0, Ll/ۛۖ;->ۡ:[D
+
+    add-int/lit8 v3, v1, 0x1
+
+    sub-int/2addr v0, v1
+
+    add-int/lit8 v0, v0, -0x1
+
+    invoke-static {v2, v1, v2, v3, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    iget-object v0, p0, Ll/ۛۖ;->ۡ:[D
+
+    aput-wide p1, v0, v1
+
+    iget-object p1, p0, Ll/ۛۖ;->֨:[F
+
+    aput p3, p1, v1
+
+    return-void
+.end method
+
+.method public final ֫(I)V
+    .registers 2
+
+    iput p1, p0, Ll/ۛۖ;->۟:I
+
+    return-void
+.end method
+
+.method public final ۟(D)D
+    .registers 12
+
+    iget v0, p0, Ll/ۛۖ;->۟:I
+
+    const-wide v1, 0x401921fb54442d18L    # 6.283185307179586
+
+    const-wide/high16 v3, 0x4010000000000000L    # 4.0
+
+    const-wide/high16 v5, 0x4000000000000000L    # 2.0
+
+    const-wide/high16 v7, 0x3ff0000000000000L    # 1.0
+
+    packed-switch v0, :pswitch_data_66
+
+    invoke-virtual {p0, p1, p2}, Ll/ۛۖ;->֨(D)D
+
+    move-result-wide p1
+
+    mul-double p1, p1, v1
+
+    invoke-static {p1, p2}, Ljava/lang/Math;->sin(D)D
+
+    move-result-wide p1
+
+    return-wide p1
+
+    :pswitch_1b
+    invoke-virtual {p0, p1, p2}, Ll/ۛۖ;->֨(D)D
+
+    move-result-wide p1
+
+    mul-double p1, p1, v3
+
+    rem-double/2addr p1, v3
+
+    sub-double/2addr p1, v5
+
+    invoke-static {p1, p2}, Ljava/lang/Math;->abs(D)D
+
+    move-result-wide p1
+
+    sub-double p1, v7, p1
+
+    mul-double p1, p1, p1
+
+    goto :goto_57
+
+    :pswitch_2c
+    invoke-virtual {p0, p1, p2}, Ll/ۛۖ;->֨(D)D
+
+    move-result-wide p1
+
+    mul-double p1, p1, v1
+
+    invoke-static {p1, p2}, Ljava/lang/Math;->cos(D)D
+
+    move-result-wide p1
+
+    return-wide p1
+
+    :pswitch_37
+    invoke-virtual {p0, p1, p2}, Ll/ۛۖ;->֨(D)D
+
+    move-result-wide p1
+
+    mul-double p1, p1, v5
+
+    add-double/2addr p1, v7
+
+    rem-double/2addr p1, v5
+
+    goto :goto_57
+
+    :pswitch_40
+    invoke-virtual {p0, p1, p2}, Ll/ۛۖ;->֨(D)D
+
+    move-result-wide p1
+
+    mul-double p1, p1, v5
+
+    add-double/2addr p1, v7
+
+    rem-double/2addr p1, v5
+
+    sub-double/2addr p1, v7
+
+    return-wide p1
+
+    :pswitch_4a
+    invoke-virtual {p0, p1, p2}, Ll/ۛۖ;->֨(D)D
+
+    move-result-wide p1
+
+    mul-double p1, p1, v3
+
+    add-double/2addr p1, v7
+
+    rem-double/2addr p1, v3
+
+    sub-double/2addr p1, v5
+
+    invoke-static {p1, p2}, Ljava/lang/Math;->abs(D)D
+
+    move-result-wide p1
+
+    :goto_57
+    sub-double/2addr v7, p1
+
+    return-wide v7
+
+    :pswitch_59
+    invoke-virtual {p0, p1, p2}, Ll/ۛۖ;->֨(D)D
+
+    move-result-wide p1
+
+    rem-double/2addr p1, v7
+
+    const-wide/high16 v0, 0x3fe0000000000000L    # 0.5
+
+    sub-double/2addr v0, p1
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->signum(D)D
+
+    move-result-wide p1
+
+    return-wide p1
+
+    :pswitch_data_66
+    .packed-switch 0x1
+        :pswitch_59
+        :pswitch_4a
+        :pswitch_40
+        :pswitch_37
+        :pswitch_2c
+        :pswitch_1b
+    .end packed-switch
+.end method
+
+.method public final ۡ(D)D
+    .registers 12
+
+    iget v0, p0, Ll/ۛۖ;->۟:I
+
+    const-wide v1, 0x401921fb54442d18L    # 6.283185307179586
+
+    const-wide/high16 v3, 0x4000000000000000L    # 2.0
+
+    const-wide/high16 v5, 0x4010000000000000L    # 4.0
+
+    packed-switch v0, :pswitch_data_76
+
+    invoke-virtual {p0, p1, p2}, Ll/ۛۖ;->֫(D)D
+
+    move-result-wide v3
+
+    mul-double v3, v3, v1
+
+    invoke-virtual {p0, p1, p2}, Ll/ۛۖ;->֨(D)D
+
+    move-result-wide p1
+
+    mul-double p1, p1, v1
+
+    invoke-static {p1, p2}, Ljava/lang/Math;->cos(D)D
+
+    move-result-wide p1
+
+    mul-double p1, p1, v3
+
+    return-wide p1
+
+    :pswitch_21
+    invoke-virtual {p0, p1, p2}, Ll/ۛۖ;->֫(D)D
+
+    move-result-wide v0
+
+    mul-double v0, v0, v5
+
+    invoke-virtual {p0, p1, p2}, Ll/ۛۖ;->֨(D)D
+
+    move-result-wide p1
+
+    mul-double p1, p1, v5
+
+    add-double/2addr p1, v3
+
+    rem-double/2addr p1, v5
+
+    sub-double/2addr p1, v3
+
+    mul-double p1, p1, v0
+
+    return-wide p1
+
+    :pswitch_33
+    const-wide v3, -0x3fe6de04abbbd2e8L    # -6.283185307179586
+
+    invoke-virtual {p0, p1, p2}, Ll/ۛۖ;->֫(D)D
+
+    move-result-wide v5
+
+    mul-double v5, v5, v3
+
+    invoke-virtual {p0, p1, p2}, Ll/ۛۖ;->֨(D)D
+
+    move-result-wide p1
+
+    mul-double p1, p1, v1
+
+    invoke-static {p1, p2}, Ljava/lang/Math;->sin(D)D
+
+    move-result-wide p1
+
+    mul-double p1, p1, v5
+
+    return-wide p1
+
+    :pswitch_4b
+    invoke-virtual {p0, p1, p2}, Ll/ۛۖ;->֫(D)D
+
+    move-result-wide p1
+
+    neg-double p1, p1
+
+    mul-double p1, p1, v3
+
+    return-wide p1
+
+    :pswitch_53
+    invoke-virtual {p0, p1, p2}, Ll/ۛۖ;->֫(D)D
+
+    move-result-wide p1
+
+    mul-double p1, p1, v3
+
+    return-wide p1
+
+    :pswitch_5a
+    invoke-virtual {p0, p1, p2}, Ll/ۛۖ;->֫(D)D
+
+    move-result-wide v0
+
+    mul-double v0, v0, v5
+
+    invoke-virtual {p0, p1, p2}, Ll/ۛۖ;->֨(D)D
+
+    move-result-wide p1
+
+    mul-double p1, p1, v5
+
+    const-wide/high16 v7, 0x4008000000000000L    # 3.0
+
+    add-double/2addr p1, v7
+
+    rem-double/2addr p1, v5
+
+    sub-double/2addr p1, v3
+
+    invoke-static {p1, p2}, Ljava/lang/Math;->signum(D)D
+
+    move-result-wide p1
+
+    mul-double p1, p1, v0
+
+    return-wide p1
+
+    :pswitch_72
+    const-wide/16 p1, 0x0
+
+    return-wide p1
+
+    nop
+
+    :pswitch_data_76
+    .packed-switch 0x1
+        :pswitch_72
+        :pswitch_5a
+        :pswitch_53
+        :pswitch_4b
+        :pswitch_33
+        :pswitch_21
+    .end packed-switch
+.end method

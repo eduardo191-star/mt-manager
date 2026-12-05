@@ -1,0 +1,22 @@
+.class public final synthetic Ll/۟᩵۫;
+.super Ljava/lang/Object;
+.source "D8GL"
+
+# interfaces
+.implements Landroid/widget/CompoundButton$OnCheckedChangeListener;
+
+
+# virtual methods
+.method public final onCheckedChanged(Landroid/widget/CompoundButton;Z)V
+    .registers 4
+
+    sget p1, Ll/ᩳܶ۫;->ܶۙ:I
+
+    sget-object p1, Ll/֡ᩴ۫;->᩶:Ll/ۘ۫۬;
+
+    const-string v0, "vpsp"
+
+    invoke-static {p1, v0, p2}, Ll/ۚܳ᩵;->֫(Ll/ۘ۫۬;Ljava/lang/String;Z)V
+
+    return-void
+.end method

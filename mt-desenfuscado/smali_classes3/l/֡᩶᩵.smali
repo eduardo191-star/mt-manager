@@ -1,0 +1,32 @@
+.class public final synthetic Ll/֡᩶᩵;
+.super Ljava/lang/Object;
+.source "473S"
+
+# interfaces
+.implements Ll/֨ܺ;
+
+
+# instance fields
+.field public final synthetic ֫:Ljava/io/BufferedInputStream;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/io/BufferedInputStream;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/֡᩶᩵;->֫:Ljava/io/BufferedInputStream;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final get()Ljava/lang/Object;
+    .registers 2
+
+    iget-object v0, p0, Ll/֡᩶᩵;->֫:Ljava/io/BufferedInputStream;
+
+    return-object v0
+.end method

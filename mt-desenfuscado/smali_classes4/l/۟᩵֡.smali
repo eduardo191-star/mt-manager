@@ -1,0 +1,174 @@
+.class public final Ll/۟᩵֡;
+.super Ll/᩵ۙ֡;
+.source "O2OZ"
+
+
+# instance fields
+.field public ۗ:I
+
+.field public final synthetic ᩴ:Ll/᩵᩵֡;
+
+.field public final ᩹:Ljava/lang/Object;
+
+
+# direct methods
+.method public constructor <init>(Ll/᩵᩵֡;I)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/۟᩵֡;->ᩴ:Ll/᩵᩵֡;
+
+    invoke-static {p1, p2}, Ll/᩵᩵֡;->֫(Ll/᩵᩵֡;I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/۟᩵֡;->᩹:Ljava/lang/Object;
+
+    iput p2, p0, Ll/۟᩵֡;->ۗ:I
+
+    return-void
+.end method
+
+.method private ֨()V
+    .registers 5
+
+    iget v0, p0, Ll/۟᩵֡;->ۗ:I
+
+    const/4 v1, -0x1
+
+    iget-object v2, p0, Ll/۟᩵֡;->᩹:Ljava/lang/Object;
+
+    iget-object v3, p0, Ll/۟᩵֡;->ᩴ:Ll/᩵᩵֡;
+
+    if-eq v0, v1, :cond_1d
+
+    invoke-virtual {v3}, Ll/᩵᩵֡;->size()I
+
+    move-result v1
+
+    if-ge v0, v1, :cond_1d
+
+    iget v0, p0, Ll/۟᩵֡;->ۗ:I
+
+    invoke-static {v3, v0}, Ll/᩵᩵֡;->֫(Ll/᩵᩵֡;I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-static {v2, v0}, Ll/֡ܿ᩸;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1c
+
+    goto :goto_1d
+
+    :cond_1c
+    return-void
+
+    :cond_1d
+    :goto_1d
+    invoke-static {v3, v2}, Ll/᩵᩵֡;->֨(Ll/᩵᩵֡;Ljava/lang/Object;)I
+
+    move-result v0
+
+    iput v0, p0, Ll/۟᩵֡;->ۗ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getKey()Ljava/lang/Object;
+    .registers 2
+
+    iget-object v0, p0, Ll/۟᩵֡;->᩹:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public final getValue()Ljava/lang/Object;
+    .registers 4
+
+    iget-object v0, p0, Ll/۟᩵֡;->ᩴ:Ll/᩵᩵֡;
+
+    invoke-virtual {v0}, Ll/᩵᩵֡;->֫()Ljava/util/Map;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_f
+
+    iget-object v0, p0, Ll/۟᩵֡;->᩹:Ljava/lang/Object;
+
+    invoke-interface {v1, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_f
+    invoke-direct {p0}, Ll/۟᩵֡;->֨()V
+
+    iget v1, p0, Ll/۟᩵֡;->ۗ:I
+
+    const/4 v2, -0x1
+
+    if-ne v1, v2, :cond_19
+
+    const/4 v0, 0x0
+
+    return-object v0
+
+    :cond_19
+    invoke-static {v0, v1}, Ll/᩵᩵֡;->֨(Ll/᩵᩵֡;I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final setValue(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 6
+
+    iget-object v0, p0, Ll/۟᩵֡;->ᩴ:Ll/᩵᩵֡;
+
+    invoke-virtual {v0}, Ll/᩵᩵֡;->֫()Ljava/util/Map;
+
+    move-result-object v1
+
+    iget-object v2, p0, Ll/۟᩵֡;->᩹:Ljava/lang/Object;
+
+    if-eqz v1, :cond_f
+
+    invoke-interface {v1, v2, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_f
+    invoke-direct {p0}, Ll/۟᩵֡;->֨()V
+
+    iget v1, p0, Ll/۟᩵֡;->ۗ:I
+
+    const/4 v3, -0x1
+
+    if-ne v1, v3, :cond_1c
+
+    invoke-virtual {v0, v2, p1}, Ll/᩵᩵֡;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :cond_1c
+    invoke-static {v0, v1}, Ll/᩵᩵֡;->֨(Ll/᩵᩵֡;I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    iget v2, p0, Ll/۟᩵֡;->ۗ:I
+
+    invoke-static {v0, v2, p1}, Ll/᩵᩵֡;->֫(Ll/᩵᩵֡;ILjava/lang/Object;)V
+
+    return-object v1
+.end method

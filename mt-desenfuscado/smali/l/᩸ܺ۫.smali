@@ -1,0 +1,8784 @@
+.class public final Ll/᩸ܺ۫;
+.super Ljava/lang/Object;
+.source "I141"
+
+
+# static fields
+.field public static ֡:I = 0x0
+
+.field public static ֡֫:I = 0x0
+
+.field public static ֨:I = 0x0
+
+.field public static ֨֫:Z = true
+
+.field public static ֫:I = 0x0
+
+.field public static ֫֫:Z = true
+
+.field public static ۖ:I
+
+.field public static ۗ:I
+
+.field public static ۘ:I
+
+.field public static ۙ:I
+
+.field public static ۙ֫:I
+
+.field public static ۚ:I
+
+.field public static ۛ:I
+
+.field public static ۜ:I
+
+.field public static ۟:I
+
+.field public static ۟֫:I
+
+.field public static ۠:I
+
+.field public static ۡ:I
+
+.field public static ۡ֫:Ll/ܶᩴ۫;
+
+.field public static ۢ:I
+
+.field public static ۢ֫:Landroid/content/res/ColorStateList;
+
+.field public static ۤ:I
+
+.field public static ۧ:I
+
+.field public static ۨ:I
+
+.field public static ۨ֫:Landroid/content/res/ColorStateList;
+
+.field public static ۫:Landroid/content/res/ColorStateList;
+
+.field public static ۫֫:I
+
+.field public static ۬:I
+
+.field public static ۬֫:I
+
+.field public static ܰ:Z
+
+.field public static ܰ֫:I
+
+.field public static ܳ:Z
+
+.field public static ܶ:I
+
+.field public static ܶ֫:I
+
+.field public static ܺ:I
+
+.field private static final ܺܳۖ:[S
+
+.field public static ܽ:I
+
+.field public static ܿ:Landroid/content/res/ColorStateList;
+
+.field public static ܿ֫:I
+
+.field public static ᩳ:I
+
+.field public static ᩴ:I
+
+.field public static ᩵:I
+
+.field public static ᩵֫:I
+
+.field public static ᩶:I
+
+.field public static ᩷:I
+
+.field public static ᩸:I
+
+.field public static ᩹:I
+
+.field public static ᩺:I
+
+.field public static ᩻:I
+
+.field public static ᩻֫:I
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 8
+
+    const/16 v0, 0x5c
+
+    new-array v0, v0, [S
+
+    fill-array-data v0, :array_252
+
+    sput-object v0, Ll/᩸ܺ۫;->ܺܳۖ:[S
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x0
+
+    const v2, 0x7d580058
+
+    sget v3, Ll/ۘ᩹;->ۗ᩸֡:I
+
+    sget v4, Ll/֫ۖ;->ۖ۬۠:I
+
+    const-string v5, "\u1a79\u06da"
+
+    invoke-static {v5}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v3
+
+    mul-int/lit8 v5, v5, 0x5f
+
+    xor-int v6, v5, v4
+
+    mul-int/lit16 v6, v6, 0x6d1f
+
+    const v7, -0x5e0c8a3c
+
+    xor-int/2addr v6, v7
+
+    const v7, 0x79eb596
+
+    :goto_26
+    xor-int/2addr v5, v7
+
+    xor-int/2addr v2, v4
+
+    mul-int/lit16 v2, v2, 0x206f
+
+    shr-int/lit8 v2, v2, 0x1f
+
+    and-int/2addr v2, v6
+
+    xor-int/2addr v2, v5
+
+    sparse-switch v2, :sswitch_data_1d8
+
+    invoke-static {}, Ll/ۖ۠;->ۛ۫ۘ()I
+
+    invoke-static {}, Ll/ۘܺ;->۫ᩴ᩺()Z
+
+    new-instance v0, Ljava/lang/RuntimeException;
+
+    invoke-direct {v0}, Ljava/lang/RuntimeException;-><init>()V
+
+    throw v0
+
+    :sswitch_3d
+    sget v5, Ll/ۘ᩹;->ۗ᩸֡:I
+
+    if-ltz v5, :cond_43
+
+    goto/16 :goto_1ad
+
+    :cond_43
+    const-string v5, "\u073f\u06e2"
+
+    invoke-static {v5}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v3
+
+    xor-int v6, v5, v4
+
+    mul-int/lit16 v6, v6, -0x3d6d
+
+    const v7, -0x4cd8dba
+
+    xor-int/2addr v6, v7
+
+    const v7, -0x326512c3
+
+    goto :goto_26
+
+    :sswitch_56
+    sget v5, Ll/֫ۢ;->᩻ۙۗ:I
+
+    if-ltz v5, :cond_5c
+
+    goto/16 :goto_15c
+
+    :cond_5c
+    const-string v5, "\u073a\u1a76"
+
+    invoke-static {v5}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v3
+
+    xor-int v6, v5, v4
+
+    mul-int/lit16 v6, v6, -0x6763
+
+    const v7, -0x7aa71cc4
+
+    xor-int/2addr v6, v7
+
+    const v7, 0x38028e59
+
+    goto :goto_26
+
+    :sswitch_6f
+    invoke-static {v0}, Landroid/content/res/ColorStateList;->valueOf(I)Landroid/content/res/ColorStateList;
+
+    move-result-object v0
+
+    sput-object v0, Ll/᩸ܺ۫;->۫:Landroid/content/res/ColorStateList;
+
+    return-void
+
+    :sswitch_76
+    invoke-static {}, Ll/ۙۚ;->ۢۗ᩶()I
+
+    move-result v5
+
+    if-ltz v5, :cond_7e
+
+    goto/16 :goto_1c3
+
+    :cond_7e
+    const-string v5, "\u06da\u05ab"
+
+    invoke-static {v5}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v5
+
+    sub-int v5, v4, v5
+
+    mul-int/lit8 v5, v5, -0x13
+
+    xor-int v6, v5, v3
+
+    mul-int/lit16 v6, v6, -0x41d
+
+    const v7, 0x4b94df3
+
+    xor-int/2addr v6, v7
+
+    const v7, -0x60d610c6
+
+    goto :goto_26
+
+    :sswitch_94
+    sput-object v1, Ll/᩸ܺ۫;->ܿ:Landroid/content/res/ColorStateList;
+
+    invoke-static {}, Ll/᩷;->ۘ֨ܶ()Z
+
+    move-result v5
+
+    if-nez v5, :cond_b2
+
+    const-string v5, "\u06db\u06e8"
+
+    invoke-static {v5}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v5
+
+    add-int/2addr v5, v4
+
+    mul-int/lit8 v5, v5, -0x7b
+
+    xor-int v6, v5, v3
+
+    mul-int/lit16 v6, v6, 0x69bb
+
+    const v7, 0x790f4cba
+
+    xor-int/2addr v6, v7
+
+    const v7, 0x57e6e56d
+
+    goto/16 :goto_26
+
+    :cond_b2
+    const-string v5, "\u06e2\u06d7"
+
+    invoke-static {v5}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v4
+
+    xor-int v6, v5, v3
+
+    mul-int/lit16 v6, v6, -0x995
+
+    const v7, -0x293a366c
+
+    xor-int/2addr v6, v7
+
+    const v7, 0x1f2c803b
+
+    goto/16 :goto_26
+
+    :sswitch_c6
+    sget v5, Ll/ۘۤ;->ۖ֡֡:I
+
+    if-ltz v5, :cond_cc
+
+    goto/16 :goto_1ad
+
+    :cond_cc
+    const-string v5, "\u1a74\u0736"
+
+    invoke-static {v5}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v4
+
+    xor-int v6, v5, v3
+
+    mul-int/lit16 v6, v6, 0x6c25
+
+    const v7, 0x1af51c77
+
+    xor-int/2addr v6, v7
+
+    const v7, -0x54c3989e
+
+    goto/16 :goto_26
+
+    :sswitch_e0
+    invoke-static {}, Ll/۠;->ۡۤۘ()I
+
+    sget v5, Ll/ۙۙ;->ۛ᩺ܳ:I
+
+    if-gtz v5, :cond_1ad
+
+    goto/16 :goto_17c
+
+    :sswitch_e9
+    sget v5, Ll/֫۬;->ۗ֫ۖ:I
+
+    if-ltz v5, :cond_ef
+
+    goto/16 :goto_1ad
+
+    :cond_ef
+    const-string v5, "\u1a77\u06e0"
+
+    invoke-static {v5}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v3
+
+    xor-int v6, v5, v4
+
+    mul-int/lit16 v6, v6, -0x9a9
+
+    const v7, -0x318da58f
+
+    xor-int/2addr v6, v7
+
+    const v7, 0x2ad8cef0
+
+    goto/16 :goto_26
+
+    :sswitch_103
+    const/4 v0, 0x0
+
+    invoke-static {v0}, Landroid/content/res/ColorStateList;->valueOf(I)Landroid/content/res/ColorStateList;
+
+    move-result-object v1
+
+    sget-boolean v5, Ll/ܺ;->ۚۡܺ:Z
+
+    if-nez v5, :cond_10e
+
+    goto/16 :goto_1c3
+
+    :cond_10e
+    const-string v5, "\u06d6\u1a76"
+
+    invoke-static {v5}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v4
+
+    xor-int v6, v5, v3
+
+    mul-int/lit16 v6, v6, 0x2c2f
+
+    const v7, -0x416f5bfd
+
+    xor-int/2addr v6, v7
+
+    const v7, 0x59ed5118
+
+    goto/16 :goto_26
+
+    :sswitch_122
+    sget v5, Ll/ۙۡ;->ܶ֫ۜ:I
+
+    if-gtz v5, :cond_128
+
+    goto/16 :goto_1c3
+
+    :cond_128
+    const-string v5, "\u1a79\u06dc"
+
+    invoke-static {v5}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v3
+
+    xor-int v6, v5, v4
+
+    mul-int/lit16 v6, v6, 0x1a49
+
+    const v7, -0x7eb29b81
+
+    xor-int/2addr v6, v7
+
+    const v7, 0x26b76e06
+
+    goto/16 :goto_26
+
+    :sswitch_13c
+    sget v5, Ll/ۘۖ;->ۤۙ᩻:I
+
+    if-gtz v5, :cond_141
+
+    goto :goto_1ad
+
+    :cond_141
+    const-string v5, "\u1a79\u06df"
+
+    invoke-static {v5}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v3
+
+    xor-int v6, v5, v4
+
+    mul-int/lit16 v6, v6, -0x7acd
+
+    const v7, -0xeb584d3
+
+    xor-int/2addr v6, v7
+
+    const v7, -0xbcc1542
+
+    goto/16 :goto_26
+
+    :sswitch_155
+    invoke-static {}, Ll/ۙۡ;->ۢܳܽ()I
+
+    move-result v5
+
+    if-lez v5, :cond_15c
+
+    goto :goto_1ad
+
+    :cond_15c
+    :goto_15c
+    const-string v5, "\u1a7b\u06e7"
+
+    invoke-static {v5}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v5
+
+    add-int/2addr v5, v4
+
+    mul-int/lit8 v5, v5, 0x1d
+
+    xor-int v6, v5, v3
+
+    mul-int/lit16 v6, v6, -0x69d1
+
+    const v7, -0x175c0ddc
+
+    xor-int/2addr v6, v7
+
+    const v7, -0x3c4e8ab9
+
+    goto/16 :goto_26
+
+    :sswitch_172
+    invoke-static {}, Ll/ۗܽ;->ܶ᩻ܿ()I
+
+    goto :goto_17c
+
+    :sswitch_176
+    invoke-static {}, Ll/ۙۛ;->۟᩸᩹()Z
+
+    move-result v5
+
+    if-nez v5, :cond_192
+
+    :goto_17c
+    const-string v5, "\u1a76\u1a78"
+
+    invoke-static {v5}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v5
+
+    add-int/2addr v5, v3
+
+    mul-int/lit8 v5, v5, 0x37
+
+    xor-int v6, v5, v4
+
+    mul-int/lit16 v6, v6, 0x171
+
+    const v7, -0x2b45550b
+
+    xor-int/2addr v6, v7
+
+    const v7, -0x176629f2
+
+    goto/16 :goto_26
+
+    :cond_192
+    const-string v5, "\u06dc\u06d9"
+
+    invoke-static {v5}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v4
+
+    xor-int v6, v5, v3
+
+    mul-int/lit16 v6, v6, -0x3efd
+
+    const v7, -0x74deb4a4
+
+    xor-int/2addr v6, v7
+
+    const v7, 0x40cd4c72
+
+    goto/16 :goto_26
+
+    :sswitch_1a6
+    invoke-static {}, Ll/֨۬;->ۚۡۗ()I
+
+    sget v5, Ll/ۗۖ;->ۨ۬ܶ:I
+
+    if-nez v5, :cond_1c3
+
+    :cond_1ad
+    :goto_1ad
+    const-string v5, "\u06d6\u1a73"
+
+    invoke-static {v5}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v4
+
+    mul-int/lit8 v5, v5, 0x3f
+
+    xor-int v6, v5, v3
+
+    mul-int/lit16 v6, v6, 0x4e1f
+
+    const v7, -0x2926fad5
+
+    xor-int/2addr v6, v7
+
+    const v7, -0x77ba802e
+
+    goto/16 :goto_26
+
+    :cond_1c3
+    :goto_1c3
+    const-string v5, "\u073f\u05ab"
+
+    invoke-static {v5}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v3
+
+    xor-int v6, v5, v4
+
+    mul-int/lit16 v6, v6, 0x1655
+
+    const v7, 0x630cb9d8
+
+    xor-int/2addr v6, v7
+
+    const v7, 0x7c00bff7
+
+    goto/16 :goto_26
+
+    nop
+
+    :sswitch_data_1d8
+    .sparse-switch
+        -0x762868b0 -> :sswitch_1a6
+        -0x6d6759e4 -> :sswitch_176
+        -0x6c0305f8 -> :sswitch_172
+        -0x5513a172 -> :sswitch_155
+        -0x53600a8e -> :sswitch_13c
+        -0x532de50c -> :sswitch_122
+        -0x51e5ac2e -> :sswitch_172
+        -0x4a0dcd7d -> :sswitch_13c
+        -0x48392b84 -> :sswitch_155
+        -0x3aa6cca6 -> :sswitch_103
+        -0x34aceb88 -> :sswitch_e9
+        -0x33f879f6 -> :sswitch_e0
+        -0x33ba7fc9 -> :sswitch_103
+        -0x2474419b -> :sswitch_1a6
+        -0x196eb568 -> :sswitch_c6
+        -0x17b2464f -> :sswitch_122
+        -0x11118cf0 -> :sswitch_94
+        -0xfa7ad50 -> :sswitch_76
+        -0xccc2e0b -> :sswitch_6f
+        -0x3c80d74 -> :sswitch_176
+        0x50b62fa -> :sswitch_56
+        0x7b99488 -> :sswitch_6f
+        0x1b760d8b -> :sswitch_56
+        0x22dcd60d -> :sswitch_e9
+        0x2a355d06 -> :sswitch_94
+        0x31b1563a -> :sswitch_76
+        0x32f73f8e -> :sswitch_c6
+        0x4720d1db -> :sswitch_3d
+        0x52657490 -> :sswitch_3d
+        0x7c41aecc -> :sswitch_e0
+    .end sparse-switch
+
+    :array_252
+    .array-data 2
+        0xdccs
+        0x1afbs
+        0x1aefs
+        0x1aees
+        0x1af5s
+        0x1ac5s
+        0x1ae9s
+        0x1aeds
+        0x1af3s
+        0x1aees
+        0x1af9s
+        0x1af2s
+        0x1ac5s
+        0x1aees
+        0x1af2s
+        0x1affs
+        0x1af7s
+        0x1affs
+        0x1ac5s
+        0x1aeds
+        0x1af3s
+        0x1aees
+        0x1af2s
+        0x1ac5s
+        0x1ae9s
+        0x1ae3s
+        0x1ae9s
+        0x1aees
+        0x1affs
+        0x1af7s
+        0x1475s
+        0x7194s
+        0x7188s
+        0x7185s
+        0x718ds
+        0x7185s
+        0x71bfs
+        0x7184s
+        0x7181s
+        0x7192s
+        0x718bs
+        0xcb6s
+        -0x4610s
+        -0x4614s
+        -0x461fs
+        -0x4617s
+        -0x461fs
+        -0x4625s
+        -0x4620s
+        -0x461bs
+        -0x460as
+        -0x4611s
+        -0x461bs
+        -0x460fs
+        -0x4610s
+        -0x4615s
+        -0x4625s
+        -0x4609s
+        -0x460ds
+        -0x4613s
+        -0x4610s
+        -0x4619s
+        -0x4614s
+        -0x4625s
+        -0x4610s
+        -0x4614s
+        -0x461fs
+        -0x4617s
+        -0x461fs
+        -0x4625s
+        -0x460ds
+        -0x4613s
+        -0x4610s
+        -0x4614s
+        -0x4625s
+        -0x4609s
+        -0x4603s
+        -0x4609s
+        -0x4610s
+        -0x461fs
+        -0x4617s
+        0x1df8s
+        0x5b01s
+        0x5b1ds
+        0x5b10s
+        0x5b18s
+        0x5b10s
+        0x5b2as
+        0x5b11s
+        0x5b14s
+        0x5b07s
+        0x5b1es
+    .end array-data
+.end method
+
+.method public static ֨(Landroid/content/res/Configuration;)V
+    .registers 1
+
+    invoke-static {p0}, Ll/᩸ܺ۫;->֫(Landroid/content/res/Configuration;)Z
+
+    move-result p0
+
+    sput-boolean p0, Ll/᩸ܺ۫;->֨֫:Z
+
+    invoke-static {}, Ll/᩸ܺ۫;->֫()V
+
+    return-void
+.end method
+
+.method public static ֨()Z
+    .registers 19
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x0
+
+    const/4 v8, 0x0
+
+    const/4 v9, 0x0
+
+    const/4 v10, 0x0
+
+    const/4 v11, 0x0
+
+    const/4 v12, 0x0
+
+    const v13, 0x4cdb3ae
+
+    sget v14, Ll/֨ܶ;->֨ۚ᩷:I
+
+    sget v15, Ll/֫ۢ;->᩻ۙۗ:I
+
+    const-string v16, "\u06d8\u06e7"
+
+    invoke-static/range {v16 .. v16}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v16
+
+    xor-int v16, v16, v15
+
+    mul-int/lit8 v16, v16, 0x19
+
+    xor-int v0, v16, v14
+
+    mul-int/lit16 v0, v0, 0x23ab
+
+    const v18, 0x44ecca63
+
+    xor-int v0, v0, v18
+
+    const v18, -0x5d1c46bb
+
+    xor-int v16, v16, v18
+
+    move-object/from16 v18, v1
+
+    move-object v11, v10
+
+    move/from16 v17, v16
+
+    const/4 v1, 0x0
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x0
+
+    const/4 v8, 0x0
+
+    const/4 v9, 0x0
+
+    const/4 v10, 0x0
+
+    const/4 v12, 0x0
+
+    const/4 v13, 0x0
+
+    const v16, 0x4cdb3ae
+
+    :goto_3e
+    xor-int v2, v16, v14
+
+    mul-int/lit16 v2, v2, -0x4a19
+
+    shr-int/lit8 v2, v2, 0x1f
+
+    and-int/2addr v0, v2
+
+    xor-int v16, v17, v0
+
+    sparse-switch v16, :sswitch_data_266
+
+    const v0, 0x877a
+
+    const v10, 0x877a
+
+    goto/16 :goto_f8
+
+    :sswitch_52
+    invoke-static {}, Ll/֫᩻;->ᩴᩳܶ()I
+
+    invoke-static {}, Ll/ۘܽ;->ۖ۟᩹()I
+
+    move-result v0
+
+    if-eqz v0, :cond_8d
+
+    goto/16 :goto_145
+
+    :sswitch_5d
+    invoke-static {}, Ll/֫᩻;->ᩴᩳܶ()I
+
+    move-result v0
+
+    if-gez v0, :cond_205
+
+    goto/16 :goto_145
+
+    :sswitch_65
+    invoke-static {}, Ll/۠;->ۡۤۘ()I
+
+    sget v0, Ll/֡᩺;->ܿ᩸۟:I
+
+    if-gez v0, :cond_1d5
+
+    goto/16 :goto_145
+
+    :sswitch_6e
+    invoke-static {}, Ll/ۘۖ;->᩻ᩳ֨()I
+
+    goto/16 :goto_145
+
+    :sswitch_73
+    invoke-static {}, Ll/ۙ֨;->۬۫ܿ()I
+
+    invoke-static {}, Ll/֡ܶ;->ܽ۠ۢ()I
+
+    const/4 v0, 0x0
+
+    return v0
+
+    :sswitch_7b
+    invoke-static {v11, v12, v13, v10}, Ll/ۖۙ;->۟ܳۙ([SIII)Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v2, 0x1
+
+    invoke-interface {v1, v0, v2}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    return v0
+
+    :sswitch_85
+    const/16 v13, 0x1d
+
+    invoke-static {}, Ll/ۗۙ;->ܺᩳ᩶()I
+
+    move-result v0
+
+    if-ltz v0, :cond_a4
+
+    :cond_8d
+    const-string v0, "\u06d6\u06ec"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int/2addr v0, v14
+
+    mul-int/lit8 v0, v0, -0x6f
+
+    xor-int v2, v0, v15
+
+    mul-int/lit16 v2, v2, -0x6ca1
+
+    const v17, -0x1edc3850
+
+    xor-int v2, v2, v17
+
+    const v17, 0x392d9b89
+
+    goto/16 :goto_260
+
+    :cond_a4
+    const-string v0, "\u1a7b\u1a75"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int/2addr v0, v14
+
+    xor-int v2, v0, v15
+
+    mul-int/lit16 v2, v2, -0x424b
+
+    const v17, -0x6c6d2284
+
+    xor-int v2, v2, v17
+
+    const v17, 0x11ca3767
+
+    goto/16 :goto_260
+
+    :sswitch_b9
+    const/4 v12, 0x1
+
+    sget v0, Ll/۠;->۫֫ۤ:I
+
+    if-gtz v0, :cond_c0
+
+    goto/16 :goto_145
+
+    :cond_c0
+    const-string v0, "\u05ab\u06df"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int/2addr v0, v15
+
+    xor-int v2, v0, v14
+
+    mul-int/lit16 v2, v2, 0x6647
+
+    const v17, -0xed93c2d
+
+    xor-int v2, v2, v17
+
+    const v17, -0x47194db9    # -1.10004614E-4f
+
+    goto/16 :goto_260
+
+    :sswitch_d5
+    sget-object v1, Ll/ۗ֨ۨ;->᩵:Landroid/content/SharedPreferences;
+
+    sget-object v11, Ll/᩸ܺ۫;->ܺܳۖ:[S
+
+    sget v0, Ll/ۙ֨;->ۚ֨᩶:I
+
+    if-gtz v0, :cond_df
+
+    goto/16 :goto_1d5
+
+    :cond_df
+    const-string v0, "\u06e8\u06eb"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int/2addr v0, v14
+
+    xor-int v2, v0, v15
+
+    mul-int/lit16 v2, v2, 0x57fd
+
+    const v17, -0x42521efc
+
+    xor-int v2, v2, v17
+
+    const v17, -0x4c081656
+
+    goto/16 :goto_260
+
+    :sswitch_f4
+    const/16 v0, 0x1a9a
+
+    const/16 v10, 0x1a9a
+
+    :goto_f8
+    const-string v0, "\u1a74\u06e7"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int/2addr v0, v15
+
+    xor-int v2, v0, v14
+
+    mul-int/lit16 v2, v2, 0x3a5d
+
+    const v17, -0x13c53bff
+
+    xor-int v2, v2, v17
+
+    const v17, 0x3325e4bc
+
+    goto/16 :goto_260
+
+    :sswitch_10d
+    mul-int v0, v9, v9
+
+    sub-int v0, v7, v0
+
+    if-gez v0, :cond_128
+
+    const-string v0, "\u06d8\u1a77"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int/2addr v0, v14
+
+    xor-int v2, v0, v15
+
+    mul-int/lit16 v2, v2, 0x1e43
+
+    const v17, 0x723393a7
+
+    xor-int v2, v2, v17
+
+    const v17, -0x6d76a088
+
+    goto/16 :goto_260
+
+    :cond_128
+    const-string v0, "\u0733\u06d7"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int/2addr v0, v14
+
+    xor-int v2, v0, v15
+
+    mul-int/lit16 v2, v2, -0x4d5
+
+    const v17, 0x352856b
+
+    xor-int v2, v2, v17
+
+    const v17, 0x25c3d9f
+
+    goto/16 :goto_260
+
+    :sswitch_13d
+    add-int v9, v4, v8
+
+    invoke-static {}, Ll/ۗۖ;->᩻ۢۢ()Z
+
+    move-result v0
+
+    if-nez v0, :cond_15d
+
+    :goto_145
+    const-string v0, "\u1a78\u06d9"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    sub-int v0, v15, v0
+
+    mul-int/lit8 v0, v0, 0x15
+
+    xor-int v2, v0, v14
+
+    mul-int/lit16 v2, v2, -0x32d
+
+    const v17, -0x2f7f9455
+
+    xor-int v2, v2, v17
+
+    const v17, 0x291b5e3b
+
+    goto/16 :goto_260
+
+    :cond_15d
+    const-string v0, "\u0736\u0730"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int/2addr v0, v15
+
+    xor-int v2, v0, v14
+
+    mul-int/lit16 v2, v2, 0x2fb9
+
+    const v17, 0x6520381e
+
+    xor-int v2, v2, v17
+
+    const v17, 0x3d6f555b
+
+    goto/16 :goto_260
+
+    :sswitch_172
+    add-int v7, v6, v6
+
+    const/16 v8, 0xa4d
+
+    sget v0, Ll/֫ۢ;->᩻ۙۗ:I
+
+    if-ltz v0, :cond_17c
+
+    goto/16 :goto_236
+
+    :cond_17c
+    const-string v0, "\u05a1\u1a7b"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int/2addr v0, v15
+
+    xor-int v2, v0, v14
+
+    mul-int/lit16 v2, v2, 0x518d
+
+    const v17, -0x39d0b34c
+
+    xor-int v2, v2, v17
+
+    const v17, 0x1524ab3d
+
+    goto/16 :goto_260
+
+    :sswitch_191
+    const v0, 0x6a1b29
+
+    add-int v6, v5, v0
+
+    sget v0, Ll/ۙۚ;->᩹᩶۬:I
+
+    if-gtz v0, :cond_19c
+
+    goto/16 :goto_236
+
+    :cond_19c
+    const-string v0, "\u06eb\u1a78"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    add-int/2addr v0, v14
+
+    mul-int/lit8 v0, v0, -0x29
+
+    xor-int v2, v0, v15
+
+    mul-int/lit16 v2, v2, -0x27bb
+
+    const v17, 0x76b42329
+
+    xor-int v2, v2, v17
+
+    const v17, -0xd9f36df
+
+    goto/16 :goto_260
+
+    :sswitch_1b3
+    mul-int v5, v4, v4
+
+    sget-boolean v0, Ll/֨۬;->ܳܶ᩵:Z
+
+    if-eqz v0, :cond_1ba
+
+    goto :goto_205
+
+    :cond_1ba
+    const-string v0, "\u06dc\u1a7a"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int/2addr v0, v15
+
+    xor-int v2, v0, v14
+
+    mul-int/lit16 v2, v2, 0x2709
+
+    const v17, -0x382f9382
+
+    xor-int v2, v2, v17
+
+    const v17, 0x14941284
+
+    goto/16 :goto_260
+
+    :sswitch_1cf
+    aget-short v4, v18, v3
+
+    sget v0, Ll/ۗ᩺;->ܽ᩸۟:I
+
+    if-eqz v0, :cond_1ea
+
+    :cond_1d5
+    :goto_1d5
+    const-string v0, "\u1a79\u06e7"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int/2addr v0, v14
+
+    xor-int v2, v0, v15
+
+    mul-int/lit16 v2, v2, 0x3703
+
+    const v17, -0x2611ca5d
+
+    xor-int v2, v2, v17
+
+    const v17, -0x5c73ecd2
+
+    goto/16 :goto_260
+
+    :cond_1ea
+    const-string v0, "\u06e7\u05a1"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    sub-int v0, v14, v0
+
+    mul-int/lit8 v0, v0, 0x41
+
+    xor-int v2, v0, v15
+
+    mul-int/lit16 v2, v2, 0x1765
+
+    const v17, -0x2ac04f62
+
+    xor-int v2, v2, v17
+
+    const v17, -0x3ba3113e
+
+    goto :goto_260
+
+    :sswitch_201
+    sget v0, Ll/ۙۡ;->ܶ֫ۜ:I
+
+    if-gtz v0, :cond_219
+
+    :cond_205
+    :goto_205
+    const-string v0, "\u0730\u0733"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int/2addr v0, v15
+
+    xor-int v2, v0, v14
+
+    mul-int/lit16 v2, v2, 0x667f
+
+    const v17, -0x5ceddd30
+
+    xor-int v2, v2, v17
+
+    const v17, -0x648d37af
+
+    goto :goto_260
+
+    :cond_219
+    const-string v0, "\u06e8\u06dc"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int/2addr v0, v15
+
+    xor-int v2, v0, v14
+
+    mul-int/lit16 v2, v2, 0x424b
+
+    const v17, 0x3ccdbc75
+
+    xor-int v2, v2, v17
+
+    const v17, 0x779c7889
+
+    goto :goto_260
+
+    :sswitch_22d
+    sget-object v18, Ll/᩸ܺ۫;->ܺܳۖ:[S
+
+    const/4 v3, 0x0
+
+    invoke-static {}, Ll/ۗۙ;->ܺᩳ᩶()I
+
+    move-result v0
+
+    if-ltz v0, :cond_24a
+
+    :goto_236
+    const-string v0, "\u05a8\u1a78"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int/2addr v0, v15
+
+    xor-int v2, v0, v14
+
+    mul-int/lit16 v2, v2, -0x377d
+
+    const v17, -0x2671461
+
+    xor-int v2, v2, v17
+
+    const v17, -0x6b428015
+
+    goto :goto_260
+
+    :cond_24a
+    const-string v0, "\u06e7\u1a78"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    sub-int v0, v14, v0
+
+    mul-int/lit8 v0, v0, -0x23
+
+    xor-int v2, v0, v15
+
+    mul-int/lit16 v2, v2, 0x51b3
+
+    const v17, -0x38f5bf
+
+    xor-int v2, v2, v17
+
+    const v17, -0x59cad963
+
+    :goto_260
+    xor-int v17, v0, v17
+
+    move v0, v2
+
+    goto/16 :goto_3e
+
+    nop
+
+    :sswitch_data_266
+    .sparse-switch
+        -0x7a2fb7fa -> :sswitch_1cf
+        -0x6e1d071d -> :sswitch_172
+        -0x5dc9e987 -> :sswitch_b9
+        -0x52da62c6 -> :sswitch_5d
+        -0x4eef5c49 -> :sswitch_1b3
+        -0x3e95cdcc -> :sswitch_d5
+        -0x3e67ceab -> :sswitch_22d
+        -0x36ef26e7 -> :sswitch_73
+        -0x31fc107b -> :sswitch_1b3
+        -0x30dca066 -> :sswitch_10d
+        -0x24aa2192 -> :sswitch_5d
+        -0x1edd99a0 -> :sswitch_7b
+        -0x1a058c77 -> :sswitch_1cf
+        -0x1934df46 -> :sswitch_f4
+        -0x1927ee1f -> :sswitch_191
+        -0x18977044 -> :sswitch_13d
+        -0xaa17ce4 -> :sswitch_7b
+        0x2bd0141 -> :sswitch_52
+        0x99c0828 -> :sswitch_13d
+        0xb92d311 -> :sswitch_22d
+        0x196caf6d -> :sswitch_201
+        0x1d4a0117 -> :sswitch_172
+        0x28dcf45e -> :sswitch_6e
+        0x336ad1de -> :sswitch_65
+        0x429a98cb -> :sswitch_73
+        0x4718d381 -> :sswitch_6e
+        0x4aaae8a8 -> :sswitch_85
+        0x4c5a8d64 -> :sswitch_10d
+        0x4dbd5e1d -> :sswitch_201
+        0x5760cf88 -> :sswitch_b9
+        0x62eddf59 -> :sswitch_85
+        0x66f15a40 -> :sswitch_52
+        0x693ec229 -> :sswitch_65
+        0x6bb01650 -> :sswitch_d5
+        0x6ea3111b -> :sswitch_f4
+        0x71866bfb -> :sswitch_191
+    .end sparse-switch
+.end method
+
+.method public static ֨(Landroid/content/res/Configuration;I)Z
+    .registers 12
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    const v4, -0x3c416149
+
+    sget v5, Ll/ۖۙ;->᩷ۗۢ:I
+
+    sget v6, Ll/ۗ᩻;->᩹۫ᩳ:I
+
+    const-string v7, "\u1a73\u05a8"
+
+    invoke-static {v7}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v7
+
+    sub-int v7, v5, v7
+
+    mul-int/lit8 v7, v7, 0x6d
+
+    xor-int v8, v7, v6
+
+    mul-int/lit16 v8, v8, 0x5ffd
+
+    const v9, 0x6fe872df
+
+    xor-int/2addr v8, v9
+
+    const v9, -0x7a9e7016
+
+    :goto_20
+    xor-int/2addr v7, v9
+
+    :goto_21
+    xor-int/2addr v4, v6
+
+    mul-int/lit16 v4, v4, -0x6a1b
+
+    shr-int/lit8 v4, v4, 0x1f
+
+    and-int/2addr v4, v8
+
+    xor-int/2addr v4, v7
+
+    sparse-switch v4, :sswitch_data_2e4
+
+    const/4 v3, 0x0
+
+    goto/16 :goto_143
+
+    :sswitch_2e
+    invoke-static {}, Ll/ۘۜ;->᩸۫֨()I
+
+    sget v7, Ll/֫᩷;->ᩳ۫ۖ:I
+
+    if-gez v7, :cond_37
+
+    goto/16 :goto_2b9
+
+    :cond_37
+    const-string v7, "\u073d\u1a7b"
+
+    invoke-static {v7}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v7
+
+    xor-int/2addr v7, v6
+
+    xor-int v8, v7, v5
+
+    mul-int/lit16 v8, v8, 0x4d65
+
+    const v9, -0x111acfca
+
+    xor-int/2addr v8, v9
+
+    const v9, -0x5cd8ed5
+
+    goto :goto_20
+
+    :sswitch_4a
+    sget v7, Ll/֨᩸;->۬ۙۗ:I
+
+    if-gtz v7, :cond_50
+
+    goto/16 :goto_286
+
+    :cond_50
+    const-string v7, "\u073a\u0736"
+
+    invoke-static {v7}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v7
+
+    xor-int/2addr v7, v6
+
+    xor-int v8, v7, v5
+
+    mul-int/lit16 v8, v8, -0x61f
+
+    const v9, -0x45e38ff0
+
+    xor-int/2addr v8, v9
+
+    const v9, 0x9d30cd9
+
+    goto :goto_20
+
+    :sswitch_63
+    invoke-static {}, Ll/ۗۙ;->ܺᩳ᩶()I
+
+    sget v7, Ll/֫᩻;->۠ۗ֨:I
+
+    if-gez v7, :cond_286
+
+    goto/16 :goto_2b9
+
+    :sswitch_6c
+    invoke-static {}, Ll/ۗۙ;->ܺᩳ᩶()I
+
+    invoke-static {}, Ll/ۘ᩵;->ᩳۛ᩺()I
+
+    goto/16 :goto_2b9
+
+    :sswitch_74
+    invoke-static {}, Ll/ۘۜ;->᩸۫֨()I
+
+    invoke-static {}, Ll/ۗᩴ;->ۘܿܺ()Z
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :sswitch_7c
+    sget-boolean v3, Ll/᩸ܺ۫;->֫֫:Z
+
+    goto/16 :goto_143
+
+    :sswitch_80
+    const/4 v3, 0x1
+
+    goto/16 :goto_143
+
+    :sswitch_83
+    const/4 v7, 0x2
+
+    if-eq p1, v7, :cond_9b
+
+    const-string v7, "\u06e8\u1a73"
+
+    invoke-static {v7}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v7
+
+    add-int/2addr v7, v6
+
+    mul-int/lit8 v7, v7, -0x47
+
+    xor-int v8, v7, v5
+
+    mul-int/lit16 v8, v8, 0x39e9
+
+    const v9, -0x45716147
+
+    xor-int/2addr v8, v9
+
+    const v9, 0x42261fc5
+
+    goto :goto_20
+
+    :cond_9b
+    const-string v7, "\u06e0\u06eb"
+
+    invoke-static {v7}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v7
+
+    xor-int/2addr v7, v5
+
+    mul-int/lit8 v7, v7, -0xb
+
+    xor-int v8, v7, v6
+
+    mul-int/lit16 v8, v8, -0x711d
+
+    const v9, -0xa0fecbc
+
+    xor-int/2addr v8, v9
+
+    const v9, 0x4ebc9522
+
+    goto/16 :goto_20
+
+    :sswitch_b1
+    return v2
+
+    :sswitch_b2
+    return v1
+
+    :sswitch_b3
+    if-eq p1, v2, :cond_cc
+
+    const-string v7, "\u1a7a\u1a7a"
+
+    invoke-static {v7}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v7
+
+    sub-int v7, v6, v7
+
+    mul-int/lit8 v7, v7, 0x4f
+
+    xor-int v8, v7, v5
+
+    mul-int/lit16 v8, v8, -0x1751
+
+    const v9, -0x4aafce24
+
+    xor-int/2addr v8, v9
+
+    const v9, -0x42e4e7d
+
+    goto/16 :goto_20
+
+    :cond_cc
+    const-string v7, "\u1a77\u073a"
+
+    invoke-static {v7}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v7
+
+    sub-int v7, v6, v7
+
+    mul-int/lit8 v7, v7, 0x79
+
+    xor-int v8, v7, v5
+
+    mul-int/lit16 v8, v8, -0x103b
+
+    const v9, 0x42c016ad
+
+    xor-int/2addr v8, v9
+
+    const v9, 0x612543e8
+
+    goto/16 :goto_20
+
+    :sswitch_e3
+    invoke-static {p0}, Ll/᩸ܺ۫;->֫(Landroid/content/res/Configuration;)Z
+
+    move-result v3
+
+    goto :goto_143
+
+    :sswitch_e8
+    if-ne v0, v3, :cond_fe
+
+    const-string v7, "\u1a7a\u06e0"
+
+    invoke-static {v7}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v7
+
+    xor-int/2addr v7, v5
+
+    xor-int v8, v7, v6
+
+    mul-int/lit16 v8, v8, -0x511f
+
+    const v9, 0x4a5c2ebf    # 3607471.8f
+
+    xor-int/2addr v8, v9
+
+    const v9, -0x52efc3bc
+
+    goto/16 :goto_20
+
+    :cond_fe
+    const-string v7, "\u06d7\u05a8"
+
+    invoke-static {v7}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v7
+
+    xor-int/2addr v7, v6
+
+    xor-int v8, v7, v5
+
+    mul-int/lit16 v8, v8, 0x51d9
+
+    const v9, -0x3fbe6bdf
+
+    xor-int/2addr v8, v9
+
+    const v9, 0x12e66f85
+
+    goto/16 :goto_20
+
+    :sswitch_112
+    const/4 v7, -0x1
+
+    if-eq p1, v7, :cond_12b
+
+    const-string v7, "\u06e4\u06da"
+
+    invoke-static {v7}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v7
+
+    xor-int/2addr v7, v5
+
+    mul-int/lit8 v7, v7, -0x3
+
+    xor-int v8, v7, v6
+
+    mul-int/lit16 v8, v8, -0x3a97
+
+    const v9, -0x46511946
+
+    xor-int/2addr v8, v9
+
+    const v9, 0x242264c4
+
+    goto/16 :goto_20
+
+    :cond_12b
+    const-string v7, "\u06d8\u06d7"
+
+    invoke-static {v7}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v7
+
+    xor-int/2addr v7, v6
+
+    mul-int/lit8 v7, v7, 0x2b
+
+    xor-int v8, v7, v5
+
+    mul-int/lit16 v8, v8, 0x599d
+
+    const v9, -0x2d13713a
+
+    xor-int/2addr v8, v9
+
+    const v9, -0x5ca69e79
+
+    goto/16 :goto_20
+
+    :sswitch_141
+    sget-boolean v3, Ll/᩸ܺ۫;->֫֫:Z
+
+    :goto_143
+    const-string v7, "\u06dc\u1a7b"
+
+    invoke-static {v7}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v7
+
+    sub-int v7, v5, v7
+
+    mul-int/lit8 v7, v7, 0x39
+
+    xor-int v8, v7, v6
+
+    mul-int/lit16 v8, v8, -0x15a5
+
+    const v9, 0x57c6d74
+
+    xor-int/2addr v8, v9
+
+    const v9, -0x4c63e54e
+
+    goto/16 :goto_20
+
+    :sswitch_15a
+    const/16 v1, -0x64
+
+    const/4 v2, 0x0
+
+    const/4 v7, 0x1
+
+    if-eq p1, v1, :cond_175
+
+    const-string v1, "\u06d7\u1a78"
+
+    invoke-static {v1}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v1
+
+    xor-int/2addr v1, v6
+
+    mul-int/lit8 v1, v1, -0x7f
+
+    xor-int v8, v1, v5
+
+    mul-int/lit16 v8, v8, 0x480d
+
+    const v9, -0x55ce6542
+
+    xor-int/2addr v8, v9
+
+    const v9, -0x3189190e
+
+    goto :goto_189
+
+    :cond_175
+    const-string v1, "\u0736\u06eb"
+
+    invoke-static {v1}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v1
+
+    add-int/2addr v1, v5
+
+    mul-int/lit8 v1, v1, -0x39
+
+    xor-int v8, v1, v6
+
+    mul-int/lit16 v8, v8, -0x23d5
+
+    const v9, 0x1ac80471
+
+    xor-int/2addr v8, v9
+
+    const v9, 0x11dbdf25
+
+    :goto_189
+    xor-int/2addr v1, v9
+
+    move v7, v1
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x1
+
+    goto/16 :goto_21
+
+    :sswitch_18f
+    invoke-static {p0}, Ll/᩸ܺ۫;->֫(Landroid/content/res/Configuration;)Z
+
+    move-result v0
+
+    sget v7, Ll/֫ۖ;->ۖ۬۠:I
+
+    if-ltz v7, :cond_198
+
+    goto :goto_1e9
+
+    :cond_198
+    const-string v7, "\u05a8\u1a77"
+
+    invoke-static {v7}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v7
+
+    sub-int v7, v6, v7
+
+    mul-int/lit8 v7, v7, 0x3d
+
+    xor-int v8, v7, v5
+
+    mul-int/lit16 v8, v8, -0x52cd
+
+    const v9, -0x6b9b1195
+
+    xor-int/2addr v8, v9
+
+    const v9, 0x6f011b73
+
+    goto/16 :goto_20
+
+    :sswitch_1af
+    sget v7, Ll/֫ۖ;->ۖ۬۠:I
+
+    if-ltz v7, :cond_1b5
+
+    goto/16 :goto_2b9
+
+    :cond_1b5
+    const-string v7, "\u06e4\u0733"
+
+    invoke-static {v7}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v7
+
+    xor-int/2addr v7, v5
+
+    xor-int v8, v7, v6
+
+    mul-int/lit16 v8, v8, -0x7f43
+
+    const v9, -0x7a01c67f
+
+    xor-int/2addr v8, v9
+
+    const v9, 0x6ea74007
+
+    goto/16 :goto_20
+
+    :sswitch_1c9
+    sget v7, Ll/ۖ۠;->ۖ᩷ۜ:I
+
+    if-ltz v7, :cond_1cf
+
+    goto/16 :goto_286
+
+    :cond_1cf
+    const-string v7, "\u06da\u0733"
+
+    invoke-static {v7}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v7
+
+    xor-int/2addr v7, v6
+
+    mul-int/lit8 v7, v7, 0x2f
+
+    xor-int v8, v7, v5
+
+    mul-int/lit16 v8, v8, 0x5583
+
+    const v9, 0x7ce81301
+
+    xor-int/2addr v8, v9
+
+    const v9, -0x5edc612
+
+    goto/16 :goto_20
+
+    :sswitch_1e5
+    sget v7, Ll/ۗ᩻;->᩹۫ᩳ:I
+
+    if-ltz v7, :cond_200
+
+    :goto_1e9
+    const-string v7, "\u06ec\u06eb"
+
+    invoke-static {v7}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v7
+
+    sub-int v7, v5, v7
+
+    mul-int/lit8 v7, v7, -0x5
+
+    xor-int v8, v7, v6
+
+    mul-int/lit16 v8, v8, 0x1ec1
+
+    const v9, 0x6b270b5a
+
+    xor-int/2addr v8, v9
+
+    const v9, 0x6edf938d
+
+    goto/16 :goto_20
+
+    :cond_200
+    const-string v7, "\u06dc\u05a1"
+
+    invoke-static {v7}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v7
+
+    xor-int/2addr v7, v5
+
+    xor-int v8, v7, v6
+
+    mul-int/lit16 v8, v8, 0x13b1
+
+    const v9, -0x7992cd60
+
+    xor-int/2addr v8, v9
+
+    const v9, 0x3e3734f5
+
+    goto/16 :goto_20
+
+    :sswitch_214
+    sget-boolean v7, Ll/ۗ᩶;->ۡܽ᩶:Z
+
+    if-nez v7, :cond_21a
+
+    goto/16 :goto_2b9
+
+    :cond_21a
+    const-string v7, "\u05ab\u06db"
+
+    invoke-static {v7}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v7
+
+    sub-int v7, v6, v7
+
+    mul-int/lit8 v7, v7, -0x2b
+
+    xor-int v8, v7, v5
+
+    mul-int/lit16 v8, v8, -0x654b
+
+    const v9, 0x2074b83
+
+    xor-int/2addr v8, v9
+
+    const v9, -0x3a40929c
+
+    goto/16 :goto_20
+
+    :sswitch_231
+    invoke-static {}, Ll/᩷;->ۘ֨ܶ()Z
+
+    move-result v7
+
+    if-nez v7, :cond_239
+
+    goto/16 :goto_2b9
+
+    :cond_239
+    const-string v7, "\u073f\u0733"
+
+    invoke-static {v7}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v7
+
+    sub-int v7, v5, v7
+
+    mul-int/lit8 v7, v7, 0x71
+
+    xor-int v8, v7, v6
+
+    mul-int/lit16 v8, v8, -0x34d
+
+    const v9, -0x10b70018
+
+    xor-int/2addr v8, v9
+
+    const v9, 0x6cc733a0
+
+    goto/16 :goto_20
+
+    :sswitch_250
+    sget-boolean v7, Ll/ۗᩴ;->ۤᩳ֫:Z
+
+    if-nez v7, :cond_255
+
+    goto :goto_2b9
+
+    :cond_255
+    const-string v7, "\u06ec\u06e0"
+
+    invoke-static {v7}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v7
+
+    xor-int/2addr v7, v6
+
+    xor-int v8, v7, v5
+
+    mul-int/lit16 v8, v8, 0x6771
+
+    const v9, -0x36aab659
+
+    xor-int/2addr v8, v9
+
+    const v9, -0x718b8fa4
+
+    goto/16 :goto_20
+
+    :sswitch_269
+    sget v7, Ll/֫ܿ;->ۛ۬ۖ:I
+
+    if-ltz v7, :cond_26e
+
+    goto :goto_286
+
+    :cond_26e
+    const-string v7, "\u06e7\u06da"
+
+    invoke-static {v7}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v7
+
+    xor-int/2addr v7, v5
+
+    xor-int v8, v7, v6
+
+    mul-int/lit16 v8, v8, 0x7775
+
+    const v9, 0x788999a6
+
+    xor-int/2addr v8, v9
+
+    const v9, 0x12c8471b
+
+    goto/16 :goto_20
+
+    :sswitch_282
+    sget-boolean v7, Ll/ܺ;->ۚۡܺ:Z
+
+    if-nez v7, :cond_29c
+
+    :cond_286
+    :goto_286
+    const-string v7, "\u073d\u06e1"
+
+    invoke-static {v7}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v7
+
+    add-int/2addr v7, v5
+
+    mul-int/lit8 v7, v7, 0xb
+
+    xor-int v8, v7, v6
+
+    mul-int/lit16 v8, v8, 0x3779
+
+    const v9, 0x27c95f42
+
+    xor-int/2addr v8, v9
+
+    const v9, -0x552f3a49
+
+    goto/16 :goto_20
+
+    :cond_29c
+    const-string v7, "\u073a\u1a7a"
+
+    invoke-static {v7}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v7
+
+    sub-int v7, v5, v7
+
+    mul-int/lit8 v7, v7, -0x23
+
+    xor-int v8, v7, v6
+
+    mul-int/lit16 v8, v8, 0x38af
+
+    const v9, 0x22921a79
+
+    xor-int/2addr v8, v9
+
+    const v9, -0x77309c39
+
+    goto/16 :goto_20
+
+    :sswitch_2b3
+    invoke-static {}, Ll/ۖܰ;->᩻ܳۧ()I
+
+    move-result v7
+
+    if-eqz v7, :cond_2cd
+
+    :goto_2b9
+    const-string v7, "\u1a77\u06df"
+
+    invoke-static {v7}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v7
+
+    xor-int/2addr v7, v5
+
+    xor-int v8, v7, v6
+
+    mul-int/lit16 v8, v8, 0x2bf
+
+    const v9, 0x4dafb5e8
+
+    xor-int/2addr v8, v9
+
+    const v9, -0x5d43860c
+
+    goto/16 :goto_20
+
+    :cond_2cd
+    const-string v7, "\u06d9\u073d"
+
+    invoke-static {v7}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v7
+
+    add-int/2addr v7, v6
+
+    mul-int/lit8 v7, v7, 0x45
+
+    xor-int v8, v7, v5
+
+    mul-int/lit16 v8, v8, -0x2a1b
+
+    const v9, 0x6ab8ee62
+
+    xor-int/2addr v8, v9
+
+    const v9, -0x72418fb1
+
+    goto/16 :goto_20
+
+    nop
+
+    :sswitch_data_2e4
+    .sparse-switch
+        -0x76d3fc05 -> :sswitch_1c9
+        -0x7559bb38 -> :sswitch_83
+        -0x712c130e -> :sswitch_250
+        -0x5a2c897d -> :sswitch_250
+        -0x519fcce1 -> :sswitch_74
+        -0x47db23ea -> :sswitch_e3
+        -0x41d5a5d9 -> :sswitch_214
+        -0x39f6d405 -> :sswitch_112
+        -0x317b9e7d -> :sswitch_214
+        -0x303d7790 -> :sswitch_112
+        -0x2ffe0e61 -> :sswitch_e8
+        -0x2afaac35 -> :sswitch_1e5
+        -0x26438e7d -> :sswitch_18f
+        -0x22001f84 -> :sswitch_1e5
+        -0x1c2adb5a -> :sswitch_1c9
+        -0x1494a457 -> :sswitch_18f
+        -0x11e0d51a -> :sswitch_63
+        -0x117755f9 -> :sswitch_b2
+        -0xad588c9 -> :sswitch_b2
+        -0x82abfd4 -> :sswitch_282
+        -0x82a21a5 -> :sswitch_7c
+        -0x78fd6ab -> :sswitch_141
+        -0x3c4893e -> :sswitch_2b3
+        -0x173f773 -> :sswitch_b3
+        0x2a72289 -> :sswitch_2e
+        0x8053e26 -> :sswitch_6c
+        0x11a96e94 -> :sswitch_2e
+        0x1466d821 -> :sswitch_15a
+        0x15a4aff7 -> :sswitch_74
+        0x1a08eaa9 -> :sswitch_b1
+        0x1a177a3f -> :sswitch_7c
+        0x1dfe4af6 -> :sswitch_4a
+        0x230e3d85 -> :sswitch_269
+        0x23a9bdee -> :sswitch_4a
+        0x28abeb6d -> :sswitch_b3
+        0x2b4f0565 -> :sswitch_141
+        0x318dbaf0 -> :sswitch_231
+        0x4932cc0e -> :sswitch_1af
+        0x4aea0838 -> :sswitch_b1
+        0x4c11d2d3 -> :sswitch_e3
+        0x4dbdb286 -> :sswitch_282
+        0x5498fc17 -> :sswitch_15a
+        0x69b86c2b -> :sswitch_231
+        0x6f687762 -> :sswitch_80
+        0x70e50b94 -> :sswitch_2b3
+        0x731afe02 -> :sswitch_63
+        0x746adba8 -> :sswitch_1af
+        0x74ede792 -> :sswitch_6c
+        0x769e8d7e -> :sswitch_e8
+        0x7cfbaaae -> :sswitch_83
+        0x7d2b0a4f -> :sswitch_80
+        0x7f9fadf8 -> :sswitch_269
+    .end sparse-switch
+.end method
+
+.method public static ֫(FF)F
+    .registers 8
+
+    const v0, -0x5abbe3e0
+
+    sget v1, Ll/֫۬;->ۗ֫ۖ:I
+
+    sget v2, Ll/ۘۖ;->ۤۙ᩻:I
+
+    const-string v3, "\u1a73\u06dc"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v1
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, -0x42db
+
+    const v5, -0x4f11e82d
+
+    xor-int/2addr v4, v5
+
+    const v5, 0x3dd9ec5
+
+    :goto_19
+    xor-int/2addr v3, v5
+
+    xor-int/2addr v0, v2
+
+    mul-int/lit16 v0, v0, 0x6393
+
+    shr-int/lit8 v0, v0, 0x1f
+
+    and-int/2addr v0, v4
+
+    xor-int/2addr v0, v3
+
+    sparse-switch v0, :sswitch_data_1fa
+
+    invoke-static {}, Ll/ۘۤ;->ۢۤ֡()I
+
+    sget v3, Ll/֫ܿ;->ۛ۬ۖ:I
+
+    if-gez v3, :cond_34
+
+    goto/16 :goto_19e
+
+    :sswitch_2d
+    invoke-static {}, Ll/ۗ᩻;->ۢ֡ᩳ()Z
+
+    sget v3, Ll/֫ۢ;->᩻ۙۗ:I
+
+    if-ltz v3, :cond_1cf
+
+    :cond_34
+    const-string v3, "\u06d8\u06df"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v1
+
+    mul-int/lit8 v3, v3, 0x63
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, 0x1217
+
+    const v5, -0x56bb563f
+
+    xor-int/2addr v4, v5
+
+    const v5, 0x4ed8f19a
+
+    goto :goto_19
+
+    :sswitch_49
+    sget v3, Ll/֡ܰ;->ۤܳܿ:I
+
+    if-lez v3, :cond_19e
+
+    goto/16 :goto_11f
+
+    :sswitch_4f
+    invoke-static {}, Ll/ۗ᩺;->۬ۢ֫()I
+
+    invoke-static {}, Ll/ۘܽ;->ۖ۟᩹()I
+
+    goto/16 :goto_11f
+
+    :sswitch_57
+    invoke-static {}, Ll/ۗۗ;->۟᩷ܺ()I
+
+    const/4 p0, 0x0
+
+    :sswitch_5b
+    return p0
+
+    :sswitch_5c
+    return p1
+
+    :sswitch_5d
+    sget-boolean v3, Ll/᩸ܺ۫;->֫֫:Z
+
+    if-eqz v3, :cond_77
+
+    const-string v3, "\u06e1\u073d"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    sub-int v3, v2, v3
+
+    mul-int/lit8 v3, v3, -0x1b
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, 0x62e9
+
+    const v5, 0x6b8c7a5a
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x5fa7fc3d
+
+    goto :goto_19
+
+    :cond_77
+    const-string v3, "\u1a79\u06d7"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v1
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, -0x3abd
+
+    const v5, -0x6d6727c4
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x9d6b01b
+
+    goto :goto_19
+
+    :sswitch_8a
+    invoke-static {}, Ll/ۙۡ;->ۢܳܽ()I
+
+    move-result v3
+
+    if-gtz v3, :cond_92
+
+    goto/16 :goto_16e
+
+    :cond_92
+    const-string v3, "\u05a8\u073f"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v2
+
+    mul-int/lit8 v3, v3, 0x9
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, 0x77c9
+
+    const v5, 0x1a6ed624
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x11d787ed
+
+    goto/16 :goto_19
+
+    :sswitch_a8
+    sget v3, Ll/ۗ᩺;->ܽ᩸۟:I
+
+    if-eqz v3, :cond_ae
+
+    goto/16 :goto_16e
+
+    :cond_ae
+    const-string v3, "\u0733\u06da"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    add-int/2addr v3, v1
+
+    mul-int/lit8 v3, v3, 0x6b
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, -0x6275
+
+    const v5, 0x39e0c4db
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x1a843954
+
+    goto/16 :goto_19
+
+    :sswitch_c4
+    sget v3, Ll/ۗ᩻;->᩹۫ᩳ:I
+
+    if-ltz v3, :cond_ca
+
+    goto/16 :goto_19e
+
+    :cond_ca
+    const-string v3, "\u06df\u073a"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v2
+
+    mul-int/lit8 v3, v3, 0x9
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, 0xd51
+
+    const v5, -0x3ef49b74
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x6c0361a1
+
+    goto/16 :goto_19
+
+    :sswitch_e0
+    sget v3, Ll/֡ۤ;->ۗ۫ۧ:I
+
+    if-ltz v3, :cond_e6
+
+    goto/16 :goto_19e
+
+    :cond_e6
+    const-string v3, "\u05a1\u1a74"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    sub-int v3, v1, v3
+
+    mul-int/lit8 v3, v3, 0x73
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, 0x1a39
+
+    const v5, 0x4ecac26c
+
+    xor-int/2addr v4, v5
+
+    const v5, -0xdc9b57f
+
+    goto/16 :goto_19
+
+    :sswitch_fd
+    invoke-static {}, Ll/ۗᩴ;->ۘܿܺ()Z
+
+    move-result v3
+
+    if-nez v3, :cond_105
+
+    goto/16 :goto_19e
+
+    :cond_105
+    const-string v3, "\u1a73\u06e0"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v2
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, 0x2e7d
+
+    const v5, 0x12f61ef2
+
+    xor-int/2addr v4, v5
+
+    const v5, 0x352f860e
+
+    goto/16 :goto_19
+
+    :sswitch_119
+    invoke-static {}, Ll/ۨ;->֡ۢ۬()I
+
+    move-result v3
+
+    if-eqz v3, :cond_136
+
+    :goto_11f
+    const-string v3, "\u1a74\u05a1"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    sub-int v3, v2, v3
+
+    mul-int/lit8 v3, v3, 0x4b
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, -0x3fdf
+
+    const v5, 0x73956de5
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x216b017f
+
+    goto/16 :goto_19
+
+    :cond_136
+    const-string v3, "\u073d\u06e2"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v1
+
+    mul-int/lit8 v3, v3, 0xb
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, -0x15cf
+
+    const v5, 0x2dd2e871
+
+    xor-int/2addr v4, v5
+
+    const v5, 0x37fae3ae
+
+    goto/16 :goto_19
+
+    :sswitch_14c
+    invoke-static {}, Ll/ۖۙ;->ۗۤ᩻()I
+
+    move-result v3
+
+    if-eqz v3, :cond_154
+
+    goto/16 :goto_1cf
+
+    :cond_154
+    const-string v3, "\u06e4\u06d7"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    add-int/2addr v3, v2
+
+    mul-int/lit8 v3, v3, -0x2f
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, 0x48b5
+
+    const v5, 0x76652fbc
+
+    xor-int/2addr v4, v5
+
+    const v5, 0xb14d5df
+
+    goto/16 :goto_19
+
+    :sswitch_16a
+    sget-boolean v3, Ll/ۘ۫;->ܰ᩸۟:Z
+
+    if-nez v3, :cond_184
+
+    :goto_16e
+    const-string v3, "\u06e7\u06dc"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    add-int/2addr v3, v2
+
+    mul-int/lit8 v3, v3, -0x7f
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, 0x4919
+
+    const v5, -0x30ccbc8c
+
+    xor-int/2addr v4, v5
+
+    const v5, 0x7b541737
+
+    goto/16 :goto_19
+
+    :cond_184
+    const-string v3, "\u06e7\u0730"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    add-int/2addr v3, v1
+
+    mul-int/lit8 v3, v3, 0x33
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, 0xdc5
+
+    const v5, -0x1375b462
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x7bc6ca4d
+
+    goto/16 :goto_19
+
+    :sswitch_19a
+    sget v3, Ll/ۗۧ;->᩹ۗۨ:I
+
+    if-gtz v3, :cond_1b5
+
+    :cond_19e
+    :goto_19e
+    const-string v3, "\u073f\u073f"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    sub-int v3, v1, v3
+
+    mul-int/lit8 v3, v3, 0x41
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, -0x272f
+
+    const v5, 0x2c2b302b
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x418557db
+
+    goto/16 :goto_19
+
+    :cond_1b5
+    const-string v3, "\u1a74\u1a7a"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    add-int/2addr v3, v2
+
+    mul-int/lit8 v3, v3, -0x19
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, 0x6b35
+
+    const v5, 0x38b14c0a
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x4bac9e71
+
+    goto/16 :goto_19
+
+    :sswitch_1cb
+    sget v3, Ll/֨ܶ;->֨ۚ᩷:I
+
+    if-ltz v3, :cond_1e5
+
+    :cond_1cf
+    :goto_1cf
+    const-string v3, "\u1a77\u1a7b"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v2
+
+    mul-int/lit8 v3, v3, 0x75
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, 0x3b0b
+
+    const v5, -0x3e206b10
+
+    xor-int/2addr v4, v5
+
+    const v5, 0x54f01a43
+
+    goto/16 :goto_19
+
+    :cond_1e5
+    const-string v3, "\u06e8\u05a1"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v1
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, 0x56f3
+
+    const v5, -0x502e99d
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x7919c54
+
+    goto/16 :goto_19
+
+    nop
+
+    :sswitch_data_1fa
+    .sparse-switch
+        -0x7e3c6fe1 -> :sswitch_1cb
+        -0x7d6e4cd3 -> :sswitch_1cb
+        -0x5f57a56c -> :sswitch_14c
+        -0x52d8636f -> :sswitch_a8
+        -0x495c0fd8 -> :sswitch_5c
+        -0x466a481e -> :sswitch_fd
+        -0x444036b2 -> :sswitch_5d
+        -0x435de1f9 -> :sswitch_119
+        -0x37a98028 -> :sswitch_5b
+        -0x2f0052ef -> :sswitch_5d
+        -0x2bc2d317 -> :sswitch_57
+        -0x2a211930 -> :sswitch_c4
+        -0x1c307fd2 -> :sswitch_5b
+        -0x1be4abd5 -> :sswitch_c4
+        -0x1a8889fe -> :sswitch_16a
+        -0x16eaf6ec -> :sswitch_8a
+        -0x11f78a4a -> :sswitch_119
+        -0xf3a909b -> :sswitch_57
+        -0xc465773 -> :sswitch_2d
+        -0x890b536 -> :sswitch_fd
+        0x2a93d94 -> :sswitch_16a
+        0x880f1b1 -> :sswitch_e0
+        0x138046b0 -> :sswitch_8a
+        0x14253a38 -> :sswitch_49
+        0x1953a4f0 -> :sswitch_19a
+        0x33d78326 -> :sswitch_e0
+        0x46d49f0d -> :sswitch_14c
+        0x4ed4eb82 -> :sswitch_a8
+        0x4f030328 -> :sswitch_49
+        0x66c7162b -> :sswitch_4f
+        0x6aa357a4 -> :sswitch_4f
+        0x6e7c41da -> :sswitch_2d
+        0x776563ba -> :sswitch_5c
+        0x7921af34 -> :sswitch_19a
+    .end sparse-switch
+.end method
+
+.method public static ֫(II)I
+    .registers 8
+
+    const v0, 0x6bc11c7a
+
+    sget v1, Ll/ۘ᩵;->֫᩻ۘ:I
+
+    sget v2, Ll/֡ۤ;->ۗ۫ۧ:I
+
+    const-string v3, "\u1a75\u06e2"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v2
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, -0x2fef
+
+    const v5, -0x7c552335
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x38a6221b
+
+    :goto_19
+    xor-int/2addr v3, v5
+
+    xor-int/2addr v0, v1
+
+    mul-int/lit16 v0, v0, 0x5de1
+
+    shr-int/lit8 v0, v0, 0x1f
+
+    and-int/2addr v0, v4
+
+    xor-int/2addr v0, v3
+
+    sparse-switch v0, :sswitch_data_1fa
+
+    invoke-static {}, Ll/ۘۜ;->᩸۫֨()I
+
+    move-result v3
+
+    if-gtz v3, :cond_181
+
+    goto/16 :goto_16d
+
+    :sswitch_2c
+    invoke-static {}, Ll/۠;->ۡۤۘ()I
+
+    invoke-static {}, Ll/ۗܽ;->ܶ᩻ܿ()I
+
+    move-result v3
+
+    if-eqz v3, :cond_19c
+
+    goto :goto_3f
+
+    :sswitch_36
+    invoke-static {}, Ll/ۘ۫;->֡ܺۜ()Z
+
+    sget v3, Ll/ۘۖ;->ۤۙ᩻:I
+
+    if-lez v3, :cond_3f
+
+    goto/16 :goto_16d
+
+    :cond_3f
+    :goto_3f
+    const-string v3, "\u06d6\u1a74"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v1
+
+    mul-int/lit8 v3, v3, 0x7f
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, 0x18ed
+
+    const v5, -0x13afa777
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x335ae70f    # -8.65586E7f
+
+    goto :goto_19
+
+    :sswitch_54
+    invoke-static {}, Ll/֡᩺;->۠ۘ᩻()I
+
+    sget v3, Ll/ۗ᩻;->᩹۫ᩳ:I
+
+    if-gez v3, :cond_16d
+
+    goto/16 :goto_10c
+
+    :sswitch_5d
+    invoke-static {}, Ll/ۗ۟;->۟ۘܳ()I
+
+    goto/16 :goto_10c
+
+    :sswitch_62
+    invoke-static {}, Ll/֡ܰ;->ۙۜۡ()I
+
+    invoke-static {}, Ll/֡;->᩸ܳۨ()I
+
+    const/4 p0, 0x0
+
+    :sswitch_69
+    return p0
+
+    :sswitch_6a
+    return p1
+
+    :sswitch_6b
+    sget-boolean v3, Ll/᩸ܺ۫;->֫֫:Z
+
+    if-eqz v3, :cond_84
+
+    const-string v3, "\u073f\u06e7"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v2
+
+    mul-int/lit8 v3, v3, 0x49
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, -0x7fd3
+
+    const v5, 0x6548aded
+
+    xor-int/2addr v4, v5
+
+    const v5, 0x1d1d59a9
+
+    goto :goto_19
+
+    :cond_84
+    const-string v3, "\u0736\u05ab"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v1
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, -0x1e95
+
+    const v5, -0x5193dc1
+
+    xor-int/2addr v4, v5
+
+    const v5, 0x77a42bc4
+
+    goto :goto_19
+
+    :sswitch_97
+    sget v3, Ll/ۙ֨;->ۚ֨᩶:I
+
+    if-gtz v3, :cond_9d
+
+    goto/16 :goto_1ce
+
+    :cond_9d
+    const-string v3, "\u0733\u06dc"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    sub-int v3, v2, v3
+
+    mul-int/lit8 v3, v3, -0x7b
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, 0x1371
+
+    const v5, 0x54eac44f
+
+    xor-int/2addr v4, v5
+
+    const v5, 0x1819e93e
+
+    goto/16 :goto_19
+
+    :sswitch_b4
+    sget v3, Ll/ۗ᩻;->᩹۫ᩳ:I
+
+    if-ltz v3, :cond_ba
+
+    goto/16 :goto_16d
+
+    :cond_ba
+    const-string v3, "\u06ec\u06e0"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v1
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, -0x6581
+
+    const v5, 0x4552d112
+
+    xor-int/2addr v4, v5
+
+    const v5, 0x284cd34f
+
+    goto/16 :goto_19
+
+    :sswitch_ce
+    invoke-static {}, Ll/ۘ۫;->֡ܺۜ()Z
+
+    move-result v3
+
+    if-nez v3, :cond_d6
+
+    goto/16 :goto_16d
+
+    :cond_d6
+    const-string v3, "\u05a1\u073d"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    add-int/2addr v3, v1
+
+    mul-int/lit8 v3, v3, 0x2b
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, -0x325
+
+    const v5, 0x3179fa42
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x66bc93b
+
+    goto/16 :goto_19
+
+    :sswitch_ec
+    sget v3, Ll/ۙ֨;->ۚ֨᩶:I
+
+    if-gtz v3, :cond_f2
+
+    goto/16 :goto_19c
+
+    :cond_f2
+    const-string v3, "\u06d7\u0736"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    add-int/2addr v3, v2
+
+    mul-int/lit8 v3, v3, 0x7
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, -0x1c2b
+
+    const v5, 0x1dffade4
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x5de4e83d
+
+    goto/16 :goto_19
+
+    :sswitch_108
+    sget v3, Ll/֫ۢ;->᩻ۙۗ:I
+
+    if-ltz v3, :cond_120
+
+    :goto_10c
+    const-string v3, "\u06ec\u05ab"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v1
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, -0x274f
+
+    const v5, 0x549e1f94
+
+    xor-int/2addr v4, v5
+
+    const v5, 0x1ae7f9fc
+
+    goto/16 :goto_19
+
+    :cond_120
+    const-string v3, "\u073f\u073f"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    sub-int v3, v2, v3
+
+    mul-int/lit8 v3, v3, -0x5d
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, 0x4973
+
+    const v5, -0x280de99b
+
+    xor-int/2addr v4, v5
+
+    const v5, 0x73017b67
+
+    goto/16 :goto_19
+
+    :sswitch_137
+    sget-boolean v3, Ll/ܺ;->ۚۡܺ:Z
+
+    if-nez v3, :cond_13c
+
+    goto :goto_16d
+
+    :cond_13c
+    const-string v3, "\u0736\u06da"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v1
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, 0x5feb
+
+    const v5, 0x578d1c45
+
+    xor-int/2addr v4, v5
+
+    const v5, 0x1fda8f2e
+
+    goto/16 :goto_19
+
+    :sswitch_150
+    invoke-static {}, Ll/֨۬;->ۚۡۗ()I
+
+    move-result v3
+
+    if-gtz v3, :cond_157
+
+    goto :goto_19c
+
+    :cond_157
+    const-string v3, "\u06e0\u06d8"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    add-int/2addr v3, v2
+
+    mul-int/lit8 v3, v3, -0x43
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, 0x5973
+
+    const v5, 0x14a5bda7
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x7edce598
+
+    goto/16 :goto_19
+
+    :cond_16d
+    :goto_16d
+    const-string v3, "\u06d7\u06e0"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v2
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, -0x3b51
+
+    const v5, -0x1f0888af
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x6f288b94
+
+    goto/16 :goto_19
+
+    :cond_181
+    const-string v3, "\u06e0\u06eb"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    sub-int v3, v1, v3
+
+    mul-int/lit8 v3, v3, 0x65
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, 0x6dc5
+
+    const v5, -0x3984c205
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x5ff46202
+
+    goto/16 :goto_19
+
+    :sswitch_198
+    sget v3, Ll/ۗܺ;->ۖۜܶ:I
+
+    if-ltz v3, :cond_1b3
+
+    :cond_19c
+    :goto_19c
+    const-string v3, "\u1a7a\u1a77"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    sub-int v3, v2, v3
+
+    mul-int/lit8 v3, v3, 0x19
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, 0x6ce5
+
+    const v5, 0x6393709d
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x431152a9
+
+    goto/16 :goto_19
+
+    :cond_1b3
+    const-string v3, "\u05a8\u1a78"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    sub-int v3, v2, v3
+
+    mul-int/lit8 v3, v3, -0x51
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, -0x414f
+
+    const v5, -0x5badb4d1
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x512b8f97
+
+    goto/16 :goto_19
+
+    :sswitch_1ca
+    sget v3, Ll/ۖ۠;->ۖ᩷ۜ:I
+
+    if-ltz v3, :cond_1e5
+
+    :goto_1ce
+    const-string v3, "\u06e0\u05a1"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    sub-int v3, v1, v3
+
+    mul-int/lit8 v3, v3, 0xf
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, -0x56ed
+
+    const v5, -0x40007bd7
+
+    xor-int/2addr v4, v5
+
+    const v5, 0xc519f4
+
+    goto/16 :goto_19
+
+    :cond_1e5
+    const-string v3, "\u05ab\u06df"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v1
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, -0x2c19
+
+    const v5, -0x4d9827d8
+
+    xor-int/2addr v4, v5
+
+    const v5, 0x4e42fbdd    # 8.178215E8f
+
+    goto/16 :goto_19
+
+    nop
+
+    :sswitch_data_1fa
+    .sparse-switch
+        -0x6ecabeac -> :sswitch_62
+        -0x651a91a8 -> :sswitch_54
+        -0x5c633ca1 -> :sswitch_198
+        -0x58ab2c42 -> :sswitch_ce
+        -0x57e25fd9 -> :sswitch_36
+        -0x4e0886ef -> :sswitch_150
+        -0x336aa56b -> :sswitch_ec
+        -0x2ff3011f -> :sswitch_6b
+        -0x1a829a73 -> :sswitch_69
+        -0x159f9cb5 -> :sswitch_1ca
+        -0xf16735f -> :sswitch_b4
+        -0x90ec1e8 -> :sswitch_137
+        -0x257610c -> :sswitch_6b
+        0x5bdb2f8 -> :sswitch_5d
+        0x10daf828 -> :sswitch_2c
+        0x1c0b311e -> :sswitch_97
+        0x2305f4f4 -> :sswitch_54
+        0x274b7d99 -> :sswitch_5d
+        0x2b9d566f -> :sswitch_108
+        0x2ea01ae6 -> :sswitch_62
+        0x2efb4c75 -> :sswitch_108
+        0x2f7167ef -> :sswitch_6a
+        0x3182170e -> :sswitch_b4
+        0x3f5af053 -> :sswitch_ec
+        0x3fce84bc -> :sswitch_150
+        0x43e3f1d4 -> :sswitch_6a
+        0x4697a79d -> :sswitch_69
+        0x4d41273f -> :sswitch_97
+        0x51134d90 -> :sswitch_36
+        0x709837ac -> :sswitch_137
+        0x70c635f4 -> :sswitch_1ca
+        0x72ab5662 -> :sswitch_ce
+        0x7758f841 -> :sswitch_2c
+        0x7a05726c -> :sswitch_198
+    .end sparse-switch
+.end method
+
+.method public static ֫(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 8
+
+    const v0, 0x75261444
+
+    sget v1, Ll/ۘ᩹;->ۗ᩸֡:I
+
+    sget v2, Ll/֫۬;->ۗ֫ۖ:I
+
+    const-string v3, "\u0736\u0730"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v2
+
+    mul-int/lit8 v3, v3, -0x1d
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, -0x6693
+
+    const v5, -0x50199e9d
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x7b19fe6b
+
+    :goto_1b
+    xor-int/2addr v3, v5
+
+    xor-int/2addr v0, v1
+
+    mul-int/lit16 v0, v0, 0x79e9
+
+    shr-int/lit8 v0, v0, 0x1f
+
+    and-int/2addr v0, v4
+
+    xor-int/2addr v0, v3
+
+    sparse-switch v0, :sswitch_data_1ee
+
+    sget v3, Ll/֨ܶ;->֨ۚ᩷:I
+
+    if-ltz v3, :cond_177
+
+    goto/16 :goto_163
+
+    :sswitch_2c
+    sget v3, Ll/ۙۛ;->ۛᩴ᩻:I
+
+    if-lez v3, :cond_191
+
+    goto/16 :goto_138
+
+    :sswitch_32
+    sget v3, Ll/ۗۗ;->ۘ᩵۬:I
+
+    if-gtz v3, :cond_eb
+
+    goto/16 :goto_138
+
+    :sswitch_38
+    sget v3, Ll/ۨ;->ۛۚ֫:I
+
+    if-gtz v3, :cond_138
+
+    goto/16 :goto_1c0
+
+    :sswitch_3e
+    invoke-static {}, Ll/ۘۤ;->ۢۤ֡()I
+
+    goto/16 :goto_1c0
+
+    :sswitch_43
+    invoke-static {}, Ll/֨ܶ;->ܿ۬ۗ()I
+
+    invoke-static {}, Ll/᩷;->ۘ֨ܶ()Z
+
+    const/4 p0, 0x0
+
+    :sswitch_4a
+    return-object p0
+
+    :sswitch_4b
+    return-object p1
+
+    :sswitch_4c
+    sget-boolean v3, Ll/᩸ܺ۫;->֫֫:Z
+
+    if-eqz v3, :cond_63
+
+    const-string v3, "\u06d7\u06d6"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v1
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, -0x1e55
+
+    const v5, 0x59299005
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x2d6235ac
+
+    goto :goto_1b
+
+    :cond_63
+    const-string v3, "\u06d9\u0730"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v2
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, 0x5f23
+
+    const v5, 0x57b36db6
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x12697bb4
+
+    goto :goto_1b
+
+    :sswitch_76
+    sget v3, Ll/ۗۧ;->᩹ۗۨ:I
+
+    if-gtz v3, :cond_7c
+
+    goto/16 :goto_163
+
+    :cond_7c
+    const-string v3, "\u06dc\u06ec"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v1
+
+    mul-int/lit8 v3, v3, 0x3
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, -0x4ca5
+
+    const v5, -0x88398d2
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x7c6b8570
+
+    goto :goto_1b
+
+    :sswitch_91
+    sget v3, Ll/ۙۡ;->ܶ֫ۜ:I
+
+    if-gtz v3, :cond_97
+
+    goto/16 :goto_1c0
+
+    :cond_97
+    const-string v3, "\u1a77\u06d7"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v2
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, 0x2d51
+
+    const v5, -0x21b719f5
+
+    xor-int/2addr v4, v5
+
+    const v5, 0x47538018
+
+    goto/16 :goto_1b
+
+    :sswitch_ab
+    invoke-static {}, Ll/֨۬;->ۚۡۗ()I
+
+    move-result v3
+
+    if-gtz v3, :cond_b3
+
+    goto/16 :goto_1c0
+
+    :cond_b3
+    const-string v3, "\u0730\u1a77"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    sub-int v3, v1, v3
+
+    mul-int/lit8 v3, v3, 0x5
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, -0x16c9
+
+    const v5, -0x11db35d4
+
+    xor-int/2addr v4, v5
+
+    const v5, 0x215153f
+
+    goto/16 :goto_1b
+
+    :sswitch_ca
+    invoke-static {}, Ll/ۘ᩹;->᩺᩵ۚ()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_d1
+
+    goto :goto_138
+
+    :cond_d1
+    const-string v3, "\u06e4\u073d"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v2
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, 0xc15
+
+    const v5, -0x26edf79b
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x1c05a205
+
+    goto/16 :goto_1b
+
+    :sswitch_e5
+    invoke-static {}, Ll/֫᩻;->ᩴᩳܶ()I
+
+    move-result v3
+
+    if-ltz v3, :cond_102
+
+    :cond_eb
+    const-string v3, "\u06e4\u06e2"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    sub-int v3, v1, v3
+
+    mul-int/lit8 v3, v3, 0x3f
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, -0x1f9f
+
+    const v5, 0x3abcfcdf
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x3695a873
+
+    goto/16 :goto_1b
+
+    :cond_102
+    const-string v3, "\u073d\u073d"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v1
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, 0xddf
+
+    const v5, -0x70a16150
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x30302aa2
+
+    goto/16 :goto_1b
+
+    :sswitch_116
+    invoke-static {}, Ll/ۖܰ;->᩻ܳۧ()I
+
+    move-result v3
+
+    if-eqz v3, :cond_11d
+
+    goto :goto_163
+
+    :cond_11d
+    const-string v3, "\u1a73\u073a"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    sub-int v3, v2, v3
+
+    mul-int/lit8 v3, v3, -0x4d
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, 0x3929
+
+    const v5, -0x36619043
+
+    xor-int/2addr v4, v5
+
+    const v5, 0x244714ab
+
+    goto/16 :goto_1b
+
+    :sswitch_134
+    sget v3, Ll/ۘܽ;->ۚܺᩴ:I
+
+    if-gtz v3, :cond_14c
+
+    :cond_138
+    :goto_138
+    const-string v3, "\u06d8\u1a7a"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v2
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, -0x135f
+
+    const v5, -0x2f298a65
+
+    xor-int/2addr v4, v5
+
+    const v5, 0x659a4dcc
+
+    goto/16 :goto_1b
+
+    :cond_14c
+    const-string v3, "\u06e1\u1a79"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    sub-int v3, v1, v3
+
+    mul-int/lit8 v3, v3, 0x9
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, -0x2371
+
+    const v5, -0x4792d745
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x5158015
+
+    goto/16 :goto_1b
+
+    :goto_163
+    const-string v3, "\u0733\u1a73"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v2
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, -0x754b
+
+    const v5, -0x5640ffd6
+
+    xor-int/2addr v4, v5
+
+    const v5, 0x7364b466
+
+    goto/16 :goto_1b
+
+    :cond_177
+    const-string v3, "\u06e0\u1a79"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v2
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, 0x2941
+
+    const v5, -0x73eff7f0
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x11a81365
+
+    goto/16 :goto_1b
+
+    :sswitch_18b
+    invoke-static {}, Ll/֡ۢ;->᩷ܿ֨()I
+
+    move-result v3
+
+    if-gtz v3, :cond_1a5
+
+    :cond_191
+    const-string v3, "\u05ab\u073d"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v2
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, 0x6dfb
+
+    const v5, 0x3d89f086
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x654e9ed2
+
+    goto/16 :goto_1b
+
+    :cond_1a5
+    const-string v3, "\u06da\u1a73"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    sub-int v3, v2, v3
+
+    mul-int/lit8 v3, v3, -0x4f
+
+    xor-int v4, v3, v1
+
+    mul-int/lit16 v4, v4, 0x6eef
+
+    const v5, 0x1d129d3c
+
+    xor-int/2addr v4, v5
+
+    const v5, 0x4bad7afd    # 2.2738426E7f
+
+    goto/16 :goto_1b
+
+    :sswitch_1bc
+    sget v3, Ll/֫ܿ;->ۛ۬ۖ:I
+
+    if-ltz v3, :cond_1d7
+
+    :goto_1c0
+    const-string v3, "\u1a7a\u1a79"
+
+    invoke-static {v3}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v3
+
+    sub-int v3, v1, v3
+
+    mul-int/lit8 v3, v3, 0x5
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, -0x11bd
+
+    const v5, -0x2e14426a
+
+    xor-int/2addr v4, v5
+
+    const v5, 0x58dd6663
+
+    goto/16 :goto_1b
+
+    :cond_1d7
+    const-string v3, "\u1a74\u05a8"
+
+    invoke-static {v3}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v3
+
+    xor-int/2addr v3, v1
+
+    mul-int/lit8 v3, v3, 0x79
+
+    xor-int v4, v3, v2
+
+    mul-int/lit16 v4, v4, -0x731f
+
+    const v5, 0x7dfb1593
+
+    xor-int/2addr v4, v5
+
+    const v5, -0x4caf0a19
+
+    goto/16 :goto_1b
+
+    nop
+
+    :sswitch_data_1ee
+    .sparse-switch
+        -0x7f1e434a -> :sswitch_43
+        -0x420c5e07 -> :sswitch_32
+        -0x39e05387 -> :sswitch_76
+        -0x22e85f1c -> :sswitch_1bc
+        -0x1b2a4bb1 -> :sswitch_3e
+        -0x167e98de -> :sswitch_4a
+        -0x1556ff4c -> :sswitch_91
+        -0xdd4a519 -> :sswitch_2c
+        -0x74b51db -> :sswitch_4b
+        -0x6e3cc1a -> :sswitch_76
+        0x47117be -> :sswitch_4a
+        0x752ef7f -> :sswitch_4c
+        0x192335cb -> :sswitch_ca
+        0x1bfec0fd -> :sswitch_32
+        0x24447f1e -> :sswitch_18b
+        0x2ab5d484 -> :sswitch_38
+        0x2bda03eb -> :sswitch_e5
+        0x30825099 -> :sswitch_91
+        0x32bf1e89 -> :sswitch_2c
+        0x3869c165 -> :sswitch_e5
+        0x3d1542b7 -> :sswitch_ca
+        0x504c95c9 -> :sswitch_116
+        0x564a0b73 -> :sswitch_38
+        0x62b59603 -> :sswitch_ab
+        0x65aef6b7 -> :sswitch_ab
+        0x67996bfe -> :sswitch_134
+        0x6a56f1ad -> :sswitch_43
+        0x6ba7016b -> :sswitch_4c
+        0x6cd9481a -> :sswitch_4b
+        0x6f181423 -> :sswitch_134
+        0x734baf73 -> :sswitch_1bc
+        0x74a9ac8e -> :sswitch_116
+        0x7a3f39a2 -> :sswitch_3e
+        0x7b40b055 -> :sswitch_18b
+    .end sparse-switch
+.end method
+
+.method public static ֫()V
+    .registers 23
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x0
+
+    const/4 v8, 0x0
+
+    const/4 v9, 0x0
+
+    const/4 v10, 0x0
+
+    const/4 v11, 0x0
+
+    const/4 v12, 0x0
+
+    const/4 v13, 0x0
+
+    const/4 v14, 0x0
+
+    const/4 v15, 0x0
+
+    const/16 v16, 0x0
+
+    const v17, 0x7bad63e2
+
+    sget v18, Ll/ۘۖ;->ۤۙ᩻:I
+
+    sget v19, Ll/֫ۢ;->᩻ۙۗ:I
+
+    const-string v20, "\u06d8\u06d8"
+
+    invoke-static/range {v20 .. v20}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v20
+
+    add-int v20, v20, v19
+
+    mul-int/lit8 v20, v20, -0x19
+
+    xor-int v0, v20, v18
+
+    mul-int/lit16 v0, v0, 0x77a7
+
+    const v22, -0x4d27d571
+
+    xor-int v0, v0, v22
+
+    const v22, -0x7ec47726
+
+    xor-int v20, v20, v22
+
+    move-object/from16 v16, v7
+
+    const/4 v7, 0x0
+
+    const/16 v21, 0x0
+
+    const/16 v22, 0x0
+
+    :goto_37
+    xor-int v8, v17, v18
+
+    mul-int/lit16 v8, v8, -0x7cdf
+
+    shr-int/lit8 v8, v8, 0x1f
+
+    and-int/2addr v0, v8
+
+    xor-int v17, v20, v0
+
+    sparse-switch v17, :sswitch_data_338
+
+    return-void
+
+    :sswitch_44
+    invoke-static {}, Ll/ۙۙ;->᩻᩷ۚ()Z
+
+    sget-boolean v0, Ll/ۘۜ;->֨ܳܿ:Z
+
+    if-nez v0, :cond_4d
+
+    goto/16 :goto_2d1
+
+    :cond_4d
+    const-string v0, "\u06e4\u0733"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v18
+
+    xor-int v8, v0, v19
+
+    mul-int/lit16 v8, v8, -0x554f
+
+    const v20, 0x303f24f
+
+    xor-int v8, v8, v20
+
+    const v20, 0x598a5943
+
+    goto/16 :goto_332
+
+    :sswitch_63
+    sget v0, Ll/ۗۖ;->ۨ۬ܶ:I
+
+    if-nez v0, :cond_305
+
+    goto/16 :goto_269
+
+    :sswitch_69
+    invoke-static {}, Ll/ۖ۠;->ۛ۫ۘ()I
+
+    sget v0, Ll/ۗۗ;->ۘ᩵۬:I
+
+    if-gtz v0, :cond_269
+
+    goto/16 :goto_2d1
+
+    :sswitch_72
+    invoke-static {}, Ll/ۘۤ;->ۢۤ֡()I
+
+    invoke-static {}, Ll/֫᩷;->᩶ܳ۬()Z
+
+    goto/16 :goto_2d1
+
+    :sswitch_7a
+    invoke-static {}, Ll/ۗۢ;->ܺ᩻۟()Z
+
+    return-void
+
+    :sswitch_7e
+    invoke-virtual {v6}, Ll/ܶᩴ۫;->run()V
+
+    goto :goto_9f
+
+    :sswitch_82
+    invoke-static {v2}, Ll/᩸ܺ۫;->֫(Z)V
+
+    sget-object v6, Ll/᩸ܺ۫;->ۡ֫:Ll/ܶᩴ۫;
+
+    if-eqz v6, :cond_9f
+
+    const-string v0, "\u06dc\u0730"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v19
+
+    xor-int v8, v0, v18
+
+    mul-int/lit16 v8, v8, 0x1291
+
+    const v20, -0x701a2713
+
+    xor-int v8, v8, v20
+
+    const v20, -0x32844e20
+
+    goto/16 :goto_332
+
+    :cond_9f
+    :goto_9f
+    const-string v0, "\u05a1\u06df"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v18
+
+    mul-int/lit8 v0, v0, 0x49
+
+    xor-int v8, v0, v19
+
+    mul-int/lit16 v8, v8, -0x48e5
+
+    const v20, 0x4c36991
+
+    xor-int v8, v8, v20
+
+    const v20, 0x536accde
+
+    goto/16 :goto_332
+
+    :sswitch_b7
+    invoke-static {v4, v1, v5}, Ll/ۨ;->᩷ۛۢ(Ljava/lang/Object;Ljava/lang/Object;Z)Ll/ۧ۫۬;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/ۙۛ;->ᩴۨۜ(Ljava/lang/Object;)V
+
+    sget-boolean v0, Ll/ۘۜ;->֨ܳܿ:Z
+
+    if-eqz v0, :cond_c4
+
+    goto/16 :goto_305
+
+    :cond_c4
+    const-string v0, "\u0730\u06d7"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v19
+
+    mul-int/lit8 v0, v0, -0x25
+
+    xor-int v8, v0, v18
+
+    mul-int/lit16 v8, v8, -0x2239
+
+    const v20, 0x92f2b00
+
+    xor-int v8, v8, v20
+
+    const v20, 0x5b05cfd5
+
+    goto/16 :goto_332
+
+    :sswitch_dc
+    sget-boolean v5, Ll/᩸ܺ۫;->֫֫:Z
+
+    sget v0, Ll/֫ۖ;->ۖ۬۠:I
+
+    if-ltz v0, :cond_e4
+
+    goto/16 :goto_269
+
+    :cond_e4
+    const-string v0, "\u06e1\u06db"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v18
+
+    xor-int v8, v0, v19
+
+    mul-int/lit16 v8, v8, 0x3f2b
+
+    const v20, 0xf64892e
+
+    xor-int v8, v8, v20
+
+    const v20, 0x6b8e5ec9
+
+    goto/16 :goto_332
+
+    :sswitch_fa
+    invoke-static {v3}, Ll/ۙ֨;->᩶ۘۨ(Ljava/lang/Object;)Ll/ۧ۫۬;
+
+    move-result-object v4
+
+    sget v0, Ll/֨᩸;->۬ۙۗ:I
+
+    if-gtz v0, :cond_104
+
+    goto/16 :goto_269
+
+    :cond_104
+    const-string v0, "\u1a75\u06e7"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v18
+
+    xor-int v8, v0, v19
+
+    mul-int/lit16 v8, v8, 0x6dcb
+
+    const v20, -0x1a9c3171
+
+    xor-int v8, v8, v20
+
+    const v20, -0x34d53bb4    # -1.1191372E7f
+
+    goto/16 :goto_332
+
+    :sswitch_11a
+    sput-boolean v2, Ll/᩸ܺ۫;->֫֫:Z
+
+    sget-object v3, Ll/ۗ֨ۨ;->ܶ:Ll/ۘ۫۬;
+
+    invoke-static {}, Ll/֫᩷;->᩶ܳ۬()Z
+
+    move-result v0
+
+    if-nez v0, :cond_126
+
+    goto/16 :goto_305
+
+    :cond_126
+    const-string v0, "\u0733\u06e8"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v19
+
+    xor-int v8, v0, v18
+
+    mul-int/lit16 v8, v8, -0x3f4b
+
+    const v20, -0x58296d38
+
+    xor-int v8, v8, v20
+
+    const v20, 0x778f82cf
+
+    goto/16 :goto_332
+
+    :sswitch_13c
+    invoke-static {v2}, Ll/᩸ܺ۫;->֫(Z)V
+
+    return-void
+
+    :sswitch_140
+    sget-boolean v0, Ll/᩸ܺ۫;->֫֫:Z
+
+    if-eq v2, v0, :cond_15c
+
+    const-string v0, "\u073a\u06dc"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v19
+
+    mul-int/lit8 v0, v0, 0x13
+
+    xor-int v8, v0, v18
+
+    mul-int/lit16 v8, v8, -0x4ad
+
+    const v20, -0x17c95d47
+
+    xor-int v8, v8, v20
+
+    const v20, -0x75545c73
+
+    goto/16 :goto_332
+
+    :cond_15c
+    const-string v0, "\u05ab\u06e2"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v18
+
+    xor-int v8, v0, v19
+
+    mul-int/lit16 v8, v8, -0x144b
+
+    const v20, -0x38cfd10e
+
+    xor-int v8, v8, v20
+
+    const v20, 0x1f32a1c1
+
+    goto/16 :goto_332
+
+    :sswitch_172
+    sget-boolean v0, Ll/᩸ܺ۫;->֨֫:Z
+
+    goto :goto_17c
+
+    :sswitch_175
+    sget-object v0, Ll/ۗ֨ۨ;->ܶ:Ll/ۘ۫۬;
+
+    const/4 v2, 0x0
+
+    invoke-static {v0, v1, v2}, Ll/ۘܺ;->᩻֫֫(Ljava/lang/Object;Ljava/lang/Object;Z)Z
+
+    move-result v0
+
+    :goto_17c
+    move v2, v0
+
+    const-string v0, "\u06e8\u1a74"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    add-int v0, v0, v19
+
+    mul-int/lit8 v0, v0, -0x11
+
+    xor-int v8, v0, v18
+
+    mul-int/lit16 v8, v8, 0x54c9
+
+    const v20, 0x69912962
+
+    xor-int v8, v8, v20
+
+    const v20, -0x41b161c9
+
+    goto/16 :goto_332
+
+    :sswitch_195
+    const/16 v0, 0xa
+
+    invoke-static {v15, v7, v0, v14}, Ll/ۙۛ;->ۨܳܳ([SIII)Ljava/lang/String;
+
+    move-result-object v1
+
+    if-eqz v21, :cond_1b5
+
+    const-string v0, "\u06d6\u1a79"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    add-int v0, v0, v18
+
+    mul-int/lit8 v0, v0, -0x45
+
+    xor-int v8, v0, v19
+
+    mul-int/lit16 v8, v8, -0x450f
+
+    const v20, -0xc8d7cd7
+
+    xor-int v8, v8, v20
+
+    const v20, 0x110a0fa7
+
+    goto/16 :goto_332
+
+    :cond_1b5
+    const-string v0, "\u073d\u06dc"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v18
+
+    xor-int v8, v0, v19
+
+    mul-int/lit16 v8, v8, -0x42d
+
+    const v20, 0x57437d1d
+
+    xor-int v8, v8, v20
+
+    const v20, 0x786e2f06
+
+    goto/16 :goto_332
+
+    :sswitch_1cb
+    const/16 v7, 0x1f
+
+    invoke-static {}, Ll/ۘۤ;->ۢۤ֡()I
+
+    move-result v0
+
+    if-ltz v0, :cond_1d5
+
+    goto/16 :goto_305
+
+    :cond_1d5
+    const-string v0, "\u0733\u1a73"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v19
+
+    xor-int v8, v0, v18
+
+    mul-int/lit16 v8, v8, 0x5d0f
+
+    const v20, 0x57162203
+
+    xor-int v8, v8, v20
+
+    const v20, -0x573fe643
+
+    goto/16 :goto_332
+
+    :sswitch_1eb
+    invoke-static {}, Ll/᩸ܺ۫;->֨()Z
+
+    move-result v21
+
+    sget-object v15, Ll/᩸ܺ۫;->ܺܳۖ:[S
+
+    sget v0, Ll/ۘܽ;->ۚܺᩴ:I
+
+    if-gtz v0, :cond_1f7
+
+    goto/16 :goto_2d1
+
+    :cond_1f7
+    const-string v0, "\u0736\u06df"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v18
+
+    xor-int v8, v0, v19
+
+    mul-int/lit16 v8, v8, 0x5955
+
+    const v20, -0x46fc6b04
+
+    xor-int v8, v8, v20
+
+    const v20, 0x373b8f75
+
+    goto/16 :goto_332
+
+    :sswitch_20d
+    const/16 v0, 0x1ecc
+
+    const/16 v14, 0x1ecc
+
+    goto :goto_216
+
+    :sswitch_212
+    const/16 v0, 0x71e0
+
+    const/16 v14, 0x71e0
+
+    :goto_216
+    const-string v0, "\u06e0\u1a76"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    add-int v0, v0, v19
+
+    mul-int/lit8 v0, v0, 0x59
+
+    xor-int v8, v0, v18
+
+    mul-int/lit16 v8, v8, 0x3a7
+
+    const v20, 0x657af564
+
+    xor-int v8, v8, v20
+
+    const v20, -0x4361b08e
+
+    goto/16 :goto_332
+
+    :sswitch_22e
+    mul-int v0, v9, v13
+
+    sub-int/2addr v0, v12
+
+    if-gtz v0, :cond_249
+
+    const-string v0, "\u06ec\u06e4"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v18
+
+    xor-int v8, v0, v19
+
+    mul-int/lit16 v8, v8, 0x4beb
+
+    const v20, 0x3627d530
+
+    xor-int v8, v8, v20
+
+    const v20, 0x358d540f
+
+    goto/16 :goto_332
+
+    :cond_249
+    const-string v0, "\u1a76\u06da"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    add-int v0, v0, v19
+
+    mul-int/lit8 v0, v0, 0x27
+
+    xor-int v8, v0, v18
+
+    mul-int/lit16 v8, v8, -0x32f5
+
+    const v20, 0x55f4bfdd
+
+    xor-int v8, v8, v20
+
+    const v20, -0x78213a31
+
+    goto/16 :goto_332
+
+    :sswitch_261
+    add-int v12, v10, v11
+
+    const/16 v13, 0xfe2
+
+    sget v0, Ll/֨᩸;->۬ۙۗ:I
+
+    if-gtz v0, :cond_27f
+
+    :cond_269
+    :goto_269
+    const-string v0, "\u06d9\u1a7b"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v19
+
+    xor-int v8, v0, v18
+
+    mul-int/lit16 v8, v8, 0x1ca9
+
+    const v20, -0x6929148e
+
+    xor-int v8, v8, v20
+
+    const v20, 0x408ff708
+
+    goto/16 :goto_332
+
+    :cond_27f
+    const-string v0, "\u1a77\u1a7a"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v19
+
+    mul-int/lit8 v0, v0, 0x11
+
+    xor-int v8, v0, v18
+
+    mul-int/lit16 v8, v8, -0x7a2d
+
+    const v20, 0x74eb9a15
+
+    xor-int v8, v8, v20
+
+    const v20, 0x2b12bf31
+
+    goto/16 :goto_332
+
+    :sswitch_297
+    mul-int v10, v9, v9
+
+    const v11, 0x3f10e1
+
+    sget v0, Ll/֫ۖ;->ۖ۬۠:I
+
+    if-ltz v0, :cond_2b6
+
+    const-string v0, "\u073d\u0736"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v18
+
+    xor-int v8, v0, v19
+
+    mul-int/lit16 v8, v8, -0x4c5f
+
+    const v20, 0x6bc61f6a
+
+    xor-int v8, v8, v20
+
+    const v20, -0x7232482
+
+    goto/16 :goto_332
+
+    :cond_2b6
+    const-string v0, "\u06dc\u073d"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v18
+
+    xor-int v8, v0, v19
+
+    mul-int/lit16 v8, v8, 0x423f
+
+    const v20, -0x7f6ba829
+
+    xor-int v8, v8, v20
+
+    const v20, 0x3c617670
+
+    goto :goto_332
+
+    :sswitch_2cb
+    aget-short v9, v16, v22
+
+    sget v0, Ll/֫ۢ;->᩻ۙۗ:I
+
+    if-ltz v0, :cond_2e8
+
+    :goto_2d1
+    const-string v0, "\u05a1\u1a73"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v18
+
+    mul-int/lit8 v0, v0, 0x5b
+
+    xor-int v8, v0, v19
+
+    mul-int/lit16 v8, v8, 0x15b7
+
+    const v20, -0x548256b2
+
+    xor-int v8, v8, v20
+
+    const v20, 0x698c5d4e
+
+    goto :goto_332
+
+    :cond_2e8
+    const-string v0, "\u1a75\u06e0"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v19
+
+    xor-int v8, v0, v18
+
+    mul-int/lit16 v8, v8, 0x74e9
+
+    const v20, 0x571c2269
+
+    xor-int v8, v8, v20
+
+    const v20, -0x442bdad0
+
+    goto :goto_332
+
+    :sswitch_2fd
+    sget-object v16, Ll/᩸ܺ۫;->ܺܳۖ:[S
+
+    const/16 v22, 0x1e
+
+    sget v0, Ll/ۗ᩻;->᩹۫ᩳ:I
+
+    if-ltz v0, :cond_31c
+
+    :cond_305
+    :goto_305
+    const-string v0, "\u06e8\u1a73"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    add-int v0, v0, v19
+
+    mul-int/lit8 v0, v0, -0x33
+
+    xor-int v8, v0, v18
+
+    mul-int/lit16 v8, v8, -0x4f55
+
+    const v20, 0x47f63399
+
+    xor-int v8, v8, v20
+
+    const v20, 0x495cc272    # 904231.1f
+
+    goto :goto_332
+
+    :cond_31c
+    const-string v0, "\u06e2\u06e7"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v18
+
+    mul-int/lit8 v0, v0, 0x3
+
+    xor-int v8, v0, v19
+
+    mul-int/lit16 v8, v8, -0x16b3
+
+    const v20, -0x3f2fc07f
+
+    xor-int v8, v8, v20
+
+    const v20, 0x424643d8
+
+    :goto_332
+    xor-int v20, v0, v20
+
+    move v0, v8
+
+    goto/16 :goto_37
+
+    nop
+
+    :sswitch_data_338
+    .sparse-switch
+        -0x7e703165 -> :sswitch_1eb
+        -0x7a3c775f -> :sswitch_fa
+        -0x5ff8a31f -> :sswitch_82
+        -0x53d043f0 -> :sswitch_140
+        -0x53731c4c -> :sswitch_297
+        -0x51aa66da -> :sswitch_2cb
+        -0x4d3c0a4f -> :sswitch_72
+        -0x4c477081 -> :sswitch_72
+        -0x356d44b8 -> :sswitch_7e
+        -0x322d3f45 -> :sswitch_dc
+        -0x2ccaef1e -> :sswitch_261
+        -0x2c0b9c45 -> :sswitch_22e
+        -0x28a3f3d9 -> :sswitch_2fd
+        -0x208d7e0b -> :sswitch_11a
+        -0x1ca34b6a -> :sswitch_82
+        -0x13762e39 -> :sswitch_195
+        -0x10e1d6d9 -> :sswitch_63
+        -0xcdfca44 -> :sswitch_69
+        -0x1d8fcfe -> :sswitch_44
+        0xf0d893f -> :sswitch_172
+        0x121c8863 -> :sswitch_7a
+        0x14b21200 -> :sswitch_2fd
+        0x19c928b3 -> :sswitch_13c
+        0x1a33012e -> :sswitch_fa
+        0x24402b57 -> :sswitch_7a
+        0x2499b41c -> :sswitch_13c
+        0x2fba87a5 -> :sswitch_172
+        0x31c056f9 -> :sswitch_1cb
+        0x32a9262b -> :sswitch_1eb
+        0x3376b692 -> :sswitch_212
+        0x34f3429c -> :sswitch_69
+        0x372fb172 -> :sswitch_175
+        0x3a9a9274 -> :sswitch_261
+        0x3ac90d30 -> :sswitch_dc
+        0x3c5b7329 -> :sswitch_22e
+        0x3f37864f -> :sswitch_7e
+        0x40396c80 -> :sswitch_212
+        0x45802334 -> :sswitch_b7
+        0x499bf240 -> :sswitch_297
+        0x569accbe -> :sswitch_140
+        0x56b5e938 -> :sswitch_2cb
+        0x5970810f -> :sswitch_44
+        0x5a8c0c66 -> :sswitch_195
+        0x5f71ba69 -> :sswitch_63
+        0x6d75bd36 -> :sswitch_b7
+        0x6de8ccf6 -> :sswitch_20d
+        0x710f6ad6 -> :sswitch_11a
+        0x72fff45f -> :sswitch_20d
+        0x7a540806 -> :sswitch_1cb
+        0x7e95f7dc -> :sswitch_175
+    .end sparse-switch
+.end method
+
+.method public static ֫(Landroid/content/res/Configuration;I)V
+    .registers 14
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const v6, -0x24812f1a
+
+    sget v7, Ll/ۖۢ;->ۚ᩸᩺:I
+
+    sget v8, Ll/ۙۙ;->ۛ᩺ܳ:I
+
+    const-string v9, "\u06e4\u1a79"
+
+    invoke-static {v9}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v9
+
+    xor-int/2addr v9, v8
+
+    xor-int v10, v9, v7
+
+    mul-int/lit16 v10, v10, 0x372f
+
+    const v11, -0x483fe9d6
+
+    xor-int/2addr v10, v11
+
+    const v11, 0x13f07ab1
+
+    :goto_1f
+    xor-int/2addr v9, v11
+
+    xor-int/2addr v6, v7
+
+    mul-int/lit16 v6, v6, -0xdd
+
+    shr-int/lit8 v6, v6, 0x1f
+
+    and-int/2addr v6, v10
+
+    xor-int/2addr v6, v9
+
+    sparse-switch v6, :sswitch_data_2dc
+
+    if-eqz v0, :cond_10e
+
+    const-string v9, "\u06e4\u1a78"
+
+    invoke-static {v9}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v9
+
+    xor-int/2addr v9, v8
+
+    xor-int v10, v9, v7
+
+    mul-int/lit16 v10, v10, -0x48ed
+
+    const v11, -0x1800b484
+
+    xor-int/2addr v10, v11
+
+    const v11, 0x4bc3d0ac    # 2.566588E7f
+
+    goto :goto_1f
+
+    :sswitch_3f
+    invoke-static {}, Ll/ۗۗ;->۟᩷ܺ()I
+
+    sget v9, Ll/ۗۙ;->֡ܶܳ:I
+
+    if-gtz v9, :cond_19e
+
+    goto/16 :goto_203
+
+    :sswitch_48
+    sget v9, Ll/ۙۛ;->ۛᩴ᩻:I
+
+    if-lez v9, :cond_203
+
+    goto/16 :goto_280
+
+    :sswitch_4e
+    invoke-static {}, Ll/ۗۧ;->᩵ܿܽ()Z
+
+    sget v9, Ll/֫᩻;->۠ۗ֨:I
+
+    if-ltz v9, :cond_280
+
+    goto/16 :goto_24f
+
+    :sswitch_57
+    invoke-static {}, Ll/ۗ᩺;->۬ۢ֫()I
+
+    goto/16 :goto_24f
+
+    :sswitch_5c
+    invoke-static {}, Ll/ۘۖ;->᩻ᩳ֨()I
+
+    return-void
+
+    :sswitch_60
+    sget-boolean v0, Ll/᩸ܺ۫;->֫֫:Z
+
+    goto/16 :goto_152
+
+    :sswitch_64
+    or-int p1, v5, v4
+
+    iput p1, p0, Landroid/content/res/Configuration;->uiMode:I
+
+    return-void
+
+    :sswitch_69
+    and-int v4, v2, v3
+
+    sget v9, Ll/ۘ᩹;->ۗ᩸֡:I
+
+    if-ltz v9, :cond_71
+
+    goto/16 :goto_2b2
+
+    :cond_71
+    const-string v9, "\u1a78\u1a79"
+
+    invoke-static {v9}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v9
+
+    sub-int v9, v8, v9
+
+    mul-int/lit8 v9, v9, -0x25
+
+    xor-int v10, v9, v7
+
+    mul-int/lit16 v10, v10, 0x3025
+
+    const v11, 0x4c09f2f4    # 3.616251E7f
+
+    xor-int/2addr v10, v11
+
+    const v11, 0x4d3934c9    # 1.9420277E8f
+
+    goto :goto_1f
+
+    :sswitch_87
+    iget v2, p0, Landroid/content/res/Configuration;->uiMode:I
+
+    const/16 v3, -0x31
+
+    sget v9, Ll/ۘۖ;->ۤۙ᩻:I
+
+    if-gtz v9, :cond_91
+
+    goto/16 :goto_2b2
+
+    :cond_91
+    const-string v9, "\u0730\u1a74"
+
+    invoke-static {v9}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v9
+
+    xor-int/2addr v9, v7
+
+    xor-int v10, v9, v8
+
+    mul-int/lit16 v10, v10, 0x3e6f
+
+    const v11, 0x57fb50de
+
+    xor-int/2addr v10, v11
+
+    const v11, -0x5bbbe7cd
+
+    goto/16 :goto_1f
+
+    :sswitch_a5
+    const/4 v9, 0x2
+
+    if-eq p1, v9, :cond_bc
+
+    const-string v9, "\u1a7a\u06d9"
+
+    invoke-static {v9}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v9
+
+    xor-int/2addr v9, v7
+
+    xor-int v10, v9, v8
+
+    mul-int/lit16 v10, v10, -0x5567
+
+    const v11, -0x20af0fed
+
+    xor-int/2addr v10, v11
+
+    const v11, -0x2c59f23d
+
+    goto/16 :goto_1f
+
+    :cond_bc
+    move v0, v1
+
+    goto/16 :goto_152
+
+    :sswitch_bf
+    const/4 v0, 0x0
+
+    goto/16 :goto_152
+
+    :sswitch_c2
+    const/16 v5, 0x20
+
+    goto :goto_c7
+
+    :sswitch_c5
+    const/16 v5, 0x10
+
+    :goto_c7
+    const-string v9, "\u1a7a\u06d7"
+
+    invoke-static {v9}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v9
+
+    xor-int/2addr v9, v8
+
+    xor-int v10, v9, v7
+
+    mul-int/lit16 v10, v10, -0x37f5
+
+    const v11, -0x7555ef78
+
+    xor-int/2addr v10, v11
+
+    const v11, -0x6b036747
+
+    goto/16 :goto_1f
+
+    :sswitch_db
+    const/4 v1, 0x1
+
+    if-eq p1, v1, :cond_f2
+
+    const-string v9, "\u06da\u06e4"
+
+    invoke-static {v9}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v9
+
+    xor-int/2addr v9, v7
+
+    xor-int v10, v9, v8
+
+    mul-int/lit16 v10, v10, 0x29b9
+
+    const v11, 0x692759cb
+
+    xor-int/2addr v10, v11
+
+    const v11, -0x2b54d2af
+
+    goto/16 :goto_1f
+
+    :cond_f2
+    const-string v9, "\u06da\u1a78"
+
+    invoke-static {v9}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v9
+
+    sub-int v9, v7, v9
+
+    mul-int/lit8 v9, v9, 0x1f
+
+    xor-int v10, v9, v8
+
+    mul-int/lit16 v10, v10, 0x5e9f
+
+    const v11, 0x7e03701a
+
+    xor-int/2addr v10, v11
+
+    const v11, 0x1b9dd8b9
+
+    goto/16 :goto_1f
+
+    :sswitch_109
+    invoke-static {p0}, Ll/᩸ܺ۫;->֫(Landroid/content/res/Configuration;)Z
+
+    move-result v0
+
+    goto :goto_152
+
+    :cond_10e
+    const-string v9, "\u1a7a\u073a"
+
+    invoke-static {v9}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v9
+
+    xor-int/2addr v9, v7
+
+    xor-int v10, v9, v8
+
+    mul-int/lit16 v10, v10, -0x5a3
+
+    const v11, 0x4349b03f
+
+    xor-int/2addr v10, v11
+
+    const v11, -0xb29c3c3
+
+    goto/16 :goto_1f
+
+    :sswitch_122
+    const/4 v9, -0x1
+
+    if-eq p1, v9, :cond_139
+
+    const-string v9, "\u06e1\u06e2"
+
+    invoke-static {v9}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v9
+
+    xor-int/2addr v9, v8
+
+    xor-int v10, v9, v7
+
+    mul-int/lit16 v10, v10, -0x5985
+
+    const v11, 0x151d454c
+
+    xor-int/2addr v10, v11
+
+    const v11, -0x47cc22a0
+
+    goto/16 :goto_1f
+
+    :cond_139
+    const-string v9, "\u06df\u06e7"
+
+    invoke-static {v9}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v9
+
+    sub-int v9, v7, v9
+
+    mul-int/lit8 v9, v9, 0x2b
+
+    xor-int v10, v9, v8
+
+    mul-int/lit16 v10, v10, -0x7b5b
+
+    const v11, 0x9d13644
+
+    xor-int/2addr v10, v11
+
+    const v11, -0x6e00c8df
+
+    goto/16 :goto_1f
+
+    :sswitch_150
+    sget-boolean v0, Ll/᩸ܺ۫;->֫֫:Z
+
+    :goto_152
+    const-string v9, "\u06ec\u06ec"
+
+    invoke-static {v9}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v9
+
+    sub-int v9, v8, v9
+
+    mul-int/lit8 v9, v9, 0x3d
+
+    xor-int v10, v9, v7
+
+    mul-int/lit16 v10, v10, -0x3f6b
+
+    const v11, -0x45966a87
+
+    xor-int/2addr v10, v11
+
+    const v11, -0x274fb101
+
+    goto/16 :goto_1f
+
+    :sswitch_169
+    const/16 v9, -0x64
+
+    if-eq p1, v9, :cond_183
+
+    const-string v9, "\u05ab\u073d"
+
+    invoke-static {v9}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v9
+
+    xor-int/2addr v9, v7
+
+    mul-int/lit8 v9, v9, 0xd
+
+    xor-int v10, v9, v8
+
+    mul-int/lit16 v10, v10, 0x64c9
+
+    const v11, 0x328591a1
+
+    xor-int/2addr v10, v11
+
+    const v11, 0x7fb23782
+
+    goto/16 :goto_1f
+
+    :cond_183
+    const-string v9, "\u06eb\u073a"
+
+    invoke-static {v9}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v9
+
+    sub-int v9, v8, v9
+
+    mul-int/lit8 v9, v9, -0x51
+
+    xor-int v10, v9, v7
+
+    mul-int/lit16 v10, v10, 0x44d
+
+    const v11, 0x3436320
+
+    xor-int/2addr v10, v11
+
+    const v11, 0x1e46ef69
+
+    goto/16 :goto_1f
+
+    :sswitch_19a
+    sget v9, Ll/֡ܶ;->ۧ֡ܰ:I
+
+    if-gtz v9, :cond_1b2
+
+    :cond_19e
+    const-string v9, "\u05a1\u1a7a"
+
+    invoke-static {v9}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v9
+
+    xor-int/2addr v9, v7
+
+    xor-int v10, v9, v8
+
+    mul-int/lit16 v10, v10, 0xc49
+
+    const v11, 0x47a49232
+
+    xor-int/2addr v10, v11
+
+    const v11, 0x7816fa43
+
+    goto/16 :goto_1f
+
+    :cond_1b2
+    const-string v9, "\u06dc\u05ab"
+
+    invoke-static {v9}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v9
+
+    add-int/2addr v9, v8
+
+    mul-int/lit8 v9, v9, -0x73
+
+    xor-int v10, v9, v7
+
+    mul-int/lit16 v10, v10, -0xcaf
+
+    const v11, 0x36668733
+
+    xor-int/2addr v10, v11
+
+    const v11, 0x76e274e0
+
+    goto/16 :goto_1f
+
+    :sswitch_1c8
+    invoke-static {}, Ll/ۖۢ;->֨᩺ܳ()Z
+
+    move-result v9
+
+    if-eqz v9, :cond_1d0
+
+    goto/16 :goto_280
+
+    :cond_1d0
+    const-string v9, "\u06e0\u06e8"
+
+    invoke-static {v9}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v9
+
+    xor-int/2addr v9, v7
+
+    mul-int/lit8 v9, v9, 0x65
+
+    xor-int v10, v9, v8
+
+    mul-int/lit16 v10, v10, 0x7889
+
+    const v11, -0x2d10576
+
+    xor-int/2addr v10, v11
+
+    const v11, 0x80542c
+
+    goto/16 :goto_1f
+
+    :sswitch_1e6
+    sget v9, Ll/֡᩺;->ܿ᩸۟:I
+
+    if-ltz v9, :cond_1eb
+
+    goto :goto_24f
+
+    :cond_1eb
+    const-string v9, "\u0733\u06dc"
+
+    invoke-static {v9}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v9
+
+    xor-int/2addr v9, v8
+
+    xor-int v10, v9, v7
+
+    mul-int/lit16 v10, v10, -0x772b
+
+    const v11, -0x73eb5daf
+
+    xor-int/2addr v10, v11
+
+    const v11, 0xd1f22cc
+
+    goto/16 :goto_1f
+
+    :sswitch_1ff
+    sget v9, Ll/ۗۖ;->ۨ۬ܶ:I
+
+    if-eqz v9, :cond_219
+
+    :cond_203
+    :goto_203
+    const-string v9, "\u073d\u06e7"
+
+    invoke-static {v9}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v9
+
+    add-int/2addr v9, v7
+
+    mul-int/lit8 v9, v9, -0x2b
+
+    xor-int v10, v9, v8
+
+    mul-int/lit16 v10, v10, 0x6505
+
+    const v11, 0x4f9b434
+
+    xor-int/2addr v10, v11
+
+    const v11, -0x5b8f7b1e
+
+    goto/16 :goto_1f
+
+    :cond_219
+    const-string v9, "\u1a77\u06e4"
+
+    invoke-static {v9}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v9
+
+    xor-int/2addr v9, v7
+
+    mul-int/lit8 v9, v9, 0x53
+
+    xor-int v10, v9, v8
+
+    mul-int/lit16 v10, v10, -0x5175
+
+    const v11, 0x32ee166d
+
+    xor-int/2addr v10, v11
+
+    const v11, -0x4bedcce9
+
+    goto/16 :goto_1f
+
+    :sswitch_22f
+    sget v9, Ll/ۘۖ;->ۤۙ᩻:I
+
+    if-gtz v9, :cond_235
+
+    goto/16 :goto_2b2
+
+    :cond_235
+    const-string v9, "\u06eb\u06e2"
+
+    invoke-static {v9}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v9
+
+    xor-int/2addr v9, v8
+
+    mul-int/lit8 v9, v9, 0x49
+
+    xor-int v10, v9, v7
+
+    mul-int/lit16 v10, v10, -0x256b
+
+    const v11, -0x4b709fe2
+
+    xor-int/2addr v10, v11
+
+    const v11, 0x5de9c30c
+
+    goto/16 :goto_1f
+
+    :sswitch_24b
+    sget v9, Ll/᩷;->᩺ۗᩳ:I
+
+    if-eqz v9, :cond_265
+
+    :goto_24f
+    const-string v9, "\u05ab\u06dc"
+
+    invoke-static {v9}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v9
+
+    xor-int/2addr v9, v8
+
+    mul-int/lit8 v9, v9, -0x33
+
+    xor-int v10, v9, v7
+
+    mul-int/lit16 v10, v10, -0x797d
+
+    const v11, 0x35a2dd07
+
+    xor-int/2addr v10, v11
+
+    const v11, -0x57dbfc2d
+
+    goto/16 :goto_1f
+
+    :cond_265
+    const-string v9, "\u1a77\u06da"
+
+    invoke-static {v9}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v9
+
+    sub-int v9, v7, v9
+
+    mul-int/lit8 v9, v9, 0x17
+
+    xor-int v10, v9, v8
+
+    mul-int/lit16 v10, v10, -0x658b
+
+    const v11, -0x5e0e500b
+
+    xor-int/2addr v10, v11
+
+    const v11, 0x7af6a7c1
+
+    goto/16 :goto_1f
+
+    :sswitch_27c
+    sget v9, Ll/ۙۚ;->᩹᩶۬:I
+
+    if-gtz v9, :cond_296
+
+    :cond_280
+    :goto_280
+    const-string v9, "\u073a\u05ab"
+
+    invoke-static {v9}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v9
+
+    xor-int/2addr v9, v8
+
+    mul-int/lit8 v9, v9, 0x2f
+
+    xor-int v10, v9, v7
+
+    mul-int/lit16 v10, v10, 0x154b
+
+    const v11, 0x219688dc
+
+    xor-int/2addr v10, v11
+
+    const v11, -0x68c935af
+
+    goto/16 :goto_1f
+
+    :cond_296
+    const-string v9, "\u05ab\u06d9"
+
+    invoke-static {v9}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v9
+
+    xor-int/2addr v9, v7
+
+    mul-int/lit8 v9, v9, -0x3d
+
+    xor-int v10, v9, v8
+
+    mul-int/lit16 v10, v10, -0x7c5d
+
+    const v11, 0x55123768
+
+    xor-int/2addr v10, v11
+
+    const v11, 0x17f9db08
+
+    goto/16 :goto_1f
+
+    :sswitch_2ac
+    invoke-static {}, Ll/ۗܽ;->ܶ᩻ܿ()I
+
+    move-result v9
+
+    if-eqz v9, :cond_2c8
+
+    :goto_2b2
+    const-string v9, "\u06ec\u06e0"
+
+    invoke-static {v9}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v9
+
+    xor-int/2addr v9, v8
+
+    mul-int/lit8 v9, v9, 0x41
+
+    xor-int v10, v9, v7
+
+    mul-int/lit16 v10, v10, 0x5799
+
+    const v11, 0x5b224e53
+
+    xor-int/2addr v10, v11
+
+    const v11, -0x547f4170
+
+    goto/16 :goto_1f
+
+    :cond_2c8
+    const-string v9, "\u1a76\u06df"
+
+    invoke-static {v9}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v9
+
+    xor-int/2addr v9, v8
+
+    xor-int v10, v9, v7
+
+    mul-int/lit16 v10, v10, -0x3005
+
+    const v11, -0x2269f3b7
+
+    xor-int/2addr v10, v11
+
+    const v11, 0x28baccb8
+
+    goto/16 :goto_1f
+
+    :sswitch_data_2dc
+    .sparse-switch
+        -0x7b0d799c -> :sswitch_24b
+        -0x7368d080 -> :sswitch_22f
+        -0x69e3e8b4 -> :sswitch_db
+        -0x69d68fe1 -> :sswitch_64
+        -0x65cceb69 -> :sswitch_c5
+        -0x60336b92 -> :sswitch_69
+        -0x5a456f37 -> :sswitch_22f
+        -0x544f4f63 -> :sswitch_60
+        -0x543c639e -> :sswitch_db
+        -0x4e47ee8d -> :sswitch_57
+        -0x45b21d4f -> :sswitch_a5
+        -0x452f4ad7 -> :sswitch_87
+        -0x452b7a80 -> :sswitch_c2
+        -0x43ae9f21 -> :sswitch_87
+        -0x42bcdd0a -> :sswitch_60
+        -0x41ac5714 -> :sswitch_48
+        -0x40ea2216 -> :sswitch_5c
+        -0x3e728c3a -> :sswitch_19a
+        -0x3dd7b9d3 -> :sswitch_2ac
+        -0x355d0a23 -> :sswitch_69
+        -0x21fbf606 -> :sswitch_122
+        -0x210f53ec -> :sswitch_109
+        -0x14123ba1 -> :sswitch_1c8
+        -0x12048a2b -> :sswitch_57
+        -0x95035c1 -> :sswitch_a5
+        -0x4bcd51a -> :sswitch_4e
+        0x696e19c -> :sswitch_27c
+        0x91357b8 -> :sswitch_1ff
+        0xa42adef -> :sswitch_27c
+        0xffdc0f0 -> :sswitch_bf
+        0x11a21729 -> :sswitch_3f
+        0x157a7c03 -> :sswitch_c5
+        0x16f02610 -> :sswitch_48
+        0x1e950f8d -> :sswitch_64
+        0x208f4a67 -> :sswitch_1e6
+        0x2330d2c8 -> :sswitch_1c8
+        0x317fbfb7 -> :sswitch_109
+        0x3695724c -> :sswitch_169
+        0x3c1375d3 -> :sswitch_19a
+        0x3ddf9ca9 -> :sswitch_2ac
+        0x405cb4f2 -> :sswitch_1e6
+        0x4f562c21 -> :sswitch_3f
+        0x54392dc3 -> :sswitch_150
+        0x5d0f9099 -> :sswitch_169
+        0x64a7033f -> :sswitch_5c
+        0x64ad10cf -> :sswitch_24b
+        0x65ec36b5 -> :sswitch_c2
+        0x7591bbff -> :sswitch_4e
+        0x76224b0d -> :sswitch_bf
+        0x76493fa6 -> :sswitch_1ff
+        0x7d26c52b -> :sswitch_150
+        0x7f8fef86 -> :sswitch_122
+    .end sparse-switch
+.end method
+
+.method public static ֫(Ll/ܶᩴ۫;)V
+    .registers 1
+
+    sput-object p0, Ll/᩸ܺ۫;->ۡ֫:Ll/ܶᩴ۫;
+
+    return-void
+.end method
+
+.method public static ֫(Z)V
+    .registers 8
+
+    const/4 v0, 0x0
+
+    const v1, -0x5f01b45c
+
+    sget v2, Ll/֫᩷;->ᩳ۫ۖ:I
+
+    sget v3, Ll/֨᩸;->۬ۙۗ:I
+
+    const-string v4, "\u1a74\u06df"
+
+    invoke-static {v4}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v4
+
+    xor-int/2addr v4, v3
+
+    xor-int v5, v4, v2
+
+    mul-int/lit16 v5, v5, -0x2197
+
+    const v6, -0x14af0501
+
+    xor-int/2addr v5, v6
+
+    const v6, -0x1f5e462f
+
+    :goto_1a
+    xor-int/2addr v4, v6
+
+    xor-int/2addr v1, v2
+
+    mul-int/lit16 v1, v1, -0x4a71
+
+    shr-int/lit8 v1, v1, 0x1f
+
+    and-int/2addr v1, v5
+
+    xor-int/2addr v1, v4
+
+    sparse-switch v1, :sswitch_data_236
+
+    const/4 v0, 0x2
+
+    goto :goto_62
+
+    :sswitch_27
+    sget v4, Ll/ۗ᩻;->᩹۫ᩳ:I
+
+    if-gez v4, :cond_207
+
+    goto/16 :goto_1d6
+
+    :sswitch_2d
+    sget v4, Ll/֨᩸;->۬ۙۗ:I
+
+    if-lez v4, :cond_1a5
+
+    goto/16 :goto_1d6
+
+    :sswitch_33
+    sget v4, Ll/ۗۧ;->᩹ۗۨ:I
+
+    if-lez v4, :cond_39
+
+    goto/16 :goto_1d6
+
+    :cond_39
+    const-string v4, "\u073a\u06d9"
+
+    invoke-static {v4}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v4
+
+    xor-int/2addr v4, v3
+
+    xor-int v5, v4, v2
+
+    mul-int/lit16 v5, v5, -0x30a3
+
+    const v6, 0xfa4a64e
+
+    xor-int/2addr v5, v6
+
+    const v6, 0x1c8dc644
+
+    goto :goto_1a
+
+    :sswitch_4c
+    invoke-static {}, Ll/ۘܽ;->ۖ۟᩹()I
+
+    invoke-static {}, Ll/ۙۚ;->ۢۗ᩶()I
+
+    goto/16 :goto_1d6
+
+    :sswitch_54
+    invoke-static {}, Ll/ۗ᩻;->ۢ֡ᩳ()Z
+
+    invoke-static {}, Ll/ۗܽ;->ܶ᩻ܿ()I
+
+    return-void
+
+    :sswitch_5b
+    invoke-static {v0}, Ll/۠ۙ;->᩵(I)V
+
+    return-void
+
+    :sswitch_5f
+    const/4 v0, 0x1
+
+    goto :goto_62
+
+    :sswitch_61
+    const/4 v0, -0x1
+
+    :goto_62
+    const-string v4, "\u06e1\u06da"
+
+    invoke-static {v4}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v4
+
+    xor-int/2addr v4, v2
+
+    xor-int v5, v4, v3
+
+    mul-int/lit16 v5, v5, -0x64db
+
+    const v6, 0x565fd1bd
+
+    xor-int/2addr v5, v6
+
+    const v6, -0x6cb33572
+
+    goto :goto_1a
+
+    :sswitch_75
+    if-eqz p0, :cond_8a
+
+    const-string v4, "\u06ec\u06eb"
+
+    invoke-static {v4}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v4
+
+    xor-int/2addr v4, v3
+
+    xor-int v5, v4, v2
+
+    mul-int/lit16 v5, v5, 0x34b5
+
+    const v6, 0x43835c5f
+
+    xor-int/2addr v5, v6
+
+    const v6, 0x2b5d9081
+
+    goto :goto_1a
+
+    :cond_8a
+    const-string v4, "\u06db\u06e1"
+
+    invoke-static {v4}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v4
+
+    xor-int/2addr v4, v2
+
+    xor-int v5, v4, v3
+
+    mul-int/lit16 v5, v5, -0x1ef9
+
+    const v6, 0x658bf66
+
+    xor-int/2addr v5, v6
+
+    const v6, 0x663ab198
+
+    goto/16 :goto_1a
+
+    :sswitch_9e
+    invoke-static {}, Ll/᩸ܺ۫;->֨()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_ba
+
+    const-string v4, "\u06df\u06e1"
+
+    invoke-static {v4}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v4
+
+    xor-int/2addr v4, v3
+
+    mul-int/lit8 v4, v4, -0x6b
+
+    xor-int v5, v4, v2
+
+    mul-int/lit16 v5, v5, -0x4171
+
+    const v6, 0x25e15134
+
+    xor-int/2addr v5, v6
+
+    const v6, 0xda3f66b
+
+    goto/16 :goto_1a
+
+    :cond_ba
+    const-string v4, "\u06e2\u073d"
+
+    invoke-static {v4}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v4
+
+    xor-int/2addr v4, v2
+
+    xor-int v5, v4, v3
+
+    mul-int/lit16 v5, v5, 0x2115
+
+    const v6, 0x64377f5f
+
+    xor-int/2addr v5, v6
+
+    const v6, -0x4647cdd3
+
+    goto/16 :goto_1a
+
+    :sswitch_ce
+    sget v4, Ll/֡ܶ;->ۧ֡ܰ:I
+
+    if-gtz v4, :cond_d4
+
+    goto/16 :goto_177
+
+    :cond_d4
+    const-string v4, "\u06db\u073d"
+
+    invoke-static {v4}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v4
+
+    add-int/2addr v4, v3
+
+    mul-int/lit8 v4, v4, -0x45
+
+    xor-int v5, v4, v2
+
+    mul-int/lit16 v5, v5, 0x4985
+
+    const v6, 0x2d84dc47
+
+    xor-int/2addr v5, v6
+
+    const v6, 0x6c4e6938
+
+    goto/16 :goto_1a
+
+    :sswitch_ea
+    sget v4, Ll/֡ۤ;->ۗ۫ۧ:I
+
+    if-ltz v4, :cond_f0
+
+    goto/16 :goto_177
+
+    :cond_f0
+    const-string v4, "\u06dc\u06eb"
+
+    invoke-static {v4}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v4
+
+    xor-int/2addr v4, v2
+
+    xor-int v5, v4, v3
+
+    mul-int/lit16 v5, v5, -0x40af
+
+    const v6, 0x121ab785
+
+    xor-int/2addr v5, v6
+
+    const v6, 0x53c13f73
+
+    goto/16 :goto_1a
+
+    :sswitch_104
+    sget v4, Ll/ۖܰ;->֨ۜ᩷:I
+
+    if-ltz v4, :cond_109
+
+    goto :goto_177
+
+    :cond_109
+    const-string v4, "\u1a79\u1a77"
+
+    invoke-static {v4}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v4
+
+    sub-int v4, v2, v4
+
+    mul-int/lit8 v4, v4, -0x57
+
+    xor-int v5, v4, v3
+
+    mul-int/lit16 v5, v5, -0x7aff
+
+    const v6, 0x6d584d8f
+
+    xor-int/2addr v5, v6
+
+    const v6, 0x3daa08c1
+
+    goto/16 :goto_1a
+
+    :sswitch_120
+    sget v4, Ll/֫᩷;->ᩳ۫ۖ:I
+
+    if-ltz v4, :cond_126
+
+    goto/16 :goto_1a5
+
+    :cond_126
+    const-string v4, "\u05ab\u06df"
+
+    invoke-static {v4}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v4
+
+    xor-int/2addr v4, v3
+
+    xor-int v5, v4, v2
+
+    mul-int/lit16 v5, v5, -0x1635
+
+    const v6, -0x5da82eac
+
+    xor-int/2addr v5, v6
+
+    const v6, 0xf4129fb
+
+    goto/16 :goto_1a
+
+    :sswitch_13a
+    sget v4, Ll/֡ۢ;->֫᩸᩶:I
+
+    if-gtz v4, :cond_13f
+
+    goto :goto_177
+
+    :cond_13f
+    const-string v4, "\u0733\u073a"
+
+    invoke-static {v4}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v4
+
+    sub-int v4, v3, v4
+
+    mul-int/lit8 v4, v4, 0x33
+
+    xor-int v5, v4, v2
+
+    mul-int/lit16 v5, v5, -0x493d
+
+    const v6, 0x6077cb26
+
+    xor-int/2addr v5, v6
+
+    const v6, 0x7fa72bd5
+
+    goto/16 :goto_1a
+
+    :sswitch_156
+    sget v4, Ll/ۙۚ;->᩹᩶۬:I
+
+    if-gtz v4, :cond_15c
+
+    goto/16 :goto_1d6
+
+    :cond_15c
+    const-string v4, "\u1a78\u06e4"
+
+    invoke-static {v4}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v4
+
+    sub-int v4, v2, v4
+
+    mul-int/lit8 v4, v4, 0x3f
+
+    xor-int v5, v4, v3
+
+    mul-int/lit16 v5, v5, 0x275
+
+    const v6, 0x10c2c012
+
+    xor-int/2addr v5, v6
+
+    const v6, 0x6cad1397
+
+    goto/16 :goto_1a
+
+    :sswitch_173
+    sget v4, Ll/ۙۛ;->ۛᩴ᩻:I
+
+    if-gtz v4, :cond_18b
+
+    :goto_177
+    const-string v4, "\u06e0\u1a77"
+
+    invoke-static {v4}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v4
+
+    xor-int/2addr v4, v3
+
+    xor-int v5, v4, v2
+
+    mul-int/lit16 v5, v5, 0x1b51
+
+    const v6, 0x3558f40d
+
+    xor-int/2addr v5, v6
+
+    const v6, 0x43298626
+
+    goto/16 :goto_1a
+
+    :cond_18b
+    const-string v4, "\u1a76\u073d"
+
+    invoke-static {v4}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v4
+
+    xor-int/2addr v4, v3
+
+    xor-int v5, v4, v2
+
+    mul-int/lit16 v5, v5, 0x2acf
+
+    const v6, -0x2a235fe4
+
+    xor-int/2addr v5, v6
+
+    const v6, 0xfe9e1e3
+
+    goto/16 :goto_1a
+
+    :sswitch_19f
+    invoke-static {}, Ll/ۘۤ;->ۢۤ֡()I
+
+    move-result v4
+
+    if-ltz v4, :cond_1bb
+
+    :cond_1a5
+    :goto_1a5
+    const-string v4, "\u1a75\u073a"
+
+    invoke-static {v4}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v4
+
+    xor-int/2addr v4, v2
+
+    mul-int/lit8 v4, v4, -0x33
+
+    xor-int v5, v4, v3
+
+    mul-int/lit16 v5, v5, 0x7e01
+
+    const v6, -0x6c8a69b6
+
+    xor-int/2addr v5, v6
+
+    const v6, 0x6fd8e37d
+
+    goto/16 :goto_1a
+
+    :cond_1bb
+    const-string v4, "\u06e2\u1a73"
+
+    invoke-static {v4}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v4
+
+    sub-int v4, v2, v4
+
+    mul-int/lit8 v4, v4, 0xb
+
+    xor-int v5, v4, v3
+
+    mul-int/lit16 v5, v5, -0x6e27
+
+    const v6, -0x78b4c737
+
+    xor-int/2addr v5, v6
+
+    const v6, -0x64677485
+
+    goto/16 :goto_1a
+
+    :sswitch_1d2
+    sget v4, Ll/֨۟;->ۚ᩹ۢ:I
+
+    if-gtz v4, :cond_1ed
+
+    :goto_1d6
+    const-string v4, "\u06d8\u06da"
+
+    invoke-static {v4}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v4
+
+    sub-int v4, v3, v4
+
+    mul-int/lit8 v4, v4, 0x79
+
+    xor-int v5, v4, v2
+
+    mul-int/lit16 v5, v5, -0x24a5
+
+    const v6, -0x45edba8b
+
+    xor-int/2addr v5, v6
+
+    const v6, -0x37dfac4d
+
+    goto/16 :goto_1a
+
+    :cond_1ed
+    const-string v4, "\u06e7\u1a78"
+
+    invoke-static {v4}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v4
+
+    xor-int/2addr v4, v3
+
+    xor-int v5, v4, v2
+
+    mul-int/lit16 v5, v5, -0x5d6f
+
+    const v6, -0x45c94c00
+
+    xor-int/2addr v5, v6
+
+    const v6, -0x64d6ee78
+
+    goto/16 :goto_1a
+
+    :sswitch_201
+    invoke-static {}, Ll/֡ܶ;->ܽ۠ۢ()I
+
+    move-result v4
+
+    if-ltz v4, :cond_21e
+
+    :cond_207
+    const-string v4, "\u05a1\u06e8"
+
+    invoke-static {v4}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v4
+
+    sub-int v4, v2, v4
+
+    mul-int/lit8 v4, v4, -0x11
+
+    xor-int v5, v4, v3
+
+    mul-int/lit16 v5, v5, 0x648b
+
+    const v6, -0x7a1e9be0
+
+    xor-int/2addr v5, v6
+
+    const v6, -0x244c18d7
+
+    goto/16 :goto_1a
+
+    :cond_21e
+    const-string v4, "\u073d\u06e1"
+
+    invoke-static {v4}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v4
+
+    sub-int v4, v2, v4
+
+    mul-int/lit8 v4, v4, -0x7f
+
+    xor-int v5, v4, v3
+
+    mul-int/lit16 v5, v5, -0x999
+
+    const v6, -0x44dcd0ee
+
+    xor-int/2addr v5, v6
+
+    const v6, -0x664bac8f
+
+    goto/16 :goto_1a
+
+    nop
+
+    :sswitch_data_236
+    .sparse-switch
+        -0x6d801d0f -> :sswitch_201
+        -0x6b0d9a52 -> :sswitch_120
+        -0x60cf43a3 -> :sswitch_9e
+        -0x54c3a4fe -> :sswitch_1d2
+        -0x50f5f5c5 -> :sswitch_5f
+        -0x46470c05 -> :sswitch_ce
+        -0x41919f9c -> :sswitch_19f
+        -0x3fd5da94 -> :sswitch_27
+        -0x3a1afd59 -> :sswitch_201
+        -0x2ecc7c37 -> :sswitch_5f
+        -0x205d6008 -> :sswitch_13a
+        -0x1bd4b72d -> :sswitch_ea
+        -0x1b37f235 -> :sswitch_ce
+        -0x18ff0529 -> :sswitch_33
+        -0xe9456c0 -> :sswitch_ea
+        -0xafdf609 -> :sswitch_173
+        0x85eb9 -> :sswitch_54
+        0x35a5886 -> :sswitch_156
+        0x3d06819 -> :sswitch_2d
+        0x63cfe6f -> :sswitch_19f
+        0xe7e87d6 -> :sswitch_2d
+        0xeb10781 -> :sswitch_75
+        0x12b7c017 -> :sswitch_120
+        0x2091d880 -> :sswitch_9e
+        0x2445ffa0 -> :sswitch_5b
+        0x2a061ef2 -> :sswitch_104
+        0x2aad5bf9 -> :sswitch_156
+        0x2b2b5cc9 -> :sswitch_4c
+        0x39caa106 -> :sswitch_4c
+        0x3ee84650 -> :sswitch_61
+        0x46fa3c19 -> :sswitch_173
+        0x4effc6aa -> :sswitch_33
+        0x4f2961db -> :sswitch_75
+        0x5644ecf0 -> :sswitch_54
+        0x6609d762 -> :sswitch_13a
+        0x666ee82c -> :sswitch_27
+        0x668eda80 -> :sswitch_61
+        0x66c3668c -> :sswitch_104
+        0x690246d2 -> :sswitch_1d2
+        0x6a0f50c2 -> :sswitch_5b
+    .end sparse-switch
+.end method
+
+.method public static ֫(Landroid/content/res/Configuration;)Z
+    .registers 9
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x0
+
+    const v2, 0x6710a968
+
+    sget v3, Ll/ۙۙ;->ۛ᩺ܳ:I
+
+    sget v4, Ll/֫ۖ;->ۖ۬۠:I
+
+    const-string v5, "\u1a7b\u1a76"
+
+    invoke-static {v5}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v3
+
+    mul-int/lit8 v5, v5, -0x49
+
+    xor-int v6, v5, v4
+
+    mul-int/lit16 v6, v6, 0x729f
+
+    const v7, -0x483c665f
+
+    xor-int/2addr v6, v7
+
+    const v7, -0x426594bb    # -0.07539991f
+
+    :goto_1d
+    xor-int/2addr v5, v7
+
+    xor-int/2addr v2, v4
+
+    mul-int/lit16 v2, v2, 0x2fb1
+
+    shr-int/lit8 v2, v2, 0x1f
+
+    and-int/2addr v2, v6
+
+    xor-int/2addr v2, v5
+
+    sparse-switch v2, :sswitch_data_1f8
+
+    sget v5, Ll/ۙۛ;->ۛᩴ᩻:I
+
+    if-gtz v5, :cond_198
+
+    goto/16 :goto_182
+
+    :sswitch_2e
+    sget v5, Ll/֫᩻;->۠ۗ֨:I
+
+    if-gez v5, :cond_158
+
+    goto :goto_3c
+
+    :sswitch_33
+    invoke-static {}, Ll/ۙۙ;->᩻᩷ۚ()Z
+
+    sget v5, Ll/ۗ۟;->ۗ᩷᩶:I
+
+    if-gez v5, :cond_3c
+
+    goto/16 :goto_d6
+
+    :cond_3c
+    :goto_3c
+    const-string v5, "\u1a79\u06e0"
+
+    invoke-static {v5}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v4
+
+    xor-int v6, v5, v3
+
+    mul-int/lit16 v6, v6, -0xdeb
+
+    const v7, 0x380f49c5
+
+    xor-int/2addr v6, v7
+
+    const v7, 0xaa64893
+
+    goto :goto_1d
+
+    :sswitch_4f
+    invoke-static {}, Ll/֡ܰ;->ۙۜۡ()I
+
+    sget-boolean v5, Ll/֡;->ۡ᩹۟:Z
+
+    if-nez v5, :cond_1cd
+
+    goto/16 :goto_d6
+
+    :sswitch_58
+    invoke-static {}, Ll/ۗܽ;->ܶ᩻ܿ()I
+
+    invoke-static {}, Ll/ۘ᩹;->᩺᩵ۚ()Z
+
+    goto/16 :goto_d6
+
+    :sswitch_60
+    invoke-static {}, Ll/ۗۖ;->᩻ۢۢ()Z
+
+    invoke-static {}, Ll/֨۟;->ۙ۫ۛ()I
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :sswitch_68
+    const/4 p0, 0x1
+
+    return p0
+
+    :sswitch_6a
+    const/4 p0, 0x0
+
+    return p0
+
+    :sswitch_6c
+    and-int v5, v0, v1
+
+    const/16 v6, 0x20
+
+    if-ne v5, v6, :cond_85
+
+    const-string v5, "\u0733\u073a"
+
+    invoke-static {v5}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v3
+
+    xor-int v6, v5, v4
+
+    mul-int/lit16 v6, v6, 0x5841
+
+    const v7, 0x57faede4
+
+    xor-int/2addr v6, v7
+
+    const v7, -0x5a575727
+
+    goto :goto_1d
+
+    :cond_85
+    const-string v5, "\u06d6\u06ec"
+
+    invoke-static {v5}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v4
+
+    xor-int v6, v5, v3
+
+    mul-int/lit16 v6, v6, -0xa0b
+
+    const v7, 0x4a7f78e6    # 4185657.5f
+
+    xor-int/2addr v6, v7
+
+    const v7, 0xd41fcb8
+
+    goto :goto_1d
+
+    :sswitch_98
+    const/16 v1, 0x30
+
+    invoke-static {}, Ll/ۘ᩹;->᩺᩵ۚ()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_a2
+
+    goto/16 :goto_182
+
+    :cond_a2
+    const-string v5, "\u06e0\u05a8"
+
+    invoke-static {v5}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v3
+
+    xor-int v6, v5, v4
+
+    mul-int/lit16 v6, v6, 0x2991
+
+    const v7, -0x61f25c26
+
+    xor-int/2addr v6, v7
+
+    const v7, -0x692b55a
+
+    goto/16 :goto_1d
+
+    :sswitch_b6
+    sget v5, Ll/ۗ᩺;->ܽ᩸۟:I
+
+    if-eqz v5, :cond_bc
+
+    goto/16 :goto_158
+
+    :cond_bc
+    const-string v5, "\u0733\u06e4"
+
+    invoke-static {v5}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v4
+
+    xor-int v6, v5, v3
+
+    mul-int/lit16 v6, v6, -0x7b25
+
+    const v7, -0x443ea2b3
+
+    xor-int/2addr v6, v7
+
+    const v7, 0x3a365163
+
+    goto/16 :goto_1d
+
+    :sswitch_d0
+    invoke-static {}, Ll/֨ܶ;->ܿ۬ۗ()I
+
+    move-result v5
+
+    if-gtz v5, :cond_ea
+
+    :goto_d6
+    const-string v5, "\u1a79\u06e1"
+
+    invoke-static {v5}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v3
+
+    xor-int v6, v5, v4
+
+    mul-int/lit16 v6, v6, 0x4361
+
+    const v7, 0x7fb0a7cc
+
+    xor-int/2addr v6, v7
+
+    const v7, 0x322568ed
+
+    goto/16 :goto_1d
+
+    :cond_ea
+    const-string v5, "\u06e4\u05ab"
+
+    invoke-static {v5}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v3
+
+    xor-int v6, v5, v4
+
+    mul-int/lit16 v6, v6, -0x5a67
+
+    const v7, -0x5d299b36
+
+    xor-int/2addr v6, v7
+
+    const v7, 0x37de2659
+
+    goto/16 :goto_1d
+
+    :sswitch_fe
+    sget v5, Ll/ۗ᩺;->ܽ᩸۟:I
+
+    if-eqz v5, :cond_104
+
+    goto/16 :goto_182
+
+    :cond_104
+    const-string v5, "\u073d\u05ab"
+
+    invoke-static {v5}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v5
+
+    add-int/2addr v5, v4
+
+    mul-int/lit8 v5, v5, 0xd
+
+    xor-int v6, v5, v3
+
+    mul-int/lit16 v6, v6, 0x2019
+
+    const v7, 0x415ad5ad
+
+    xor-int/2addr v6, v7
+
+    const v7, -0x40d09da5
+
+    goto/16 :goto_1d
+
+    :sswitch_11a
+    sget v5, Ll/۠;->۫֫ۤ:I
+
+    if-gtz v5, :cond_11f
+
+    goto :goto_158
+
+    :cond_11f
+    const-string v5, "\u05a1\u05a1"
+
+    invoke-static {v5}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v4
+
+    xor-int v6, v5, v3
+
+    mul-int/lit16 v6, v6, -0x571
+
+    const v7, 0x1c730873
+
+    xor-int/2addr v6, v7
+
+    const v7, 0x66053099
+
+    goto/16 :goto_1d
+
+    :sswitch_133
+    invoke-static {}, Ll/֨ܶ;->ܿ۬ۗ()I
+
+    move-result v5
+
+    if-gtz v5, :cond_13b
+
+    goto/16 :goto_1cd
+
+    :cond_13b
+    const-string v5, "\u06db\u06dc"
+
+    invoke-static {v5}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v5
+
+    sub-int v5, v3, v5
+
+    mul-int/lit8 v5, v5, -0x13
+
+    xor-int v6, v5, v4
+
+    mul-int/lit16 v6, v6, -0x5b59
+
+    const v7, -0x2b344d3e    # -6.9990194E12f
+
+    xor-int/2addr v6, v7
+
+    const v7, 0xd5f78ca
+
+    goto/16 :goto_1d
+
+    :sswitch_152
+    invoke-static {}, Ll/ۗܺ;->ۛܽܳ()I
+
+    move-result v5
+
+    if-ltz v5, :cond_16c
+
+    :cond_158
+    :goto_158
+    const-string v5, "\u06d7\u06e1"
+
+    invoke-static {v5}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v3
+
+    xor-int v6, v5, v4
+
+    mul-int/lit16 v6, v6, 0x154b
+
+    const v7, -0x58659f68
+
+    xor-int/2addr v6, v7
+
+    const v7, -0x3e15d626
+
+    goto/16 :goto_1d
+
+    :cond_16c
+    const-string v5, "\u06da\u1a7a"
+
+    invoke-static {v5}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v3
+
+    mul-int/lit8 v5, v5, -0x13
+
+    xor-int v6, v5, v4
+
+    mul-int/lit16 v6, v6, 0x6fd9
+
+    const v7, 0x60050b9
+
+    xor-int/2addr v6, v7
+
+    const v7, 0x4763a98a
+
+    goto/16 :goto_1d
+
+    :goto_182
+    const-string v5, "\u073a\u0736"
+
+    invoke-static {v5}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v4
+
+    mul-int/lit8 v5, v5, -0xd
+
+    xor-int v6, v5, v3
+
+    mul-int/lit16 v6, v6, -0x605
+
+    const v7, -0x2c7bd23c
+
+    xor-int/2addr v6, v7
+
+    const v7, 0x792d5717
+
+    goto/16 :goto_1d
+
+    :cond_198
+    const-string v5, "\u0736\u1a74"
+
+    invoke-static {v5}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v4
+
+    xor-int v6, v5, v3
+
+    mul-int/lit16 v6, v6, 0x7695
+
+    const v7, -0x494281cc
+
+    xor-int/2addr v6, v7
+
+    const v7, 0x3774801b
+
+    goto/16 :goto_1d
+
+    :sswitch_1ac
+    sget v5, Ll/ۖܰ;->֨ۜ᩷:I
+
+    if-ltz v5, :cond_1b1
+
+    goto :goto_1cd
+
+    :cond_1b1
+    const-string v5, "\u06e7\u06d9"
+
+    invoke-static {v5}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v5
+
+    add-int/2addr v5, v4
+
+    mul-int/lit8 v5, v5, 0x19
+
+    xor-int v6, v5, v3
+
+    mul-int/lit16 v6, v6, 0x642b
+
+    const v7, -0x2c0f86e7
+
+    xor-int/2addr v6, v7
+
+    const v7, 0x6e837b75
+
+    goto/16 :goto_1d
+
+    :sswitch_1c7
+    iget v0, p0, Landroid/content/res/Configuration;->uiMode:I
+
+    sget v5, Ll/ۙۡ;->ܶ֫ۜ:I
+
+    if-gtz v5, :cond_1e3
+
+    :cond_1cd
+    :goto_1cd
+    const-string v5, "\u06da\u06e0"
+
+    invoke-static {v5}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v5
+
+    add-int/2addr v5, v4
+
+    mul-int/lit8 v5, v5, -0x4d
+
+    xor-int v6, v5, v3
+
+    mul-int/lit16 v6, v6, -0x2037
+
+    const v7, 0x53e101e
+
+    xor-int/2addr v6, v7
+
+    const v7, 0x33b7bab9
+
+    goto/16 :goto_1d
+
+    :cond_1e3
+    const-string v5, "\u073a\u06e4"
+
+    invoke-static {v5}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v5
+
+    xor-int/2addr v5, v3
+
+    xor-int v6, v5, v4
+
+    mul-int/lit16 v6, v6, -0x18f5
+
+    const v7, -0x56e170d9
+
+    xor-int/2addr v6, v7
+
+    const v7, 0x12e5728c
+
+    goto/16 :goto_1d
+
+    nop
+
+    :sswitch_data_1f8
+    .sparse-switch
+        -0x7ec99c68 -> :sswitch_133
+        -0x75e5f6be -> :sswitch_fe
+        -0x7478a74d -> :sswitch_68
+        -0x71fd1c7f -> :sswitch_1c7
+        -0x6eda256f -> :sswitch_33
+        -0x6031220a -> :sswitch_11a
+        -0x40df2fc6 -> :sswitch_58
+        -0x3e5d4a45 -> :sswitch_fe
+        -0x3a3fb391 -> :sswitch_4f
+        -0x3840e4b2 -> :sswitch_2e
+        -0x36081236 -> :sswitch_58
+        -0x306848a7 -> :sswitch_98
+        -0x2aecd01d -> :sswitch_133
+        -0x29d6c577 -> :sswitch_98
+        -0x28bd799d -> :sswitch_6c
+        -0x24940be2 -> :sswitch_152
+        -0x1ea1546b -> :sswitch_6a
+        -0x19450111 -> :sswitch_4f
+        -0x103a1ac3 -> :sswitch_33
+        -0x1773859 -> :sswitch_6c
+        0x530fe3b -> :sswitch_d0
+        0xe09a978 -> :sswitch_1ac
+        0x19f1eb13 -> :sswitch_b6
+        0x1c094568 -> :sswitch_60
+        0x25040c86 -> :sswitch_68
+        0x33107ae5 -> :sswitch_11a
+        0x3cca826b -> :sswitch_1ac
+        0x3e8e3482 -> :sswitch_152
+        0x428a862e -> :sswitch_d0
+        0x5cf03110 -> :sswitch_b6
+        0x68c0ed3f -> :sswitch_1c7
+        0x6e4020d3 -> :sswitch_6a
+        0x7b292b1a -> :sswitch_60
+        0x7b4ac4f2 -> :sswitch_2e
+    .end sparse-switch
+.end method
+
+.method public static ۙ()V
+    .registers 26
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x0
+
+    const/4 v8, 0x0
+
+    const/4 v9, 0x0
+
+    const/4 v10, 0x0
+
+    const/4 v11, 0x0
+
+    const/4 v12, 0x0
+
+    const/4 v13, 0x0
+
+    const/4 v14, 0x0
+
+    const/4 v15, 0x0
+
+    const/16 v16, 0x0
+
+    const/16 v17, 0x0
+
+    const/16 v18, 0x0
+
+    const v19, -0x485d41fd
+
+    sget v20, Ll/֡ܰ;->ۤܳܿ:I
+
+    sget v21, Ll/ۘۤ;->ۖ֡֡:I
+
+    const-string v22, "\u05ab\u06d6"
+
+    invoke-static/range {v22 .. v22}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v22
+
+    xor-int v22, v22, v20
+
+    xor-int v0, v22, v21
+
+    mul-int/lit16 v0, v0, -0x1717
+
+    const v24, 0x4c15ade1    # 3.9237508E7f
+
+    xor-int v0, v0, v24
+
+    const v24, -0x2f5b389e
+
+    xor-int v22, v22, v24
+
+    const/4 v9, 0x0
+
+    const/4 v10, 0x0
+
+    const/16 v17, 0x0
+
+    const/16 v18, 0x0
+
+    const/16 v23, 0x0
+
+    const/16 v24, 0x0
+
+    move-object/from16 v25, v16
+
+    move-object/from16 v16, v8
+
+    move-object/from16 v8, v25
+
+    :goto_42
+    xor-int v11, v19, v21
+
+    mul-int/lit16 v11, v11, 0x6753
+
+    shr-int/lit8 v11, v11, 0x1f
+
+    and-int/2addr v0, v11
+
+    xor-int v19, v22, v0
+
+    sparse-switch v19, :sswitch_data_33c
+
+    move/from16 v11, v18
+
+    move-object/from16 v18, v1
+
+    mul-int v24, v11, v11
+
+    const v12, 0xfd61b9
+
+    invoke-static {}, Ll/֡᩺;->۠ۘ᩻()I
+
+    move-result v0
+
+    if-ltz v0, :cond_2a2
+
+    goto/16 :goto_28c
+
+    :sswitch_5f
+    invoke-static {}, Ll/ۗ᩺;->۬ۢ֫()I
+
+    sget v0, Ll/ۙۙ;->ۛ᩺ܳ:I
+
+    if-gtz v0, :cond_67
+
+    goto :goto_8b
+
+    :cond_67
+    :goto_67
+    move/from16 v11, v18
+
+    goto/16 :goto_304
+
+    :sswitch_6b
+    invoke-static {}, Ll/ۙۙ;->᩻᩷ۚ()Z
+
+    sget v0, Ll/֨۟;->ۚ᩹ۢ:I
+
+    if-gtz v0, :cond_78
+
+    :cond_72
+    :goto_72
+    move/from16 v11, v18
+
+    move-object/from16 v18, v1
+
+    goto/16 :goto_28c
+
+    :cond_78
+    :goto_78
+    move/from16 v0, v18
+
+    move-object/from16 v18, v1
+
+    goto/16 :goto_2c4
+
+    :sswitch_7e
+    invoke-static {}, Ll/᩷;->ۘ֨ܶ()Z
+
+    invoke-static {}, Ll/ۘܽ;->ۖ۟᩹()I
+
+    move-result v0
+
+    if-eqz v0, :cond_72
+
+    goto :goto_8b
+
+    :sswitch_88
+    invoke-static {}, Ll/ۘ۫;->֡ܺۜ()Z
+
+    :goto_8b
+    const-string v0, "\u1a73\u06e7"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v20
+
+    xor-int v11, v0, v21
+
+    mul-int/lit16 v11, v11, -0x7f3
+
+    const v22, -0x659cfee8
+
+    xor-int v11, v11, v22
+
+    const v22, 0x5dcbfa8b
+
+    goto/16 :goto_24f
+
+    :sswitch_a1
+    invoke-static {}, Ll/֫۬;->ۢۤۧ()I
+
+    invoke-static {}, Ll/ۗܽ;->ܶ᩻ܿ()I
+
+    return-void
+
+    :sswitch_a8
+    invoke-virtual {v6}, Ll/ܶᩴ۫;->run()V
+
+    goto/16 :goto_124
+
+    :sswitch_ad
+    return-void
+
+    :sswitch_ae
+    invoke-static {v8, v9, v10, v13}, Ll/ۗۖ;->᩹ۖ᩶([SIII)Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v11, 0x0
+
+    invoke-interface {v7, v0, v11}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    goto/16 :goto_21b
+
+    :sswitch_bc
+    const/16 v9, 0x34
+
+    const/16 v10, 0x1d
+
+    sget-boolean v0, Ll/ۖ۫;->᩷᩻۫:Z
+
+    if-nez v0, :cond_c5
+
+    goto :goto_67
+
+    :cond_c5
+    const-string v0, "\u05a8\u073d"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    sub-int v0, v20, v0
+
+    mul-int/lit8 v0, v0, -0x73
+
+    xor-int v11, v0, v21
+
+    mul-int/lit16 v11, v11, 0x4cbf
+
+    const v22, 0x61d7c3c5
+
+    xor-int v11, v11, v22
+
+    const v22, 0x4d1216c1    # 1.531853E8f
+
+    goto/16 :goto_24f
+
+    :sswitch_dd
+    sget-object v0, Ll/ۗ֨ۨ;->᩵:Landroid/content/SharedPreferences;
+
+    invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v7
+
+    sget-object v8, Ll/᩸ܺ۫;->ܺܳۖ:[S
+
+    sget v0, Ll/ۖܰ;->֨ۜ᩷:I
+
+    if-ltz v0, :cond_ea
+
+    goto :goto_72
+
+    :cond_ea
+    const-string v0, "\u1a7a\u05a1"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v20
+
+    mul-int/lit8 v0, v0, 0x5
+
+    xor-int v11, v0, v21
+
+    mul-int/lit16 v11, v11, 0x9f9
+
+    const v22, 0x1db558a9
+
+    xor-int v11, v11, v22
+
+    const v22, 0xd48a885
+
+    goto/16 :goto_24f
+
+    :sswitch_102
+    invoke-static {v5}, Ll/ۙۛ;->ᩴۨۜ(Ljava/lang/Object;)V
+
+    sget-boolean v0, Ll/᩸ܺ۫;->֫֫:Z
+
+    invoke-static {v0}, Ll/᩸ܺ۫;->֫(Z)V
+
+    sget-object v6, Ll/᩸ܺ۫;->ۡ֫:Ll/ܶᩴ۫;
+
+    if-eqz v6, :cond_124
+
+    const-string v0, "\u06db\u1a79"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v21
+
+    xor-int v11, v0, v20
+
+    mul-int/lit16 v11, v11, 0x7d03
+
+    const v22, 0x6f776a2f
+
+    xor-int v11, v11, v22
+
+    const v22, -0x77a36d7a
+
+    goto/16 :goto_24f
+
+    :cond_124
+    :goto_124
+    const-string v0, "\u06dc\u0736"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    sub-int v0, v21, v0
+
+    mul-int/lit8 v0, v0, 0x77
+
+    xor-int v11, v0, v20
+
+    mul-int/lit16 v11, v11, 0x60e5
+
+    const v22, -0x420e5b01
+
+    xor-int v11, v11, v22
+
+    const v22, -0x219965e5
+
+    goto/16 :goto_24f
+
+    :sswitch_13c
+    invoke-static {v2, v3, v4}, Ll/ۨ;->᩷ۛۢ(Ljava/lang/Object;Ljava/lang/Object;Z)Ll/ۧ۫۬;
+
+    move-result-object v5
+
+    sget v0, Ll/ۖۢ;->ۚ᩸᩺:I
+
+    if-gtz v0, :cond_146
+
+    goto/16 :goto_78
+
+    :cond_146
+    const-string v0, "\u06d8\u05ab"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    add-int v0, v0, v20
+
+    mul-int/lit8 v0, v0, 0x33
+
+    xor-int v11, v0, v21
+
+    mul-int/lit16 v11, v11, 0x4c55
+
+    const v22, 0x71a38e5
+
+    xor-int v11, v11, v22
+
+    const v22, -0x491fd6d8
+
+    goto/16 :goto_24f
+
+    :sswitch_15e
+    const/16 v0, 0xa
+
+    invoke-static {v14, v15, v0, v13}, Ll/֡ۤ;->ۢܳܺ([SIII)Ljava/lang/String;
+
+    move-result-object v3
+
+    sget-boolean v4, Ll/᩸ܺ۫;->֫֫:Z
+
+    sget v0, Ll/۠;->۫֫ۤ:I
+
+    if-gtz v0, :cond_16b
+
+    goto :goto_18d
+
+    :cond_16b
+    const-string v0, "\u06e0\u06e2"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v21
+
+    xor-int v11, v0, v20
+
+    mul-int/lit16 v11, v11, -0x49f7
+
+    const v22, 0x5a6ab677
+
+    xor-int v11, v11, v22
+
+    const v22, 0x59577c87
+
+    goto/16 :goto_24f
+
+    :sswitch_181
+    invoke-static {v1}, Ll/ۙ֨;->᩶ۘۨ(Ljava/lang/Object;)Ll/ۧ۫۬;
+
+    move-result-object v2
+
+    sget-object v14, Ll/᩸ܺ۫;->ܺܳۖ:[S
+
+    const/16 v15, 0x2a
+
+    sget v0, Ll/ۗۧ;->᩹ۗۨ:I
+
+    if-gtz v0, :cond_1a5
+
+    :goto_18d
+    const-string v0, "\u1a75\u073a"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    sub-int v0, v21, v0
+
+    mul-int/lit8 v0, v0, -0x37
+
+    xor-int v11, v0, v20
+
+    mul-int/lit16 v11, v11, -0x18f5
+
+    const v22, -0x47b5a9b4
+
+    xor-int v11, v11, v22
+
+    const v22, -0x681773b3
+
+    goto/16 :goto_24f
+
+    :cond_1a5
+    const-string v0, "\u06df\u073f"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    sub-int v0, v21, v0
+
+    mul-int/lit8 v0, v0, 0x5
+
+    xor-int v11, v0, v20
+
+    mul-int/lit16 v11, v11, -0x3135
+
+    const v22, -0x7b68d330
+
+    xor-int v11, v11, v22
+
+    const v22, 0x279ac5df
+
+    goto/16 :goto_24f
+
+    :sswitch_1bd
+    sput-boolean v23, Ll/᩸ܺ۫;->֫֫:Z
+
+    sget-object v1, Ll/ۗ֨ۨ;->ܶ:Ll/ۘ۫۬;
+
+    sget v0, Ll/֨ܶ;->֨ۚ᩷:I
+
+    if-ltz v0, :cond_1c7
+
+    goto/16 :goto_67
+
+    :cond_1c7
+    const-string v0, "\u1a79\u1a7a"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v20
+
+    xor-int v11, v0, v21
+
+    mul-int/lit16 v11, v11, -0x2a55
+
+    const v22, 0x4a2e03b9    # 2851054.2f
+
+    xor-int v11, v11, v22
+
+    const v22, 0x521fc8d8
+
+    goto/16 :goto_24f
+
+    :sswitch_1dd
+    sget-boolean v0, Ll/᩸ܺ۫;->֫֫:Z
+
+    xor-int/lit8 v23, v0, 0x1
+
+    sget v0, Ll/ۗۧ;->᩹ۗۨ:I
+
+    if-gtz v0, :cond_1e7
+
+    goto/16 :goto_78
+
+    :cond_1e7
+    const-string v0, "\u06e7\u06d9"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v21
+
+    mul-int/lit8 v0, v0, 0x49
+
+    xor-int v11, v0, v20
+
+    mul-int/lit16 v11, v11, 0xdf7
+
+    const v22, 0x1130ee13
+
+    xor-int v11, v11, v22
+
+    const v22, 0x6c9a7542
+
+    goto :goto_24f
+
+    :sswitch_1fe
+    invoke-static {}, Ll/᩸ܺ۫;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_21b
+
+    const-string v0, "\u06d6\u06da"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    sub-int v0, v21, v0
+
+    mul-int/lit8 v0, v0, 0x15
+
+    xor-int v11, v0, v20
+
+    mul-int/lit16 v11, v11, -0x47f
+
+    const v22, 0x7222a716
+
+    xor-int v11, v11, v22
+
+    const v22, 0x77a1ca80
+
+    goto :goto_24f
+
+    :cond_21b
+    :goto_21b
+    const-string v0, "\u05a8\u1a7b"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v20
+
+    xor-int v11, v0, v21
+
+    mul-int/lit16 v11, v11, -0x1939
+
+    const v22, 0x1782ecfa
+
+    xor-int v11, v11, v22
+
+    const v22, -0x329127b9    # -2.5044696E8f
+
+    goto :goto_24f
+
+    :sswitch_230
+    const/16 v0, 0x7e23
+
+    const/16 v13, 0x7e23
+
+    goto :goto_23b
+
+    :sswitch_235
+    const v0, 0xb984
+
+    const v13, 0xb984
+
+    :goto_23b
+    const-string v0, "\u06d9\u1a73"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v20
+
+    xor-int v11, v0, v21
+
+    mul-int/lit16 v11, v11, 0x1927
+
+    const v22, -0x785547da
+
+    xor-int v11, v11, v22
+
+    const v22, 0xea48f25
+
+    :goto_24f
+    xor-int v22, v0, v22
+
+    goto/16 :goto_2f3
+
+    :sswitch_253
+    add-int v0, v24, v12
+
+    move/from16 v11, v18
+
+    move-object/from16 v18, v1
+
+    mul-int/lit16 v1, v11, 0x1fd6
+
+    sub-int/2addr v0, v1
+
+    if-gez v0, :cond_274
+
+    const-string v0, "\u05a1\u073a"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v21
+
+    xor-int v1, v0, v20
+
+    mul-int/lit16 v1, v1, 0x63bf
+
+    const v22, 0x617b4b3e
+
+    xor-int v1, v1, v22
+
+    const v22, 0x44a8ee8e
+
+    goto/16 :goto_333
+
+    :cond_274
+    const-string v0, "\u1a7a\u073f"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    add-int v0, v0, v21
+
+    mul-int/lit8 v0, v0, -0x5f
+
+    xor-int v1, v0, v20
+
+    mul-int/lit16 v1, v1, 0x66a7
+
+    const v22, -0x2c8795d1
+
+    xor-int v1, v1, v22
+
+    const v22, 0x51fca4a9
+
+    goto/16 :goto_333
+
+    :goto_28c
+    const-string v0, "\u06e4\u1a76"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v20
+
+    xor-int v1, v0, v21
+
+    mul-int/lit16 v1, v1, 0x6857
+
+    const v22, 0x429e3088
+
+    xor-int v1, v1, v22
+
+    const v22, -0x39504599
+
+    goto/16 :goto_333
+
+    :cond_2a2
+    const-string v0, "\u06db\u1a73"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    sub-int v0, v20, v0
+
+    mul-int/lit8 v0, v0, -0x4b
+
+    xor-int v1, v0, v21
+
+    mul-int/lit16 v1, v1, 0x1dc3
+
+    const v22, 0x228c3d4f
+
+    xor-int v1, v1, v22
+
+    const v22, 0x353f683a
+
+    goto/16 :goto_333
+
+    :sswitch_2ba
+    move-object/from16 v18, v1
+
+    aget-short v0, v16, v17
+
+    invoke-static {}, Ll/֫۬;->ۢۤۧ()I
+
+    move-result v1
+
+    if-ltz v1, :cond_2d9
+
+    :goto_2c4
+    const-string v1, "\u06d6\u1a7b"
+
+    invoke-static {v1}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v1
+
+    xor-int v1, v1, v21
+
+    xor-int v11, v1, v20
+
+    mul-int/lit16 v11, v11, 0x7cd7
+
+    const v22, -0x6c9ae0e5
+
+    xor-int v11, v11, v22
+
+    const v22, -0x599ed9de
+
+    goto :goto_2ed
+
+    :cond_2d9
+    const-string v1, "\u073d\u073d"
+
+    invoke-static {v1}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v1
+
+    xor-int v1, v1, v20
+
+    xor-int v11, v1, v21
+
+    mul-int/lit16 v11, v11, 0x45d1
+
+    const v22, 0x3dd48601
+
+    xor-int v11, v11, v22
+
+    const v22, -0x52856450
+
+    :goto_2ed
+    xor-int v22, v1, v22
+
+    move-object/from16 v1, v18
+
+    move/from16 v18, v0
+
+    :goto_2f3
+    move v0, v11
+
+    goto/16 :goto_42
+
+    :sswitch_2f6
+    move/from16 v11, v18
+
+    move-object/from16 v18, v1
+
+    sget-object v16, Ll/᩸ܺ۫;->ܺܳۖ:[S
+
+    const/16 v17, 0x29
+
+    sget-boolean v0, Ll/֨۬;->ܳܶ᩵:Z
+
+    if-eqz v0, :cond_31d
+
+    move-object/from16 v1, v18
+
+    :goto_304
+    const-string v0, "\u1a7a\u06d8"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    add-int v0, v0, v20
+
+    mul-int/lit8 v0, v0, -0x19
+
+    move-object/from16 v18, v1
+
+    xor-int v1, v0, v21
+
+    mul-int/lit16 v1, v1, -0x2c41
+
+    const v22, 0x3a2c0639
+
+    xor-int v1, v1, v22
+
+    const v22, 0x68804dca
+
+    goto :goto_333
+
+    :cond_31d
+    const-string v0, "\u1a7b\u073f"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    add-int v0, v0, v21
+
+    mul-int/lit8 v0, v0, -0x7
+
+    xor-int v1, v0, v20
+
+    mul-int/lit16 v1, v1, -0x1d7
+
+    const v22, -0x50174194
+
+    xor-int v1, v1, v22
+
+    const v22, 0x623df0a0
+
+    :goto_333
+    xor-int v22, v0, v22
+
+    move v0, v1
+
+    move-object/from16 v1, v18
+
+    move/from16 v18, v11
+
+    goto/16 :goto_42
+
+    :sswitch_data_33c
+    .sparse-switch
+        -0x725ffa28 -> :sswitch_15e
+        -0x703de3d5 -> :sswitch_ad
+        -0x6d67ccb4 -> :sswitch_15e
+        -0x6b674eb7 -> :sswitch_dd
+        -0x625a4d8d -> :sswitch_2ba
+        -0x5f651aca -> :sswitch_2f6
+        -0x58759154 -> :sswitch_1dd
+        -0x57a92c8e -> :sswitch_13c
+        -0x5176ab11 -> :sswitch_5f
+        -0x4d52a451 -> :sswitch_dd
+        -0x4cffc2b3 -> :sswitch_ae
+        -0x4a56d740 -> :sswitch_230
+        -0x49dd6a81 -> :sswitch_13c
+        -0x496e2156 -> :sswitch_88
+        -0x42af7ab5 -> :sswitch_1dd
+        -0x3e881d36 -> :sswitch_253
+        -0x319ce904 -> :sswitch_5f
+        -0x2f884100 -> :sswitch_7e
+        -0x2a1f7b31 -> :sswitch_1bd
+        -0x26dfd0a0 -> :sswitch_ad
+        -0x26d8cdfd -> :sswitch_ae
+        -0x2141ea2b -> :sswitch_235
+        -0x15bcdba2 -> :sswitch_102
+        -0xfa2fabd -> :sswitch_bc
+        0x9db506e -> :sswitch_102
+        0xae2dfe3 -> :sswitch_2ba
+        0x1eb23054 -> :sswitch_a1
+        0x219338fc -> :sswitch_6b
+        0x21b9fa58 -> :sswitch_1fe
+        0x22221326 -> :sswitch_181
+        0x28cf0d69 -> :sswitch_253
+        0x2d3d00af -> :sswitch_235
+        0x2df65480 -> :sswitch_a1
+        0x3c7cc11d -> :sswitch_bc
+        0x3ffeced1 -> :sswitch_230
+        0x4b46ab9c -> :sswitch_181
+        0x5760bbb0 -> :sswitch_7e
+        0x5da0fe22 -> :sswitch_a8
+        0x5e754d8c -> :sswitch_2f6
+        0x6112ee01 -> :sswitch_6b
+        0x6ef286c2 -> :sswitch_1bd
+        0x795d0f8f -> :sswitch_a8
+        0x79ef9a94 -> :sswitch_88
+        0x7e9af540 -> :sswitch_1fe
+    .end sparse-switch
+.end method
+
+.method public static ۟()V
+    .registers 22
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x0
+
+    const/4 v8, 0x0
+
+    const/4 v9, 0x0
+
+    const/4 v10, 0x0
+
+    const/4 v11, 0x0
+
+    const/4 v12, 0x0
+
+    const/4 v13, 0x0
+
+    const/4 v14, 0x0
+
+    const/4 v15, 0x0
+
+    const v16, -0x2547148f
+
+    sget v17, Ll/֫ܿ;->ۛ۬ۖ:I
+
+    sget v18, Ll/֨ܶ;->֨ۚ᩷:I
+
+    const-string v19, "\u0730\u1a79"
+
+    invoke-static/range {v19 .. v19}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v19
+
+    sub-int v19, v18, v19
+
+    mul-int/lit8 v19, v19, -0x3
+
+    xor-int v0, v19, v17
+
+    mul-int/lit16 v0, v0, 0x6167
+
+    const v21, 0x6e70c40b
+
+    xor-int v0, v0, v21
+
+    const v21, 0x2d7eee43
+
+    xor-int v19, v19, v21
+
+    move-object/from16 v21, v4
+
+    const/16 v20, 0x0
+
+    :goto_32
+    xor-int v4, v16, v17
+
+    mul-int/lit16 v4, v4, 0x428b
+
+    shr-int/lit8 v4, v4, 0x1f
+
+    and-int/2addr v0, v4
+
+    xor-int v16, v19, v0
+
+    sparse-switch v16, :sswitch_data_2c8
+
+    invoke-static {}, Ll/ۗ᩻;->ۢ֡ᩳ()Z
+
+    sget v0, Ll/֫᩻;->۠ۗ֨:I
+
+    if-ltz v0, :cond_93
+
+    goto/16 :goto_147
+
+    :sswitch_47
+    sget-boolean v0, Ll/ۖ۫;->᩷᩻۫:Z
+
+    if-eqz v0, :cond_147
+
+    goto/16 :goto_246
+
+    :sswitch_4d
+    sget v0, Ll/֨᩸;->۬ۙۗ:I
+
+    if-lez v0, :cond_29a
+
+    goto/16 :goto_246
+
+    :sswitch_53
+    invoke-static {}, Ll/᩷;->ۘ֨ܶ()Z
+
+    invoke-static {}, Ll/֨۟;->ۙ۫ۛ()I
+
+    goto/16 :goto_246
+
+    :sswitch_5b
+    invoke-static {}, Ll/֨۬;->ۚۡۗ()I
+
+    invoke-static {}, Ll/ۗܺ;->ۛܽܳ()I
+
+    return-void
+
+    :sswitch_62
+    sput-boolean v3, Ll/᩸ܺ۫;->֫֫:Z
+
+    invoke-static {v3}, Ll/᩸ܺ۫;->֫(Z)V
+
+    return-void
+
+    :sswitch_68
+    sget-boolean v0, Ll/᩸ܺ۫;->֨֫:Z
+
+    goto :goto_74
+
+    :sswitch_6b
+    invoke-static {v13, v14, v15, v12}, Ll/ۗۖ;->᩹ۖ᩶([SIII)Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v3, 0x0
+
+    invoke-static {v2, v0, v3}, Ll/֡ۤ;->ۜܳ۬(Ljava/lang/Object;Ljava/lang/Object;Z)Z
+
+    move-result v0
+
+    :goto_74
+    move v3, v0
+
+    const-string v0, "\u05a1\u05ab"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    add-int v0, v0, v17
+
+    mul-int/lit8 v0, v0, -0x37
+
+    xor-int v4, v0, v18
+
+    mul-int/lit16 v4, v4, -0x4ee9
+
+    const v19, 0x56513aec
+
+    xor-int v4, v4, v19
+
+    const v19, -0x25d72547
+
+    goto/16 :goto_2c3
+
+    :sswitch_8d
+    const/16 v15, 0xa
+
+    sget-boolean v0, Ll/ۗᩴ;->ۤᩳ֫:Z
+
+    if-nez v0, :cond_ab
+
+    :cond_93
+    const-string v0, "\u1a78\u1a7b"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    add-int v0, v0, v17
+
+    mul-int/lit8 v0, v0, 0x67
+
+    xor-int v4, v0, v18
+
+    mul-int/lit16 v4, v4, 0x675
+
+    const v19, 0x5b9ea15b
+
+    xor-int v4, v4, v19
+
+    const v19, 0x61b3687d
+
+    goto/16 :goto_2c3
+
+    :cond_ab
+    const-string v0, "\u06da\u06eb"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v17
+
+    xor-int v4, v0, v18
+
+    mul-int/lit16 v4, v4, -0x5e07
+
+    const v19, -0x26e65e72
+
+    xor-int v4, v4, v19
+
+    const v19, 0x67567ceb
+
+    goto/16 :goto_2c3
+
+    :sswitch_c1
+    sget-object v2, Ll/ۗ֨ۨ;->ܶ:Ll/ۘ۫۬;
+
+    sget-object v13, Ll/᩸ܺ۫;->ܺܳۖ:[S
+
+    const/16 v14, 0x52
+
+    sget v0, Ll/ۗۢ;->ܺۛ۬:I
+
+    if-gtz v0, :cond_cd
+
+    goto/16 :goto_246
+
+    :cond_cd
+    const-string v0, "\u06d7\u0730"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    add-int v0, v0, v18
+
+    mul-int/lit8 v0, v0, 0x5f
+
+    xor-int v4, v0, v17
+
+    mul-int/lit16 v4, v4, 0x47bd
+
+    const v19, -0x3442363c    # -2.4875912E7f
+
+    xor-int v4, v4, v19
+
+    const v19, 0x4d18cb0f    # 1.6021528E8f
+
+    goto/16 :goto_2c3
+
+    :sswitch_e5
+    sput-boolean v1, Ll/᩸ܺ۫;->֨֫:Z
+
+    invoke-static {}, Ll/᩸ܺ۫;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_103
+
+    const-string v0, "\u06e4\u06da"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v18
+
+    xor-int v4, v0, v17
+
+    mul-int/lit16 v4, v4, -0x521d
+
+    const v19, -0x618107f0
+
+    xor-int v4, v4, v19
+
+    const v19, 0x1105d1d4
+
+    goto/16 :goto_2c3
+
+    :cond_103
+    const-string v0, "\u06e0\u05ab"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v18
+
+    xor-int v4, v0, v17
+
+    mul-int/lit16 v4, v4, -0xcef
+
+    const v19, -0x52c31ce1
+
+    xor-int v4, v4, v19
+
+    const v19, -0x70f238b9
+
+    goto/16 :goto_2c3
+
+    :sswitch_119
+    invoke-static/range {v20 .. v20}, Ll/᩸ܺ۫;->֫(Landroid/content/res/Configuration;)Z
+
+    move-result v1
+
+    sget-boolean v0, Ll/֨۬;->ܳܶ᩵:Z
+
+    if-eqz v0, :cond_123
+
+    goto/16 :goto_214
+
+    :cond_123
+    const-string v0, "\u06d7\u05a1"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    sub-int v0, v17, v0
+
+    mul-int/lit8 v0, v0, -0x5f
+
+    xor-int v4, v0, v18
+
+    mul-int/lit16 v4, v4, -0x1087
+
+    const v19, -0x3b3804de
+
+    xor-int v4, v4, v19
+
+    const v19, 0x5c86d1a1
+
+    goto/16 :goto_2c3
+
+    :sswitch_13b
+    invoke-static {}, Ll/ۗ֨ۨ;->᩸()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
+
+    move-result-object v20
+
+    sget v0, Ll/֫ۢ;->᩻ۙۗ:I
+
+    if-ltz v0, :cond_15d
+
+    :cond_147
+    :goto_147
+    const-string v0, "\u1a7a\u06df"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v18
+
+    xor-int v4, v0, v17
+
+    mul-int/lit16 v4, v4, -0x7e05
+
+    const v19, -0x4401b8c0
+
+    xor-int v4, v4, v19
+
+    const v19, -0x75ac1460
+
+    goto/16 :goto_2c3
+
+    :cond_15d
+    const-string v0, "\u1a78\u073f"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v18
+
+    xor-int v4, v0, v17
+
+    mul-int/lit16 v4, v4, -0x7b5d
+
+    const v19, -0x4c6e456a
+
+    xor-int v4, v4, v19
+
+    const v19, -0x40349372
+
+    goto/16 :goto_2c3
+
+    :sswitch_173
+    const/16 v0, 0x4421
+
+    const/16 v12, 0x4421
+
+    goto :goto_17c
+
+    :sswitch_178
+    const/16 v0, 0x5b75
+
+    const/16 v12, 0x5b75
+
+    :goto_17c
+    const-string v0, "\u073d\u06da"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    add-int v0, v0, v17
+
+    mul-int/lit8 v0, v0, -0x27
+
+    xor-int v4, v0, v18
+
+    mul-int/lit16 v4, v4, -0x19a7
+
+    const v19, -0x4b6c2798
+
+    xor-int v4, v4, v19
+
+    const v19, -0x202f8bef
+
+    goto/16 :goto_2c3
+
+    :sswitch_194
+    mul-int v0, v11, v11
+
+    sub-int v0, v9, v0
+
+    if-gez v0, :cond_1b0
+
+    const-string v0, "\u073a\u0733"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v18
+
+    xor-int v4, v0, v17
+
+    mul-int/lit16 v4, v4, 0x41d3
+
+    const v19, -0x2cac5271
+
+    xor-int v4, v4, v19
+
+    const v19, 0x774c1fce
+
+    goto/16 :goto_2c3
+
+    :cond_1b0
+    const-string v0, "\u06da\u06e0"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    add-int v0, v0, v17
+
+    mul-int/lit8 v0, v0, -0x2b
+
+    xor-int v4, v0, v18
+
+    mul-int/lit16 v4, v4, -0x2929
+
+    const v19, 0x5a77eea0
+
+    xor-int v4, v4, v19
+
+    const v19, 0x95b5c4e
+
+    goto/16 :goto_2c3
+
+    :sswitch_1c8
+    add-int v11, v6, v10
+
+    sget v0, Ll/ۖۢ;->ۚ᩸᩺:I
+
+    if-gtz v0, :cond_1d0
+
+    goto/16 :goto_29a
+
+    :cond_1d0
+    const-string v0, "\u06e4\u1a7a"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    sub-int v0, v17, v0
+
+    mul-int/lit8 v0, v0, -0x69
+
+    xor-int v4, v0, v18
+
+    mul-int/lit16 v4, v4, 0x7ba9
+
+    const v19, -0x59cd00bd
+
+    xor-int v4, v4, v19
+
+    const v19, -0x56e0d40e
+
+    goto/16 :goto_2c3
+
+    :sswitch_1e8
+    add-int v9, v8, v8
+
+    const/16 v10, 0x3d59
+
+    invoke-static {}, Ll/֡ܰ;->ۙۜۡ()I
+
+    move-result v0
+
+    if-eqz v0, :cond_1f3
+
+    goto :goto_214
+
+    :cond_1f3
+    const-string v0, "\u1a76\u0733"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v18
+
+    mul-int/lit8 v0, v0, -0x2b
+
+    xor-int v4, v0, v17
+
+    mul-int/lit16 v4, v4, 0x777
+
+    const v19, 0x4e973570
+
+    xor-int v4, v4, v19
+
+    const v19, 0x6c544d57    # 1.02663E27f
+
+    goto/16 :goto_2c3
+
+    :sswitch_20b
+    const v0, 0xeb388f1
+
+    add-int v8, v7, v0
+
+    sget v0, Ll/֡ۤ;->ۗ۫ۧ:I
+
+    if-ltz v0, :cond_22a
+
+    :goto_214
+    const-string v0, "\u06d9\u06db"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v17
+
+    xor-int v4, v0, v18
+
+    mul-int/lit16 v4, v4, 0x5a1
+
+    const v19, 0x2b90fe0a
+
+    xor-int v4, v4, v19
+
+    const v19, -0x568f67
+
+    goto/16 :goto_2c3
+
+    :cond_22a
+    const-string v0, "\u073d\u06e0"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v17
+
+    xor-int v4, v0, v18
+
+    mul-int/lit16 v4, v4, 0x5907
+
+    const v19, -0x77835b72
+
+    xor-int v4, v4, v19
+
+    const v19, 0x75ab5826
+
+    goto/16 :goto_2c3
+
+    :sswitch_240
+    mul-int v7, v6, v6
+
+    sget v0, Ll/ۙۚ;->᩹᩶۬:I
+
+    if-gtz v0, :cond_25d
+
+    :goto_246
+    const-string v0, "\u1a7b\u1a77"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    sub-int v0, v18, v0
+
+    mul-int/lit8 v0, v0, -0x13
+
+    xor-int v4, v0, v17
+
+    mul-int/lit16 v4, v4, -0x7003
+
+    const v19, -0x677e921f
+
+    xor-int v4, v4, v19
+
+    const v19, 0x5f03cd8e
+
+    goto :goto_2c3
+
+    :cond_25d
+    const-string v0, "\u0730\u06e4"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    add-int v0, v0, v18
+
+    mul-int/lit8 v0, v0, 0x51
+
+    xor-int v4, v0, v17
+
+    mul-int/lit16 v4, v4, 0x26b1
+
+    const v19, -0x54732be6    # -1.0006468E-12f
+
+    xor-int v4, v4, v19
+
+    const v19, -0x7c8e02f
+
+    goto :goto_2c3
+
+    :sswitch_274
+    aget-short v6, v21, v5
+
+    sget v0, Ll/ۗۗ;->ۘ᩵۬:I
+
+    if-gtz v0, :cond_27b
+
+    goto :goto_29a
+
+    :cond_27b
+    const-string v0, "\u1a79\u1a78"
+
+    invoke-static {v0}, Ll/ۙۚ;->ۛۡ֡(Ljava/lang/Object;)I
+
+    move-result v0
+
+    add-int v0, v0, v18
+
+    mul-int/lit8 v0, v0, 0x43
+
+    xor-int v4, v0, v17
+
+    mul-int/lit16 v4, v4, -0x31f
+
+    const v19, 0x386b41e0
+
+    xor-int v4, v4, v19
+
+    const v19, -0x43df02dd
+
+    goto :goto_2c3
+
+    :sswitch_292
+    sget-object v21, Ll/᩸ܺ۫;->ܺܳۖ:[S
+
+    const/16 v5, 0x51
+
+    sget-boolean v0, Ll/ܺ;->ۚۡܺ:Z
+
+    if-nez v0, :cond_2af
+
+    :cond_29a
+    :goto_29a
+    const-string v0, "\u06e4\u1a74"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v17
+
+    xor-int v4, v0, v18
+
+    mul-int/lit16 v4, v4, 0x2353
+
+    const v19, 0x4e1601bf    # 6.291742E8f
+
+    xor-int v4, v4, v19
+
+    const v19, 0x128c096
+
+    goto :goto_2c3
+
+    :cond_2af
+    const-string v0, "\u06e1\u1a74"
+
+    invoke-static {v0}, Ll/ۗۙ;->ۧ֫ۖ(Ljava/lang/Object;)I
+
+    move-result v0
+
+    xor-int v0, v0, v17
+
+    xor-int v4, v0, v18
+
+    mul-int/lit16 v4, v4, 0x183b
+
+    const v19, -0xf8d575b
+
+    xor-int v4, v4, v19
+
+    const v19, -0x3785fc4b
+
+    :goto_2c3
+    xor-int v19, v0, v19
+
+    move v0, v4
+
+    goto/16 :goto_32
+
+    :sswitch_data_2c8
+    .sparse-switch
+        -0x78c276e2 -> :sswitch_20b
+        -0x782a5af1 -> :sswitch_4d
+        -0x6c24fc2a -> :sswitch_173
+        -0x6a93520c -> :sswitch_1c8
+        -0x6650bf97 -> :sswitch_8d
+        -0x642e3100 -> :sswitch_53
+        -0x613b9b52 -> :sswitch_173
+        -0x562edb68 -> :sswitch_62
+        -0x5397c34c -> :sswitch_20b
+        -0x4e65a4ad -> :sswitch_53
+        -0x3ae62b50 -> :sswitch_1e8
+        -0x3481d3ad -> :sswitch_13b
+        -0x30560e8a -> :sswitch_240
+        -0x2c530572 -> :sswitch_62
+        -0x2963b4b0 -> :sswitch_13b
+        -0x281b3391 -> :sswitch_6b
+        -0x12502dae -> :sswitch_e5
+        -0x1157402b -> :sswitch_68
+        -0xaee0655 -> :sswitch_292
+        -0xa6d097d -> :sswitch_68
+        -0x8a80225 -> :sswitch_1c8
+        -0xe3ab30 -> :sswitch_194
+        0xfc9359c -> :sswitch_6b
+        0x1ec1953f -> :sswitch_1e8
+        0x2bba008a -> :sswitch_8d
+        0x2e2b155b -> :sswitch_194
+        0x317c5b87 -> :sswitch_119
+        0x329c13aa -> :sswitch_e5
+        0x363653a3 -> :sswitch_178
+        0x383db113 -> :sswitch_47
+        0x57f48def -> :sswitch_5b
+        0x58b85239 -> :sswitch_178
+        0x5b5fac68 -> :sswitch_119
+        0x5b645cea -> :sswitch_5b
+        0x6028d22b -> :sswitch_274
+        0x688493e3 -> :sswitch_240
+        0x6b9ae6ad -> :sswitch_c1
+        0x6ec72b24 -> :sswitch_4d
+        0x7712be9d -> :sswitch_c1
+        0x78ad4495 -> :sswitch_47
+        0x78c887d3 -> :sswitch_274
+        0x7f44143b -> :sswitch_292
+    .end sparse-switch
+.end method
+
+.method public static ۡ()Z
+    .registers 1
+
+    sget-boolean v0, Ll/᩸ܺ۫;->֫֫:Z
+
+    return v0
+.end method

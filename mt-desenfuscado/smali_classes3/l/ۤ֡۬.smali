@@ -1,0 +1,111 @@
+.class public final Ll/ۤ֡۬;
+.super Ljava/io/OutputStream;
+.source "Q4GJ"
+
+
+# instance fields
+.field public ۗ:Ljava/util/zip/CRC32;
+
+.field public ᩴ:Ljava/io/OutputStream;
+
+.field public ᩹:J
+
+
+# direct methods
+.method public constructor <init>(Ljava/io/OutputStream;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/io/OutputStream;-><init>()V
+
+    new-instance v0, Ljava/util/zip/CRC32;
+
+    invoke-direct {v0}, Ljava/util/zip/CRC32;-><init>()V
+
+    iput-object v0, p0, Ll/ۤ֡۬;->ۗ:Ljava/util/zip/CRC32;
+
+    const-wide/16 v0, 0x0
+
+    iput-wide v0, p0, Ll/ۤ֡۬;->᩹:J
+
+    iput-object p1, p0, Ll/ۤ֡۬;->ᩴ:Ljava/io/OutputStream;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 2
+
+    iget-object v0, p0, Ll/ۤ֡۬;->ᩴ:Ljava/io/OutputStream;
+
+    invoke-virtual {v0}, Ljava/io/OutputStream;->close()V
+
+    return-void
+.end method
+
+.method public final write(I)V
+    .registers 6
+
+    iget-object v0, p0, Ll/ۤ֡۬;->ᩴ:Ljava/io/OutputStream;
+
+    invoke-virtual {v0, p1}, Ljava/io/OutputStream;->write(I)V
+
+    iget-object v0, p0, Ll/ۤ֡۬;->ۗ:Ljava/util/zip/CRC32;
+
+    invoke-virtual {v0, p1}, Ljava/util/zip/CRC32;->update(I)V
+
+    iget-wide v0, p0, Ll/ۤ֡۬;->᩹:J
+
+    const-wide/16 v2, 0x1
+
+    add-long/2addr v0, v2
+
+    iput-wide v0, p0, Ll/ۤ֡۬;->᩹:J
+
+    return-void
+.end method
+
+.method public final write([BII)V
+    .registers 6
+
+    iget-object v0, p0, Ll/ۤ֡۬;->ᩴ:Ljava/io/OutputStream;
+
+    invoke-virtual {v0, p1, p2, p3}, Ljava/io/OutputStream;->write([BII)V
+
+    iget-object v0, p0, Ll/ۤ֡۬;->ۗ:Ljava/util/zip/CRC32;
+
+    invoke-virtual {v0, p1, p2, p3}, Ljava/util/zip/CRC32;->update([BII)V
+
+    iget-wide p1, p0, Ll/ۤ֡۬;->᩹:J
+
+    int-to-long v0, p3
+
+    add-long/2addr p1, v0
+
+    iput-wide p1, p0, Ll/ۤ֡۬;->᩹:J
+
+    return-void
+.end method
+
+.method public final ֨()I
+    .registers 3
+
+    iget-object v0, p0, Ll/ۤ֡۬;->ۗ:Ljava/util/zip/CRC32;
+
+    invoke-virtual {v0}, Ljava/util/zip/CRC32;->getValue()J
+
+    move-result-wide v0
+
+    long-to-int v1, v0
+
+    return v1
+.end method
+
+.method public final ֫()J
+    .registers 3
+
+    iget-wide v0, p0, Ll/ۤ֡۬;->᩹:J
+
+    return-wide v0
+.end method

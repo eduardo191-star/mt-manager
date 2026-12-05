@@ -1,0 +1,52 @@
+.class public final Ll/᩵ᩴ᩻;
+.super Ll/۟ᩴ᩻;
+.source "X5U"
+
+# interfaces
+.implements Ll/ܰ᩷᩻;
+
+
+# virtual methods
+.method public final synthetic add(Ljava/lang/Object;)V
+    .registers 2
+
+    invoke-static {}, Ll/ᩴۛ֫;->֫()V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final next()Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/ܿᩴ᩻;->֫()Ll/ܺۗ᩻;
+
+    move-result-object v0
+
+    iget-object v0, v0, Ll/۠ۚ᩻;->ۗ:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public final previous()Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/ܿᩴ᩻;->֨()Ll/ܺۗ᩻;
+
+    move-result-object v0
+
+    iget-object v0, v0, Ll/۠ۚ᩻;->ۗ:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public final synthetic set(Ljava/lang/Object;)V
+    .registers 2
+
+    invoke-static {}, Ll/ᩴۛ֫;->֨()V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method

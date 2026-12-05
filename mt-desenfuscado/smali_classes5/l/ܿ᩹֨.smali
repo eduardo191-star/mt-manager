@@ -1,0 +1,1062 @@
+.class public abstract Ll/ܿ᩹֨;
+.super Ll/ۨܶ֫;
+.source "I5JQ"
+
+# interfaces
+.implements Ll/ᩴ᩹֨;
+.implements Ll/᩹᩹֨;
+.implements Ll/ۗ᩹֨;
+.implements Ll/ۛۜ֨;
+
+
+# instance fields
+.field public final ۗ:Landroid/os/Handler;
+
+.field public ۘ:Ll/᩶᩹֨;
+
+.field public final ۠:Ljava/lang/Runnable;
+
+.field public ۧ:Ll/ۢۧ֨;
+
+.field public ܺ:Ljava/lang/Runnable;
+
+.field public ܽ:I
+
+.field public ᩴ:Z
+
+.field public ᩶:Z
+
+.field public final ᩹:Ll/ۡ᩹֨;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 3
+
+    invoke-direct {p0}, Ll/ۨܶ֫;-><init>()V
+
+    new-instance v0, Ll/ۡ᩹֨;
+
+    invoke-direct {v0, p0}, Ll/ۡ᩹֨;-><init>(Ll/ܿ᩹֨;)V
+
+    iput-object v0, p0, Ll/ܿ᩹֨;->᩹:Ll/ۡ᩹֨;
+
+    const v0, 0x7f0d01c4
+
+    iput v0, p0, Ll/ܿ᩹֨;->ܽ:I
+
+    new-instance v0, Ll/ܳۛ֨;
+
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    move-result-object v1
+
+    invoke-direct {v0, p0, v1}, Ll/ܳۛ֨;-><init>(Ll/ܿ᩹֨;Landroid/os/Looper;)V
+
+    iput-object v0, p0, Ll/ܿ᩹֨;->ۗ:Landroid/os/Handler;
+
+    new-instance v0, Ll/֫᩹֨;
+
+    invoke-direct {v0, p0}, Ll/֫᩹֨;-><init>(Ll/ܿ᩹֨;)V
+
+    iput-object v0, p0, Ll/ܿ᩹֨;->۠:Ljava/lang/Runnable;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final findPreference(Ljava/lang/String;)Ll/ۛۛ֨;
+    .registers 3
+
+    iget-object v0, p0, Ll/ܿ᩹֨;->ۘ:Ll/᩶᩹֨;
+
+    if-nez v0, :cond_6
+
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :cond_6
+    invoke-virtual {v0, p1}, Ll/᩶᩹֨;->֫(Ljava/lang/CharSequence;)Ll/ۛۛ֨;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final onCreate(Landroid/os/Bundle;)V
+    .registers 5
+
+    invoke-super {p0, p1}, Ll/ۨܶ֫;->onCreate(Landroid/os/Bundle;)V
+
+    new-instance p1, Landroid/util/TypedValue;
+
+    invoke-direct {p1}, Landroid/util/TypedValue;-><init>()V
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->requireContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
+
+    move-result-object v0
+
+    const v1, 0x7f0403cd
+
+    const/4 v2, 0x1
+
+    invoke-virtual {v0, v1, p1, v2}, Landroid/content/res/Resources$Theme;->resolveAttribute(ILandroid/util/TypedValue;Z)Z
+
+    iget p1, p1, Landroid/util/TypedValue;->resourceId:I
+
+    if-nez p1, :cond_1e
+
+    const p1, 0x7f1301b8
+
+    :cond_1e
+    invoke-virtual {p0}, Ll/ۨܶ֫;->requireContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, p1, v1}, Landroid/content/res/Resources$Theme;->applyStyle(IZ)V
+
+    new-instance p1, Ll/᩶᩹֨;
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->requireContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-direct {p1, v0}, Ll/᩶᩹֨;-><init>(Landroid/content/Context;)V
+
+    iput-object p1, p0, Ll/ܿ᩹֨;->ۘ:Ll/᩶᩹֨;
+
+    invoke-virtual {p1, p0}, Ll/᩶᩹֨;->֫(Ll/ۗ᩹֨;)V
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->getArguments()Landroid/os/Bundle;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_47
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->getArguments()Landroid/os/Bundle;
+
+    move-result-object p1
+
+    const-string v0, "androidx.preference.PreferenceFragmentCompat.PREFERENCE_ROOT"
+
+    invoke-virtual {p1, v0}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    :cond_47
+    invoke-virtual {p0}, Ll/ܿ᩹֨;->ۙ()V
+
+    return-void
+.end method
+
+.method public final onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
+    .registers 11
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->requireContext()Landroid/content/Context;
+
+    move-result-object p3
+
+    const/4 v0, 0x0
+
+    sget-object v1, Ll/ܺ᩹֨;->۫:[I
+
+    const v2, 0x7f0403c7
+
+    const/4 v3, 0x0
+
+    invoke-virtual {p3, v0, v1, v2, v3}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
+
+    move-result-object p3
+
+    iget v0, p0, Ll/ܿ᩹֨;->ܽ:I
+
+    invoke-virtual {p3, v3, v0}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    move-result v0
+
+    iput v0, p0, Ll/ܿ᩹֨;->ܽ:I
+
+    const/4 v0, 0x1
+
+    invoke-virtual {p3, v0}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object v1
+
+    const/4 v2, 0x2
+
+    const/4 v4, -0x1
+
+    invoke-virtual {p3, v2, v4}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+
+    move-result v2
+
+    const/4 v5, 0x3
+
+    invoke-virtual {p3, v5, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+
+    move-result v0
+
+    invoke-virtual {p3}, Landroid/content/res/TypedArray;->recycle()V
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->requireContext()Landroid/content/Context;
+
+    move-result-object p3
+
+    invoke-virtual {p1, p3}, Landroid/view/LayoutInflater;->cloneInContext(Landroid/content/Context;)Landroid/view/LayoutInflater;
+
+    move-result-object p1
+
+    iget p3, p0, Ll/ܿ᩹֨;->ܽ:I
+
+    invoke-virtual {p1, p3, p2, v3}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    move-result-object p2
+
+    const p3, 0x102003f
+
+    invoke-virtual {p2, p3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p3
+
+    instance-of v5, p3, Landroid/view/ViewGroup;
+
+    if-eqz v5, :cond_a6
+
+    check-cast p3, Landroid/view/ViewGroup;
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->requireContext()Landroid/content/Context;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    move-result-object v5
+
+    const-string v6, "android.hardware.type.automotive"
+
+    invoke-virtual {v5, v6}, Landroid/content/pm/PackageManager;->hasSystemFeature(Ljava/lang/String;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_61
+
+    const v5, 0x7f0a04d7
+
+    invoke-virtual {p3, v5}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v5
+
+    check-cast v5, Ll/ۢۧ֨;
+
+    if-eqz v5, :cond_61
+
+    goto :goto_7f
+
+    :cond_61
+    const v5, 0x7f0d01c6
+
+    invoke-virtual {p1, v5, p3, v3}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    move-result-object p1
+
+    move-object v5, p1
+
+    check-cast v5, Ll/ۢۧ֨;
+
+    new-instance p1, Ll/᩶᩶֨;
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->requireContext()Landroid/content/Context;
+
+    move-result-object v3
+
+    invoke-direct {p1, v3}, Ll/᩶᩶֨;-><init>(Landroid/content/Context;)V
+
+    invoke-virtual {v5, p1}, Ll/ۢۧ֨;->setLayoutManager(Ll/ۗܽ֨;)V
+
+    new-instance p1, Ll/ۧ᩹֨;
+
+    invoke-direct {p1, v5}, Ll/ۧ᩹֨;-><init>(Ll/ۢۧ֨;)V
+
+    invoke-virtual {v5, p1}, Ll/ۢۧ֨;->setAccessibilityDelegateCompat(Ll/֡ۧ֨;)V
+
+    :goto_7f
+    iput-object v5, p0, Ll/ܿ᩹֨;->ۧ:Ll/ۢۧ֨;
+
+    iget-object p1, p0, Ll/ܿ᩹֨;->᩹:Ll/ۡ᩹֨;
+
+    invoke-virtual {v5, p1}, Ll/ۢۧ֨;->addItemDecoration(Ll/᩺ܽ֨;)V
+
+    invoke-virtual {p1, v1}, Ll/ۡ᩹֨;->֫(Landroid/graphics/drawable/Drawable;)V
+
+    if-eq v2, v4, :cond_8e
+
+    invoke-virtual {p1, v2}, Ll/ۡ᩹֨;->֫(I)V
+
+    :cond_8e
+    invoke-virtual {p1, v0}, Ll/ۡ᩹֨;->֨(Z)V
+
+    iget-object p1, p0, Ll/ܿ᩹֨;->ۧ:Ll/ۢۧ֨;
+
+    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object p1
+
+    if-nez p1, :cond_9e
+
+    iget-object p1, p0, Ll/ܿ᩹֨;->ۧ:Ll/ۢۧ֨;
+
+    invoke-virtual {p3, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+
+    :cond_9e
+    iget-object p1, p0, Ll/ܿ᩹֨;->ۗ:Landroid/os/Handler;
+
+    iget-object p3, p0, Ll/ܿ᩹֨;->۠:Ljava/lang/Runnable;
+
+    invoke-virtual {p1, p3}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    return-object p2
+
+    :cond_a6
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string p2, "Content has view with id attribute \'android.R.id.list_container\' that is not a ViewGroup class"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final onDestroyView()V
+    .registers 3
+
+    iget-object v0, p0, Ll/ܿ᩹֨;->۠:Ljava/lang/Runnable;
+
+    iget-object v1, p0, Ll/ܿ᩹֨;->ۗ:Landroid/os/Handler;
+
+    invoke-virtual {v1, v0}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+
+    const/4 v0, 0x1
+
+    invoke-virtual {v1, v0}, Landroid/os/Handler;->removeMessages(I)V
+
+    iget-boolean v0, p0, Ll/ܿ᩹֨;->ᩴ:Z
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_20
+
+    iget-object v0, p0, Ll/ܿ᩹֨;->ۧ:Ll/ۢۧ֨;
+
+    invoke-virtual {v0, v1}, Ll/ۢۧ֨;->setAdapter(Ll/ܶܽ֨;)V
+
+    iget-object v0, p0, Ll/ܿ᩹֨;->ۘ:Ll/᩶᩹֨;
+
+    invoke-virtual {v0}, Ll/᩶᩹֨;->ۙ()Ll/ۘ᩹֨;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_20
+
+    invoke-virtual {v0}, Ll/۬᩹֨;->ܺ()V
+
+    :cond_20
+    iput-object v1, p0, Ll/ܿ᩹֨;->ۧ:Ll/ۢۧ֨;
+
+    invoke-super {p0}, Ll/ۨܶ֫;->onDestroyView()V
+
+    return-void
+.end method
+
+.method public final onSaveInstanceState(Landroid/os/Bundle;)V
+    .registers 4
+
+    invoke-super {p0, p1}, Ll/ۨܶ֫;->onSaveInstanceState(Landroid/os/Bundle;)V
+
+    iget-object v0, p0, Ll/ܿ᩹֨;->ۘ:Ll/᩶᩹֨;
+
+    invoke-virtual {v0}, Ll/᩶᩹֨;->ۙ()Ll/ۘ᩹֨;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_18
+
+    new-instance v1, Landroid/os/Bundle;
+
+    invoke-direct {v1}, Landroid/os/Bundle;-><init>()V
+
+    invoke-virtual {v0, v1}, Ll/۬᩹֨;->֨(Landroid/os/Bundle;)V
+
+    const-string v0, "android:preferences"
+
+    invoke-virtual {p1, v0, v1}, Landroid/os/Bundle;->putBundle(Ljava/lang/String;Landroid/os/Bundle;)V
+
+    :cond_18
+    return-void
+.end method
+
+.method public final onStart()V
+    .registers 2
+
+    invoke-super {p0}, Ll/ۨܶ֫;->onStart()V
+
+    iget-object v0, p0, Ll/ܿ᩹֨;->ۘ:Ll/᩶᩹֨;
+
+    invoke-virtual {v0, p0}, Ll/᩶᩹֨;->֫(Ll/ᩴ᩹֨;)V
+
+    iget-object v0, p0, Ll/ܿ᩹֨;->ۘ:Ll/᩶᩹֨;
+
+    invoke-virtual {v0, p0}, Ll/᩶᩹֨;->֫(Ll/᩹᩹֨;)V
+
+    return-void
+.end method
+
+.method public final onStop()V
+    .registers 3
+
+    invoke-super {p0}, Ll/ۨܶ֫;->onStop()V
+
+    iget-object v0, p0, Ll/ܿ᩹֨;->ۘ:Ll/᩶᩹֨;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Ll/᩶᩹֨;->֫(Ll/ᩴ᩹֨;)V
+
+    iget-object v0, p0, Ll/ܿ᩹֨;->ۘ:Ll/᩶᩹֨;
+
+    invoke-virtual {v0, v1}, Ll/᩶᩹֨;->֫(Ll/᩹᩹֨;)V
+
+    return-void
+.end method
+
+.method public final onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V
+    .registers 3
+
+    invoke-super {p0, p1, p2}, Ll/ۨܶ֫;->onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V
+
+    if-eqz p2, :cond_18
+
+    const-string p1, "android:preferences"
+
+    invoke-virtual {p2, p1}, Landroid/os/Bundle;->getBundle(Ljava/lang/String;)Landroid/os/Bundle;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_18
+
+    iget-object p2, p0, Ll/ܿ᩹֨;->ۘ:Ll/᩶᩹֨;
+
+    invoke-virtual {p2}, Ll/᩶᩹֨;->ۙ()Ll/ۘ᩹֨;
+
+    move-result-object p2
+
+    if-eqz p2, :cond_18
+
+    invoke-virtual {p2, p1}, Ll/۬᩹֨;->֫(Landroid/os/Bundle;)V
+
+    :cond_18
+    iget-boolean p1, p0, Ll/ܿ᩹֨;->ᩴ:Z
+
+    if-eqz p1, :cond_2b
+
+    invoke-virtual {p0}, Ll/ܿ᩹֨;->֨()V
+
+    iget-object p1, p0, Ll/ܿ᩹֨;->ܺ:Ljava/lang/Runnable;
+
+    if-eqz p1, :cond_2b
+
+    check-cast p1, Ll/֨᩹֨;
+
+    invoke-virtual {p1}, Ll/֨᩹֨;->run()V
+
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Ll/ܿ᩹֨;->ܺ:Ljava/lang/Runnable;
+
+    :cond_2b
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Ll/ܿ᩹֨;->᩶:Z
+
+    return-void
+.end method
+
+.method public final ֨()V
+    .registers 4
+
+    iget-object v0, p0, Ll/ܿ᩹֨;->ۘ:Ll/᩶᩹֨;
+
+    invoke-virtual {v0}, Ll/᩶᩹֨;->ۙ()Ll/ۘ᩹֨;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_15
+
+    iget-object v1, p0, Ll/ܿ᩹֨;->ۧ:Ll/ۢۧ֨;
+
+    new-instance v2, Ll/᩸᩹֨;
+
+    invoke-direct {v2, v0}, Ll/᩸᩹֨;-><init>(Ll/ۘ᩹֨;)V
+
+    invoke-virtual {v1, v2}, Ll/ۢۧ֨;->setAdapter(Ll/ܶܽ֨;)V
+
+    invoke-virtual {v0}, Ll/۬᩹֨;->ۘ()V
+
+    :cond_15
+    return-void
+.end method
+
+.method public final ֨(Ljava/lang/String;)V
+    .registers 3
+
+    new-instance v0, Ll/֨᩹֨;
+
+    invoke-direct {v0, p0, p1}, Ll/֨᩹֨;-><init>(Ll/ܿ᩹֨;Ljava/lang/String;)V
+
+    iget-object p1, p0, Ll/ܿ᩹֨;->ۧ:Ll/ۢۧ֨;
+
+    if-nez p1, :cond_c
+
+    iput-object v0, p0, Ll/ܿ᩹֨;->ܺ:Ljava/lang/Runnable;
+
+    return-void
+
+    :cond_c
+    invoke-virtual {v0}, Ll/֨᩹֨;->run()V
+
+    return-void
+.end method
+
+.method public final ֫(I)V
+    .registers 5
+
+    iget-object v0, p0, Ll/ܿ᩹֨;->ۘ:Ll/᩶᩹֨;
+
+    if-eqz v0, :cond_32
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->requireContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    iget-object v2, p0, Ll/ܿ᩹֨;->ۘ:Ll/᩶᩹֨;
+
+    invoke-virtual {v2}, Ll/᩶᩹֨;->ۙ()Ll/ۘ᩹֨;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v1, p1, v2}, Ll/᩶᩹֨;->֫(Landroid/content/Context;ILl/ۘ᩹֨;)Ll/ۘ᩹֨;
+
+    move-result-object p1
+
+    iget-object v0, p0, Ll/ܿ᩹֨;->ۘ:Ll/᩶᩹֨;
+
+    invoke-virtual {v0, p1}, Ll/᩶᩹֨;->֫(Ll/ۘ᩹֨;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_31
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Ll/ܿ᩹֨;->ᩴ:Z
+
+    iget-boolean v0, p0, Ll/ܿ᩹֨;->᩶:Z
+
+    if-eqz v0, :cond_31
+
+    iget-object v0, p0, Ll/ܿ᩹֨;->ۗ:Landroid/os/Handler;
+
+    invoke-virtual {v0, p1}, Landroid/os/Handler;->hasMessages(I)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2a
+
+    goto :goto_31
+
+    :cond_2a
+    invoke-virtual {v0, p1}, Landroid/os/Handler;->obtainMessage(I)Landroid/os/Message;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Landroid/os/Message;->sendToTarget()V
+
+    :cond_31
+    :goto_31
+    return-void
+
+    :cond_32
+    new-instance p1, Ljava/lang/RuntimeException;
+
+    const-string v0, "This should be called after super.onCreate."
+
+    invoke-direct {p1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֫(Ll/ۘ᩹֨;)V
+    .registers 4
+
+    const/4 p1, 0x0
+
+    move-object v0, p0
+
+    :goto_2
+    if-nez p1, :cond_16
+
+    if-eqz v0, :cond_16
+
+    instance-of v1, v0, Ll/᩵᩹֨;
+
+    if-eqz v1, :cond_11
+
+    move-object p1, v0
+
+    check-cast p1, Ll/᩵᩹֨;
+
+    invoke-interface {p1}, Ll/᩵᩹֨;->֫()Z
+
+    move-result p1
+
+    :cond_11
+    invoke-virtual {v0}, Ll/ۨܶ֫;->getParentFragment()Ll/ۨܶ֫;
+
+    move-result-object v0
+
+    goto :goto_2
+
+    :cond_16
+    if-nez p1, :cond_2a
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    instance-of v0, v0, Ll/᩵᩹֨;
+
+    if-eqz v0, :cond_2a
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->getContext()Landroid/content/Context;
+
+    move-result-object p1
+
+    check-cast p1, Ll/᩵᩹֨;
+
+    invoke-interface {p1}, Ll/᩵᩹֨;->֫()Z
+
+    move-result p1
+
+    :cond_2a
+    if-nez p1, :cond_3d
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->getActivity()Ll/᩸ܶ֫;
+
+    move-result-object p1
+
+    instance-of p1, p1, Ll/᩵᩹֨;
+
+    if-eqz p1, :cond_3d
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->getActivity()Ll/᩸ܶ֫;
+
+    move-result-object p1
+
+    check-cast p1, Ll/᩵᩹֨;
+
+    invoke-interface {p1}, Ll/᩵᩹֨;->֫()Z
+
+    :cond_3d
+    return-void
+.end method
+
+.method public final ֫(Ll/᩹ۜ֨;)V
+    .registers 8
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x0
+
+    move-object v2, p0
+
+    :goto_3
+    if-nez v1, :cond_17
+
+    if-eqz v2, :cond_17
+
+    instance-of v3, v2, Ll/۟᩹֨;
+
+    if-eqz v3, :cond_12
+
+    move-object v1, v2
+
+    check-cast v1, Ll/۟᩹֨;
+
+    invoke-interface {v1}, Ll/۟᩹֨;->֫()Z
+
+    move-result v1
+
+    :cond_12
+    invoke-virtual {v2}, Ll/ۨܶ֫;->getParentFragment()Ll/ۨܶ֫;
+
+    move-result-object v2
+
+    goto :goto_3
+
+    :cond_17
+    if-nez v1, :cond_2b
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->getContext()Landroid/content/Context;
+
+    move-result-object v2
+
+    instance-of v2, v2, Ll/۟᩹֨;
+
+    if-eqz v2, :cond_2b
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    check-cast v1, Ll/۟᩹֨;
+
+    invoke-interface {v1}, Ll/۟᩹֨;->֫()Z
+
+    move-result v1
+
+    :cond_2b
+    if-nez v1, :cond_3f
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->getActivity()Ll/᩸ܶ֫;
+
+    move-result-object v2
+
+    instance-of v2, v2, Ll/۟᩹֨;
+
+    if-eqz v2, :cond_3f
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->getActivity()Ll/᩸ܶ֫;
+
+    move-result-object v1
+
+    check-cast v1, Ll/۟᩹֨;
+
+    invoke-interface {v1}, Ll/۟᩹֨;->֫()Z
+
+    move-result v1
+
+    :cond_3f
+    if-eqz v1, :cond_42
+
+    goto :goto_4e
+
+    :cond_42
+    invoke-virtual {p0}, Ll/ۨܶ֫;->getParentFragmentManager()Ll/᩸ܿ֫;
+
+    move-result-object v1
+
+    const-string v2, "androidx.preference.PreferenceFragment.DIALOG"
+
+    invoke-virtual {v1, v2}, Ll/᩸ܿ֫;->֨(Ljava/lang/String;)Ll/ۨܶ֫;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_4f
+
+    :goto_4e
+    return-void
+
+    :cond_4f
+    instance-of v1, p1, Ll/ۘۜ֨;
+
+    const-string v3, "key"
+
+    const/4 v4, 0x1
+
+    if-eqz v1, :cond_6b
+
+    invoke-virtual {p1}, Ll/ۛۛ֨;->۫()Ljava/lang/String;
+
+    move-result-object p1
+
+    new-instance v1, Ll/ۤۜ֨;
+
+    invoke-direct {v1}, Ll/ۤۜ֨;-><init>()V
+
+    new-instance v5, Landroid/os/Bundle;
+
+    invoke-direct {v5, v4}, Landroid/os/Bundle;-><init>(I)V
+
+    invoke-virtual {v5, v3, p1}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v1, v5}, Ll/ۨܶ֫;->setArguments(Landroid/os/Bundle;)V
+
+    goto :goto_9c
+
+    :cond_6b
+    instance-of v1, p1, Ll/֨ۛ֨;
+
+    if-eqz v1, :cond_84
+
+    invoke-virtual {p1}, Ll/ۛۛ֨;->۫()Ljava/lang/String;
+
+    move-result-object p1
+
+    new-instance v1, Ll/᩵ۛ֨;
+
+    invoke-direct {v1}, Ll/᩵ۛ֨;-><init>()V
+
+    new-instance v5, Landroid/os/Bundle;
+
+    invoke-direct {v5, v4}, Landroid/os/Bundle;-><init>(I)V
+
+    invoke-virtual {v5, v3, p1}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v1, v5}, Ll/ۨܶ֫;->setArguments(Landroid/os/Bundle;)V
+
+    goto :goto_9c
+
+    :cond_84
+    instance-of v1, p1, Ll/۫ۛ֨;
+
+    if-eqz v1, :cond_a7
+
+    invoke-virtual {p1}, Ll/ۛۛ֨;->۫()Ljava/lang/String;
+
+    move-result-object p1
+
+    new-instance v1, Ll/֡ۛ֨;
+
+    invoke-direct {v1}, Ll/֡ۛ֨;-><init>()V
+
+    new-instance v5, Landroid/os/Bundle;
+
+    invoke-direct {v5, v4}, Landroid/os/Bundle;-><init>(I)V
+
+    invoke-virtual {v5, v3, p1}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v1, v5}, Ll/ۨܶ֫;->setArguments(Landroid/os/Bundle;)V
+
+    :goto_9c
+    invoke-virtual {v1, p0, v0}, Ll/ۨܶ֫;->setTargetFragment(Ll/ۨܶ֫;I)V
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->getParentFragmentManager()Ll/᩸ܿ֫;
+
+    move-result-object p1
+
+    invoke-virtual {v1, p1, v2}, Ll/ۧ᩵֫;->show(Ll/᩸ܿ֫;Ljava/lang/String;)V
+
+    return-void
+
+    :cond_a7
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "Cannot display dialog for an unknown Preference type: "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, ". Make sure to implement onPreferenceDisplayDialog() to handle displaying a custom dialog for this Preference."
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final ֫(Ll/ۛۛ֨;)Z
+    .registers 7
+
+    invoke-virtual {p1}, Ll/ۛۛ֨;->ۙ()Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_86
+
+    const/4 v0, 0x0
+
+    move-object v2, p0
+
+    :goto_9
+    if-nez v0, :cond_1d
+
+    if-eqz v2, :cond_1d
+
+    instance-of v3, v2, Ll/ۙ᩹֨;
+
+    if-eqz v3, :cond_18
+
+    move-object v0, v2
+
+    check-cast v0, Ll/ۙ᩹֨;
+
+    invoke-interface {v0, p0, p1}, Ll/ۙ᩹֨;->֫(Ll/ܿ᩹֨;Ll/ۛۛ֨;)Z
+
+    move-result v0
+
+    :cond_18
+    invoke-virtual {v2}, Ll/ۨܶ֫;->getParentFragment()Ll/ۨܶ֫;
+
+    move-result-object v2
+
+    goto :goto_9
+
+    :cond_1d
+    if-nez v0, :cond_31
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->getContext()Landroid/content/Context;
+
+    move-result-object v2
+
+    instance-of v2, v2, Ll/ۙ᩹֨;
+
+    if-eqz v2, :cond_31
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ۙ᩹֨;
+
+    invoke-interface {v0, p0, p1}, Ll/ۙ᩹֨;->֫(Ll/ܿ᩹֨;Ll/ۛۛ֨;)Z
+
+    move-result v0
+
+    :cond_31
+    if-nez v0, :cond_45
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->getActivity()Ll/᩸ܶ֫;
+
+    move-result-object v2
+
+    instance-of v2, v2, Ll/ۙ᩹֨;
+
+    if-eqz v2, :cond_45
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->getActivity()Ll/᩸ܶ֫;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ۙ᩹֨;
+
+    invoke-interface {v0, p0, p1}, Ll/ۙ᩹֨;->֫(Ll/ܿ᩹֨;Ll/ۛۛ֨;)Z
+
+    move-result v0
+
+    :cond_45
+    if-nez v0, :cond_84
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->getParentFragmentManager()Ll/᩸ܿ֫;
+
+    move-result-object v0
+
+    invoke-virtual {p1}, Ll/ۛۛ֨;->۟()Landroid/os/Bundle;
+
+    move-result-object v2
+
+    invoke-virtual {v0}, Ll/᩸ܿ֫;->᩺()Ll/ۗܶ֫;
+
+    move-result-object v3
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->requireActivity()Ll/᩸ܶ֫;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;
+
+    invoke-virtual {p1}, Ll/ۛۛ֨;->ۙ()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v3, p1}, Ll/ۗܶ֫;->֫(Ljava/lang/String;)Ll/ۨܶ֫;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v2}, Ll/ۨܶ֫;->setArguments(Landroid/os/Bundle;)V
+
+    invoke-virtual {p1, p0, v1}, Ll/ۨܶ֫;->setTargetFragment(Ll/ۨܶ֫;I)V
+
+    invoke-virtual {v0}, Ll/᩸ܿ֫;->֨()Ll/֫۫֫;
+
+    move-result-object v0
+
+    invoke-virtual {p0}, Ll/ۨܶ֫;->requireView()Landroid/view/View;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/view/View;
+
+    invoke-virtual {v1}, Landroid/view/View;->getId()I
+
+    move-result v1
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v1, p1, v2}, Ll/֫۫֫;->֫(ILl/ۨܶ֫;Ljava/lang/String;)V
+
+    invoke-virtual {v0}, Ll/֫۫֫;->֫()V
+
+    invoke-virtual {v0}, Ll/֫۫֫;->֨()I
+
+    :cond_84
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_86
+    return v1
+.end method
+
+.method public abstract ۙ()V
+.end method
+
+.method public final ۟()Ll/ۘ᩹֨;
+    .registers 2
+
+    iget-object v0, p0, Ll/ܿ᩹֨;->ۘ:Ll/᩶᩹֨;
+
+    invoke-virtual {v0}, Ll/᩶᩹֨;->ۙ()Ll/ۘ᩹֨;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ۡ()Ll/᩶᩹֨;
+    .registers 2
+
+    iget-object v0, p0, Ll/ܿ᩹֨;->ۘ:Ll/᩶᩹֨;
+
+    return-object v0
+.end method

@@ -1,0 +1,248 @@
+.class public final Ll/۫ܶ۟;
+.super Ljava/lang/Object;
+.source "T731"
+
+# interfaces
+.implements Lnet/sf/sevenzipjbinding/SevenZip$ExtractMemoryUsageProvider;
+
+
+# static fields
+.field public static final ֫:Ll/۫ܶ۟;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Ll/۫ܶ۟;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Ll/۫ܶ۟;->֫:Ll/۫ܶ۟;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getExtractMemoryUsage()J
+    .registers 17
+
+    sget-object v0, Ll/ۗ֨ۨ;->֨:Ll/֡ᩴ۫;
+
+    const-string v1, "activity"
+
+    invoke-virtual {v0, v1}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/app/ActivityManager;
+
+    const-wide/32 v1, 0x10000000
+
+    if-nez v0, :cond_10
+
+    return-wide v1
+
+    :cond_10
+    new-instance v3, Landroid/app/ActivityManager$MemoryInfo;
+
+    invoke-direct {v3}, Landroid/app/ActivityManager$MemoryInfo;-><init>()V
+
+    invoke-virtual {v0, v3}, Landroid/app/ActivityManager;->getMemoryInfo(Landroid/app/ActivityManager$MemoryInfo;)V
+
+    invoke-virtual {v0}, Landroid/app/ActivityManager;->isLowRamDevice()Z
+
+    move-result v0
+
+    sget v4, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v5, 0x17
+
+    if-lt v4, v5, :cond_27
+
+    invoke-static {}, Landroid/os/Process;->is64Bit()Z
+
+    move-result v4
+
+    goto :goto_3f
+
+    :cond_27
+    invoke-static {}, Lbin/mt/plus/Features;->getABI()Ljava/lang/String;
+
+    move-result-object v4
+
+    const-string v5, "arm64-v8a"
+
+    invoke-virtual {v5, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_3e
+
+    const-string v5, "x86_64"
+
+    invoke-virtual {v5, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_3c
+
+    goto :goto_3e
+
+    :cond_3c
+    const/4 v4, 0x0
+
+    goto :goto_3f
+
+    :cond_3e
+    :goto_3e
+    const/4 v4, 0x1
+
+    :goto_3f
+    iget-wide v5, v3, Landroid/app/ActivityManager$MemoryInfo;->totalMem:J
+
+    iget-wide v7, v3, Landroid/app/ActivityManager$MemoryInfo;->availMem:J
+
+    iget-wide v9, v3, Landroid/app/ActivityManager$MemoryInfo;->threshold:J
+
+    iget-boolean v3, v3, Landroid/app/ActivityManager$MemoryInfo;->lowMemory:Z
+
+    const-wide/16 v11, 0x0
+
+    invoke-static {v11, v12, v5, v6}, Ljava/lang/Math;->max(JJ)J
+
+    move-result-wide v5
+
+    invoke-static {v11, v12, v7, v8}, Ljava/lang/Math;->max(JJ)J
+
+    move-result-wide v7
+
+    invoke-static {v11, v12, v9, v10}, Ljava/lang/Math;->max(JJ)J
+
+    move-result-wide v9
+
+    if-eqz v0, :cond_59
+
+    move-wide v13, v1
+
+    goto :goto_5c
+
+    :cond_59
+    const-wide/32 v13, 0x8000000
+
+    :goto_5c
+    cmp-long v15, v7, v9
+
+    if-lez v15, :cond_62
+
+    sub-long/2addr v7, v9
+
+    goto :goto_63
+
+    :cond_62
+    move-wide v7, v11
+
+    :goto_63
+    cmp-long v9, v7, v13
+
+    if-lez v9, :cond_69
+
+    sub-long v11, v7, v13
+
+    :cond_69
+    const-wide/16 v7, 0x8
+
+    div-long v7, v5, v7
+
+    const-wide/32 v9, 0x40000000
+
+    invoke-static {v7, v8, v9, v10}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v7
+
+    invoke-static {v11, v12, v7, v8}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v7
+
+    const-wide v9, 0x7fffffffffffffffL
+
+    sub-long v13, v9, v7
+
+    cmp-long v15, v11, v13
+
+    if-lez v15, :cond_84
+
+    goto :goto_86
+
+    :cond_84
+    add-long v9, v11, v7
+
+    :goto_86
+    const-wide v7, 0x90000000L
+
+    const-wide/32 v11, 0x30000000
+
+    if-eqz v0, :cond_94
+
+    const-wide/32 v5, 0x20000000
+
+    goto :goto_ad
+
+    :cond_94
+    const-wide v13, 0x100000000L
+
+    cmp-long v0, v5, v13
+
+    if-gtz v0, :cond_9f
+
+    move-wide v5, v11
+
+    goto :goto_ad
+
+    :cond_9f
+    const-wide v13, 0x180000000L
+
+    cmp-long v0, v5, v13
+
+    if-gtz v0, :cond_ac
+
+    const-wide/32 v5, 0x50000000
+
+    goto :goto_ad
+
+    :cond_ac
+    move-wide v5, v7
+
+    :goto_ad
+    if-eqz v4, :cond_b0
+
+    goto :goto_b1
+
+    :cond_b0
+    move-wide v7, v11
+
+    :goto_b1
+    invoke-static {v5, v6, v7, v8}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v4
+
+    invoke-static {v9, v10, v4, v5}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v4
+
+    if-eqz v3, :cond_bf
+
+    invoke-static {v4, v5, v1, v2}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v4
+
+    :cond_bf
+    const-wide/32 v0, 0x100000
+
+    div-long/2addr v4, v0
+
+    mul-long v4, v4, v0
+
+    return-wide v4
+.end method

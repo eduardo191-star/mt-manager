@@ -1,0 +1,14 @@
+.class public Lorg/bouncycastle/pqc/jcajce/provider/snova/SnovaKeyFactorySpi$SNOVA_60_10_4_ESK;
+.super Lorg/bouncycastle/pqc/jcajce/provider/snova/SnovaKeyFactorySpi;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    sget-object v0, Lorg/bouncycastle/asn1/bc/BCObjectIdentifiers;->snova_60_10_4_esk:Lorg/bouncycastle/asn1/ASN1ObjectIdentifier;
+
+    invoke-direct {p0, v0}, Lorg/bouncycastle/pqc/jcajce/provider/snova/SnovaKeyFactorySpi;-><init>(Lorg/bouncycastle/asn1/ASN1ObjectIdentifier;)V
+
+    return-void
+.end method

@@ -1,0 +1,17 @@
+.class public final synthetic Ll/ܺ۫ۙ;
+.super Ljava/lang/Object;
+.source "IBIJ"
+
+
+# static fields
+.field public static final synthetic ֫:I
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    sget-object v0, Ll/᩷۫ۙ;->֫:Ll/᩷۫ۙ;
+
+    return-void
+.end method

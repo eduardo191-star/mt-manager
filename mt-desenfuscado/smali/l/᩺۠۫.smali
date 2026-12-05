@@ -1,0 +1,60 @@
+.class public final synthetic Ll/᩺۠۫;
+.super Ljava/lang/Object;
+.source "6AY4"
+
+# interfaces
+.implements Ll/ܰۡۨ;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/᩶۠۫;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/᩶۠۫;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩺۠۫;->᩹:Ll/᩶۠۫;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Landroid/content/Intent;I)V
+    .registers 5
+
+    const/4 v0, -0x1
+
+    iget-object v1, p0, Ll/᩺۠۫;->᩹:Ll/᩶۠۫;
+
+    if-eq p2, v0, :cond_c
+
+    if-eqz p2, :cond_8
+
+    goto :goto_19
+
+    :cond_8
+    invoke-interface {v1}, Ll/᩶۠۫;->֫()V
+
+    return-void
+
+    :cond_c
+    if-eqz p1, :cond_19
+
+    const-string p2, "path"
+
+    invoke-virtual {p1, p2}, Landroid/content/Intent;->getStringExtra(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_19
+
+    invoke-interface {v1, p1}, Ll/᩶۠۫;->֫(Ljava/lang/String;)V
+
+    :cond_19
+    :goto_19
+    return-void
+.end method

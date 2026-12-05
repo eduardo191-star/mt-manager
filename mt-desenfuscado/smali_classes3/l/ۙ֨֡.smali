@@ -1,0 +1,15 @@
+.class public final Ll/ۙ֨֡;
+.super Ll/᩵֨֡;
+.source "A587"
+
+
+# virtual methods
+.method public final ֫()J
+    .registers 3
+
+    invoke-static {}, Ljava/lang/System;->nanoTime()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method

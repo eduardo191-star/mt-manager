@@ -1,0 +1,668 @@
+.class public final Ll/ۨ᩶᩻;
+.super Ll/ܳ᩶᩻;
+.source "K9S0"
+
+# interfaces
+.implements Ljava/util/RandomAccess;
+.implements Ljava/io/Serializable;
+
+
+# static fields
+.field public static final serialVersionUID:J = 0x61e71d43d2fd0301L
+
+
+# instance fields
+.field public final ۗ:I
+
+.field public final ᩴ:Ll/۬᩶᩻;
+
+.field public final ᩶:I
+
+.field public final transient ᩹:[I
+
+
+# direct methods
+.method public constructor <init>(Ll/۬᩶᩻;II)V
+    .registers 4
+
+    invoke-direct {p0}, Ll/᩵ۜ᩻;-><init>()V
+
+    iput-object p1, p0, Ll/ۨ᩶᩻;->ᩴ:Ll/۬᩶᩻;
+
+    iput p2, p0, Ll/ۨ᩶᩻;->ۗ:I
+
+    iput p3, p0, Ll/ۨ᩶᩻;->᩶:I
+
+    invoke-static {p1}, Ll/۬᩶᩻;->֫(Ll/۬᩶᩻;)[I
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ۨ᩶᩻;->᩹:[I
+
+    return-void
+.end method
+
+.method private readResolve()Ljava/lang/Object;
+    .registers 4
+
+    :try_start_0
+    iget-object v0, p0, Ll/ۨ᩶᩻;->ᩴ:Ll/۬᩶᩻;
+
+    iget v1, p0, Ll/ۨ᩶᩻;->ۗ:I
+
+    iget v2, p0, Ll/ۨ᩶᩻;->᩶:I
+
+    invoke-virtual {v0, v1, v2}, Ll/۬᩶᩻;->subList(II)Ll/ܺ᩶᩻;
+
+    move-result-object v0
+    :try_end_a
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_a} :catch_d
+    .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_0 .. :try_end_a} :catch_b
+
+    return-object v0
+
+    :catch_b
+    move-exception v0
+
+    goto :goto_e
+
+    :catch_d
+    move-exception v0
+
+    :goto_e
+    new-instance v1, Ljava/io/InvalidObjectException;
+
+    invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/io/InvalidObjectException;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v0}, Ljava/lang/Throwable;->initCause(Ljava/lang/Throwable;)Ljava/lang/Throwable;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/io/InvalidObjectException;
+
+    throw v0
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic compareTo(Ljava/lang/Object;)I
+    .registers 2
+
+    check-cast p1, Ljava/util/List;
+
+    invoke-virtual {p0, p1}, Ll/ۨ᩶᩻;->֫(Ljava/util/List;)I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 4
+
+    if-ne p1, p0, :cond_4
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_4
+    const/4 v0, 0x0
+
+    if-nez p1, :cond_8
+
+    return v0
+
+    :cond_8
+    instance-of v1, p1, Ljava/util/List;
+
+    if-nez v1, :cond_d
+
+    return v0
+
+    :cond_d
+    instance-of v1, p1, Ll/۬᩶᩻;
+
+    if-eqz v1, :cond_20
+
+    check-cast p1, Ll/۬᩶᩻;
+
+    invoke-static {p1}, Ll/۬᩶᩻;->֫(Ll/۬᩶᩻;)[I
+
+    move-result-object v1
+
+    invoke-virtual {p1}, Ll/۬᩶᩻;->size()I
+
+    move-result p1
+
+    invoke-virtual {p0, v0, p1, v1}, Ll/ۨ᩶᩻;->۟(II[I)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_20
+    instance-of v0, p1, Ll/ۨ᩶᩻;
+
+    if-eqz v0, :cond_31
+
+    check-cast p1, Ll/ۨ᩶᩻;
+
+    iget-object v0, p1, Ll/ۨ᩶᩻;->᩹:[I
+
+    iget v1, p1, Ll/ۨ᩶᩻;->ۗ:I
+
+    iget p1, p1, Ll/ۨ᩶᩻;->᩶:I
+
+    invoke-virtual {p0, v1, p1, v0}, Ll/ۨ᩶᩻;->۟(II[I)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_31
+    invoke-super {p0, p1}, Ll/᩵ۜ᩻;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final forEach(Ljava/util/function/IntConsumer;)V
+    .registers 4
+
+    iget v0, p0, Ll/ۨ᩶᩻;->ۗ:I
+
+    :goto_2
+    iget v1, p0, Ll/ۨ᩶᩻;->᩶:I
+
+    if-ge v0, v1, :cond_10
+
+    iget-object v1, p0, Ll/ۨ᩶᩻;->᩹:[I
+
+    aget v1, v1, v0
+
+    invoke-interface {p1, v1}, Ljava/util/function/IntConsumer;->accept(I)V
+
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_2
+
+    :cond_10
+    return-void
+.end method
+
+.method public final getInt(I)I
+    .registers 3
+
+    invoke-virtual {p0, p1}, Ll/᩵ۜ᩻;->۟(I)V
+
+    iget v0, p0, Ll/ۨ᩶᩻;->ۗ:I
+
+    add-int/2addr p1, v0
+
+    iget-object v0, p0, Ll/ۨ᩶᩻;->᩹:[I
+
+    aget p1, v0, p1
+
+    return p1
+.end method
+
+.method public final indexOf(I)I
+    .registers 5
+
+    iget v0, p0, Ll/ۨ᩶᩻;->ۗ:I
+
+    move v1, v0
+
+    :goto_3
+    iget v2, p0, Ll/ۨ᩶᩻;->᩶:I
+
+    if-ge v1, v2, :cond_12
+
+    iget-object v2, p0, Ll/ۨ᩶᩻;->᩹:[I
+
+    aget v2, v2, v1
+
+    if-ne p1, v2, :cond_f
+
+    sub-int/2addr v1, v0
+
+    return v1
+
+    :cond_f
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_3
+
+    :cond_12
+    const/4 p1, -0x1
+
+    return p1
+.end method
+
+.method public final isEmpty()Z
+    .registers 3
+
+    iget v0, p0, Ll/ۨ᩶᩻;->᩶:I
+
+    iget v1, p0, Ll/ۨ᩶᩻;->ۗ:I
+
+    if-gt v0, v1, :cond_8
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_8
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final lastIndexOf(I)I
+    .registers 5
+
+    iget v0, p0, Ll/ۨ᩶᩻;->᩶:I
+
+    :goto_2
+    add-int/lit8 v1, v0, -0x1
+
+    iget v2, p0, Ll/ۨ᩶᩻;->ۗ:I
+
+    if-eq v0, v2, :cond_12
+
+    iget-object v0, p0, Ll/ۨ᩶᩻;->᩹:[I
+
+    aget v0, v0, v1
+
+    if-ne p1, v0, :cond_10
+
+    sub-int/2addr v1, v2
+
+    return v1
+
+    :cond_10
+    move v0, v1
+
+    goto :goto_2
+
+    :cond_12
+    const/4 p1, -0x1
+
+    return p1
+.end method
+
+.method public final listIterator(I)Ll/᩷᩶᩻;
+    .registers 3
+
+    invoke-virtual {p0, p1}, Ll/᩵ۜ᩻;->֫(I)V
+
+    new-instance v0, Ll/ܿ᩶᩻;
+
+    invoke-direct {v0, p0, p1}, Ll/ܿ᩶᩻;-><init>(Ll/ۨ᩶᩻;I)V
+
+    return-object v0
+.end method
+
+.method public final size()I
+    .registers 3
+
+    iget v0, p0, Ll/ۨ᩶᩻;->᩶:I
+
+    iget v1, p0, Ll/ۨ᩶᩻;->ۗ:I
+
+    sub-int/2addr v0, v1
+
+    return v0
+.end method
+
+.method public synthetic spliterator()Ljava/util/Spliterator;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/ۨ᩶᩻;->spliterator()Ll/᩷ܿ᩸;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/ۤܿ᩸;->convert(Ll/᩷ܿ᩸;)Ljava/util/Spliterator;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final spliterator()Ll/ܰܽ᩻;
+    .registers 2
+
+    new-instance v0, Ll/۫᩶᩻;
+
+    invoke-direct {v0, p0}, Ll/۫᩶᩻;-><init>(Ll/ۨ᩶᩻;)V
+
+    return-object v0
+.end method
+
+.method public final spliterator()Ll/᩷ܿ᩸;
+    .registers 2
+
+    new-instance v0, Ll/۫᩶᩻;
+
+    invoke-direct {v0, p0}, Ll/۫᩶᩻;-><init>(Ll/ۨ᩶᩻;)V
+
+    return-object v0
+.end method
+
+.method public final subList(II)Ll/ܺ᩶᩻;
+    .registers 7
+
+    invoke-virtual {p0, p1}, Ll/᩵ۜ᩻;->֫(I)V
+
+    invoke-virtual {p0, p2}, Ll/᩵ۜ᩻;->֫(I)V
+
+    if-ne p1, p2, :cond_b
+
+    sget-object p1, Ll/۬᩶᩻;->ۗ:Ll/۬᩶᩻;
+
+    return-object p1
+
+    :cond_b
+    if-gt p1, p2, :cond_19
+
+    new-instance v0, Ll/ۨ᩶᩻;
+
+    iget v1, p0, Ll/ۨ᩶᩻;->ۗ:I
+
+    add-int/2addr p1, v1
+
+    add-int/2addr p2, v1
+
+    iget-object v1, p0, Ll/ۨ᩶᩻;->ᩴ:Ll/۬᩶᩻;
+
+    invoke-direct {v0, v1, p1, p2}, Ll/ۨ᩶᩻;-><init>(Ll/۬᩶᩻;II)V
+
+    return-object v0
+
+    :cond_19
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    const-string v1, ") is greater than end index ("
+
+    const-string v2, ")"
+
+    const-string v3, "Start index ("
+
+    invoke-static {v3, p1, v1, v2, p2}, Ll/᩶֨۟;->֫(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final ֫(Ljava/util/List;)I
+    .registers 4
+
+    instance-of v0, p1, Ll/۬᩶᩻;
+
+    if-eqz v0, :cond_14
+
+    check-cast p1, Ll/۬᩶᩻;
+
+    invoke-static {p1}, Ll/۬᩶᩻;->֫(Ll/۬᩶᩻;)[I
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p1}, Ll/۬᩶᩻;->size()I
+
+    move-result p1
+
+    invoke-virtual {p0, v1, p1, v0}, Ll/ۨ᩶᩻;->ۡ(II[I)I
+
+    move-result p1
+
+    return p1
+
+    :cond_14
+    instance-of v0, p1, Ll/ۨ᩶᩻;
+
+    if-eqz v0, :cond_25
+
+    check-cast p1, Ll/ۨ᩶᩻;
+
+    iget-object v0, p1, Ll/ۨ᩶᩻;->᩹:[I
+
+    iget v1, p1, Ll/ۨ᩶᩻;->ۗ:I
+
+    iget p1, p1, Ll/ۨ᩶᩻;->᩶:I
+
+    invoke-virtual {p0, v1, p1, v0}, Ll/ۨ᩶᩻;->ۡ(II[I)I
+
+    move-result p1
+
+    return p1
+
+    :cond_25
+    invoke-super {p0, p1}, Ll/᩵ۜ᩻;->֫(Ljava/util/List;)I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final ֫(III[I)V
+    .registers 8
+
+    array-length v0, p4
+
+    invoke-static {v0, p2, p3}, Ll/ᩴ۬ۜ;->֨(III)V
+
+    invoke-virtual {p0, p1}, Ll/᩵ۜ᩻;->۟(I)V
+
+    iget v0, p0, Ll/ۨ᩶᩻;->ۗ:I
+
+    add-int v1, p1, v0
+
+    add-int/2addr v1, p3
+
+    iget v2, p0, Ll/ۨ᩶᩻;->᩶:I
+
+    if-gt v1, v2, :cond_17
+
+    iget-object v1, p0, Ll/ۨ᩶᩻;->᩹:[I
+
+    add-int/2addr p1, v0
+
+    invoke-static {v1, p1, p4, p2, p3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    return-void
+
+    :cond_17
+    new-instance p2, Ljava/lang/IndexOutOfBoundsException;
+
+    new-instance p4, Ljava/lang/StringBuilder;
+
+    const-string v1, "Final index "
+
+    invoke-direct {p4, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    add-int v1, p1, v0
+
+    add-int/2addr v1, p3
+
+    invoke-virtual {p4, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, " (startingIndex: "
+
+    invoke-virtual {p4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    add-int/2addr p1, v0
+
+    invoke-virtual {p4, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p1, " + length: "
+
+    invoke-virtual {p4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p4, p3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p1, ") is greater then list length "
+
+    invoke-virtual {p4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ll/ۨ᩶᩻;->size()I
+
+    move-result p1
+
+    invoke-virtual {p4, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p2, p1}, Ljava/lang/IndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
+
+    throw p2
+.end method
+
+.method public final ۛ()[I
+    .registers 4
+
+    iget v0, p0, Ll/ۨ᩶᩻;->ۗ:I
+
+    iget v1, p0, Ll/ۨ᩶᩻;->᩶:I
+
+    iget-object v2, p0, Ll/ۨ᩶᩻;->᩹:[I
+
+    invoke-static {v2, v0, v1}, Ljava/util/Arrays;->copyOfRange([III)[I
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ۟(II[I)Z
+    .registers 10
+
+    iget v0, p0, Ll/ۨ᩶᩻;->᩶:I
+
+    iget v1, p0, Ll/ۨ᩶᩻;->ۗ:I
+
+    const/4 v2, 0x1
+
+    iget-object v3, p0, Ll/ۨ᩶᩻;->᩹:[I
+
+    if-ne v3, p3, :cond_e
+
+    if-ne v1, p1, :cond_e
+
+    if-ne v0, p2, :cond_e
+
+    return v2
+
+    :cond_e
+    sub-int/2addr p2, p1
+
+    invoke-virtual {p0}, Ll/ۨ᩶᩻;->size()I
+
+    move-result v4
+
+    const/4 v5, 0x0
+
+    if-eq p2, v4, :cond_17
+
+    return v5
+
+    :cond_17
+    :goto_17
+    if-ge v1, v0, :cond_27
+
+    add-int/lit8 p2, v1, 0x1
+
+    aget v1, v3, v1
+
+    add-int/lit8 v4, p1, 0x1
+
+    aget p1, p3, p1
+
+    if-eq v1, p1, :cond_24
+
+    return v5
+
+    :cond_24
+    move v1, p2
+
+    move p1, v4
+
+    goto :goto_17
+
+    :cond_27
+    return v2
+.end method
+
+.method public final ۡ(II[I)I
+    .registers 10
+
+    const/4 v0, 0x0
+
+    iget v1, p0, Ll/ۨ᩶᩻;->᩶:I
+
+    iget v2, p0, Ll/ۨ᩶᩻;->ۗ:I
+
+    iget-object v3, p0, Ll/ۨ᩶᩻;->᩹:[I
+
+    if-ne v3, p3, :cond_e
+
+    if-ne v2, p1, :cond_e
+
+    if-ne v1, p2, :cond_e
+
+    return v0
+
+    :cond_e
+    :goto_e
+    if-ge v2, v1, :cond_22
+
+    if-ge v2, p2, :cond_22
+
+    aget v4, v3, v2
+
+    aget v5, p3, p1
+
+    invoke-static {v4, v5}, Ljava/lang/Integer;->compare(II)I
+
+    move-result v4
+
+    if-eqz v4, :cond_1d
+
+    return v4
+
+    :cond_1d
+    add-int/lit8 v2, v2, 0x1
+
+    add-int/lit8 p1, p1, 0x1
+
+    goto :goto_e
+
+    :cond_22
+    if-ge v2, p2, :cond_26
+
+    const/4 p1, -0x1
+
+    return p1
+
+    :cond_26
+    if-ge v2, v1, :cond_2a
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_2a
+    return v0
+.end method

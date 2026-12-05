@@ -1,0 +1,15 @@
+.class public final Ll/ۤܿ᩺;
+.super Ll/᩷ܿ᩺;
+.source "I4F9"
+
+
+# virtual methods
+.method public final ֫(Ll/ۨ۫᩺;)V
+    .registers 3
+
+    sget-object v0, Ll/ܰܿ᩺;->ܳ:Ll/ܰܿ᩺;
+
+    invoke-virtual {p1, v0}, Ll/ۨ۫᩺;->֫(Ll/ܰܿ᩺;)V
+
+    return-void
+.end method

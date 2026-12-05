@@ -1,0 +1,92 @@
+.class public Lorg/simpleframework/xml/stream/Stack;
+.super Ljava/util/ArrayList;
+.source "Stack.java"
+
+
+# direct methods
+.method public constructor <init>(I)V
+    .registers 2
+
+    invoke-direct {p0, p1}, Ljava/util/ArrayList;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bottom()Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
+
+    move-result v0
+
+    if-gtz v0, :cond_8
+
+    const/4 v0, 0x0
+
+    return-object v0
+
+    :cond_8
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, v0}, Ljava/util/AbstractList;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public pop()Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
+
+    move-result v0
+
+    if-gtz v0, :cond_8
+
+    const/4 v0, 0x0
+
+    return-object v0
+
+    :cond_8
+    add-int/lit8 v0, v0, -0x1
+
+    invoke-virtual {p0, v0}, Ljava/util/AbstractList;->remove(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public push(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0, p1}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    return-object p1
+.end method
+
+.method public top()Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
+
+    move-result v0
+
+    if-gtz v0, :cond_8
+
+    const/4 v0, 0x0
+
+    return-object v0
+
+    :cond_8
+    add-int/lit8 v0, v0, -0x1
+
+    invoke-virtual {p0, v0}, Ljava/util/AbstractList;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method

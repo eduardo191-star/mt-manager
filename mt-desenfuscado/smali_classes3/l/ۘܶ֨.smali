@@ -1,0 +1,300 @@
+.class public final Ll/ۘܶ֨;
+.super Ll/ۢۗ֫;
+.source "W8IZ"
+
+
+# instance fields
+.field public final ۫֫:Ll/ۗ᩺֫;
+
+.field public ܶ֫:J
+
+.field public ܿ֫:Ll/ۧܶ֨;
+
+.field public final ᩵֫:Ll/ܿ᩹֫;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 4
+
+    const/4 v0, 0x6
+
+    invoke-direct {p0, v0}, Ll/ۢۗ֫;-><init>(I)V
+
+    new-instance v0, Ll/ܿ᩹֫;
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    invoke-direct {v0, v1, v2}, Ll/ܿ᩹֫;-><init>(II)V
+
+    iput-object v0, p0, Ll/ۘܶ֨;->᩵֫:Ll/ܿ᩹֫;
+
+    new-instance v0, Ll/ۗ᩺֫;
+
+    invoke-direct {v0}, Ll/ۗ᩺֫;-><init>()V
+
+    iput-object v0, p0, Ll/ۘܶ֨;->۫֫:Ll/ۗ᩺֫;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getName()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "CameraMotionRenderer"
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/᩵᩻֫;)I
+    .registers 3
+
+    const-string v0, "application/x-camera-motion"
+
+    iget-object p1, p1, Ll/᩵᩻֫;->֨֫:Ljava/lang/String;
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    const/4 v0, 0x0
+
+    if-eqz p1, :cond_11
+
+    const/4 p1, 0x4
+
+    invoke-static {p1, v0, v0, v0}, Ll/᩹ܽ֫;->֫(IIII)I
+
+    move-result p1
+
+    return p1
+
+    :cond_11
+    invoke-static {v0, v0, v0, v0}, Ll/᩹ܽ֫;->֫(IIII)I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final ֫(ILjava/lang/Object;)V
+    .registers 4
+
+    const/16 v0, 0x8
+
+    if-ne p1, v0, :cond_8
+
+    check-cast p2, Ll/ۧܶ֨;
+
+    iput-object p2, p0, Ll/ۘܶ֨;->ܿ֫:Ll/ۧܶ֨;
+
+    :cond_8
+    return-void
+.end method
+
+.method public final ֫(JJ)V
+    .registers 10
+
+    :cond_0
+    :goto_0
+    invoke-virtual {p0}, Ll/ۢۗ֫;->ܶ()Z
+
+    move-result p3
+
+    if-nez p3, :cond_89
+
+    iget-wide p3, p0, Ll/ۘܶ֨;->ܶ֫:J
+
+    const-wide/32 v0, 0x186a0
+
+    add-long/2addr v0, p1
+
+    cmp-long v2, p3, v0
+
+    if-gez v2, :cond_89
+
+    iget-object p3, p0, Ll/ۘܶ֨;->᩵֫:Ll/ܿ᩹֫;
+
+    invoke-virtual {p3}, Ll/ܿ᩹֫;->۟()V
+
+    invoke-virtual {p0}, Ll/ۢۗ֫;->᩹()Ll/۬᩶֫;
+
+    move-result-object p4
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, p4, p3, v0}, Ll/ۢۗ֫;->֫(Ll/۬᩶֫;Ll/ܿ᩹֫;I)I
+
+    move-result p4
+
+    const/4 v1, -0x4
+
+    if-ne p4, v1, :cond_89
+
+    invoke-virtual {p3}, Ll/ܳۛ֫;->ܶ()Z
+
+    move-result p4
+
+    if-eqz p4, :cond_28
+
+    goto :goto_89
+
+    :cond_28
+    iget-wide v1, p3, Ll/ܿ᩹֫;->۠:J
+
+    iput-wide v1, p0, Ll/ۘܶ֨;->ܶ֫:J
+
+    invoke-virtual {p0}, Ll/ۢۗ֫;->ۗ()J
+
+    move-result-wide v3
+
+    cmp-long p4, v1, v3
+
+    if-gez p4, :cond_36
+
+    const/4 p4, 0x1
+
+    goto :goto_37
+
+    :cond_36
+    const/4 p4, 0x0
+
+    :goto_37
+    iget-object v1, p0, Ll/ۘܶ֨;->ܿ֫:Ll/ۧܶ֨;
+
+    if-eqz v1, :cond_0
+
+    if-eqz p4, :cond_3e
+
+    goto :goto_0
+
+    :cond_3e
+    invoke-virtual {p3}, Ll/ܿ᩹֫;->᩻()V
+
+    iget-object p3, p3, Ll/ܿ᩹֫;->᩶:Ljava/nio/ByteBuffer;
+
+    sget-object p4, Ll/ᩳ᩺֫;->۟:Ljava/lang/String;
+
+    invoke-virtual {p3}, Ljava/nio/Buffer;->remaining()I
+
+    move-result p4
+
+    const/16 v1, 0x10
+
+    if-eq p4, v1, :cond_4f
+
+    const/4 p3, 0x0
+
+    goto :goto_78
+
+    :cond_4f
+    invoke-virtual {p3}, Ljava/nio/ByteBuffer;->array()[B
+
+    move-result-object p4
+
+    invoke-virtual {p3}, Ljava/nio/Buffer;->limit()I
+
+    move-result v1
+
+    iget-object v2, p0, Ll/ۘܶ֨;->۫֫:Ll/ۗ᩺֫;
+
+    invoke-virtual {v2, v1, p4}, Ll/ۗ᩺֫;->֫(I[B)V
+
+    invoke-virtual {p3}, Ljava/nio/ByteBuffer;->arrayOffset()I
+
+    move-result p3
+
+    add-int/lit8 p3, p3, 0x4
+
+    invoke-virtual {v2, p3}, Ll/ۗ᩺֫;->ۙ(I)V
+
+    const/4 p3, 0x3
+
+    new-array p4, p3, [F
+
+    :goto_68
+    if-ge v0, p3, :cond_77
+
+    invoke-virtual {v2}, Ll/ۗ᩺֫;->۫()I
+
+    move-result v1
+
+    invoke-static {v1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result v1
+
+    aput v1, p4, v0
+
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_68
+
+    :cond_77
+    move-object p3, p4
+
+    :goto_78
+    if-nez p3, :cond_7b
+
+    goto :goto_0
+
+    :cond_7b
+    iget-object p4, p0, Ll/ۘܶ֨;->ܿ֫:Ll/ۧܶ֨;
+
+    iget-wide v0, p0, Ll/ۘܶ֨;->ܶ֫:J
+
+    invoke-virtual {p0}, Ll/ۢۗ֫;->ܽ()J
+
+    move-result-wide v2
+
+    sub-long/2addr v0, v2
+
+    invoke-interface {p4, v0, v1, p3}, Ll/ۧܶ֨;->֫(J[F)V
+
+    goto/16 :goto_0
+
+    :cond_89
+    :goto_89
+    return-void
+.end method
+
+.method public final ֫(JZ)V
+    .registers 4
+
+    const-wide/high16 p1, -0x8000000000000000L
+
+    iput-wide p1, p0, Ll/ۘܶ֨;->ܶ֫:J
+
+    iget-object p1, p0, Ll/ۘܶ֨;->ܿ֫:Ll/ۧܶ֨;
+
+    if-eqz p1, :cond_b
+
+    invoke-interface {p1}, Ll/ۧܶ֨;->ۡ()V
+
+    :cond_b
+    return-void
+.end method
+
+.method public final ۙ()Z
+    .registers 2
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final ۠()V
+    .registers 2
+
+    iget-object v0, p0, Ll/ۘܶ֨;->ܿ֫:Ll/ۧܶ֨;
+
+    if-eqz v0, :cond_7
+
+    invoke-interface {v0}, Ll/ۧܶ֨;->ۡ()V
+
+    :cond_7
+    return-void
+.end method

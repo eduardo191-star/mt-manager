@@ -1,0 +1,54 @@
+.class public final Ll/ᩳܺ֨;
+.super Ll/ܽܺ֨;
+.source "A5H1"
+
+
+# instance fields
+.field public final synthetic ֫:Ll/֫ۤ֨;
+
+
+# direct methods
+.method public constructor <init>(Ll/֫ۤ֨;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ᩳܺ֨;->֫:Ll/֫ۤ֨;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onTransitionCancel(Ll/᩶ܺ֨;)V
+    .registers 4
+
+    iget-object v0, p0, Ll/ᩳܺ֨;->֫:Ll/֫ۤ֨;
+
+    iget-object v1, v0, Ll/֫ۤ֨;->ܽ:Ljava/util/ArrayList;
+
+    invoke-virtual {v1, p1}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+
+    invoke-virtual {v0}, Ll/֫ۤ֨;->hasAnimators()Z
+
+    move-result p1
+
+    if-nez p1, :cond_1b
+
+    sget-object p1, Ll/ᩴܺ֨;->֫:Ll/ۛܺ֨;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, p1, v1}, Ll/᩶ܺ֨;->notifyListeners(Ll/ᩴܺ֨;Z)V
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, v0, Ll/᩶ܺ֨;->mEnded:Z
+
+    sget-object p1, Ll/ᩴܺ֨;->֨:Ll/ۜܺ֨;
+
+    invoke-virtual {v0, p1, v1}, Ll/᩶ܺ֨;->notifyListeners(Ll/ᩴܺ֨;Z)V
+
+    :cond_1b
+    return-void
+.end method

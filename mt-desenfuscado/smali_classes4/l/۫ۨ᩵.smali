@@ -1,0 +1,36 @@
+.class public final synthetic Ll/۫ۨ᩵;
+.super Ljava/lang/Object;
+.source "A6IY"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/۬ۨ᩵;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/۬ۨ᩵;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/۫ۨ᩵;->᩹:Ll/۬ۨ᩵;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .registers 3
+
+    iget-object v0, p0, Ll/۫ۨ᩵;->᩹:Ll/۬ۨ᩵;
+
+    sget-object v1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    invoke-virtual {v0, v1}, Ll/۬ۨ᩵;->֫(Ljava/lang/Boolean;)V
+
+    return-void
+.end method

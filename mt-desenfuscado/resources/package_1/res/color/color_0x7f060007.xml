@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+  <item android:state_enabled="true"
+        android:state_pressed="true"
+        android:color="@color/color_0x7f06009c"
+        android:alpha="@dimen/dimen_0x7f0700cf" />
+  <item android:color="@color/color_0x7f06009c"
+        android:alpha="@dimen/dimen_0x7f0700cd" />
+</selector>

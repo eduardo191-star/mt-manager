@@ -1,0 +1,699 @@
+.class public Ll/᩻ۛ۫;
+.super Ll/ۚۛ۫;
+.source "57OH"
+
+# interfaces
+.implements Lbin/mt/plugin/api/ui/PluginTextView;
+
+
+# virtual methods
+.method public final append(Ljava/lang/CharSequence;)V
+    .registers 3
+
+    invoke-static {}, Ll/֨ۢ۬;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_e
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->append(Ljava/lang/CharSequence;)V
+
+    return-void
+
+    :cond_e
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "This method must be called on the UI thread"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final append(Ljava/lang/CharSequence;II)V
+    .registers 5
+
+    invoke-static {}, Ll/֨ۢ۬;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_e
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0, p1, p2, p3}, Landroid/widget/TextView;->append(Ljava/lang/CharSequence;II)V
+
+    return-void
+
+    :cond_e
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string p2, "This method must be called on the UI thread"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final getCurrentTextColor()I
+    .registers 2
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0}, Landroid/widget/TextView;->getCurrentTextColor()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final getGravity()I
+    .registers 2
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0}, Landroid/widget/TextView;->getGravity()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final getMaxLines()I
+    .registers 2
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0}, Landroid/widget/TextView;->getMaxLines()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final getMinLines()I
+    .registers 2
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0}, Landroid/widget/TextView;->getMinLines()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final getText()Ljava/lang/CharSequence;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final getTextColors()Landroid/content/res/ColorStateList;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0}, Landroid/widget/TextView;->getTextColors()Landroid/content/res/ColorStateList;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final getTextSize()F
+    .registers 2
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0}, Landroid/widget/TextView;->getTextSize()F
+
+    move-result v0
+
+    invoke-static {v0}, Ll/ᩳ֫۬;->֨(F)I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    return v0
+.end method
+
+.method public final getTypeface()Landroid/graphics/Typeface;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0}, Landroid/widget/TextView;->getTypeface()Landroid/graphics/Typeface;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final isAllCaps()Z
+    .registers 4
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0}, Landroid/widget/TextView;->getTransformationMethod()Landroid/text/method/TransformationMethod;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/᩶ۙ֫;->֫(Landroid/text/method/TransformationMethod;)Landroid/text/method/TransformationMethod;
+
+    move-result-object v0
+
+    instance-of v1, v0, Ll/᩶ܶ;
+
+    if-eqz v1, :cond_11
+
+    goto :goto_27
+
+    :cond_11
+    if-nez v0, :cond_15
+
+    const/4 v0, 0x0
+
+    goto :goto_19
+
+    :cond_15
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    :goto_19
+    if-eqz v0, :cond_2e
+
+    const-string v1, "android.text.method.AllCapsTransformationMethod"
+
+    invoke-virtual {v0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_29
+
+    :goto_27
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_29
+    invoke-virtual {v0}, Ljava/lang/Class;->getSuperclass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    goto :goto_19
+
+    :cond_2e
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final setAllCaps(Z)V
+    .registers 3
+
+    invoke-static {}, Ll/֨ۢ۬;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_e
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setAllCaps(Z)V
+
+    return-void
+
+    :cond_e
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "This method must be called on the UI thread"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
+    .registers 3
+
+    invoke-static {}, Ll/֨ۢ۬;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_e
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
+
+    return-void
+
+    :cond_e
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "This method must be called on the UI thread"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final setGravity(I)V
+    .registers 3
+
+    invoke-static {}, Ll/֨ۢ۬;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_e
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setGravity(I)V
+
+    return-void
+
+    :cond_e
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "This method must be called on the UI thread"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final setLineSpacing(FF)V
+    .registers 4
+
+    invoke-static {}, Ll/֨ۢ۬;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_e
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0, p1, p2}, Landroid/widget/TextView;->setLineSpacing(FF)V
+
+    return-void
+
+    :cond_e
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string p2, "This method must be called on the UI thread"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final setLines(I)V
+    .registers 3
+
+    invoke-static {}, Ll/֨ۢ۬;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_e
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setLines(I)V
+
+    return-void
+
+    :cond_e
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "This method must be called on the UI thread"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final setMaxLines(I)V
+    .registers 3
+
+    invoke-static {}, Ll/֨ۢ۬;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_e
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setMaxLines(I)V
+
+    return-void
+
+    :cond_e
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "This method must be called on the UI thread"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final setMinLines(I)V
+    .registers 3
+
+    invoke-static {}, Ll/֨ۢ۬;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_e
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setMinLines(I)V
+
+    return-void
+
+    :cond_e
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "This method must be called on the UI thread"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final setSingleLine(Z)V
+    .registers 3
+
+    invoke-static {}, Ll/֨ۢ۬;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_e
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setSingleLine(Z)V
+
+    return-void
+
+    :cond_e
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "This method must be called on the UI thread"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final setText(Ljava/lang/CharSequence;)V
+    .registers 3
+
+    invoke-static {}, Ll/֨ۢ۬;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_12
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {p0, p1}, Ll/ۚۛ۫;->֫(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    return-void
+
+    :cond_12
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "This method must be called on the UI thread"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final setTextColor(I)V
+    .registers 3
+
+    invoke-static {}, Ll/֨ۢ۬;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_e
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setTextColor(I)V
+
+    return-void
+
+    :cond_e
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "This method must be called on the UI thread"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final setTextColor(II)V
+    .registers 6
+
+    invoke-static {}, Ll/֨ۢ۬;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2e
+
+    const/4 v0, 0x2
+
+    new-array v0, v0, [[I
+
+    const v1, 0x101009e
+
+    filled-new-array {v1}, [I
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    aput-object v1, v0, v2
+
+    const v1, -0x101009e
+
+    filled-new-array {v1}, [I
+
+    move-result-object v1
+
+    const/4 v2, 0x1
+
+    aput-object v1, v0, v2
+
+    filled-new-array {p1, p2}, [I
+
+    move-result-object p1
+
+    new-instance p2, Landroid/content/res/ColorStateList;
+
+    invoke-direct {p2, v0, p1}, Landroid/content/res/ColorStateList;-><init>([[I[I)V
+
+    iget-object p1, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast p1, Landroid/widget/TextView;
+
+    invoke-virtual {p1, p2}, Landroid/widget/TextView;->setTextColor(Landroid/content/res/ColorStateList;)V
+
+    return-void
+
+    :cond_2e
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string p2, "This method must be called on the UI thread"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final setTextColor(Landroid/content/res/ColorStateList;)V
+    .registers 3
+
+    invoke-static {}, Ll/֨ۢ۬;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_e
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setTextColor(Landroid/content/res/ColorStateList;)V
+
+    return-void
+
+    :cond_e
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "This method must be called on the UI thread"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final setTextSize(F)V
+    .registers 3
+
+    invoke-static {}, Ll/֨ۢ۬;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_e
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setTextSize(F)V
+
+    return-void
+
+    :cond_e
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "This method must be called on the UI thread"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final setTypeface(Landroid/graphics/Typeface;)V
+    .registers 3
+
+    invoke-static {}, Ll/֨ۢ۬;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_e
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
+
+    return-void
+
+    :cond_e
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "This method must be called on the UI thread"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final setTypeface(Landroid/graphics/Typeface;I)V
+    .registers 4
+
+    invoke-static {}, Ll/֨ۢ۬;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_e
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0, p1, p2}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;I)V
+
+    return-void
+
+    :cond_e
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string p2, "This method must be called on the UI thread"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֨(Ljava/lang/CharSequence;)V
+    .registers 3
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    return-void
+.end method

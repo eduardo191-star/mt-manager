@@ -1,0 +1,175 @@
+.class public final Ll/ᩳ۫۫;
+.super Ljava/lang/Object;
+.source "Q6MT"
+
+
+# static fields
+.field public static final ۟:Ll/ᩳ۫۫;
+
+.field public static final ۡ:Ll/ᩳ۫۫;
+
+
+# instance fields
+.field public final ֨:J
+
+.field public final ֫:J
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 5
+
+    new-instance v0, Ll/ᩳ۫۫;
+
+    const-wide/32 v1, 0x10000000
+
+    invoke-direct {v0, v1, v2, v1, v2}, Ll/ᩳ۫۫;-><init>(JJ)V
+
+    sput-object v0, Ll/ᩳ۫۫;->ۡ:Ll/ᩳ۫۫;
+
+    new-instance v0, Ll/ᩳ۫۫;
+
+    const-wide/32 v1, 0x3b9aca00
+
+    const-wide/32 v3, 0x20000000
+
+    invoke-direct {v0, v1, v2, v3, v4}, Ll/ᩳ۫۫;-><init>(JJ)V
+
+    sput-object v0, Ll/ᩳ۫۫;->۟:Ll/ᩳ۫۫;
+
+    return-void
+.end method
+
+.method public constructor <init>(JJ)V
+    .registers 8
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const-wide/16 v0, 0x0
+
+    cmp-long v2, p1, v0
+
+    if-lez v2, :cond_1b
+
+    cmp-long v2, p3, v0
+
+    if-lez v2, :cond_1b
+
+    const-wide v0, 0x1fffffffffffffffL
+
+    cmp-long v2, p1, v0
+
+    if-gtz v2, :cond_1b
+
+    iput-wide p1, p0, Ll/ᩳ۫۫;->֨:J
+
+    iput-wide p3, p0, Ll/ᩳ۫۫;->֫:J
+
+    return-void
+
+    :cond_1b
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string p2, "Invalid image decode limits"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+
+# virtual methods
+.method public final ֫(Ljava/lang/String;Z)Ll/ᩳ۫۫;
+    .registers 4
+
+    sget-object v0, Ll/ᩳ۫۫;->ۡ:Ll/ᩳ۫۫;
+
+    if-eq p0, v0, :cond_5
+
+    goto :goto_20
+
+    :cond_5
+    const-string v0, "image/x-tga"
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_21
+
+    if-eqz p2, :cond_20
+
+    const-string p2, "image/jpeg"
+
+    invoke-virtual {p2, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p2
+
+    if-nez p2, :cond_21
+
+    const-string p2, "image/png"
+
+    invoke-virtual {p2, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_20
+
+    goto :goto_21
+
+    :cond_20
+    :goto_20
+    return-object p0
+
+    :cond_21
+    :goto_21
+    sget-object p1, Ll/ᩳ۫۫;->۟:Ll/ᩳ۫۫;
+
+    return-object p1
+.end method
+
+.method public final ֫(II)V
+    .registers 6
+
+    if-lez p1, :cond_1e
+
+    if-lez p2, :cond_1e
+
+    const v0, 0xf4240
+
+    if-gt p1, v0, :cond_16
+
+    if-gt p2, v0, :cond_16
+
+    int-to-long v0, p1
+
+    int-to-long p1, p2
+
+    mul-long v0, v0, p1
+
+    iget-wide p1, p0, Ll/ᩳ۫۫;->֨:J
+
+    cmp-long v2, v0, p1
+
+    if-gtz v2, :cond_16
+
+    return-void
+
+    :cond_16
+    new-instance p1, Ll/ۘ۫۫;
+
+    const-string p2, "Image dimensions exceed safe decode limits"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_1e
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "Invalid image dimensions"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method

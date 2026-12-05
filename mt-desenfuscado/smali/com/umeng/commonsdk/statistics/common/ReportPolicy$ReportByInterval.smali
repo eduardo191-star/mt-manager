@@ -1,0 +1,123 @@
+.class public Lcom/umeng/commonsdk/statistics/common/ReportPolicy$ReportByInterval;
+.super Lcom/umeng/commonsdk/statistics/common/ReportPolicy$ReportStrategy;
+.source "ReportPolicy.java"
+
+
+# static fields
+.field public static MAX_REPORT_INTERVAL:J = 0x5265c00L
+
+.field public static MIN_REPORT_INTERVAL:J = 0x15f90L
+
+
+# instance fields
+.field public mReportInterval:J
+
+.field public mTracer:Lcom/umeng/commonsdk/statistics/internal/StatTracer;
+
+
+# direct methods
+.method public constructor <init>(Lcom/umeng/commonsdk/statistics/internal/StatTracer;J)V
+    .registers 4
+
+    invoke-direct {p0}, Lcom/umeng/commonsdk/statistics/common/ReportPolicy$ReportStrategy;-><init>()V
+
+    iput-object p1, p0, Lcom/umeng/commonsdk/statistics/common/ReportPolicy$ReportByInterval;->mTracer:Lcom/umeng/commonsdk/statistics/internal/StatTracer;
+
+    invoke-virtual {p0, p2, p3}, Lcom/umeng/commonsdk/statistics/common/ReportPolicy$ReportByInterval;->setReportInterval(J)V
+
+    return-void
+.end method
+
+.method public static isValidValue(I)Z
+    .registers 5
+
+    int-to-long v0, p0
+
+    sget-wide v2, Lcom/umeng/commonsdk/statistics/common/ReportPolicy$ReportByInterval;->MIN_REPORT_INTERVAL:J
+
+    cmp-long p0, v0, v2
+
+    if-gez p0, :cond_9
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_9
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+
+# virtual methods
+.method public getReportInterval()J
+    .registers 3
+
+    iget-wide v0, p0, Lcom/umeng/commonsdk/statistics/common/ReportPolicy$ReportByInterval;->mReportInterval:J
+
+    return-wide v0
+.end method
+
+.method public setReportInterval(J)V
+    .registers 8
+
+    sget-wide v0, Lcom/umeng/commonsdk/statistics/common/ReportPolicy$ReportByInterval;->MIN_REPORT_INTERVAL:J
+
+    cmp-long v2, p1, v0
+
+    if-ltz v2, :cond_f
+
+    sget-wide v2, Lcom/umeng/commonsdk/statistics/common/ReportPolicy$ReportByInterval;->MAX_REPORT_INTERVAL:J
+
+    cmp-long v4, p1, v2
+
+    if-gtz v4, :cond_f
+
+    iput-wide p1, p0, Lcom/umeng/commonsdk/statistics/common/ReportPolicy$ReportByInterval;->mReportInterval:J
+
+    return-void
+
+    :cond_f
+    iput-wide v0, p0, Lcom/umeng/commonsdk/statistics/common/ReportPolicy$ReportByInterval;->mReportInterval:J
+
+    return-void
+.end method
+
+.method public shouldSendMessage(Z)Z
+    .registers 7
+
+    const/4 v0, 0x1
+
+    if-eqz p1, :cond_4
+
+    return v0
+
+    :cond_4
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v1
+
+    invoke-static {}, Lcom/umeng/commonsdk/framework/UMModuleRegister;->getAppContext()Landroid/content/Context;
+
+    move-result-object p1
+
+    invoke-static {p1}, Lcom/umeng/commonsdk/framework/UMEnvelopeBuild;->getLastSuccessfulBuildTime(Landroid/content/Context;)J
+
+    move-result-wide v3
+
+    sub-long/2addr v1, v3
+
+    iget-wide v3, p0, Lcom/umeng/commonsdk/statistics/common/ReportPolicy$ReportByInterval;->mReportInterval:J
+
+    cmp-long p1, v1, v3
+
+    if-ltz p1, :cond_18
+
+    return v0
+
+    :cond_18
+    const/4 p1, 0x0
+
+    return p1
+.end method

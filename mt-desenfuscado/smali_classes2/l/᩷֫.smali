@@ -1,0 +1,15 @@
+.class public final Ll/᩷֫;
+.super Ll/ܺ֫;
+.source "U6BF"
+
+
+# virtual methods
+.method public final ֫(Ll/ۛ֨۫;)Landroid/media/session/MediaSession;
+    .registers 2
+
+    invoke-static {p1}, Ll/ۤ֫;->֫(Ll/ۛ֨۫;)Landroid/media/session/MediaSession;
+
+    move-result-object p1
+
+    return-object p1
+.end method

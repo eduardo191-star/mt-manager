@@ -1,0 +1,73 @@
+.class public final Ll/ۢۨۡ;
+.super Ljava/lang/Object;
+.source "T5RH"
+
+# interfaces
+.implements Ll/۟ۨۡ;
+
+
+# virtual methods
+.method public final ֫(Ll/ۙ۬ۡ;)V
+    .registers 9
+
+    const/4 v0, 0x1
+
+    sput-boolean v0, Ll/ۚۨۡ;->֫:Z
+
+    new-instance v0, Ll/᩸ۨۡ;
+
+    invoke-direct {v0, p1}, Ll/᩸ۨۡ;-><init>(Ll/ۙ۬ۡ;)V
+
+    new-instance p1, Ll/ۨۨۡ;
+
+    invoke-direct {p1, v0}, Ll/ۨۨۡ;-><init>(Ll/᩸ۨۡ;)V
+
+    invoke-virtual {p1}, Ljava/lang/Thread;->start()V
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v1
+
+    :cond_14
+    iget-boolean p1, v0, Ll/᩸ۨۡ;->֨:Z
+
+    if-eqz p1, :cond_3b
+
+    const-wide/16 v3, 0xc8
+
+    invoke-static {v3, v4}, Ljava/lang/Thread;->sleep(J)V
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v3
+
+    sub-long/2addr v3, v1
+
+    const-wide/16 v5, 0x3a98
+
+    cmp-long p1, v3, v5
+
+    if-gtz p1, :cond_30
+
+    sget-boolean p1, Ll/ۚۨۡ;->֫:Z
+
+    if-nez p1, :cond_14
+
+    invoke-virtual {v0}, Ll/᩸ۨۡ;->֫()V
+
+    return-void
+
+    :cond_30
+    invoke-virtual {v0}, Ll/᩸ۨۡ;->֫()V
+
+    new-instance p1, Ljava/io/IOException;
+
+    const-string v0, "Connection timed out"
+
+    invoke-direct {p1, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_3b
+    return-void
+.end method

@@ -1,0 +1,190 @@
+.class public final Ll/ܳᩴۨ;
+.super Ljava/lang/Object;
+.source "31PG"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public ۗ:Ljava/util/List;
+
+.field public ᩹:Ljava/lang/ref/WeakReference;
+
+
+# direct methods
+.method public constructor <init>(Ll/᩸᩶ۨ;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/lang/ref/WeakReference;
+
+    invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+
+    iput-object v0, p0, Ll/ܳᩴۨ;->᩹:Ljava/lang/ref/WeakReference;
+
+    invoke-static {p1}, Ll/᩸᩶ۨ;->۫(Ll/᩸᩶ۨ;)Ljava/util/List;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ܳᩴۨ;->ۗ:Ljava/util/List;
+
+    invoke-virtual {p0}, Ll/ܳᩴۨ;->֫()Ljava/util/ArrayList;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/util/ArrayList;->isEmpty()Z
+
+    move-result p1
+
+    if-nez p1, :cond_1f
+
+    const-wide/16 v0, 0x3e8
+
+    invoke-static {p0, v0, v1}, Ll/ۗ֨ۨ;->֫(Ljava/lang/Runnable;J)V
+
+    :cond_1f
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .registers 7
+
+    iget-object v0, p0, Ll/ܳᩴۨ;->᩹:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/᩸᩶ۨ;
+
+    if-eqz v0, :cond_50
+
+    invoke-virtual {v0}, Landroid/app/Activity;->isFinishing()Z
+
+    move-result v1
+
+    if-nez v1, :cond_50
+
+    iget-object v1, p0, Ll/ܳᩴۨ;->ۗ:Ljava/util/List;
+
+    invoke-static {v0}, Ll/᩸᩶ۨ;->۫(Ll/᩸᩶ۨ;)Ljava/util/List;
+
+    move-result-object v2
+
+    if-eq v1, v2, :cond_19
+
+    goto :goto_50
+
+    :cond_19
+    invoke-static {v0}, Ll/᩸᩶ۨ;->۟(Ll/᩸᩶ۨ;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_25
+
+    const-wide/16 v0, 0x1388
+
+    invoke-static {p0, v0, v1}, Ll/ۗ֨ۨ;->֫(Ljava/lang/Runnable;J)V
+
+    return-void
+
+    :cond_25
+    invoke-virtual {p0}, Ll/ܳᩴۨ;->֫()Ljava/util/ArrayList;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_30
+
+    goto :goto_50
+
+    :cond_30
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
+
+    move-result v2
+
+    new-array v3, v2, [I
+
+    const/4 v4, 0x0
+
+    :goto_37
+    if-ge v4, v2, :cond_46
+
+    invoke-virtual {v1, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Ll/ۚ᩶ۨ;
+
+    iget v5, v5, Ll/ۚ᩶ۨ;->᩶:I
+
+    aput v5, v3, v4
+
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_37
+
+    :cond_46
+    sget-object v2, Ll/֫ۢ۬;->֨:Ljava/util/concurrent/ExecutorService;
+
+    new-instance v4, Ll/᩷ᩴۨ;
+
+    invoke-direct {v4, p0, v3, v1, v0}, Ll/᩷ᩴۨ;-><init>(Ll/ܳᩴۨ;[ILjava/util/ArrayList;Ll/᩸᩶ۨ;)V
+
+    invoke-interface {v2, v4}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
+    :cond_50
+    :goto_50
+    return-void
+.end method
+
+.method public final ֫()Ljava/util/ArrayList;
+    .registers 6
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iget-object v1, p0, Ll/ܳᩴۨ;->ۗ:Ljava/util/List;
+
+    invoke-interface {v1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :cond_b
+    :goto_b
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_22
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ll/ۚ᩶ۨ;
+
+    iget v3, v2, Ll/ۚ᩶ۨ;->ۘ:I
+
+    if-eqz v3, :cond_1e
+
+    const/4 v4, 0x1
+
+    if-ne v3, v4, :cond_b
+
+    :cond_1e
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_b
+
+    :cond_22
+    return-object v0
+.end method

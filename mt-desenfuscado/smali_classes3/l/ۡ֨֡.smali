@@ -1,0 +1,50 @@
+.class public final Ll/ۡ֨֡;
+.super Ljava/lang/Object;
+.source "H38Z"
+
+
+# direct methods
+.method public static ֫(Ljava/lang/Object;)Ll/ᩳ֫֡;
+    .registers 2
+
+    new-instance v0, Ll/֨֨֡;
+
+    invoke-direct {v0, p0}, Ll/֨֨֡;-><init>(Ljava/lang/Object;)V
+
+    return-object v0
+.end method
+
+.method public static ֫(Ll/ᩳ֫֡;)Ll/ᩳ֫֡;
+    .registers 2
+
+    instance-of v0, p0, Ll/֫֨֡;
+
+    if-nez v0, :cond_19
+
+    instance-of v0, p0, Ll/ܳ֫֡;
+
+    if-eqz v0, :cond_9
+
+    return-object p0
+
+    :cond_9
+    instance-of v0, p0, Ljava/io/Serializable;
+
+    if-eqz v0, :cond_13
+
+    new-instance v0, Ll/ܳ֫֡;
+
+    invoke-direct {v0, p0}, Ll/ܳ֫֡;-><init>(Ll/ᩳ֫֡;)V
+
+    return-object v0
+
+    :cond_13
+    new-instance v0, Ll/֫֨֡;
+
+    invoke-direct {v0, p0}, Ll/֫֨֡;-><init>(Ll/ᩳ֫֡;)V
+
+    return-object v0
+
+    :cond_19
+    return-object p0
+.end method

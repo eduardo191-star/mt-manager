@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<objectAnimator android:interpolator="?attr/attr_0x7f04036e"
+                android:duration="@integer/integer_0x7f0b0020"
+                android:valueFrom="1.0"
+                android:valueTo="0.6"
+                android:valueType="floatType"
+                android:propertyName="scaleX" xmlns:android="http://schemas.android.com/apk/res/android" />

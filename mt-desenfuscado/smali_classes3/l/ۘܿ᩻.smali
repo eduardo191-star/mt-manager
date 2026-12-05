@@ -1,0 +1,23 @@
+.class public final Ll/ۘܿ᩻;
+.super Ll/ᩳܿ᩻;
+.source "U4HR"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    sget-object v0, Ll/᩷ܿ᩻;->ܽ:Ll/᩷ܿ᩻;
+
+    invoke-direct {p0, v0}, Ll/ᩳܿ᩻;-><init>(Ll/᩷ܿ᩻;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫()Ll/ᩳܿ᩻;
+    .registers 1
+
+    return-object p0
+.end method

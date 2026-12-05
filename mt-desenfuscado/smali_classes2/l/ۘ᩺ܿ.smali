@@ -1,0 +1,75 @@
+.class public final Ll/ۘ᩺ܿ;
+.super Ljava/lang/Object;
+.source "079R"
+
+
+# instance fields
+.field public final ֨:Ljava/lang/String;
+
+.field public final ֫:Ll/۫ܶܿ;
+
+.field public final ۙ:Ljava/lang/String;
+
+.field public final ۟:Z
+
+.field public final ۡ:Z
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;ZZ)V
+    .registers 11
+
+    const/4 v5, 0x0
+
+    move-object v0, p0
+
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    invoke-direct/range {v0 .. v5}, Ll/ۘ᩺ܿ;-><init>(Ljava/lang/String;Ljava/lang/String;ZZLl/۫ܶܿ;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;ZZLl/۫ܶܿ;)V
+    .registers 6
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p5, p0, Ll/ۘ᩺ܿ;->֫:Ll/۫ܶܿ;
+
+    iput-object p1, p0, Ll/ۘ᩺ܿ;->֨:Ljava/lang/String;
+
+    iput-object p2, p0, Ll/ۘ᩺ܿ;->ۙ:Ljava/lang/String;
+
+    iput-boolean p3, p0, Ll/ۘ᩺ܿ;->ۡ:Z
+
+    iput-boolean p4, p0, Ll/ۘ᩺ܿ;->۟:Z
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;ZLl/۫ܶܿ;)V
+    .registers 10
+
+    xor-int/lit8 v3, p2, 0x1
+
+    const/4 v2, 0x0
+
+    move-object v0, p0
+
+    move-object v1, p1
+
+    move v4, p2
+
+    move-object v5, p3
+
+    invoke-direct/range {v0 .. v5}, Ll/ۘ᩺ܿ;-><init>(Ljava/lang/String;Ljava/lang/String;ZZLl/۫ܶܿ;)V
+
+    return-void
+.end method

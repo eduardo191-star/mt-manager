@@ -1,0 +1,14 @@
+.class public Lorg/bouncycastle/pqc/jcajce/provider/kyber/KyberCipherSpi$Base;
+.super Lorg/bouncycastle/pqc/jcajce/provider/kyber/KyberCipherSpi;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    const-string v0, "KYBER"
+
+    invoke-direct {p0, v0}, Lorg/bouncycastle/pqc/jcajce/provider/kyber/KyberCipherSpi;-><init>(Ljava/lang/String;)V
+
+    return-void
+.end method

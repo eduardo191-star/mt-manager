@@ -1,0 +1,367 @@
+.class public final Ll/ܰ᩻֫;
+.super Ljava/lang/Object;
+.source "78PS"
+
+
+# instance fields
+.field public final ֨:Ll/۫ܶ֡;
+
+.field public final ֫:Z
+
+.field public final ۙ:Landroid/net/Uri;
+
+.field public final ۟:Ll/֡ܶ֡;
+
+.field public final ۡ:[B
+
+.field public final ܶ:Z
+
+.field public final ܿ:Ljava/util/UUID;
+
+.field public final ᩵:Z
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 5
+
+    const/4 v0, 0x3
+
+    const/4 v1, 0x4
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x1
+
+    const/4 v4, 0x2
+
+    invoke-static {v2, v3, v4, v0, v1}, Ll/֫ܺۡ;->֫(IIIII)V
+
+    const/4 v0, 0x5
+
+    invoke-static {v0}, Ll/ᩳ᩺֫;->ܶ(I)V
+
+    const/4 v0, 0x6
+
+    invoke-static {v0}, Ll/ᩳ᩺֫;->ܶ(I)V
+
+    const/4 v0, 0x7
+
+    invoke-static {v0}, Ll/ᩳ᩺֫;->ܶ(I)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/֡᩻֫;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {p1}, Ll/֡᩻֫;->֫(Ll/֡᩻֫;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_12
+
+    invoke-static {p1}, Ll/֡᩻֫;->ۙ(Ll/֡᩻֫;)Landroid/net/Uri;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_10
+
+    goto :goto_12
+
+    :cond_10
+    const/4 v0, 0x0
+
+    goto :goto_13
+
+    :cond_12
+    :goto_12
+    const/4 v0, 0x1
+
+    :goto_13
+    invoke-static {v0}, Ll/ۖۖ֫;->֨(Z)V
+
+    invoke-static {p1}, Ll/֡᩻֫;->ܿ(Ll/֡᩻֫;)Ljava/util/UUID;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iput-object v0, p0, Ll/ܰ᩻֫;->ܿ:Ljava/util/UUID;
+
+    invoke-static {p1}, Ll/֡᩻֫;->ۙ(Ll/֡᩻֫;)Landroid/net/Uri;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ܰ᩻֫;->ۙ:Landroid/net/Uri;
+
+    invoke-static {p1}, Ll/֡᩻֫;->۟(Ll/֡᩻֫;)Ll/֡ܶ֡;
+
+    invoke-static {p1}, Ll/֡᩻֫;->۟(Ll/֡᩻֫;)Ll/֡ܶ֡;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ܰ᩻֫;->۟:Ll/֡ܶ֡;
+
+    invoke-static {p1}, Ll/֡᩻֫;->᩵(Ll/֡᩻֫;)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, Ll/ܰ᩻֫;->᩵:Z
+
+    invoke-static {p1}, Ll/֡᩻֫;->֫(Ll/֡᩻֫;)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, Ll/ܰ᩻֫;->֫:Z
+
+    invoke-static {p1}, Ll/֡᩻֫;->ܶ(Ll/֡᩻֫;)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, Ll/ܰ᩻֫;->ܶ:Z
+
+    invoke-static {p1}, Ll/֡᩻֫;->֨(Ll/֡᩻֫;)Ll/۫ܶ֡;
+
+    invoke-static {p1}, Ll/֡᩻֫;->֨(Ll/֡᩻֫;)Ll/۫ܶ֡;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ܰ᩻֫;->֨:Ll/۫ܶ֡;
+
+    invoke-static {p1}, Ll/֡᩻֫;->ۡ(Ll/֡᩻֫;)[B
+
+    move-result-object v0
+
+    if-eqz v0, :cond_5d
+
+    invoke-static {p1}, Ll/֡᩻֫;->ۡ(Ll/֡᩻֫;)[B
+
+    move-result-object v0
+
+    invoke-static {p1}, Ll/֡᩻֫;->ۡ(Ll/֡᩻֫;)[B
+
+    move-result-object p1
+
+    array-length p1, p1
+
+    invoke-static {v0, p1}, Ljava/util/Arrays;->copyOf([BI)[B
+
+    move-result-object p1
+
+    goto :goto_5e
+
+    :cond_5d
+    const/4 p1, 0x0
+
+    :goto_5e
+    iput-object p1, p0, Ll/ܰ᩻֫;->ۡ:[B
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֫(Ll/ܰ᩻֫;)[B
+    .registers 1
+
+    iget-object p0, p0, Ll/ܰ᩻֫;->ۡ:[B
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 6
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_4
+
+    return v0
+
+    :cond_4
+    instance-of v1, p1, Ll/ܰ᩻֫;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_a
+
+    return v2
+
+    :cond_a
+    check-cast p1, Ll/ܰ᩻֫;
+
+    iget-object v1, p0, Ll/ܰ᩻֫;->ܿ:Ljava/util/UUID;
+
+    iget-object v3, p1, Ll/ܰ᩻֫;->ܿ:Ljava/util/UUID;
+
+    invoke-virtual {v1, v3}, Ljava/util/UUID;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_51
+
+    iget-object v1, p0, Ll/ܰ᩻֫;->ۙ:Landroid/net/Uri;
+
+    iget-object v3, p1, Ll/ܰ᩻֫;->ۙ:Landroid/net/Uri;
+
+    invoke-static {v1, v3}, Ll/֡ܿ᩸;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_51
+
+    iget-object v1, p0, Ll/ܰ᩻֫;->۟:Ll/֡ܶ֡;
+
+    iget-object v3, p1, Ll/ܰ᩻֫;->۟:Ll/֡ܶ֡;
+
+    invoke-static {v1, v3}, Ll/֡ܿ᩸;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_51
+
+    iget-boolean v1, p0, Ll/ܰ᩻֫;->᩵:Z
+
+    iget-boolean v3, p1, Ll/ܰ᩻֫;->᩵:Z
+
+    if-ne v1, v3, :cond_51
+
+    iget-boolean v1, p0, Ll/ܰ᩻֫;->֫:Z
+
+    iget-boolean v3, p1, Ll/ܰ᩻֫;->֫:Z
+
+    if-ne v1, v3, :cond_51
+
+    iget-boolean v1, p0, Ll/ܰ᩻֫;->ܶ:Z
+
+    iget-boolean v3, p1, Ll/ܰ᩻֫;->ܶ:Z
+
+    if-ne v1, v3, :cond_51
+
+    iget-object v1, p0, Ll/ܰ᩻֫;->֨:Ll/۫ܶ֡;
+
+    iget-object v3, p1, Ll/ܰ᩻֫;->֨:Ll/۫ܶ֡;
+
+    invoke-virtual {v1, v3}, Ll/۫ܶ֡;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_51
+
+    iget-object v1, p0, Ll/ܰ᩻֫;->ۡ:[B
+
+    iget-object p1, p1, Ll/ܰ᩻֫;->ۡ:[B
+
+    invoke-static {v1, p1}, Ljava/util/Arrays;->equals([B[B)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_51
+
+    return v0
+
+    :cond_51
+    return v2
+.end method
+
+.method public final hashCode()I
+    .registers 3
+
+    iget-object v0, p0, Ll/ܰ᩻֫;->ܿ:Ljava/util/UUID;
+
+    invoke-virtual {v0}, Ljava/util/UUID;->hashCode()I
+
+    move-result v0
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-object v1, p0, Ll/ܰ᩻֫;->ۙ:Landroid/net/Uri;
+
+    if-eqz v1, :cond_11
+
+    invoke-virtual {v1}, Landroid/net/Uri;->hashCode()I
+
+    move-result v1
+
+    goto :goto_12
+
+    :cond_11
+    const/4 v1, 0x0
+
+    :goto_12
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-object v1, p0, Ll/ܰ᩻֫;->۟:Ll/֡ܶ֡;
+
+    invoke-virtual {v1}, Ll/֡ܶ֡;->hashCode()I
+
+    move-result v1
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget-boolean v0, p0, Ll/ܰ᩻֫;->᩵:Z
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget-boolean v0, p0, Ll/ܰ᩻֫;->֫:Z
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget-boolean v0, p0, Ll/ܰ᩻֫;->ܶ:Z
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget-object v0, p0, Ll/ܰ᩻֫;->֨:Ll/۫ܶ֡;
+
+    invoke-virtual {v0}, Ll/۫ܶ֡;->hashCode()I
+
+    move-result v0
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-object v1, p0, Ll/ܰ᩻֫;->ۡ:[B
+
+    invoke-static {v1}, Ljava/util/Arrays;->hashCode([B)I
+
+    move-result v1
+
+    add-int/2addr v1, v0
+
+    return v1
+.end method
+
+.method public final ֫()[B
+    .registers 3
+
+    iget-object v0, p0, Ll/ܰ᩻֫;->ۡ:[B
+
+    if-eqz v0, :cond_a
+
+    array-length v1, v0
+
+    invoke-static {v0, v1}, Ljava/util/Arrays;->copyOf([BI)[B
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_a
+    const/4 v0, 0x0
+
+    return-object v0
+.end method

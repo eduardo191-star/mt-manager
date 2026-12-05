@@ -1,0 +1,110 @@
+.class public final Ll/֡֡ۖ;
+.super Ll/ܿ֡ۖ;
+.source "I6PU"
+
+
+# instance fields
+.field public ᩳ:Ljava/lang/Runnable;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/concurrent/Executor;Ll/᩻֡ۖ;Ll/᩻֡ۖ;Ljava/lang/Runnable;)V
+    .registers 5
+
+    invoke-direct {p0, p1, p2, p3}, Ll/ܿ֡ۖ;-><init>(Ljava/util/concurrent/Executor;Ll/᩻֡ۖ;Ll/᩻֡ۖ;)V
+
+    iput-object p4, p0, Ll/֡֡ۖ;->ᩳ:Ljava/lang/Runnable;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(I)Ll/᩻֡ۖ;
+    .registers 8
+
+    iget-object v0, p0, Ll/ܿ֡ۖ;->᩷:Ll/᩻֡ۖ;
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_44
+
+    iget-object v2, v0, Ll/᩻֡ۖ;->᩹:Ljava/lang/Object;
+
+    if-eqz v2, :cond_44
+
+    iget-object v3, p0, Ll/ܿ֡ۖ;->ܺ:Ll/᩻֡ۖ;
+
+    if-eqz v3, :cond_44
+
+    iget-object v4, p0, Ll/֡֡ۖ;->ᩳ:Ljava/lang/Runnable;
+
+    if-nez v4, :cond_12
+
+    goto :goto_44
+
+    :cond_12
+    iget-object v5, v3, Ll/᩻֡ۖ;->᩹:Ljava/lang/Object;
+
+    if-nez v5, :cond_39
+
+    instance-of v5, v2, Ll/ܺ۬ۖ;
+
+    if-eqz v5, :cond_25
+
+    move-object v5, v2
+
+    check-cast v5, Ll/ܺ۬ۖ;
+
+    iget-object v5, v5, Ll/ܺ۬ۖ;->֫:Ljava/lang/Throwable;
+
+    if-eqz v5, :cond_25
+
+    invoke-virtual {v3, v2, v5}, Ll/᩻֡ۖ;->֫(Ljava/lang/Object;Ljava/lang/Throwable;)V
+
+    goto :goto_39
+
+    :cond_25
+    if-gtz p1, :cond_2e
+
+    :try_start_27
+    invoke-virtual {p0}, Ll/ܿ֡ۖ;->ܿ()Z
+
+    move-result v2
+
+    if-nez v2, :cond_2e
+
+    goto :goto_44
+
+    :cond_2e
+    invoke-interface {v4}, Ljava/lang/Runnable;->run()V
+
+    invoke-virtual {v3}, Ll/᩻֡ۖ;->ۡ()V
+    :try_end_34
+    .catchall {:try_start_27 .. :try_end_34} :catchall_35
+
+    goto :goto_39
+
+    :catchall_35
+    move-exception v2
+
+    invoke-virtual {v3, v2}, Ll/᩻֡ۖ;->֨(Ljava/lang/Throwable;)V
+
+    :cond_39
+    :goto_39
+    iput-object v1, p0, Ll/ܿ֡ۖ;->᩷:Ll/᩻֡ۖ;
+
+    iput-object v1, p0, Ll/ܿ֡ۖ;->ܺ:Ll/᩻֡ۖ;
+
+    iput-object v1, p0, Ll/֡֡ۖ;->ᩳ:Ljava/lang/Runnable;
+
+    invoke-virtual {v3, v0, p1}, Ll/᩻֡ۖ;->֫(Ll/᩻֡ۖ;I)Ll/᩻֡ۖ;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_44
+    :goto_44
+    return-object v1
+.end method

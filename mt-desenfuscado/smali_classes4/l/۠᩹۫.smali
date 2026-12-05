@@ -1,0 +1,177 @@
+.class public final Ll/۠᩹۫;
+.super Ljava/lang/Object;
+.source "A7I8"
+
+# interfaces
+.implements Lbin/mt/plugin/api/ui/menu/PluginPopupMenu;
+
+
+# instance fields
+.field public final ֨:Ll/ᩴ֡;
+
+.field public final ֫:Ll/ۧ᩹۫;
+
+
+# direct methods
+.method public constructor <init>(Lbin/mt/plugin/api/PluginContext;Landroid/content/Context;Lbin/mt/plugin/api/ui/PluginView;)V
+    .registers 6
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ll/ᩴ֡;
+
+    check-cast p3, Ll/ۚۛ۫;
+
+    invoke-virtual {p3}, Ll/ۚۛ۫;->֫()Landroid/view/View;
+
+    move-result-object p3
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p2, p3, v1}, Ll/ᩴ֡;-><init>(Landroid/content/Context;Landroid/view/View;I)V
+
+    iput-object v0, p0, Ll/۠᩹۫;->֨:Ll/ᩴ֡;
+
+    new-instance p2, Ll/ۧ᩹۫;
+
+    invoke-virtual {v0}, Ll/ᩴ֡;->ۡ()Ll/ۘܿ;
+
+    move-result-object p3
+
+    new-instance v1, Ll/ۤ۠᩻;
+
+    invoke-direct {v1}, Ll/ۤ۠᩻;-><init>()V
+
+    invoke-direct {p2, p1, p3, v1}, Ll/ۧ᩹۫;-><init>(Lbin/mt/plugin/api/PluginContext;Ll/ۡۘ;Ll/ۙܺ᩻;)V
+
+    iput-object p2, p0, Ll/۠᩹۫;->֫:Ll/ۧ᩹۫;
+
+    invoke-virtual {v0}, Ll/ᩴ֡;->۟()V
+
+    return-void
+.end method
+
+.method public static synthetic ֫(Ll/۠᩹۫;Lbin/mt/plugin/api/ui/menu/PluginMenu$OnMenuItemClickListener;Landroid/view/MenuItem;)Z
+    .registers 3
+
+    iget-object p0, p0, Ll/۠᩹۫;->֫:Ll/ۧ᩹۫;
+
+    invoke-interface {p2}, Landroid/view/MenuItem;->getItemId()I
+
+    move-result p2
+
+    invoke-virtual {p0, p2}, Ll/ۧ᩹۫;->֫(I)Ll/ۘ᩹۫;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_11
+
+    invoke-interface {p1, p0}, Lbin/mt/plugin/api/ui/menu/PluginMenu$OnMenuItemClickListener;->onMenuItemClick(Lbin/mt/plugin/api/ui/menu/PluginMenuItem;)Z
+
+    move-result p0
+
+    return p0
+
+    :cond_11
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+
+# virtual methods
+.method public final dismiss()V
+    .registers 2
+
+    iget-object v0, p0, Ll/۠᩹۫;->֨:Ll/ᩴ֡;
+
+    invoke-virtual {v0}, Ll/ᩴ֡;->֫()V
+
+    return-void
+.end method
+
+.method public final getGravity()I
+    .registers 2
+
+    iget-object v0, p0, Ll/۠᩹۫;->֨:Ll/ᩴ֡;
+
+    invoke-virtual {v0}, Ll/ᩴ֡;->֨()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final getMenu()Lbin/mt/plugin/api/ui/menu/PluginMenu;
+    .registers 2
+
+    iget-object v0, p0, Ll/۠᩹۫;->֫:Ll/ۧ᩹۫;
+
+    return-object v0
+.end method
+
+.method public final setGravity(I)V
+    .registers 3
+
+    iget-object v0, p0, Ll/۠᩹۫;->֨:Ll/ᩴ֡;
+
+    invoke-virtual {v0, p1}, Ll/ᩴ֡;->֫(I)V
+
+    return-void
+.end method
+
+.method public final setOnDismissListener(Lbin/mt/plugin/api/ui/menu/PluginPopupMenu$OnDismissListener;)V
+    .registers 4
+
+    iget-object v0, p0, Ll/۠᩹۫;->֨:Ll/ᩴ֡;
+
+    if-nez p1, :cond_9
+
+    const/4 p1, 0x0
+
+    invoke-virtual {v0, p1}, Ll/ᩴ֡;->֫(Ll/᩹֡;)V
+
+    return-void
+
+    :cond_9
+    new-instance v1, Ll/᩷ۚ᩵;
+
+    invoke-direct {v1, p0, p1}, Ll/᩷ۚ᩵;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-virtual {v0, v1}, Ll/ᩴ֡;->֫(Ll/᩹֡;)V
+
+    return-void
+.end method
+
+.method public final setOnMenuItemClickListener(Lbin/mt/plugin/api/ui/menu/PluginMenu$OnMenuItemClickListener;)V
+    .registers 4
+
+    iget-object v0, p0, Ll/۠᩹۫;->֨:Ll/ᩴ֡;
+
+    if-nez p1, :cond_9
+
+    const/4 p1, 0x0
+
+    invoke-virtual {v0, p1}, Ll/ᩴ֡;->֫(Ll/ۗ֡;)V
+
+    return-void
+
+    :cond_9
+    new-instance v1, Ll/ܳۘ᩵;
+
+    invoke-direct {v1, p0, p1}, Ll/ܳۘ᩵;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-virtual {v0, v1}, Ll/ᩴ֡;->֫(Ll/ۗ֡;)V
+
+    return-void
+.end method
+
+.method public final show()V
+    .registers 2
+
+    iget-object v0, p0, Ll/۠᩹۫;->֨:Ll/ᩴ֡;
+
+    invoke-virtual {v0}, Ll/ᩴ֡;->ۙ()V
+
+    return-void
+.end method

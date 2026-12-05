@@ -1,0 +1,56 @@
+.class public final synthetic Ll/ۙ᩵۫;
+.super Ljava/lang/Object;
+.source "D8GL"
+
+# interfaces
+.implements Landroid/widget/CompoundButton$OnCheckedChangeListener;
+
+
+# instance fields
+.field public final synthetic ᩹:I
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .registers 2
+
+    iput p1, p0, Ll/ۙ᩵۫;->᩹:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onCheckedChanged(Landroid/widget/CompoundButton;Z)V
+    .registers 4
+
+    iget p1, p0, Ll/ۙ᩵۫;->᩹:I
+
+    packed-switch p1, :pswitch_data_16
+
+    sget p1, Ll/ۡᩳۙ;->᩵֫:I
+
+    invoke-static {p2}, Ll/۟ᩳۙ;->ۡ(Z)V
+
+    return-void
+
+    :pswitch_b
+    sget p1, Ll/ᩳܶ۫;->ܶۙ:I
+
+    sget-object p1, Ll/֡ᩴ۫;->᩶:Ll/ۘ۫۬;
+
+    const-string v0, "vpapn"
+
+    invoke-static {p1, v0, p2}, Ll/ۚܳ᩵;->֫(Ll/ۘ۫۬;Ljava/lang/String;Z)V
+
+    return-void
+
+    nop
+
+    :pswitch_data_16
+    .packed-switch 0x0
+        :pswitch_b
+    .end packed-switch
+.end method

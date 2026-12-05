@@ -1,0 +1,300 @@
+.class public Ll/᩵ۙۙ;
+.super Ll/֡ۙۙ;
+.source "469I"
+
+
+# instance fields
+.field public ֡:Ll/۬ۙۙ;
+
+.field public ۖ:Ll/۟᩵ۙ;
+
+.field public ۢ:Landroid/text/style/ForegroundColorSpan;
+
+.field public ۨ:Landroid/text/style/ForegroundColorSpan;
+
+.field public ۫:Ll/ۙۙۙ;
+
+.field public ۬:Ljava/util/Map;
+
+.field public ܰ:I
+
+.field public ܶ:Ll/ۗۡۡ;
+
+.field public ܿ:Ll/۟ۙۙ;
+
+.field public ᩸:I
+
+.field public final ᩺:Ll/ۙ᩵ۙ;
+
+.field public ᩻:I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .registers 1
+
+    const/16 v0, 0x9d
+
+    invoke-static {v0}, Ll/᩻᩶۫;->ۖ᩶ۡ(I)V
+
+    return-void
+.end method
+
+.method public native constructor <init>(Landroid/content/Context;Ll/ۗۡۡ;Ljava/util/Map;)V
+.end method
+
+.method public static bridge synthetic ֨(Ll/᩵ۙۙ;)Ll/۟ۙۙ;
+    .registers 1
+
+    iget-object p0, p0, Ll/᩵ۙۙ;->ܿ:Ll/۟ۙۙ;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic ֨(Ll/᩵ۙۙ;I)V
+    .registers 2
+
+    iput p1, p0, Ll/᩵ۙۙ;->᩻:I
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֫(Ll/᩵ۙۙ;)Ll/ۗۡۡ;
+    .registers 1
+
+    iget-object p0, p0, Ll/᩵ۙۙ;->ܶ:Ll/ۗۡۡ;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic ֫(Ll/᩵ۙۙ;I)V
+    .registers 2
+
+    iput p1, p0, Ll/᩵ۙۙ;->ܰ:I
+
+    return-void
+.end method
+
+.method public static bridge synthetic ۙ(Ll/᩵ۙۙ;)Landroid/text/style/ForegroundColorSpan;
+    .registers 1
+
+    iget-object p0, p0, Ll/᩵ۙۙ;->ۢ:Landroid/text/style/ForegroundColorSpan;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic ۟(Ll/᩵ۙۙ;)Landroid/text/style/ForegroundColorSpan;
+    .registers 1
+
+    iget-object p0, p0, Ll/᩵ۙۙ;->ۨ:Landroid/text/style/ForegroundColorSpan;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic ۡ(Ll/᩵ۙۙ;)Ll/ۙۙۙ;
+    .registers 1
+
+    iget-object p0, p0, Ll/᩵ۙۙ;->۫:Ll/ۙۙۙ;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic ۡ(Ll/᩵ۙۙ;I)V
+    .registers 2
+
+    iput p1, p0, Ll/᩵ۙۙ;->᩸:I
+
+    return-void
+.end method
+
+.method public static bridge synthetic ܶ(Ll/᩵ۙۙ;)Ll/۬ۙۙ;
+    .registers 1
+
+    iget-object p0, p0, Ll/᩵ۙۙ;->֡:Ll/۬ۙۙ;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic ܿ(Ll/᩵ۙۙ;)Ll/۟᩵ۙ;
+    .registers 1
+
+    iget-object p0, p0, Ll/᩵ۙۙ;->ۖ:Ll/۟᩵ۙ;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic ᩵(Ll/᩵ۙۙ;)Ljava/util/Map;
+    .registers 1
+
+    iget-object p0, p0, Ll/᩵ۙۙ;->۬:Ljava/util/Map;
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final ֫(ILjava/lang/CharSequence;)Ll/۬ۙۙ;
+    .registers 4
+
+    iget-object v0, p0, Ll/᩵ۙۙ;->᩺:Ll/ۙ᩵ۙ;
+
+    invoke-static {p2, p1, v0}, Ll/ܶ᩵ۙ;->֨(Ljava/lang/CharSequence;ILl/ۙ᩵ۙ;)V
+
+    iget-object p1, p0, Ll/᩵ۙۙ;->֡:Ll/۬ۙۙ;
+
+    invoke-virtual {p1}, Ljava/util/AbstractCollection;->isEmpty()Z
+
+    move-result p2
+
+    if-eqz p2, :cond_f
+
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :cond_f
+    iget p2, p0, Ll/᩵ۙۙ;->᩻:I
+
+    invoke-virtual {p1, p2}, Ll/۬ۙۙ;->֫(I)V
+
+    return-object p1
+.end method
+
+.method public final ֫(Ll/ۜᩳ۟;Ljava/lang/CharSequence;)V
+    .registers 8
+
+    check-cast p2, Landroid/text/SpannableString;
+
+    invoke-virtual {p2}, Landroid/text/SpannableString;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    iget v0, p0, Ll/᩵ۙۙ;->᩸:I
+
+    const/4 v1, 0x2
+
+    const/4 v2, 0x1
+
+    if-eq v0, v2, :cond_55
+
+    if-eq v0, v1, :cond_f
+
+    goto :goto_73
+
+    :cond_f
+    const-string v0, ":"
+
+    invoke-virtual {p2, v0}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2d
+
+    invoke-virtual {p1}, Ll/ۜᩳ۟;->᩵֨()Ll/ۧܳ۟;
+
+    move-result-object v0
+
+    iget v1, p0, Ll/᩵ۙۙ;->᩻:I
+
+    iget v2, p0, Ll/᩵ۙۙ;->ܰ:I
+
+    invoke-interface {v0, v1, v2, p2}, Landroid/text/Editable;->replace(IILjava/lang/CharSequence;)Landroid/text/Editable;
+
+    iget v0, p0, Ll/᩵ۙۙ;->᩻:I
+
+    invoke-virtual {p2}, Ljava/lang/String;->length()I
+
+    move-result p2
+
+    add-int/2addr p2, v0
+
+    invoke-virtual {p1, p2}, Ll/ۜᩳ۟;->᩻(I)V
+
+    goto :goto_49
+
+    :cond_2d
+    invoke-virtual {p1}, Ll/ۜᩳ۟;->᩵֨()Ll/ۧܳ۟;
+
+    move-result-object v0
+
+    iget v2, p0, Ll/᩵ۙۙ;->᩻:I
+
+    iget v3, p0, Ll/᩵ۙۙ;->ܰ:I
+
+    const-string v4, "=\"\""
+
+    invoke-virtual {p2, v4}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-interface {v0, v2, v3, v4}, Landroid/text/Editable;->replace(IILjava/lang/CharSequence;)Landroid/text/Editable;
+
+    iget v0, p0, Ll/᩵ۙۙ;->᩻:I
+
+    invoke-virtual {p2}, Ljava/lang/String;->length()I
+
+    move-result p2
+
+    add-int/2addr p2, v0
+
+    add-int/2addr p2, v1
+
+    invoke-virtual {p1, p2}, Ll/ۜᩳ۟;->᩻(I)V
+
+    :goto_49
+    invoke-virtual {p0}, Ll/֡ۙۙ;->ۡ()V
+
+    new-instance p1, Ll/ۨۙۙ;
+
+    invoke-direct {p1, p0}, Ll/ۨۙۙ;-><init>(Ll/᩵ۙۙ;)V
+
+    :goto_51
+    invoke-static {p1}, Ll/ۗ֨ۨ;->֫(Ljava/lang/Runnable;)V
+
+    return-void
+
+    :cond_55
+    invoke-virtual {p1}, Ll/ۜᩳ۟;->᩵֨()Ll/ۧܳ۟;
+
+    move-result-object v0
+
+    iget v3, p0, Ll/᩵ۙۙ;->᩻:I
+
+    iget v4, p0, Ll/᩵ۙۙ;->ܰ:I
+
+    invoke-interface {v0, v3, v4, p2}, Landroid/text/Editable;->replace(IILjava/lang/CharSequence;)Landroid/text/Editable;
+
+    iget v0, p0, Ll/᩵ۙۙ;->᩻:I
+
+    invoke-virtual {p2}, Ljava/lang/String;->length()I
+
+    move-result p2
+
+    add-int/2addr p2, v0
+
+    invoke-virtual {p1, p2}, Ll/ۜᩳ۟;->᩻(I)V
+
+    iget-object p1, p0, Ll/᩵ۙۙ;->۫:Ll/ۙۙۙ;
+
+    iget p1, p1, Ll/ۙۙۙ;->ۙ:I
+
+    if-eq p1, v2, :cond_74
+
+    if-ne p1, v1, :cond_73
+
+    goto :goto_74
+
+    :cond_73
+    :goto_73
+    return-void
+
+    :cond_74
+    :goto_74
+    invoke-virtual {p0}, Ll/֡ۙۙ;->ۡ()V
+
+    new-instance p1, Ll/ۨۙۙ;
+
+    invoke-direct {p1, p0}, Ll/ۨۙۙ;-><init>(Ll/᩵ۙۙ;)V
+
+    goto :goto_51
+.end method

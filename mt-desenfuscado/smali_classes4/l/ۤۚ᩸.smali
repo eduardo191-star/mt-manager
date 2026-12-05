@@ -1,0 +1,210 @@
+.class public final Ll/ۤۚ᩸;
+.super Ll/᩷᩻᩸;
+.source "N673"
+
+# interfaces
+.implements Ll/֨᩸᩸;
+
+
+# instance fields
+.field public final synthetic s:I
+
+.field public final synthetic t:Ljava/util/function/Predicate;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/ۜ᩸᩸;ILjava/util/function/Predicate;I)V
+    .registers 5
+
+    iput p4, p0, Ll/ۤۚ᩸;->s:I
+
+    iput-object p3, p0, Ll/ۤۚ᩸;->t:Ljava/util/function/Predicate;
+
+    invoke-direct {p0, p1, p2}, Ll/᩵֡᩸;-><init>(Ll/᩵֡᩸;I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public d(Ll/ۛ۬᩸;Z)Ll/֡᩸᩸;
+    .registers 4
+
+    new-instance v0, Ll/ܿۜ᩸;
+
+    invoke-direct {v0, p0, p1, p2}, Ll/ܿۜ᩸;-><init>(Ll/ۤۚ᩸;Ll/᩵ۚ᩸;Z)V
+
+    return-object v0
+.end method
+
+.method public final n0(Ll/ܳ۬᩸;Ll/᩷ܿ᩸;Ljava/util/function/IntFunction;)Ll/ܶ᩻᩸;
+    .registers 5
+
+    iget v0, p0, Ll/ۤۚ᩸;->s:I
+
+    packed-switch v0, :pswitch_data_1e
+
+    new-instance v0, Ll/ᩴ᩸᩸;
+
+    invoke-direct {v0, p0, p1, p2, p3}, Ll/ᩴ᩸᩸;-><init>(Ll/᩵֡᩸;Ll/ܳ۬᩸;Ll/᩷ܿ᩸;Ljava/util/function/IntFunction;)V
+
+    invoke-virtual {v0}, Ljava/util/concurrent/CountedCompleter;->invoke()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ܶ᩻᩸;
+
+    return-object p1
+
+    :pswitch_11
+    new-instance v0, Ll/֫ۖ᩸;
+
+    invoke-direct {v0, p0, p1, p2, p3}, Ll/֫ۖ᩸;-><init>(Ll/᩵֡᩸;Ll/ܳ۬᩸;Ll/᩷ܿ᩸;Ljava/util/function/IntFunction;)V
+
+    invoke-virtual {v0}, Ljava/util/concurrent/CountedCompleter;->invoke()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ܶ᩻᩸;
+
+    return-object p1
+
+    nop
+
+    :pswitch_data_1e
+    .packed-switch 0x0
+        :pswitch_11
+    .end packed-switch
+.end method
+
+.method public final o0(Ll/᩵֡᩸;Ll/᩷ܿ᩸;)Ll/᩷ܿ᩸;
+    .registers 5
+
+    iget v0, p0, Ll/ۤۚ᩸;->s:I
+
+    packed-switch v0, :pswitch_data_56
+
+    sget-object v0, Ll/ۗ᩻᩸;->ORDERED:Ll/ۗ᩻᩸;
+
+    iget v1, p1, Ll/᩵֡᩸;->m:I
+
+    invoke-virtual {v0, v1}, Ll/ۗ᩻᩸;->p(I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_47
+
+    new-instance v0, Ll/ܶܰ᩸;
+
+    const/16 v1, 0xb
+
+    invoke-direct {v0, v1}, Ll/ܶܰ᩸;-><init>(I)V
+
+    invoke-virtual {p0, p1, p2, v0}, Ll/ۤۚ᩸;->n0(Ll/ܳ۬᩸;Ll/᩷ܿ᩸;Ljava/util/function/IntFunction;)Ll/ܶ᩻᩸;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Ll/ܶ᩻᩸;->spliterator()Ll/᩷ܿ᩸;
+
+    move-result-object p1
+
+    goto :goto_54
+
+    :pswitch_1f
+    sget-object v0, Ll/ۗ᩻᩸;->ORDERED:Ll/ۗ᩻᩸;
+
+    iget v1, p1, Ll/᩵֡᩸;->m:I
+
+    invoke-virtual {v0, v1}, Ll/ۗ᩻᩸;->p(I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_39
+
+    new-instance v0, Ll/ܶܰ᩸;
+
+    const/16 v1, 0xb
+
+    invoke-direct {v0, v1}, Ll/ܶܰ᩸;-><init>(I)V
+
+    invoke-virtual {p0, p1, p2, v0}, Ll/ۤۚ᩸;->n0(Ll/ܳ۬᩸;Ll/᩷ܿ᩸;Ljava/util/function/IntFunction;)Ll/ܶ᩻᩸;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Ll/ܶ᩻᩸;->spliterator()Ll/᩷ܿ᩸;
+
+    move-result-object p1
+
+    goto :goto_46
+
+    :cond_39
+    new-instance v0, Ll/۫ۜ᩸;
+
+    invoke-virtual {p1, p2}, Ll/᩵֡᩸;->h0(Ll/᩷ܿ᩸;)Ll/᩷ܿ᩸;
+
+    move-result-object p1
+
+    iget-object p2, p0, Ll/ۤۚ᩸;->t:Ljava/util/function/Predicate;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, p1, p2, v1}, Ll/۫ۜ᩸;-><init>(Ll/᩷ܿ᩸;Ljava/util/function/Predicate;I)V
+
+    move-object p1, v0
+
+    :goto_46
+    return-object p1
+
+    :cond_47
+    new-instance v0, Ll/۫ۜ᩸;
+
+    invoke-virtual {p1, p2}, Ll/᩵֡᩸;->h0(Ll/᩷ܿ᩸;)Ll/᩷ܿ᩸;
+
+    move-result-object p1
+
+    iget-object p2, p0, Ll/ۤۚ᩸;->t:Ljava/util/function/Predicate;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p1, p2, v1}, Ll/۫ۜ᩸;-><init>(Ll/᩷ܿ᩸;Ljava/util/function/Predicate;I)V
+
+    move-object p1, v0
+
+    :goto_54
+    return-object p1
+
+    nop
+
+    :pswitch_data_56
+    .packed-switch 0x0
+        :pswitch_1f
+    .end packed-switch
+.end method
+
+.method public final q0(ILl/᩵ۚ᩸;)Ll/᩵ۚ᩸;
+    .registers 4
+
+    iget p1, p0, Ll/ۤۚ᩸;->s:I
+
+    packed-switch p1, :pswitch_data_12
+
+    new-instance p1, Ll/ܿۜ᩸;
+
+    const/4 v0, 0x0
+
+    invoke-direct {p1, p0, p2, v0}, Ll/ܿۜ᩸;-><init>(Ll/ۤۚ᩸;Ll/᩵ۚ᩸;Z)V
+
+    return-object p1
+
+    :pswitch_c
+    new-instance p1, Ll/ᩴۖ᩸;
+
+    invoke-direct {p1, p0, p2}, Ll/ᩴۖ᩸;-><init>(Ll/ۤۚ᩸;Ll/᩵ۚ᩸;)V
+
+    return-object p1
+
+    :pswitch_data_12
+    .packed-switch 0x0
+        :pswitch_c
+    .end packed-switch
+.end method

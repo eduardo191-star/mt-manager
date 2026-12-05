@@ -1,0 +1,109 @@
+.class public final Ll/۠᩷᩺;
+.super Ljava/lang/Object;
+.source "Y5SH"
+
+
+# instance fields
+.field public ֨:I
+
+.field public ֫:I
+
+.field public ۙ:Ll/۠᩷᩺;
+
+.field public ۟:Ll/۠᩷᩺;
+
+.field public ۡ:Ljava/util/LinkedList;
+
+.field public final synthetic ܶ:Ll/ܺ᩷᩺;
+
+.field public ᩵:I
+
+
+# direct methods
+.method public constructor <init>(Ll/ܺ᩷᩺;II)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/۠᩷᩺;->ܶ:Ll/ܺ᩷᩺;
+
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Ll/۠᩷᩺;->ۙ:Ll/۠᩷᩺;
+
+    iput-object p1, p0, Ll/۠᩷᩺;->۟:Ll/۠᩷᩺;
+
+    iput p2, p0, Ll/۠᩷᩺;->᩵:I
+
+    iput p3, p0, Ll/۠᩷᩺;->֨:I
+
+    new-instance p2, Ljava/util/LinkedList;
+
+    invoke-direct {p2}, Ljava/util/LinkedList;-><init>()V
+
+    iput-object p2, p0, Ll/۠᩷᩺;->ۡ:Ljava/util/LinkedList;
+
+    iput-object p1, p0, Ll/۠᩷᩺;->ۙ:Ll/۠᩷᩺;
+
+    iput-object p1, p0, Ll/۠᩷᩺;->۟:Ll/۠᩷᩺;
+
+    const/4 p1, -0x1
+
+    iput p1, p0, Ll/۠᩷᩺;->֫:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(I)Ll/۠᩷᩺;
+    .registers 5
+
+    new-instance v0, Ll/۠᩷᩺;
+
+    iget-object v1, p0, Ll/۠᩷᩺;->ܶ:Ll/ܺ᩷᩺;
+
+    iget v2, p0, Ll/۠᩷᩺;->֨:I
+
+    invoke-direct {v0, v1, p1, v2}, Ll/۠᩷᩺;-><init>(Ll/ܺ᩷᩺;II)V
+
+    iget v1, p0, Ll/۠᩷᩺;->֫:I
+
+    iput v1, v0, Ll/۠᩷᩺;->֫:I
+
+    iget-object v1, v0, Ll/۠᩷᩺;->ۡ:Ljava/util/LinkedList;
+
+    iget-object v2, p0, Ll/۠᩷᩺;->ۡ:Ljava/util/LinkedList;
+
+    invoke-virtual {v1, v2}, Ljava/util/LinkedList;->addAll(Ljava/util/Collection;)Z
+
+    iget-object v1, p0, Ll/۠᩷᩺;->۟:Ll/۠᩷᩺;
+
+    iput-object v0, v1, Ll/۠᩷᩺;->ۙ:Ll/۠᩷᩺;
+
+    iput-object v1, v0, Ll/۠᩷᩺;->۟:Ll/۠᩷᩺;
+
+    iput-object v0, p0, Ll/۠᩷᩺;->۟:Ll/۠᩷᩺;
+
+    iput-object p0, v0, Ll/۠᩷᩺;->ۙ:Ll/۠᩷᩺;
+
+    iput p1, p0, Ll/۠᩷᩺;->֨:I
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/۠᩷᩺;)V
+    .registers 3
+
+    iget-object v0, p0, Ll/۠᩷᩺;->ۙ:Ll/۠᩷᩺;
+
+    iput-object p1, v0, Ll/۠᩷᩺;->۟:Ll/۠᩷᩺;
+
+    iput-object v0, p1, Ll/۠᩷᩺;->ۙ:Ll/۠᩷᩺;
+
+    iput-object p1, p0, Ll/۠᩷᩺;->ۙ:Ll/۠᩷᩺;
+
+    iput-object p0, p1, Ll/۠᩷᩺;->۟:Ll/۠᩷᩺;
+
+    return-void
+.end method

@@ -1,0 +1,618 @@
+.class public final Ll/ۢۘۙ;
+.super Landroid/view/GestureDetector$SimpleOnGestureListener;
+.source "E14L"
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/֡ۘۙ;
+
+
+# direct methods
+.method public constructor <init>(Ll/֡ۘۙ;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ۢۘۙ;->᩹:Ll/֡ۘۙ;
+
+    invoke-direct {p0}, Landroid/view/GestureDetector$SimpleOnGestureListener;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onDoubleTap(Landroid/view/MotionEvent;)Z
+    .registers 7
+
+    iget-object v0, p0, Ll/ۢۘۙ;->᩹:Ll/֡ۘۙ;
+
+    invoke-static {v0}, Ll/֡ۘۙ;->ܿ(Ll/֡ۘۙ;)Ll/ܿۘۙ;
+
+    move-result-object v1
+
+    const/4 v2, 0x1
+
+    if-nez v1, :cond_a
+
+    return v2
+
+    :cond_a
+    invoke-static {v0}, Ll/֡ۘۙ;->ܶ(Ll/֡ۘۙ;)F
+
+    move-result v1
+
+    const/high16 v3, 0x3f000000    # 0.5f
+
+    cmpg-float v1, v1, v3
+
+    if-gez v1, :cond_15
+
+    goto :goto_23
+
+    :cond_15
+    invoke-static {v0}, Ll/֡ۘۙ;->ܶ(Ll/֡ۘۙ;)F
+
+    move-result v1
+
+    const/high16 v3, 0x3f800000    # 1.0f
+
+    cmpg-float v1, v1, v3
+
+    if-gez v1, :cond_20
+
+    goto :goto_23
+
+    :cond_20
+    const v3, 0x3e4ccccd    # 0.2f
+
+    :goto_23
+    invoke-static {v0}, Ll/֡ۘۙ;->ܶ(Ll/֡ۘۙ;)F
+
+    move-result v0
+
+    const/4 v1, 0x2
+
+    new-array v1, v1, [F
+
+    const/4 v4, 0x0
+
+    aput v0, v1, v4
+
+    aput v3, v1, v2
+
+    invoke-static {v1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+
+    move-result-object v0
+
+    const-wide/16 v3, 0xc8
+
+    invoke-virtual {v0, v3, v4}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    move-result-object v0
+
+    new-instance v1, Landroid/graphics/PointF;
+
+    invoke-direct {v1}, Landroid/graphics/PointF;-><init>()V
+
+    new-instance v3, Ll/ۨۘۙ;
+
+    invoke-direct {v3, p0, v1, p1}, Ll/ۨۘۙ;-><init>(Ll/ۢۘۙ;Landroid/graphics/PointF;Landroid/view/MotionEvent;)V
+
+    invoke-virtual {v0, v3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+
+    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->start()V
+
+    return v2
+.end method
+
+.method public final onFling(Landroid/view/MotionEvent;Landroid/view/MotionEvent;FF)Z
+    .registers 15
+
+    iget-object p1, p0, Ll/ۢۘۙ;->᩹:Ll/֡ۘۙ;
+
+    invoke-static {p1}, Ll/֡ۘۙ;->ܿ(Ll/֡ۘۙ;)Ll/ܿۘۙ;
+
+    move-result-object p2
+
+    const/4 v0, 0x1
+
+    if-nez p2, :cond_a
+
+    return v0
+
+    :cond_a
+    invoke-static {p1}, Ll/֡ۘۙ;->۟(Ll/֡ۘۙ;)Landroid/widget/OverScroller;
+
+    move-result-object v1
+
+    invoke-virtual {p1}, Landroid/view/View;->getScrollX()I
+
+    move-result v2
+
+    invoke-virtual {p1}, Landroid/view/View;->getScrollY()I
+
+    move-result v3
+
+    neg-float p2, p3
+
+    float-to-int v4, p2
+
+    neg-float p2, p4
+
+    float-to-int v5, p2
+
+    invoke-static {p1}, Ll/֡ۘۙ;->۫(Ll/֡ۘۙ;)I
+
+    move-result v7
+
+    const/4 v8, 0x0
+
+    invoke-static {p1}, Ll/֡ۘۙ;->ۨ(Ll/֡ۘۙ;)I
+
+    move-result v9
+
+    const/4 v6, 0x0
+
+    invoke-virtual/range {v1 .. v9}, Landroid/widget/OverScroller;->fling(IIIIIIII)V
+
+    invoke-virtual {p1}, Landroid/view/View;->postInvalidate()V
+
+    return v0
+.end method
+
+.method public final onLongPress(Landroid/view/MotionEvent;)V
+    .registers 8
+
+    iget-object v0, p0, Ll/ۢۘۙ;->᩹:Ll/֡ۘۙ;
+
+    invoke-static {v0}, Ll/֡ۘۙ;->ܿ(Ll/֡ۘۙ;)Ll/ܿۘۙ;
+
+    move-result-object v1
+
+    if-nez v1, :cond_9
+
+    goto :goto_58
+
+    :cond_9
+    invoke-static {v0}, Ll/֡ۘۙ;->᩵(Ll/֡ۘۙ;)Ll/۬ۘۙ;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_58
+
+    new-instance v2, Landroid/graphics/PointF;
+
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
+
+    move-result v3
+
+    invoke-virtual {v0}, Landroid/view/View;->getScrollX()I
+
+    move-result v4
+
+    int-to-float v4, v4
+
+    add-float/2addr v3, v4
+
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getY()F
+
+    move-result v4
+
+    invoke-virtual {v0}, Landroid/view/View;->getScrollY()I
+
+    move-result v5
+
+    int-to-float v5, v5
+
+    add-float/2addr v4, v5
+
+    invoke-direct {v2, v3, v4}, Landroid/graphics/PointF;-><init>(FF)V
+
+    invoke-static {v0, v2}, Ll/֡ۘۙ;->֨(Ll/֡ۘۙ;Landroid/graphics/PointF;)V
+
+    invoke-static {v0}, Ll/֡ۘۙ;->ܿ(Ll/֡ۘۙ;)Ll/ܿۘۙ;
+
+    move-result-object v3
+
+    invoke-virtual {v3, v2}, Ll/ܿۘۙ;->֫(Landroid/graphics/PointF;)Ll/ۙۘۙ;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_41
+
+    iget-object v3, v2, Ll/ۙۘۙ;->۟:Ljava/util/List;
+
+    invoke-interface {v3}, Ljava/util/List;->isEmpty()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_3e
+
+    goto :goto_41
+
+    :cond_3e
+    iget v2, v2, Ll/ۙۘۙ;->᩵:I
+
+    goto :goto_42
+
+    :cond_41
+    :goto_41
+    const/4 v2, -0x1
+
+    :goto_42
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
+
+    move-result v3
+
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getY()F
+
+    move-result p1
+
+    check-cast v1, Ll/۠ۜۨ;
+
+    iget-object v1, v1, Ll/۠ۜۨ;->֫:Ll/ۡۛۨ;
+
+    invoke-static {v1, v2, v3, p1}, Ll/ۡۛۨ;->֫(Ll/ۡۛۨ;IFF)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_58
+
+    const/4 p1, 0x0
+
+    invoke-virtual {v0, p1}, Landroid/view/View;->performHapticFeedback(I)Z
+
+    :cond_58
+    :goto_58
+    return-void
+.end method
+
+.method public final onScroll(Landroid/view/MotionEvent;Landroid/view/MotionEvent;FF)Z
+    .registers 12
+
+    iget-object p1, p0, Ll/ۢۘۙ;->᩹:Ll/֡ۘۙ;
+
+    invoke-virtual {p1}, Landroid/view/View;->getScrollX()I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    add-float/2addr v0, p3
+
+    const/high16 v1, 0x3f000000    # 0.5f
+
+    add-float/2addr v0, v1
+
+    float-to-int v0, v0
+
+    invoke-virtual {p1}, Landroid/view/View;->getScrollY()I
+
+    move-result v2
+
+    int-to-float v2, v2
+
+    add-float/2addr v2, p4
+
+    add-float/2addr v2, v1
+
+    float-to-int v1, v2
+
+    invoke-static {p1}, Ll/֡ۘۙ;->۫(Ll/֡ۘۙ;)I
+
+    move-result v2
+
+    invoke-static {p1}, Ll/֡ۘۙ;->ۨ(Ll/֡ۘۙ;)I
+
+    move-result v3
+
+    const/high16 v4, 0x3f800000    # 1.0f
+
+    if-gez v0, :cond_54
+
+    if-eqz p2, :cond_52
+
+    invoke-static {p1}, Ll/֡ۘۙ;->֨(Ll/֡ۘۙ;)Landroid/widget/EdgeEffect;
+
+    move-result-object v0
+
+    neg-float p3, p3
+
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+
+    move-result v2
+
+    int-to-float v2, v2
+
+    div-float/2addr p3, v2
+
+    invoke-virtual {p2}, Landroid/view/MotionEvent;->getY()F
+
+    move-result v2
+
+    invoke-virtual {p1}, Landroid/view/View;->getHeight()I
+
+    move-result v5
+
+    int-to-float v5, v5
+
+    div-float/2addr v2, v5
+
+    sub-float v2, v4, v2
+
+    invoke-static {v0, p3, v2}, Ll/ۙ֫֫;->֫(Landroid/widget/EdgeEffect;FF)V
+
+    sget p3, Ll/۟᩷;->֫:I
+
+    invoke-virtual {p1}, Landroid/view/View;->postInvalidateOnAnimation()V
+
+    invoke-static {p1}, Ll/֡ۘۙ;->ۡ(Ll/֡ۘۙ;)Landroid/widget/EdgeEffect;
+
+    move-result-object p3
+
+    invoke-virtual {p3}, Landroid/widget/EdgeEffect;->isFinished()Z
+
+    move-result p3
+
+    if-nez p3, :cond_52
+
+    invoke-static {p1}, Ll/֡ۘۙ;->ۡ(Ll/֡ۘۙ;)Landroid/widget/EdgeEffect;
+
+    move-result-object p3
+
+    invoke-virtual {p3}, Landroid/widget/EdgeEffect;->onRelease()V
+
+    :cond_52
+    const/4 v0, 0x0
+
+    goto :goto_86
+
+    :cond_54
+    if-le v0, v2, :cond_86
+
+    if-eqz p2, :cond_85
+
+    invoke-static {p1}, Ll/֡ۘۙ;->ۡ(Ll/֡ۘۙ;)Landroid/widget/EdgeEffect;
+
+    move-result-object v0
+
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+
+    move-result v5
+
+    int-to-float v5, v5
+
+    div-float/2addr p3, v5
+
+    invoke-virtual {p2}, Landroid/view/MotionEvent;->getY()F
+
+    move-result v5
+
+    invoke-virtual {p1}, Landroid/view/View;->getHeight()I
+
+    move-result v6
+
+    int-to-float v6, v6
+
+    div-float/2addr v5, v6
+
+    invoke-static {v0, p3, v5}, Ll/ۙ֫֫;->֫(Landroid/widget/EdgeEffect;FF)V
+
+    sget p3, Ll/۟᩷;->֫:I
+
+    invoke-virtual {p1}, Landroid/view/View;->postInvalidateOnAnimation()V
+
+    invoke-static {p1}, Ll/֡ۘۙ;->֨(Ll/֡ۘۙ;)Landroid/widget/EdgeEffect;
+
+    move-result-object p3
+
+    invoke-virtual {p3}, Landroid/widget/EdgeEffect;->isFinished()Z
+
+    move-result p3
+
+    if-nez p3, :cond_85
+
+    invoke-static {p1}, Ll/֡ۘۙ;->֨(Ll/֡ۘۙ;)Landroid/widget/EdgeEffect;
+
+    move-result-object p3
+
+    invoke-virtual {p3}, Landroid/widget/EdgeEffect;->onRelease()V
+
+    :cond_85
+    move v0, v2
+
+    :cond_86
+    :goto_86
+    if-gez v1, :cond_ba
+
+    if-eqz p2, :cond_b8
+
+    invoke-static {p1}, Ll/֡ۘۙ;->ۙ(Ll/֡ۘۙ;)Landroid/widget/EdgeEffect;
+
+    move-result-object p3
+
+    neg-float p4, p4
+
+    invoke-virtual {p1}, Landroid/view/View;->getHeight()I
+
+    move-result v1
+
+    int-to-float v1, v1
+
+    div-float/2addr p4, v1
+
+    invoke-virtual {p2}, Landroid/view/MotionEvent;->getX()F
+
+    move-result p2
+
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+
+    move-result v1
+
+    int-to-float v1, v1
+
+    div-float/2addr p2, v1
+
+    invoke-static {p3, p4, p2}, Ll/ۙ֫֫;->֫(Landroid/widget/EdgeEffect;FF)V
+
+    sget p2, Ll/۟᩷;->֫:I
+
+    invoke-virtual {p1}, Landroid/view/View;->postInvalidateOnAnimation()V
+
+    invoke-static {p1}, Ll/֡ۘۙ;->֫(Ll/֡ۘۙ;)Landroid/widget/EdgeEffect;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Landroid/widget/EdgeEffect;->isFinished()Z
+
+    move-result p2
+
+    if-nez p2, :cond_b8
+
+    invoke-static {p1}, Ll/֡ۘۙ;->֫(Ll/֡ۘۙ;)Landroid/widget/EdgeEffect;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Landroid/widget/EdgeEffect;->onRelease()V
+
+    :cond_b8
+    const/4 v1, 0x0
+
+    goto :goto_ed
+
+    :cond_ba
+    if-le v1, v3, :cond_ed
+
+    if-eqz p2, :cond_ec
+
+    invoke-static {p1}, Ll/֡ۘۙ;->֫(Ll/֡ۘۙ;)Landroid/widget/EdgeEffect;
+
+    move-result-object p3
+
+    invoke-virtual {p1}, Landroid/view/View;->getHeight()I
+
+    move-result v1
+
+    int-to-float v1, v1
+
+    div-float/2addr p4, v1
+
+    invoke-virtual {p2}, Landroid/view/MotionEvent;->getX()F
+
+    move-result p2
+
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+
+    move-result v1
+
+    int-to-float v1, v1
+
+    div-float/2addr p2, v1
+
+    sub-float/2addr v4, p2
+
+    invoke-static {p3, p4, v4}, Ll/ۙ֫֫;->֫(Landroid/widget/EdgeEffect;FF)V
+
+    sget p2, Ll/۟᩷;->֫:I
+
+    invoke-virtual {p1}, Landroid/view/View;->postInvalidateOnAnimation()V
+
+    invoke-static {p1}, Ll/֡ۘۙ;->ۙ(Ll/֡ۘۙ;)Landroid/widget/EdgeEffect;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Landroid/widget/EdgeEffect;->isFinished()Z
+
+    move-result p2
+
+    if-nez p2, :cond_ec
+
+    invoke-static {p1}, Ll/֡ۘۙ;->ۙ(Ll/֡ۘۙ;)Landroid/widget/EdgeEffect;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Landroid/widget/EdgeEffect;->onRelease()V
+
+    :cond_ec
+    move v1, v3
+
+    :cond_ed
+    :goto_ed
+    invoke-virtual {p1, v0, v1}, Landroid/view/View;->scrollTo(II)V
+
+    const/4 p1, 0x1
+
+    return p1
+.end method
+
+.method public final onSingleTapUp(Landroid/view/MotionEvent;)Z
+    .registers 7
+
+    iget-object v0, p0, Ll/ۢۘۙ;->᩹:Ll/֡ۘۙ;
+
+    invoke-static {v0}, Ll/֡ۘۙ;->ܿ(Ll/֡ۘۙ;)Ll/ܿۘۙ;
+
+    move-result-object v1
+
+    const/4 v2, 0x1
+
+    if-nez v1, :cond_a
+
+    return v2
+
+    :cond_a
+    new-instance v1, Landroid/graphics/PointF;
+
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
+
+    move-result v3
+
+    invoke-virtual {v0}, Landroid/view/View;->getScrollX()I
+
+    move-result v4
+
+    int-to-float v4, v4
+
+    add-float/2addr v3, v4
+
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getY()F
+
+    move-result p1
+
+    invoke-virtual {v0}, Landroid/view/View;->getScrollY()I
+
+    move-result v4
+
+    int-to-float v4, v4
+
+    add-float/2addr p1, v4
+
+    invoke-direct {v1, v3, p1}, Landroid/graphics/PointF;-><init>(FF)V
+
+    invoke-static {v0, v1}, Ll/֡ۘۙ;->֨(Ll/֡ۘۙ;Landroid/graphics/PointF;)V
+
+    invoke-static {v0}, Ll/֡ۘۙ;->ܿ(Ll/֡ۘۙ;)Ll/ܿۘۙ;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v1}, Ll/ܿۘۙ;->֫(Landroid/graphics/PointF;)Ll/ۙۘۙ;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_35
+
+    iget v1, v1, Ll/ۙۘۙ;->᩵:I
+
+    iput v1, p1, Ll/ܿۘۙ;->᩵:I
+
+    goto :goto_38
+
+    :cond_35
+    const/4 v1, -0x1
+
+    iput v1, p1, Ll/ܿۘۙ;->᩵:I
+
+    :goto_38
+    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
+
+    return v2
+.end method

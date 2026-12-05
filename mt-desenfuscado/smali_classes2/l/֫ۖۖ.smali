@@ -1,0 +1,464 @@
+.class public final Ll/֫ۖۖ;
+.super Ljava/lang/Object;
+.source "E9U4"
+
+
+# static fields
+.field public static final ֨:[B
+
+.field public static final ֫:Ljava/nio/charset/Charset;
+
+.field public static ۟:Ll/ۢ֡ۜ;
+
+.field public static final ۡ:[B
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 2
+
+    const-class v0, Ll/֫ۖۖ;
+
+    invoke-virtual {v0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/۬֡ۜ;->֫(Ljava/lang/String;)Ll/ۢ֡ۜ;
+
+    move-result-object v0
+
+    sput-object v0, Ll/֫ۖۖ;->۟:Ll/ۢ֡ۜ;
+
+    const/4 v0, 0x0
+
+    new-array v1, v0, [B
+
+    sput-object v1, Ll/֫ۖۖ;->ۡ:[B
+
+    const/4 v1, 0x1
+
+    new-array v1, v1, [B
+
+    aput-byte v0, v1, v0
+
+    sput-object v1, Ll/֫ۖۖ;->֨:[B
+
+    const-string v0, "UTF-8"
+
+    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
+
+    move-result-object v0
+
+    sput-object v0, Ll/֫ۖۖ;->֫:Ljava/nio/charset/Charset;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static ֫(II[B)Ljava/lang/String;
+    .registers 5
+
+    new-instance v0, Ljava/lang/String;
+
+    sget-object v1, Ll/֫ۖۖ;->֫:Ljava/nio/charset/Charset;
+
+    invoke-direct {v0, p2, p0, p1, v1}, Ljava/lang/String;-><init>([BIILjava/nio/charset/Charset;)V
+
+    return-object v0
+.end method
+
+.method public static ֫(Ljava/util/Hashtable;[B)V
+    .registers 9
+
+    if-eqz p1, :cond_40
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x0
+
+    :goto_4
+    array-length v2, p1
+
+    if-ge v1, v2, :cond_40
+
+    add-int/lit8 v2, v1, 0x1
+
+    aget-byte v1, p1, v1
+
+    and-int/lit16 v1, v1, 0xff
+
+    if-eqz v1, :cond_3d
+
+    add-int v3, v2, v1
+
+    array-length v4, p1
+
+    if-le v3, v4, :cond_15
+
+    goto :goto_3d
+
+    :cond_15
+    const/4 v4, 0x0
+
+    :goto_16
+    if-ge v4, v1, :cond_23
+
+    add-int v5, v2, v4
+
+    aget-byte v5, p1, v5
+
+    const/16 v6, 0x3d
+
+    if-eq v5, v6, :cond_23
+
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_16
+
+    :cond_23
+    invoke-static {v2, v4, p1}, Ll/֫ۖۖ;->֫(II[B)Ljava/lang/String;
+
+    move-result-object v5
+
+    if-ne v4, v1, :cond_2f
+
+    sget-object v1, Ll/֫ۖۖ;->ۡ:[B
+
+    invoke-virtual {p0, v5, v1}, Ljava/util/Hashtable;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_3b
+
+    :cond_2f
+    add-int/lit8 v4, v4, 0x1
+
+    sub-int/2addr v1, v4
+
+    new-array v6, v1, [B
+
+    add-int/2addr v2, v4
+
+    invoke-static {p1, v2, v6, v0, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    invoke-virtual {p0, v5, v6}, Ljava/util/Hashtable;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :goto_3b
+    move v1, v3
+
+    goto :goto_4
+
+    :cond_3d
+    :goto_3d
+    invoke-virtual {p0}, Ljava/util/Hashtable;->clear()V
+
+    :cond_40
+    return-void
+.end method
+
+.method public static ֫(Ljava/lang/String;)[B
+    .registers 6
+
+    new-instance v0, Ljava/io/ByteArrayOutputStream;
+
+    const/16 v1, 0x100
+
+    invoke-direct {v0, v1}, Ljava/io/ByteArrayOutputStream;-><init>(I)V
+
+    new-instance v1, Ljava/io/ByteArrayOutputStream;
+
+    const/16 v2, 0x64
+
+    invoke-direct {v1, v2}, Ljava/io/ByteArrayOutputStream;-><init>(I)V
+
+    sget-object v2, Ll/֫ۖۖ;->֫:Ljava/nio/charset/Charset;
+
+    invoke-virtual {p0, v2}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/io/OutputStream;->write([B)V
+
+    invoke-virtual {v1}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
+
+    move-result-object v1
+
+    array-length v2, v1
+
+    const/16 v3, 0xff
+
+    sget-object v4, Ll/֫ۖۖ;->֨:[B
+
+    if-le v2, v3, :cond_2a
+
+    sget-object v0, Ll/֫ۖۖ;->۟:Ll/ۢ֡ۜ;
+
+    const-string v1, "Cannot have individual values larger that 255 chars. Offending value: {}"
+
+    invoke-interface {v0, p0, v1}, Ll/ۢ֡ۜ;->۟(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-object v4
+
+    :cond_2a
+    array-length p0, v1
+
+    int-to-byte p0, p0
+
+    invoke-virtual {v0, p0}, Ljava/io/ByteArrayOutputStream;->write(I)V
+
+    const/4 p0, 0x0
+
+    array-length v2, v1
+
+    invoke-virtual {v0, v1, p0, v2}, Ljava/io/ByteArrayOutputStream;->write([BII)V
+
+    invoke-virtual {v0}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
+
+    move-result-object p0
+
+    array-length v0, p0
+
+    if-lez v0, :cond_3c
+
+    return-object p0
+
+    :cond_3c
+    return-object v4
+.end method
+
+.method public static ֫(Ljava/util/HashMap;)[B
+    .registers 10
+
+    :try_start_0
+    new-instance v0, Ljava/io/ByteArrayOutputStream;
+
+    const/16 v1, 0x100
+
+    invoke-direct {v0, v1}, Ljava/io/ByteArrayOutputStream;-><init>(I)V
+
+    invoke-virtual {p0}, Ljava/util/HashMap;->entrySet()Ljava/util/Set;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :goto_f
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+    :try_end_13
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_13} :catch_c5
+
+    sget-object v2, Ll/֫ۖۖ;->֨:[B
+
+    if-eqz v1, :cond_ba
+
+    :try_start_17
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/util/Map$Entry;
+
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ljava/lang/String;
+
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    new-instance v4, Ljava/io/ByteArrayOutputStream;
+
+    const/16 v5, 0x64
+
+    invoke-direct {v4, v5}, Ljava/io/ByteArrayOutputStream;-><init>(I)V
+
+    sget-object v5, Ll/֫ۖۖ;->֫:Ljava/nio/charset/Charset;
+
+    invoke-virtual {v3, v5}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+
+    move-result-object v6
+
+    invoke-virtual {v4, v6}, Ljava/io/OutputStream;->write([B)V
+
+    const/4 v6, 0x0
+
+    if-nez v1, :cond_3b
+
+    goto :goto_62
+
+    :cond_3b
+    instance-of v7, v1, Ljava/lang/String;
+
+    const/16 v8, 0x3d
+
+    if-eqz v7, :cond_4f
+
+    invoke-virtual {v4, v8}, Ljava/io/ByteArrayOutputStream;->write(I)V
+
+    move-object v7, v1
+
+    check-cast v7, Ljava/lang/String;
+
+    invoke-virtual {v7, v5}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+
+    move-result-object v5
+
+    invoke-virtual {v4, v5}, Ljava/io/OutputStream;->write([B)V
+
+    goto :goto_62
+
+    :cond_4f
+    instance-of v5, v1, [B
+
+    if-eqz v5, :cond_a3
+
+    move-object v5, v1
+
+    check-cast v5, [B
+
+    array-length v7, v5
+
+    if-lez v7, :cond_61
+
+    invoke-virtual {v4, v8}, Ljava/io/ByteArrayOutputStream;->write(I)V
+
+    array-length v7, v5
+
+    invoke-virtual {v4, v5, v6, v7}, Ljava/io/ByteArrayOutputStream;->write([BII)V
+
+    goto :goto_62
+
+    :cond_61
+    const/4 v1, 0x0
+
+    :goto_62
+    invoke-virtual {v4}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
+
+    move-result-object v4
+
+    array-length v5, v4
+
+    const/16 v7, 0xff
+
+    if-le v5, v7, :cond_98
+
+    sget-object p0, Ll/֫ۖۖ;->۟:Ll/ۢ֡ۜ;
+
+    const-string v0, "Cannot have individual values larger that 255 chars. Offending value: {}"
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    if-nez v1, :cond_7c
+
+    const-string v1, ""
+
+    goto :goto_8d
+
+    :cond_7c
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v5, "="
+
+    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    :goto_8d
+    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-interface {p0, v1, v0}, Ll/ۢ֡ۜ;->۟(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-object v2
+
+    :cond_98
+    array-length v1, v4
+
+    int-to-byte v1, v1
+
+    invoke-virtual {v0, v1}, Ljava/io/ByteArrayOutputStream;->write(I)V
+
+    array-length v1, v4
+
+    invoke-virtual {v0, v4, v6, v1}, Ljava/io/ByteArrayOutputStream;->write([BII)V
+
+    goto/16 :goto_f
+
+    :cond_a3
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "Invalid property value: "
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_ba
+    invoke-virtual {v0}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
+
+    move-result-object p0
+    :try_end_be
+    .catch Ljava/io/IOException; {:try_start_17 .. :try_end_be} :catch_c5
+
+    if-eqz p0, :cond_c4
+
+    array-length v0, p0
+
+    if-lez v0, :cond_c4
+
+    return-object p0
+
+    :cond_c4
+    return-object v2
+
+    :catch_c5
+    move-exception p0
+
+    new-instance v0, Ljava/lang/RuntimeException;
+
+    const-string v1, "unexpected exception: "
+
+    invoke-static {v1, p0}, Ll/ܳܿ۟;->֫(Ljava/lang/String;Ljava/io/IOException;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {v0, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method

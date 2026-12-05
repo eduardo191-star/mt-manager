@@ -1,0 +1,158 @@
+.class public final Ll/᩷ܰ᩺;
+.super Ll/ᩳܰ᩺;
+.source "HAT6"
+
+
+# instance fields
+.field public final ֨:I
+
+.field public final ֫:Z
+
+.field public final ۡ:I
+
+
+# direct methods
+.method public constructor <init>(IIZ)V
+    .registers 4
+
+    invoke-direct {p0}, Ll/ᩳܰ᩺;-><init>()V
+
+    iput p1, p0, Ll/᩷ܰ᩺;->ۡ:I
+
+    iput p2, p0, Ll/᩷ܰ᩺;->֨:I
+
+    iput-boolean p3, p0, Ll/᩷ܰ᩺;->֫:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 6
+
+    instance-of v0, p1, Ll/᩷ܰ᩺;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_6
+
+    return v1
+
+    :cond_6
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_a
+
+    return v0
+
+    :cond_a
+    check-cast p1, Ll/᩷ܰ᩺;
+
+    iget v2, p0, Ll/᩷ܰ᩺;->ۡ:I
+
+    iget v3, p1, Ll/᩷ܰ᩺;->ۡ:I
+
+    if-ne v2, v3, :cond_1f
+
+    iget v2, p0, Ll/᩷ܰ᩺;->֨:I
+
+    iget v3, p1, Ll/᩷ܰ᩺;->֨:I
+
+    if-ne v2, v3, :cond_1f
+
+    iget-boolean v2, p0, Ll/᩷ܰ᩺;->֫:Z
+
+    iget-boolean p1, p1, Ll/᩷ܰ᩺;->֫:Z
+
+    if-ne v2, p1, :cond_1f
+
+    return v0
+
+    :cond_1f
+    return v1
+.end method
+
+.method public final hashCode()I
+    .registers 3
+
+    const/4 v0, 0x0
+
+    iget v1, p0, Ll/᩷ܰ᩺;->ۡ:I
+
+    invoke-static {v0, v1}, Ll/ᩳۨ۬;->֨(II)I
+
+    move-result v0
+
+    iget v1, p0, Ll/᩷ܰ᩺;->֨:I
+
+    invoke-static {v0, v1}, Ll/ᩳۨ۬;->֨(II)I
+
+    move-result v0
+
+    iget-boolean v1, p0, Ll/᩷ܰ᩺;->֫:Z
+
+    invoke-static {v0, v1}, Ll/ᩳۨ۬;->֨(II)I
+
+    move-result v0
+
+    const/4 v1, 0x3
+
+    invoke-static {v0, v1}, Ll/ᩳۨ۬;->֫(II)I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 4
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "{"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v1, p0, Ll/᩷ܰ᩺;->ۡ:I
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ":"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v1, p0, Ll/᩷ܰ᩺;->֨:I
+
+    const-string v2, "}?"
+
+    invoke-static {v1, v2, v0}, Ll/᩺᩻ۨ;->֫(ILjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/ܺ۬᩺;Ll/ۤ۬᩺;)Z
+    .registers 5
+
+    iget-boolean v0, p0, Ll/᩷ܰ᩺;->֫:Z
+
+    if-eqz v0, :cond_5
+
+    goto :goto_6
+
+    :cond_5
+    const/4 p2, 0x0
+
+    :goto_6
+    iget v0, p0, Ll/᩷ܰ᩺;->ۡ:I
+
+    iget v1, p0, Ll/᩷ܰ᩺;->֨:I
+
+    invoke-virtual {p1, p2, v0, v1}, Ll/ܺ۬᩺;->֫(Ll/ۤ۬᩺;II)Z
+
+    move-result p1
+
+    return p1
+.end method

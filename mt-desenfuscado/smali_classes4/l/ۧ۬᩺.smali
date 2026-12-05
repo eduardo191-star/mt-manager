@@ -1,0 +1,215 @@
+.class public final Ll/ۧ۬᩺;
+.super Ljava/lang/Object;
+.source "0ASD"
+
+# interfaces
+.implements Ll/۫۬᩺;
+
+
+# instance fields
+.field public final ֫:Ljava/util/Collection;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/Collection;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    if-eqz p1, :cond_8
+
+    iput-object p1, p0, Ll/ۧ۬᩺;->֫:Ljava/util/Collection;
+
+    return-void
+
+    :cond_8
+    new-instance p1, Ljava/lang/NullPointerException;
+
+    const-string v0, "delegates"
+
+    invoke-direct {p1, v0}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+
+# virtual methods
+.method public final ֫(Ll/ܺ۬᩺;Ljava/lang/Object;IILjava/lang/String;Ll/ۘ۬᩺;)V
+    .registers 16
+
+    iget-object v0, p0, Ll/ۧ۬᩺;->֫:Ljava/util/Collection;
+
+    invoke-interface {v0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :goto_6
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1d
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    move-object v2, v1
+
+    check-cast v2, Ll/۫۬᩺;
+
+    move-object v3, p1
+
+    move-object v4, p2
+
+    move v5, p3
+
+    move v6, p4
+
+    move-object v7, p5
+
+    move-object v8, p6
+
+    invoke-interface/range {v2 .. v8}, Ll/۫۬᩺;->֫(Ll/ܺ۬᩺;Ljava/lang/Object;IILjava/lang/String;Ll/ۘ۬᩺;)V
+
+    goto :goto_6
+
+    :cond_1d
+    return-void
+.end method
+
+.method public final ֫(Ll/᩶۬᩺;Ll/ۢ᩻᩺;IIILl/ܿ֡᩺;)V
+    .registers 16
+
+    iget-object v0, p0, Ll/ۧ۬᩺;->֫:Ljava/util/Collection;
+
+    invoke-interface {v0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :goto_6
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1d
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    move-object v2, v1
+
+    check-cast v2, Ll/۫۬᩺;
+
+    move-object v3, p1
+
+    move-object v4, p2
+
+    move v5, p3
+
+    move v6, p4
+
+    move v7, p5
+
+    move-object v8, p6
+
+    invoke-interface/range {v2 .. v8}, Ll/۫۬᩺;->֫(Ll/᩶۬᩺;Ll/ۢ᩻᩺;IIILl/ܿ֡᩺;)V
+
+    goto :goto_6
+
+    :cond_1d
+    return-void
+.end method
+
+.method public final ֫(Ll/᩶۬᩺;Ll/ۢ᩻᩺;IILjava/util/BitSet;Ll/ܿ֡᩺;)V
+    .registers 16
+
+    iget-object v0, p0, Ll/ۧ۬᩺;->֫:Ljava/util/Collection;
+
+    invoke-interface {v0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :goto_6
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1d
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    move-object v2, v1
+
+    check-cast v2, Ll/۫۬᩺;
+
+    move-object v3, p1
+
+    move-object v4, p2
+
+    move v5, p3
+
+    move v6, p4
+
+    move-object v7, p5
+
+    move-object v8, p6
+
+    invoke-interface/range {v2 .. v8}, Ll/۫۬᩺;->֫(Ll/᩶۬᩺;Ll/ۢ᩻᩺;IILjava/util/BitSet;Ll/ܿ֡᩺;)V
+
+    goto :goto_6
+
+    :cond_1d
+    return-void
+.end method
+
+.method public final ֫(Ll/᩶۬᩺;Ll/ۢ᩻᩺;IIZLjava/util/BitSet;Ll/ܿ֡᩺;)V
+    .registers 19
+
+    move-object v0, p0
+
+    iget-object v1, v0, Ll/ۧ۬᩺;->֫:Ljava/util/Collection;
+
+    invoke-interface {v1}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :goto_7
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_22
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    move-object v3, v2
+
+    check-cast v3, Ll/۫۬᩺;
+
+    move-object v4, p1
+
+    move-object v5, p2
+
+    move v6, p3
+
+    move v7, p4
+
+    move/from16 v8, p5
+
+    move-object/from16 v9, p6
+
+    move-object/from16 v10, p7
+
+    invoke-interface/range {v3 .. v10}, Ll/۫۬᩺;->֫(Ll/᩶۬᩺;Ll/ۢ᩻᩺;IIZLjava/util/BitSet;Ll/ܿ֡᩺;)V
+
+    goto :goto_7
+
+    :cond_22
+    return-void
+.end method

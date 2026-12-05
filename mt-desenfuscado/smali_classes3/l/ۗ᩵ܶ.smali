@@ -1,0 +1,176 @@
+.class public final Ll/ۗ᩵ܶ;
+.super Ljava/lang/Object;
+.source "E29Y"
+
+# interfaces
+.implements Ll/ۗ᩵۟;
+
+
+# instance fields
+.field public final synthetic ۗ:Ll/ܳۡܶ;
+
+.field public final synthetic ۧ:J
+
+.field public final synthetic ܽ:Ljava/lang/String;
+
+.field public final synthetic ᩴ:Ljava/util/ArrayList;
+
+.field public final synthetic ᩶:Ll/֨᩺ۙ;
+
+.field public final synthetic ᩹:Ll/ᩴ᩵ܶ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ᩴ᩵ܶ;JLl/֨᩺ۙ;Ljava/util/ArrayList;Ljava/lang/String;Ll/ܳۡܶ;)V
+    .registers 8
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۗ᩵ܶ;->᩹:Ll/ᩴ᩵ܶ;
+
+    iput-wide p2, p0, Ll/ۗ᩵ܶ;->ۧ:J
+
+    iput-object p4, p0, Ll/ۗ᩵ܶ;->᩶:Ll/֨᩺ۙ;
+
+    iput-object p5, p0, Ll/ۗ᩵ܶ;->ᩴ:Ljava/util/ArrayList;
+
+    iput-object p6, p0, Ll/ۗ᩵ܶ;->ܽ:Ljava/lang/String;
+
+    iput-object p7, p0, Ll/ۗ᩵ܶ;->ۗ:Ll/ܳۡܶ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic getItemInformation(ILnet/sf/sevenzipjbinding/impl/OutItemFactory;)Lnet/sf/sevenzipjbinding/impl/OutItem;
+    .registers 3
+
+    invoke-static {p0, p1, p2}, Ll/᩹᩵۟;->֫(Ll/ۗ᩵۟;ILnet/sf/sevenzipjbinding/impl/OutItemFactory;)Lnet/sf/sevenzipjbinding/impl/OutItem;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final getStream(I)Lnet/sf/sevenzipjbinding/ISequentialInStream;
+    .registers 4
+
+    iget-object v0, p0, Ll/ۗ᩵ܶ;->ۗ:Ll/ܳۡܶ;
+
+    iget-object v0, v0, Ll/ܳۡܶ;->֫:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ᩳۡܶ;
+
+    iget-boolean v0, p1, Ll/ᩳۡܶ;->۟:Z
+
+    if-eqz v0, :cond_10
+
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :cond_10
+    iget-object v0, p0, Ll/ۗ᩵ܶ;->᩹:Ll/ᩴ᩵ܶ;
+
+    iget-object v1, p1, Ll/ᩳۡܶ;->ܿ:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ll/ۧᩳۨ;->֫(Ljava/lang/CharSequence;)V
+
+    new-instance v0, Ll/ۤ۟᩺;
+
+    iget-object p1, p1, Ll/ᩳۡܶ;->֫:Ll/֨᩺ۙ;
+
+    invoke-direct {v0, p1}, Ll/ۤ۟᩺;-><init>(Ll/֨᩺ۙ;)V
+
+    return-object v0
+.end method
+
+.method public final ֫(I)V
+    .registers 3
+
+    iget-object v0, p0, Ll/ۗ᩵ܶ;->᩹:Ll/ᩴ᩵ܶ;
+
+    invoke-virtual {v0, p1}, Ll/ۙ֫ۢ;->۬(I)V
+
+    return-void
+.end method
+
+.method public final ۚ֫()Ll/᩷۟᩺;
+    .registers 8
+
+    const-wide/16 v0, -0x1
+
+    iget-object v2, p0, Ll/ۗ᩵ܶ;->ᩴ:Ljava/util/ArrayList;
+
+    iget-object v3, p0, Ll/ۗ᩵ܶ;->᩶:Ll/֨᩺ۙ;
+
+    iget-wide v4, p0, Ll/ۗ᩵ܶ;->ۧ:J
+
+    cmp-long v6, v4, v0
+
+    if-eqz v6, :cond_17
+
+    new-instance v0, Ll/᩷۟᩺;
+
+    new-instance v1, Ll/᩹᩵ܶ;
+
+    invoke-direct {v1, v2}, Ll/᩹᩵ܶ;-><init>(Ljava/util/ArrayList;)V
+
+    invoke-direct {v0, v3, v4, v5, v1}, Ll/᩷۟᩺;-><init>(Ll/֨᩺ۙ;JLl/۠۠;)V
+
+    return-object v0
+
+    :cond_17
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    new-instance v0, Ll/᩷۟᩺;
+
+    invoke-direct {v0, v3}, Ll/᩷۟᩺;-><init>(Ll/֨᩺ۙ;)V
+
+    return-object v0
+.end method
+
+.method public final ۟(I)Ll/ᩴ᩵۟;
+    .registers 4
+
+    new-instance v0, Ll/ᩴ᩵۟;
+
+    iget-object v1, p0, Ll/ۗ᩵ܶ;->ۗ:Ll/ܳۡܶ;
+
+    iget-object v1, v1, Ll/ܳۡܶ;->֫:Ljava/util/ArrayList;
+
+    invoke-virtual {v1, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ᩳۡܶ;
+
+    invoke-direct {v0, p1}, Ll/ᩴ᩵۟;-><init>(Ll/ᩳۡܶ;)V
+
+    return-object v0
+.end method
+
+.method public final ܰ()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۗ᩵ܶ;->ܽ:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final ܶ()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/ۗ᩵ܶ;->᩹:Ll/ᩴ᩵ܶ;
+
+    invoke-virtual {v0}, Ll/ۧᩳۨ;->ܶ()Z
+
+    move-result v0
+
+    return v0
+.end method

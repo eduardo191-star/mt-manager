@@ -1,0 +1,322 @@
+.class public final Ll/ۧܰۚ;
+.super Ljava/lang/Object;
+.source "N67V"
+
+
+# instance fields
+.field public ֨:I
+
+.field public ֫:I
+
+.field public final ۙ:Ll/ۘܰۚ;
+
+.field public final ۟:Ll/᩺᩻ۚ;
+
+.field public final ۡ:Ll/᩸᩻ۚ;
+
+
+# direct methods
+.method public constructor <init>(Ll/᩸᩻ۚ;Ll/᩹ۖۚ;Ll/ۘܰۚ;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۧܰۚ;->ۡ:Ll/᩸᩻ۚ;
+
+    iput-object p2, p0, Ll/ۧܰۚ;->۟:Ll/᩺᩻ۚ;
+
+    iput-object p3, p0, Ll/ۧܰۚ;->ۙ:Ll/ۘܰۚ;
+
+    return-void
+.end method
+
+.method private ۟(I)V
+    .registers 5
+
+    iget v0, p0, Ll/ۧܰۚ;->֫:I
+
+    sub-int v0, p1, v0
+
+    if-lez v0, :cond_14
+
+    const/4 v1, 0x1
+
+    iget-object v2, p0, Ll/ۧܰۚ;->ۙ:Ll/ۘܰۚ;
+
+    invoke-virtual {v2, v1}, Ll/ۘܰۚ;->write(I)V
+
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {v2, v0}, Ll/ۘܰۚ;->ۡ(Ljava/io/OutputStream;I)V
+
+    iput p1, p0, Ll/ۧܰۚ;->֫:I
+
+    :cond_14
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨(I)V
+    .registers 3
+
+    invoke-direct {p0, p1}, Ll/ۧܰۚ;->۟(I)V
+
+    iget-object p1, p0, Ll/ۧܰۚ;->ۙ:Ll/ۘܰۚ;
+
+    const/16 v0, 0x8
+
+    invoke-virtual {p1, v0}, Ll/ۘܰۚ;->write(I)V
+
+    return-void
+.end method
+
+.method public final ֨(II)V
+    .registers 9
+
+    iget v0, p0, Ll/ۧܰۚ;->֨:I
+
+    sub-int v0, p2, v0
+
+    iget v1, p0, Ll/ۧܰۚ;->֫:I
+
+    sub-int v1, p1, v1
+
+    const/4 v2, 0x0
+
+    if-ltz v1, :cond_46
+
+    const/4 v2, 0x2
+
+    iget-object v3, p0, Ll/ۧܰۚ;->ۙ:Ll/ۘܰۚ;
+
+    const/16 v4, 0xa
+
+    const/4 v5, -0x4
+
+    if-lt v0, v5, :cond_15
+
+    if-le v0, v4, :cond_20
+
+    :cond_15
+    if-eqz v0, :cond_1f
+
+    invoke-virtual {v3, v2}, Ll/ۘܰۚ;->write(I)V
+
+    invoke-static {v3, v0}, Ll/ۘܰۚ;->֨(Ljava/io/OutputStream;I)V
+
+    iput p2, p0, Ll/ۧܰۚ;->֨:I
+
+    :cond_1f
+    const/4 v0, 0x0
+
+    :cond_20
+    if-ge v0, v2, :cond_26
+
+    const/16 p2, 0x10
+
+    if-gt v1, p2, :cond_2d
+
+    :cond_26
+    const/4 p2, 0x1
+
+    if-le v0, p2, :cond_31
+
+    const/16 p2, 0xf
+
+    if-le v1, p2, :cond_31
+
+    :cond_2d
+    invoke-direct {p0, p1}, Ll/ۧܰۚ;->۟(I)V
+
+    const/4 v1, 0x0
+
+    :cond_31
+    mul-int/lit8 p1, v1, 0xf
+
+    add-int/2addr p1, v4
+
+    add-int/lit8 p2, v0, 0x4
+
+    add-int/2addr p2, p1
+
+    int-to-byte p1, p2
+
+    invoke-virtual {v3, p1}, Ll/ۘܰۚ;->write(I)V
+
+    iget p1, p0, Ll/ۧܰۚ;->֨:I
+
+    add-int/2addr p1, v0
+
+    iput p1, p0, Ll/ۧܰۚ;->֨:I
+
+    iget p1, p0, Ll/ۧܰۚ;->֫:I
+
+    add-int/2addr p1, v1
+
+    iput p1, p0, Ll/ۧܰۚ;->֫:I
+
+    return-void
+
+    :cond_46
+    new-instance p1, Ll/۟ۗۚ;
+
+    new-array p2, v2, [Ljava/lang/Object;
+
+    const/4 v0, 0x0
+
+    const-string v1, "debug info items must have non-decreasing code addresses"
+
+    invoke-direct {p1, v0, v1, p2}, Ll/۟ۗۚ;-><init>(Ljava/lang/Exception;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    throw p1
+.end method
+
+.method public final ֫(I)V
+    .registers 3
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Ll/ۧܰۚ;->֫:I
+
+    iput p1, p0, Ll/ۧܰۚ;->֨:I
+
+    return-void
+.end method
+
+.method public final ֫(II)V
+    .registers 4
+
+    invoke-direct {p0, p1}, Ll/ۧܰۚ;->۟(I)V
+
+    const/4 p1, 0x5
+
+    iget-object v0, p0, Ll/ۧܰۚ;->ۙ:Ll/ۘܰۚ;
+
+    invoke-virtual {v0, p1}, Ll/ۘܰۚ;->write(I)V
+
+    invoke-static {v0, p2}, Ll/ۘܰۚ;->ۡ(Ljava/io/OutputStream;I)V
+
+    return-void
+.end method
+
+.method public final ֫(IILl/᩸ۖۚ;Ll/ۗۖۚ;Ll/᩸ۖۚ;)V
+    .registers 8
+
+    iget-object v0, p0, Ll/ۧܰۚ;->ۡ:Ll/᩸᩻ۚ;
+
+    invoke-interface {v0, p3}, Ll/۬᩻ۚ;->ۡ(Ljava/lang/Object;)I
+
+    move-result p3
+
+    iget-object v1, p0, Ll/ۧܰۚ;->۟:Ll/᩺᩻ۚ;
+
+    check-cast v1, Ll/᩹ۖۚ;
+
+    invoke-virtual {v1, p4}, Ll/᩹ۖۚ;->ۡ(Ljava/lang/Object;)I
+
+    move-result p4
+
+    invoke-interface {v0, p5}, Ll/۬᩻ۚ;->ۡ(Ljava/lang/Object;)I
+
+    move-result p5
+
+    invoke-direct {p0, p1}, Ll/ۧܰۚ;->۟(I)V
+
+    const/4 p1, -0x1
+
+    iget-object v0, p0, Ll/ۧܰۚ;->ۙ:Ll/ۘܰۚ;
+
+    if-ne p5, p1, :cond_2c
+
+    const/4 p1, 0x3
+
+    invoke-virtual {v0, p1}, Ll/ۘܰۚ;->write(I)V
+
+    invoke-static {v0, p2}, Ll/ۘܰۚ;->ۡ(Ljava/io/OutputStream;I)V
+
+    add-int/lit8 p3, p3, 0x1
+
+    invoke-static {v0, p3}, Ll/ۘܰۚ;->ۡ(Ljava/io/OutputStream;I)V
+
+    add-int/lit8 p4, p4, 0x1
+
+    invoke-static {v0, p4}, Ll/ۘܰۚ;->ۡ(Ljava/io/OutputStream;I)V
+
+    return-void
+
+    :cond_2c
+    const/4 p1, 0x4
+
+    invoke-virtual {v0, p1}, Ll/ۘܰۚ;->write(I)V
+
+    invoke-static {v0, p2}, Ll/ۘܰۚ;->ۡ(Ljava/io/OutputStream;I)V
+
+    add-int/lit8 p3, p3, 0x1
+
+    invoke-static {v0, p3}, Ll/ۘܰۚ;->ۡ(Ljava/io/OutputStream;I)V
+
+    add-int/lit8 p4, p4, 0x1
+
+    invoke-static {v0, p4}, Ll/ۘܰۚ;->ۡ(Ljava/io/OutputStream;I)V
+
+    add-int/lit8 p5, p5, 0x1
+
+    invoke-static {v0, p5}, Ll/ۘܰۚ;->ۡ(Ljava/io/OutputStream;I)V
+
+    return-void
+.end method
+
+.method public final ֫(ILl/᩸ۖۚ;)V
+    .registers 4
+
+    invoke-direct {p0, p1}, Ll/ۧܰۚ;->۟(I)V
+
+    const/16 p1, 0x9
+
+    iget-object v0, p0, Ll/ۧܰۚ;->ۙ:Ll/ۘܰۚ;
+
+    invoke-virtual {v0, p1}, Ll/ۘܰۚ;->write(I)V
+
+    iget-object p1, p0, Ll/ۧܰۚ;->ۡ:Ll/᩸᩻ۚ;
+
+    invoke-interface {p1, p2}, Ll/۬᩻ۚ;->ۡ(Ljava/lang/Object;)I
+
+    move-result p1
+
+    add-int/lit8 p1, p1, 0x1
+
+    invoke-static {v0, p1}, Ll/ۘܰۚ;->ۡ(Ljava/io/OutputStream;I)V
+
+    return-void
+.end method
+
+.method public final ۡ(I)V
+    .registers 3
+
+    invoke-direct {p0, p1}, Ll/ۧܰۚ;->۟(I)V
+
+    iget-object p1, p0, Ll/ۧܰۚ;->ۙ:Ll/ۘܰۚ;
+
+    const/4 v0, 0x7
+
+    invoke-virtual {p1, v0}, Ll/ۘܰۚ;->write(I)V
+
+    return-void
+.end method
+
+.method public final ۡ(II)V
+    .registers 4
+
+    invoke-direct {p0, p1}, Ll/ۧܰۚ;->۟(I)V
+
+    const/4 p1, 0x6
+
+    iget-object v0, p0, Ll/ۧܰۚ;->ۙ:Ll/ۘܰۚ;
+
+    invoke-virtual {v0, p1}, Ll/ۘܰۚ;->write(I)V
+
+    invoke-static {v0, p2}, Ll/ۘܰۚ;->ۡ(Ljava/io/OutputStream;I)V
+
+    return-void
+.end method

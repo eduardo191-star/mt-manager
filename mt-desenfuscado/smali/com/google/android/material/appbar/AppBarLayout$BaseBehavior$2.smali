@@ -1,0 +1,242 @@
+.class public Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;
+.super Ll/۟ܺ;
+.source "AppBarLayout.java"
+
+
+# instance fields
+.field public final synthetic this$0:Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;
+
+.field public final synthetic val$appBarLayout:Lcom/google/android/material/appbar/AppBarLayout;
+
+.field public final synthetic val$coordinatorLayout:Ll/ۢۗ;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;Lcom/google/android/material/appbar/AppBarLayout;Ll/ۢۗ;)V
+    .registers 4
+
+    iput-object p1, p0, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;->this$0:Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;
+
+    iput-object p2, p0, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;->val$appBarLayout:Lcom/google/android/material/appbar/AppBarLayout;
+
+    iput-object p3, p0, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;->val$coordinatorLayout:Ll/ۢۗ;
+
+    invoke-direct {p0}, Ll/۟ܺ;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onInitializeAccessibilityNodeInfo(Landroid/view/View;Ll/ۙܳ;)V
+    .registers 6
+
+    invoke-super {p0, p1, p2}, Ll/۟ܺ;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Ll/ۙܳ;)V
+
+    const-class p1, Landroid/widget/ScrollView;
+
+    invoke-virtual {p1}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p2, p1}, Ll/ۙܳ;->֫(Ljava/lang/CharSequence;)V
+
+    iget-object p1, p0, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;->val$appBarLayout:Lcom/google/android/material/appbar/AppBarLayout;
+
+    invoke-virtual {p1}, Lcom/google/android/material/appbar/AppBarLayout;->getTotalScrollRange()I
+
+    move-result p1
+
+    if-nez p1, :cond_15
+
+    goto :goto_6c
+
+    :cond_15
+    iget-object p1, p0, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;->this$0:Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;
+
+    iget-object v0, p0, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;->val$coordinatorLayout:Ll/ۢۗ;
+
+    invoke-static {p1, v0}, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;->access$000(Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;Ll/ۢۗ;)Landroid/view/View;
+
+    move-result-object p1
+
+    if-nez p1, :cond_20
+
+    goto :goto_6c
+
+    :cond_20
+    iget-object v0, p0, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;->this$0:Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;
+
+    iget-object v1, p0, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;->val$appBarLayout:Lcom/google/android/material/appbar/AppBarLayout;
+
+    invoke-static {v0, v1}, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;->access$100(Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;Lcom/google/android/material/appbar/AppBarLayout;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2b
+
+    goto :goto_6c
+
+    :cond_2b
+    iget-object v0, p0, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;->this$0:Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;
+
+    invoke-virtual {v0}, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;->getTopBottomOffsetForScrollingSibling()I
+
+    move-result v0
+
+    iget-object v1, p0, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;->val$appBarLayout:Lcom/google/android/material/appbar/AppBarLayout;
+
+    invoke-virtual {v1}, Lcom/google/android/material/appbar/AppBarLayout;->getTotalScrollRange()I
+
+    move-result v1
+
+    neg-int v1, v1
+
+    const/4 v2, 0x1
+
+    if-eq v0, v1, :cond_43
+
+    sget-object v0, Ll/᩷ᩳ;->֡:Ll/᩷ᩳ;
+
+    invoke-virtual {p2, v0}, Ll/ۙܳ;->֫(Ll/᩷ᩳ;)V
+
+    invoke-virtual {p2, v2}, Ll/ۙܳ;->֡(Z)V
+
+    :cond_43
+    iget-object v0, p0, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;->this$0:Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;
+
+    invoke-virtual {v0}, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;->getTopBottomOffsetForScrollingSibling()I
+
+    move-result v0
+
+    if-eqz v0, :cond_6c
+
+    const/4 v0, -0x1
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->canScrollVertically(I)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_64
+
+    iget-object p1, p0, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;->val$appBarLayout:Lcom/google/android/material/appbar/AppBarLayout;
+
+    invoke-virtual {p1}, Lcom/google/android/material/appbar/AppBarLayout;->getDownNestedPreScrollRange()I
+
+    move-result p1
+
+    neg-int p1, p1
+
+    if-eqz p1, :cond_6c
+
+    sget-object p1, Ll/᩷ᩳ;->ۢ:Ll/᩷ᩳ;
+
+    invoke-virtual {p2, p1}, Ll/ۙܳ;->֫(Ll/᩷ᩳ;)V
+
+    invoke-virtual {p2, v2}, Ll/ۙܳ;->֡(Z)V
+
+    return-void
+
+    :cond_64
+    sget-object p1, Ll/᩷ᩳ;->ۢ:Ll/᩷ᩳ;
+
+    invoke-virtual {p2, p1}, Ll/ۙܳ;->֫(Ll/᩷ᩳ;)V
+
+    invoke-virtual {p2, v2}, Ll/ۙܳ;->֡(Z)V
+
+    :cond_6c
+    :goto_6c
+    return-void
+.end method
+
+.method public performAccessibilityAction(Landroid/view/View;ILandroid/os/Bundle;)Z
+    .registers 15
+
+    const/16 v0, 0x1000
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    if-ne p2, v0, :cond_c
+
+    iget-object p1, p0, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;->val$appBarLayout:Lcom/google/android/material/appbar/AppBarLayout;
+
+    invoke-virtual {p1, v2}, Lcom/google/android/material/appbar/AppBarLayout;->setExpanded(Z)V
+
+    return v1
+
+    :cond_c
+    const/16 v0, 0x2000
+
+    if-ne p2, v0, :cond_47
+
+    iget-object p1, p0, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;->this$0:Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;
+
+    invoke-virtual {p1}, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;->getTopBottomOffsetForScrollingSibling()I
+
+    move-result p1
+
+    if-eqz p1, :cond_46
+
+    iget-object p1, p0, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;->this$0:Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;
+
+    iget-object p2, p0, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;->val$coordinatorLayout:Ll/ۢۗ;
+
+    invoke-static {p1, p2}, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;->access$000(Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;Ll/ۢۗ;)Landroid/view/View;
+
+    move-result-object v6
+
+    const/4 p1, -0x1
+
+    invoke-virtual {v6, p1}, Landroid/view/View;->canScrollVertically(I)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_40
+
+    iget-object p1, p0, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;->val$appBarLayout:Lcom/google/android/material/appbar/AppBarLayout;
+
+    invoke-virtual {p1}, Lcom/google/android/material/appbar/AppBarLayout;->getDownNestedPreScrollRange()I
+
+    move-result p1
+
+    neg-int v8, p1
+
+    if-eqz v8, :cond_46
+
+    iget-object v3, p0, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;->this$0:Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;
+
+    iget-object v4, p0, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;->val$coordinatorLayout:Ll/ۢۗ;
+
+    iget-object v5, p0, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;->val$appBarLayout:Lcom/google/android/material/appbar/AppBarLayout;
+
+    filled-new-array {v2, v2}, [I
+
+    move-result-object v9
+
+    const/4 v10, 0x1
+
+    const/4 v7, 0x0
+
+    invoke-virtual/range {v3 .. v10}, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;->onNestedPreScroll(Ll/ۢۗ;Lcom/google/android/material/appbar/AppBarLayout;Landroid/view/View;II[II)V
+
+    return v1
+
+    :cond_40
+    iget-object p1, p0, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior$2;->val$appBarLayout:Lcom/google/android/material/appbar/AppBarLayout;
+
+    invoke-virtual {p1, v1}, Lcom/google/android/material/appbar/AppBarLayout;->setExpanded(Z)V
+
+    return v1
+
+    :cond_46
+    return v2
+
+    :cond_47
+    invoke-super {p0, p1, p2, p3}, Ll/۟ܺ;->performAccessibilityAction(Landroid/view/View;ILandroid/os/Bundle;)Z
+
+    move-result p1
+
+    return p1
+.end method

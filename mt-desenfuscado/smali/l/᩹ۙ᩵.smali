@@ -1,0 +1,336 @@
+.class public final Ll/᩹ۙ᩵;
+.super Ljava/lang/Object;
+.source "8IQX"
+
+
+# instance fields
+.field public final ֨:I
+
+.field public final ֫:J
+
+.field public final ۙ:Ljava/util/List;
+
+.field public final ۟:I
+
+.field public final ۡ:J
+
+.field public final ܶ:Z
+
+.field public final ᩵:Z
+
+
+# direct methods
+.method public constructor <init>(JJIILjava/util/List;ZZ)V
+    .registers 10
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-wide p1, p0, Ll/᩹ۙ᩵;->ۡ:J
+
+    iput-wide p3, p0, Ll/᩹ۙ᩵;->֫:J
+
+    iput p5, p0, Ll/᩹ۙ᩵;->۟:I
+
+    iput p6, p0, Ll/᩹ۙ᩵;->֨:I
+
+    iput-object p7, p0, Ll/᩹ۙ᩵;->ۙ:Ljava/util/List;
+
+    iput-boolean p8, p0, Ll/᩹ۙ᩵;->᩵:Z
+
+    iput-boolean p9, p0, Ll/᩹ۙ᩵;->ܶ:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨()I
+    .registers 2
+
+    iget-object v0, p0, Ll/᩹ۙ᩵;->ۙ:Ljava/util/List;
+
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final ֫()Ll/ۛۙ᩵;
+    .registers 17
+
+    move-object/from16 v0, p0
+
+    iget-boolean v1, v0, Ll/᩹ۙ᩵;->ܶ:Z
+
+    if-nez v1, :cond_73
+
+    iget-object v1, v0, Ll/᩹ۙ᩵;->ۙ:Ljava/util/List;
+
+    invoke-interface {v1}, Ljava/util/List;->isEmpty()Z
+
+    move-result v2
+
+    const/4 v3, 0x1
+
+    const/4 v4, 0x0
+
+    if-eqz v2, :cond_16
+
+    new-instance v1, Ll/ۛۙ᩵;
+
+    invoke-direct {v1, v4, v4, v4, v3}, Ll/ۛۙ᩵;-><init>(IIII)V
+
+    return-object v1
+
+    :cond_16
+    iget v2, v0, Ll/᩹ۙ᩵;->۟:I
+
+    int-to-long v5, v2
+
+    move v7, v2
+
+    move v8, v7
+
+    :goto_1b
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    move-result v9
+
+    if-ge v4, v9, :cond_64
+
+    iget-boolean v9, v0, Ll/᩹ۙ᩵;->᩵:Z
+
+    if-eqz v9, :cond_2c
+
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    move-result v10
+
+    sub-int/2addr v10, v3
+
+    sub-int/2addr v10, v4
+
+    goto :goto_2d
+
+    :cond_2c
+    move v10, v4
+
+    :goto_2d
+    invoke-interface {v1, v10}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ll/ۛۙ᩵;
+
+    if-eqz v9, :cond_38
+
+    iget v10, v3, Ll/ۛۙ᩵;->֨:I
+
+    goto :goto_3a
+
+    :cond_38
+    iget v10, v3, Ll/ۛۙ᩵;->ۡ:I
+
+    :goto_3a
+    int-to-long v10, v10
+
+    iget v12, v3, Ll/ۛۙ᩵;->֫:I
+
+    iget v13, v3, Ll/ۛۙ᩵;->۟:I
+
+    int-to-long v14, v12
+
+    mul-long v10, v10, v14
+
+    if-eqz v9, :cond_47
+
+    iget v3, v3, Ll/ۛۙ᩵;->ۡ:I
+
+    goto :goto_49
+
+    :cond_47
+    iget v3, v3, Ll/ۛۙ᩵;->֨:I
+
+    :goto_49
+    move-object v9, v1
+
+    int-to-long v0, v3
+
+    mul-long v0, v0, v14
+
+    invoke-static {v7, v13}, Ljava/lang/Math;->min(II)I
+
+    move-result v7
+
+    int-to-long v14, v8
+
+    int-to-long v12, v13
+
+    sub-long v12, v5, v12
+
+    sub-long/2addr v12, v10
+
+    invoke-static {v14, v15, v12, v13}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v12
+
+    long-to-int v8, v12
+
+    sub-long/2addr v0, v10
+
+    add-long/2addr v5, v0
+
+    add-int/lit8 v4, v4, 0x1
+
+    const/4 v3, 0x1
+
+    move-object/from16 v0, p0
+
+    move-object v1, v9
+
+    goto :goto_1b
+
+    :cond_64
+    new-instance v0, Ll/ۛۙ᩵;
+
+    sub-int/2addr v2, v7
+
+    sub-int/2addr v2, v8
+
+    move-object/from16 v1, p0
+
+    iget v3, v1, Ll/᩹ۙ᩵;->֨:I
+
+    sub-int/2addr v3, v7
+
+    sub-int/2addr v3, v8
+
+    const/4 v4, 0x1
+
+    invoke-direct {v0, v7, v2, v3, v4}, Ll/ۛۙ᩵;-><init>(IIII)V
+
+    return-object v0
+
+    :cond_73
+    move-object v1, v0
+
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    const-string v2, "Reset has no edit coordinates"
+
+    invoke-direct {v0, v2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final ֫(IIJJZ)Ll/᩹ۙ᩵;
+    .registers 20
+
+    move-object v0, p0
+
+    new-instance v11, Ll/᩹ۙ᩵;
+
+    iget-boolean v1, v0, Ll/᩹ۙ᩵;->᩵:Z
+
+    xor-int v9, v1, p7
+
+    iget-boolean v10, v0, Ll/᩹ۙ᩵;->ܶ:Z
+
+    iget-object v8, v0, Ll/᩹ۙ᩵;->ۙ:Ljava/util/List;
+
+    move-object v1, v11
+
+    move-wide v2, p3
+
+    move-wide/from16 v4, p5
+
+    move v6, p1
+
+    move v7, p2
+
+    invoke-direct/range {v1 .. v10}, Ll/᩹ۙ᩵;-><init>(JJIILjava/util/List;ZZ)V
+
+    return-object v11
+.end method
+
+.method public final ۟()J
+    .registers 5
+
+    iget-object v0, p0, Ll/᩹ۙ᩵;->ۙ:Ljava/util/List;
+
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    int-to-long v0, v0
+
+    const-wide/16 v2, 0x28
+
+    mul-long v0, v0, v2
+
+    const-wide/16 v2, 0x40
+
+    add-long/2addr v0, v2
+
+    return-wide v0
+.end method
+
+.method public final ۡ()Ljava/util/List;
+    .registers 9
+
+    iget-boolean v0, p0, Ll/᩹ۙ᩵;->᩵:Z
+
+    iget-object v1, p0, Ll/᩹ۙ᩵;->ۙ:Ljava/util/List;
+
+    if-nez v0, :cond_7
+
+    return-object v1
+
+    :cond_7
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    move-result v2
+
+    invoke-direct {v0, v2}, Ljava/util/ArrayList;-><init>(I)V
+
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    move-result v2
+
+    :goto_14
+    add-int/lit8 v2, v2, -0x1
+
+    if-ltz v2, :cond_2f
+
+    invoke-interface {v1, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ll/ۛۙ᩵;
+
+    new-instance v4, Ll/ۛۙ᩵;
+
+    iget v5, v3, Ll/ۛۙ᩵;->۟:I
+
+    iget v6, v3, Ll/ۛۙ᩵;->֨:I
+
+    iget v7, v3, Ll/ۛۙ᩵;->ۡ:I
+
+    iget v3, v3, Ll/ۛۙ᩵;->֫:I
+
+    invoke-direct {v4, v5, v6, v7, v3}, Ll/ۛۙ᩵;-><init>(IIII)V
+
+    invoke-virtual {v0, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_14
+
+    :cond_2f
+    invoke-static {v0}, Ll/֫ܿ᩸;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
+
+    move-result-object v0
+
+    return-object v0
+.end method

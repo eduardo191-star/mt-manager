@@ -1,0 +1,142 @@
+.class public final synthetic Ll/ۤۘ᩸;
+.super Ljava/lang/Object;
+.source "J6GG"
+
+# interfaces
+.implements Ljava/util/function/Function;
+
+
+# instance fields
+.field public final synthetic ۗ:Ljava/lang/Object;
+
+.field public final synthetic ᩹:I
+
+
+# direct methods
+.method public synthetic constructor <init>(ILjava/lang/Object;)V
+    .registers 3
+
+    iput p1, p0, Ll/ۤۘ᩸;->᩹:I
+
+    iput-object p2, p0, Ll/ۤۘ᩸;->ۗ:Ljava/lang/Object;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public synthetic andThen(Ljava/util/function/Function;)Ljava/util/function/Function;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۜۨ᩸;->$default$andThen(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/function/Function;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 5
+
+    iget v0, p0, Ll/ۤۘ᩸;->᩹:I
+
+    iget-object v1, p0, Ll/ۤۘ᩸;->ۗ:Ljava/lang/Object;
+
+    packed-switch v0, :pswitch_data_4a
+
+    check-cast v1, Ll/֨ۢۜ;
+
+    check-cast p1, Ljava/util/Map$Entry;
+
+    const-string v0, "exports"
+
+    const/16 v2, 0x9
+
+    invoke-virtual {v1, v2, v0}, Ll/ۗ۫ۜ;->֫(ILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ۘۨۜ;
+
+    invoke-virtual {p1}, Ll/۠ۨۜ;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    const/4 v1, 0x1
+
+    new-array v1, v1, [Ljava/lang/Object;
+
+    const/4 v2, 0x0
+
+    aput-object p1, v1, v2
+
+    const-string p1, "%s;%n"
+
+    invoke-static {p1, v1}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+
+    :pswitch_2e
+    check-cast v1, Lcom/google/android/material/color/utilities/MaterialDynamicColors;
+
+    check-cast p1, Lcom/google/android/material/color/utilities/DynamicScheme;
+
+    invoke-static {v1, p1}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->$r8$lambda$WDm-R4NTIXrUQ5SITis2T8PvgjA(Lcom/google/android/material/color/utilities/MaterialDynamicColors;Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/DynamicColor;
+
+    move-result-object p1
+
+    return-object p1
+
+    :pswitch_37
+    check-cast v1, Ll/ۗۗ᩵;
+
+    invoke-virtual {v1, p1}, Ll/ۗۗ᩵;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Landroid/text/SpannableStringBuilder;
+
+    return-object p1
+
+    :pswitch_40
+    check-cast v1, Ll/۫ۤ᩸;
+
+    check-cast p1, Ll/۫۠᩸;
+
+    invoke-static {v1, p1}, Ll/۫۠᩸;->֫(Ll/۫ۤ᩸;Ll/۫۠᩸;)Ll/۫۠᩸;
+
+    move-result-object p1
+
+    return-object p1
+
+    nop
+
+    :pswitch_data_4a
+    .packed-switch 0x0
+        :pswitch_40
+        :pswitch_37
+        :pswitch_2e
+    .end packed-switch
+.end method
+
+.method public synthetic compose(Ljava/util/function/Function;)Ljava/util/function/Function;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۜۨ᩸;->$default$compose(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/function/Function;
+
+    move-result-object p1
+
+    return-object p1
+.end method

@@ -1,0 +1,79 @@
+.class public Lcom/umeng/analytics/pro/ai;
+.super Ljava/lang/Object;
+.source "FBLP"
+
+# interfaces
+.implements Lcom/umeng/analytics/pro/z;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Landroid/content/Context;)Ljava/lang/String;
+    .registers 7
+
+    new-instance v0, Lcom/umeng/analytics/pro/ai$a;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lcom/umeng/analytics/pro/ai$a;-><init>(Lcom/umeng/analytics/pro/ai$1;)V
+
+    new-instance v2, Landroid/content/Intent;
+
+    invoke-direct {v2}, Landroid/content/Intent;-><init>()V
+
+    const-string v3, "com.samsung.android.deviceidservice"
+
+    const-string v4, "com.samsung.android.deviceidservice.DeviceIdService"
+
+    invoke-virtual {v2, v3, v4}, Landroid/content/Intent;->setClassName(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    const/4 v3, 0x1
+
+    invoke-virtual {p1, v2, v0, v3}, Landroid/content/Context;->bindService(Landroid/content/Intent;Landroid/content/ServiceConnection;I)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_31
+
+    :try_start_19
+    invoke-virtual {v0}, Lcom/umeng/analytics/pro/ai$a;->a()Landroid/os/IBinder;
+
+    move-result-object v2
+
+    invoke-static {v2}, Lcom/umeng/analytics/pro/b$a;->a(Landroid/os/IBinder;)Lcom/umeng/analytics/pro/b;
+
+    move-result-object v2
+
+    invoke-interface {v2}, Lcom/umeng/analytics/pro/b;->a()Ljava/lang/String;
+
+    move-result-object v1
+    :try_end_25
+    .catch Ljava/lang/Exception; {:try_start_19 .. :try_end_25} :catch_2e
+    .catchall {:try_start_19 .. :try_end_25} :catchall_29
+
+    invoke-virtual {p1, v0}, Landroid/content/Context;->unbindService(Landroid/content/ServiceConnection;)V
+
+    return-object v1
+
+    :catchall_29
+    move-exception v1
+
+    invoke-virtual {p1, v0}, Landroid/content/Context;->unbindService(Landroid/content/ServiceConnection;)V
+
+    throw v1
+
+    :catch_2e
+    invoke-virtual {p1, v0}, Landroid/content/Context;->unbindService(Landroid/content/ServiceConnection;)V
+
+    :cond_31
+    return-object v1
+.end method

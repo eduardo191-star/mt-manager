@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<objectAnimator android:interpolator="@interpolator/interpolator_0x7f0c000b"
+                android:duration="@integer/integer_0x7f0b003c"
+                android:valueFrom="@string/string_0x7f120844"
+                android:valueTo="@string/string_0x7f120841"
+                android:valueType="pathType"
+                android:propertyName="pathData" xmlns:android="http://schemas.android.com/apk/res/android" />

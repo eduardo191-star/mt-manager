@@ -1,0 +1,145 @@
+.class public final Ll/ۛܿۢ;
+.super Ljava/lang/Object;
+.source "F6QC"
+
+# interfaces
+.implements Ljava/lang/CharSequence;
+
+
+# instance fields
+.field public final ۗ:[Ljava/lang/CharSequence;
+
+.field public final ᩹:I
+
+
+# direct methods
+.method public varargs constructor <init>([Ljava/lang/CharSequence;)V
+    .registers 10
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۛܿۢ;->ۗ:[Ljava/lang/CharSequence;
+
+    array-length v0, p1
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    :goto_8
+    if-ge v1, v0, :cond_22
+
+    aget-object v3, p1, v1
+
+    invoke-interface {v3}, Ljava/lang/CharSequence;->length()I
+
+    move-result v3
+
+    int-to-long v4, v2
+
+    int-to-long v2, v3
+
+    add-long/2addr v4, v2
+
+    long-to-int v2, v4
+
+    int-to-long v6, v2
+
+    cmp-long v3, v4, v6
+
+    if-nez v3, :cond_1c
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_8
+
+    :cond_1c
+    new-instance p1, Ljava/lang/ArithmeticException;
+
+    invoke-direct {p1}, Ljava/lang/ArithmeticException;-><init>()V
+
+    throw p1
+
+    :cond_22
+    iput v2, p0, Ll/ۛܿۢ;->᩹:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final charAt(I)C
+    .registers 7
+
+    if-ltz p1, :cond_27
+
+    iget v0, p0, Ll/ۛܿۢ;->᩹:I
+
+    if-ge p1, v0, :cond_27
+
+    iget-object v0, p0, Ll/ۛܿۢ;->ۗ:[Ljava/lang/CharSequence;
+
+    array-length v1, v0
+
+    const/4 v2, 0x0
+
+    :goto_a
+    if-ge v2, v1, :cond_21
+
+    aget-object v3, v0, v2
+
+    invoke-interface {v3}, Ljava/lang/CharSequence;->length()I
+
+    move-result v4
+
+    if-ge p1, v4, :cond_19
+
+    invoke-interface {v3, p1}, Ljava/lang/CharSequence;->charAt(I)C
+
+    move-result p1
+
+    return p1
+
+    :cond_19
+    invoke-interface {v3}, Ljava/lang/CharSequence;->length()I
+
+    move-result v3
+
+    sub-int/2addr p1, v3
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_a
+
+    :cond_21
+    new-instance p1, Ljava/lang/AssertionError;
+
+    invoke-direct {p1}, Ljava/lang/AssertionError;-><init>()V
+
+    throw p1
+
+    :cond_27
+    new-instance p1, Ljava/lang/IndexOutOfBoundsException;
+
+    invoke-direct {p1}, Ljava/lang/IndexOutOfBoundsException;-><init>()V
+
+    throw p1
+.end method
+
+.method public final length()I
+    .registers 2
+
+    iget v0, p0, Ll/ۛܿۢ;->᩹:I
+
+    return v0
+.end method
+
+.method public final subSequence(II)Ljava/lang/CharSequence;
+    .registers 4
+
+    new-instance v0, Ll/ᩴܶ۬;
+
+    invoke-direct {v0, p1, p2, p0}, Ll/ᩴܶ۬;-><init>(IILjava/lang/CharSequence;)V
+
+    return-object v0
+.end method

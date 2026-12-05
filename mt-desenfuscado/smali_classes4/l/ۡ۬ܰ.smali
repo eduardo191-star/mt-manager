@@ -1,0 +1,68 @@
+.class public final Ll/ۡ۬ܰ;
+.super Ll/ۜۢܰ;
+.source "Y9KD"
+
+
+# direct methods
+.method public constructor <init>(Ll/᩵ۢܰ;JJJ)V
+    .registers 9
+
+    sget-object v0, Ll/᩻ۢܰ;->ᩴ:Ll/᩻ۢܰ;
+
+    invoke-direct {p0, p1, v0, p2, p3}, Ll/ۜۢܰ;-><init>(Ll/᩵ۢܰ;Ll/᩻ۢܰ;J)V
+
+    iget-object p1, p0, Ll/֫᩸ܰ;->֨:Ll/ܳ᩻ܰ;
+
+    check-cast p1, Ll/ᩴۢܰ;
+
+    invoke-virtual {p1, p4, p5}, Ll/ᩴۢܰ;->֨(J)V
+
+    const-wide/16 p1, 0x0
+
+    cmp-long p3, p6, p1
+
+    if-eqz p3, :cond_22
+
+    iget-object p1, p0, Ll/֫᩸ܰ;->֨:Ll/ܳ᩻ܰ;
+
+    check-cast p1, Ll/ᩴۢܰ;
+
+    sget-object p2, Ll/᩺ۢܰ;->ᩴ:Ll/᩺ۢܰ;
+
+    invoke-virtual {p1, p2}, Ll/ᩴۢܰ;->֨(Ll/᩺ۢܰ;)V
+
+    iget-object p1, p0, Ll/֫᩸ܰ;->֨:Ll/ܳ᩻ܰ;
+
+    check-cast p1, Ll/ᩴۢܰ;
+
+    invoke-virtual {p1, p6, p7}, Ll/ᩴۢܰ;->֫(J)V
+
+    :cond_22
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨(Ll/ᩳ᩻ܰ;)V
+    .registers 3
+
+    invoke-virtual {p1}, Ll/ۢܰܰ;->ܶ()I
+
+    const/4 v0, 0x2
+
+    invoke-virtual {p1, v0}, Ll/ۢܰܰ;->ۙ(I)V
+
+    return-void
+.end method
+
+.method public final ۟(Ll/ᩳ᩻ܰ;)V
+    .registers 3
+
+    iget v0, p0, Ll/ۜۢܰ;->۟:I
+
+    invoke-virtual {p1, v0}, Ll/ۢܰܰ;->֨(I)V
+
+    invoke-virtual {p1}, Ll/ᩳ᩻ܰ;->֡()V
+
+    return-void
+.end method

@@ -1,0 +1,92 @@
+.class public final Ll/᩷᩸᩸;
+.super Ll/ܺ۬᩸;
+.source "N673"
+
+
+# virtual methods
+.method public final n0(Ll/ܳ۬᩸;Ll/᩷ܿ᩸;Ljava/util/function/IntFunction;)Ll/ܶ᩻᩸;
+    .registers 6
+
+    sget-object v0, Ll/ۗ᩻᩸;->SORTED:Ll/ۗ᩻᩸;
+
+    move-object v1, p1
+
+    check-cast v1, Ll/᩵֡᩸;
+
+    iget v1, v1, Ll/᩵֡᩸;->m:I
+
+    invoke-virtual {v0, v1}, Ll/ۗ᩻᩸;->p(I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_13
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, p2, v0, p3}, Ll/ܳ۬᩸;->Q(Ll/᩷ܿ᩸;ZLjava/util/function/IntFunction;)Ll/ܶ᩻᩸;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_13
+    const/4 v0, 0x1
+
+    invoke-virtual {p1, p2, v0, p3}, Ll/ܳ۬᩸;->Q(Ll/᩷ܿ᩸;ZLjava/util/function/IntFunction;)Ll/ܶ᩻᩸;
+
+    move-result-object p1
+
+    check-cast p1, Ll/۫֡᩸;
+
+    invoke-interface {p1}, Ll/ܺܰ᩸;->b()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, [D
+
+    invoke-static {p1}, Ljava/util/Arrays;->sort([D)V
+
+    new-instance p2, Ll/ۡۚ᩸;
+
+    invoke-direct {p2, p1}, Ll/ۡۚ᩸;-><init>([D)V
+
+    return-object p2
+.end method
+
+.method public final q0(ILl/᩵ۚ᩸;)Ll/᩵ۚ᩸;
+    .registers 4
+
+    invoke-static {p2}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object v0, Ll/ۗ᩻᩸;->SORTED:Ll/ۗ᩻᩸;
+
+    invoke-virtual {v0, p1}, Ll/ۗ᩻᩸;->p(I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_c
+
+    return-object p2
+
+    :cond_c
+    sget-object v0, Ll/ۗ᩻᩸;->SIZED:Ll/ۗ᩻᩸;
+
+    invoke-virtual {v0, p1}, Ll/ۗ᩻᩸;->p(I)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1a
+
+    new-instance p1, Ll/ۚ᩺᩸;
+
+    invoke-direct {p1, p2}, Ll/ۤ᩸᩸;-><init>(Ll/᩵ۚ᩸;)V
+
+    return-object p1
+
+    :cond_1a
+    new-instance p1, Ll/ᩳ᩻᩸;
+
+    invoke-direct {p1, p2}, Ll/ۤ᩸᩸;-><init>(Ll/᩵ۚ᩸;)V
+
+    return-object p1
+.end method

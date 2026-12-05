@@ -1,0 +1,169 @@
+.class public final synthetic Ll/ᩴ᩸ۨ;
+.super Ljava/lang/Object;
+.source "R1EE"
+
+# interfaces
+.implements Ll/ۨۨۨ;
+
+
+# instance fields
+.field public final synthetic ۗ:[C
+
+.field public final synthetic ᩴ:I
+
+.field public final synthetic ᩹:Ll/ۛۖۨ;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/ۛۖۨ;[CI)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ᩴ᩸ۨ;->᩹:Ll/ۛۖۨ;
+
+    iput-object p2, p0, Ll/ᩴ᩸ۨ;->ۗ:[C
+
+    iput p3, p0, Ll/ᩴ᩸ۨ;->ᩴ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;)Ljava/util/List;
+    .registers 11
+
+    iget-object v0, p0, Ll/ᩴ᩸ۨ;->᩹:Ll/ۛۖۨ;
+
+    iget-object v1, p0, Ll/ᩴ᩸ۨ;->ۗ:[C
+
+    iget v2, p0, Ll/ᩴ᩸ۨ;->ᩴ:I
+
+    check-cast p1, Ll/᩹᩻ۨ;
+
+    :try_start_8
+    invoke-virtual {v0}, Ll/ۛۖۨ;->get()Ll/᩶֡ۡ;
+
+    move-result-object v0
+
+    invoke-interface {p1, v0}, Ll/᩹᩻ۨ;->֫(Ll/᩶֡ۡ;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_73
+
+    invoke-virtual {v0}, Ll/᩶֡ۡ;->֫()Ll/ᩴ֡ۡ;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ll/ᩴ֡ۡ;->getValue()[C
+
+    move-result-object v0
+
+    invoke-virtual {p1}, Ll/ᩴ֡ۡ;->length()I
+
+    move-result v3
+
+    sget v4, Ll/ۚ᩺ۨ;->֫:I
+
+    new-instance v4, Ljava/util/ArrayList;
+
+    invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    :goto_27
+    invoke-virtual {v4}, Ljava/util/ArrayList;->size()I
+
+    move-result v7
+
+    const/16 v8, 0x1f4
+
+    if-ge v7, v8, :cond_42
+
+    invoke-static {v3, v2, v6, v0, v1}, Ll/ۚ᩺ۨ;->֫(III[C[C)I
+
+    move-result v6
+
+    const/4 v7, -0x1
+
+    if-ne v6, v7, :cond_37
+
+    goto :goto_42
+
+    :cond_37
+    add-int v7, v6, v2
+
+    filled-new-array {v6, v7}, [I
+
+    move-result-object v6
+
+    invoke-virtual {v4, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    move v6, v7
+
+    goto :goto_27
+
+    :cond_42
+    :goto_42
+    invoke-virtual {v4}, Ljava/util/ArrayList;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_73
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-virtual {v4}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :goto_51
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_72
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, [I
+
+    new-instance v3, Ll/᩵ۨۨ;
+
+    invoke-direct {v3, v5}, Ll/᩵ۨۨ;-><init>(I)V
+
+    aget v4, v2, v5
+
+    iput v4, v3, Ll/᩵ۨۨ;->᩹:I
+
+    const/4 v6, 0x1
+
+    aget v2, v2, v6
+
+    iput v2, v3, Ll/᩵ۨۨ;->ۗ:I
+
+    invoke-virtual {v3, v4, v2, p1}, Ll/᩵ۨۨ;->֫(IILjava/lang/CharSequence;)V
+
+    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :try_end_71
+    .catchall {:try_start_8 .. :try_end_71} :catchall_73
+
+    goto :goto_51
+
+    :cond_72
+    return-object v0
+
+    :catchall_73
+    :cond_73
+    const/4 p1, 0x0
+
+    return-object p1
+.end method

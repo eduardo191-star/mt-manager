@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:paddingLeft="?attr/attr_0x7f04018a"
+              android:paddingTop="@dimen/dimen_0x7f070025"
+              android:paddingRight="?attr/attr_0x7f04018a"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <TextView android:ellipsize="end"
+            android:id="@id/title"
+            android:paddingBottom="15.0dp"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/string_0x7f120adf"
+            android:singleLine="true"
+            style="?android:attr/windowTitleStyle" />
+  <l.۫ۤ۟ android:id="@id/id_0x7f0a0620"
+         android:layout_width="fill_parent"
+         android:layout_height="wrap_content"
+         android:hint="@string/string_0x7f1207e8"
+         app:attr_0x7f0401db="false">
+    <l.᩻ۤ۟ android:layout_width="fill_parent"
+           android:layout_height="wrap_content"
+           android:hint="@string/string_0x7f120c7c"
+           android:singleLine="true"
+           android:layout_weight="1.0"
+           android:inputType="datetime">
+      <requestFocus />
+    </l.᩻ۤ۟>
+  </l.۫ۤ۟>
+  <l.۫ۤ۟ android:id="@id/id_0x7f0a0622"
+         android:layout_width="fill_parent"
+         android:layout_height="wrap_content"
+         android:layout_marginTop="5.0dp"
+         android:hint="@string/string_0x7f1205bf"
+         app:attr_0x7f0401db="false">
+    <l.᩻ۤ۟ android:layout_width="fill_parent"
+           android:layout_height="wrap_content"
+           android:hint="@string/string_0x7f120c7c"
+           android:singleLine="true"
+           android:layout_weight="1.0"
+           android:inputType="datetime" />
+  </l.۫ۤ۟>
+</LinearLayout>

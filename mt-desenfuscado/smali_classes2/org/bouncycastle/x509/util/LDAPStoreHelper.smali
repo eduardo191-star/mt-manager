@@ -1,0 +1,2425 @@
+.class public Lorg/bouncycastle/x509/util/LDAPStoreHelper;
+.super Ljava/lang/Object;
+
+
+# static fields
+.field public static LDAP_PROVIDER:Ljava/lang/String; = "com.sun.jndi.ldap.LdapCtxFactory"
+
+.field public static REFERRALS_IGNORE:Ljava/lang/String; = "ignore"
+
+.field public static final SEARCH_SECURITY_LEVEL:Ljava/lang/String; = "none"
+
+.field public static final URL_CONTEXT_PREFIX:Ljava/lang/String; = "com.sun.jndi.url"
+
+.field public static cacheSize:I = 0x20
+
+.field public static lifeTime:J = 0xea60L
+
+
+# instance fields
+.field public cacheMap:Ljava/util/Map;
+
+.field public params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+
+# direct methods
+.method public constructor <init>(Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/util/HashMap;
+
+    sget v1, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->cacheSize:I
+
+    invoke-direct {v0, v1}, Ljava/util/HashMap;-><init>(I)V
+
+    iput-object v0, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->cacheMap:Ljava/util/Map;
+
+    iput-object p1, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    return-void
+.end method
+
+.method private declared-synchronized addToCache(Ljava/lang/String;Ljava/util/List;)V
+    .registers 12
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    new-instance v1, Ljava/sql/Date;
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v2
+
+    invoke-direct {v1, v2, v3}, Ljava/sql/Date;-><init>(J)V
+
+    new-instance v2, Ljava/util/ArrayList;
+
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    invoke-virtual {v2, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    iget-object p2, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->cacheMap:Ljava/util/Map;
+
+    invoke-interface {p2, p1}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
+
+    move-result p2
+
+    if-eqz p2, :cond_1f
+
+    goto :goto_64
+
+    :cond_1f
+    iget-object p2, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->cacheMap:Ljava/util/Map;
+
+    invoke-interface {p2}, Ljava/util/Map;->size()I
+
+    move-result p2
+
+    sget v3, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->cacheSize:I
+
+    if-lt p2, v3, :cond_64
+
+    iget-object p2, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->cacheMap:Ljava/util/Map;
+
+    invoke-interface {p2}, Ljava/util/Map;->entrySet()Ljava/util/Set;
+
+    move-result-object p2
+
+    invoke-interface {p2}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object p2
+
+    invoke-virtual {v1}, Ljava/util/Date;->getTime()J
+
+    move-result-wide v3
+
+    const/4 v1, 0x0
+
+    :cond_38
+    :goto_38
+    invoke-interface {p2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_5f
+
+    invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Ljava/util/Map$Entry;
+
+    invoke-interface {v5}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, Ljava/util/List;
+
+    const/4 v7, 0x0
+
+    invoke-interface {v6, v7}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, Ljava/sql/Date;
+
+    invoke-virtual {v6}, Ljava/util/Date;->getTime()J
+
+    move-result-wide v6
+
+    cmp-long v8, v6, v3
+
+    if-gez v8, :cond_38
+
+    invoke-interface {v5}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v1
+
+    move-wide v3, v6
+
+    goto :goto_38
+
+    :cond_5f
+    iget-object p2, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->cacheMap:Ljava/util/Map;
+
+    invoke-interface {p2, v1}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_64
+    :goto_64
+    iget-object p2, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->cacheMap:Ljava/util/Map;
+
+    invoke-interface {p2, p1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    :try_end_69
+    .catchall {:try_start_2 .. :try_end_69} :catchall_6b
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_6b
+    move-exception p1
+
+    :try_start_6c
+    monitor-exit v0
+    :try_end_6d
+    .catchall {:try_start_6c .. :try_end_6d} :catchall_6b
+
+    throw p1
+.end method
+
+.method private attrCertSubjectSerialSearch(Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+    .registers 10
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    new-instance v1, Ljava/util/HashSet;
+
+    invoke-direct {v1}, Ljava/util/HashSet;-><init>()V
+
+    invoke-virtual {p1}, Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;->getHolder()Lorg/bouncycastle/x509/AttributeCertificateHolder;
+
+    move-result-object v2
+
+    const/4 v3, 0x0
+
+    if-eqz v2, :cond_3d
+
+    invoke-virtual {p1}, Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;->getHolder()Lorg/bouncycastle/x509/AttributeCertificateHolder;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Lorg/bouncycastle/x509/AttributeCertificateHolder;->getSerialNumber()Ljava/math/BigInteger;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_2a
+
+    invoke-virtual {p1}, Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;->getHolder()Lorg/bouncycastle/x509/AttributeCertificateHolder;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Lorg/bouncycastle/x509/AttributeCertificateHolder;->getSerialNumber()Ljava/math/BigInteger;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/math/BigInteger;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    :cond_2a
+    invoke-virtual {p1}, Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;->getHolder()Lorg/bouncycastle/x509/AttributeCertificateHolder;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Lorg/bouncycastle/x509/AttributeCertificateHolder;->getEntityNames()[Ljava/security/Principal;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_3d
+
+    invoke-virtual {p1}, Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;->getHolder()Lorg/bouncycastle/x509/AttributeCertificateHolder;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Lorg/bouncycastle/x509/AttributeCertificateHolder;->getEntityNames()[Ljava/security/Principal;
+
+    move-result-object v2
+
+    goto :goto_3e
+
+    :cond_3d
+    move-object v2, v3
+
+    :goto_3e
+    invoke-virtual {p1}, Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;->getAttributeCert()Lorg/bouncycastle/x509/X509AttributeCertificate;
+
+    move-result-object v4
+
+    if-eqz v4, :cond_6d
+
+    invoke-virtual {p1}, Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;->getAttributeCert()Lorg/bouncycastle/x509/X509AttributeCertificate;
+
+    move-result-object v4
+
+    invoke-interface {v4}, Lorg/bouncycastle/x509/X509AttributeCertificate;->getHolder()Lorg/bouncycastle/x509/AttributeCertificateHolder;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Lorg/bouncycastle/x509/AttributeCertificateHolder;->getEntityNames()[Ljava/security/Principal;
+
+    move-result-object v4
+
+    if-eqz v4, :cond_5e
+
+    invoke-virtual {p1}, Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;->getAttributeCert()Lorg/bouncycastle/x509/X509AttributeCertificate;
+
+    move-result-object v2
+
+    invoke-interface {v2}, Lorg/bouncycastle/x509/X509AttributeCertificate;->getHolder()Lorg/bouncycastle/x509/AttributeCertificateHolder;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Lorg/bouncycastle/x509/AttributeCertificateHolder;->getEntityNames()[Ljava/security/Principal;
+
+    move-result-object v2
+
+    :cond_5e
+    invoke-virtual {p1}, Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;->getAttributeCert()Lorg/bouncycastle/x509/X509AttributeCertificate;
+
+    move-result-object v4
+
+    invoke-interface {v4}, Lorg/bouncycastle/x509/X509AttributeCertificate;->getSerialNumber()Ljava/math/BigInteger;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Ljava/math/BigInteger;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v1, v4}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    :cond_6d
+    const/4 v4, 0x0
+
+    if-eqz v2, :cond_83
+
+    aget-object v2, v2, v4
+
+    instance-of v3, v2, Ljavax/security/auth/x500/X500Principal;
+
+    if-eqz v3, :cond_7f
+
+    check-cast v2, Ljavax/security/auth/x500/X500Principal;
+
+    const-string v3, "RFC1779"
+
+    invoke-virtual {v2, v3}, Ljavax/security/auth/x500/X500Principal;->getName(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    goto :goto_83
+
+    :cond_7f
+    invoke-interface {v2}, Ljava/security/Principal;->getName()Ljava/lang/String;
+
+    move-result-object v3
+
+    :cond_83
+    :goto_83
+    invoke-virtual {p1}, Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;->getSerialNumber()Ljava/math/BigInteger;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_94
+
+    invoke-virtual {p1}, Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;->getSerialNumber()Ljava/math/BigInteger;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/math/BigInteger;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v1, p1}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    :cond_94
+    const-string p1, "*"
+
+    if-eqz v3, :cond_af
+
+    :goto_98
+    array-length v2, p4
+
+    if-ge v4, v2, :cond_af
+
+    aget-object v2, p4, v4
+
+    invoke-direct {p0, v3, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->parseDN(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {p1, v2, p1}, Ll/᩹ܽ֫;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, p3, v2, p2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->search([Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_98
+
+    :cond_af
+    invoke-virtual {v1}, Ljava/util/HashSet;->size()I
+
+    move-result p4
+
+    if-lez p4, :cond_df
+
+    iget-object p4, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {p4}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getSearchForSerialNumberIn()Ljava/lang/String;
+
+    move-result-object p4
+
+    if-eqz p4, :cond_df
+
+    invoke-virtual {v1}, Ljava/util/HashSet;->iterator()Ljava/util/Iterator;
+
+    move-result-object p4
+
+    :goto_c1
+    invoke-interface {p4}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_df
+
+    invoke-interface {p4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/String;
+
+    iget-object v4, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v4}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getSearchForSerialNumberIn()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-direct {p0, v4}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-direct {p0, v4, v2, p2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->search([Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    goto :goto_c1
+
+    :cond_df
+    invoke-virtual {v1}, Ljava/util/HashSet;->size()I
+
+    move-result p4
+
+    if-nez p4, :cond_ee
+
+    if-nez v3, :cond_ee
+
+    invoke-direct {p0, p3, p1, p2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->search([Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    :cond_ee
+    return-object v0
+.end method
+
+.method private cRLIssuerSearch(Lorg/bouncycastle/x509/X509CRLStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+    .registers 10
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    new-instance v1, Ljava/util/HashSet;
+
+    invoke-direct {v1}, Ljava/util/HashSet;-><init>()V
+
+    invoke-virtual {p1}, Ljava/security/cert/X509CRLSelector;->getIssuers()Ljava/util/Collection;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_17
+
+    invoke-virtual {p1}, Ljava/security/cert/X509CRLSelector;->getIssuers()Ljava/util/Collection;
+
+    move-result-object v2
+
+    invoke-interface {v1, v2}, Ljava/util/Collection;->addAll(Ljava/util/Collection;)Z
+
+    :cond_17
+    invoke-virtual {p1}, Ljava/security/cert/X509CRLSelector;->getCertificateChecking()Ljava/security/cert/X509Certificate;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_28
+
+    invoke-virtual {p1}, Ljava/security/cert/X509CRLSelector;->getCertificateChecking()Ljava/security/cert/X509Certificate;
+
+    move-result-object v2
+
+    invoke-direct {p0, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->getCertificateIssuer(Ljava/security/cert/X509Certificate;)Ljavax/security/auth/x500/X500Principal;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    :cond_28
+    invoke-virtual {p1}, Lorg/bouncycastle/x509/X509CRLStoreSelector;->getAttrCertificateChecking()Lorg/bouncycastle/x509/X509AttributeCertificate;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_4a
+
+    invoke-virtual {p1}, Lorg/bouncycastle/x509/X509CRLStoreSelector;->getAttrCertificateChecking()Lorg/bouncycastle/x509/X509AttributeCertificate;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Lorg/bouncycastle/x509/X509AttributeCertificate;->getIssuer()Lorg/bouncycastle/x509/AttributeCertificateIssuer;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lorg/bouncycastle/x509/AttributeCertificateIssuer;->getPrincipals()[Ljava/security/Principal;
+
+    move-result-object p1
+
+    const/4 v2, 0x0
+
+    :goto_3b
+    array-length v3, p1
+
+    if-ge v2, v3, :cond_4a
+
+    aget-object v3, p1, v2
+
+    instance-of v4, v3, Ljavax/security/auth/x500/X500Principal;
+
+    if-eqz v4, :cond_47
+
+    invoke-virtual {v1, v3}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    :cond_47
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_3b
+
+    :cond_4a
+    invoke-virtual {v1}, Ljava/util/HashSet;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    const/4 v1, 0x0
+
+    :cond_4f
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    const-string v3, "*"
+
+    if-eqz v2, :cond_7b
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljavax/security/auth/x500/X500Principal;
+
+    const-string v2, "RFC1779"
+
+    invoke-virtual {v1, v2}, Ljavax/security/auth/x500/X500Principal;->getName(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    :goto_64
+    array-length v4, p4
+
+    if-ge v2, v4, :cond_4f
+
+    aget-object v4, p4, v2
+
+    invoke-direct {p0, v1, v4}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->parseDN(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v3, v4, v3}, Ll/᩹ܽ֫;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-direct {p0, p3, v4, p2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->search([Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v4
+
+    invoke-virtual {v0, v4}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_64
+
+    :cond_7b
+    if-nez v1, :cond_84
+
+    invoke-direct {p0, p3, v3, p2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->search([Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    :cond_84
+    return-object v0
+.end method
+
+.method private certSubjectSerialSearch(Lorg/bouncycastle/x509/X509CertStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+    .registers 10
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-direct {p0, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->getSubjectAsString(Lorg/bouncycastle/x509/X509CertStoreSelector;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p1}, Ljava/security/cert/X509CertSelector;->getSerialNumber()Ljava/math/BigInteger;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_18
+
+    invoke-virtual {p1}, Ljava/security/cert/X509CertSelector;->getSerialNumber()Ljava/math/BigInteger;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/math/BigInteger;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    goto :goto_19
+
+    :cond_18
+    const/4 v2, 0x0
+
+    :goto_19
+    invoke-virtual {p1}, Ljava/security/cert/X509CertSelector;->getCertificate()Ljava/security/cert/X509Certificate;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_39
+
+    invoke-virtual {p1}, Ljava/security/cert/X509CertSelector;->getCertificate()Ljava/security/cert/X509Certificate;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/security/cert/X509Certificate;->getSubjectX500Principal()Ljavax/security/auth/x500/X500Principal;
+
+    move-result-object v1
+
+    const-string v2, "RFC1779"
+
+    invoke-virtual {v1, v2}, Ljavax/security/auth/x500/X500Principal;->getName(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p1}, Ljava/security/cert/X509CertSelector;->getCertificate()Ljava/security/cert/X509Certificate;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/security/cert/X509Certificate;->getSerialNumber()Ljava/math/BigInteger;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/math/BigInteger;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    :cond_39
+    const-string p1, "*"
+
+    if-eqz v1, :cond_55
+
+    const/4 v3, 0x0
+
+    :goto_3e
+    array-length v4, p4
+
+    if-ge v3, v4, :cond_55
+
+    aget-object v4, p4, v3
+
+    invoke-direct {p0, v1, v4}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->parseDN(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {p1, v4, p1}, Ll/᩹ܽ֫;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-direct {p0, p3, v4, p2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->search([Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v4
+
+    invoke-virtual {v0, v4}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_3e
+
+    :cond_55
+    if-eqz v2, :cond_70
+
+    iget-object p4, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {p4}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getSearchForSerialNumberIn()Ljava/lang/String;
+
+    move-result-object p4
+
+    if-eqz p4, :cond_70
+
+    iget-object p4, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {p4}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getSearchForSerialNumberIn()Ljava/lang/String;
+
+    move-result-object p4
+
+    invoke-direct {p0, p4}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object p4
+
+    invoke-direct {p0, p4, v2, p2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->search([Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object p4
+
+    invoke-virtual {v0, p4}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    :cond_70
+    if-nez v2, :cond_7b
+
+    if-nez v1, :cond_7b
+
+    invoke-direct {p0, p3, p1, p2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->search([Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    :cond_7b
+    return-object v0
+.end method
+
+.method private connectLDAP()Ljavax/naming/directory/DirContext;
+    .registers 4
+
+    new-instance v0, Ljava/util/Properties;
+
+    invoke-direct {v0}, Ljava/util/Properties;-><init>()V
+
+    const-string v1, "java.naming.factory.initial"
+
+    sget-object v2, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->LDAP_PROVIDER:Ljava/lang/String;
+
+    invoke-virtual {v0, v1, v2}, Ljava/util/Properties;->setProperty(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+
+    const-string v1, "java.naming.batchsize"
+
+    const-string v2, "0"
+
+    invoke-virtual {v0, v1, v2}, Ljava/util/Properties;->setProperty(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+
+    iget-object v1, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v1}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getLdapURL()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "java.naming.provider.url"
+
+    invoke-virtual {v0, v2, v1}, Ljava/util/Properties;->setProperty(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+
+    const-string v1, "java.naming.factory.url.pkgs"
+
+    const-string v2, "com.sun.jndi.url"
+
+    invoke-virtual {v0, v1, v2}, Ljava/util/Properties;->setProperty(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+
+    const-string v1, "java.naming.referral"
+
+    sget-object v2, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->REFERRALS_IGNORE:Ljava/lang/String;
+
+    invoke-virtual {v0, v1, v2}, Ljava/util/Properties;->setProperty(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+
+    const-string v1, "java.naming.security.authentication"
+
+    const-string v2, "none"
+
+    invoke-virtual {v0, v1, v2}, Ljava/util/Properties;->setProperty(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+
+    new-instance v1, Ljavax/naming/directory/InitialDirContext;
+
+    invoke-direct {v1, v0}, Ljavax/naming/directory/InitialDirContext;-><init>(Ljava/util/Hashtable;)V
+
+    return-object v1
+.end method
+
+.method private createAttributeCertificates(Ljava/util/List;Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;)Ljava/util/Set;
+    .registers 7
+
+    new-instance v0, Ljava/util/HashSet;
+
+    invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
+
+    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    new-instance v1, Lorg/bouncycastle/jce/provider/X509AttrCertParser;
+
+    invoke-direct {v1}, Lorg/bouncycastle/jce/provider/X509AttrCertParser;-><init>()V
+
+    :cond_e
+    :goto_e
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_34
+
+    :try_start_14
+    new-instance v2, Ljava/io/ByteArrayInputStream;
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, [B
+
+    invoke-direct {v2, v3}, Ljava/io/ByteArrayInputStream;-><init>([B)V
+
+    invoke-virtual {v1, v2}, Lorg/bouncycastle/jce/provider/X509AttrCertParser;->engineInit(Ljava/io/InputStream;)V
+
+    invoke-virtual {v1}, Lorg/bouncycastle/jce/provider/X509AttrCertParser;->engineRead()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lorg/bouncycastle/x509/X509AttributeCertificate;
+
+    invoke-virtual {p2, v2}, Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;->match(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_e
+
+    invoke-virtual {v0, v2}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    :try_end_31
+    .catch Lorg/bouncycastle/x509/util/StreamParsingException; {:try_start_14 .. :try_end_31} :catch_32
+
+    goto :goto_e
+
+    :catch_32
+    nop
+
+    goto :goto_e
+
+    :cond_34
+    return-object v0
+.end method
+
+.method private createCRLs(Ljava/util/List;Lorg/bouncycastle/x509/X509CRLStoreSelector;)Ljava/util/Set;
+    .registers 7
+
+    new-instance v0, Ljava/util/HashSet;
+
+    invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
+
+    new-instance v1, Lorg/bouncycastle/jce/provider/X509CRLParser;
+
+    invoke-direct {v1}, Lorg/bouncycastle/jce/provider/X509CRLParser;-><init>()V
+
+    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :cond_e
+    :goto_e
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_34
+
+    :try_start_14
+    new-instance v2, Ljava/io/ByteArrayInputStream;
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, [B
+
+    invoke-direct {v2, v3}, Ljava/io/ByteArrayInputStream;-><init>([B)V
+
+    invoke-virtual {v1, v2}, Lorg/bouncycastle/jce/provider/X509CRLParser;->engineInit(Ljava/io/InputStream;)V
+
+    invoke-virtual {v1}, Lorg/bouncycastle/jce/provider/X509CRLParser;->engineRead()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/security/cert/X509CRL;
+
+    invoke-virtual {p2, v2}, Lorg/bouncycastle/x509/X509CRLStoreSelector;->match(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_e
+
+    invoke-virtual {v0, v2}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    :try_end_31
+    .catch Lorg/bouncycastle/x509/util/StreamParsingException; {:try_start_14 .. :try_end_31} :catch_32
+
+    goto :goto_e
+
+    :catch_32
+    nop
+
+    goto :goto_e
+
+    :cond_34
+    return-object v0
+.end method
+
+.method private createCerts(Ljava/util/List;Lorg/bouncycastle/x509/X509CertStoreSelector;)Ljava/util/Set;
+    .registers 7
+
+    new-instance v0, Ljava/util/HashSet;
+
+    invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
+
+    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    new-instance v1, Lorg/bouncycastle/jce/provider/X509CertParser;
+
+    invoke-direct {v1}, Lorg/bouncycastle/jce/provider/X509CertParser;-><init>()V
+
+    :cond_e
+    :goto_e
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_34
+
+    :try_start_14
+    new-instance v2, Ljava/io/ByteArrayInputStream;
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, [B
+
+    invoke-direct {v2, v3}, Ljava/io/ByteArrayInputStream;-><init>([B)V
+
+    invoke-virtual {v1, v2}, Lorg/bouncycastle/jce/provider/X509CertParser;->engineInit(Ljava/io/InputStream;)V
+
+    invoke-virtual {v1}, Lorg/bouncycastle/jce/provider/X509CertParser;->engineRead()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/security/cert/X509Certificate;
+
+    invoke-virtual {p2, v2}, Lorg/bouncycastle/x509/X509CertStoreSelector;->match(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_e
+
+    invoke-virtual {v0, v2}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    :try_end_31
+    .catch Ljava/lang/Exception; {:try_start_14 .. :try_end_31} :catch_32
+
+    goto :goto_e
+
+    :catch_32
+    nop
+
+    goto :goto_e
+
+    :cond_34
+    return-object v0
+.end method
+
+.method private createCrossCertificatePairs(Ljava/util/List;Lorg/bouncycastle/x509/X509CertPairStoreSelector;)Ljava/util/Set;
+    .registers 11
+
+    new-instance v0, Ljava/util/HashSet;
+
+    invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
+
+    const/4 v1, 0x0
+
+    :goto_6
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
+    move-result v2
+
+    if-ge v1, v2, :cond_66
+
+    :try_start_c
+    new-instance v2, Lorg/bouncycastle/jce/provider/X509CertPairParser;
+
+    invoke-direct {v2}, Lorg/bouncycastle/jce/provider/X509CertPairParser;-><init>()V
+
+    new-instance v3, Ljava/io/ByteArrayInputStream;
+
+    invoke-interface {p1, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, [B
+
+    invoke-direct {v3, v4}, Ljava/io/ByteArrayInputStream;-><init>([B)V
+
+    invoke-virtual {v2, v3}, Lorg/bouncycastle/jce/provider/X509CertPairParser;->engineInit(Ljava/io/InputStream;)V
+
+    invoke-virtual {v2}, Lorg/bouncycastle/jce/provider/X509CertPairParser;->engineRead()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lorg/bouncycastle/x509/X509CertificatePair;
+    :try_end_25
+    .catch Lorg/bouncycastle/x509/util/StreamParsingException; {:try_start_c .. :try_end_25} :catch_26
+    .catch Ljava/security/cert/CertificateParsingException; {:try_start_c .. :try_end_25} :catch_63
+    .catch Ljava/io/IOException; {:try_start_c .. :try_end_25} :catch_63
+
+    goto :goto_5a
+
+    :catch_26
+    :try_start_26
+    invoke-interface {p1, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, [B
+
+    add-int/lit8 v3, v1, 0x1
+
+    invoke-interface {p1, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, [B
+
+    new-instance v5, Lorg/bouncycastle/x509/X509CertificatePair;
+
+    new-instance v6, Lorg/bouncycastle/asn1/x509/CertificatePair;
+
+    new-instance v7, Lorg/bouncycastle/asn1/ASN1InputStream;
+
+    invoke-direct {v7, v2}, Lorg/bouncycastle/asn1/ASN1InputStream;-><init>([B)V
+
+    invoke-virtual {v7}, Lorg/bouncycastle/asn1/ASN1InputStream;->readObject()Lorg/bouncycastle/asn1/ASN1Primitive;
+
+    move-result-object v2
+
+    invoke-static {v2}, Lorg/bouncycastle/asn1/x509/Certificate;->getInstance(Ljava/lang/Object;)Lorg/bouncycastle/asn1/x509/Certificate;
+
+    move-result-object v2
+
+    new-instance v7, Lorg/bouncycastle/asn1/ASN1InputStream;
+
+    invoke-direct {v7, v4}, Lorg/bouncycastle/asn1/ASN1InputStream;-><init>([B)V
+
+    invoke-virtual {v7}, Lorg/bouncycastle/asn1/ASN1InputStream;->readObject()Lorg/bouncycastle/asn1/ASN1Primitive;
+
+    move-result-object v4
+
+    invoke-static {v4}, Lorg/bouncycastle/asn1/x509/Certificate;->getInstance(Ljava/lang/Object;)Lorg/bouncycastle/asn1/x509/Certificate;
+
+    move-result-object v4
+
+    invoke-direct {v6, v2, v4}, Lorg/bouncycastle/asn1/x509/CertificatePair;-><init>(Lorg/bouncycastle/asn1/x509/Certificate;Lorg/bouncycastle/asn1/x509/Certificate;)V
+
+    invoke-direct {v5, v6}, Lorg/bouncycastle/x509/X509CertificatePair;-><init>(Lorg/bouncycastle/asn1/x509/CertificatePair;)V
+
+    move v1, v3
+
+    move-object v2, v5
+
+    :goto_5a
+    invoke-virtual {p2, v2}, Lorg/bouncycastle/x509/X509CertPairStoreSelector;->match(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_63
+
+    invoke-virtual {v0, v2}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    :try_end_63
+    .catch Ljava/security/cert/CertificateParsingException; {:try_start_26 .. :try_end_63} :catch_63
+    .catch Ljava/io/IOException; {:try_start_26 .. :try_end_63} :catch_63
+
+    :catch_63
+    :cond_63
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_6
+
+    :cond_66
+    return-object v0
+.end method
+
+.method private crossCertificatePairSubjectSearch(Lorg/bouncycastle/x509/X509CertPairStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+    .registers 9
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-virtual {p1}, Lorg/bouncycastle/x509/X509CertPairStoreSelector;->getForwardSelector()Lorg/bouncycastle/x509/X509CertStoreSelector;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_14
+
+    invoke-virtual {p1}, Lorg/bouncycastle/x509/X509CertPairStoreSelector;->getForwardSelector()Lorg/bouncycastle/x509/X509CertStoreSelector;
+
+    move-result-object v1
+
+    invoke-direct {p0, v1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->getSubjectAsString(Lorg/bouncycastle/x509/X509CertStoreSelector;)Ljava/lang/String;
+
+    move-result-object v1
+
+    goto :goto_15
+
+    :cond_14
+    const/4 v1, 0x0
+
+    :goto_15
+    invoke-virtual {p1}, Lorg/bouncycastle/x509/X509CertPairStoreSelector;->getCertPair()Lorg/bouncycastle/x509/X509CertificatePair;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_37
+
+    invoke-virtual {p1}, Lorg/bouncycastle/x509/X509CertPairStoreSelector;->getCertPair()Lorg/bouncycastle/x509/X509CertificatePair;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Lorg/bouncycastle/x509/X509CertificatePair;->getForward()Ljava/security/cert/X509Certificate;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_37
+
+    invoke-virtual {p1}, Lorg/bouncycastle/x509/X509CertPairStoreSelector;->getCertPair()Lorg/bouncycastle/x509/X509CertificatePair;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lorg/bouncycastle/x509/X509CertificatePair;->getForward()Ljava/security/cert/X509Certificate;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/security/cert/X509Certificate;->getSubjectX500Principal()Ljavax/security/auth/x500/X500Principal;
+
+    move-result-object p1
+
+    const-string v1, "RFC1779"
+
+    invoke-virtual {p1, v1}, Ljavax/security/auth/x500/X500Principal;->getName(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    :cond_37
+    const-string p1, "*"
+
+    if-eqz v1, :cond_53
+
+    const/4 v2, 0x0
+
+    :goto_3c
+    array-length v3, p4
+
+    if-ge v2, v3, :cond_53
+
+    aget-object v3, p4, v2
+
+    invoke-direct {p0, v1, v3}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->parseDN(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {p1, v3, p1}, Ll/᩹ܽ֫;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-direct {p0, p3, v3, p2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->search([Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v3
+
+    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_3c
+
+    :cond_53
+    if-nez v1, :cond_5c
+
+    invoke-direct {p0, p3, p1, p2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->search([Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    :cond_5c
+    return-object v0
+.end method
+
+.method private getCertificateIssuer(Ljava/security/cert/X509Certificate;)Ljavax/security/auth/x500/X500Principal;
+    .registers 2
+
+    invoke-virtual {p1}, Ljava/security/cert/X509Certificate;->getIssuerX500Principal()Ljavax/security/auth/x500/X500Principal;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method private getFromCache(Ljava/lang/String;)Ljava/util/List;
+    .registers 9
+
+    iget-object v0, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->cacheMap:Ljava/util/Map;
+
+    invoke-interface {v0, p1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/util/List;
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    const/4 v2, 0x0
+
+    if-eqz p1, :cond_2a
+
+    const/4 v3, 0x0
+
+    invoke-interface {p1, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ljava/sql/Date;
+
+    invoke-virtual {v3}, Ljava/util/Date;->getTime()J
+
+    move-result-wide v3
+
+    sget-wide v5, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->lifeTime:J
+
+    sub-long/2addr v0, v5
+
+    cmp-long v5, v3, v0
+
+    if-gez v5, :cond_22
+
+    return-object v2
+
+    :cond_22
+    const/4 v0, 0x1
+
+    invoke-interface {p1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/util/List;
+
+    return-object p1
+
+    :cond_2a
+    return-object v2
+.end method
+
+.method private getSubjectAsString(Lorg/bouncycastle/x509/X509CertStoreSelector;)Ljava/lang/String;
+    .registers 5
+
+    :try_start_0
+    invoke-virtual {p1}, Ljava/security/cert/X509CertSelector;->getSubjectAsBytes()[B
+
+    move-result-object p1
+
+    if-eqz p1, :cond_12
+
+    new-instance v0, Ljavax/security/auth/x500/X500Principal;
+
+    invoke-direct {v0, p1}, Ljavax/security/auth/x500/X500Principal;-><init>([B)V
+
+    const-string p1, "RFC1779"
+
+    invoke-virtual {v0, p1}, Ljavax/security/auth/x500/X500Principal;->getName(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+    :try_end_11
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_11} :catch_14
+
+    return-object p1
+
+    :cond_12
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :catch_14
+    move-exception p1
+
+    new-instance v0, Lorg/bouncycastle/util/StoreException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "exception processing name: "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {p1, v1}, Ll/ۨۜۢ;->֫(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1, p1}, Lorg/bouncycastle/util/StoreException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw v0
+.end method
+
+.method private parseDN(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .registers 7
+
+    invoke-static {p1}, Lorg/bouncycastle/util/Strings;->toLowerCase(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-static {p2}, Lorg/bouncycastle/util/Strings;->toLowerCase(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "="
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->indexOf(Ljava/lang/String;)I
+
+    move-result v0
+
+    const/4 v1, -0x1
+
+    if-ne v0, v1, :cond_23
+
+    const-string p1, ""
+
+    return-object p1
+
+    :cond_23
+    invoke-virtual {p2}, Ljava/lang/String;->length()I
+
+    move-result p2
+
+    add-int/2addr p2, v0
+
+    invoke-virtual {p1, p2}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    const/16 p2, 0x2c
+
+    invoke-virtual {p1, p2}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v0
+
+    if-ne v0, v1, :cond_35
+
+    goto :goto_47
+
+    :cond_35
+    :goto_35
+    add-int/lit8 v2, v0, -0x1
+
+    invoke-virtual {p1, v2}, Ljava/lang/String;->charAt(I)C
+
+    move-result v2
+
+    const/16 v3, 0x5c
+
+    if-ne v2, v3, :cond_4c
+
+    add-int/lit8 v0, v0, 0x1
+
+    invoke-virtual {p1, p2, v0}, Ljava/lang/String;->indexOf(II)I
+
+    move-result v0
+
+    if-ne v0, v1, :cond_35
+
+    :goto_47
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    goto :goto_35
+
+    :cond_4c
+    const/4 p2, 0x0
+
+    invoke-virtual {p1, p2, v0}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object p1
+
+    const/16 v0, 0x3d
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    add-int/2addr v0, v1
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p1, p2}, Ljava/lang/String;->charAt(I)C
+
+    move-result v0
+
+    const/16 v2, 0x20
+
+    if-ne v0, v2, :cond_69
+
+    invoke-virtual {p1, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    :cond_69
+    const-string v0, "\""
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_75
+
+    invoke-virtual {p1, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    :cond_75
+    invoke-virtual {p1, v0}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_7f
+
+    invoke-static {v1, p2, p1}, Ll/۠ۖۙ;->֫(IILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    :cond_7f
+    return-object p1
+.end method
+
+.method private search([Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+    .registers 13
+
+    const-string v0, "(|"
+
+    const-string v1, "("
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    const-string v4, ""
+
+    const-string v5, ")"
+
+    if-nez p1, :cond_e
+
+    move-object p1, v3
+
+    goto :goto_3c
+
+    :cond_e
+    const-string v6, "**"
+
+    invoke-virtual {p2, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_18
+
+    const-string p2, "*"
+
+    :cond_18
+    const/4 v6, 0x0
+
+    move-object v7, v4
+
+    :goto_1a
+    array-length v8, p1
+
+    if-ge v6, v8, :cond_38
+
+    invoke-static {v7, v1}, Ll/᩸ܿ۫;->֫(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v7
+
+    aget-object v8, p1, v6
+
+    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v8, "="
+
+    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v7
+
+    add-int/lit8 v6, v6, 0x1
+
+    goto :goto_1a
+
+    :cond_38
+    invoke-static {v0, v7, v5}, Ll/᩹ܽ֫;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    :goto_3c
+    move-object p2, v4
+
+    :goto_3d
+    array-length v6, p3
+
+    if-ge v2, v6, :cond_4f
+
+    invoke-static {p2, v1}, Ll/᩸ܿ۫;->֫(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p2
+
+    aget-object v6, p3, v2
+
+    const-string v7, "=*)"
+
+    invoke-static {p2, v6, v7}, Ll/᩷᩻ۙ;->֫(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_3d
+
+    :cond_4f
+    invoke-static {v0, p2, v5}, Ll/᩹ܽ֫;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    const-string v0, "(&"
+
+    invoke-static {v0, p1, v4, p2, v5}, Ll/᩸ܿ۫;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    if-nez p1, :cond_5c
+
+    goto :goto_5d
+
+    :cond_5c
+    move-object p2, v0
+
+    :goto_5d
+    invoke-direct {p0, p2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->getFromCache(Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_64
+
+    return-object p1
+
+    :cond_64
+    new-instance p1, Ljava/util/ArrayList;
+
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    :try_start_69
+    invoke-direct {p0}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->connectLDAP()Ljavax/naming/directory/DirContext;
+
+    move-result-object v3
+
+    new-instance v0, Ljavax/naming/directory/SearchControls;
+
+    invoke-direct {v0}, Ljavax/naming/directory/SearchControls;-><init>()V
+
+    const/4 v1, 0x2
+
+    invoke-virtual {v0, v1}, Ljavax/naming/directory/SearchControls;->setSearchScope(I)V
+
+    const-wide/16 v1, 0x0
+
+    invoke-virtual {v0, v1, v2}, Ljavax/naming/directory/SearchControls;->setCountLimit(J)V
+
+    invoke-virtual {v0, p3}, Ljavax/naming/directory/SearchControls;->setReturningAttributes([Ljava/lang/String;)V
+
+    iget-object p3, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {p3}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getBaseDN()Ljava/lang/String;
+
+    move-result-object p3
+
+    invoke-interface {v3, p3, p2, v0}, Ljavax/naming/directory/DirContext;->search(Ljava/lang/String;Ljava/lang/String;Ljavax/naming/directory/SearchControls;)Ljavax/naming/NamingEnumeration;
+
+    move-result-object p3
+
+    :cond_88
+    invoke-interface {p3}, Ljavax/naming/NamingEnumeration;->hasMoreElements()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_b4
+
+    invoke-interface {p3}, Ljavax/naming/NamingEnumeration;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljavax/naming/directory/SearchResult;
+
+    invoke-virtual {v0}, Ljavax/naming/directory/SearchResult;->getAttributes()Ljavax/naming/directory/Attributes;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ljavax/naming/directory/Attributes;->getAll()Ljavax/naming/NamingEnumeration;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ljavax/naming/NamingEnumeration;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljavax/naming/directory/Attribute;
+
+    invoke-interface {v0}, Ljavax/naming/directory/Attribute;->getAll()Ljavax/naming/NamingEnumeration;
+
+    move-result-object v0
+
+    :goto_a6
+    invoke-interface {v0}, Ljavax/naming/NamingEnumeration;->hasMore()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_88
+
+    invoke-interface {v0}, Ljavax/naming/NamingEnumeration;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_a6
+
+    :cond_b4
+    invoke-direct {p0, p2, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->addToCache(Ljava/lang/String;Ljava/util/List;)V
+    :try_end_b7
+    .catch Ljavax/naming/NamingException; {:try_start_69 .. :try_end_b7} :catch_c2
+    .catchall {:try_start_69 .. :try_end_b7} :catchall_bb
+
+    :try_start_b7
+    invoke-interface {v3}, Ljavax/naming/directory/DirContext;->close()V
+    :try_end_ba
+    .catch Ljava/lang/Exception; {:try_start_b7 .. :try_end_ba} :catch_c7
+
+    return-object p1
+
+    :catchall_bb
+    move-exception p1
+
+    if-eqz v3, :cond_c1
+
+    :try_start_be
+    invoke-interface {v3}, Ljavax/naming/directory/DirContext;->close()V
+    :try_end_c1
+    .catch Ljava/lang/Exception; {:try_start_be .. :try_end_c1} :catch_c1
+
+    :catch_c1
+    :cond_c1
+    throw p1
+
+    :catch_c2
+    if-eqz v3, :cond_c7
+
+    :try_start_c4
+    invoke-interface {v3}, Ljavax/naming/directory/DirContext;->close()V
+    :try_end_c7
+    .catch Ljava/lang/Exception; {:try_start_c4 .. :try_end_c7} :catch_c7
+
+    :catch_c7
+    :cond_c7
+    return-object p1
+.end method
+
+.method private splitString(Ljava/lang/String;)[Ljava/lang/String;
+    .registers 3
+
+    const-string v0, "\\s+"
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+
+# virtual methods
+.method public getAACertificates(Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;)Ljava/util/Collection;
+    .registers 7
+
+    iget-object v0, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v0}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getAACertificateAttribute()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v1}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getLdapAACertificateAttributeName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {p0, v1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v2}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getAACertificateSubjectAttributeName()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, p1, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->attrCertSubjectSerialSearch(Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v3
+
+    invoke-direct {p0, v3, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createAttributeCertificates(Ljava/util/List;Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;)Ljava/util/Set;
+
+    move-result-object v3
+
+    invoke-interface {v3}, Ljava/util/Set;->size()I
+
+    move-result v4
+
+    if-nez v4, :cond_3c
+
+    new-instance v4, Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;
+
+    invoke-direct {v4}, Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;-><init>()V
+
+    invoke-direct {p0, v4, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->attrCertSubjectSerialSearch(Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createAttributeCertificates(Ljava/util/List;Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;)Ljava/util/Set;
+
+    move-result-object p1
+
+    invoke-interface {v3, p1}, Ljava/util/Set;->addAll(Ljava/util/Collection;)Z
+
+    :cond_3c
+    return-object v3
+.end method
+
+.method public getAttributeAuthorityRevocationLists(Lorg/bouncycastle/x509/X509CRLStoreSelector;)Ljava/util/Collection;
+    .registers 7
+
+    iget-object v0, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v0}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getAttributeAuthorityRevocationListAttribute()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v1}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getLdapAttributeAuthorityRevocationListAttributeName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {p0, v1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v2}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getAttributeAuthorityRevocationListIssuerAttributeName()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, p1, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->cRLIssuerSearch(Lorg/bouncycastle/x509/X509CRLStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v3
+
+    invoke-direct {p0, v3, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createCRLs(Ljava/util/List;Lorg/bouncycastle/x509/X509CRLStoreSelector;)Ljava/util/Set;
+
+    move-result-object v3
+
+    invoke-interface {v3}, Ljava/util/Set;->size()I
+
+    move-result v4
+
+    if-nez v4, :cond_3c
+
+    new-instance v4, Lorg/bouncycastle/x509/X509CRLStoreSelector;
+
+    invoke-direct {v4}, Lorg/bouncycastle/x509/X509CRLStoreSelector;-><init>()V
+
+    invoke-direct {p0, v4, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->cRLIssuerSearch(Lorg/bouncycastle/x509/X509CRLStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createCRLs(Ljava/util/List;Lorg/bouncycastle/x509/X509CRLStoreSelector;)Ljava/util/Set;
+
+    move-result-object p1
+
+    invoke-interface {v3, p1}, Ljava/util/Set;->addAll(Ljava/util/Collection;)Z
+
+    :cond_3c
+    return-object v3
+.end method
+
+.method public getAttributeCertificateAttributes(Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;)Ljava/util/Collection;
+    .registers 7
+
+    iget-object v0, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v0}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getAttributeCertificateAttributeAttribute()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v1}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getLdapAttributeCertificateAttributeAttributeName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {p0, v1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v2}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getAttributeCertificateAttributeSubjectAttributeName()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, p1, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->attrCertSubjectSerialSearch(Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v3
+
+    invoke-direct {p0, v3, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createAttributeCertificates(Ljava/util/List;Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;)Ljava/util/Set;
+
+    move-result-object v3
+
+    invoke-interface {v3}, Ljava/util/Set;->size()I
+
+    move-result v4
+
+    if-nez v4, :cond_3c
+
+    new-instance v4, Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;
+
+    invoke-direct {v4}, Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;-><init>()V
+
+    invoke-direct {p0, v4, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->attrCertSubjectSerialSearch(Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createAttributeCertificates(Ljava/util/List;Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;)Ljava/util/Set;
+
+    move-result-object p1
+
+    invoke-interface {v3, p1}, Ljava/util/Set;->addAll(Ljava/util/Collection;)Z
+
+    :cond_3c
+    return-object v3
+.end method
+
+.method public getAttributeCertificateRevocationLists(Lorg/bouncycastle/x509/X509CRLStoreSelector;)Ljava/util/Collection;
+    .registers 7
+
+    iget-object v0, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v0}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getAttributeCertificateRevocationListAttribute()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v1}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getLdapAttributeCertificateRevocationListAttributeName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {p0, v1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v2}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getAttributeCertificateRevocationListIssuerAttributeName()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, p1, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->cRLIssuerSearch(Lorg/bouncycastle/x509/X509CRLStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v3
+
+    invoke-direct {p0, v3, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createCRLs(Ljava/util/List;Lorg/bouncycastle/x509/X509CRLStoreSelector;)Ljava/util/Set;
+
+    move-result-object v3
+
+    invoke-interface {v3}, Ljava/util/Set;->size()I
+
+    move-result v4
+
+    if-nez v4, :cond_3c
+
+    new-instance v4, Lorg/bouncycastle/x509/X509CRLStoreSelector;
+
+    invoke-direct {v4}, Lorg/bouncycastle/x509/X509CRLStoreSelector;-><init>()V
+
+    invoke-direct {p0, v4, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->cRLIssuerSearch(Lorg/bouncycastle/x509/X509CRLStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createCRLs(Ljava/util/List;Lorg/bouncycastle/x509/X509CRLStoreSelector;)Ljava/util/Set;
+
+    move-result-object p1
+
+    invoke-interface {v3, p1}, Ljava/util/Set;->addAll(Ljava/util/Collection;)Z
+
+    :cond_3c
+    return-object v3
+.end method
+
+.method public getAttributeDescriptorCertificates(Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;)Ljava/util/Collection;
+    .registers 7
+
+    iget-object v0, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v0}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getAttributeDescriptorCertificateAttribute()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v1}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getLdapAttributeDescriptorCertificateAttributeName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {p0, v1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v2}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getAttributeDescriptorCertificateSubjectAttributeName()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, p1, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->attrCertSubjectSerialSearch(Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v3
+
+    invoke-direct {p0, v3, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createAttributeCertificates(Ljava/util/List;Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;)Ljava/util/Set;
+
+    move-result-object v3
+
+    invoke-interface {v3}, Ljava/util/Set;->size()I
+
+    move-result v4
+
+    if-nez v4, :cond_3c
+
+    new-instance v4, Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;
+
+    invoke-direct {v4}, Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;-><init>()V
+
+    invoke-direct {p0, v4, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->attrCertSubjectSerialSearch(Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createAttributeCertificates(Ljava/util/List;Lorg/bouncycastle/x509/X509AttributeCertStoreSelector;)Ljava/util/Set;
+
+    move-result-object p1
+
+    invoke-interface {v3, p1}, Ljava/util/Set;->addAll(Ljava/util/Collection;)Z
+
+    :cond_3c
+    return-object v3
+.end method
+
+.method public getAuthorityRevocationLists(Lorg/bouncycastle/x509/X509CRLStoreSelector;)Ljava/util/Collection;
+    .registers 7
+
+    iget-object v0, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v0}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getAuthorityRevocationListAttribute()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v1}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getLdapAuthorityRevocationListAttributeName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {p0, v1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v2}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getAuthorityRevocationListIssuerAttributeName()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, p1, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->cRLIssuerSearch(Lorg/bouncycastle/x509/X509CRLStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v3
+
+    invoke-direct {p0, v3, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createCRLs(Ljava/util/List;Lorg/bouncycastle/x509/X509CRLStoreSelector;)Ljava/util/Set;
+
+    move-result-object v3
+
+    invoke-interface {v3}, Ljava/util/Set;->size()I
+
+    move-result v4
+
+    if-nez v4, :cond_3c
+
+    new-instance v4, Lorg/bouncycastle/x509/X509CRLStoreSelector;
+
+    invoke-direct {v4}, Lorg/bouncycastle/x509/X509CRLStoreSelector;-><init>()V
+
+    invoke-direct {p0, v4, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->cRLIssuerSearch(Lorg/bouncycastle/x509/X509CRLStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createCRLs(Ljava/util/List;Lorg/bouncycastle/x509/X509CRLStoreSelector;)Ljava/util/Set;
+
+    move-result-object p1
+
+    invoke-interface {v3, p1}, Ljava/util/Set;->addAll(Ljava/util/Collection;)Z
+
+    :cond_3c
+    return-object v3
+.end method
+
+.method public getCACertificates(Lorg/bouncycastle/x509/X509CertStoreSelector;)Ljava/util/Collection;
+    .registers 7
+
+    iget-object v0, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v0}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getCACertificateAttribute()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v1}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getLdapCACertificateAttributeName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {p0, v1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v2}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getCACertificateSubjectAttributeName()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, p1, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->certSubjectSerialSearch(Lorg/bouncycastle/x509/X509CertStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v3
+
+    invoke-direct {p0, v3, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createCerts(Ljava/util/List;Lorg/bouncycastle/x509/X509CertStoreSelector;)Ljava/util/Set;
+
+    move-result-object v3
+
+    invoke-interface {v3}, Ljava/util/Set;->size()I
+
+    move-result v4
+
+    if-nez v4, :cond_3c
+
+    new-instance v4, Lorg/bouncycastle/x509/X509CertStoreSelector;
+
+    invoke-direct {v4}, Lorg/bouncycastle/x509/X509CertStoreSelector;-><init>()V
+
+    invoke-direct {p0, v4, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->certSubjectSerialSearch(Lorg/bouncycastle/x509/X509CertStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createCerts(Ljava/util/List;Lorg/bouncycastle/x509/X509CertStoreSelector;)Ljava/util/Set;
+
+    move-result-object p1
+
+    invoke-interface {v3, p1}, Ljava/util/Set;->addAll(Ljava/util/Collection;)Z
+
+    :cond_3c
+    return-object v3
+.end method
+
+.method public getCertificateRevocationLists(Lorg/bouncycastle/x509/X509CRLStoreSelector;)Ljava/util/Collection;
+    .registers 7
+
+    iget-object v0, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v0}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getCertificateRevocationListAttribute()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v1}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getLdapCertificateRevocationListAttributeName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {p0, v1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v2}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getCertificateRevocationListIssuerAttributeName()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, p1, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->cRLIssuerSearch(Lorg/bouncycastle/x509/X509CRLStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v3
+
+    invoke-direct {p0, v3, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createCRLs(Ljava/util/List;Lorg/bouncycastle/x509/X509CRLStoreSelector;)Ljava/util/Set;
+
+    move-result-object v3
+
+    invoke-interface {v3}, Ljava/util/Set;->size()I
+
+    move-result v4
+
+    if-nez v4, :cond_3c
+
+    new-instance v4, Lorg/bouncycastle/x509/X509CRLStoreSelector;
+
+    invoke-direct {v4}, Lorg/bouncycastle/x509/X509CRLStoreSelector;-><init>()V
+
+    invoke-direct {p0, v4, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->cRLIssuerSearch(Lorg/bouncycastle/x509/X509CRLStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createCRLs(Ljava/util/List;Lorg/bouncycastle/x509/X509CRLStoreSelector;)Ljava/util/Set;
+
+    move-result-object p1
+
+    invoke-interface {v3, p1}, Ljava/util/Set;->addAll(Ljava/util/Collection;)Z
+
+    :cond_3c
+    return-object v3
+.end method
+
+.method public getCrossCertificatePairs(Lorg/bouncycastle/x509/X509CertPairStoreSelector;)Ljava/util/Collection;
+    .registers 8
+
+    iget-object v0, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v0}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getCrossCertificateAttribute()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v1}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getLdapCrossCertificateAttributeName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {p0, v1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v2}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getCrossCertificateSubjectAttributeName()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, p1, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->crossCertificatePairSubjectSearch(Lorg/bouncycastle/x509/X509CertPairStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v3
+
+    invoke-direct {p0, v3, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createCrossCertificatePairs(Ljava/util/List;Lorg/bouncycastle/x509/X509CertPairStoreSelector;)Ljava/util/Set;
+
+    move-result-object v3
+
+    invoke-interface {v3}, Ljava/util/Set;->size()I
+
+    move-result v4
+
+    if-nez v4, :cond_47
+
+    new-instance v4, Lorg/bouncycastle/x509/X509CertStoreSelector;
+
+    invoke-direct {v4}, Lorg/bouncycastle/x509/X509CertStoreSelector;-><init>()V
+
+    new-instance v5, Lorg/bouncycastle/x509/X509CertPairStoreSelector;
+
+    invoke-direct {v5}, Lorg/bouncycastle/x509/X509CertPairStoreSelector;-><init>()V
+
+    invoke-virtual {v5, v4}, Lorg/bouncycastle/x509/X509CertPairStoreSelector;->setForwardSelector(Lorg/bouncycastle/x509/X509CertStoreSelector;)V
+
+    invoke-virtual {v5, v4}, Lorg/bouncycastle/x509/X509CertPairStoreSelector;->setReverseSelector(Lorg/bouncycastle/x509/X509CertStoreSelector;)V
+
+    invoke-direct {p0, v5, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->crossCertificatePairSubjectSearch(Lorg/bouncycastle/x509/X509CertPairStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createCrossCertificatePairs(Ljava/util/List;Lorg/bouncycastle/x509/X509CertPairStoreSelector;)Ljava/util/Set;
+
+    move-result-object p1
+
+    invoke-interface {v3, p1}, Ljava/util/Set;->addAll(Ljava/util/Collection;)Z
+
+    :cond_47
+    return-object v3
+.end method
+
+.method public getDeltaCertificateRevocationLists(Lorg/bouncycastle/x509/X509CRLStoreSelector;)Ljava/util/Collection;
+    .registers 7
+
+    iget-object v0, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v0}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getDeltaRevocationListAttribute()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v1}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getLdapDeltaRevocationListAttributeName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {p0, v1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v2}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getDeltaRevocationListIssuerAttributeName()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, p1, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->cRLIssuerSearch(Lorg/bouncycastle/x509/X509CRLStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v3
+
+    invoke-direct {p0, v3, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createCRLs(Ljava/util/List;Lorg/bouncycastle/x509/X509CRLStoreSelector;)Ljava/util/Set;
+
+    move-result-object v3
+
+    invoke-interface {v3}, Ljava/util/Set;->size()I
+
+    move-result v4
+
+    if-nez v4, :cond_3c
+
+    new-instance v4, Lorg/bouncycastle/x509/X509CRLStoreSelector;
+
+    invoke-direct {v4}, Lorg/bouncycastle/x509/X509CRLStoreSelector;-><init>()V
+
+    invoke-direct {p0, v4, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->cRLIssuerSearch(Lorg/bouncycastle/x509/X509CRLStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createCRLs(Ljava/util/List;Lorg/bouncycastle/x509/X509CRLStoreSelector;)Ljava/util/Set;
+
+    move-result-object p1
+
+    invoke-interface {v3, p1}, Ljava/util/Set;->addAll(Ljava/util/Collection;)Z
+
+    :cond_3c
+    return-object v3
+.end method
+
+.method public getUserCertificates(Lorg/bouncycastle/x509/X509CertStoreSelector;)Ljava/util/Collection;
+    .registers 7
+
+    iget-object v0, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v0}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getUserCertificateAttribute()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v1}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getLdapUserCertificateAttributeName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {p0, v1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->params:Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;
+
+    invoke-virtual {v2}, Lorg/bouncycastle/jce/X509LDAPCertStoreParameters;->getUserCertificateSubjectAttributeName()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->splitString(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {p0, p1, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->certSubjectSerialSearch(Lorg/bouncycastle/x509/X509CertStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v3
+
+    invoke-direct {p0, v3, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createCerts(Ljava/util/List;Lorg/bouncycastle/x509/X509CertStoreSelector;)Ljava/util/Set;
+
+    move-result-object v3
+
+    invoke-interface {v3}, Ljava/util/Set;->size()I
+
+    move-result v4
+
+    if-nez v4, :cond_3c
+
+    new-instance v4, Lorg/bouncycastle/x509/X509CertStoreSelector;
+
+    invoke-direct {v4}, Lorg/bouncycastle/x509/X509CertStoreSelector;-><init>()V
+
+    invoke-direct {p0, v4, v0, v1, v2}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->certSubjectSerialSearch(Lorg/bouncycastle/x509/X509CertStoreSelector;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0, p1}, Lorg/bouncycastle/x509/util/LDAPStoreHelper;->createCerts(Ljava/util/List;Lorg/bouncycastle/x509/X509CertStoreSelector;)Ljava/util/Set;
+
+    move-result-object p1
+
+    invoke-interface {v3, p1}, Ljava/util/Set;->addAll(Ljava/util/Collection;)Z
+
+    :cond_3c
+    return-object v3
+.end method

@@ -1,0 +1,307 @@
+.class public final Ll/ܺۗۚ;
+.super Ll/ۢᩴۚ;
+.source "K1HS"
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;)V
+    .registers 2
+
+    invoke-direct {p0}, Ll/ۢᩴۚ;-><init>()V
+
+    iput-object p1, p0, Ll/ۢᩴۚ;->᩶:Ljava/lang/Object;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final clone()Ljava/lang/Object;
+    .registers 2
+
+    invoke-super {p0}, Ll/֡ᩴۚ;->clone()Ll/֡ᩴۚ;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ܺۗۚ;
+
+    return-object v0
+.end method
+
+.method public final clone()Ll/֡ᩴۚ;
+    .registers 2
+
+    invoke-super {p0}, Ll/֡ᩴۚ;->clone()Ll/֡ᩴۚ;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ܺۗۚ;
+
+    return-object v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/֡ᩴۚ;->֡()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֨(Ljava/lang/Appendable;ILl/ᩳۗۚ;)V
+    .registers 4
+
+    return-void
+.end method
+
+.method public final ֫(Ljava/lang/Appendable;ILl/ᩳۗۚ;)V
+    .registers 6
+
+    invoke-virtual {p3}, Ll/ᩳۗۚ;->ܿ()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_20
+
+    iget v0, p0, Ll/֡ᩴۚ;->ۗ:I
+
+    if-nez v0, :cond_20
+
+    iget-object v0, p0, Ll/֡ᩴۚ;->᩹:Ll/֡ᩴۚ;
+
+    instance-of v1, v0, Ll/᩵ᩴۚ;
+
+    if-eqz v1, :cond_20
+
+    check-cast v0, Ll/᩵ᩴۚ;
+
+    invoke-virtual {v0}, Ll/᩵ᩴۚ;->ܿ֫()Ll/ۚ᩶ۚ;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ll/ۚ᩶ۚ;->֫()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1d
+
+    goto :goto_20
+
+    :cond_1d
+    invoke-static {p1, p2, p3}, Ll/֡ᩴۚ;->ۡ(Ljava/lang/Appendable;ILl/ᩳۗۚ;)V
+
+    :cond_20
+    :goto_20
+    const-string p2, "<!--"
+
+    invoke-interface {p1, p2}, Ljava/lang/Appendable;->append(Ljava/lang/CharSequence;)Ljava/lang/Appendable;
+
+    move-result-object p1
+
+    invoke-virtual {p0}, Ll/ۢᩴۚ;->ᩴ()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-interface {p1, p2}, Ljava/lang/Appendable;->append(Ljava/lang/CharSequence;)Ljava/lang/Appendable;
+
+    move-result-object p1
+
+    const-string p2, "-->"
+
+    invoke-interface {p1, p2}, Ljava/lang/Appendable;->append(Ljava/lang/CharSequence;)Ljava/lang/Appendable;
+
+    return-void
+.end method
+
+.method public final ۠()Ll/ۚᩴۚ;
+    .registers 7
+
+    invoke-virtual {p0}, Ll/ۢᩴۚ;->ᩴ()Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v1, 0x1
+
+    invoke-static {v1, v1, v0}, Ll/۠ۖۙ;->֫(IILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/lang/String;->length()I
+
+    move-result v3
+
+    const-string v4, "!"
+
+    if-le v3, v1, :cond_20
+
+    invoke-virtual {v2, v4}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_78
+
+    const-string v1, "?"
+
+    invoke-virtual {v2, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_20
+
+    goto :goto_78
+
+    :cond_20
+    const-string v1, "<"
+
+    const-string v3, ">"
+
+    invoke-static {v1, v2, v3}, Ll/᩹ܽ֫;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    new-instance v2, Ll/᩺᩶ۚ;
+
+    new-instance v3, Ll/ۛᩴۚ;
+
+    invoke-direct {v3}, Ll/ۛᩴۚ;-><init>()V
+
+    invoke-direct {v2, v3}, Ll/᩺᩶ۚ;-><init>(Ll/ᩳۧۚ;)V
+
+    invoke-virtual {v2}, Ll/᩺᩶ۚ;->ۙ()V
+
+    invoke-super {p0}, Ll/ۢᩴۚ;->֨()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v1, v3}, Ll/᩺᩶ۚ;->֫(Ljava/lang/String;Ljava/lang/String;)Ll/֫ᩴۚ;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ll/֫ᩴۚ;->᩻֫()Ll/᩵ᩴۚ;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ll/᩵ᩴۚ;->ۘ()Ll/ۖۘۚ;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/util/AbstractCollection;->size()I
+
+    move-result v2
+
+    if-lez v2, :cond_78
+
+    invoke-virtual {v1}, Ll/֫ᩴۚ;->᩻֫()Ll/᩵ᩴۚ;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ll/᩵ᩴۚ;->ᩴ()Ll/᩵ᩴۚ;
+
+    move-result-object v2
+
+    new-instance v3, Ll/ۚᩴۚ;
+
+    invoke-static {v1}, Ll/ܰᩴۚ;->֫(Ll/֡ᩴۚ;)Ll/᩺᩶ۚ;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ll/᩺᩶ۚ;->ۙ()Ll/ۖ᩶ۚ;
+
+    move-result-object v1
+
+    invoke-virtual {v2}, Ll/᩵ᩴۚ;->۫֫()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v1, v5}, Ll/ۖ᩶ۚ;->֨(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v4}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v0
+
+    invoke-direct {v3, v1, v0}, Ll/ۚᩴۚ;-><init>(Ljava/lang/String;Z)V
+
+    invoke-virtual {v3}, Ll/ۢᩴۚ;->֫()Ll/ۘۗۚ;
+
+    move-result-object v0
+
+    invoke-virtual {v2}, Ll/᩵ᩴۚ;->֫()Ll/ۘۗۚ;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ll/ۘۗۚ;->֫(Ll/ۘۗۚ;)V
+
+    return-object v3
+
+    :cond_78
+    :goto_78
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final bridge synthetic ۡ()I
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ۬()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "#comment"
+
+    return-object v0
+.end method
+
+.method public final ܺ()Z
+    .registers 4
+
+    invoke-virtual {p0}, Ll/ۢᩴۚ;->ᩴ()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    if-le v1, v2, :cond_1c
+
+    const-string v1, "!"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_1b
+
+    const-string v1, "?"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1c
+
+    :cond_1b
+    return v2
+
+    :cond_1c
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ᩵()Ll/֡ᩴۚ;
+    .registers 1
+
+    return-object p0
+.end method

@@ -1,0 +1,691 @@
+.class public final Ll/֫ܿ֨;
+.super Ljava/lang/Object;
+.source "J8M6"
+
+
+# direct methods
+.method public static ֫(Ll/ۗ᩺֫;)Ljava/util/ArrayList;
+    .registers 26
+
+    move-object/from16 v0, p0
+
+    invoke-virtual/range {p0 .. p0}, Ll/ۗ᩺֫;->ۚ()I
+
+    move-result v1
+
+    const/4 v2, 0x0
+
+    if-eqz v1, :cond_b
+
+    goto/16 :goto_1b5
+
+    :cond_b
+    const/4 v1, 0x7
+
+    invoke-virtual {v0, v1}, Ll/ۗ᩺֫;->᩵(I)V
+
+    invoke-virtual/range {p0 .. p0}, Ll/ۗ᩺֫;->ܶ()I
+
+    move-result v1
+
+    const v3, 0x64666c38
+
+    const/4 v4, 0x1
+
+    if-ne v1, v3, :cond_38
+
+    new-instance v1, Ll/ۗ᩺֫;
+
+    invoke-direct {v1}, Ll/ۗ᩺֫;-><init>()V
+
+    new-instance v3, Ljava/util/zip/Inflater;
+
+    invoke-direct {v3, v4}, Ljava/util/zip/Inflater;-><init>(Z)V
+
+    :try_start_23
+    invoke-static {v0, v1, v3}, Ll/ᩳ᩺֫;->֫(Ll/ۗ᩺֫;Ll/ۗ᩺֫;Ljava/util/zip/Inflater;)Z
+
+    move-result v0
+    :try_end_27
+    .catchall {:try_start_23 .. :try_end_27} :catchall_32
+
+    if-nez v0, :cond_2d
+
+    invoke-virtual {v3}, Ljava/util/zip/Inflater;->end()V
+
+    return-object v2
+
+    :cond_2d
+    invoke-virtual {v3}, Ljava/util/zip/Inflater;->end()V
+
+    move-object v0, v1
+
+    goto :goto_3f
+
+    :catchall_32
+    move-exception v0
+
+    move-object v1, v0
+
+    invoke-virtual {v3}, Ljava/util/zip/Inflater;->end()V
+
+    throw v1
+
+    :cond_38
+    const v3, 0x72617720
+
+    if-eq v1, v3, :cond_3f
+
+    goto/16 :goto_1b5
+
+    :cond_3f
+    :goto_3f
+    new-instance v1, Ljava/util/ArrayList;
+
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-virtual {v0}, Ll/ۗ᩺֫;->۟()I
+
+    move-result v3
+
+    invoke-virtual {v0}, Ll/ۗ᩺֫;->ۙ()I
+
+    move-result v4
+
+    :goto_4c
+    if-ge v3, v4, :cond_1b7
+
+    invoke-virtual {v0}, Ll/ۗ᩺֫;->ܶ()I
+
+    move-result v5
+
+    add-int/2addr v5, v3
+
+    if-le v5, v3, :cond_1b5
+
+    if-le v5, v4, :cond_59
+
+    goto/16 :goto_1b5
+
+    :cond_59
+    invoke-virtual {v0}, Ll/ۗ᩺֫;->ܶ()I
+
+    move-result v3
+
+    const v6, 0x6d657368
+
+    if-ne v3, v6, :cond_1a8
+
+    invoke-virtual {v0}, Ll/ۗ᩺֫;->ܶ()I
+
+    move-result v3
+
+    const/16 v6, 0x2710
+
+    if-le v3, v6, :cond_6b
+
+    goto :goto_85
+
+    :cond_6b
+    new-array v6, v3, [F
+
+    const/4 v7, 0x0
+
+    :goto_6e
+    if-ge v7, v3, :cond_7d
+
+    invoke-virtual {v0}, Ll/ۗ᩺֫;->ܶ()I
+
+    move-result v8
+
+    invoke-static {v8}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result v8
+
+    aput v8, v6, v7
+
+    add-int/lit8 v7, v7, 0x1
+
+    goto :goto_6e
+
+    :cond_7d
+    invoke-virtual {v0}, Ll/ۗ᩺֫;->ܶ()I
+
+    move-result v7
+
+    const/16 v8, 0x7d00
+
+    if-le v7, v8, :cond_8b
+
+    :goto_85
+    move-object v12, v0
+
+    move-object v15, v1
+
+    move/from16 p0, v4
+
+    goto/16 :goto_184
+
+    :cond_8b
+    const-wide/high16 v8, 0x4000000000000000L    # 2.0
+
+    invoke-static {v8, v9}, Ljava/lang/Math;->log(D)D
+
+    move-result-wide v10
+
+    int-to-double v12, v3
+
+    mul-double v12, v12, v8
+
+    invoke-static {v12, v13}, Ljava/lang/Math;->log(D)D
+
+    move-result-wide v12
+
+    div-double/2addr v12, v10
+
+    invoke-static {v12, v13}, Ljava/lang/Math;->ceil(D)D
+
+    move-result-wide v12
+
+    double-to-int v12, v12
+
+    new-instance v13, Ll/᩹᩺֫;
+
+    invoke-virtual {v0}, Ll/ۗ᩺֫;->ۡ()[B
+
+    move-result-object v14
+
+    array-length v15, v14
+
+    invoke-direct {v13, v14, v15}, Ll/᩹᩺֫;-><init>([BI)V
+
+    invoke-virtual {v0}, Ll/ۗ᩺֫;->۟()I
+
+    move-result v14
+
+    mul-int/lit8 v14, v14, 0x8
+
+    invoke-virtual {v13, v14}, Ll/᩹᩺֫;->۟(I)V
+
+    mul-int/lit8 v14, v7, 0x5
+
+    new-array v14, v14, [F
+
+    const/4 v15, 0x5
+
+    new-array v2, v15, [I
+
+    const/16 v16, 0x0
+
+    const/16 v17, 0x0
+
+    const/4 v8, 0x0
+
+    const/4 v9, 0x0
+
+    :goto_be
+    if-ge v8, v7, :cond_f3
+
+    const/16 v18, 0x0
+
+    move/from16 p0, v4
+
+    const/4 v4, 0x0
+
+    :goto_c5
+    if-ge v4, v15, :cond_eb
+
+    aget v15, v2, v4
+
+    invoke-virtual {v13, v12}, Ll/᩹᩺֫;->֨(I)I
+
+    move-result v18
+
+    shr-int/lit8 v19, v18, 0x1
+
+    move/from16 v20, v12
+
+    and-int/lit8 v12, v18, 0x1
+
+    neg-int v12, v12
+
+    xor-int v12, v19, v12
+
+    add-int/2addr v15, v12
+
+    if-ge v15, v3, :cond_11e
+
+    if-gez v15, :cond_dc
+
+    goto :goto_11e
+
+    :cond_dc
+    add-int/lit8 v12, v9, 0x1
+
+    aget v18, v6, v15
+
+    aput v18, v14, v9
+
+    aput v15, v2, v4
+
+    add-int/lit8 v4, v4, 0x1
+
+    const/4 v15, 0x5
+
+    move v9, v12
+
+    move/from16 v12, v20
+
+    goto :goto_c5
+
+    :cond_eb
+    move/from16 v20, v12
+
+    add-int/lit8 v8, v8, 0x1
+
+    const/4 v15, 0x5
+
+    move/from16 v4, p0
+
+    goto :goto_be
+
+    :cond_f3
+    move/from16 p0, v4
+
+    invoke-virtual {v13}, Ll/᩹᩺֫;->۟()I
+
+    move-result v2
+
+    add-int/lit8 v2, v2, 0x7
+
+    and-int/lit8 v2, v2, -0x8
+
+    invoke-virtual {v13, v2}, Ll/᩹᩺֫;->۟(I)V
+
+    const/16 v2, 0x20
+
+    invoke-virtual {v13, v2}, Ll/᩹᩺֫;->֨(I)I
+
+    move-result v3
+
+    new-array v4, v3, [Ll/ᩳܶ֨;
+
+    const/4 v6, 0x0
+
+    :goto_109
+    if-ge v6, v3, :cond_199
+
+    const/16 v8, 0x8
+
+    invoke-virtual {v13, v8}, Ll/᩹᩺֫;->֨(I)I
+
+    move-result v9
+
+    invoke-virtual {v13, v8}, Ll/᩹᩺֫;->֨(I)I
+
+    move-result v8
+
+    invoke-virtual {v13, v2}, Ll/᩹᩺֫;->֨(I)I
+
+    move-result v2
+
+    const v12, 0x1f400
+
+    if-le v2, v12, :cond_121
+
+    :cond_11e
+    :goto_11e
+    move-object v12, v0
+
+    move-object v15, v1
+
+    goto :goto_184
+
+    :cond_121
+    move-object v12, v0
+
+    move-object v15, v1
+
+    int-to-double v0, v7
+
+    const-wide/high16 v16, 0x4000000000000000L    # 2.0
+
+    mul-double v0, v0, v16
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->log(D)D
+
+    move-result-wide v0
+
+    div-double/2addr v0, v10
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->ceil(D)D
+
+    move-result-wide v0
+
+    double-to-int v0, v0
+
+    mul-int/lit8 v1, v2, 0x3
+
+    new-array v1, v1, [F
+
+    move/from16 v18, v3
+
+    mul-int/lit8 v3, v2, 0x2
+
+    new-array v3, v3, [F
+
+    const/16 v19, 0x0
+
+    const/16 v20, 0x0
+
+    move-wide/from16 v21, v10
+
+    const/4 v10, 0x0
+
+    :goto_143
+    if-ge v10, v2, :cond_186
+
+    invoke-virtual {v13, v0}, Ll/᩹᩺֫;->֨(I)I
+
+    move-result v11
+
+    shr-int/lit8 v19, v11, 0x1
+
+    and-int/lit8 v11, v11, 0x1
+
+    neg-int v11, v11
+
+    xor-int v11, v19, v11
+
+    add-int v11, v20, v11
+
+    if-ltz v11, :cond_184
+
+    if-lt v11, v7, :cond_157
+
+    goto :goto_184
+
+    :cond_157
+    mul-int/lit8 v19, v10, 0x3
+
+    mul-int/lit8 v20, v11, 0x5
+
+    aget v23, v14, v20
+
+    aput v23, v1, v19
+
+    add-int/lit8 v23, v19, 0x1
+
+    add-int/lit8 v24, v20, 0x1
+
+    aget v24, v14, v24
+
+    aput v24, v1, v23
+
+    add-int/lit8 v19, v19, 0x2
+
+    add-int/lit8 v23, v20, 0x2
+
+    aget v23, v14, v23
+
+    aput v23, v1, v19
+
+    mul-int/lit8 v19, v10, 0x2
+
+    add-int/lit8 v23, v20, 0x3
+
+    aget v23, v14, v23
+
+    aput v23, v3, v19
+
+    add-int/lit8 v19, v19, 0x1
+
+    add-int/lit8 v20, v20, 0x4
+
+    aget v20, v14, v20
+
+    aput v20, v3, v19
+
+    add-int/lit8 v10, v10, 0x1
+
+    move/from16 v20, v11
+
+    goto :goto_143
+
+    :cond_184
+    :goto_184
+    const/4 v0, 0x0
+
+    goto :goto_1a0
+
+    :cond_186
+    new-instance v0, Ll/ᩳܶ֨;
+
+    invoke-direct {v0, v9, v8, v1, v3}, Ll/ᩳܶ֨;-><init>(II[F[F)V
+
+    aput-object v0, v4, v6
+
+    add-int/lit8 v6, v6, 0x1
+
+    const/16 v2, 0x20
+
+    move-object v0, v12
+
+    move-object v1, v15
+
+    move/from16 v3, v18
+
+    move-wide/from16 v10, v21
+
+    goto/16 :goto_109
+
+    :cond_199
+    move-object v12, v0
+
+    move-object v15, v1
+
+    new-instance v0, Ll/᩷ܶ֨;
+
+    invoke-direct {v0, v4}, Ll/᩷ܶ֨;-><init>([Ll/ᩳܶ֨;)V
+
+    :goto_1a0
+    if-nez v0, :cond_1a3
+
+    goto :goto_1b5
+
+    :cond_1a3
+    move-object v1, v15
+
+    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_1ab
+
+    :cond_1a8
+    move-object v12, v0
+
+    move/from16 p0, v4
+
+    :goto_1ab
+    invoke-virtual {v12, v5}, Ll/ۗ᩺֫;->ۙ(I)V
+
+    move/from16 v4, p0
+
+    move v3, v5
+
+    move-object v0, v12
+
+    const/4 v2, 0x0
+
+    goto/16 :goto_4c
+
+    :cond_1b5
+    :goto_1b5
+    const/4 v0, 0x0
+
+    return-object v0
+
+    :cond_1b7
+    return-object v1
+.end method
+
+.method public static ֫(I[B)Ll/ܳܶ֨;
+    .registers 9
+
+    new-instance v0, Ll/ۗ᩺֫;
+
+    invoke-direct {v0, p1}, Ll/ۗ᩺֫;-><init>([B)V
+
+    const/4 p1, 0x4
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    :try_start_9
+    invoke-virtual {v0, p1}, Ll/ۗ᩺֫;->᩵(I)V
+
+    invoke-virtual {v0}, Ll/ۗ᩺֫;->ܶ()I
+
+    move-result p1
+
+    invoke-virtual {v0, v2}, Ll/ۗ᩺֫;->ۙ(I)V
+
+    const v4, 0x70726f6a
+
+    if-ne p1, v4, :cond_1a
+
+    const/4 p1, 0x1
+
+    goto :goto_1b
+
+    :cond_1a
+    const/4 p1, 0x0
+
+    :goto_1b
+    if-eqz p1, :cond_52
+
+    const/16 p1, 0x8
+
+    invoke-virtual {v0, p1}, Ll/ۗ᩺֫;->᩵(I)V
+
+    invoke-virtual {v0}, Ll/ۗ᩺֫;->۟()I
+
+    move-result p1
+
+    invoke-virtual {v0}, Ll/ۗ᩺֫;->ۙ()I
+
+    move-result v4
+
+    :goto_2a
+    if-ge p1, v4, :cond_57
+
+    invoke-virtual {v0}, Ll/ۗ᩺֫;->ܶ()I
+
+    move-result v5
+
+    add-int/2addr v5, p1
+
+    if-le v5, p1, :cond_57
+
+    if-le v5, v4, :cond_36
+
+    goto :goto_57
+
+    :cond_36
+    invoke-virtual {v0}, Ll/ۗ᩺֫;->ܶ()I
+
+    move-result p1
+
+    const v6, 0x79746d70
+
+    if-eq p1, v6, :cond_4a
+
+    const v6, 0x6d736870
+
+    if-ne p1, v6, :cond_45
+
+    goto :goto_4a
+
+    :cond_45
+    invoke-virtual {v0, v5}, Ll/ۗ᩺֫;->ۙ(I)V
+
+    move p1, v5
+
+    goto :goto_2a
+
+    :cond_4a
+    :goto_4a
+    invoke-virtual {v0, v5}, Ll/ۗ᩺֫;->۟(I)V
+
+    invoke-static {v0}, Ll/֫ܿ֨;->֫(Ll/ۗ᩺֫;)Ljava/util/ArrayList;
+
+    move-result-object p1
+
+    goto :goto_58
+
+    :cond_52
+    invoke-static {v0}, Ll/֫ܿ֨;->֫(Ll/ۗ᩺֫;)Ljava/util/ArrayList;
+
+    move-result-object p1
+    :try_end_56
+    .catch Ljava/lang/ArrayIndexOutOfBoundsException; {:try_start_9 .. :try_end_56} :catch_57
+
+    goto :goto_58
+
+    :catch_57
+    :cond_57
+    :goto_57
+    move-object p1, v3
+
+    :goto_58
+    if-nez p1, :cond_5b
+
+    return-object v3
+
+    :cond_5b
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    if-eq v0, v1, :cond_77
+
+    const/4 v4, 0x2
+
+    if-eq v0, v4, :cond_65
+
+    return-object v3
+
+    :cond_65
+    new-instance v0, Ll/ܳܶ֨;
+
+    invoke-virtual {p1, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ll/᩷ܶ֨;
+
+    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ll/᩷ܶ֨;
+
+    invoke-direct {v0, v2, p1, p0}, Ll/ܳܶ֨;-><init>(Ll/᩷ܶ֨;Ll/᩷ܶ֨;I)V
+
+    return-object v0
+
+    :cond_77
+    new-instance v0, Ll/ܳܶ֨;
+
+    invoke-virtual {p1, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ll/᩷ܶ֨;
+
+    invoke-direct {v0, p1, p1, p0}, Ll/ܳܶ֨;-><init>(Ll/᩷ܶ֨;Ll/᩷ܶ֨;I)V
+
+    return-object v0
+.end method

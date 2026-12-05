@@ -1,0 +1,30 @@
+.class public Ll/᩺ۧۨ;
+.super Ll/᩵ۘۨ;
+.source "G58I"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# direct methods
+.method public constructor <init>(Ll/ܿۘۨ;Ljava/lang/String;)V
+    .registers 3
+
+    invoke-direct {p0, p1}, Ll/᩵ۘۨ;-><init>(Ll/ܿۘۨ;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .registers 3
+
+    iget-object v0, p0, Ll/᩵ۘۨ;->᩹:Ll/ܿۘۨ;
+
+    const-string v1, "200 NOOP ok\r\n"
+
+    invoke-virtual {v0, v1}, Ll/ܿۘۨ;->ۡ(Ljava/lang/String;)V
+
+    return-void
+.end method

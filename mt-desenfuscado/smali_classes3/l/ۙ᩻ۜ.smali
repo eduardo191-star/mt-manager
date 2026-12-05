@@ -1,0 +1,320 @@
+.class public final Ll/ۙ᩻ۜ;
+.super Ll/ۡ᩻ۜ;
+.source "M1T9"
+
+
+# instance fields
+.field public ᩵:Ll/۠ܰۜ;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    new-instance v0, Ll/ܳ֡ۜ;
+
+    invoke-direct {v0}, Ll/ܳ֡ۜ;-><init>()V
+
+    invoke-direct {p0, v0}, Ll/ۡ᩻ۜ;-><init>(Ll/ᩴܰۜ;)V
+
+    :try_start_8
+    new-instance v0, Ll/ۤܰۜ;
+
+    invoke-direct {v0}, Ll/ۤܰۜ;-><init>()V
+
+    iput-object v0, p0, Ll/ۙ᩻ۜ;->᩵:Ll/۠ܰۜ;
+    :try_end_f
+    .catch Ljava/security/NoSuchAlgorithmException; {:try_start_8 .. :try_end_f} :catch_10
+
+    return-void
+
+    :catch_10
+    new-instance v0, Ll/ۧܰۜ;
+
+    invoke-direct {v0}, Ll/ۧܰۜ;-><init>()V
+
+    iput-object v0, p0, Ll/ۙ᩻ۜ;->᩵:Ll/۠ܰۜ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(JJ)V
+    .registers 6
+
+    invoke-super {p0, p1, p2, p3, p4}, Ll/ۡ᩻ۜ;->֫(JJ)V
+
+    const/16 v0, 0x10
+
+    invoke-static {v0}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1, p2}, Ljava/nio/ByteBuffer;->putLong(J)Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v0, p3, p4}, Ljava/nio/ByteBuffer;->putLong(J)Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/ByteBuffer;->array()[B
+
+    move-result-object p1
+
+    iget-object p2, p0, Ll/ۙ᩻ۜ;->᩵:Ll/۠ܰۜ;
+
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/4 p3, 0x0
+
+    array-length p4, p1
+
+    invoke-virtual {p2, p1, p3, p4}, Ll/۠ܰۜ;->֫([BII)V
+
+    return-void
+.end method
+
+.method public final ֫(Ljava/io/InputStream;)V
+    .registers 13
+
+    new-instance v0, Ljava/util/zip/CRC32;
+
+    invoke-direct {v0}, Ljava/util/zip/CRC32;-><init>()V
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Ljava/util/zip/CRC32;->update(I)V
+
+    new-instance v2, Ljava/util/zip/CheckedInputStream;
+
+    invoke-direct {v2, p1, v0}, Ljava/util/zip/CheckedInputStream;-><init>(Ljava/io/InputStream;Ljava/util/zip/Checksum;)V
+
+    invoke-static {v2}, Ll/᩷ܰۜ;->֫(Ljava/io/InputStream;)J
+
+    move-result-wide v3
+
+    iget-wide v5, p0, Ll/ۡ᩻ۜ;->۟:J
+
+    cmp-long p1, v3, v5
+
+    if-nez p1, :cond_c5
+
+    new-instance p1, Ll/ۙ᩻ۜ;
+
+    invoke-direct {p1}, Ll/ۙ᩻ۜ;-><init>()V
+
+    const-wide/16 v3, 0x0
+
+    :goto_1f
+    iget-wide v5, p0, Ll/ۡ᩻ۜ;->۟:J
+
+    const-string v7, "XZ Index is corrupt"
+
+    cmp-long v8, v3, v5
+
+    if-gez v8, :cond_5a
+
+    invoke-static {v2}, Ll/᩷ܰۜ;->֫(Ljava/io/InputStream;)J
+
+    move-result-wide v5
+
+    invoke-static {v2}, Ll/᩷ܰۜ;->֫(Ljava/io/InputStream;)J
+
+    move-result-wide v8
+
+    :try_start_2f
+    invoke-virtual {p1, v5, v6, v8, v9}, Ll/ۙ᩻ۜ;->֫(JJ)V
+    :try_end_32
+    .catch Ll/ᩴܰۜ; {:try_start_2f .. :try_end_32} :catch_54
+
+    iget-wide v5, p1, Ll/ۡ᩻ۜ;->֫:J
+
+    iget-wide v8, p0, Ll/ۡ᩻ۜ;->֫:J
+
+    cmp-long v10, v5, v8
+
+    if-gtz v10, :cond_4e
+
+    iget-wide v5, p1, Ll/ۡ᩻ۜ;->ۙ:J
+
+    iget-wide v8, p0, Ll/ۡ᩻ۜ;->ۙ:J
+
+    cmp-long v10, v5, v8
+
+    if-gtz v10, :cond_4e
+
+    iget-wide v5, p1, Ll/ۡ᩻ۜ;->֨:J
+
+    iget-wide v8, p0, Ll/ۡ᩻ۜ;->֨:J
+
+    cmp-long v10, v5, v8
+
+    if-gtz v10, :cond_4e
+
+    const-wide/16 v5, 0x1
+
+    add-long/2addr v3, v5
+
+    goto :goto_1f
+
+    :cond_4e
+    new-instance p1, Ll/ܳ֡ۜ;
+
+    invoke-direct {p1, v7}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :catch_54
+    new-instance p1, Ll/ܳ֡ۜ;
+
+    invoke-direct {p1, v7}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_5a
+    iget-wide v3, p1, Ll/ۡ᩻ۜ;->֫:J
+
+    iget-wide v5, p0, Ll/ۡ᩻ۜ;->֫:J
+
+    cmp-long v8, v3, v5
+
+    if-nez v8, :cond_bf
+
+    iget-wide v3, p1, Ll/ۡ᩻ۜ;->ۙ:J
+
+    iget-wide v5, p0, Ll/ۡ᩻ۜ;->ۙ:J
+
+    cmp-long v8, v3, v5
+
+    if-nez v8, :cond_bf
+
+    iget-wide v3, p1, Ll/ۡ᩻ۜ;->֨:J
+
+    iget-wide v5, p0, Ll/ۡ᩻ۜ;->֨:J
+
+    cmp-long v8, v3, v5
+
+    if-nez v8, :cond_bf
+
+    iget-object p1, p1, Ll/ۙ᩻ۜ;->᩵:Ll/۠ܰۜ;
+
+    invoke-virtual {p1}, Ll/۠ܰۜ;->֫()[B
+
+    move-result-object p1
+
+    iget-object v3, p0, Ll/ۙ᩻ۜ;->᩵:Ll/۠ܰۜ;
+
+    invoke-virtual {v3}, Ll/۠ܰۜ;->֫()[B
+
+    move-result-object v3
+
+    invoke-static {p1, v3}, Ljava/util/Arrays;->equals([B[B)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_bf
+
+    new-instance p1, Ljava/io/DataInputStream;
+
+    invoke-direct {p1, v2}, Ljava/io/DataInputStream;-><init>(Ljava/io/InputStream;)V
+
+    invoke-virtual {p0}, Ll/ۡ᩻ۜ;->֫()I
+
+    move-result v2
+
+    :goto_8d
+    if-lez v2, :cond_9e
+
+    invoke-virtual {p1}, Ljava/io/DataInputStream;->readUnsignedByte()I
+
+    move-result v3
+
+    if-nez v3, :cond_98
+
+    add-int/lit8 v2, v2, -0x1
+
+    goto :goto_8d
+
+    :cond_98
+    new-instance p1, Ll/ܳ֡ۜ;
+
+    invoke-direct {p1, v7}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_9e
+    invoke-virtual {v0}, Ljava/util/zip/CRC32;->getValue()J
+
+    move-result-wide v2
+
+    :goto_a2
+    const/4 v0, 0x4
+
+    if-ge v1, v0, :cond_be
+
+    mul-int/lit8 v0, v1, 0x8
+
+    ushr-long v4, v2, v0
+
+    const-wide/16 v8, 0xff
+
+    and-long/2addr v4, v8
+
+    invoke-virtual {p1}, Ljava/io/DataInputStream;->readUnsignedByte()I
+
+    move-result v0
+
+    int-to-long v8, v0
+
+    cmp-long v0, v4, v8
+
+    if-nez v0, :cond_b8
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_a2
+
+    :cond_b8
+    new-instance p1, Ll/ܳ֡ۜ;
+
+    invoke-direct {p1, v7}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_be
+    return-void
+
+    :cond_bf
+    new-instance p1, Ll/ܳ֡ۜ;
+
+    invoke-direct {p1, v7}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_c5
+    new-instance p1, Ll/ܳ֡ۜ;
+
+    const-string v0, "XZ Block Header or the start of XZ Index is corrupt"
+
+    invoke-direct {p1, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ۡ()J
+    .registers 7
+
+    iget-wide v0, p0, Ll/ۡ᩻ۜ;->֫:J
+
+    const-wide/16 v2, 0xc
+
+    add-long/2addr v0, v2
+
+    invoke-virtual {p0}, Ll/ۡ᩻ۜ;->֨()J
+
+    move-result-wide v4
+
+    add-long/2addr v4, v0
+
+    add-long/2addr v4, v2
+
+    return-wide v4
+.end method

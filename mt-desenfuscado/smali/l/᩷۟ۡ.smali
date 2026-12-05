@@ -1,0 +1,69 @@
+.class public final Ll/᩷۟ۡ;
+.super Ljava/lang/Object;
+.source "H61Y"
+
+# interfaces
+.implements Ll/ᩳ۟ۡ;
+
+
+# instance fields
+.field public final ֫:Ll/ܳ۬ۡ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ܳ۬ۡ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩷۟ۡ;->֫:Ll/ܳ۬ۡ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨(I)I
+    .registers 4
+
+    int-to-long v0, p1
+
+    iget-object p1, p0, Ll/᩷۟ۡ;->֫:Ll/ܳ۬ۡ;
+
+    invoke-virtual {p1, v0, v1}, Ll/ܳ۬ۡ;->seek(J)V
+
+    invoke-virtual {p1}, Ll/ܳ۬ۡ;->read()I
+
+    move-result p1
+
+    if-ltz p1, :cond_f
+
+    and-int/lit16 p1, p1, 0xff
+
+    return p1
+
+    :cond_f
+    new-instance p1, Ljava/io/IOException;
+
+    const-string v0, "Unexpected end of string data"
+
+    invoke-direct {p1, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֫(I)I
+    .registers 4
+
+    int-to-long v0, p1
+
+    iget-object p1, p0, Ll/᩷۟ۡ;->֫:Ll/ܳ۬ۡ;
+
+    invoke-virtual {p1, v0, v1}, Ll/ܳ۬ۡ;->seek(J)V
+
+    invoke-virtual {p1}, Ll/ܳ۬ۡ;->ܺ֨()I
+
+    move-result p1
+
+    return p1
+.end method

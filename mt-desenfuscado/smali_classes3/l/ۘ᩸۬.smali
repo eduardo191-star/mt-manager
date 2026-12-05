@@ -1,0 +1,79 @@
+.class public final Ll/ۘ᩸۬;
+.super Ll/ܿۖ۬;
+.source "0BCI"
+
+
+# instance fields
+.field public final ֨:Ll/ۡۧ۬;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۡۧ۬;)V
+    .registers 4
+
+    const-string v0, "Exceptions"
+
+    invoke-direct {p0, v0}, Ll/ܿۖ۬;-><init>(Ljava/lang/String;)V
+
+    :try_start_5
+    invoke-interface {p1}, Ll/ۡۧ۬;->۟()Z
+
+    move-result v0
+    :try_end_9
+    .catch Ljava/lang/NullPointerException; {:try_start_5 .. :try_end_9} :catch_17
+
+    if-nez v0, :cond_e
+
+    iput-object p1, p0, Ll/ۘ᩸۬;->֨:Ll/ۡۧ۬;
+
+    return-void
+
+    :cond_e
+    :try_start_e
+    new-instance p1, Ll/᩺۠۬;
+
+    const-string v0, "exceptions.isMutable()"
+
+    const/4 v1, 0x0
+
+    invoke-direct {p1, v0, v1}, Ll/ۛ᩸۬;-><init>(Ljava/lang/String;Ljava/lang/Exception;)V
+
+    throw p1
+    :try_end_17
+    .catch Ljava/lang/NullPointerException; {:try_start_e .. :try_end_17} :catch_17
+
+    :catch_17
+    new-instance p1, Ljava/lang/NullPointerException;
+
+    const-string v0, "exceptions == null"
+
+    invoke-direct {p1, v0}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+
+# virtual methods
+.method public final ֨()Ll/ۡۧ۬;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۘ᩸۬;->֨:Ll/ۡۧ۬;
+
+    return-object v0
+.end method
+
+.method public final ֫()I
+    .registers 2
+
+    iget-object v0, p0, Ll/ۘ᩸۬;->֨:Ll/ۡۧ۬;
+
+    invoke-interface {v0}, Ll/ۡۧ۬;->size()I
+
+    move-result v0
+
+    mul-int/lit8 v0, v0, 0x2
+
+    add-int/lit8 v0, v0, 0x8
+
+    return v0
+.end method

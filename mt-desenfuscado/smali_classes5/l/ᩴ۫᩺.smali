@@ -1,0 +1,766 @@
+.class public Ll/ᩴ۫᩺;
+.super Ll/ܺ۫᩺;
+.source "I4F2"
+
+
+# instance fields
+.field public final ۙ:Ll/۠۫᩺;
+
+.field public final ۟:Ll/۠۫᩺;
+
+.field public final ۡ:Ll/ۗ۫᩺;
+
+.field public final ܶ:Ll/۠۫᩺;
+
+.field public final ᩵:Ll/۠۫᩺;
+
+
+# direct methods
+.method public constructor <init>(Ll/۠۫᩺;Ll/۠۫᩺;Ll/۠۫᩺;Ll/۠۫᩺;)V
+    .registers 12
+
+    invoke-direct {p0}, Ll/ܺ۫᩺;-><init>()V
+
+    const/4 v0, 0x0
+
+    :try_start_4
+    const-string v1, "dalvik.system.CloseGuard"
+
+    invoke-static {v1}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object v1
+
+    const-string v2, "get"
+
+    invoke-virtual {v1, v2, v0}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v2
+
+    const-string v3, "open"
+
+    const/4 v4, 0x1
+
+    new-array v4, v4, [Ljava/lang/Class;
+
+    const-class v5, Ljava/lang/String;
+
+    const/4 v6, 0x0
+
+    aput-object v5, v4, v6
+
+    invoke-virtual {v1, v3, v4}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v3
+
+    const-string v4, "warnIfOpen"
+
+    invoke-virtual {v1, v4, v0}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v0
+    :try_end_24
+    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_24} :catch_27
+
+    move-object v1, v0
+
+    move-object v0, v2
+
+    goto :goto_29
+
+    :catch_27
+    move-object v1, v0
+
+    move-object v3, v1
+
+    :goto_29
+    new-instance v2, Ll/ۗ۫᩺;
+
+    invoke-direct {v2, v0, v3, v1}, Ll/ۗ۫᩺;-><init>(Ljava/lang/reflect/Method;Ljava/lang/reflect/Method;Ljava/lang/reflect/Method;)V
+
+    iput-object v2, p0, Ll/ᩴ۫᩺;->ۡ:Ll/ۗ۫᩺;
+
+    iput-object p1, p0, Ll/ᩴ۫᩺;->ܶ:Ll/۠۫᩺;
+
+    iput-object p2, p0, Ll/ᩴ۫᩺;->᩵:Ll/۠۫᩺;
+
+    iput-object p3, p0, Ll/ᩴ۫᩺;->۟:Ll/۠۫᩺;
+
+    iput-object p4, p0, Ll/ᩴ۫᩺;->ۙ:Ll/۠۫᩺;
+
+    return-void
+.end method
+
+.method public static ֫(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;)Z
+    .registers 8
+
+    const-string v0, "isCleartextTrafficPermitted"
+
+    const/4 v1, 0x1
+
+    :try_start_3
+    new-array v2, v1, [Ljava/lang/Class;
+
+    const-class v3, Ljava/lang/String;
+
+    const/4 v4, 0x0
+
+    aput-object v3, v2, v4
+
+    invoke-virtual {p0, v0, v2}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v2
+
+    new-array v3, v1, [Ljava/lang/Object;
+
+    aput-object p2, v3, v4
+
+    invoke-virtual {v2, p1, v3}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, Ljava/lang/Boolean;
+
+    invoke-virtual {p2}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p0
+    :try_end_1c
+    .catch Ljava/lang/NoSuchMethodException; {:try_start_3 .. :try_end_1c} :catch_1d
+
+    return p0
+
+    :catch_1d
+    const/4 p2, 0x0
+
+    :try_start_1e
+    invoke-virtual {p0, v0, p2}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object p0
+
+    invoke-virtual {p0, p1, p2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/Boolean;
+
+    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v1
+    :try_end_2c
+    .catch Ljava/lang/NoSuchMethodException; {:try_start_1e .. :try_end_2c} :catch_2c
+
+    :catch_2c
+    return v1
+.end method
+
+
+# virtual methods
+.method public final ֨()Ljava/lang/Object;
+    .registers 2
+
+    iget-object v0, p0, Ll/ᩴ۫᩺;->ۡ:Ll/ۗ۫᩺;
+
+    invoke-virtual {v0}, Ll/ۗ۫᩺;->֫()Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public ֨(Ljavax/net/ssl/SSLSocket;)Ljava/lang/String;
+    .registers 4
+
+    iget-object v0, p0, Ll/ᩴ۫᩺;->۟:Ll/۠۫᩺;
+
+    if-nez v0, :cond_5
+
+    goto :goto_1f
+
+    :cond_5
+    invoke-virtual {v0, p1}, Ll/۠۫᩺;->֫(Ljavax/net/ssl/SSLSocket;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_c
+
+    goto :goto_1f
+
+    :cond_c
+    const/4 v1, 0x0
+
+    new-array v1, v1, [Ljava/lang/Object;
+
+    :try_start_f
+    invoke-virtual {v0, p1, v1}, Ll/۠۫᩺;->֫(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+    :try_end_13
+    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_f .. :try_end_13} :catch_21
+
+    check-cast p1, [B
+
+    if-eqz p1, :cond_1f
+
+    new-instance v0, Ljava/lang/String;
+
+    sget-object v1, Ll/ۙܶ᩺;->᩻:Ljava/nio/charset/Charset;
+
+    invoke-direct {v0, p1, v1}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
+
+    return-object v0
+
+    :cond_1f
+    :goto_1f
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :catch_21
+    move-exception p1
+
+    invoke-virtual {p1}, Ljava/lang/reflect/InvocationTargetException;->getTargetException()Ljava/lang/Throwable;
+
+    move-result-object p1
+
+    instance-of v0, p1, Ljava/lang/RuntimeException;
+
+    if-eqz v0, :cond_2d
+
+    check-cast p1, Ljava/lang/RuntimeException;
+
+    throw p1
+
+    :cond_2d
+    new-instance v0, Ljava/lang/AssertionError;
+
+    const-string v1, "Unexpected exception"
+
+    invoke-direct {v0, v1}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
+
+    invoke-virtual {v0, p1}, Ljava/lang/Throwable;->initCause(Ljava/lang/Throwable;)Ljava/lang/Throwable;
+
+    throw v0
+.end method
+
+.method public final ֨(Ljavax/net/ssl/X509TrustManager;)Ll/֨ۨ᩺;
+    .registers 8
+
+    :try_start_0
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    const-string v1, "findTrustAnchorByIssuerAndSignature"
+
+    const/4 v2, 0x1
+
+    new-array v3, v2, [Ljava/lang/Class;
+
+    const-class v4, Ljava/security/cert/X509Certificate;
+
+    const/4 v5, 0x0
+
+    aput-object v4, v3, v5
+
+    invoke-virtual {v0, v1, v3}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+
+    new-instance v1, Ll/᩹۫᩺;
+
+    invoke-direct {v1, p1, v0}, Ll/᩹۫᩺;-><init>(Ljavax/net/ssl/X509TrustManager;Ljava/lang/reflect/Method;)V
+    :try_end_1a
+    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_1a} :catch_1b
+
+    return-object v1
+
+    :catch_1b
+    invoke-super {p0, p1}, Ll/ܺ۫᩺;->֨(Ljavax/net/ssl/X509TrustManager;)Ll/֨ۨ᩺;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫()Ljavax/net/ssl/SSLContext;
+    .registers 4
+
+    :try_start_0
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    :try_end_2
+    .catch Ljava/lang/NoClassDefFoundError; {:try_start_0 .. :try_end_2} :catch_6
+
+    const/16 v1, 0x16
+
+    if-ge v0, v1, :cond_d
+
+    :catch_6
+    :try_start_6
+    const-string v0, "TLSv1.2"
+
+    invoke-static {v0}, Ljavax/net/ssl/SSLContext;->getInstance(Ljava/lang/String;)Ljavax/net/ssl/SSLContext;
+
+    move-result-object v0
+    :try_end_c
+    .catch Ljava/security/NoSuchAlgorithmException; {:try_start_6 .. :try_end_c} :catch_d
+
+    return-object v0
+
+    :catch_d
+    :cond_d
+    :try_start_d
+    const-string v0, "TLS"
+
+    invoke-static {v0}, Ljavax/net/ssl/SSLContext;->getInstance(Ljava/lang/String;)Ljavax/net/ssl/SSLContext;
+
+    move-result-object v0
+    :try_end_13
+    .catch Ljava/security/NoSuchAlgorithmException; {:try_start_d .. :try_end_13} :catch_14
+
+    return-object v0
+
+    :catch_14
+    move-exception v0
+
+    new-instance v1, Ljava/lang/IllegalStateException;
+
+    const-string v2, "No TLS provider"
+
+    invoke-direct {v1, v2, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw v1
+.end method
+
+.method public final ֫(Ljavax/net/ssl/X509TrustManager;)Ll/ܳ۫᩺;
+    .registers 9
+
+    :try_start_0
+    const-string v0, "android.net.http.X509TrustManagerExtensions"
+
+    invoke-static {v0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object v0
+
+    const/4 v1, 0x1
+
+    new-array v2, v1, [Ljava/lang/Class;
+
+    const-class v3, Ljavax/net/ssl/X509TrustManager;
+
+    const/4 v4, 0x0
+
+    aput-object v3, v2, v4
+
+    invoke-virtual {v0, v2}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+
+    move-result-object v2
+
+    new-array v3, v1, [Ljava/lang/Object;
+
+    aput-object p1, v3, v4
+
+    invoke-virtual {v2, v3}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    const-string v3, "checkServerTrusted"
+
+    const/4 v5, 0x3
+
+    new-array v5, v5, [Ljava/lang/Class;
+
+    const-class v6, [Ljava/security/cert/X509Certificate;
+
+    aput-object v6, v5, v4
+
+    const-class v4, Ljava/lang/String;
+
+    aput-object v4, v5, v1
+
+    const/4 v1, 0x2
+
+    aput-object v4, v5, v1
+
+    invoke-virtual {v0, v3, v5}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v0
+
+    new-instance v1, Ll/ۛ۫᩺;
+
+    invoke-direct {v1, v2, v0}, Ll/ۛ۫᩺;-><init>(Ljava/lang/Object;Ljava/lang/reflect/Method;)V
+    :try_end_33
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_33} :catch_34
+
+    return-object v1
+
+    :catch_34
+    invoke-super {p0, p1}, Ll/ܺ۫᩺;->֫(Ljavax/net/ssl/X509TrustManager;)Ll/ܳ۫᩺;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(ILjava/lang/String;Ljava/lang/Throwable;)V
+    .registers 7
+
+    const/16 p1, 0xa
+
+    if-eqz p3, :cond_1a
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-static {p3}, Landroid/util/Log;->getStackTraceString(Ljava/lang/Throwable;)Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    :cond_1a
+    invoke-virtual {p2}, Ljava/lang/String;->length()I
+
+    move-result p3
+
+    const/4 v0, 0x0
+
+    :goto_1f
+    if-ge v0, p3, :cond_3a
+
+    invoke-virtual {p2, p1, v0}, Ljava/lang/String;->indexOf(II)I
+
+    move-result v1
+
+    const/4 v2, -0x1
+
+    if-eq v1, v2, :cond_29
+
+    goto :goto_2a
+
+    :cond_29
+    move v1, p3
+
+    :goto_2a
+    add-int/lit16 v2, v0, 0xfa0
+
+    invoke-static {v1, v2}, Ljava/lang/Math;->min(II)I
+
+    move-result v2
+
+    invoke-virtual {p2, v0, v2}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    if-lt v2, v1, :cond_38
+
+    add-int/lit8 v0, v2, 0x1
+
+    goto :goto_1f
+
+    :cond_38
+    move v0, v2
+
+    goto :goto_2a
+
+    :cond_3a
+    return-void
+.end method
+
+.method public final ֫(Ljava/lang/Object;Ljava/lang/String;)V
+    .registers 4
+
+    iget-object v0, p0, Ll/ᩴ۫᩺;->ۡ:Ll/ۗ۫᩺;
+
+    invoke-virtual {v0, p1}, Ll/ۗ۫᩺;->֫(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_d
+
+    const/4 p1, 0x5
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, p1, p2, v0}, Ll/ᩴ۫᩺;->֫(ILjava/lang/String;Ljava/lang/Throwable;)V
+
+    :cond_d
+    return-void
+.end method
+
+.method public final ֫(Ljava/net/Socket;Ljava/net/InetSocketAddress;I)V
+    .registers 5
+
+    const-string v0, "Exception in connect"
+
+    :try_start_2
+    invoke-virtual {p1, p2, p3}, Ljava/net/Socket;->connect(Ljava/net/SocketAddress;I)V
+    :try_end_5
+    .catch Ljava/lang/AssertionError; {:try_start_2 .. :try_end_5} :catch_21
+    .catch Ljava/lang/SecurityException; {:try_start_2 .. :try_end_5} :catch_17
+    .catch Ljava/lang/ClassCastException; {:try_start_2 .. :try_end_5} :catch_6
+
+    return-void
+
+    :catch_6
+    move-exception p1
+
+    sget p2, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 p3, 0x1a
+
+    if-ne p2, p3, :cond_16
+
+    new-instance p2, Ljava/io/IOException;
+
+    invoke-direct {p2, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p2, p1}, Ljava/lang/Throwable;->initCause(Ljava/lang/Throwable;)Ljava/lang/Throwable;
+
+    throw p2
+
+    :cond_16
+    throw p1
+
+    :catch_17
+    move-exception p1
+
+    new-instance p2, Ljava/io/IOException;
+
+    invoke-direct {p2, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p2, p1}, Ljava/lang/Throwable;->initCause(Ljava/lang/Throwable;)Ljava/lang/Throwable;
+
+    throw p2
+
+    :catch_21
+    move-exception p1
+
+    invoke-static {p1}, Ll/ۙܶ᩺;->֫(Ljava/lang/AssertionError;)Z
+
+    move-result p2
+
+    if-eqz p2, :cond_2e
+
+    new-instance p2, Ljava/io/IOException;
+
+    invoke-direct {p2, p1}, Ljava/io/IOException;-><init>(Ljava/lang/Throwable;)V
+
+    throw p2
+
+    :cond_2e
+    throw p1
+.end method
+
+.method public ֫(Ljavax/net/ssl/SSLSocket;Ljava/lang/String;Ljava/util/List;)V
+    .registers 11
+
+    const/4 v0, 0x1
+
+    const/4 v1, 0x0
+
+    if-eqz p2, :cond_18
+
+    new-array v2, v0, [Ljava/lang/Object;
+
+    sget-object v3, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    aput-object v3, v2, v1
+
+    iget-object v3, p0, Ll/ᩴ۫᩺;->ܶ:Ll/۠۫᩺;
+
+    invoke-virtual {v3, p1, v2}, Ll/۠۫᩺;->֫(Ljavax/net/ssl/SSLSocket;[Ljava/lang/Object;)V
+
+    new-array v2, v0, [Ljava/lang/Object;
+
+    aput-object p2, v2, v1
+
+    iget-object p2, p0, Ll/ᩴ۫᩺;->᩵:Ll/۠۫᩺;
+
+    invoke-virtual {p2, p1, v2}, Ll/۠۫᩺;->֫(Ljavax/net/ssl/SSLSocket;[Ljava/lang/Object;)V
+
+    :cond_18
+    iget-object p2, p0, Ll/ᩴ۫᩺;->ۙ:Ll/۠۫᩺;
+
+    if-eqz p2, :cond_75
+
+    invoke-virtual {p2, p1}, Ll/۠۫᩺;->֫(Ljavax/net/ssl/SSLSocket;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_75
+
+    new-instance v2, Ll/۫ۨ᩺;
+
+    invoke-direct {v2}, Ll/۫ۨ᩺;-><init>()V
+
+    invoke-interface {p3}, Ljava/util/List;->size()I
+
+    move-result v3
+
+    const/4 v4, 0x0
+
+    :goto_2c
+    if-ge v4, v3, :cond_52
+
+    invoke-interface {p3, v4}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Ll/ۛ᩵᩺;
+
+    sget-object v6, Ll/ۛ᩵᩺;->᩶:Ll/ۛ᩵᩺;
+
+    if-ne v5, v6, :cond_39
+
+    goto :goto_4f
+
+    :cond_39
+    invoke-virtual {v5}, Ll/ۛ᩵᩺;->toString()Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-virtual {v6}, Ljava/lang/String;->length()I
+
+    move-result v6
+
+    invoke-virtual {v2, v6}, Ll/۫ۨ᩺;->writeByte(I)V
+
+    invoke-virtual {v5}, Ll/ۛ᩵᩺;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Ljava/lang/String;->length()I
+
+    move-result v6
+
+    invoke-virtual {v2, v1, v6, v5}, Ll/۫ۨ᩺;->֫(IILjava/lang/String;)V
+
+    :goto_4f
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_2c
+
+    :cond_52
+    invoke-virtual {v2}, Ll/۫ۨ᩺;->ܿ֨()[B
+
+    move-result-object p3
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    aput-object p3, v0, v1
+
+    :try_start_5a
+    invoke-virtual {p2, p1, v0}, Ll/۠۫᩺;->֫(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    :try_end_5d
+    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_5a .. :try_end_5d} :catch_5e
+
+    return-void
+
+    :catch_5e
+    move-exception p1
+
+    invoke-virtual {p1}, Ljava/lang/reflect/InvocationTargetException;->getTargetException()Ljava/lang/Throwable;
+
+    move-result-object p1
+
+    instance-of p2, p1, Ljava/lang/RuntimeException;
+
+    if-eqz p2, :cond_6a
+
+    check-cast p1, Ljava/lang/RuntimeException;
+
+    throw p1
+
+    :cond_6a
+    new-instance p2, Ljava/lang/AssertionError;
+
+    const-string p3, "Unexpected exception"
+
+    invoke-direct {p2, p3}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
+
+    invoke-virtual {p2, p1}, Ljava/lang/Throwable;->initCause(Ljava/lang/Throwable;)Ljava/lang/Throwable;
+
+    throw p2
+
+    :cond_75
+    return-void
+.end method
+
+.method public final ֫(Ljava/lang/String;)Z
+    .registers 5
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x17
+
+    if-ge v0, v1, :cond_7
+
+    goto :goto_29
+
+    :cond_7
+    :try_start_7
+    const-string v0, "android.security.NetworkSecurityPolicy"
+
+    invoke-static {v0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object v0
+
+    const-string v1, "getInstance"
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v2, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    invoke-static {v0, v1, p1}, Ll/ᩴ۫᩺;->֫(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;)Z
+
+    move-result p1
+    :try_end_1c
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_7 .. :try_end_1c} :catch_29
+    .catch Ljava/lang/NoSuchMethodException; {:try_start_7 .. :try_end_1c} :catch_29
+    .catch Ljava/lang/IllegalAccessException; {:try_start_7 .. :try_end_1c} :catch_21
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_7 .. :try_end_1c} :catch_1f
+    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_7 .. :try_end_1c} :catch_1d
+
+    return p1
+
+    :catch_1d
+    move-exception p1
+
+    goto :goto_22
+
+    :catch_1f
+    move-exception p1
+
+    goto :goto_22
+
+    :catch_21
+    move-exception p1
+
+    :goto_22
+    const-string v0, "unable to determine cleartext support"
+
+    invoke-static {v0, p1}, Ll/ۙܶ᩺;->֫(Ljava/lang/String;Ljava/lang/Exception;)Ljava/lang/AssertionError;
+
+    move-result-object p1
+
+    throw p1
+
+    :catch_29
+    :goto_29
+    const/4 p1, 0x1
+
+    return p1
+.end method

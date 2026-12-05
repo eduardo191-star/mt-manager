@@ -1,0 +1,130 @@
+.class public final synthetic Ll/ۢۖۙ;
+.super Ljava/lang/Object;
+.source "898C"
+
+# interfaces
+.implements Ljava/util/function/Function;
+
+
+# instance fields
+.field public final synthetic ۗ:Ljava/lang/Object;
+
+.field public final synthetic ᩹:I
+
+
+# direct methods
+.method public synthetic constructor <init>(ILjava/lang/Object;)V
+    .registers 3
+
+    iput p1, p0, Ll/ۢۖۙ;->᩹:I
+
+    iput-object p2, p0, Ll/ۢۖۙ;->ۗ:Ljava/lang/Object;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public synthetic andThen(Ljava/util/function/Function;)Ljava/util/function/Function;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۜۨ᩸;->$default$andThen(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/function/Function;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 4
+
+    iget v0, p0, Ll/ۢۖۙ;->᩹:I
+
+    packed-switch v0, :pswitch_data_3c
+
+    iget-object v0, p0, Ll/ۢۖۙ;->ۗ:Ljava/lang/Object;
+
+    check-cast v0, Ljava/util/HashSet;
+
+    check-cast p1, Ll/۫۠᩸;
+
+    invoke-virtual {p1}, Ll/۫۠᩸;->ۜ()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_39
+
+    invoke-virtual {p1}, Ll/۫۠᩸;->ۢ()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    goto :goto_39
+
+    :pswitch_19
+    iget-object v0, p0, Ll/ۢۖۙ;->ۗ:Ljava/lang/Object;
+
+    check-cast v0, Ljava/util/Set;
+
+    check-cast p1, Ll/۫۠᩸;
+
+    invoke-virtual {p1}, Ll/۫۠᩸;->ۜ()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2c
+
+    invoke-interface {v0, p1}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2c
+
+    goto :goto_2d
+
+    :cond_2c
+    const/4 p1, 0x0
+
+    :goto_2d
+    return-object p1
+
+    :pswitch_2e
+    iget-object v0, p0, Ll/ۢۖۙ;->ۗ:Ljava/lang/Object;
+
+    check-cast v0, Ljava/lang/String;
+
+    check-cast p1, Ljava/io/File;
+
+    invoke-static {p1, v0}, Ll/۬ۖۙ;->֫(Ljava/io/File;Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_39
+    :goto_39
+    const/4 p1, 0x0
+
+    return-object p1
+
+    nop
+
+    :pswitch_data_3c
+    .packed-switch 0x0
+        :pswitch_2e
+        :pswitch_19
+    .end packed-switch
+.end method
+
+.method public synthetic compose(Ljava/util/function/Function;)Ljava/util/function/Function;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۜۨ᩸;->$default$compose(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/function/Function;
+
+    move-result-object p1
+
+    return-object p1
+.end method

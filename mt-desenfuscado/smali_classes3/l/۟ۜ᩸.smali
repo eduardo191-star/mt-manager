@@ -1,0 +1,17 @@
+.class public abstract Ll/۟ۜ᩸;
+.super Ljava/lang/Object;
+.source "N673"
+
+
+# instance fields
+.field public a:Ljava/lang/Object;
+
+
+# virtual methods
+.method public get()Ljava/lang/Object;
+    .registers 2
+
+    iget-object v0, p0, Ll/۟ۜ᩸;->a:Ljava/lang/Object;
+
+    return-object v0
+.end method

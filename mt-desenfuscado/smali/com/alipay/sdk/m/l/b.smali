@@ -1,0 +1,171 @@
+.class public Lcom/alipay/sdk/m/l/b;
+.super Ljava/lang/Object;
+.source "N673"
+
+
+# static fields
+.field public static volatile a:Z
+
+.field public static volatile b:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static a()Ljava/lang/String;
+    .registers 3
+
+    sget-object v0, Lcom/alipay/sdk/m/l/c;->e:Lcom/alipay/sdk/m/l/c;
+
+    invoke-virtual {v0}, Lcom/alipay/sdk/m/l/c;->c()I
+
+    move-result v0
+
+    invoke-static {v0}, Lcom/alipay/sdk/m/l/c;->a(I)Lcom/alipay/sdk/m/l/c;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/alipay/sdk/m/l/c;->c()I
+
+    move-result v1
+
+    invoke-virtual {v0}, Lcom/alipay/sdk/m/l/c;->b()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v2, ""
+
+    invoke-static {v1, v0, v2}, Lcom/alipay/sdk/m/l/b;->a(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static a(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .registers 5
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "resultStatus={"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p0, "};memo={"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, "};result={"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, "}"
+
+    invoke-static {v0, p2, p0}, Ll/᩷᩻ۙ;->֫(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static a(Ljava/lang/String;)V
+    .registers 1
+
+    sput-object p0, Lcom/alipay/sdk/m/l/b;->b:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public static a(Z)V
+    .registers 1
+
+    sput-boolean p0, Lcom/alipay/sdk/m/l/b;->a:Z
+
+    return-void
+.end method
+
+.method public static b()Ljava/lang/String;
+    .registers 3
+
+    sget-object v0, Lcom/alipay/sdk/m/l/c;->i:Lcom/alipay/sdk/m/l/c;
+
+    invoke-virtual {v0}, Lcom/alipay/sdk/m/l/c;->c()I
+
+    move-result v0
+
+    invoke-static {v0}, Lcom/alipay/sdk/m/l/c;->a(I)Lcom/alipay/sdk/m/l/c;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/alipay/sdk/m/l/c;->c()I
+
+    move-result v1
+
+    invoke-virtual {v0}, Lcom/alipay/sdk/m/l/c;->b()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v2, ""
+
+    invoke-static {v1, v0, v2}, Lcom/alipay/sdk/m/l/b;->a(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static c()Z
+    .registers 1
+
+    sget-boolean v0, Lcom/alipay/sdk/m/l/b;->a:Z
+
+    return v0
+.end method
+
+.method public static d()Ljava/lang/String;
+    .registers 1
+
+    sget-object v0, Lcom/alipay/sdk/m/l/b;->b:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public static e()Ljava/lang/String;
+    .registers 3
+
+    sget-object v0, Lcom/alipay/sdk/m/l/c;->h:Lcom/alipay/sdk/m/l/c;
+
+    invoke-virtual {v0}, Lcom/alipay/sdk/m/l/c;->c()I
+
+    move-result v0
+
+    invoke-static {v0}, Lcom/alipay/sdk/m/l/c;->a(I)Lcom/alipay/sdk/m/l/c;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/alipay/sdk/m/l/c;->c()I
+
+    move-result v1
+
+    invoke-virtual {v0}, Lcom/alipay/sdk/m/l/c;->b()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v2, ""
+
+    invoke-static {v1, v0, v2}, Lcom/alipay/sdk/m/l/b;->a(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

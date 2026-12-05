@@ -1,0 +1,19 @@
+.class public final Ll/᩸۫֡;
+.super Ll/ۛ۫֡;
+.source "Y2OD"
+
+
+# virtual methods
+.method public final ֨()Ljava/util/Map;
+    .registers 3
+
+    new-instance v0, Ll/᩵᩵֡;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    const/16 v1, 0x8
+
+    invoke-virtual {v0, v1}, Ll/᩵᩵֡;->ۡ(I)V
+
+    return-object v0
+.end method

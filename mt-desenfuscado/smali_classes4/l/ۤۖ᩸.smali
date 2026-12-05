@@ -1,0 +1,158 @@
+.class public final Ll/ۤۖ᩸;
+.super Ll/᩷᩻᩸;
+.source "N673"
+
+
+# instance fields
+.field public final s:Z
+
+.field public final t:Ljava/util/Comparator;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۜ᩸᩸;)V
+    .registers 4
+
+    sget v0, Ll/ۗ᩻᩸;->q:I
+
+    sget v1, Ll/ۗ᩻᩸;->o:I
+
+    or-int/2addr v0, v1
+
+    invoke-direct {p0, p1, v0}, Ll/᩵֡᩸;-><init>(Ll/᩵֡᩸;I)V
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Ll/ۤۖ᩸;->s:Z
+
+    sget-object p1, Ll/ۢۨ᩸;->INSTANCE:Ll/ۢۨ᩸;
+
+    iput-object p1, p0, Ll/ۤۖ᩸;->t:Ljava/util/Comparator;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/ۜ᩸᩸;Ljava/util/Comparator;)V
+    .registers 5
+
+    sget v0, Ll/ۗ᩻᩸;->q:I
+
+    sget v1, Ll/ۗ᩻᩸;->p:I
+
+    or-int/2addr v0, v1
+
+    invoke-direct {p0, p1, v0}, Ll/᩵֡᩸;-><init>(Ll/᩵֡᩸;I)V
+
+    const/4 p1, 0x0
+
+    iput-boolean p1, p0, Ll/ۤۖ᩸;->s:Z
+
+    invoke-static {p2}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/util/Comparator;
+
+    iput-object p1, p0, Ll/ۤۖ᩸;->t:Ljava/util/Comparator;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final n0(Ll/ܳ۬᩸;Ll/᩷ܿ᩸;Ljava/util/function/IntFunction;)Ll/ܶ᩻᩸;
+    .registers 6
+
+    sget-object v0, Ll/ۗ᩻᩸;->SORTED:Ll/ۗ᩻᩸;
+
+    move-object v1, p1
+
+    check-cast v1, Ll/᩵֡᩸;
+
+    iget v1, v1, Ll/᩵֡᩸;->m:I
+
+    invoke-virtual {v0, v1}, Ll/ۗ᩻᩸;->p(I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_17
+
+    iget-boolean v0, p0, Ll/ۤۖ᩸;->s:Z
+
+    if-eqz v0, :cond_17
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, p2, v0, p3}, Ll/ܳ۬᩸;->Q(Ll/᩷ܿ᩸;ZLjava/util/function/IntFunction;)Ll/ܶ᩻᩸;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_17
+    const/4 v0, 0x1
+
+    invoke-virtual {p1, p2, v0, p3}, Ll/ܳ۬᩸;->Q(Ll/᩷ܿ᩸;ZLjava/util/function/IntFunction;)Ll/ܶ᩻᩸;
+
+    move-result-object p1
+
+    invoke-interface {p1, p3}, Ll/ܶ᩻᩸;->m(Ljava/util/function/IntFunction;)[Ljava/lang/Object;
+
+    move-result-object p1
+
+    iget-object p2, p0, Ll/ۤۖ᩸;->t:Ljava/util/Comparator;
+
+    invoke-static {p1, p2}, Ljava/util/Arrays;->sort([Ljava/lang/Object;Ljava/util/Comparator;)V
+
+    new-instance p2, Ll/᩵᩸᩸;
+
+    invoke-direct {p2, p1}, Ll/᩵᩸᩸;-><init>([Ljava/lang/Object;)V
+
+    return-object p2
+.end method
+
+.method public final q0(ILl/᩵ۚ᩸;)Ll/᩵ۚ᩸;
+    .registers 4
+
+    invoke-static {p2}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object v0, Ll/ۗ᩻᩸;->SORTED:Ll/ۗ᩻᩸;
+
+    invoke-virtual {v0, p1}, Ll/ۗ᩻᩸;->p(I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_10
+
+    iget-boolean v0, p0, Ll/ۤۖ᩸;->s:Z
+
+    if-eqz v0, :cond_10
+
+    return-object p2
+
+    :cond_10
+    sget-object v0, Ll/ۗ᩻᩸;->SIZED:Ll/ۗ᩻᩸;
+
+    invoke-virtual {v0, p1}, Ll/ۗ᩻᩸;->p(I)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_20
+
+    new-instance p1, Ll/᩺ۚ᩸;
+
+    iget-object v0, p0, Ll/ۤۖ᩸;->t:Ljava/util/Comparator;
+
+    invoke-direct {p1, p2, v0}, Ll/᩹᩻᩸;-><init>(Ll/᩵ۚ᩸;Ljava/util/Comparator;)V
+
+    return-object p1
+
+    :cond_20
+    new-instance p1, Ll/ܿ᩺᩸;
+
+    iget-object v0, p0, Ll/ۤۖ᩸;->t:Ljava/util/Comparator;
+
+    invoke-direct {p1, p2, v0}, Ll/᩹᩻᩸;-><init>(Ll/᩵ۚ᩸;Ljava/util/Comparator;)V
+
+    return-object p1
+.end method

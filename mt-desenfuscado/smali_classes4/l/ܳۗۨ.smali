@@ -1,0 +1,63 @@
+.class public final synthetic Ll/ܳۗۨ;
+.super Ljava/lang/Object;
+.source "K1PX"
+
+# interfaces
+.implements Ljava/util/Comparator;
+
+
+# virtual methods
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .registers 5
+
+    check-cast p1, Ll/ۤۗۨ;
+
+    check-cast p2, Ll/ۤۗۨ;
+
+    iget-boolean v0, p1, Ll/ۤۗۨ;->ۙ:Z
+
+    iget-object p1, p1, Ll/ۤۗۨ;->᩵:Ljava/lang/String;
+
+    iget-boolean v1, p2, Ll/ۤۗۨ;->ۙ:Z
+
+    iget-object p2, p2, Ll/ۤۗۨ;->᩵:Ljava/lang/String;
+
+    if-eq v0, v1, :cond_11
+
+    if-eqz v0, :cond_21
+
+    goto :goto_19
+
+    :cond_11
+    const-string v0, ".."
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1b
+
+    :goto_19
+    const/4 p1, -0x1
+
+    return p1
+
+    :cond_1b
+    invoke-virtual {p2, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_23
+
+    :cond_21
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_23
+    invoke-virtual {p1, p2}, Ljava/lang/String;->compareToIgnoreCase(Ljava/lang/String;)I
+
+    move-result p1
+
+    return p1
+.end method

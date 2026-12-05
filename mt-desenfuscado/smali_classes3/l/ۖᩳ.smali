@@ -1,0 +1,97 @@
+.class public final Ll/ۖᩳ;
+.super Ll/᩸ᩳ;
+.source "M4Z7"
+
+
+# static fields
+.field public static final ۖ:Ll/ۛᩳ;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 2
+
+    sget-object v0, Landroid/view/WindowInsets;->CONSUMED:Landroid/view/WindowInsets;
+
+    const/4 v1, 0x0
+
+    invoke-static {v1, v0}, Ll/ۛᩳ;->֫(Landroid/view/View;Landroid/view/WindowInsets;)Ll/ۛᩳ;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ۖᩳ;->ۖ:Ll/ۛᩳ;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/ۛᩳ;Landroid/view/WindowInsets;)V
+    .registers 3
+
+    invoke-direct {p0, p1, p2}, Ll/᩸ᩳ;-><init>(Ll/ۛᩳ;Landroid/view/WindowInsets;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public ֨(I)Ll/ܶۧ;
+    .registers 3
+
+    iget-object v0, p0, Ll/֡ᩳ;->۟:Landroid/view/WindowInsets;
+
+    invoke-static {p1}, Ll/ۜᩳ;->֫(I)I
+
+    move-result p1
+
+    invoke-virtual {v0, p1}, Landroid/view/WindowInsets;->getInsetsIgnoringVisibility(I)Landroid/graphics/Insets;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ll/ܶۧ;->֫(Landroid/graphics/Insets;)Ll/ܶۧ;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public ֫(I)Ll/ܶۧ;
+    .registers 3
+
+    iget-object v0, p0, Ll/֡ᩳ;->۟:Landroid/view/WindowInsets;
+
+    invoke-static {p1}, Ll/ۜᩳ;->֫(I)I
+
+    move-result p1
+
+    invoke-virtual {v0, p1}, Landroid/view/WindowInsets;->getInsets(I)Landroid/graphics/Insets;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ll/ܶۧ;->֫(Landroid/graphics/Insets;)Ll/ܶۧ;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(Landroid/view/View;)V
+    .registers 2
+
+    return-void
+.end method
+
+.method public ۡ(I)Z
+    .registers 3
+
+    iget-object v0, p0, Ll/֡ᩳ;->۟:Landroid/view/WindowInsets;
+
+    invoke-static {p1}, Ll/ۜᩳ;->֫(I)I
+
+    move-result p1
+
+    invoke-virtual {v0, p1}, Landroid/view/WindowInsets;->isVisible(I)Z
+
+    move-result p1
+
+    return p1
+.end method

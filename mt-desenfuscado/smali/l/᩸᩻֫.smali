@@ -1,0 +1,245 @@
+.class public final Ll/᩸᩻֫;
+.super Ljava/lang/Object;
+.source "78PS"
+
+
+# instance fields
+.field public final ֨:F
+
+.field public final ֫:J
+
+.field public final ۙ:J
+
+.field public final ۟:F
+
+.field public final ۡ:J
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Ll/᩻᩻֫;
+
+    invoke-direct {v0}, Ll/᩻᩻֫;-><init>()V
+
+    invoke-virtual {v0}, Ll/᩻᩻֫;->֫()Ll/᩸᩻֫;
+
+    const/4 v0, 0x0
+
+    invoke-static {v0}, Ll/ᩳ᩺֫;->ܶ(I)V
+
+    const/4 v0, 0x1
+
+    invoke-static {v0}, Ll/ᩳ᩺֫;->ܶ(I)V
+
+    const/4 v0, 0x2
+
+    invoke-static {v0}, Ll/ᩳ᩺֫;->ܶ(I)V
+
+    const/4 v0, 0x3
+
+    invoke-static {v0}, Ll/ᩳ᩺֫;->ܶ(I)V
+
+    const/4 v0, 0x4
+
+    invoke-static {v0}, Ll/ᩳ᩺֫;->ܶ(I)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/᩻᩻֫;)V
+    .registers 9
+
+    invoke-static {p1}, Ll/᩻᩻֫;->ۙ(Ll/᩻᩻֫;)J
+
+    move-result-wide v0
+
+    invoke-static {p1}, Ll/᩻᩻֫;->ۡ(Ll/᩻᩻֫;)J
+
+    move-result-wide v2
+
+    invoke-static {p1}, Ll/᩻᩻֫;->֫(Ll/᩻᩻֫;)J
+
+    move-result-wide v4
+
+    invoke-static {p1}, Ll/᩻᩻֫;->۟(Ll/᩻᩻֫;)F
+
+    move-result v6
+
+    invoke-static {p1}, Ll/᩻᩻֫;->֨(Ll/᩻᩻֫;)F
+
+    move-result p1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-wide v0, p0, Ll/᩸᩻֫;->ۙ:J
+
+    iput-wide v2, p0, Ll/᩸᩻֫;->ۡ:J
+
+    iput-wide v4, p0, Ll/᩸᩻֫;->֫:J
+
+    iput v6, p0, Ll/᩸᩻֫;->۟:F
+
+    iput p1, p0, Ll/᩸᩻֫;->֨:F
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 9
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_4
+
+    return v0
+
+    :cond_4
+    instance-of v1, p1, Ll/᩸᩻֫;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_a
+
+    return v2
+
+    :cond_a
+    check-cast p1, Ll/᩸᩻֫;
+
+    iget-wide v3, p0, Ll/᩸᩻֫;->ۙ:J
+
+    iget-wide v5, p1, Ll/᩸᩻֫;->ۙ:J
+
+    cmp-long v1, v3, v5
+
+    if-nez v1, :cond_35
+
+    iget-wide v3, p0, Ll/᩸᩻֫;->ۡ:J
+
+    iget-wide v5, p1, Ll/᩸᩻֫;->ۡ:J
+
+    cmp-long v1, v3, v5
+
+    if-nez v1, :cond_35
+
+    iget-wide v3, p0, Ll/᩸᩻֫;->֫:J
+
+    iget-wide v5, p1, Ll/᩸᩻֫;->֫:J
+
+    cmp-long v1, v3, v5
+
+    if-nez v1, :cond_35
+
+    iget v1, p0, Ll/᩸᩻֫;->۟:F
+
+    iget v3, p1, Ll/᩸᩻֫;->۟:F
+
+    cmpl-float v1, v1, v3
+
+    if-nez v1, :cond_35
+
+    iget v1, p0, Ll/᩸᩻֫;->֨:F
+
+    iget p1, p1, Ll/᩸᩻֫;->֨:F
+
+    cmpl-float p1, v1, p1
+
+    if-nez p1, :cond_35
+
+    return v0
+
+    :cond_35
+    return v2
+.end method
+
+.method public final hashCode()I
+    .registers 8
+
+    iget-wide v0, p0, Ll/᩸᩻֫;->ۙ:J
+
+    const/16 v2, 0x20
+
+    ushr-long v3, v0, v2
+
+    xor-long/2addr v0, v3
+
+    long-to-int v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget-wide v3, p0, Ll/᩸᩻֫;->ۡ:J
+
+    ushr-long v5, v3, v2
+
+    xor-long/2addr v3, v5
+
+    long-to-int v0, v3
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget-wide v3, p0, Ll/᩸᩻֫;->֫:J
+
+    ushr-long v5, v3, v2
+
+    xor-long v2, v3, v5
+
+    long-to-int v0, v2
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    const/4 v0, 0x0
+
+    iget v2, p0, Ll/᩸᩻֫;->۟:F
+
+    const/4 v3, 0x0
+
+    cmpl-float v4, v2, v3
+
+    if-eqz v4, :cond_2a
+
+    invoke-static {v2}, Ljava/lang/Float;->floatToIntBits(F)I
+
+    move-result v2
+
+    goto :goto_2b
+
+    :cond_2a
+    const/4 v2, 0x0
+
+    :goto_2b
+    add-int/2addr v1, v2
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget v2, p0, Ll/᩸᩻֫;->֨:F
+
+    cmpl-float v3, v2, v3
+
+    if-eqz v3, :cond_38
+
+    invoke-static {v2}, Ljava/lang/Float;->floatToIntBits(F)I
+
+    move-result v0
+
+    :cond_38
+    add-int/2addr v1, v0
+
+    return v1
+.end method
+
+.method public final ֫()Ll/᩻᩻֫;
+    .registers 2
+
+    new-instance v0, Ll/᩻᩻֫;
+
+    invoke-direct {v0, p0}, Ll/᩻᩻֫;-><init>(Ll/᩸᩻֫;)V
+
+    return-object v0
+.end method

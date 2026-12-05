@@ -1,0 +1,33 @@
+.class public final Ll/ܺ֨ۖ;
+.super Ljava/lang/Object;
+.source "LISH"
+
+
+# instance fields
+.field public final ֫:Ljava/util/HashSet;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/HashSet;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܺ֨ۖ;->֫:Ljava/util/HashSet;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ll/֨ܺ᩸;)Z
+    .registers 3
+
+    iget-object v0, p0, Ll/ܺ֨ۖ;->֫:Ljava/util/HashSet;
+
+    invoke-virtual {v0, p1}, Ljava/util/HashSet;->contains(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    return p1
+.end method

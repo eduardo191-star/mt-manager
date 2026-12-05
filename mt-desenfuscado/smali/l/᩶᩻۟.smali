@@ -1,0 +1,116 @@
+.class public final synthetic Ll/᩶᩻۟;
+.super Ljava/lang/Object;
+.source "J6S5"
+
+# interfaces
+.implements Ll/۫ܰۖ;
+.implements Ll/ܿۛ᩵;
+.implements Ll/ܳۖ᩵;
+.implements Lnet/sf/sevenzipjbinding/ISequentialOutStream;
+.implements Ll/۫ܶۨ;
+
+
+# instance fields
+.field public final synthetic ᩹:Ljava/lang/Object;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/lang/Object;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/᩶᩻۟;->᩹:Ljava/lang/Object;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public synthetic cancel()V
+    .registers 1
+
+    return-void
+.end method
+
+.method public write(Ljava/nio/ByteBuffer;)I
+    .registers 4
+
+    iget-object v0, p0, Ll/᩶᩻۟;->᩹:Ljava/lang/Object;
+
+    check-cast v0, Ll/ۚ᩸᩵;
+
+    :try_start_4
+    invoke-virtual {p1}, Ljava/nio/Buffer;->remaining()I
+
+    move-result v1
+
+    invoke-interface {v0, p1}, Ll/ۚ᩸᩵;->֫(Ljava/nio/ByteBuffer;)V
+    :try_end_b
+    .catch Ljava/io/IOException; {:try_start_4 .. :try_end_b} :catch_c
+
+    return v1
+
+    :catch_c
+    move-exception p1
+
+    new-instance v0, Lnet/sf/sevenzipjbinding/SevenZipException;
+
+    invoke-direct {v0, p1}, Lnet/sf/sevenzipjbinding/SevenZipException;-><init>(Ljava/lang/Throwable;)V
+
+    throw v0
+.end method
+
+.method public ֨()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩶᩻۟;->᩹:Ljava/lang/Object;
+
+    check-cast v0, Ll/᩶ۛۨ;
+
+    invoke-static {v0}, Ll/᩶ۛۨ;->֨(Ll/᩶ۛۨ;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public ֨(Ljava/lang/Object;Ljava/lang/Throwable;)V
+    .registers 3
+
+    iget-object p2, p0, Ll/᩶᩻۟;->᩹:Ljava/lang/Object;
+
+    check-cast p2, Ll/᩷᩻۟;
+
+    check-cast p1, Ljava/lang/Void;
+
+    invoke-static {p2}, Ll/᩷᩻۟;->֫(Ll/᩷᩻۟;)V
+
+    return-void
+.end method
+
+.method public ֫(I)Ll/ᩳۖ᩵;
+    .registers 4
+
+    iget-object v0, p0, Ll/᩶᩻۟;->᩹:Ljava/lang/Object;
+
+    check-cast v0, Ll/᩶᩸ܶ;
+
+    new-instance v1, Ll/ۚۜܶ;
+
+    invoke-direct {v1, p1, v0}, Ll/ۚۜܶ;-><init>(ILl/᩶᩸ܶ;)V
+
+    return-object v1
+.end method
+
+.method public ֫(Ll/֨᩺ۙ;)V
+    .registers 3
+
+    iget-object v0, p0, Ll/᩶᩻۟;->᩹:Ljava/lang/Object;
+
+    check-cast v0, Ll/᩷᩺᩵;
+
+    invoke-static {v0, p1}, Ll/۫ۛ᩵;->ۡ(Ll/᩷᩺᩵;Ll/֨᩺ۙ;)V
+
+    return-void
+.end method

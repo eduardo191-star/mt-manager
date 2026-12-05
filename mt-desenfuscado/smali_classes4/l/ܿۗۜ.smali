@@ -1,0 +1,158 @@
+.class public final Ll/ܿۗۜ;
+.super Ljava/lang/Object;
+.source "R450"
+
+# interfaces
+.implements Ljava/util/Iterator;
+
+
+# instance fields
+.field public ۗ:I
+
+.field public final synthetic ܽ:Ljava/util/function/Predicate;
+
+.field public final synthetic ᩴ:Ll/۫ۗۜ;
+
+.field public final synthetic ᩶:Ll/ܳ᩹ۜ;
+
+.field public ᩹:Ll/ۛ᩹ۜ;
+
+
+# direct methods
+.method public constructor <init>(Ll/۫ۗۜ;Ll/ۙۘۛ;Ljava/util/function/Predicate;Ll/ܳ᩹ۜ;)V
+    .registers 5
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܿۗۜ;->ᩴ:Ll/۫ۗۜ;
+
+    iput-object p3, p0, Ll/ܿۗۜ;->ܽ:Ljava/util/function/Predicate;
+
+    iput-object p4, p0, Ll/ܿۗۜ;->᩶:Ll/ܳ᩹ۜ;
+
+    invoke-virtual {p1, p2, p3}, Ll/۫ۗۜ;->֨(Ll/ۙۘۛ;Ljava/util/function/Predicate;)Ll/ۛ᩹ۜ;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ܿۗۜ;->᩹:Ll/ۛ᩹ۜ;
+
+    iget-object p1, p1, Ll/ۛ᩹ۜ;->ۡ:Ll/۫ۗۜ;
+
+    if-eqz p1, :cond_16
+
+    iget p1, p1, Ll/۫ۗۜ;->ܶ:I
+
+    goto :goto_17
+
+    :cond_16
+    const/4 p1, -0x1
+
+    :goto_17
+    iput p1, p0, Ll/ܿۗۜ;->ۗ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final hasNext()Z
+    .registers 5
+
+    iget-object v0, p0, Ll/ܿۗۜ;->᩹:Ll/ۛ᩹ۜ;
+
+    iget-object v1, v0, Ll/ۛ᩹ۜ;->ۡ:Ll/۫ۗۜ;
+
+    if-eqz v1, :cond_1e
+
+    iget v2, p0, Ll/ܿۗۜ;->ۗ:I
+
+    iget v3, v1, Ll/۫ۗۜ;->ܶ:I
+
+    if-eq v2, v3, :cond_1e
+
+    iget-object v0, v0, Ll/ۛ᩹ۜ;->ۙ:Ll/ۨᩴۜ;
+
+    invoke-virtual {v1, v0}, Ll/۫ۗۜ;->֨(Ll/ۨᩴۜ;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1e
+
+    iget-object v0, p0, Ll/ܿۗۜ;->᩹:Ll/ۛ᩹ۜ;
+
+    iget-object v1, p0, Ll/ܿۗۜ;->ܽ:Ljava/util/function/Predicate;
+
+    invoke-virtual {v0, v1}, Ll/ۛ᩹ۜ;->֫(Ljava/util/function/Predicate;)Ll/ۛ᩹ۜ;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ܿۗۜ;->᩹:Ll/ۛ᩹ۜ;
+
+    :cond_1e
+    iget-object v0, p0, Ll/ܿۗۜ;->᩹:Ll/ۛ᩹ۜ;
+
+    iget-object v0, v0, Ll/ۛ᩹ۜ;->ۡ:Ll/۫ۗۜ;
+
+    if-eqz v0, :cond_30
+
+    iget-object v1, p0, Ll/ܿۗۜ;->᩶:Ll/ܳ᩹ۜ;
+
+    sget-object v2, Ll/ܳ᩹ۜ;->ᩴ:Ll/ܳ᩹ۜ;
+
+    if-eq v1, v2, :cond_2e
+
+    iget-object v1, p0, Ll/ܿۗۜ;->ᩴ:Ll/۫ۗۜ;
+
+    if-ne v0, v1, :cond_30
+
+    :cond_2e
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_30
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final next()Ljava/lang/Object;
+    .registers 3
+
+    invoke-virtual {p0}, Ll/ܿۗۜ;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_13
+
+    iget-object v0, p0, Ll/ܿۗۜ;->᩹:Ll/ۛ᩹ۜ;
+
+    iget-object v1, p0, Ll/ܿۗۜ;->ܽ:Ljava/util/function/Predicate;
+
+    invoke-virtual {v0, v1}, Ll/ۛ᩹ۜ;->֫(Ljava/util/function/Predicate;)Ll/ۛ᩹ۜ;
+
+    move-result-object v1
+
+    iput-object v1, p0, Ll/ܿۗۜ;->᩹:Ll/ۛ᩹ۜ;
+
+    iget-object v0, v0, Ll/ۛ᩹ۜ;->ۙ:Ll/ۨᩴۜ;
+
+    return-object v0
+
+    :cond_13
+    new-instance v0, Ljava/util/NoSuchElementException;
+
+    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
+
+    throw v0
+.end method
+
+.method public final remove()V
+    .registers 2
+
+    new-instance v0, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {v0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    throw v0
+.end method

@@ -1,0 +1,85 @@
+.class public final Ll/᩺۟ۛ;
+.super Ll/ۜ۟ۛ;
+.source "Y7SB"
+
+
+# instance fields
+.field public final ܶ:Z
+
+.field public final synthetic ܿ:Ll/ۛ۟ۛ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۛ۟ۛ;Ll/᩺ۗۛ;)V
+    .registers 3
+
+    iput-object p1, p0, Ll/᩺۟ۛ;->ܿ:Ll/ۛ۟ۛ;
+
+    invoke-direct {p0, p1, p2}, Ll/ۜ۟ۛ;-><init>(Ll/ۛ۟ۛ;Ll/᩵ۗۛ;)V
+
+    sget-object p1, Ll/ۖۗۛ;->۠:Ll/ۖۗۛ;
+
+    iget-object p2, p2, Ll/᩺ۗۛ;->۠:Ll/ۖۗۛ;
+
+    if-ne p2, p1, :cond_d
+
+    const/4 p1, 0x1
+
+    goto :goto_e
+
+    :cond_d
+    const/4 p1, 0x0
+
+    :goto_e
+    iput-boolean p1, p0, Ll/᩺۟ۛ;->ܶ:Z
+
+    return-void
+.end method
+
+.method public static ֫(Ll/۟ܽۜ;)Z
+    .registers 4
+
+    sget-object v0, Ll/۟۟ۛ;->ۡ:[I
+
+    invoke-virtual {p0}, Ll/۟ܽۜ;->֫()Ll/ۧ۠ۛ;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    aget v0, v0, v1
+
+    const/4 v1, 0x1
+
+    if-eq v0, v1, :cond_22
+
+    const/4 v2, 0x2
+
+    if-eq v0, v2, :cond_22
+
+    const/4 v1, 0x3
+
+    if-eq v0, v1, :cond_17
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_17
+    check-cast p0, Ll/ᩴ᩶ۜ;
+
+    invoke-virtual {p0}, Ll/ᩴ᩶ۜ;->۟֫()Ll/۟ܽۜ;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ll/᩺۟ۛ;->֫(Ll/۟ܽۜ;)Z
+
+    move-result p0
+
+    return p0
+
+    :cond_22
+    return v1
+.end method

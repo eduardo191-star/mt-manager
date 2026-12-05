@@ -1,0 +1,128 @@
+.class public Lorg/lsposed/lsplant/Hooker;
+.super Ljava/lang/Object;
+.source "Hooker.java"
+
+
+# static fields
+.field public static ۡ:Ljava/lang/reflect/Method;
+
+
+# instance fields
+.field public ֨:Ll/᩻ܺۚ;
+
+.field public ֫:Ljava/lang/reflect/Method;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 5
+
+    :try_start_0
+    const-string v0, "hook"
+
+    invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
+
+    const-class v0, Lorg/lsposed/lsplant/Hooker;
+
+    const-string v1, "\u05ab"
+
+    const/4 v2, 0x1
+
+    new-array v2, v2, [Ljava/lang/Class;
+
+    const-class v3, [Ljava/lang/Object;
+
+    const/4 v4, 0x0
+
+    aput-object v3, v2, v4
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v0
+
+    sput-object v0, Lorg/lsposed/lsplant/Hooker;->ۡ:Ljava/lang/reflect/Method;
+    :try_end_17
+    .catchall {:try_start_0 .. :try_end_17} :catchall_18
+
+    return-void
+
+    :catchall_18
+    const/4 v0, 0x0
+
+    sput-object v0, Lorg/lsposed/lsplant/Hooker;->ۡ:Ljava/lang/reflect/Method;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method private native check()Z
+.end method
+
+.method private native doHook(Ljava/lang/reflect/Member;Ljava/lang/reflect/Method;)Ljava/lang/reflect/Method;
+.end method
+
+.method private native doUnhook(Ljava/lang/reflect/Member;)Z
+.end method
+
+.method public static ֫(Ljava/lang/reflect/Method;Ll/᩻ܺۚ;)V
+    .registers 5
+
+    sget-object v0, Lorg/lsposed/lsplant/Hooker;->ۡ:Ljava/lang/reflect/Method;
+
+    if-nez v0, :cond_5
+
+    goto :goto_17
+
+    :cond_5
+    new-instance v1, Lorg/lsposed/lsplant/Hooker;
+
+    invoke-direct {v1}, Lorg/lsposed/lsplant/Hooker;-><init>()V
+
+    invoke-direct {v1}, Lorg/lsposed/lsplant/Hooker;->check()Z
+
+    move-result v2
+
+    if-nez v2, :cond_11
+
+    goto :goto_17
+
+    :cond_11
+    invoke-direct {v1, p0, v0}, Lorg/lsposed/lsplant/Hooker;->doHook(Ljava/lang/reflect/Member;Ljava/lang/reflect/Method;)Ljava/lang/reflect/Method;
+
+    move-result-object p0
+
+    if-nez p0, :cond_18
+
+    :goto_17
+    return-void
+
+    :cond_18
+    iput-object p0, v1, Lorg/lsposed/lsplant/Hooker;->֫:Ljava/lang/reflect/Method;
+
+    iput-object p1, v1, Lorg/lsposed/lsplant/Hooker;->֨:Ll/᩻ܺۚ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public ֫([Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 4
+
+    iget-object v0, p0, Lorg/lsposed/lsplant/Hooker;->֨:Ll/᩻ܺۚ;
+
+    iget-object v1, p0, Lorg/lsposed/lsplant/Hooker;->֫:Ljava/lang/reflect/Method;
+
+    invoke-interface {v0, v1, p1}, Ll/᩻ܺۚ;->֫(Ljava/lang/reflect/Method;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+.end method

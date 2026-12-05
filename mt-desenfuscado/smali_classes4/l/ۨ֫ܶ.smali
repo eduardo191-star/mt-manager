@@ -1,0 +1,519 @@
+.class public final Ll/ۨ֫ܶ;
+.super Ljava/lang/Object;
+.source "8AJ9"
+
+# interfaces
+.implements Ll/᩹֨ܶ;
+
+
+# instance fields
+.field public final ۗ:Ll/֡᩶۫;
+
+.field public ۘ:Z
+
+.field public ۠:Z
+
+.field public ۧ:Z
+
+.field public volatile ܺ:Z
+
+.field public ܽ:Z
+
+.field public ᩴ:Z
+
+.field public ᩶:Z
+
+.field public ᩹:I
+
+
+# direct methods
+.method public constructor <init>(Ll/֡᩶۫;)V
+    .registers 6
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Ll/ۨ֫ܶ;->ᩴ:Z
+
+    invoke-static {}, Ll/ۙۚۙ;->᩵()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_18
+
+    sget-object v1, Ll/ۗ֨ۨ;->᩵:Landroid/content/SharedPreferences;
+
+    const-string v2, "def_mov_recycle_bin"
+
+    const/4 v3, 0x1
+
+    invoke-interface {v1, v2, v3}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_18
+
+    goto :goto_19
+
+    :cond_18
+    const/4 v3, 0x0
+
+    :goto_19
+    iput-boolean v3, p0, Ll/ۨ֫ܶ;->۠:Z
+
+    iput v0, p0, Ll/ۨ֫ܶ;->᩹:I
+
+    iput-object p1, p0, Ll/ۨ֫ܶ;->ۗ:Ll/֡᩶۫;
+
+    iput-boolean v0, p0, Ll/ۨ֫ܶ;->ۘ:Z
+
+    return-void
+.end method
+
+.method public static synthetic ֫(Ll/ۨ֫ܶ;)V
+    .registers 2
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ۨ֫ܶ;->᩶:Z
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Ll/ۨ֫ܶ;->ܺ:Z
+
+    return-void
+.end method
+
+.method public static ֫(Ll/ۨ֫ܶ;Ljava/lang/String;Ll/ۗ֨ܶ;Ll/ۗ֨ܶ;Z)V
+    .registers 13
+
+    iget-object v0, p0, Ll/ۨ֫ܶ;->ۗ:Ll/֡᩶۫;
+
+    const v1, 0x7f0d00ae
+
+    invoke-virtual {v0, v1}, Ll/֡᩶۫;->֫(I)Landroid/view/View;
+
+    move-result-object v1
+
+    const v2, 0x7f0a03f4
+
+    invoke-virtual {v1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v2
+
+    check-cast v2, Landroid/widget/TextView;
+
+    invoke-virtual {v2, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    invoke-static {v1, p2, p3}, Ll/᩶֨ܶ;->֫(Landroid/view/View;Ll/ۗ֨ܶ;Ll/ۗ֨ܶ;)V
+
+    const p1, 0x7f0a04c5
+
+    invoke-virtual {v1, p1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p1
+
+    check-cast p1, Landroid/widget/RadioButton;
+
+    const p2, 0x7f0a04c6
+
+    invoke-virtual {v1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p2
+
+    check-cast p2, Landroid/widget/RadioButton;
+
+    const p3, 0x7f0a04c7
+
+    invoke-virtual {v1, p3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p3
+
+    check-cast p3, Landroid/widget/RadioButton;
+
+    const/4 v2, 0x3
+
+    new-array v3, v2, [Landroid/widget/RadioButton;
+
+    const/4 v4, 0x0
+
+    aput-object p1, v3, v4
+
+    const/4 p1, 0x1
+
+    aput-object p2, v3, p1
+
+    const/4 p2, 0x2
+
+    aput-object p3, v3, p2
+
+    iget-boolean p3, p0, Ll/ۨ֫ܶ;->ۘ:Z
+
+    if-eqz p3, :cond_53
+
+    aget-object p3, v3, v4
+
+    const v5, 0x7f1203ad
+
+    invoke-virtual {p3, v5}, Landroid/widget/TextView;->setText(I)V
+
+    aget-object p3, v3, p2
+
+    const v5, 0x7f1203ae
+
+    invoke-virtual {p3, v5}, Landroid/widget/TextView;->setText(I)V
+
+    :cond_53
+    iget-boolean p3, p0, Ll/ۨ֫ܶ;->ۧ:Z
+
+    const/16 v5, 0x8
+
+    if-eqz p3, :cond_5e
+
+    aget-object p2, v3, p2
+
+    invoke-virtual {p2, v5}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_5e
+    const p2, 0x7f0a00e2
+
+    invoke-virtual {v1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p2
+
+    check-cast p2, Landroid/widget/CheckBox;
+
+    iget-boolean p3, p0, Ll/ۨ֫ܶ;->ܽ:Z
+
+    if-eqz p3, :cond_78
+
+    invoke-virtual {p2, v5}, Landroid/view/View;->setVisibility(I)V
+
+    const p3, 0x7f0a0592
+
+    invoke-virtual {v1, p3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p3
+
+    invoke-virtual {p3, v5}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_78
+    const p3, 0x7f0a00e6
+
+    invoke-virtual {v1, p3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p3
+
+    check-cast p3, Landroid/widget/CheckBox;
+
+    iget-boolean v6, p0, Ll/ۨ֫ܶ;->۠:Z
+
+    invoke-virtual {p3, v6}, Landroid/widget/CompoundButton;->setChecked(Z)V
+
+    if-eqz p4, :cond_90
+
+    invoke-static {}, Ll/ۙۚۙ;->᩵()Z
+
+    move-result p4
+
+    if-eqz p4, :cond_90
+
+    const/4 p4, 0x1
+
+    goto :goto_91
+
+    :cond_90
+    const/4 p4, 0x0
+
+    :goto_91
+    if-eqz p4, :cond_9b
+
+    iget v6, p0, Ll/ۨ֫ܶ;->᩹:I
+
+    if-nez v6, :cond_98
+
+    const/4 v5, 0x0
+
+    :cond_98
+    invoke-virtual {p3, v5}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_9b
+    new-instance v5, Ll/ܿ֫ܶ;
+
+    invoke-direct {v5, v3, p4, p3}, Ll/ܿ֫ܶ;-><init>([Landroid/widget/RadioButton;ZLandroid/widget/CheckBox;)V
+
+    const/4 p4, 0x0
+
+    :goto_a1
+    if-ge p4, v2, :cond_b7
+
+    aget-object v6, v3, p4
+
+    iget v7, p0, Ll/ۨ֫ܶ;->᩹:I
+
+    if-ne p4, v7, :cond_ab
+
+    const/4 v7, 0x1
+
+    goto :goto_ac
+
+    :cond_ab
+    const/4 v7, 0x0
+
+    :goto_ac
+    invoke-virtual {v6, v7}, Landroid/widget/CompoundButton;->setChecked(Z)V
+
+    aget-object v6, v3, p4
+
+    invoke-virtual {v6, v5}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    add-int/lit8 p4, p4, 0x1
+
+    goto :goto_a1
+
+    :cond_b7
+    sget p4, Ll/᩷ۤۨ;->ۗ:I
+
+    new-instance p4, Ll/ۤۤۨ;
+
+    invoke-direct {p4, v0}, Ll/ۤۤۨ;-><init>(Landroid/content/Context;)V
+
+    invoke-virtual {p4, v1}, Ll/ۤۤۨ;->֫(Landroid/view/View;)V
+
+    invoke-virtual {p4, v4}, Ll/ۤۤۨ;->֫(Z)V
+
+    new-instance v0, Ll/۫֫ܶ;
+
+    invoke-direct {v0, p0, v3, p2, p3}, Ll/۫֫ܶ;-><init>(Ll/ۨ֫ܶ;[Landroid/widget/RadioButton;Landroid/widget/CheckBox;Landroid/widget/CheckBox;)V
+
+    const p2, 0x7f1208c9
+
+    invoke-virtual {p4, p2, v0}, Ll/ۤۤۨ;->۟(ILandroid/content/DialogInterface$OnClickListener;)V
+
+    new-instance p2, Ll/֫ᩳ۫;
+
+    invoke-direct {p2, p1, p0}, Ll/֫ᩳ۫;-><init>(ILjava/lang/Object;)V
+
+    const p0, 0x7f120161
+
+    invoke-virtual {p4, p0, p2}, Ll/ۤۤۨ;->֨(ILandroid/content/DialogInterface$OnClickListener;)V
+
+    invoke-virtual {p4}, Ll/ۤۤۨ;->ۡ()Ll/᩷ۤۨ;
+
+    return-void
+.end method
+
+.method public static synthetic ֫(Ll/ۨ֫ܶ;[Landroid/widget/RadioButton;Landroid/widget/CheckBox;Landroid/widget/CheckBox;)V
+    .registers 6
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Ll/ۨ֫ܶ;->ܺ:Z
+
+    aget-object v1, p1, v0
+
+    invoke-virtual {v1}, Landroid/widget/CompoundButton;->isChecked()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_e
+
+    iput v0, p0, Ll/ۨ֫ܶ;->᩹:I
+
+    goto :goto_1d
+
+    :cond_e
+    const/4 v0, 0x1
+
+    aget-object p1, p1, v0
+
+    invoke-virtual {p1}, Landroid/widget/CompoundButton;->isChecked()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1a
+
+    iput v0, p0, Ll/ۨ֫ܶ;->᩹:I
+
+    goto :goto_1d
+
+    :cond_1a
+    const/4 p1, 0x2
+
+    iput p1, p0, Ll/ۨ֫ܶ;->᩹:I
+
+    :goto_1d
+    invoke-virtual {p2}, Landroid/widget/CompoundButton;->isChecked()Z
+
+    move-result p1
+
+    iput-boolean p1, p0, Ll/ۨ֫ܶ;->ᩴ:Z
+
+    invoke-virtual {p3}, Landroid/widget/CompoundButton;->isChecked()Z
+
+    move-result p1
+
+    iput-boolean p1, p0, Ll/ۨ֫ܶ;->۠:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic ֫(Ljava/lang/String;Ll/ۗ֨ܶ;Ll/ۗ֨ܶ;ZZ)I
+    .registers 6
+
+    invoke-static/range {p0 .. p5}, Ll/ܽ۬᩻;->֫(Ll/᩹֨ܶ;Ljava/lang/String;Ll/ۗ֨ܶ;Ll/ۗ֨ܶ;ZZ)I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final ֫(Ljava/lang/String;Ll/ۗ֨ܶ;Ll/ۗ֨ܶ;Z)V
+    .registers 12
+
+    invoke-static {}, Ll/֨ۢ۬;->ۡ()V
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ۨ֫ܶ;->ܺ:Z
+
+    new-instance v0, Ll/ܶ֫ܶ;
+
+    move-object v1, v0
+
+    move-object v2, p0
+
+    move-object v3, p1
+
+    move-object v4, p2
+
+    move-object v5, p3
+
+    move v6, p4
+
+    invoke-direct/range {v1 .. v6}, Ll/ܶ֫ܶ;-><init>(Ll/ۨ֫ܶ;Ljava/lang/String;Ll/ۗ֨ܶ;Ll/ۗ֨ܶ;Z)V
+
+    invoke-static {v0}, Ll/ۗ֨ۨ;->֫(Ljava/lang/Runnable;)V
+
+    :goto_14
+    iget-boolean p1, p0, Ll/ۨ֫ܶ;->ܺ:Z
+
+    if-eqz p1, :cond_20
+
+    const-wide/16 p1, 0xc8
+
+    :try_start_1a
+    invoke-static {p1, p2}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_1d
+    .catch Ljava/lang/InterruptedException; {:try_start_1a .. :try_end_1d} :catch_1e
+
+    goto :goto_14
+
+    :catch_1e
+    nop
+
+    goto :goto_14
+
+    :cond_20
+    return-void
+.end method
+
+.method public final ֫(Z)Z
+    .registers 2
+
+    if-nez p1, :cond_a
+
+    invoke-virtual {p0}, Ll/ۨ֫ܶ;->᩸()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_a
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_a
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final ۙ()V
+    .registers 2
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ۨ֫ܶ;->ۧ:Z
+
+    return-void
+.end method
+
+.method public final ۙ֫()V
+    .registers 2
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ۨ֫ܶ;->ۘ:Z
+
+    return-void
+.end method
+
+.method public final ۛ()Z
+    .registers 2
+
+    iget-boolean v0, p0, Ll/ۨ֫ܶ;->۠:Z
+
+    return v0
+.end method
+
+.method public final ۟()V
+    .registers 2
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ۨ֫ܶ;->ܽ:Z
+
+    return-void
+.end method
+
+.method public final ۡ(Ljava/lang/String;)V
+    .registers 4
+
+    const/4 v0, 0x0
+
+    sget-object v1, Ll/ۗ֨ܶ;->ۡ:Ll/ۗ֨ܶ;
+
+    invoke-virtual {p0, p1, v1, v1, v0}, Ll/ۨ֫ܶ;->֫(Ljava/lang/String;Ll/ۗ֨ܶ;Ll/ۗ֨ܶ;Z)V
+
+    return-void
+.end method
+
+.method public final ۧ()I
+    .registers 2
+
+    iget v0, p0, Ll/ۨ֫ܶ;->᩹:I
+
+    return v0
+.end method
+
+.method public final ܶ()Z
+    .registers 2
+
+    iget-boolean v0, p0, Ll/ۨ֫ܶ;->᩶:Z
+
+    return v0
+.end method
+
+.method public final ᩸()Z
+    .registers 2
+
+    iget-boolean v0, p0, Ll/ۨ֫ܶ;->ᩴ:Z
+
+    xor-int/lit8 v0, v0, 0x1
+
+    return v0
+.end method

@@ -1,0 +1,109 @@
+.class public final Ll/ܽ᩹֫;
+.super Ll/ۜۘ֫;
+.source "08E1"
+
+
+# instance fields
+.field public final ܳ֫:Landroid/content/Context;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;Landroid/os/Handler;Ll/ۙۘ֫;Ll/۬ۘ֫;)V
+    .registers 5
+
+    invoke-direct {p0, p2, p3, p4}, Ll/ۜۘ֫;-><init>(Landroid/os/Handler;Ll/ۙۘ֫;Ll/۬ۘ֫;)V
+
+    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ܽ᩹֫;->ܳ֫:Landroid/content/Context;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getName()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "MidiRenderer"
+
+    return-object v0
+.end method
+
+.method public final ֨(Ll/᩵᩻֫;)Ll/ۙ᩹֫;
+    .registers 3
+
+    new-instance p1, Ll/᩹᩹֫;
+
+    iget-object v0, p0, Ll/ܽ᩹֫;->ܳ֫:Landroid/content/Context;
+
+    invoke-direct {p1, v0}, Ll/᩹᩹֫;-><init>(Landroid/content/Context;)V
+
+    return-object p1
+.end method
+
+.method public final ֫(Ll/ۙ᩹֫;)Ll/᩵᩻֫;
+    .registers 4
+
+    check-cast p1, Ll/᩹᩹֫;
+
+    sget p1, Ll/᩹᩹֫;->ۗ:I
+
+    const/4 p1, 0x2
+
+    const v0, 0xac44
+
+    const/4 v1, 0x4
+
+    invoke-static {v1, p1, v0}, Ll/ᩳ᩺֫;->ۡ(III)Ll/᩵᩻֫;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ۙ(Ll/᩵᩻֫;)I
+    .registers 4
+
+    const-string v0, "audio/x-exoplayer-midi"
+
+    iget-object p1, p1, Ll/᩵᩻֫;->֨֫:Ljava/lang/String;
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_c
+
+    const/4 p1, 0x0
+
+    return p1
+
+    :cond_c
+    sget p1, Ll/᩹᩹֫;->ۗ:I
+
+    const/4 p1, 0x2
+
+    const v0, 0xac44
+
+    const/4 v1, 0x4
+
+    invoke-static {v1, p1, v0}, Ll/ᩳ᩺֫;->ۡ(III)Ll/᩵᩻֫;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ll/ۜۘ֫;->۟(Ll/᩵᩻֫;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_1f
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_1f
+    return v1
+.end method

@@ -1,0 +1,75 @@
+.class public final Ll/۠ۘ;
+.super Ljava/lang/Object;
+.source "U9SU"
+
+
+# direct methods
+.method public static ֨(Landroid/net/Uri;)Z
+    .registers 4
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x18
+
+    if-ge v0, v1, :cond_21
+
+    invoke-virtual {p0}, Landroid/net/Uri;->getPathSegments()Ljava/util/List;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    const/4 v1, 0x2
+
+    const/4 v2, 0x0
+
+    if-lt v0, v1, :cond_20
+
+    const-string v0, "tree"
+
+    invoke-interface {p0, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_20
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_20
+    return v2
+
+    :cond_21
+    invoke-static {p0}, Ll/ۘۘ;->֫(Landroid/net/Uri;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static ֫(Landroid/net/Uri;Ljava/lang/String;)Landroid/net/Uri;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۧۘ;->֫(Landroid/net/Uri;Ljava/lang/String;)Landroid/net/Uri;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(Landroid/net/Uri;)Ljava/lang/String;
+    .registers 1
+
+    invoke-static {p0}, Ll/ۧۘ;->֫(Landroid/net/Uri;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:layout_width="fill_parent"
+              android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <l.ܰ᩻ android:id="@id/id_0x7f0a068a"
+        android:background="?attr/attr_0x7f04011a"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:attr_0x7f040507="@string/string_0x7f1200d3" />
+  <FrameLayout android:layout_width="fill_parent"
+               android:layout_height="fill_parent">
+    <View android:background="@drawable/drawable_0x7f0802c2"
+          android:layout_width="fill_parent"
+          android:layout_height="3.0dp"
+          android:alpha="?attr/attr_0x7f04043d" />
+    <ScrollView android:id="@id/id_0x7f0a051b"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent">
+      <LinearLayout android:orientation="vertical"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content">
+        <TextView android:textSize="16.0sp"
+                  android:textColor="?android:attr/textColorPrimary"
+                  android:id="@id/textView"
+                  android:padding="12.0dp"
+                  android:layout_width="fill_parent"
+                  android:layout_height="wrap_content"
+                  android:lineSpacingMultiplier="1.1"
+                  android:textIsSelectable="true" />
+        <CheckBox android:id="@id/id_0x7f0a00e2"
+                  android:layout_width="wrap_content"
+                  android:layout_height="wrap_content"
+                  android:layout_marginLeft="?android:attr/listPreferredItemPaddingLeft"
+                  android:layout_marginStart="?android:attr/listPreferredItemPaddingStart" />
+        <CheckBox android:id="@id/checkBox2"
+                  android:layout_width="wrap_content"
+                  android:layout_height="wrap_content"
+                  android:layout_marginLeft="?android:attr/listPreferredItemPaddingLeft"
+                  android:layout_marginStart="?android:attr/listPreferredItemPaddingStart" />
+        <Button android:textColor="@color/color_0x7f060059"
+                android:id="@id/id_0x7f0a00ac"
+                android:background="@drawable/drawable_0x7f08007b"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="?android:attr/listPreferredItemPaddingLeft"
+                android:layout_marginTop="16.0dp"
+                android:layout_marginRight="?android:attr/listPreferredItemPaddingRight"
+                android:layout_marginBottom="16.0dp"
+                android:minHeight="42.0dp"
+                android:text="@string/string_0x7f12089b"
+                android:layout_marginStart="?android:attr/listPreferredItemPaddingStart"
+                android:layout_marginEnd="?android:attr/listPreferredItemPaddingEnd" />
+      </LinearLayout>
+    </ScrollView>
+  </FrameLayout>
+</LinearLayout>

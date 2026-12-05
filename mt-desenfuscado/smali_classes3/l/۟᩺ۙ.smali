@@ -1,0 +1,574 @@
+.class public final Ll/۟᩺ۙ;
+.super Ljava/io/IOException;
+.source "W6WY"
+
+
+# instance fields
+.field public final ۗ:Ljava/lang/String;
+
+.field public final ᩴ:Ll/ۡ᩺ۙ;
+
+.field public final ᩶:Ljava/lang/String;
+
+.field public final ᩹:Ll/ܿ᩺ۙ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ܿ᩺ۙ;Ll/ۡ᩺ۙ;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    .registers 6
+
+    invoke-direct {p0, p5}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    iput-object p1, p0, Ll/۟᩺ۙ;->᩹:Ll/ܿ᩺ۙ;
+
+    iput-object p2, p0, Ll/۟᩺ۙ;->ᩴ:Ll/ۡ᩺ۙ;
+
+    iput-object p3, p0, Ll/۟᩺ۙ;->ۗ:Ljava/lang/String;
+
+    iput-object p4, p0, Ll/۟᩺ۙ;->᩶:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/ܿ᩺ۙ;Ll/ۡ᩺ۙ;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    .registers 7
+
+    invoke-direct {p0, p5, p6}, Ljava/io/IOException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    iput-object p1, p0, Ll/۟᩺ۙ;->᩹:Ll/ܿ᩺ۙ;
+
+    iput-object p2, p0, Ll/۟᩺ۙ;->ᩴ:Ll/ۡ᩺ۙ;
+
+    iput-object p3, p0, Ll/۟᩺ۙ;->ۗ:Ljava/lang/String;
+
+    iput-object p4, p0, Ll/۟᩺ۙ;->᩶:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public static ֨(Ll/ܿ᩺ۙ;Ljava/lang/String;Ljava/lang/String;)Ll/۟᩺ۙ;
+    .registers 10
+
+    new-instance v6, Ll/۟᩺ۙ;
+
+    sget-object v2, Ll/ۡ᩺ۙ;->ۤ:Ll/ۡ᩺ۙ;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-static {p0, p1, p2}, Ll/۟᩺ۙ;->֫(Ll/ܿ᩺ۙ;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v3, " is unsupported"
+
+    invoke-static {v0, v1, v3}, Ll/᩷᩻ۙ;->֫(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    move-object v0, v6
+
+    move-object v1, p0
+
+    move-object v3, p1
+
+    move-object v4, p2
+
+    invoke-direct/range {v0 .. v5}, Ll/۟᩺ۙ;-><init>(Ll/ܿ᩺ۙ;Ll/ۡ᩺ۙ;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    return-object v6
+.end method
+
+.method public static ֫(Ll/ܿ᩺ۙ;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .registers 6
+
+    const-string v0, " failed for "
+
+    const-string v1, "Checked file operation "
+
+    if-nez p2, :cond_19
+
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    invoke-direct {p2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_19
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, " -> "
+
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(Ll/ܿ᩺ۙ;Ljava/lang/String;Ljava/lang/String;Landroid/system/ErrnoException;)Ll/۟᩺ۙ;
+    .registers 12
+
+    new-instance v7, Ll/۟᩺ۙ;
+
+    iget v0, p3, Landroid/system/ErrnoException;->errno:I
+
+    sget v1, Landroid/system/OsConstants;->ENOENT:I
+
+    if-ne v0, v1, :cond_c
+
+    sget-object v0, Ll/ۡ᩺ۙ;->ۘ:Ll/ۡ᩺ۙ;
+
+    :goto_a
+    move-object v2, v0
+
+    goto :goto_52
+
+    :cond_c
+    sget v1, Landroid/system/OsConstants;->EEXIST:I
+
+    if-ne v0, v1, :cond_13
+
+    sget-object v0, Ll/ۡ᩺ۙ;->ۗ:Ll/ۡ᩺ۙ;
+
+    goto :goto_a
+
+    :cond_13
+    sget v1, Landroid/system/OsConstants;->ENOTDIR:I
+
+    if-ne v0, v1, :cond_1a
+
+    sget-object v0, Ll/ۡ᩺ۙ;->ۧ:Ll/ۡ᩺ۙ;
+
+    goto :goto_a
+
+    :cond_1a
+    sget v1, Landroid/system/OsConstants;->EISDIR:I
+
+    if-ne v0, v1, :cond_21
+
+    sget-object v0, Ll/ۡ᩺ۙ;->۠:Ll/ۡ᩺ۙ;
+
+    goto :goto_a
+
+    :cond_21
+    sget v1, Landroid/system/OsConstants;->ENOTEMPTY:I
+
+    if-ne v0, v1, :cond_28
+
+    sget-object v0, Ll/ۡ᩺ۙ;->᩶:Ll/ۡ᩺ۙ;
+
+    goto :goto_a
+
+    :cond_28
+    sget v1, Landroid/system/OsConstants;->EACCES:I
+
+    if-eq v0, v1, :cond_4f
+
+    sget v1, Landroid/system/OsConstants;->EPERM:I
+
+    if-eq v0, v1, :cond_4f
+
+    sget v1, Landroid/system/OsConstants;->EROFS:I
+
+    if-ne v0, v1, :cond_35
+
+    goto :goto_4f
+
+    :cond_35
+    sget v1, Landroid/system/OsConstants;->EXDEV:I
+
+    if-ne v0, v1, :cond_3c
+
+    sget-object v0, Ll/ۡ᩺ۙ;->ᩴ:Ll/ۡ᩺ۙ;
+
+    goto :goto_a
+
+    :cond_3c
+    sget v1, Landroid/system/OsConstants;->ENOSYS:I
+
+    if-eq v0, v1, :cond_4c
+
+    sget v1, Landroid/system/OsConstants;->ENOTSUP:I
+
+    if-eq v0, v1, :cond_4c
+
+    sget v1, Landroid/system/OsConstants;->EOPNOTSUPP:I
+
+    if-ne v0, v1, :cond_49
+
+    goto :goto_4c
+
+    :cond_49
+    sget-object v0, Ll/ۡ᩺ۙ;->ܽ:Ll/ۡ᩺ۙ;
+
+    goto :goto_a
+
+    :cond_4c
+    :goto_4c
+    sget-object v0, Ll/ۡ᩺ۙ;->ۤ:Ll/ۡ᩺ۙ;
+
+    goto :goto_a
+
+    :cond_4f
+    :goto_4f
+    sget-object v0, Ll/ۡ᩺ۙ;->ܺ:Ll/ۡ᩺ۙ;
+
+    goto :goto_a
+
+    :goto_52
+    invoke-static {p0, p1, p2}, Ll/۟᩺ۙ;->֫(Ll/ܿ᩺ۙ;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    move-object v0, v7
+
+    move-object v1, p0
+
+    move-object v3, p1
+
+    move-object v4, p2
+
+    move-object v6, p3
+
+    invoke-direct/range {v0 .. v6}, Ll/۟᩺ۙ;-><init>(Ll/ܿ᩺ۙ;Ll/ۡ᩺ۙ;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    return-object v7
+.end method
+
+.method public static ֫(Ll/ܿ᩺ۙ;Ljava/lang/String;Ljava/lang/String;Ljava/io/IOException;)Ll/۟᩺ۙ;
+    .registers 12
+
+    move-object v0, p3
+
+    :goto_1
+    if-eqz v0, :cond_13
+
+    instance-of v1, v0, Landroid/system/ErrnoException;
+
+    if-eqz v1, :cond_e
+
+    check-cast v0, Landroid/system/ErrnoException;
+
+    invoke-static {p0, p1, p2, v0}, Ll/۟᩺ۙ;->֫(Ll/ܿ᩺ۙ;Ljava/lang/String;Ljava/lang/String;Landroid/system/ErrnoException;)Ll/۟᩺ۙ;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_e
+    invoke-virtual {v0}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
+
+    move-result-object v0
+
+    goto :goto_1
+
+    :cond_13
+    invoke-virtual {p3}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object v0
+
+    if-nez v0, :cond_1c
+
+    const-string v0, ""
+
+    goto :goto_22
+
+    :cond_1c
+    sget-object v1, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v0
+
+    :goto_22
+    const-string v1, "no such file"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_bb
+
+    const-string v1, "not found"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_34
+
+    goto/16 :goto_bb
+
+    :cond_34
+    const-string v1, "file exists"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_b8
+
+    const-string v1, "already exists"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_46
+
+    goto/16 :goto_b8
+
+    :cond_46
+    const-string v1, "not a directory"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_52
+
+    sget-object v0, Ll/ۡ᩺ۙ;->ۧ:Ll/ۡ᩺ۙ;
+
+    goto/16 :goto_bd
+
+    :cond_52
+    const-string v1, "is a directory"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_b5
+
+    const-string v1, "not a regular file"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_63
+
+    goto :goto_b5
+
+    :cond_63
+    const-string v1, "directory not empty"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_6e
+
+    sget-object v0, Ll/ۡ᩺ۙ;->᩶:Ll/ۡ᩺ۙ;
+
+    goto :goto_bd
+
+    :cond_6e
+    const-string v1, "permission denied"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_b2
+
+    const-string v1, "operation not permitted"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_b2
+
+    const-string v1, "read-only file system"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_87
+
+    goto :goto_b2
+
+    :cond_87
+    const-string v1, "cross-device"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_af
+
+    const-string v1, "cross device"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_98
+
+    goto :goto_af
+
+    :cond_98
+    const-string v1, "unsupported"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_ac
+
+    const-string v1, "not supported"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_a9
+
+    goto :goto_ac
+
+    :cond_a9
+    sget-object v0, Ll/ۡ᩺ۙ;->ܽ:Ll/ۡ᩺ۙ;
+
+    goto :goto_bd
+
+    :cond_ac
+    :goto_ac
+    sget-object v0, Ll/ۡ᩺ۙ;->ۤ:Ll/ۡ᩺ۙ;
+
+    goto :goto_bd
+
+    :cond_af
+    :goto_af
+    sget-object v0, Ll/ۡ᩺ۙ;->ᩴ:Ll/ۡ᩺ۙ;
+
+    goto :goto_bd
+
+    :cond_b2
+    :goto_b2
+    sget-object v0, Ll/ۡ᩺ۙ;->ܺ:Ll/ۡ᩺ۙ;
+
+    goto :goto_bd
+
+    :cond_b5
+    :goto_b5
+    sget-object v0, Ll/ۡ᩺ۙ;->۠:Ll/ۡ᩺ۙ;
+
+    goto :goto_bd
+
+    :cond_b8
+    :goto_b8
+    sget-object v0, Ll/ۡ᩺ۙ;->ۗ:Ll/ۡ᩺ۙ;
+
+    goto :goto_bd
+
+    :cond_bb
+    :goto_bb
+    sget-object v0, Ll/ۡ᩺ۙ;->ۘ:Ll/ۡ᩺ۙ;
+
+    :goto_bd
+    move-object v3, v0
+
+    new-instance v0, Ll/۟᩺ۙ;
+
+    invoke-static {p0, p1, p2}, Ll/۟᩺ۙ;->֫(Ll/ܿ᩺ۙ;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v6
+
+    move-object v1, v0
+
+    move-object v2, p0
+
+    move-object v4, p1
+
+    move-object v5, p2
+
+    move-object v7, p3
+
+    invoke-direct/range {v1 .. v7}, Ll/۟᩺ۙ;-><init>(Ll/ܿ᩺ۙ;Ll/ۡ᩺ۙ;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    return-object v0
+.end method
+
+.method public static ֫(Ll/ܿ᩺ۙ;Ll/ۡ᩺ۙ;Ljava/lang/String;Ljava/lang/String;)Ll/۟᩺ۙ;
+    .registers 11
+
+    new-instance v6, Ll/۟᩺ۙ;
+
+    invoke-static {p0, p2, p3}, Ll/۟᩺ۙ;->֫(Ll/ܿ᩺ۙ;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    move-object v0, v6
+
+    move-object v1, p0
+
+    move-object v2, p1
+
+    move-object v3, p2
+
+    move-object v4, p3
+
+    invoke-direct/range {v0 .. v5}, Ll/۟᩺ۙ;-><init>(Ll/ܿ᩺ۙ;Ll/ۡ᩺ۙ;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    return-object v6
+.end method
+
+
+# virtual methods
+.method public final ֨()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/۟᩺ۙ;->ۗ:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final ֫()Ll/ܿ᩺ۙ;
+    .registers 2
+
+    iget-object v0, p0, Ll/۟᩺ۙ;->᩹:Ll/ܿ᩺ۙ;
+
+    return-object v0
+.end method
+
+.method public final ۟()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/۟᩺ۙ;->᩶:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final ۡ()Ll/ۡ᩺ۙ;
+    .registers 2
+
+    iget-object v0, p0, Ll/۟᩺ۙ;->ᩴ:Ll/ۡ᩺ۙ;
+
+    return-object v0
+.end method

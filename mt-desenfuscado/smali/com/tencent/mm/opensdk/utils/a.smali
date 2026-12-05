@@ -1,0 +1,74 @@
+.class public final Lcom/tencent/mm/opensdk/utils/a;
+.super Ljava/lang/Object;
+
+
+# direct methods
+.method public static a(Landroid/os/Bundle;Ljava/lang/String;)I
+    .registers 4
+
+    const/4 v0, -0x1
+
+    if-nez p0, :cond_4
+
+    return v0
+
+    :cond_4
+    :try_start_4
+    invoke-virtual {p0, p1, v0}, Landroid/os/BaseBundle;->getInt(Ljava/lang/String;I)I
+
+    move-result p0
+    :try_end_8
+    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_8} :catch_9
+
+    return p0
+
+    :catch_9
+    move-exception p0
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string v1, "getIntExtra exception:"
+
+    invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    const-string v1, "MicroMsg.IntentUtil"
+
+    invoke-static {p0, p1, v1}, Ll/ᩴ۫۟;->֫(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+
+    return v0
+.end method
+
+.method public static b(Landroid/os/Bundle;Ljava/lang/String;)Ljava/lang/String;
+    .registers 4
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_4
+
+    return-object v0
+
+    :cond_4
+    :try_start_4
+    invoke-virtual {p0, p1}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+    :try_end_8
+    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_8} :catch_9
+
+    return-object p0
+
+    :catch_9
+    move-exception p0
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string v1, "getStringExtra exception:"
+
+    invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    const-string v1, "MicroMsg.IntentUtil"
+
+    invoke-static {p0, p1, v1}, Ll/ᩴ۫۟;->֫(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+
+    return-object v0
+.end method

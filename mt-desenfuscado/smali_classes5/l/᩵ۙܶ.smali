@@ -1,0 +1,103 @@
+.class public final synthetic Ll/᩵ۙܶ;
+.super Ljava/lang/Object;
+.source "HAIH"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic ۗ:Ll/᩶ۨ᩺;
+
+.field public final synthetic ᩴ:Ll/᩶ۛ᩵;
+
+.field public final synthetic ᩶:Ll/ۤ᩸᩵;
+
+.field public final synthetic ᩹:Ll/ܶۙܶ;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/ܶۙܶ;Ll/᩶ۨ᩺;Ll/᩶ۛ᩵;Ll/ۤ᩸᩵;)V
+    .registers 5
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩵ۙܶ;->᩹:Ll/ܶۙܶ;
+
+    iput-object p2, p0, Ll/᩵ۙܶ;->ۗ:Ll/᩶ۨ᩺;
+
+    iput-object p3, p0, Ll/᩵ۙܶ;->ᩴ:Ll/᩶ۛ᩵;
+
+    iput-object p4, p0, Ll/᩵ۙܶ;->᩶:Ll/ۤ᩸᩵;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .registers 4
+
+    iget-object v0, p0, Ll/᩵ۙܶ;->ᩴ:Ll/᩶ۛ᩵;
+
+    iget-object v1, p0, Ll/᩵ۙܶ;->᩶:Ll/ۤ᩸᩵;
+
+    iget-object v2, p0, Ll/᩵ۙܶ;->ۗ:Ll/᩶ۨ᩺;
+
+    invoke-virtual {v2}, Ll/᩶ۨ᩺;->֨()Ll/ܳۨ᩺;
+
+    move-result-object v2
+
+    invoke-static {v2}, Ll/᩹ۨ᩺;->֫(Ll/ܳۨ᩺;)Ll/ۢۨ᩺;
+
+    move-result-object v2
+
+    invoke-interface {v2}, Ll/ۢۨ᩺;->۬ۡ()Ljava/io/InputStream;
+
+    move-result-object v2
+
+    :try_start_12
+    invoke-interface {v0, v1, v2}, Ll/᩶ۛ᩵;->֫(Ll/ۤ᩸᩵;Ljava/io/InputStream;)V
+    :try_end_15
+    .catchall {:try_start_12 .. :try_end_15} :catchall_16
+
+    return-void
+
+    :catchall_16
+    move-exception v1
+
+    invoke-static {v2}, Ll/ۖ۫۬;->֫(Ljava/lang/AutoCloseable;)V
+
+    instance-of v2, v1, Ljava/io/IOException;
+
+    if-eqz v2, :cond_21
+
+    check-cast v1, Ljava/io/IOException;
+
+    goto :goto_27
+
+    :cond_21
+    new-instance v2, Ljava/io/IOException;
+
+    invoke-direct {v2, v1}, Ljava/io/IOException;-><init>(Ljava/lang/Throwable;)V
+
+    move-object v1, v2
+
+    :goto_27
+    invoke-interface {v0, v1}, Ll/᩶ۛ᩵;->֫(Ljava/io/IOException;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_34
+
+    iget-object v0, p0, Ll/᩵ۙܶ;->᩹:Ll/ܶۙܶ;
+
+    iget-object v0, v0, Ll/ܶۙܶ;->ۗ:Ll/ܿۙܶ;
+
+    const/4 v1, 0x1
+
+    iput-boolean v1, v0, Ll/ܿۙܶ;->ۗ:Z
+
+    :cond_34
+    return-void
+.end method

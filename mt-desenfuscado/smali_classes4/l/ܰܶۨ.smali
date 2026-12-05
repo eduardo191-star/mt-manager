@@ -1,0 +1,21 @@
+.class public final Ll/ܰܶۨ;
+.super Ljava/lang/Object;
+.source "Z1JW"
+
+
+# instance fields
+.field public ֨:Landroid/view/View;
+
+.field public final ֫:I
+
+
+# direct methods
+.method public constructor <init>(I)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Ll/ܰܶۨ;->֫:I
+
+    return-void
+.end method

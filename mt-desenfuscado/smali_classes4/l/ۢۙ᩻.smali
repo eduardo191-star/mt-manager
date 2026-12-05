@@ -1,0 +1,270 @@
+.class public final Ll/ۢۙ᩻;
+.super Ljava/lang/Object;
+.source "C8YQ"
+
+# interfaces
+.implements Ll/ܺ۟᩻;
+
+
+# instance fields
+.field public final ֨:Ljava/util/HashSet;
+
+.field public final ֫:Ljava/util/List;
+
+.field public final ۡ:Ljava/util/ArrayList;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/ArrayList;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۢۙ᩻;->֫:Ljava/util/List;
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
+
+    move-result p1
+
+    invoke-direct {v0, p1}, Ljava/util/ArrayList;-><init>(I)V
+
+    iput-object v0, p0, Ll/ۢۙ᩻;->ۡ:Ljava/util/ArrayList;
+
+    new-instance p1, Ljava/util/HashSet;
+
+    const/4 v0, 0x3
+
+    invoke-direct {p1, v0}, Ljava/util/HashSet;-><init>(I)V
+
+    iput-object p1, p0, Ll/ۢۙ᩻;->֨:Ljava/util/HashSet;
+
+    return-void
+.end method
+
+.method private ֫(Ll/ۤ۟᩻;)V
+    .registers 5
+
+    iget-object v0, p0, Ll/ۢۙ᩻;->ۡ:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_48
+
+    iget-object v1, p0, Ll/ۢۙ᩻;->֨:Ljava/util/HashSet;
+
+    invoke-virtual {v1, p1}, Ljava/util/HashSet;->contains(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_34
+
+    invoke-virtual {v1, p1}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    invoke-interface {p1, p0}, Ll/ۤ۟᩻;->֫(Ll/ܺ۟᩻;)V
+
+    invoke-virtual {v1, p1}, Ljava/util/HashSet;->remove(Ljava/lang/Object;)Z
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_48
+
+    const-class v1, Ll/֫᩵᩻;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_30
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1, p1}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
+
+    return-void
+
+    :cond_30
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    return-void
+
+    :cond_34
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v2, "Cyclic dependency chain found: "
+
+    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_48
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨()Ljava/util/ArrayList;
+    .registers 3
+
+    iget-object v0, p0, Ll/ۢۙ᩻;->֫:Ljava/util/List;
+
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :goto_6
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_16
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/ۤ۟᩻;
+
+    invoke-direct {p0, v1}, Ll/ۢۙ᩻;->֫(Ll/ۤ۟᩻;)V
+
+    goto :goto_6
+
+    :cond_16
+    iget-object v0, p0, Ll/ۢۙ᩻;->ۡ:Ljava/util/ArrayList;
+
+    return-object v0
+.end method
+
+.method public final ֫()Ll/ۤ۟᩻;
+    .registers 7
+
+    iget-object v0, p0, Ll/ۢۙ᩻;->ۡ:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :cond_6
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    const/4 v2, 0x0
+
+    const-class v3, Ll/֫᩵᩻;
+
+    if-eqz v1, :cond_20
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/ۤ۟᩻;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v4
+
+    invoke-virtual {v3, v4}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_6
+
+    goto :goto_21
+
+    :cond_20
+    move-object v1, v2
+
+    :goto_21
+    if-nez v1, :cond_66
+
+    iget-object v0, p0, Ll/ۢۙ᩻;->֫:Ljava/util/List;
+
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :cond_29
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_40
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ll/ۤ۟᩻;
+
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v5
+
+    invoke-virtual {v3, v5}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_29
+
+    move-object v2, v4
+
+    :cond_40
+    if-eqz v2, :cond_46
+
+    invoke-direct {p0, v2}, Ll/ۢۙ᩻;->֫(Ll/ۤ۟᩻;)V
+
+    return-object v2
+
+    :cond_46
+    new-instance v1, Ljava/lang/IllegalStateException;
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v4, "Requested plugin is not added: "
+
+    invoke-direct {v2, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v3, ", plugins: "
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {v1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_66
+    return-object v1
+.end method

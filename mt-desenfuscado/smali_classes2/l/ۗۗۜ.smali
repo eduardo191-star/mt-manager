@@ -1,0 +1,104 @@
+.class public Ll/ۗۗۜ;
+.super Ljava/lang/RuntimeException;
+.source "643O"
+
+
+# static fields
+.field public static final serialVersionUID:J
+
+
+# instance fields
+.field public transient ۗ:Ll/۬ۧۛ;
+
+.field public transient ᩴ:Ljava/util/function/Supplier;
+
+.field public transient ᩶:Ll/ۨᩴۜ;
+
+.field public final transient ᩹:Ll/᩸ۛۜ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۨᩴۜ;Ljava/util/function/Supplier;Ll/᩸ۛۜ;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
+
+    iput-object p3, p0, Ll/ۗۗۜ;->᩹:Ll/᩸ۛۜ;
+
+    iput-object p1, p0, Ll/ۗۗۜ;->᩶:Ll/ۨᩴۜ;
+
+    iput-object p2, p0, Ll/ۗۗۜ;->ᩴ:Ljava/util/function/Supplier;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getMessage()Ljava/lang/String;
+    .registers 3
+
+    invoke-virtual {p0}, Ll/ۗۗۜ;->֫()Ll/۬ۧۛ;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Ll/۬ۧۛ;->֫(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final initCause(Ljava/lang/Throwable;)Ljava/lang/Throwable;
+    .registers 2
+
+    invoke-super {p0, p1}, Ljava/lang/RuntimeException;->initCause(Ljava/lang/Throwable;)Ljava/lang/Throwable;
+
+    return-object p0
+.end method
+
+.method public final ֫()Ll/۬ۧۛ;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۗۗۜ;->ۗ:Ll/۬ۧۛ;
+
+    if-nez v0, :cond_10
+
+    iget-object v0, p0, Ll/ۗۗۜ;->ᩴ:Ljava/util/function/Supplier;
+
+    if-eqz v0, :cond_10
+
+    invoke-interface {v0}, Ljava/util/function/Supplier;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/۬ۧۛ;
+
+    iput-object v0, p0, Ll/ۗۗۜ;->ۗ:Ll/۬ۧۛ;
+
+    :cond_10
+    iget-object v0, p0, Ll/ۗۗۜ;->ۗ:Ll/۬ۧۛ;
+
+    return-object v0
+.end method
+
+.method public final ֫(Ljava/io/IOException;)V
+    .registers 2
+
+    invoke-super {p0, p1}, Ljava/lang/RuntimeException;->initCause(Ljava/lang/Throwable;)Ljava/lang/Throwable;
+
+    return-void
+.end method
+
+.method public final ֫(Ll/᩷ۜۜ;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ۗۗۜ;->ᩴ:Ljava/util/function/Supplier;
+
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Ll/ۗۗۜ;->ۗ:Ll/۬ۧۛ;
+
+    return-void
+.end method

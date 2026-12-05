@@ -1,0 +1,184 @@
+.class public final Ll/ۤ۟᩺;
+.super Ljava/lang/Object;
+.source "6B5Z"
+
+# interfaces
+.implements Lnet/sf/sevenzipjbinding/IInStream;
+
+
+# instance fields
+.field public final ۗ:Ll/֡֡ۡ;
+
+.field public ᩹:Z
+
+
+# direct methods
+.method public constructor <init>(Ll/֡֡ۡ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۤ۟᩺;->ۗ:Ll/֡֡ۡ;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/֨᩺ۙ;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const-string v0, "r"
+
+    invoke-virtual {p1, v0}, Ll/֨᩺ۙ;->ۨ(Ljava/lang/String;)Ll/ܳ۬ۡ;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ۤ۟᩺;->ۗ:Ll/֡֡ۡ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 2
+
+    iget-boolean v0, p0, Ll/ۤ۟᩺;->᩹:Z
+
+    if-eqz v0, :cond_5
+
+    return-void
+
+    :cond_5
+    iget-object v0, p0, Ll/ۤ۟᩺;->ۗ:Ll/֡֡ۡ;
+
+    invoke-interface {v0}, Ljava/nio/channels/Channel;->close()V
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ۤ۟᩺;->᩹:Z
+
+    return-void
+.end method
+
+.method public final read(Ljava/nio/ByteBuffer;)I
+    .registers 3
+
+    :try_start_0
+    iget-object v0, p0, Ll/ۤ۟᩺;->ۗ:Ll/֡֡ۡ;
+
+    invoke-interface {v0, p1}, Ll/֡֡ۡ;->read(Ljava/nio/ByteBuffer;)I
+
+    move-result p1
+    :try_end_6
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_6} :catch_b
+
+    const/4 v0, -0x1
+
+    if-ne p1, v0, :cond_a
+
+    const/4 p1, 0x0
+
+    :cond_a
+    return p1
+
+    :catch_b
+    move-exception p1
+
+    new-instance v0, Lnet/sf/sevenzipjbinding/SevenZipException;
+
+    invoke-direct {v0, p1}, Lnet/sf/sevenzipjbinding/SevenZipException;-><init>(Ljava/lang/Throwable;)V
+
+    throw v0
+.end method
+
+.method public final seek(JI)J
+    .registers 9
+
+    const-string v0, "Seek: unknown origin: "
+
+    const/4 v1, 0x0
+
+    iget-object v2, p0, Ll/ۤ۟᩺;->ۗ:Ll/֡֡ۡ;
+
+    if-eqz p3, :cond_31
+
+    const/4 v3, 0x1
+
+    if-eq p3, v3, :cond_28
+
+    const/4 v3, 0x2
+
+    if-ne p3, v3, :cond_16
+
+    :try_start_d
+    invoke-interface {v2}, Ll/֡֡ۡ;->length()J
+
+    move-result-wide v3
+
+    add-long/2addr v3, p1
+
+    invoke-interface {v2, v3, v4}, Ll/֡֡ۡ;->seek(J)V
+
+    goto :goto_36
+
+    :cond_16
+    new-instance p1, Ljava/lang/RuntimeException;
+
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p2, p3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_28
+    invoke-interface {v2}, Ll/֡֡ۡ;->getFilePointer()J
+
+    move-result-wide v3
+
+    add-long/2addr v3, p1
+
+    invoke-interface {v2, v3, v4}, Ll/֡֡ۡ;->seek(J)V
+
+    goto :goto_36
+
+    :cond_31
+    int-to-long v3, v1
+
+    add-long/2addr p1, v3
+
+    invoke-interface {v2, p1, p2}, Ll/֡֡ۡ;->seek(J)V
+
+    :goto_36
+    invoke-interface {v2}, Ll/֡֡ۡ;->getFilePointer()J
+
+    move-result-wide p1
+    :try_end_3a
+    .catch Ljava/io/IOException; {:try_start_d .. :try_end_3a} :catch_3d
+
+    int-to-long v0, v1
+
+    sub-long/2addr p1, v0
+
+    return-wide p1
+
+    :catch_3d
+    move-exception p1
+
+    new-instance p2, Lnet/sf/sevenzipjbinding/SevenZipException;
+
+    const-string p3, "Error while seek operation"
+
+    invoke-direct {p2, p3, p1}, Lnet/sf/sevenzipjbinding/SevenZipException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw p2
+.end method

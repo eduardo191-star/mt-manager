@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:gravity="center_vertical"
+              android:orientation="horizontal"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content"
+              android:paddingStart="?attr/attr_0x7f04018a"
+              android:paddingEnd="16.0dp" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <LinearLayout android:orientation="vertical"
+                android:paddingTop="6.0dp"
+                android:paddingBottom="6.0dp"
+                android:layout_width="0.0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.0">
+    <TextView android:textSize="14.0sp"
+              android:textColor="?android:attr/textColorPrimary"
+              android:id="@id/title"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" />
+    <TextView android:textSize="12.0sp"
+              android:textColor="?android:attr/textColorSecondary"
+              android:id="@id/id_0x7f0a0146"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" />
+  </LinearLayout>
+  <ImageView android:id="@id/drag"
+             android:padding="12.0dp"
+             android:layout_width="48.0dp"
+             android:layout_height="48.0dp"
+             android:src="@drawable/drawable_0x7f08020a"
+             android:contentDescription="@string/string_0x7f120b74"
+             android:alpha="0.8"
+             app:attr_0x7f040504="?android:attr/textColorSecondary" />
+</LinearLayout>

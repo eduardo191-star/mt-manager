@@ -1,0 +1,202 @@
+.class public final Ll/ܰ֨ۙ;
+.super Ljava/lang/Object;
+.source "C4SO"
+
+
+# instance fields
+.field public ֡:Z
+
+.field public final ֨:Z
+
+.field public ֫:Z
+
+.field public final ۖ:Ljava/lang/String;
+
+.field public final ۗ:F
+
+.field public ۙ:F
+
+.field public final ۚ:I
+
+.field public final ۛ:I
+
+.field public ۜ:I
+
+.field public final ۟:Ljava/lang/String;
+
+.field public ۡ:Ljava/lang/String;
+
+.field public ۢ:Z
+
+.field public final ۨ:Z
+
+.field public ۫:Z
+
+.field public final ۬:Z
+
+.field public final ܰ:Z
+
+.field public ܶ:Z
+
+.field public final ܿ:Z
+
+.field public final ᩵:F
+
+.field public final ᩸:I
+
+.field public ᩹:F
+
+.field public ᩺:I
+
+.field public ᩻:I
+
+
+# direct methods
+.method public constructor <init>(FFIIILjava/lang/String;Ljava/lang/String;ZZZZZ)V
+    .registers 13
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p6, p0, Ll/ܰ֨ۙ;->ۖ:Ljava/lang/String;
+
+    iput p3, p0, Ll/ܰ֨ۙ;->ۜ:I
+
+    iput p3, p0, Ll/ܰ֨ۙ;->ۛ:I
+
+    iput p1, p0, Ll/ܰ֨ۙ;->᩹:F
+
+    iput p1, p0, Ll/ܰ֨ۙ;->ۗ:F
+
+    iput p2, p0, Ll/ܰ֨ۙ;->ۙ:F
+
+    iput p2, p0, Ll/ܰ֨ۙ;->᩵:F
+
+    iput p4, p0, Ll/ܰ֨ۙ;->᩻:I
+
+    iput p4, p0, Ll/ܰ֨ۙ;->᩸:I
+
+    iput-boolean p8, p0, Ll/ܰ֨ۙ;->ۢ:Z
+
+    iput-boolean p8, p0, Ll/ܰ֨ۙ;->۬:Z
+
+    iput-boolean p9, p0, Ll/ܰ֨ۙ;->۫:Z
+
+    iput-boolean p9, p0, Ll/ܰ֨ۙ;->ۨ:Z
+
+    iput-boolean p10, p0, Ll/ܰ֨ۙ;->ܶ:Z
+
+    iput-boolean p10, p0, Ll/ܰ֨ۙ;->ܿ:Z
+
+    iput-boolean p11, p0, Ll/ܰ֨ۙ;->֡:Z
+
+    iput-boolean p11, p0, Ll/ܰ֨ۙ;->ܰ:Z
+
+    iput-boolean p12, p0, Ll/ܰ֨ۙ;->֫:Z
+
+    iput-boolean p12, p0, Ll/ܰ֨ۙ;->֨:Z
+
+    iput p5, p0, Ll/ܰ֨ۙ;->᩺:I
+
+    iput p5, p0, Ll/ܰ֨ۙ;->ۚ:I
+
+    iput-object p7, p0, Ll/ܰ֨ۙ;->ۡ:Ljava/lang/String;
+
+    iput-object p7, p0, Ll/ܰ֨ۙ;->۟:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫()Z
+    .registers 5
+
+    iget v0, p0, Ll/ܰ֨ۙ;->ۜ:I
+
+    const/4 v1, 0x1
+
+    iget v2, p0, Ll/ܰ֨ۙ;->ۛ:I
+
+    if-ne v2, v0, :cond_50
+
+    iget v0, p0, Ll/ܰ֨ۙ;->ۗ:F
+
+    iget v3, p0, Ll/ܰ֨ۙ;->᩹:F
+
+    cmpl-float v0, v0, v3
+
+    if-nez v0, :cond_50
+
+    iget v0, p0, Ll/ܰ֨ۙ;->᩵:F
+
+    iget v3, p0, Ll/ܰ֨ۙ;->ۙ:F
+
+    cmpl-float v0, v0, v3
+
+    if-nez v0, :cond_50
+
+    iget v0, p0, Ll/ܰ֨ۙ;->᩸:I
+
+    iget v3, p0, Ll/ܰ֨ۙ;->᩻:I
+
+    if-ne v0, v3, :cond_50
+
+    iget-boolean v0, p0, Ll/ܰ֨ۙ;->۬:Z
+
+    iget-boolean v3, p0, Ll/ܰ֨ۙ;->ۢ:Z
+
+    if-ne v0, v3, :cond_50
+
+    iget-boolean v0, p0, Ll/ܰ֨ۙ;->ۨ:Z
+
+    iget-boolean v3, p0, Ll/ܰ֨ۙ;->۫:Z
+
+    if-ne v0, v3, :cond_50
+
+    iget-boolean v0, p0, Ll/ܰ֨ۙ;->ܿ:Z
+
+    iget-boolean v3, p0, Ll/ܰ֨ۙ;->ܶ:Z
+
+    if-ne v0, v3, :cond_50
+
+    iget-boolean v0, p0, Ll/ܰ֨ۙ;->ܰ:Z
+
+    iget-boolean v3, p0, Ll/ܰ֨ۙ;->֡:Z
+
+    if-ne v0, v3, :cond_50
+
+    iget-boolean v0, p0, Ll/ܰ֨ۙ;->֨:Z
+
+    iget-boolean v3, p0, Ll/ܰ֨ۙ;->֫:Z
+
+    if-ne v0, v3, :cond_50
+
+    iget v0, p0, Ll/ܰ֨ۙ;->ۚ:I
+
+    iget v3, p0, Ll/ܰ֨ۙ;->᩺:I
+
+    if-ne v0, v3, :cond_50
+
+    if-ne v2, v1, :cond_4e
+
+    iget-object v0, p0, Ll/ܰ֨ۙ;->۟:Ljava/lang/String;
+
+    iget-object v2, p0, Ll/ܰ֨ۙ;->ۡ:Ljava/lang/String;
+
+    invoke-static {v0, v2}, Ll/֡ܿ᩸;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_4e
+
+    goto :goto_50
+
+    :cond_4e
+    const/4 v0, 0x0
+
+    return v0
+
+    :cond_50
+    :goto_50
+    return v1
+.end method

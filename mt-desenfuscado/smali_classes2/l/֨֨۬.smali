@@ -1,0 +1,159 @@
+.class public final Ll/֨֨۬;
+.super Ljava/lang/Object;
+.source "K99K"
+
+
+# direct methods
+.method public static ֨(Ljava/lang/Throwable;)Ljava/lang/String;
+    .registers 3
+
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_e
+
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_d
+
+    goto :goto_e
+
+    :cond_d
+    return-object v0
+
+    :cond_e
+    :goto_e
+    invoke-virtual {p0}, Ljava/lang/Throwable;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(Ljava/lang/Throwable;)V
+    .registers 8
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getSuppressed()[Ljava/lang/Throwable;
+
+    move-result-object v1
+
+    array-length v2, v1
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    :goto_a
+    if-ge v4, v2, :cond_17
+
+    aget-object v6, v1, v4
+
+    instance-of v6, v6, Ll/֫֨۬;
+
+    if-eqz v6, :cond_14
+
+    add-int/lit8 v5, v5, 0x1
+
+    :cond_14
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_a
+
+    :cond_17
+    const/16 v2, 0x8
+
+    if-lt v5, v2, :cond_1d
+
+    monitor-exit v0
+
+    return-void
+
+    :cond_1d
+    new-instance v2, Ll/֫֨۬;
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    const-string v5, "Exception received on thread \""
+
+    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Ljava/lang/Thread;->getName()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v5, "\""
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-direct {v2, v4}, Ljava/lang/Throwable;-><init>(Ljava/lang/String;)V
+
+    array-length v4, v1
+
+    :goto_3e
+    if-ge v3, v4, :cond_59
+
+    aget-object v5, v1, v3
+
+    instance-of v6, v5, Ll/֫֨۬;
+
+    if-eqz v6, :cond_56
+
+    invoke-virtual {v5}, Ljava/lang/Throwable;->getStackTrace()[Ljava/lang/StackTraceElement;
+
+    move-result-object v5
+
+    invoke-virtual {v2}, Ljava/lang/Throwable;->getStackTrace()[Ljava/lang/StackTraceElement;
+
+    move-result-object v6
+
+    invoke-static {v5, v6}, Ljava/util/Arrays;->equals([Ljava/lang/Object;[Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_56
+
+    monitor-exit v0
+
+    return-void
+
+    :cond_56
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_3e
+
+    :cond_59
+    invoke-virtual {p0, v2}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_5e
+    move-exception p0
+
+    monitor-exit v0
+    :try_end_60
+    .catchall {:try_start_2 .. :try_end_60} :catchall_5e
+
+    throw p0
+.end method

@@ -1,0 +1,39 @@
+.class public final Ll/ۗۧܰ;
+.super Ll/ۨۧܰ;
+.source "67X5"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ll/ۨۧܰ;-><init>()V
+
+    const/16 v0, 0x10
+
+    iput v0, p0, Ll/ۨۧܰ;->֨:I
+
+    const-string v0, "HmacSHA256"
+
+    iput-object v0, p0, Ll/ۨۧܰ;->֫:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getBlockSize()I
+    .registers 2
+
+    const/16 v0, 0x20
+
+    return v0
+.end method
+
+.method public final ֫()Z
+    .registers 2
+
+    iget-boolean v0, p0, Ll/ۨۧܰ;->ۡ:Z
+
+    return v0
+.end method

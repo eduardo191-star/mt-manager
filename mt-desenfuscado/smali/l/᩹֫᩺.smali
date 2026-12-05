@@ -1,0 +1,42 @@
+.class public final Ll/᩹֫᩺;
+.super Ll/ۢ֫᩺;
+.source "QAL8"
+
+
+# instance fields
+.field public final ᩹:Ll/ۜ۠ۖ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۜ۠ۖ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩹֫᩺;->᩹:Ll/ۜ۠ۖ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ll/ܳ֫᩺;Ll/֫ۘۖ;)Ljava/lang/Object;
+    .registers 4
+
+    iget-object v0, p0, Ll/᩹֫᩺;->᩹:Ll/ۜ۠ۖ;
+
+    invoke-interface {v0, p1, p2}, Ll/ۜ۠ۖ;->֫(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    sget-object p2, Ll/۬ۘۖ;->ᩴ:Ll/۬ۘۖ;
+
+    if-ne p1, p2, :cond_b
+
+    return-object p1
+
+    :cond_b
+    sget-object p1, Ll/ۨܽۖ;->֫:Ll/ۨܽۖ;
+
+    return-object p1
+.end method

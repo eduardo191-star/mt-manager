@@ -1,0 +1,75 @@
+.class public final Ll/ܺ᩵;
+.super Ljava/lang/Object;
+.source "A5FO"
+
+# interfaces
+.implements Ll/ܶ۫;
+
+
+# instance fields
+.field public final synthetic ۗ:Ll/ᩳ᩵;
+
+.field public ᩹:Z
+
+
+# direct methods
+.method public constructor <init>(Ll/ᩳ᩵;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܺ᩵;->ۗ:Ll/ᩳ᩵;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onCloseMenu(Ll/ۘܿ;Z)V
+    .registers 4
+
+    iget-boolean p2, p0, Ll/ܺ᩵;->᩹:Z
+
+    if-eqz p2, :cond_5
+
+    return-void
+
+    :cond_5
+    const/4 p2, 0x1
+
+    iput-boolean p2, p0, Ll/ܺ᩵;->᩹:Z
+
+    iget-object p2, p0, Ll/ܺ᩵;->ۗ:Ll/ᩳ᩵;
+
+    iget-object v0, p2, Ll/ᩳ᩵;->֫:Ll/ۖ᩻;
+
+    invoke-virtual {v0}, Ll/ۖ᩻;->ܿ()V
+
+    iget-object p2, p2, Ll/ᩳ᩵;->ܿ:Landroid/view/Window$Callback;
+
+    const/16 v0, 0x6c
+
+    invoke-interface {p2, v0, p1}, Landroid/view/Window$Callback;->onPanelClosed(ILandroid/view/Menu;)V
+
+    const/4 p1, 0x0
+
+    iput-boolean p1, p0, Ll/ܺ᩵;->᩹:Z
+
+    return-void
+.end method
+
+.method public final ֫(Ll/ۘܿ;)Z
+    .registers 4
+
+    iget-object v0, p0, Ll/ܺ᩵;->ۗ:Ll/ᩳ᩵;
+
+    iget-object v0, v0, Ll/ᩳ᩵;->ܿ:Landroid/view/Window$Callback;
+
+    const/16 v1, 0x6c
+
+    invoke-interface {v0, v1, p1}, Landroid/view/Window$Callback;->onMenuOpened(ILandroid/view/Menu;)Z
+
+    const/4 p1, 0x1
+
+    return p1
+.end method

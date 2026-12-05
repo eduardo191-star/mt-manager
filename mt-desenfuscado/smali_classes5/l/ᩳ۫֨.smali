@@ -1,0 +1,40 @@
+.class public final Ll/ᩳ۫֨;
+.super Ljava/lang/Object;
+.source "M8LD"
+
+# interfaces
+.implements Ll/ܺ۫֨;
+
+
+# virtual methods
+.method public final ֫(J)Ll/ۘ۫֨;
+    .registers 7
+
+    new-instance v0, Ll/ۘ۫֨;
+
+    new-instance v1, Ll/ۤ۫֨;
+
+    const-wide/16 v2, 0x0
+
+    invoke-direct {v1, p1, p2, v2, v3}, Ll/ۤ۫֨;-><init>(JJ)V
+
+    invoke-direct {v0, v1, v1}, Ll/ۘ۫֨;-><init>(Ll/ۤ۫֨;Ll/ۤ۫֨;)V
+
+    return-object v0
+.end method
+
+.method public final ۙ()Z
+    .registers 2
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final ܿ()J
+    .registers 3
+
+    const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
+
+    return-wide v0
+.end method

@@ -1,0 +1,1023 @@
+.class public final Ll/֨ܽ۟;
+.super Ljava/io/Reader;
+.source "D6TW"
+
+
+# instance fields
+.field public final ۗ:Ljava/lang/String;
+
+.field public ۘ:Z
+
+.field public ۠:Ljava/nio/ByteBuffer;
+
+.field public ۤ:Ljava/nio/CharBuffer;
+
+.field public ۧ:Z
+
+.field public final ܳ:Z
+
+.field public ܺ:Z
+
+.field public ܽ:Z
+
+.field public volatile ᩳ:Ljava/io/InputStream;
+
+.field public ᩴ:Z
+
+.field public ᩶:Ljava/nio/charset/CharsetDecoder;
+
+.field public ᩷:Ll/ᩴۘ۟;
+
+.field public ᩹:J
+
+
+# direct methods
+.method public constructor <init>(Ljava/io/InputStream;Ljava/nio/charset/Charset;Ll/᩶ۘ۟;IIZ)V
+    .registers 20
+
+    move-object v1, p0
+
+    move/from16 v0, p4
+
+    move/from16 v2, p5
+
+    invoke-direct {p0}, Ljava/io/Reader;-><init>()V
+
+    const/4 v3, 0x4
+
+    if-lt v0, v3, :cond_6d
+
+    const/high16 v3, 0x10000
+
+    if-gt v0, v3, :cond_6d
+
+    const/4 v3, 0x2
+
+    if-lt v2, v3, :cond_6d
+
+    const v3, 0x8000
+
+    if-gt v2, v3, :cond_6d
+
+    invoke-static {p2}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {p2}, Ljava/nio/charset/Charset;->name()Ljava/lang/String;
+
+    move-result-object v3
+
+    iput-object v3, v1, Ll/֨ܽ۟;->ۗ:Ljava/lang/String;
+
+    move/from16 v3, p6
+
+    iput-boolean v3, v1, Ll/֨ܽ۟;->ܳ:Z
+
+    int-to-long v3, v0
+
+    const-wide/16 v5, 0x17
+
+    add-long/2addr v3, v5
+
+    const-wide/16 v7, -0x8
+
+    and-long/2addr v3, v7
+
+    const-wide/16 v9, 0x100
+
+    add-long/2addr v3, v9
+
+    int-to-long v9, v2
+
+    const-wide/16 v11, 0x2
+
+    mul-long v9, v9, v11
+
+    add-long/2addr v9, v5
+
+    and-long v5, v9, v7
+
+    add-long/2addr v3, v5
+
+    move-object/from16 v5, p3
+
+    invoke-virtual {v5, v3, v4}, Ll/᩶ۘ۟;->֫(J)Ll/ᩴۘ۟;
+
+    move-result-object v3
+
+    :try_start_3d
+    invoke-virtual {p2}, Ljava/nio/charset/Charset;->newDecoder()Ljava/nio/charset/CharsetDecoder;
+
+    move-result-object v4
+
+    sget-object v5, Ljava/nio/charset/CodingErrorAction;->REPLACE:Ljava/nio/charset/CodingErrorAction;
+
+    invoke-virtual {v4, v5}, Ljava/nio/charset/CharsetDecoder;->onMalformedInput(Ljava/nio/charset/CodingErrorAction;)Ljava/nio/charset/CharsetDecoder;
+
+    move-result-object v4
+
+    invoke-virtual {v4, v5}, Ljava/nio/charset/CharsetDecoder;->onUnmappableCharacter(Ljava/nio/charset/CodingErrorAction;)Ljava/nio/charset/CharsetDecoder;
+
+    move-result-object v4
+
+    iput-object v4, v1, Ll/֨ܽ۟;->᩶:Ljava/nio/charset/CharsetDecoder;
+
+    invoke-static/range {p4 .. p4}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
+
+    move-result-object v0
+
+    iput-object v0, v1, Ll/֨ܽ۟;->۠:Ljava/nio/ByteBuffer;
+
+    const/4 v4, 0x0
+
+    invoke-virtual {v0, v4}, Ljava/nio/ByteBuffer;->limit(I)Ljava/nio/Buffer;
+
+    invoke-static/range {p5 .. p5}, Ljava/nio/CharBuffer;->allocate(I)Ljava/nio/CharBuffer;
+
+    move-result-object v0
+
+    iput-object v0, v1, Ll/֨ܽ۟;->ۤ:Ljava/nio/CharBuffer;
+
+    invoke-virtual {v0, v4}, Ljava/nio/CharBuffer;->limit(I)Ljava/nio/Buffer;
+
+    move-object v0, p1
+
+    iput-object v0, v1, Ll/֨ܽ۟;->ᩳ:Ljava/io/InputStream;
+
+    iput-object v3, v1, Ll/֨ܽ۟;->᩷:Ll/ᩴۘ۟;
+    :try_end_65
+    .catch Ljava/lang/RuntimeException; {:try_start_3d .. :try_end_65} :catch_68
+    .catch Ljava/lang/Error; {:try_start_3d .. :try_end_65} :catch_66
+
+    return-void
+
+    :catch_66
+    move-exception v0
+
+    goto :goto_69
+
+    :catch_68
+    move-exception v0
+
+    :goto_69
+    invoke-virtual {v3}, Ll/ᩴۘ۟;->close()V
+
+    throw v0
+
+    :cond_6d
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    const-string v2, "Invalid decoder buffer sizes"
+
+    invoke-direct {v0, v2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public static ֫(Ljava/io/InputStream;Ljava/nio/charset/Charset;Ll/᩶ۘ۟;)Ll/֨ܽ۟;
+    .registers 4
+
+    const/4 v0, 0x1
+
+    invoke-static {p0, p1, p2, v0, v0}, Ll/֨ܽ۟;->֫(Ljava/io/InputStream;Ljava/nio/charset/Charset;Ll/᩶ۘ۟;ZZ)Ll/֨ܽ۟;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(Ljava/io/InputStream;Ljava/nio/charset/Charset;Ll/᩶ۘ۟;ZZ)Ll/֨ܽ۟;
+    .registers 12
+
+    invoke-static {p0}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    if-eqz p4, :cond_28
+
+    :try_start_5
+    invoke-virtual {p2}, Ll/᩶ۘ۟;->ۡ()J
+
+    move-result-wide v0
+
+    invoke-virtual {p2}, Ll/᩶ۘ۟;->۟()J
+
+    move-result-wide v2
+    :try_end_d
+    .catch Ljava/lang/RuntimeException; {:try_start_5 .. :try_end_d} :catch_26
+    .catch Ljava/lang/Error; {:try_start_5 .. :try_end_d} :catch_24
+
+    sub-long/2addr v0, v2
+
+    const-wide/32 v2, 0x8240
+
+    cmp-long p4, v0, v2
+
+    if-ltz p4, :cond_28
+
+    :try_start_15
+    new-instance p4, Ll/֨ܽ۟;
+
+    const/16 v4, 0x2000
+
+    const/16 v5, 0x1000
+
+    move-object v0, p4
+
+    move-object v1, p0
+
+    move-object v2, p1
+
+    move-object v3, p2
+
+    move v6, p3
+
+    invoke-direct/range {v0 .. v6}, Ll/֨ܽ۟;-><init>(Ljava/io/InputStream;Ljava/nio/charset/Charset;Ll/᩶ۘ۟;IIZ)V
+    :try_end_23
+    .catch Ll/ۜۘ۟; {:try_start_15 .. :try_end_23} :catch_28
+    .catch Ljava/lang/RuntimeException; {:try_start_15 .. :try_end_23} :catch_26
+    .catch Ljava/lang/Error; {:try_start_15 .. :try_end_23} :catch_24
+
+    return-object p4
+
+    :catch_24
+    move-exception p1
+
+    goto :goto_37
+
+    :catch_26
+    move-exception p1
+
+    goto :goto_37
+
+    :catch_28
+    :cond_28
+    :try_start_28
+    new-instance p4, Ll/֨ܽ۟;
+
+    const/16 v4, 0x400
+
+    const/16 v5, 0x200
+
+    move-object v0, p4
+
+    move-object v1, p0
+
+    move-object v2, p1
+
+    move-object v3, p2
+
+    move v6, p3
+
+    invoke-direct/range {v0 .. v6}, Ll/֨ܽ۟;-><init>(Ljava/io/InputStream;Ljava/nio/charset/Charset;Ll/᩶ۘ۟;IIZ)V
+    :try_end_36
+    .catch Ljava/lang/RuntimeException; {:try_start_28 .. :try_end_36} :catch_26
+    .catch Ljava/lang/Error; {:try_start_28 .. :try_end_36} :catch_24
+
+    return-object p4
+
+    :goto_37
+    :try_start_37
+    invoke-virtual {p0}, Ljava/io/InputStream;->close()V
+    :try_end_3a
+    .catch Ljava/io/IOException; {:try_start_37 .. :try_end_3a} :catch_3b
+
+    goto :goto_3f
+
+    :catch_3b
+    move-exception p0
+
+    invoke-virtual {p1, p0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_3f
+    throw p1
+.end method
+
+.method public static ֫(Ljava/io/InputStream;Ll/᩶ۘ۟;)Ll/֨ܽ۟;
+    .registers 4
+
+    sget-object v0, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    const/4 v1, 0x0
+
+    invoke-static {p0, v0, p1, v1, v1}, Ll/֨ܽ۟;->֫(Ljava/io/InputStream;Ljava/nio/charset/Charset;Ll/᩶ۘ۟;ZZ)Ll/֨ܽ۟;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static varargs ֫([BI[I)Z
+    .registers 6
+
+    array-length v0, p2
+
+    const/4 v1, 0x0
+
+    if-ge p1, v0, :cond_5
+
+    goto :goto_11
+
+    :cond_5
+    const/4 p1, 0x0
+
+    :goto_6
+    array-length v0, p2
+
+    if-ge p1, v0, :cond_15
+
+    aget-byte v0, p0, p1
+
+    and-int/lit16 v0, v0, 0xff
+
+    aget v2, p2, p1
+
+    if-eq v0, v2, :cond_12
+
+    :goto_11
+    return v1
+
+    :cond_12
+    add-int/lit8 p1, p1, 0x1
+
+    goto :goto_6
+
+    :cond_15
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method private ۙ(II[B)I
+    .registers 9
+
+    iget-object v0, p0, Ll/֨ܽ۟;->ᩳ:Ljava/io/InputStream;
+
+    if-eqz v0, :cond_33
+
+    invoke-virtual {v0, p3, p1, p2}, Ljava/io/InputStream;->read([BII)I
+
+    move-result p1
+
+    if-eqz p1, :cond_2b
+
+    const/4 p3, -0x1
+
+    if-lt p1, p3, :cond_2b
+
+    if-gt p1, p2, :cond_2b
+
+    if-lez p1, :cond_2a
+
+    iget-wide p2, p0, Ll/֨ܽ۟;->᩹:J
+
+    int-to-long v0, p1
+
+    const-wide v2, 0x7fffffffffffffffL
+
+    sub-long/2addr v2, v0
+
+    cmp-long v4, p2, v2
+
+    if-gtz v4, :cond_22
+
+    add-long/2addr p2, v0
+
+    iput-wide p2, p0, Ll/֨ܽ۟;->᩹:J
+
+    return p1
+
+    :cond_22
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "Source byte count exhausted"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_2a
+    return p1
+
+    :cond_2b
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "Text input made invalid progress"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_33
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "Text input is canceled or closed"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method private ۡ()Z
+    .registers 11
+
+    iget-boolean v0, p0, Ll/֨ܽ۟;->ۧ:Z
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_6
+
+    return v1
+
+    :cond_6
+    iget-boolean v0, p0, Ll/֨ܽ۟;->ۘ:Z
+
+    const/4 v2, -0x1
+
+    const/4 v3, 0x1
+
+    if-nez v0, :cond_a2
+
+    iget-object v0, p0, Ll/֨ܽ۟;->۠:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/ByteBuffer;->array()[B
+
+    move-result-object v0
+
+    const/4 v4, 0x0
+
+    :goto_13
+    const/4 v5, 0x4
+
+    if-ge v4, v5, :cond_23
+
+    rsub-int/lit8 v6, v4, 0x4
+
+    invoke-direct {p0, v4, v6, v0}, Ll/֨ܽ۟;->ۙ(II[B)I
+
+    move-result v6
+
+    if-ne v6, v2, :cond_21
+
+    iput-boolean v3, p0, Ll/֨ܽ۟;->ܺ:Z
+
+    goto :goto_23
+
+    :cond_21
+    add-int/2addr v4, v6
+
+    goto :goto_13
+
+    :cond_23
+    :goto_23
+    iget-object v6, p0, Ll/֨ܽ۟;->۠:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v6, v4}, Ljava/nio/ByteBuffer;->limit(I)Ljava/nio/Buffer;
+
+    const-string v6, "UTF-8"
+
+    iget-object v7, p0, Ll/֨ܽ۟;->ۗ:Ljava/lang/String;
+
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_44
+
+    const/16 v6, 0xbb
+
+    const/16 v8, 0xbf
+
+    const/16 v9, 0xef
+
+    filled-new-array {v9, v6, v8}, [I
+
+    move-result-object v6
+
+    invoke-static {v0, v4, v6}, Ll/֨ܽ۟;->֫([BI[I)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_44
+
+    const/4 v5, 0x3
+
+    goto :goto_96
+
+    :cond_44
+    const-string v6, "UTF-16BE"
+
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v6
+
+    const/16 v8, 0xff
+
+    const/16 v9, 0xfe
+
+    if-eqz v6, :cond_5b
+
+    filled-new-array {v9, v8}, [I
+
+    move-result-object v6
+
+    invoke-static {v0, v4, v6}, Ll/֨ܽ۟;->֫([BI[I)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_5b
+
+    goto :goto_6d
+
+    :cond_5b
+    const-string v6, "UTF-16LE"
+
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_6f
+
+    filled-new-array {v8, v9}, [I
+
+    move-result-object v6
+
+    invoke-static {v0, v4, v6}, Ll/֨ܽ۟;->֫([BI[I)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_6f
+
+    :goto_6d
+    const/4 v5, 0x2
+
+    goto :goto_96
+
+    :cond_6f
+    const-string v6, "UTF-32BE"
+
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_82
+
+    filled-new-array {v1, v1, v9, v8}, [I
+
+    move-result-object v6
+
+    invoke-static {v0, v4, v6}, Ll/֨ܽ۟;->֫([BI[I)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_82
+
+    goto :goto_96
+
+    :cond_82
+    const-string v6, "UTF-32LE"
+
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_95
+
+    filled-new-array {v8, v9, v1, v1}, [I
+
+    move-result-object v6
+
+    invoke-static {v0, v4, v6}, Ll/֨ܽ۟;->֫([BI[I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_95
+
+    goto :goto_96
+
+    :cond_95
+    const/4 v5, 0x0
+
+    :goto_96
+    iget-object v0, p0, Ll/֨ܽ۟;->۠:Ljava/nio/ByteBuffer;
+
+    iget-boolean v4, p0, Ll/֨ܽ۟;->ܳ:Z
+
+    if-eqz v4, :cond_9d
+
+    move v1, v5
+
+    :cond_9d
+    invoke-virtual {v0, v1}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
+
+    iput-boolean v3, p0, Ll/֨ܽ۟;->ۘ:Z
+
+    :cond_a2
+    iget-object v0, p0, Ll/֨ܽ۟;->ۤ:Ljava/nio/CharBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/CharBuffer;->clear()Ljava/nio/Buffer;
+
+    :cond_a7
+    :goto_a7
+    iget-object v0, p0, Ll/֨ܽ۟;->ۤ:Ljava/nio/CharBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/Buffer;->position()I
+
+    move-result v0
+
+    if-nez v0, :cond_159
+
+    iget-boolean v0, p0, Ll/֨ܽ۟;->ۧ:Z
+
+    if-nez v0, :cond_159
+
+    iget-boolean v0, p0, Ll/֨ܽ۟;->ܽ:Z
+
+    if-eqz v0, :cond_e2
+
+    iget-object v0, p0, Ll/֨ܽ۟;->᩶:Ljava/nio/charset/CharsetDecoder;
+
+    iget-object v1, p0, Ll/֨ܽ۟;->ۤ:Ljava/nio/CharBuffer;
+
+    invoke-virtual {v0, v1}, Ljava/nio/charset/CharsetDecoder;->flush(Ljava/nio/CharBuffer;)Ljava/nio/charset/CoderResult;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/nio/charset/CoderResult;->isError()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_c8
+
+    invoke-virtual {v0}, Ljava/nio/charset/CoderResult;->throwException()V
+
+    :cond_c8
+    invoke-virtual {v0}, Ljava/nio/charset/CoderResult;->isUnderflow()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_d1
+
+    iput-boolean v3, p0, Ll/֨ܽ۟;->ۧ:Z
+
+    goto :goto_a7
+
+    :cond_d1
+    iget-object v0, p0, Ll/֨ܽ۟;->ۤ:Ljava/nio/CharBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/Buffer;->position()I
+
+    move-result v0
+
+    if-eqz v0, :cond_da
+
+    goto :goto_a7
+
+    :cond_da
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Decoder flush made no progress"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_e2
+    iget-object v0, p0, Ll/֨ܽ۟;->᩶:Ljava/nio/charset/CharsetDecoder;
+
+    iget-object v1, p0, Ll/֨ܽ۟;->۠:Ljava/nio/ByteBuffer;
+
+    iget-object v4, p0, Ll/֨ܽ۟;->ۤ:Ljava/nio/CharBuffer;
+
+    iget-boolean v5, p0, Ll/֨ܽ۟;->ܺ:Z
+
+    invoke-virtual {v0, v1, v4, v5}, Ljava/nio/charset/CharsetDecoder;->decode(Ljava/nio/ByteBuffer;Ljava/nio/CharBuffer;Z)Ljava/nio/charset/CoderResult;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/nio/charset/CoderResult;->isError()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_f7
+
+    invoke-virtual {v0}, Ljava/nio/charset/CoderResult;->throwException()V
+
+    :cond_f7
+    invoke-virtual {v0}, Ljava/nio/charset/CoderResult;->isUnderflow()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_147
+
+    iget-boolean v0, p0, Ll/֨ܽ۟;->ܺ:Z
+
+    if-eqz v0, :cond_104
+
+    iput-boolean v3, p0, Ll/֨ܽ۟;->ܽ:Z
+
+    goto :goto_a7
+
+    :cond_104
+    iget-object v0, p0, Ll/֨ܽ۟;->ۤ:Ljava/nio/CharBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/Buffer;->position()I
+
+    move-result v0
+
+    if-nez v0, :cond_a7
+
+    iget-object v0, p0, Ll/֨ܽ۟;->۠:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/ByteBuffer;->compact()Ljava/nio/ByteBuffer;
+
+    iget-object v0, p0, Ll/֨ܽ۟;->۠:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/Buffer;->remaining()I
+
+    move-result v0
+
+    if-eqz v0, :cond_13f
+
+    iget-object v1, p0, Ll/֨ܽ۟;->۠:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v1}, Ljava/nio/ByteBuffer;->array()[B
+
+    move-result-object v1
+
+    iget-object v4, p0, Ll/֨ܽ۟;->۠:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v4}, Ljava/nio/Buffer;->position()I
+
+    move-result v4
+
+    invoke-direct {p0, v4, v0, v1}, Ll/֨ܽ۟;->ۙ(II[B)I
+
+    move-result v0
+
+    if-ne v0, v2, :cond_12e
+
+    iput-boolean v3, p0, Ll/֨ܽ۟;->ܺ:Z
+
+    goto :goto_138
+
+    :cond_12e
+    iget-object v1, p0, Ll/֨ܽ۟;->۠:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v1}, Ljava/nio/Buffer;->position()I
+
+    move-result v4
+
+    add-int/2addr v4, v0
+
+    invoke-virtual {v1, v4}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
+
+    :goto_138
+    iget-object v0, p0, Ll/֨ܽ۟;->۠:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/ByteBuffer;->flip()Ljava/nio/Buffer;
+
+    goto/16 :goto_a7
+
+    :cond_13f
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Decoder input buffer is too small"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_147
+    iget-object v0, p0, Ll/֨ܽ۟;->ۤ:Ljava/nio/CharBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/Buffer;->position()I
+
+    move-result v0
+
+    if-eqz v0, :cond_151
+
+    goto/16 :goto_a7
+
+    :cond_151
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Decoder output buffer is too small"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_159
+    iget-object v0, p0, Ll/֨ܽ۟;->ۤ:Ljava/nio/CharBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/CharBuffer;->flip()Ljava/nio/Buffer;
+
+    iget-object v0, p0, Ll/֨ܽ۟;->ۤ:Ljava/nio/CharBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/Buffer;->hasRemaining()Z
+
+    move-result v0
+
+    return v0
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 4
+
+    iget-boolean v0, p0, Ll/֨ܽ۟;->ᩴ:Z
+
+    if-eqz v0, :cond_5
+
+    return-void
+
+    :cond_5
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/֨ܽ۟;->ᩴ:Z
+
+    const/4 v0, 0x0
+
+    :try_start_9
+    invoke-virtual {p0}, Ll/֨ܽ۟;->֨()V
+    :try_end_c
+    .catchall {:try_start_9 .. :try_end_c} :catchall_1a
+
+    iput-object v0, p0, Ll/֨ܽ۟;->۠:Ljava/nio/ByteBuffer;
+
+    iput-object v0, p0, Ll/֨ܽ۟;->ۤ:Ljava/nio/CharBuffer;
+
+    iput-object v0, p0, Ll/֨ܽ۟;->᩶:Ljava/nio/charset/CharsetDecoder;
+
+    iget-object v1, p0, Ll/֨ܽ۟;->᩷:Ll/ᩴۘ۟;
+
+    iput-object v0, p0, Ll/֨ܽ۟;->᩷:Ll/ᩴۘ۟;
+
+    invoke-virtual {v1}, Ll/ᩴۘ۟;->close()V
+
+    return-void
+
+    :catchall_1a
+    move-exception v1
+
+    iput-object v0, p0, Ll/֨ܽ۟;->۠:Ljava/nio/ByteBuffer;
+
+    iput-object v0, p0, Ll/֨ܽ۟;->ۤ:Ljava/nio/CharBuffer;
+
+    iput-object v0, p0, Ll/֨ܽ۟;->᩶:Ljava/nio/charset/CharsetDecoder;
+
+    iget-object v2, p0, Ll/֨ܽ۟;->᩷:Ll/ᩴۘ۟;
+
+    iput-object v0, p0, Ll/֨ܽ۟;->᩷:Ll/ᩴۘ۟;
+
+    invoke-virtual {v2}, Ll/ᩴۘ۟;->close()V
+
+    throw v1
+.end method
+
+.method public final read()I
+    .registers 3
+
+    iget-boolean v0, p0, Ll/֨ܽ۟;->ᩴ:Z
+
+    if-nez v0, :cond_1b
+
+    iget-object v0, p0, Ll/֨ܽ۟;->ۤ:Ljava/nio/CharBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/Buffer;->hasRemaining()Z
+
+    move-result v0
+
+    if-nez v0, :cond_14
+
+    invoke-direct {p0}, Ll/֨ܽ۟;->ۡ()Z
+
+    move-result v0
+
+    if-nez v0, :cond_14
+
+    const/4 v0, -0x1
+
+    return v0
+
+    :cond_14
+    iget-object v0, p0, Ll/֨ܽ۟;->ۤ:Ljava/nio/CharBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/CharBuffer;->get()C
+
+    move-result v0
+
+    return v0
+
+    :cond_1b
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Text decoder is closed"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final read([CII)I
+    .registers 5
+
+    iget-boolean v0, p0, Ll/֨ܽ۟;->ᩴ:Z
+
+    if-nez v0, :cond_2b
+
+    invoke-static {p1, p2, p3}, Ll/᩷ᩴ۟;->֫([CII)V
+
+    if-nez p3, :cond_b
+
+    const/4 p1, 0x0
+
+    return p1
+
+    :cond_b
+    iget-object v0, p0, Ll/֨ܽ۟;->ۤ:Ljava/nio/CharBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/Buffer;->hasRemaining()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1b
+
+    invoke-direct {p0}, Ll/֨ܽ۟;->ۡ()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1b
+
+    const/4 p1, -0x1
+
+    return p1
+
+    :cond_1b
+    iget-object v0, p0, Ll/֨ܽ۟;->ۤ:Ljava/nio/CharBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/Buffer;->remaining()I
+
+    move-result v0
+
+    invoke-static {p3, v0}, Ljava/lang/Math;->min(II)I
+
+    move-result p3
+
+    iget-object v0, p0, Ll/֨ܽ۟;->ۤ:Ljava/nio/CharBuffer;
+
+    invoke-virtual {v0, p1, p2, p3}, Ljava/nio/CharBuffer;->get([CII)Ljava/nio/CharBuffer;
+
+    return p3
+
+    :cond_2b
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "Text decoder is closed"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֨()V
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-object v1, p0, Ll/֨ܽ۟;->ᩳ:Ljava/io/InputStream;
+
+    const/4 v2, 0x0
+
+    iput-object v2, p0, Ll/֨ܽ۟;->ᩳ:Ljava/io/InputStream;
+
+    monitor-exit v0
+    :try_end_8
+    .catchall {:try_start_2 .. :try_end_8} :catchall_e
+
+    if-eqz v1, :cond_d
+
+    invoke-virtual {v1}, Ljava/io/InputStream;->close()V
+
+    :cond_d
+    return-void
+
+    :catchall_e
+    move-exception v1
+
+    :try_start_f
+    monitor-exit v0
+    :try_end_10
+    .catchall {:try_start_f .. :try_end_10} :catchall_e
+
+    throw v1
+.end method
+
+.method public final ֫()J
+    .registers 3
+
+    iget-wide v0, p0, Ll/֨ܽ۟;->᩹:J
+
+    return-wide v0
+.end method

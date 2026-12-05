@@ -1,0 +1,44 @@
+.class public final synthetic Ll/ܿᩴ֫;
+.super Ljava/lang/Object;
+.source "M8TF"
+
+# interfaces
+.implements Ll/ۙ᩺֫;
+
+
+# instance fields
+.field public final synthetic ۗ:I
+
+.field public final synthetic ᩹:Ll/֡ܽ֫;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/֡ܽ֫;I)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܿᩴ֫;->᩹:Ll/֡ܽ֫;
+
+    iput p2, p0, Ll/ܿᩴ֫;->ۗ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)V
+    .registers 4
+
+    check-cast p1, Ll/ۡ᩸֫;
+
+    iget-object v0, p0, Ll/ܿᩴ֫;->᩹:Ll/֡ܽ֫;
+
+    iget-object v0, v0, Ll/֡ܽ֫;->ۖ:Ll/ۢ᩸֫;
+
+    iget v1, p0, Ll/ܿᩴ֫;->ۗ:I
+
+    invoke-interface {p1, v0, v1}, Ll/ۡ᩸֫;->֫(Ll/ۢ᩸֫;I)V
+
+    return-void
+.end method

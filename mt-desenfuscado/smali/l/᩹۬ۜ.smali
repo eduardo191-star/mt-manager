@@ -1,0 +1,20 @@
+.class public final Ll/᩹۬ۜ;
+.super Ljava/lang/Object;
+.source "IBM5"
+
+# interfaces
+.implements Ll/ۘ۬ۜ;
+
+
+# instance fields
+.field public ۙ:Landroid/os/IBinder;
+
+
+# virtual methods
+.method public final asBinder()Landroid/os/IBinder;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩹۬ۜ;->ۙ:Landroid/os/IBinder;
+
+    return-object v0
+.end method

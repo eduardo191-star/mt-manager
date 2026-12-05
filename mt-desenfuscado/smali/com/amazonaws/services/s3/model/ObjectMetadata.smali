@@ -1,0 +1,634 @@
+.class public Lcom/amazonaws/services/s3/model/ObjectMetadata;
+.super Ljava/lang/Object;
+.source "ObjectMetadata.java"
+
+# interfaces
+.implements Lcom/amazonaws/services/s3/internal/ServerSideEncryptionResult;
+.implements Lcom/amazonaws/services/s3/internal/S3RequesterChargedResult;
+.implements Lcom/amazonaws/services/s3/internal/ObjectExpirationResult;
+.implements Lcom/amazonaws/services/s3/internal/ObjectRestoreResult;
+.implements Ljava/lang/Cloneable;
+.implements Ljava/io/Serializable;
+
+
+# static fields
+.field public static final ۧ:Ljava/lang/String;
+
+
+# instance fields
+.field public ۗ:Ljava/util/Date;
+
+.field public ܽ:Ljava/util/Map;
+
+.field public ᩴ:Ljava/util/TreeMap;
+
+.field public ᩶:Ljava/util/Date;
+
+.field public ᩹:Ljava/util/Date;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    sget-object v0, Lcom/amazonaws/services/s3/model/SSEAlgorithm;->ᩴ:Lcom/amazonaws/services/s3/model/SSEAlgorithm;
+
+    invoke-virtual {v0}, Lcom/amazonaws/services/s3/model/SSEAlgorithm;->getAlgorithm()Ljava/lang/String;
+
+    sget-object v0, Lcom/amazonaws/services/s3/model/SSEAlgorithm;->᩶:Lcom/amazonaws/services/s3/model/SSEAlgorithm;
+
+    invoke-virtual {v0}, Lcom/amazonaws/services/s3/model/SSEAlgorithm;->getAlgorithm()Ljava/lang/String;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ۧ:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/util/TreeMap;
+
+    sget-object v1, Ljava/lang/String;->CASE_INSENSITIVE_ORDER:Ljava/util/Comparator;
+
+    invoke-direct {v0, v1}, Ljava/util/TreeMap;-><init>(Ljava/util/Comparator;)V
+
+    iput-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ܽ:Ljava/util/Map;
+
+    new-instance v0, Ljava/util/TreeMap;
+
+    invoke-direct {v0, v1}, Ljava/util/TreeMap;-><init>(Ljava/util/Comparator;)V
+
+    iput-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final clone()Lcom/amazonaws/services/s3/model/ObjectMetadata;
+    .registers 6
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    new-instance v1, Lcom/amazonaws/services/s3/model/ObjectMetadata;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    new-instance v2, Ljava/util/TreeMap;
+
+    sget-object v3, Ljava/lang/String;->CASE_INSENSITIVE_ORDER:Ljava/util/Comparator;
+
+    invoke-direct {v2, v3}, Ljava/util/TreeMap;-><init>(Ljava/util/Comparator;)V
+
+    iput-object v2, v1, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ܽ:Ljava/util/Map;
+
+    new-instance v2, Ljava/util/TreeMap;
+
+    invoke-direct {v2, v3}, Ljava/util/TreeMap;-><init>(Ljava/util/Comparator;)V
+
+    iput-object v2, v1, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    iget-object v2, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ܽ:Ljava/util/Map;
+
+    const/4 v3, 0x0
+
+    if-nez v2, :cond_1e
+
+    move-object v2, v3
+
+    goto :goto_25
+
+    :cond_1e
+    new-instance v2, Ljava/util/TreeMap;
+
+    iget-object v4, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ܽ:Ljava/util/Map;
+
+    invoke-direct {v2, v4}, Ljava/util/TreeMap;-><init>(Ljava/util/Map;)V
+
+    :goto_25
+    iput-object v2, v1, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ܽ:Ljava/util/Map;
+
+    if-nez v0, :cond_2a
+
+    goto :goto_2f
+
+    :cond_2a
+    new-instance v3, Ljava/util/TreeMap;
+
+    invoke-direct {v3, v0}, Ljava/util/TreeMap;-><init>(Ljava/util/Map;)V
+
+    :goto_2f
+    iput-object v3, v1, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->᩹:Ljava/util/Date;
+
+    invoke-static {v0}, Lcom/amazonaws/util/DateUtils;->֫(Ljava/util/Date;)Ljava/util/Date;
+
+    move-result-object v0
+
+    iput-object v0, v1, Lcom/amazonaws/services/s3/model/ObjectMetadata;->᩹:Ljava/util/Date;
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ۗ:Ljava/util/Date;
+
+    invoke-static {v0}, Lcom/amazonaws/util/DateUtils;->֫(Ljava/util/Date;)Ljava/util/Date;
+
+    move-result-object v0
+
+    iput-object v0, v1, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ۗ:Ljava/util/Date;
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->᩶:Ljava/util/Date;
+
+    invoke-static {v0}, Lcom/amazonaws/util/DateUtils;->֫(Ljava/util/Date;)Ljava/util/Date;
+
+    move-result-object v0
+
+    iput-object v0, v1, Lcom/amazonaws/services/s3/model/ObjectMetadata;->᩶:Ljava/util/Date;
+
+    return-object v1
+.end method
+
+.method public final bridge synthetic clone()Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0}, Lcom/amazonaws/services/s3/model/ObjectMetadata;->clone()Lcom/amazonaws/services/s3/model/ObjectMetadata;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֡()Ljava/lang/String;
+    .registers 3
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    const-string v1, "x-amz-server-side-encryption-customer-algorithm"
+
+    invoke-interface {v0, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final ֨()Ljava/lang/String;
+    .registers 3
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    const-string v1, "Content-MD5"
+
+    invoke-interface {v0, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final ֨(Ljava/lang/String;)V
+    .registers 4
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    const-string v1, "x-amz-server-side-encryption-customer-algorithm"
+
+    invoke-interface {v0, v1, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final ֨(Ljava/util/Date;)V
+    .registers 2
+
+    iput-object p1, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->᩶:Ljava/util/Date;
+
+    return-void
+.end method
+
+.method public final ֫()J
+    .registers 3
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    const-string v1, "Content-Length"
+
+    invoke-interface {v0, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Long;
+
+    if-nez v0, :cond_f
+
+    const-wide/16 v0, 0x0
+
+    return-wide v0
+
+    :cond_f
+    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final ֫(J)V
+    .registers 5
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    const-string v1, "Content-Length"
+
+    invoke-static {p1, p2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object p1
+
+    invoke-interface {v0, v1, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final ֫(Ljava/lang/Object;Ljava/lang/String;)V
+    .registers 4
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    invoke-interface {v0, p2, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final ֫(Ljava/lang/String;)V
+    .registers 4
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    const-string v1, "Cache-Control"
+
+    invoke-interface {v0, v1, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final ֫(Ljava/lang/String;Ljava/lang/String;)V
+    .registers 4
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ܽ:Ljava/util/Map;
+
+    invoke-interface {v0, p1, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final ֫(Ljava/util/Date;)V
+    .registers 2
+
+    iput-object p1, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->᩹:Ljava/util/Date;
+
+    return-void
+.end method
+
+.method public final ֫(Ljava/util/Map;)V
+    .registers 2
+
+    iput-object p1, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ܽ:Ljava/util/Map;
+
+    return-void
+.end method
+
+.method public final ֫(Z)V
+    .registers 4
+
+    if-eqz p1, :cond_b
+
+    iget-object p1, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    const-string v0, "x-amz-request-charged"
+
+    const-string v1, "requester"
+
+    invoke-interface {p1, v0, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_b
+    return-void
+.end method
+
+.method public final ۖ()Ljava/lang/String;
+    .registers 3
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    const-string v1, "x-amz-version-id"
+
+    invoke-interface {v0, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final ۙ()Ljava/lang/String;
+    .registers 3
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    const-string v1, "ETag"
+
+    invoke-interface {v0, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final ۙ(Ljava/lang/String;)V
+    .registers 4
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    const-string v1, "x-amz-server-side-encryption-customer-key-MD5"
+
+    invoke-interface {v0, v1, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final ۟(Ljava/lang/String;)V
+    .registers 4
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    const-string v1, "x-amz-server-side-encryption"
+
+    invoke-interface {v0, v1, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final ۡ()Ljava/lang/String;
+    .registers 3
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    const-string v1, "Content-Type"
+
+    invoke-interface {v0, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final ۡ(Ljava/lang/String;)V
+    .registers 2
+
+    return-void
+.end method
+
+.method public final ۡ(Ljava/util/Date;)V
+    .registers 2
+
+    iput-object p1, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ۗ:Ljava/util/Date;
+
+    return-void
+.end method
+
+.method public final ۡ(Z)V
+    .registers 2
+
+    return-void
+.end method
+
+.method public final ۢ()Ljava/lang/Object;
+    .registers 3
+
+    const-string v0, "Content-Length"
+
+    iget-object v1, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    invoke-interface {v1, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ۨ()Ljava/util/Map;
+    .registers 3
+
+    new-instance v0, Ljava/util/TreeMap;
+
+    sget-object v1, Ljava/lang/String;->CASE_INSENSITIVE_ORDER:Ljava/util/Comparator;
+
+    invoke-direct {v0, v1}, Ljava/util/TreeMap;-><init>(Ljava/util/Comparator;)V
+
+    iget-object v1, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    invoke-virtual {v0, v1}, Ljava/util/TreeMap;->putAll(Ljava/util/Map;)V
+
+    invoke-static {v0}, Ll/֫ܿ᩸;->unmodifiableMap(Ljava/util/Map;)Ljava/util/Map;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ۫()J
+    .registers 3
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    const-string v1, "Content-Range"
+
+    invoke-interface {v0, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    if-eqz v0, :cond_1f
+
+    const-string v1, "/"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->lastIndexOf(Ljava/lang/String;)I
+
+    move-result v1
+
+    if-ltz v1, :cond_1f
+
+    add-int/lit8 v1, v1, 0x1
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+
+    move-result-wide v0
+
+    return-wide v0
+
+    :cond_1f
+    invoke-virtual {p0}, Lcom/amazonaws/services/s3/model/ObjectMetadata;->֫()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final ۫(Ljava/lang/String;)V
+    .registers 4
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    const-string v1, "Content-Type"
+
+    invoke-interface {v0, v1, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final ۬()Ljava/lang/String;
+    .registers 3
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    const-string v1, "x-amz-server-side-encryption"
+
+    invoke-interface {v0, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final ܰ()Ljava/lang/String;
+    .registers 3
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    const-string v1, "x-amz-server-side-encryption-customer-key-MD5"
+
+    invoke-interface {v0, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final ܶ(Ljava/lang/String;)V
+    .registers 4
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    const-string v1, "Content-Encoding"
+
+    invoke-interface {v0, v1, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final ܿ()Ljava/util/Date;
+    .registers 2
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ۗ:Ljava/util/Date;
+
+    invoke-static {v0}, Lcom/amazonaws/util/DateUtils;->֫(Ljava/util/Date;)Ljava/util/Date;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ܿ(Ljava/lang/String;)V
+    .registers 4
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    const-string v1, "Content-MD5"
+
+    if-nez p1, :cond_a
+
+    invoke-interface {v0, v1}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+
+    :cond_a
+    invoke-interface {v0, v1, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final ᩵()Ljava/util/Date;
+    .registers 2
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->᩹:Ljava/util/Date;
+
+    invoke-static {v0}, Lcom/amazonaws/util/DateUtils;->֫(Ljava/util/Date;)Ljava/util/Date;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ᩵(Ljava/lang/String;)V
+    .registers 4
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    const-string v1, "Content-Disposition"
+
+    invoke-interface {v0, v1, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final ᩸()Ljava/util/Map;
+    .registers 2
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ܽ:Ljava/util/Map;
+
+    return-object v0
+.end method
+
+.method public final ᩺()Z
+    .registers 3
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/model/ObjectMetadata;->ᩴ:Ljava/util/TreeMap;
+
+    const-string v1, "x-amz-request-charged"
+
+    invoke-interface {v0, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_c
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_c
+    const/4 v0, 0x0
+
+    return v0
+.end method

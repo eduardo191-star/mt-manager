@@ -1,0 +1,40 @@
+.class public abstract Ll/ۙۖ᩺;
+.super Ll/᩷֨ۢ;
+.source "57J2"
+
+
+# instance fields
+.field public ֨:Ll/ۡۖ᩺;
+
+
+# virtual methods
+.method public final ֫(Ljava/io/InputStream;)V
+    .registers 3
+
+    new-instance v0, Ll/ۡۖ᩺;
+
+    invoke-direct {v0, p1}, Ll/۟ۖ᩺;-><init>(Ljava/io/InputStream;)V
+
+    iput-object v0, p0, Ll/ۙۖ᩺;->֨:Ll/ۡۖ᩺;
+
+    return-void
+.end method
+
+.method public final ᩵()Ll/۟ۖ᩺;
+    .registers 3
+
+    iget-object v0, p0, Ll/ۙۖ᩺;->֨:Ll/ۡۖ᩺;
+
+    if-eqz v0, :cond_5
+
+    return-object v0
+
+    :cond_5
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    const-string v1, "origin == null"
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method

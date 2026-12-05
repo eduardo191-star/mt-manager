@@ -1,0 +1,61 @@
+.class public abstract Ll/ܽۘۖ;
+.super Ll/ۚۘۖ;
+.source "CANR"
+
+# interfaces
+.implements Ll/۟ܺۖ;
+
+
+# instance fields
+.field public final ᩶:I
+
+
+# direct methods
+.method public constructor <init>(Ll/֫ۘۖ;)V
+    .registers 2
+
+    invoke-direct {p0, p1}, Ll/ۚۘۖ;-><init>(Ll/֫ۘۖ;)V
+
+    const/4 p1, 0x2
+
+    iput p1, p0, Ll/ܽۘۖ;->᩶:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .registers 3
+
+    invoke-virtual {p0}, Ll/ۖۘۖ;->ۙ()Ll/֫ۘۖ;
+
+    move-result-object v0
+
+    if-nez v0, :cond_10
+
+    invoke-static {p0}, Ll/۬ܺۖ;->֫(Ll/۟ܺۖ;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "renderLambdaToString(...)"
+
+    invoke-static {v0, v1}, Ll/᩵ܺۖ;->֨(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-object v0
+
+    :cond_10
+    invoke-super {p0}, Ll/ۖۘۖ;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ۡ()I
+    .registers 2
+
+    iget v0, p0, Ll/ܽۘۖ;->᩶:I
+
+    return v0
+.end method

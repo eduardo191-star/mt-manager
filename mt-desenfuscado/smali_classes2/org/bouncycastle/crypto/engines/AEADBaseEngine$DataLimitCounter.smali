@@ -1,0 +1,122 @@
+.class public Lorg/bouncycastle/crypto/engines/AEADBaseEngine$DataLimitCounter;
+.super Ljava/lang/Object;
+
+
+# instance fields
+.field public count:J
+
+.field public max:J
+
+.field public n:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public increment()V
+    .registers 6
+
+    iget-wide v0, p0, Lorg/bouncycastle/crypto/engines/AEADBaseEngine$DataLimitCounter;->count:J
+
+    const-wide/16 v2, 0x1
+
+    add-long/2addr v0, v2
+
+    iput-wide v0, p0, Lorg/bouncycastle/crypto/engines/AEADBaseEngine$DataLimitCounter;->count:J
+
+    iget-wide v2, p0, Lorg/bouncycastle/crypto/engines/AEADBaseEngine$DataLimitCounter;->max:J
+
+    cmp-long v4, v0, v2
+
+    if-gtz v4, :cond_e
+
+    return-void
+
+    :cond_e
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "Total data limit exceeded: maximum 2^"
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v2, p0, Lorg/bouncycastle/crypto/engines/AEADBaseEngine$DataLimitCounter;->n:I
+
+    const-string v3, " bytes per key (including nonce, AAD, and message)"
+
+    invoke-static {v2, v3, v1}, Ll/᩺᩻ۨ;->֫(ILjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public increment(I)V
+    .registers 7
+
+    iget-wide v0, p0, Lorg/bouncycastle/crypto/engines/AEADBaseEngine$DataLimitCounter;->count:J
+
+    int-to-long v2, p1
+
+    add-long/2addr v0, v2
+
+    iput-wide v0, p0, Lorg/bouncycastle/crypto/engines/AEADBaseEngine$DataLimitCounter;->count:J
+
+    iget-wide v2, p0, Lorg/bouncycastle/crypto/engines/AEADBaseEngine$DataLimitCounter;->max:J
+
+    cmp-long v4, v0, v2
+
+    if-gtz v4, :cond_d
+
+    return-void
+
+    :cond_d
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    const-string v1, "Total data limit exceeded: maximum 2^"
+
+    const-string v2, " bytes per key (including nonce, AAD, and message)"
+
+    invoke-static {p1, v1, v2}, Ll/᩹ܽ֫;->֫(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public init(I)V
+    .registers 4
+
+    iput p1, p0, Lorg/bouncycastle/crypto/engines/AEADBaseEngine$DataLimitCounter;->n:I
+
+    const-wide/16 v0, 0x1
+
+    shl-long/2addr v0, p1
+
+    iput-wide v0, p0, Lorg/bouncycastle/crypto/engines/AEADBaseEngine$DataLimitCounter;->max:J
+
+    return-void
+.end method
+
+.method public reset()V
+    .registers 3
+
+    const-wide/16 v0, 0x0
+
+    iput-wide v0, p0, Lorg/bouncycastle/crypto/engines/AEADBaseEngine$DataLimitCounter;->count:J
+
+    return-void
+.end method

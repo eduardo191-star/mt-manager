@@ -1,0 +1,259 @@
+.class public final Ll/ܰ᩵᩸;
+.super Ljava/lang/Object;
+.source "N673"
+
+
+# instance fields
+.field public final a:Ll/ܺ᩵᩸;
+
+.field public final b:Ll/᩻ۙ᩸;
+
+.field public c:I
+
+
+# direct methods
+.method public constructor <init>(Ll/ܺ᩵᩸;Ll/᩻ۙ᩸;)V
+    .registers 12
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iget-object v0, p2, Ll/᩻ۙ᩸;->e:Ll/᩷۟᩸;
+
+    if-nez v0, :cond_9
+
+    goto/16 :goto_7d
+
+    :cond_9
+    sget-object v1, Ll/֡ܶ᩸;->b:Ll/᩹ᩳ᩻;
+
+    invoke-interface {p1, v1}, Ll/ܺ᩵᩸;->P(Ll/᩹ᩳ᩻;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/᩷۟᩸;
+
+    sget-object v2, Ll/֡ܶ᩸;->a:Ll/᩹ᩳ᩻;
+
+    invoke-interface {p1, v2}, Ll/ܺ᩵᩸;->P(Ll/᩹ᩳ᩻;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ll/֨۟᩸;
+
+    invoke-static {v0, v1}, Ll/֡ܿ᩸;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v3
+
+    const/4 v4, 0x0
+
+    if-eqz v3, :cond_21
+
+    move-object v0, v4
+
+    :cond_21
+    invoke-static {v4, v2}, Ll/֡ܿ᩸;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    if-nez v0, :cond_27
+
+    goto :goto_7d
+
+    :cond_27
+    if-eqz v0, :cond_2b
+
+    move-object v3, v0
+
+    goto :goto_2c
+
+    :cond_2b
+    move-object v3, v1
+
+    :goto_2c
+    if-eqz v0, :cond_77
+
+    sget-object v5, Ll/᩷᩵᩸;->EPOCH_DAY:Ll/᩷᩵᩸;
+
+    invoke-interface {p1, v5}, Ll/ܺ᩵᩸;->d(Ll/۬ܶ᩸;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_3b
+
+    invoke-interface {v3, p1}, Ll/᩷۟᩸;->B(Ll/ܺ᩵᩸;)Ll/۬۟᩸;
+
+    move-result-object v4
+
+    goto :goto_77
+
+    :cond_3b
+    sget-object v5, Ll/ۙۙ᩸;->c:Ll/ۙۙ᩸;
+
+    if-ne v0, v5, :cond_41
+
+    if-eqz v1, :cond_77
+
+    :cond_41
+    invoke-static {}, Ll/᩷᩵᩸;->values()[Ll/᩷᩵᩸;
+
+    move-result-object v1
+
+    array-length v5, v1
+
+    const/4 v6, 0x0
+
+    :goto_47
+    if-ge v6, v5, :cond_77
+
+    aget-object v7, v1, v6
+
+    invoke-virtual {v7}, Ll/᩷᩵᩸;->isDateBased()Z
+
+    move-result v8
+
+    if-eqz v8, :cond_74
+
+    invoke-interface {p1, v7}, Ll/ܺ᩵᩸;->d(Ll/۬ܶ᩸;)Z
+
+    move-result v7
+
+    if-nez v7, :cond_58
+
+    goto :goto_74
+
+    :cond_58
+    new-instance p2, Ll/ۗۡ᩸;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "Unable to apply override chronology \'"
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v0, "\' because the temporal object being formatted contains date fields but does not represent a whole date: "
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p2, p1}, Ll/ۗۡ᩸;-><init>(Ljava/lang/String;)V
+
+    throw p2
+
+    :cond_74
+    :goto_74
+    add-int/lit8 v6, v6, 0x1
+
+    goto :goto_47
+
+    :cond_77
+    :goto_77
+    new-instance v0, Ll/֡᩵᩸;
+
+    invoke-direct {v0, v4, p1, v3, v2}, Ll/֡᩵᩸;-><init>(Ll/۬۟᩸;Ll/ܺ᩵᩸;Ll/᩷۟᩸;Ll/֨۟᩸;)V
+
+    move-object p1, v0
+
+    :goto_7d
+    iput-object p1, p0, Ll/ܰ᩵᩸;->a:Ll/ܺ᩵᩸;
+
+    iput-object p2, p0, Ll/ܰ᩵᩸;->b:Ll/᩻ۙ᩸;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ll/۬ܶ᩸;)Ljava/lang/Long;
+    .registers 4
+
+    iget v0, p0, Ll/ܰ᩵᩸;->c:I
+
+    iget-object v1, p0, Ll/ܰ᩵᩸;->a:Ll/ܺ᩵᩸;
+
+    if-lez v0, :cond_e
+
+    invoke-interface {v1, p1}, Ll/ܺ᩵᩸;->d(Ll/۬ܶ᩸;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_e
+
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :cond_e
+    invoke-interface {v1, p1}, Ll/ܺ᩵᩸;->C(Ll/۬ܶ᩸;)J
+
+    move-result-wide v0
+
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final b(Ll/᩹ᩳ᩻;)Ljava/lang/Object;
+    .registers 6
+
+    iget-object v0, p0, Ll/ܰ᩵᩸;->a:Ll/ܺ᩵᩸;
+
+    invoke-interface {v0, p1}, Ll/ܺ᩵᩸;->P(Ll/᩹ᩳ᩻;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    if-nez v1, :cond_29
+
+    iget v2, p0, Ll/ܰ᩵᩸;->c:I
+
+    if-eqz v2, :cond_d
+
+    goto :goto_29
+
+    :cond_d
+    new-instance v1, Ll/ۗۡ᩸;
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v3, "Unable to extract "
+
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string p1, " from temporal "
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v1, p1}, Ll/ۗۡ᩸;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_29
+    :goto_29
+    return-object v1
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/ܰ᩵᩸;->a:Ll/ܺ᩵᩸;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

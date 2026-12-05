@@ -1,0 +1,659 @@
+.class public final Ll/ۛ᩹ܶ;
+.super Ljava/lang/Object;
+.source "J7U0"
+
+
+# instance fields
+.field public final ֨:Ljava/lang/String;
+
+.field public final ֫:Ljava/lang/String;
+
+.field public final ۡ:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    .registers 5
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const-string v0, ".r2.cloudflarestorage.com"
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ۛ᩹ܶ;->֨:Ljava/lang/String;
+
+    iput-object p2, p0, Ll/ۛ᩹ܶ;->֫:Ljava/lang/String;
+
+    iput-object p3, p0, Ll/ۛ᩹ܶ;->ۡ:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public static ֫(Ljava/lang/String;)Ljava/lang/String;
+    .registers 3
+
+    :try_start_0
+    const-string v0, "SHA-256"
+
+    invoke-static {v0}, Ljava/security/MessageDigest;->getInstance(Ljava/lang/String;)Ljava/security/MessageDigest;
+
+    move-result-object v0
+
+    sget-object v1, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/security/MessageDigest;->digest([B)[B
+
+    move-result-object p0
+
+    invoke-static {p0}, Ll/ۛ᩹ܶ;->֫([B)Ljava/lang/String;
+
+    move-result-object p0
+    :try_end_14
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_14} :catch_15
+
+    return-object p0
+
+    :catch_15
+    move-exception p0
+
+    new-instance v0, Ljava/lang/RuntimeException;
+
+    invoke-direct {v0, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw v0
+.end method
+
+.method public static ֫([B)Ljava/lang/String;
+    .registers 7
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    array-length v1, p0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    :goto_8
+    if-ge v3, v1, :cond_21
+
+    aget-byte v4, p0, v3
+
+    invoke-static {v4}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
+
+    move-result-object v4
+
+    const/4 v5, 0x1
+
+    new-array v5, v5, [Ljava/lang/Object;
+
+    aput-object v4, v5, v2
+
+    const-string v4, "%02x"
+
+    invoke-static {v4, v5}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_8
+
+    :cond_21
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(Ljava/lang/String;[B)[B
+    .registers 5
+
+    const-string v0, "HmacSHA256"
+
+    invoke-static {v0}, Ljavax/crypto/Mac;->getInstance(Ljava/lang/String;)Ljavax/crypto/Mac;
+
+    move-result-object v1
+
+    new-instance v2, Ljavax/crypto/spec/SecretKeySpec;
+
+    invoke-direct {v2, p1, v0}, Ljavax/crypto/spec/SecretKeySpec;-><init>([BLjava/lang/String;)V
+
+    invoke-virtual {v1, v2}, Ljavax/crypto/Mac;->init(Ljava/security/Key;)V
+
+    sget-object p1, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    invoke-virtual {p0, p1}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+
+    move-result-object p0
+
+    invoke-virtual {v1, p0}, Ljavax/crypto/Mac;->doFinal([B)[B
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final ֫()Ljava/util/ArrayList;
+    .registers 14
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "https://"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Ll/ۛ᩹ܶ;->֨:Ljava/lang/String;
+
+    const-string v2, "/"
+
+    invoke-static {v0, v1, v2}, Ll/᩷᩻ۙ;->֫(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v3, Ljava/text/SimpleDateFormat;
+
+    const-string v4, "yyyyMMdd\'T\'HHmmss\'Z\'"
+
+    invoke-direct {v3, v4}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;)V
+
+    const-string v4, "UTC"
+
+    invoke-static {v4}, Ll/ۡܿ᩸;->getTimeZone(Ljava/lang/String;)Ljava/util/TimeZone;
+
+    move-result-object v4
+
+    invoke-virtual {v3, v4}, Ljava/text/DateFormat;->setTimeZone(Ljava/util/TimeZone;)V
+
+    new-instance v4, Ljava/util/Date;
+
+    invoke-direct {v4}, Ljava/util/Date;-><init>()V
+
+    invoke-virtual {v3, v4}, Ljava/text/DateFormat;->format(Ljava/util/Date;)Ljava/lang/String;
+
+    move-result-object v3
+
+    const/16 v4, 0x8
+
+    const/4 v5, 0x0
+
+    invoke-virtual {v3, v5, v4}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v4
+
+    const-string v6, ""
+
+    invoke-static {v6}, Ll/ۛ᩹ܶ;->֫(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v6
+
+    new-instance v7, Ljava/util/TreeMap;
+
+    invoke-direct {v7}, Ljava/util/TreeMap;-><init>()V
+
+    const-string v8, "host"
+
+    invoke-virtual {v7, v8, v1}, Ljava/util/TreeMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v8, "x-amz-content-sha256"
+
+    invoke-virtual {v7, v8, v6}, Ljava/util/TreeMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v8, "x-amz-date"
+
+    invoke-virtual {v7, v8, v3}, Ljava/util/TreeMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v7}, Ljava/util/TreeMap;->keySet()Ljava/util/Set;
+
+    move-result-object v9
+
+    invoke-interface {v9}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object v9
+
+    :goto_56
+    invoke-interface {v9}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v10
+
+    const-string v11, "\n"
+
+    if-eqz v10, :cond_81
+
+    invoke-interface {v9}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v10
+
+    check-cast v10, Ljava/lang/String;
+
+    invoke-virtual {v10}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
+    move-result-object v12
+
+    invoke-virtual {v8, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v12, ":"
+
+    invoke-virtual {v8, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7, v10}, Ljava/util/TreeMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v10
+
+    check-cast v10, Ljava/lang/String;
+
+    invoke-virtual {v10}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v10
+
+    invoke-virtual {v8, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto :goto_56
+
+    :cond_81
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-virtual {v7}, Ljava/util/TreeMap;->keySet()Ljava/util/Set;
+
+    move-result-object v7
+
+    new-instance v9, Ljava/lang/StringBuilder;
+
+    invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-interface {v7}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object v7
+
+    invoke-interface {v7}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v10
+
+    if-eqz v10, :cond_ad
+
+    :goto_98
+    invoke-interface {v7}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v10
+
+    check-cast v10, Ljava/lang/CharSequence;
+
+    invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/CharSequence;)Ljava/lang/StringBuilder;
+
+    invoke-interface {v7}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v10
+
+    if-eqz v10, :cond_ad
+
+    const-string v10, ";"
+
+    invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/CharSequence;)Ljava/lang/StringBuilder;
+
+    goto :goto_98
+
+    :cond_ad
+    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v7
+
+    const-string v9, "GET\n/\n\n"
+
+    invoke-static {v9, v8, v11, v7, v11}, Ll/᩸ܿ۫;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v8
+
+    invoke-virtual {v8, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v8
+
+    const-string v9, "/auto/s3/aws4_request"
+
+    invoke-static {v4, v9}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v9
+
+    const-string v10, "AWS4-HMAC-SHA256\n"
+
+    invoke-static {v10, v3, v11, v9, v11}, Ll/᩸ܿ۫;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v10
+
+    invoke-static {v8}, Ll/ۛ᩹ܶ;->֫(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-virtual {v10, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v10}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v8
+
+    iget-object v10, p0, Ll/ۛ᩹ܶ;->ۡ:Ljava/lang/String;
+
+    const-string v11, "AWS4"
+
+    :try_start_d9
+    new-instance v12, Ljava/lang/StringBuilder;
+
+    invoke-direct {v12, v11}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v12, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v12}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v10
+
+    sget-object v11, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    invoke-virtual {v10, v11}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+
+    move-result-object v10
+
+    invoke-static {v4, v10}, Ll/ۛ᩹ܶ;->֫(Ljava/lang/String;[B)[B
+
+    move-result-object v4
+
+    const-string v10, "auto"
+
+    invoke-static {v10, v4}, Ll/ۛ᩹ܶ;->֫(Ljava/lang/String;[B)[B
+
+    move-result-object v4
+
+    const-string v10, "s3"
+
+    invoke-static {v10, v4}, Ll/ۛ᩹ܶ;->֫(Ljava/lang/String;[B)[B
+
+    move-result-object v4
+
+    const-string v10, "aws4_request"
+
+    invoke-static {v10, v4}, Ll/ۛ᩹ܶ;->֫(Ljava/lang/String;[B)[B
+
+    move-result-object v4
+
+    invoke-static {v8, v4}, Ll/ۛ᩹ܶ;->֫(Ljava/lang/String;[B)[B
+
+    move-result-object v4
+
+    invoke-static {v4}, Ll/ۛ᩹ܶ;->֫([B)Ljava/lang/String;
+
+    move-result-object v4
+    :try_end_109
+    .catch Ljava/lang/Exception; {:try_start_d9 .. :try_end_109} :catch_1eb
+
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    const-string v10, "AWS4-HMAC-SHA256 Credential="
+
+    invoke-direct {v8, v10}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v10, p0, Ll/ۛ᩹ܶ;->֫:Ljava/lang/String;
+
+    const-string v11, ", SignedHeaders="
+
+    invoke-static {v8, v10, v2, v9, v11}, Ll/֫ܺۡ;->֫(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v2, ", Signature="
+
+    invoke-static {v8, v7, v2, v4}, Ll/᩺᩻ۨ;->֫(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    new-instance v4, Ll/᩶᩵᩺;
+
+    invoke-direct {v4}, Ll/᩶᩵᩺;-><init>()V
+
+    invoke-virtual {v4, v0}, Ll/᩶᩵᩺;->֨(Ljava/lang/String;)V
+
+    const-string v0, "Host"
+
+    invoke-virtual {v4, v0, v1}, Ll/᩶᩵᩺;->֫(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v0, "X-Amz-Content-Sha256"
+
+    invoke-virtual {v4, v0, v6}, Ll/᩶᩵᩺;->֫(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v0, "X-Amz-Date"
+
+    invoke-virtual {v4, v0, v3}, Ll/᩶᩵᩺;->֫(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v0, "Authorization"
+
+    invoke-virtual {v4, v0, v2}, Ll/᩶᩵᩺;->֫(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v4}, Ll/᩶᩵᩺;->֫()Ll/ܽ᩵᩺;
+
+    move-result-object v0
+
+    invoke-static {}, Ll/ۗ֨ۨ;->ۢ()Ll/ۜ᩵᩺;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v0}, Ll/ۜ᩵᩺;->֫(Ll/ܽ᩵᩺;)Ll/ۚۙ᩺;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ll/ۚۙ᩺;->execute()Ll/ܺ᩵᩺;
+
+    move-result-object v0
+
+    :try_start_149
+    invoke-virtual {v0}, Ll/ܺ᩵᩺;->ܿ()Z
+
+    move-result v2
+
+    if-nez v2, :cond_190
+
+    invoke-virtual {v0}, Ll/ܺ᩵᩺;->ۡ()I
+
+    move-result v1
+
+    const/16 v2, 0x191
+
+    if-eq v1, v2, :cond_187
+
+    invoke-virtual {v0}, Ll/ܺ᩵᩺;->ۡ()I
+
+    move-result v1
+
+    const/16 v2, 0x193
+
+    if-ne v1, v2, :cond_160
+
+    goto :goto_187
+
+    :cond_160
+    new-instance v1, Ljava/io/IOException;
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v3, "Request failed: "
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ll/ܺ᩵᩺;->ۡ()I
+
+    move-result v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v3, " "
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ll/ܺ᩵᩺;->֡()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_187
+    :goto_187
+    new-instance v1, Ll/᩸۫۬;
+
+    const v2, 0x7f1208c2
+
+    invoke-direct {v1, v2}, Ll/᩸۫۬;-><init>(I)V
+
+    throw v1
+    :try_end_190
+    .catchall {:try_start_149 .. :try_end_190} :catchall_1e1
+
+    :cond_190
+    :try_start_190
+    new-instance v2, Ljava/util/ArrayList;
+
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-static {}, Ljavax/xml/parsers/DocumentBuilderFactory;->newInstance()Ljavax/xml/parsers/DocumentBuilderFactory;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ljavax/xml/parsers/DocumentBuilderFactory;->newDocumentBuilder()Ljavax/xml/parsers/DocumentBuilder;
+
+    move-result-object v3
+
+    invoke-virtual {v0}, Ll/ܺ᩵᩺;->֫()Ll/᩷᩵᩺;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Ll/᩷᩵᩺;->֫()Ljava/io/InputStream;
+
+    move-result-object v4
+
+    invoke-virtual {v3, v4}, Ljavax/xml/parsers/DocumentBuilder;->parse(Ljava/io/InputStream;)Lorg/w3c/dom/Document;
+
+    move-result-object v3
+
+    const-string v4, "Bucket"
+
+    invoke-interface {v3, v4}, Lorg/w3c/dom/Document;->getElementsByTagName(Ljava/lang/String;)Lorg/w3c/dom/NodeList;
+
+    move-result-object v3
+
+    :goto_1af
+    invoke-interface {v3}, Lorg/w3c/dom/NodeList;->getLength()I
+
+    move-result v4
+
+    if-ge v5, v4, :cond_1d4
+
+    invoke-interface {v3, v5}, Lorg/w3c/dom/NodeList;->item(I)Lorg/w3c/dom/Node;
+
+    move-result-object v4
+
+    invoke-interface {v4}, Lorg/w3c/dom/Node;->getNodeType()S
+
+    move-result v6
+
+    const/4 v7, 0x1
+
+    if-ne v6, v7, :cond_1d1
+
+    check-cast v4, Lorg/w3c/dom/Element;
+
+    const-string v6, "Name"
+
+    invoke-static {v6, v4}, Ll/ܳۛܶ;->֫(Ljava/lang/String;Lorg/w3c/dom/Element;)Ljava/lang/String;
+
+    move-result-object v4
+
+    new-instance v6, Ll/᩷ۛܶ;
+
+    const/4 v7, 0x0
+
+    invoke-direct {v6, v4, v7, v1}, Ll/᩷ۛܶ;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v2, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :try_end_1d1
+    .catch Ljava/lang/Exception; {:try_start_190 .. :try_end_1d1} :catch_1d8
+    .catchall {:try_start_190 .. :try_end_1d1} :catchall_1e1
+
+    :cond_1d1
+    add-int/lit8 v5, v5, 0x1
+
+    goto :goto_1af
+
+    :cond_1d4
+    invoke-virtual {v0}, Ll/ܺ᩵᩺;->close()V
+
+    return-object v2
+
+    :catch_1d8
+    move-exception v1
+
+    :try_start_1d9
+    new-instance v2, Ljava/lang/RuntimeException;
+
+    const-string v3, "Failed to parse ListBuckets response"
+
+    invoke-direct {v2, v3, v1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw v2
+    :try_end_1e1
+    .catchall {:try_start_1d9 .. :try_end_1e1} :catchall_1e1
+
+    :catchall_1e1
+    move-exception v1
+
+    :try_start_1e2
+    invoke-virtual {v0}, Ll/ܺ᩵᩺;->close()V
+    :try_end_1e5
+    .catchall {:try_start_1e2 .. :try_end_1e5} :catchall_1e6
+
+    goto :goto_1ea
+
+    :catchall_1e6
+    move-exception v0
+
+    invoke-virtual {v1, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_1ea
+    throw v1
+
+    :catch_1eb
+    move-exception v0
+
+    new-instance v1, Ljava/lang/RuntimeException;
+
+    const-string v2, "Failed to generate HMAC signature"
+
+    invoke-direct {v1, v2, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw v1
+.end method

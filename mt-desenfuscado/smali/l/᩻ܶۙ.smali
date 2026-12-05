@@ -1,0 +1,42 @@
+.class public final synthetic Ll/᩻ܶۙ;
+.super Ljava/lang/Object;
+.source "4AWI"
+
+# interfaces
+.implements Ll/ܰۢ֫;
+
+
+# instance fields
+.field public final synthetic ۗ:Landroid/view/MenuItem;
+
+.field public final synthetic ᩹:Ll/ܿܿۙ;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/ܿܿۙ;Landroid/view/MenuItem;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩻ܶۙ;->᩹:Ll/ܿܿۙ;
+
+    iput-object p2, p0, Ll/᩻ܶۙ;->ۗ:Landroid/view/MenuItem;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ljava/lang/Object;)V
+    .registers 4
+
+    iget-object v0, p0, Ll/᩻ܶۙ;->ۗ:Landroid/view/MenuItem;
+
+    check-cast p1, Ljava/lang/Integer;
+
+    iget-object v1, p0, Ll/᩻ܶۙ;->᩹:Ll/ܿܿۙ;
+
+    invoke-static {v1, v0, p1}, Ll/ܿܿۙ;->֫(Ll/ܿܿۙ;Landroid/view/MenuItem;Ljava/lang/Integer;)V
+
+    return-void
+.end method

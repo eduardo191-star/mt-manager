@@ -1,0 +1,86 @@
+.class public final Ll/ۛᩳۚ;
+.super Ll/᩺ᩳۚ;
+.source "Y7BG"
+
+
+# instance fields
+.field public final ۟:Ljava/io/InputStream;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    sget-object v0, Ljava/lang/System;->in:Ljava/io/InputStream;
+
+    invoke-direct {p0}, Ll/᩺ᩳۚ;-><init>()V
+
+    iput-object v0, p0, Ll/ۛᩳۚ;->۟:Ljava/io/InputStream;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getName()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "stdin/stdin"
+
+    return-object v0
+.end method
+
+.method public final ۡ()V
+    .registers 6
+
+    iget-object v0, p0, Ll/᩺ᩳۚ;->֫:[B
+
+    if-nez v0, :cond_29
+
+    iget-object v0, p0, Ll/ۛᩳۚ;->۟:Ljava/io/InputStream;
+
+    const v1, 0x8000
+
+    :try_start_9
+    new-array v1, v1, [B
+
+    new-instance v2, Ljava/io/ByteArrayOutputStream;
+
+    invoke-direct {v2}, Ljava/io/ByteArrayOutputStream;-><init>()V
+
+    :goto_10
+    invoke-virtual {v0, v1}, Ljava/io/InputStream;->read([B)I
+
+    move-result v3
+
+    if-lez v3, :cond_1b
+
+    const/4 v4, 0x0
+
+    invoke-virtual {v2, v1, v4, v3}, Ljava/io/ByteArrayOutputStream;->write([BII)V
+
+    goto :goto_10
+
+    :cond_1b
+    invoke-virtual {v2}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
+
+    move-result-object v0
+    :try_end_1f
+    .catch Ljava/lang/Exception; {:try_start_9 .. :try_end_1f} :catch_22
+
+    iput-object v0, p0, Ll/᩺ᩳۚ;->֫:[B
+
+    return-void
+
+    :catch_22
+    move-exception v0
+
+    new-instance v1, Ljava/lang/RuntimeException;
+
+    invoke-direct {v1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw v1
+
+    :cond_29
+    return-void
+.end method

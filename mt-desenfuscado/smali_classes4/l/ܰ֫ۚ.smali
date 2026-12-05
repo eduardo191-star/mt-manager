@@ -1,0 +1,52 @@
+.class public final Ll/ܰ֫ۚ;
+.super Ll/᩺ܳ᩺;
+.source "P4QP"
+
+# interfaces
+.implements Ll/ܺܿۚ;
+
+
+# static fields
+.field public static final ᩴ:Ll/ᩳ᩷᩺;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    sget-object v0, Ll/ᩳ᩷᩺;->ۧ:Ll/ᩳ᩷᩺;
+
+    sput-object v0, Ll/ܰ֫ۚ;->ᩴ:Ll/ᩳ᩷᩺;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/۟ᩳ᩺;)V
+    .registers 2
+
+    invoke-direct {p0, p1}, Ll/᩺ܳ᩺;-><init>(Ll/۟ᩳ᩺;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ۘ()Ll/ᩳ᩷᩺;
+    .registers 2
+
+    sget-object v0, Ll/ܰ֫ۚ;->ᩴ:Ll/ᩳ᩷᩺;
+
+    return-object v0
+.end method
+
+.method public final ۚ()Ljava/lang/String;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/᩺ܳ᩺;->ۡ()Ll/۟ᩳ᩺;
+
+    move-result-object v0
+
+    iget-object v0, v0, Ll/۟ᩳ᩺;->ܽ:Ljava/lang/String;
+
+    return-object v0
+.end method

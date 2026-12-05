@@ -1,0 +1,15 @@
+.class public final Ll/ᩴۙ;
+.super Ljava/lang/Object;
+.source "Y4G0"
+
+
+# direct methods
+.method public static ֫(Ljava/lang/String;)Landroid/os/LocaleList;
+    .registers 1
+
+    invoke-static {p0}, Landroid/os/LocaleList;->forLanguageTags(Ljava/lang/String;)Landroid/os/LocaleList;
+
+    move-result-object p0
+
+    return-object p0
+.end method

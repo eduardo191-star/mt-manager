@@ -1,0 +1,86 @@
+.class public final Ll/ܺ֡ۖ;
+.super Ll/ܳ֡ۖ;
+.source "K6PM"
+
+# interfaces
+.implements Ljava/util/concurrent/RunnableFuture;
+
+
+# static fields
+.field public static final serialVersionUID:J = 0x489d6925990d6e4eL
+
+
+# instance fields
+.field public ۠:Ljava/lang/Object;
+
+.field public final ܺ:Ljava/lang/Runnable;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Runnable;Ljava/lang/Object;)V
+    .registers 3
+
+    invoke-direct {p0}, Ll/ܳ֡ۖ;-><init>()V
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iput-object p1, p0, Ll/ܺ֡ۖ;->ܺ:Ljava/lang/Runnable;
+
+    iput-object p2, p0, Ll/ܺ֡ۖ;->۠:Ljava/lang/Object;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .registers 3
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-super {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "[Wrapped task = "
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Ll/ܺ֡ۖ;->ܺ:Ljava/lang/Runnable;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, "]"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ۟()Ljava/lang/Object;
+    .registers 2
+
+    iget-object v0, p0, Ll/ܺ֡ۖ;->۠:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public final ۡ()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/ܺ֡ۖ;->ܺ:Ljava/lang/Runnable;
+
+    invoke-interface {v0}, Ljava/lang/Runnable;->run()V
+
+    const/4 v0, 0x1
+
+    return v0
+.end method

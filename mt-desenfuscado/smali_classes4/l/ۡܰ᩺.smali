@@ -1,0 +1,91 @@
+.class public final Ll/ۡܰ᩺;
+.super Ljava/lang/Object;
+.source "IAT8"
+
+# interfaces
+.implements Ll/ܺ֡᩺;
+
+
+# static fields
+.field public static final ֫:Ll/ۡܰ᩺;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Ll/ۡܰ᩺;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Ll/ۡܰ᩺;->֫:Ll/ۡܰ᩺;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 2
+
+    if-ne p1, p0, :cond_4
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_4
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final hashCode()I
+    .registers 3
+
+    sget-object v0, Ll/᩷֡᩺;->ܽ:Ll/᩷֡᩺;
+
+    invoke-virtual {v0}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    invoke-static {v1, v0}, Ll/ᩳۨ۬;->֨(II)I
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    invoke-static {v0, v1}, Ll/ᩳۨ۬;->֫(II)I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "more"
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/᩹۬᩺;)V
+    .registers 3
+
+    const/4 v0, -0x2
+
+    iput v0, p1, Ll/᩹۬᩺;->᩻:I
+
+    return-void
+.end method
+
+.method public final ֫()Z
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method

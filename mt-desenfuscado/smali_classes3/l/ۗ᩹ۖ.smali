@@ -1,0 +1,57 @@
+.class public final Ll/ۗ᩹ۖ;
+.super Ll/ۖۛۖ;
+.source "H9UO"
+
+
+# virtual methods
+.method public final size()I
+    .registers 2
+
+    const/16 v0, 0x44
+
+    invoke-static {v0}, Ll/᩸ۛۖ;->ۢ(I)I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final ֨(I[B)I
+    .registers 3
+
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final ۟(I[B)I
+    .registers 5
+
+    const-wide/16 v0, 0x4
+
+    invoke-static {v0, v1, p1, p2}, Ll/᩶᩹ۖ;->֫(JI[B)V
+
+    add-int/lit8 p1, p1, 0x2
+
+    const-wide/16 v0, 0x0
+
+    invoke-static {v0, v1, p1, p2}, Ll/᩶᩹ۖ;->֫(JI[B)V
+
+    const/4 p1, 0x4
+
+    return p1
+.end method
+
+.method public final ۡ(Ll/۟ۖۖ;)Ll/᩺ۛۖ;
+    .registers 3
+
+    new-instance v0, Ll/ᩴ᩹ۖ;
+
+    invoke-interface {p1}, Ll/۟ۖۖ;->ۙ()Ll/ܿۖۖ;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ll/᩺ۛۖ;-><init>(Ll/ܿۖۖ;)V
+
+    return-object v0
+.end method

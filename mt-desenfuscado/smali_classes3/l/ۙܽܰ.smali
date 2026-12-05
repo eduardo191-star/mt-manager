@@ -1,0 +1,17 @@
+.class public final Ll/ۙܽܰ;
+.super Ll/۟ܽܰ;
+.source "57W7"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ll/۟ܽܰ;-><init>()V
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/۟ܽܰ;->֨:Z
+
+    return-void
+.end method

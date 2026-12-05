@@ -1,0 +1,181 @@
+.class public final Ll/ܿ۬ۡ;
+.super Ljava/lang/Object;
+.source "19TR"
+
+
+# instance fields
+.field public ֨:I
+
+.field public ֫:[B
+
+.field public ۡ:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/high16 v0, 0x10000
+
+    new-array v0, v0, [B
+
+    iput-object v0, p0, Ll/ܿ۬ۡ;->֫:[B
+
+    array-length v0, v0
+
+    iput v0, p0, Ll/ܿ۬ۡ;->֨:I
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Ll/ܿ۬ۡ;->ۡ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨()I
+    .registers 2
+
+    iget v0, p0, Ll/ܿ۬ۡ;->ۡ:I
+
+    return v0
+.end method
+
+.method public final ֨(Ljava/io/InputStream;)Z
+    .registers 7
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Ll/ܿ۬ۡ;->ۡ:I
+
+    iget-object v1, p0, Ll/ܿ۬ۡ;->֫:[B
+
+    iget v2, p0, Ll/ܿ۬ۡ;->֨:I
+
+    const/4 v3, 0x0
+
+    :goto_8
+    if-ge v3, v2, :cond_15
+
+    sub-int v4, v2, v3
+
+    invoke-virtual {p1, v1, v3, v4}, Ljava/io/InputStream;->read([BII)I
+
+    move-result v4
+
+    if-gez v4, :cond_13
+
+    goto :goto_15
+
+    :cond_13
+    add-int/2addr v3, v4
+
+    goto :goto_8
+
+    :cond_15
+    :goto_15
+    iput v3, p0, Ll/ܿ۬ۡ;->ۡ:I
+
+    if-eqz v3, :cond_1b
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_1b
+    return v0
+.end method
+
+.method public final ֫(Ljava/io/InputStream;)Z
+    .registers 7
+
+    iget v0, p0, Ll/ܿ۬ۡ;->֨:I
+
+    const/high16 v1, 0x80000
+
+    const/4 v2, 0x0
+
+    if-lt v0, v1, :cond_8
+
+    return v2
+
+    :cond_8
+    mul-int/lit8 v0, v0, 0x2
+
+    iget-object v1, p0, Ll/ܿ۬ۡ;->֫:[B
+
+    array-length v3, v1
+
+    if-le v0, v3, :cond_18
+
+    new-array v3, v0, [B
+
+    iget v4, p0, Ll/ܿ۬ۡ;->ۡ:I
+
+    invoke-static {v1, v2, v3, v2, v4}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    iput-object v3, p0, Ll/ܿ۬ۡ;->֫:[B
+
+    :cond_18
+    iput v0, p0, Ll/ܿ۬ۡ;->֨:I
+
+    iget-object v1, p0, Ll/ܿ۬ۡ;->֫:[B
+
+    iget v2, p0, Ll/ܿ۬ۡ;->ۡ:I
+
+    :goto_1e
+    if-ge v2, v0, :cond_2b
+
+    sub-int v3, v0, v2
+
+    invoke-virtual {p1, v1, v2, v3}, Ljava/io/InputStream;->read([BII)I
+
+    move-result v3
+
+    if-gez v3, :cond_29
+
+    goto :goto_2b
+
+    :cond_29
+    add-int/2addr v2, v3
+
+    goto :goto_1e
+
+    :cond_2b
+    :goto_2b
+    iput v2, p0, Ll/ܿ۬ۡ;->ۡ:I
+
+    const/4 p1, 0x1
+
+    return p1
+.end method
+
+.method public final ֫()[B
+    .registers 2
+
+    iget-object v0, p0, Ll/ܿ۬ۡ;->֫:[B
+
+    return-object v0
+.end method
+
+.method public final ۡ()Z
+    .registers 3
+
+    iget v0, p0, Ll/ܿ۬ۡ;->֨:I
+
+    iget v1, p0, Ll/ܿ۬ۡ;->ۡ:I
+
+    if-ne v0, v1, :cond_8
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_8
+    const/4 v0, 0x0
+
+    return v0
+.end method

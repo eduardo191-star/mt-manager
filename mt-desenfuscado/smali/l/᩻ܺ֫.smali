@@ -1,0 +1,84 @@
+.class public final Ll/᩻ܺ֫;
+.super Ljava/lang/Object;
+.source "E8MT"
+
+# interfaces
+.implements Ll/ۡܺ֫;
+
+
+# instance fields
+.field public final ֫:Ll/֨ܺ֫;
+
+
+# direct methods
+.method public constructor <init>(Ll/֨ܺ֫;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩻ܺ֫;->֫:Ll/֨ܺ֫;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getError()Ll/֨ܺ֫;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩻ܺ֫;->֫:Ll/֨ܺ֫;
+
+    return-object v0
+.end method
+
+.method public final getState()I
+    .registers 2
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final ֨(Ll/ܶܺ֫;)V
+    .registers 2
+
+    return-void
+.end method
+
+.method public final ֨()Z
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ֫()Ljava/util/UUID;
+    .registers 2
+
+    sget-object v0, Ll/ۧܰ֫;->۟:Ljava/util/UUID;
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/ܶܺ֫;)V
+    .registers 2
+
+    return-void
+.end method
+
+.method public final ֫(Ljava/lang/String;)Z
+    .registers 2
+
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final ۡ()Ll/֫᩹֫;
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method

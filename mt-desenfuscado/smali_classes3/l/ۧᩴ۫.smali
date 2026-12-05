@@ -1,0 +1,16 @@
+.class public final synthetic Ll/ۧᩴ۫;
+.super Ljava/lang/Object;
+.source "A1FQ"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .registers 2
+
+    sget p1, Ll/۠ᩴ۫;->֡֫:I
+
+    return-void
+.end method

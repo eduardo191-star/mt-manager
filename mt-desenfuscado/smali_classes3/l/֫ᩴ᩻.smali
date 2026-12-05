@@ -1,0 +1,67 @@
+.class public final Ll/֫ᩴ᩻;
+.super Ll/ܿ۠᩻;
+.source "X5U"
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/ܶᩴ᩻;
+
+
+# direct methods
+.method public constructor <init>(Ll/ܶᩴ᩻;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/֫ᩴ᩻;->᩹:Ll/ܶᩴ᩻;
+
+    invoke-direct {p0}, Ljava/util/AbstractCollection;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final clear()V
+    .registers 2
+
+    iget-object v0, p0, Ll/֫ᩴ᩻;->᩹:Ll/ܶᩴ᩻;
+
+    invoke-virtual {v0}, Ll/ܶᩴ᩻;->clear()V
+
+    return-void
+.end method
+
+.method public final contains(Ljava/lang/Object;)Z
+    .registers 3
+
+    iget-object v0, p0, Ll/֫ᩴ᩻;->᩹:Ll/ܶᩴ᩻;
+
+    invoke-virtual {v0, p1}, Ll/ܶᩴ᩻;->containsValue(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final iterator()Ll/᩵᩷᩻;
+    .registers 3
+
+    new-instance v0, Ll/᩵ᩴ᩻;
+
+    iget-object v1, p0, Ll/֫ᩴ᩻;->᩹:Ll/ܶᩴ᩻;
+
+    invoke-direct {v0, v1}, Ll/۟ᩴ᩻;-><init>(Ll/ܶᩴ᩻;)V
+
+    return-object v0
+.end method
+
+.method public final size()I
+    .registers 2
+
+    iget-object v0, p0, Ll/֫ᩴ᩻;->᩹:Ll/ܶᩴ᩻;
+
+    invoke-virtual {v0}, Ll/ܶᩴ᩻;->size()I
+
+    move-result v0
+
+    return v0
+.end method

@@ -1,0 +1,270 @@
+.class public final Ll/ۨ֡۬;
+.super Ljava/lang/Object;
+.source "G4GB"
+
+
+# instance fields
+.field public ֨:Z
+
+.field public final ֫:Ll/ۢ۬۬;
+
+.field public final ۟:Ll/۟֡۬;
+
+.field public final synthetic ۡ:Ll/ۢ֡۬;
+
+
+# direct methods
+.method public constructor <init>(Ll/۟֡۬;Ll/ۢ֡۬;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p2, p0, Ll/ۨ֡۬;->ۡ:Ll/ۢ֡۬;
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ۨ֡۬;->֨:Z
+
+    invoke-static {p2}, Ll/ۢ֡۬;->֫(Ll/ۢ֡۬;)Ll/ۢ۬۬;
+
+    move-result-object p2
+
+    invoke-static {p2}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    iput-object p2, p0, Ll/ۨ֡۬;->֫:Ll/ۢ۬۬;
+
+    iput-object p1, p0, Ll/ۨ֡۬;->۟:Ll/۟֡۬;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫()J
+    .registers 3
+
+    iget-object v0, p0, Ll/ۨ֡۬;->֫:Ll/ۢ۬۬;
+
+    iget-wide v0, v0, Ll/ۢ۬۬;->ܺ:J
+
+    return-wide v0
+.end method
+
+.method public final ֫(Ljava/lang/String;)J
+    .registers 13
+
+    iget-object v0, p0, Ll/ۨ֡۬;->ۡ:Ll/ۢ֡۬;
+
+    invoke-static {v0}, Ll/ۢ֡۬;->۟(Ll/ۢ֡۬;)J
+
+    move-result-wide v1
+
+    const-wide/16 v3, -0x1
+
+    cmp-long v5, v1, v3
+
+    if-nez v5, :cond_78
+
+    iget-boolean v1, p0, Ll/ۨ֡۬;->֨:Z
+
+    iget-object v2, p0, Ll/ۨ֡۬;->۟:Ll/۟֡۬;
+
+    if-eqz v1, :cond_3f
+
+    invoke-virtual {v2}, Ll/۟֡۬;->ܶ()Ll/֡֡ۡ;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Ll/֡֡ۡ;->ۢ()Ll/ܳ۬ۡ;
+
+    move-result-object v1
+
+    :try_start_1a
+    new-instance v10, Ll/ۘ֡۬;
+
+    invoke-virtual {v1}, Ll/ܳ۬ۡ;->length()J
+
+    move-result-wide v7
+
+    const/4 v9, 0x0
+
+    const-wide/16 v5, 0x0
+
+    move-object v3, v10
+
+    move-object v4, v1
+
+    invoke-direct/range {v3 .. v9}, Ll/ۘ֡۬;-><init>(Ll/֡֡ۡ;JJZ)V
+
+    invoke-virtual {v0, v10}, Ll/ۢ֡۬;->֫(Ljava/io/InputStream;)V
+
+    invoke-virtual {v0}, Ll/ۢ֡۬;->֨()V
+    :try_end_2e
+    .catchall {:try_start_1a .. :try_end_2e} :catchall_35
+
+    invoke-virtual {v1}, Ll/ܳ۬ۡ;->close()V
+
+    const/4 v1, 0x0
+
+    iput-boolean v1, p0, Ll/ۨ֡۬;->֨:Z
+
+    goto :goto_3f
+
+    :catchall_35
+    move-exception p1
+
+    :try_start_36
+    invoke-virtual {v1}, Ll/ܳ۬ۡ;->close()V
+    :try_end_39
+    .catchall {:try_start_36 .. :try_end_39} :catchall_3a
+
+    goto :goto_3e
+
+    :catchall_3a
+    move-exception v0
+
+    invoke-virtual {p1, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_3e
+    throw p1
+
+    :cond_3f
+    :goto_3f
+    invoke-virtual {v2, p1}, Ll/۟֡۬;->۫(Ljava/lang/String;)Ll/ܽ۬۬;
+
+    move-result-object p1
+
+    new-instance v1, Ll/ۢ۬۬;
+
+    invoke-static {v0}, Ll/ۢ֡۬;->֨(Ll/ۢ֡۬;)Ljava/nio/charset/Charset;
+
+    move-result-object v2
+
+    invoke-direct {v1, p1, v2}, Ll/ۢ۬۬;-><init>(Ll/ܽ۬۬;Ljava/nio/charset/Charset;)V
+
+    invoke-static {v1}, Ll/ۢ֡۬;->֫(Ll/ۢ۬۬;)V
+
+    invoke-virtual {p1}, Ll/ܽ۬۬;->۬()I
+
+    move-result v2
+
+    iput v2, v1, Ll/ۢ۬۬;->ۘ:I
+
+    invoke-virtual {p1}, Ll/ܽ۬۬;->֡()J
+
+    move-result-wide v2
+
+    iget-object v4, p0, Ll/ۨ֡۬;->֫:Ll/ۢ۬۬;
+
+    iget-wide v5, v4, Ll/ۢ۬۬;->۠:J
+
+    add-long/2addr v2, v5
+
+    iput-wide v2, v1, Ll/ۢ۬۬;->ܺ:J
+
+    iput-wide v2, v1, Ll/ۢ۬۬;->ۤ:J
+
+    invoke-virtual {p1}, Ll/ܽ۬۬;->۫()J
+
+    move-result-wide v2
+
+    iget-wide v5, v4, Ll/ۢ۬۬;->۠:J
+
+    add-long/2addr v2, v5
+
+    iput-wide v2, v1, Ll/ۢ۬۬;->۠:J
+
+    invoke-static {v0}, Ll/ۢ֡۬;->ۡ(Ll/ۢ֡۬;)Ljava/util/ArrayList;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    iget-wide v0, v1, Ll/ۢ۬۬;->ܺ:J
+
+    iget-wide v2, v4, Ll/ۢ۬۬;->ܺ:J
+
+    sub-long/2addr v0, v2
+
+    return-wide v0
+
+    :cond_78
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    const-string v0, "Virtual entry is not supported in split mode"
+
+    invoke-direct {p1, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֫(Ll/᩸ᩴۙ;)V
+    .registers 14
+
+    iget-object v0, p0, Ll/ۨ֡۬;->ۡ:Ll/ۢ֡۬;
+
+    iget-object v1, p0, Ll/ۨ֡۬;->۟:Ll/۟֡۬;
+
+    invoke-virtual {v1}, Ll/۟֡۬;->ܶ()Ll/֡֡ۡ;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Ll/֡֡ۡ;->ۢ()Ll/ܳ۬ۡ;
+
+    move-result-object v1
+
+    :try_start_c
+    invoke-virtual {v1}, Ll/ܳ۬ۡ;->length()J
+
+    move-result-wide v9
+
+    new-instance v11, Ll/ۘ֡۬;
+
+    const-wide/16 v4, 0x0
+
+    const/4 v8, 0x0
+
+    move-object v2, v11
+
+    move-object v3, v1
+
+    move-wide v6, v9
+
+    invoke-direct/range {v2 .. v8}, Ll/ۘ֡۬;-><init>(Ll/֡֡ۡ;JJZ)V
+
+    invoke-virtual {v0}, Ll/ۢ֡۬;->֫()Ljava/io/OutputStream;
+
+    move-result-object v2
+
+    invoke-static {v11, v2, v9, v10, p1}, Ll/ۗ᩺ۙ;->֫(Ljava/io/InputStream;Ljava/io/OutputStream;JLl/᩻ᩴۙ;)V
+
+    invoke-virtual {v0}, Ll/ۢ֡۬;->֨()V
+    :try_end_25
+    .catchall {:try_start_c .. :try_end_25} :catchall_2c
+
+    invoke-virtual {v1}, Ll/ܳ۬ۡ;->close()V
+
+    const/4 p1, 0x0
+
+    iput-boolean p1, p0, Ll/ۨ֡۬;->֨:Z
+
+    return-void
+
+    :catchall_2c
+    move-exception p1
+
+    :try_start_2d
+    invoke-virtual {v1}, Ll/ܳ۬ۡ;->close()V
+    :try_end_30
+    .catchall {:try_start_2d .. :try_end_30} :catchall_31
+
+    goto :goto_35
+
+    :catchall_31
+    move-exception v0
+
+    invoke-virtual {p1, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_35
+    throw p1
+.end method

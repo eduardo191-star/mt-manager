@@ -1,0 +1,913 @@
+.class public final Ll/ۙ۫ۙ;
+.super Ll/۟۫ۙ;
+.source "L7JF"
+
+
+# instance fields
+.field public final ֨:Ljava/lang/String;
+
+.field public ֫:Landroid/graphics/drawable/Drawable;
+
+.field public ۙ:Ll/ۤ۠;
+
+.field public final ۟:Ljava/lang/String;
+
+.field public final ۡ:Z
+
+.field public ۫:Ljava/lang/String;
+
+.field public ܶ:Ljava/lang/String;
+
+.field public ܿ:I
+
+.field public final ᩵:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Z)V
+    .registers 4
+
+    invoke-direct {p0}, Ll/۟۫ۙ;-><init>()V
+
+    iput-object p1, p0, Ll/ۙ۫ۙ;->۟:Ljava/lang/String;
+
+    iput-boolean p2, p0, Ll/ۙ۫ۙ;->ۡ:Z
+
+    const-string p2, ":"
+
+    const/4 v0, 0x3
+
+    invoke-virtual {p1, p2, v0}, Ljava/lang/String;->split(Ljava/lang/String;I)[Ljava/lang/String;
+
+    move-result-object p1
+
+    const/4 p2, 0x1
+
+    aget-object p2, p1, p2
+
+    iput-object p2, p0, Ll/ۙ۫ۙ;->᩵:Ljava/lang/String;
+
+    const/4 p2, 0x2
+
+    aget-object p1, p1, p2
+
+    iput-object p1, p0, Ll/ۙ۫ۙ;->֨:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method private declared-synchronized ۫()Ll/ۤ۠;
+    .registers 11
+
+    const-string v1, "["
+
+    const-string v2, "["
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_6
+    iget-object v3, p0, Ll/ۙ۫ۙ;->᩵:Ljava/lang/String;
+
+    invoke-static {v3}, Ll/᩻᩺۫;->ۡ(Ljava/lang/String;)Ll/ᩴ᩺۫;
+
+    move-result-object v3
+
+    const/4 v4, 0x1
+
+    const/4 v5, 0x0
+
+    if-eqz v3, :cond_12d
+
+    invoke-virtual {v3}, Ll/ᩴ᩺۫;->ۜ()Z
+
+    move-result v6
+
+    if-eqz v6, :cond_118
+
+    invoke-virtual {v3}, Ll/ᩴ᩺۫;->ᩴ()Z
+
+    move-result v6
+
+    const v7, 0x7f12092c
+
+    if-eqz v6, :cond_106
+
+    iget-object v6, p0, Ll/ۙ۫ۙ;->ۙ:Ll/ۤ۠;
+
+    if-eqz v6, :cond_39
+
+    iget-object v8, v6, Ll/ۤ۠;->֫:Ljava/lang/Object;
+
+    if-ne v8, v3, :cond_39
+
+    iget-object v6, v6, Ll/ۤ۠;->֨:Ljava/lang/Object;
+
+    check-cast v6, Lbin/mt/plugin/api/editor/TextEditorBaseMenu;
+
+    invoke-interface {v6}, Lbin/mt/plugin/api/editor/TextEditorBaseMenu;->getContext()Lbin/mt/plugin/api/PluginContext;
+
+    move-result-object v6
+
+    invoke-virtual {v3}, Ll/ᩴ᩺۫;->֨()Lbin/mt/plugin/api/PluginContext;
+
+    move-result-object v8
+
+    if-ne v6, v8, :cond_39
+
+    iget-object v1, p0, Ll/ۙ۫ۙ;->ۙ:Ll/ۤ۠;
+    :try_end_37
+    .catchall {:try_start_6 .. :try_end_37} :catchall_140
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_39
+    :try_start_39
+    iget-boolean v6, p0, Ll/ۙ۫ۙ;->ۡ:Z
+
+    if-eqz v6, :cond_44
+
+    iget-object v6, p0, Ll/ۙ۫ۙ;->֨:Ljava/lang/String;
+
+    invoke-virtual {v3, v6}, Ll/ᩴ᩺۫;->֫(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object v6
+
+    goto :goto_4a
+
+    :cond_44
+    iget-object v6, p0, Ll/ۙ۫ۙ;->֨:Ljava/lang/String;
+
+    invoke-virtual {v3, v6}, Ll/ᩴ᩺۫;->ۡ(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object v6
+    :try_end_4a
+    .catchall {:try_start_39 .. :try_end_4a} :catchall_140
+
+    :goto_4a
+    if-eqz v6, :cond_db
+
+    :try_start_4c
+    invoke-virtual {v6}, Ljava/lang/Class;->newInstance()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lbin/mt/plugin/api/editor/TextEditorBaseMenu;
+
+    invoke-virtual {v3}, Ll/ᩴ᩺۫;->֨()Lbin/mt/plugin/api/PluginContext;
+
+    move-result-object v6
+
+    invoke-interface {v2, v6}, Lbin/mt/plugin/api/editor/TextEditorBaseMenu;->init(Lbin/mt/plugin/api/PluginContext;)V
+
+    invoke-interface {v2}, Lbin/mt/plugin/api/editor/TextEditorBaseMenu;->isEnabled()Z
+
+    move-result v6
+
+    if-nez v6, :cond_b5
+
+    invoke-virtual {v3}, Ll/ᩴ᩺۫;->֨()Lbin/mt/plugin/api/PluginContext;
+
+    move-result-object v6
+
+    invoke-interface {v2}, Lbin/mt/plugin/api/editor/TextEditorBaseMenu;->name()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/lang/String;->length()I
+
+    move-result v8
+
+    const/4 v9, 0x3
+
+    if-lt v8, v9, :cond_8c
+
+    invoke-virtual {v2, v5}, Ljava/lang/String;->charAt(I)C
+
+    move-result v8
+
+    const/16 v9, 0x7b
+
+    if-ne v8, v9, :cond_8c
+
+    invoke-virtual {v2}, Ljava/lang/String;->length()I
+
+    move-result v8
+
+    sub-int/2addr v8, v4
+
+    invoke-virtual {v2, v8}, Ljava/lang/String;->charAt(I)C
+
+    move-result v8
+
+    const/16 v9, 0x7d
+
+    if-ne v8, v9, :cond_8c
+
+    check-cast v6, Ll/ۖۜ۫;
+
+    invoke-virtual {v6, v2}, Ll/ۖۜ۫;->getStringNullable(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v6
+
+    if-eqz v6, :cond_8c
+
+    move-object v2, v6
+
+    :cond_8c
+    new-instance v6, Ll/ܶۢ۬;
+
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    invoke-direct {v8, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3}, Ll/ᩴ᩺۫;->ۢ()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v8, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "] "
+
+    invoke-virtual {v8, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    new-array v2, v4, [Ljava/lang/Object;
+
+    aput-object v1, v2, v5
+
+    const v1, 0x7f120927
+
+    invoke-static {v1, v2}, Ll/ۗ֨ۨ;->֫(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v6, v1}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
+
+    throw v6
+
+    :cond_b5
+    new-instance v1, Ll/ۤ۠;
+
+    invoke-direct {v1, v3, v2}, Ll/ۤ۠;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    iput-object v1, p0, Ll/ۙ۫ۙ;->ۙ:Ll/ۤ۠;
+    :try_end_bc
+    .catch Ljava/lang/Exception; {:try_start_4c .. :try_end_bc} :catch_be
+    .catchall {:try_start_4c .. :try_end_bc} :catchall_140
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catch_be
+    move-exception v1
+
+    :try_start_bf
+    instance-of v2, v1, Ll/ܶۢ۬;
+
+    if-eqz v2, :cond_c6
+
+    check-cast v1, Ll/ܶۢ۬;
+
+    throw v1
+
+    :cond_c6
+    invoke-virtual {v3, v1}, Ll/ᩴ᩺۫;->֫(Ljava/lang/Throwable;)V
+
+    new-instance v1, Ll/ܶۢ۬;
+
+    invoke-virtual {v3}, Ll/ᩴ᩺۫;->ۢ()Ljava/lang/String;
+
+    move-result-object v2
+
+    new-array v3, v4, [Ljava/lang/Object;
+
+    aput-object v2, v3, v5
+
+    invoke-static {v7, v3}, Ll/ۗ֨ۨ;->֫(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_db
+    new-instance v1, Ll/ܶۢ۬;
+
+    new-instance v6, Ljava/lang/StringBuilder;
+
+    invoke-direct {v6, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3}, Ll/ᩴ᩺۫;->ۢ()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v6, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "] "
+
+    invoke-virtual {v6, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v2, p0, Ll/ۙ۫ۙ;->֨:Ljava/lang/String;
+
+    invoke-virtual {v6, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    new-array v3, v4, [Ljava/lang/Object;
+
+    aput-object v2, v3, v5
+
+    const v2, 0x7f120928
+
+    invoke-static {v2, v3}, Ll/ۗ֨ۨ;->֫(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_106
+    new-instance v1, Ll/ܶۢ۬;
+
+    invoke-virtual {v3}, Ll/ᩴ᩺۫;->ۢ()Ljava/lang/String;
+
+    move-result-object v2
+
+    new-array v3, v4, [Ljava/lang/Object;
+
+    aput-object v2, v3, v5
+
+    invoke-static {v7, v3}, Ll/ۗ֨ۨ;->֫(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_118
+    new-instance v1, Ll/ܶۢ۬;
+
+    invoke-virtual {v3}, Ll/ᩴ᩺۫;->ۢ()Ljava/lang/String;
+
+    move-result-object v2
+
+    new-array v3, v4, [Ljava/lang/Object;
+
+    aput-object v2, v3, v5
+
+    const v2, 0x7f120935
+
+    invoke-static {v2, v3}, Ll/ۗ֨ۨ;->֫(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_12d
+    new-instance v1, Ll/ܶۢ۬;
+
+    iget-object v2, p0, Ll/ۙ۫ۙ;->᩵:Ljava/lang/String;
+
+    new-array v3, v4, [Ljava/lang/Object;
+
+    aput-object v2, v3, v5
+
+    const v2, 0x7f120937
+
+    invoke-static {v2, v3}, Ll/ۗ֨ۨ;->֫(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :catchall_140
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_142
+    .catchall {:try_start_bf .. :try_end_142} :catchall_140
+
+    throw v1
+.end method
+
+.method private ܿ()V
+    .registers 9
+
+    invoke-static {}, Ll/ܿۚ۫;->۟()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {}, Ll/᩻᩺۫;->ۡ()I
+
+    move-result v1
+
+    iget-object v2, p0, Ll/ۙ۫ۙ;->ܶ:Ljava/lang/String;
+
+    invoke-virtual {v0, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_15
+
+    iget v2, p0, Ll/ۙ۫ۙ;->ܿ:I
+
+    if-ne v1, v2, :cond_15
+
+    return-void
+
+    :cond_15
+    const/4 v2, 0x0
+
+    iput-object v2, p0, Ll/ۙ۫ۙ;->۫:Ljava/lang/String;
+
+    iput-object v2, p0, Ll/ۙ۫ۙ;->֫:Landroid/graphics/drawable/Drawable;
+
+    :try_start_1a
+    invoke-direct {p0}, Ll/ۙ۫ۙ;->۫()Ll/ۤ۠;
+
+    move-result-object v3
+
+    iget-object v4, v3, Ll/ۤ۠;->֫:Ljava/lang/Object;
+
+    check-cast v4, Ll/ᩴ᩺۫;
+    :try_end_22
+    .catch Ll/ܶۢ۬; {:try_start_1a .. :try_end_22} :catch_73
+    .catchall {:try_start_1a .. :try_end_22} :catchall_60
+
+    :try_start_22
+    iget-object v2, v3, Ll/ۤ۠;->֨:Ljava/lang/Object;
+
+    check-cast v2, Lbin/mt/plugin/api/editor/TextEditorBaseMenu;
+
+    invoke-virtual {v4}, Ll/ᩴ᩺۫;->֨()Lbin/mt/plugin/api/PluginContext;
+
+    move-result-object v3
+
+    invoke-interface {v2}, Lbin/mt/plugin/api/editor/TextEditorBaseMenu;->name()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Ljava/lang/String;->length()I
+
+    move-result v6
+
+    const/4 v7, 0x3
+
+    if-lt v6, v7, :cond_55
+
+    const/4 v6, 0x0
+
+    invoke-virtual {v5, v6}, Ljava/lang/String;->charAt(I)C
+
+    move-result v6
+
+    const/16 v7, 0x7b
+
+    if-ne v6, v7, :cond_55
+
+    invoke-virtual {v5}, Ljava/lang/String;->length()I
+
+    move-result v6
+
+    add-int/lit8 v6, v6, -0x1
+
+    invoke-virtual {v5, v6}, Ljava/lang/String;->charAt(I)C
+
+    move-result v6
+
+    const/16 v7, 0x7d
+
+    if-ne v6, v7, :cond_55
+
+    check-cast v3, Ll/ۖۜ۫;
+
+    invoke-virtual {v3, v5}, Ll/ۖۜ۫;->getStringNullable(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_55
+
+    move-object v5, v3
+
+    :cond_55
+    iput-object v5, p0, Ll/ۙ۫ۙ;->۫:Ljava/lang/String;
+
+    invoke-interface {v2}, Lbin/mt/plugin/api/editor/TextEditorBaseMenu;->icon()Landroid/graphics/drawable/Drawable;
+
+    move-result-object v2
+
+    iput-object v2, p0, Ll/ۙ۫ۙ;->֫:Landroid/graphics/drawable/Drawable;
+    :try_end_5d
+    .catch Ll/ܶۢ۬; {:try_start_22 .. :try_end_5d} :catch_73
+    .catchall {:try_start_22 .. :try_end_5d} :catchall_5e
+
+    goto :goto_7e
+
+    :catchall_5e
+    move-exception v2
+
+    goto :goto_63
+
+    :catchall_60
+    move-exception v3
+
+    move-object v4, v2
+
+    move-object v2, v3
+
+    :goto_63
+    iget-object v3, p0, Ll/ۙ۫ۙ;->۫:Ljava/lang/String;
+
+    if-nez v3, :cond_6d
+
+    invoke-virtual {v2}, Ljava/lang/Throwable;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    iput-object v3, p0, Ll/ۙ۫ۙ;->۫:Ljava/lang/String;
+
+    :cond_6d
+    if-eqz v4, :cond_7e
+
+    invoke-virtual {v4, v2}, Ll/ᩴ᩺۫;->֫(Ljava/lang/Throwable;)V
+
+    goto :goto_7e
+
+    :catch_73
+    move-exception v2
+
+    iget-object v3, p0, Ll/ۙ۫ۙ;->۫:Ljava/lang/String;
+
+    if-nez v3, :cond_7e
+
+    invoke-virtual {v2}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object v2
+
+    iput-object v2, p0, Ll/ۙ۫ۙ;->۫:Ljava/lang/String;
+
+    :cond_7e
+    :goto_7e
+    iput-object v0, p0, Ll/ۙ۫ۙ;->ܶ:Ljava/lang/String;
+
+    iput v1, p0, Ll/ۙ۫ۙ;->ܿ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨()Ll/ۡ۫ۙ;
+    .registers 3
+
+    invoke-direct {p0}, Ll/ۙ۫ۙ;->ܿ()V
+
+    new-instance v0, Ll/ۡ۫ۙ;
+
+    iget-object v1, p0, Ll/ۙ۫ۙ;->۫:Ljava/lang/String;
+
+    invoke-direct {v0, v1, p0}, Ll/ۡ۫ۙ;-><init>(Ljava/lang/CharSequence;Ll/۟۫ۙ;)V
+
+    return-object v0
+.end method
+
+.method public final ֫(Landroid/content/Context;)Landroid/graphics/drawable/Drawable;
+    .registers 3
+
+    invoke-direct {p0}, Ll/ۙ۫ۙ;->ܿ()V
+
+    iget-object p1, p0, Ll/ۙ۫ۙ;->֫:Landroid/graphics/drawable/Drawable;
+
+    if-eqz p1, :cond_c
+
+    sget-object v0, Ll/᩸ܺ۫;->ܿ:Landroid/content/res/ColorStateList;
+
+    invoke-virtual {p1, v0}, Landroid/graphics/drawable/Drawable;->setTintList(Landroid/content/res/ColorStateList;)V
+
+    :cond_c
+    return-object p1
+.end method
+
+.method public final ֫()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۙ۫ۙ;->۟:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final ֫(Landroid/view/View;)V
+    .registers 6
+
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ll/᩸ܿ۬;->֫(Landroid/content/Context;)Landroid/app/Activity;
+
+    move-result-object p1
+
+    check-cast p1, Ll/֡᩶۫;
+
+    if-nez p1, :cond_12
+
+    const-string p1, "Cannot get the activity"
+
+    invoke-static {p1}, Ll/۟᩷ۨ;->֨(Ljava/lang/CharSequence;)V
+
+    return-void
+
+    :cond_12
+    const/4 v0, 0x0
+
+    :try_start_13
+    invoke-direct {p0}, Ll/ۙ۫ۙ;->۫()Ll/ۤ۠;
+
+    move-result-object v1
+
+    iget-object v2, v1, Ll/ۤ۠;->֫:Ljava/lang/Object;
+
+    check-cast v2, Ll/ᩴ᩺۫;
+    :try_end_1b
+    .catchall {:try_start_13 .. :try_end_1b} :catchall_2f
+
+    :try_start_1b
+    new-instance v0, Ll/ᩴ᩹۫;
+
+    invoke-virtual {v2}, Ll/ᩴ᩺۫;->֨()Lbin/mt/plugin/api/PluginContext;
+
+    move-result-object v3
+
+    invoke-direct {v0, v3, p1}, Ll/ᩴ᩹۫;-><init>(Lbin/mt/plugin/api/PluginContext;Ll/֡᩶۫;)V
+
+    iget-object p1, v1, Ll/ۤ۠;->֨:Ljava/lang/Object;
+
+    check-cast p1, Lbin/mt/plugin/api/editor/TextEditorBaseMenu;
+
+    invoke-interface {p1, v0}, Lbin/mt/plugin/api/editor/TextEditorBaseMenu;->onPluginButtonClick(Lbin/mt/plugin/api/ui/PluginUI;)V
+    :try_end_2b
+    .catchall {:try_start_1b .. :try_end_2b} :catchall_2c
+
+    return-void
+
+    :catchall_2c
+    move-exception p1
+
+    move-object v0, v2
+
+    goto :goto_30
+
+    :catchall_2f
+    move-exception p1
+
+    :goto_30
+    if-eqz v0, :cond_35
+
+    invoke-virtual {v0, p1}, Ll/ᩴ᩺۫;->֫(Ljava/lang/Throwable;)V
+
+    :cond_35
+    return-void
+.end method
+
+.method public final ֫(Ll/ۜᩳ۟;)V
+    .registers 8
+
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/᩸ܿ۬;->֫(Landroid/content/Context;)Landroid/app/Activity;
+
+    move-result-object v0
+
+    check-cast v0, Ll/֡᩶۫;
+
+    if-nez v0, :cond_12
+
+    const-string p1, "Cannot get the activity"
+
+    invoke-static {p1}, Ll/۟᩷ۨ;->֨(Ljava/lang/CharSequence;)V
+
+    return-void
+
+    :cond_12
+    const/4 v1, 0x0
+
+    :try_start_13
+    invoke-direct {p0}, Ll/ۙ۫ۙ;->۫()Ll/ۤ۠;
+
+    move-result-object v2
+
+    iget-object v3, v2, Ll/ۤ۠;->֫:Ljava/lang/Object;
+
+    check-cast v3, Ll/ᩴ᩺۫;
+    :try_end_1b
+    .catch Ll/ܶۢ۬; {:try_start_13 .. :try_end_1b} :catch_3e
+    .catchall {:try_start_13 .. :try_end_1b} :catchall_33
+
+    :try_start_1b
+    new-instance v4, Ll/ᩴ᩹۫;
+
+    invoke-virtual {v3}, Ll/ᩴ᩺۫;->֨()Lbin/mt/plugin/api/PluginContext;
+
+    move-result-object v5
+
+    invoke-direct {v4, v5, v0}, Ll/ᩴ᩹۫;-><init>(Lbin/mt/plugin/api/PluginContext;Ll/֡᩶۫;)V
+
+    new-instance v5, Ll/ۢ۠۟;
+
+    invoke-direct {v5, p1}, Ll/ۢ۠۟;-><init>(Ll/ۜᩳ۟;)V
+
+    iget-object p1, v2, Ll/ۤ۠;->֨:Ljava/lang/Object;
+
+    check-cast p1, Lbin/mt/plugin/api/editor/TextEditorBaseMenu;
+
+    invoke-interface {p1, v4, v5}, Lbin/mt/plugin/api/editor/TextEditorBaseMenu;->onMenuClick(Lbin/mt/plugin/api/ui/PluginUI;Lbin/mt/plugin/api/editor/TextEditor;)V
+    :try_end_30
+    .catch Ll/ܶۢ۬; {:try_start_1b .. :try_end_30} :catch_3e
+    .catchall {:try_start_1b .. :try_end_30} :catchall_31
+
+    return-void
+
+    :catchall_31
+    move-exception p1
+
+    goto :goto_35
+
+    :catchall_33
+    move-exception p1
+
+    move-object v3, v1
+
+    :goto_35
+    invoke-virtual {v0, p1, v1}, Ll/֡᩶۫;->֫(Ljava/lang/Throwable;Landroid/content/DialogInterface$OnDismissListener;)V
+
+    if-eqz v3, :cond_46
+
+    invoke-virtual {v3, p1}, Ll/ᩴ᩺۫;->֫(Ljava/lang/Throwable;)V
+
+    goto :goto_46
+
+    :catch_3e
+    move-exception p1
+
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ll/۟᩷ۨ;->֫(Ljava/lang/CharSequence;)Ll/۟᩷ۨ;
+
+    :cond_46
+    :goto_46
+    return-void
+.end method
+
+.method public final ֫(Ll/ۜᩳ۟;ZZII)Z
+    .registers 6
+
+    const/4 p2, 0x0
+
+    const/4 p3, 0x0
+
+    :try_start_2
+    invoke-direct {p0}, Ll/ۙ۫ۙ;->۫()Ll/ۤ۠;
+
+    move-result-object p4
+
+    iget-object p5, p4, Ll/ۤ۠;->֫:Ljava/lang/Object;
+
+    check-cast p5, Ll/ᩴ᩺۫;
+    :try_end_a
+    .catchall {:try_start_2 .. :try_end_a} :catchall_22
+
+    :try_start_a
+    iget-object p3, p4, Ll/ۤ۠;->֨:Ljava/lang/Object;
+
+    check-cast p3, Lbin/mt/plugin/api/editor/TextEditorBaseMenu;
+
+    invoke-interface {p3}, Lbin/mt/plugin/api/editor/TextEditorBaseMenu;->isEnabled()Z
+
+    move-result p4
+
+    if-nez p4, :cond_15
+
+    return p2
+
+    :cond_15
+    new-instance p4, Ll/ۢ۠۟;
+
+    invoke-direct {p4, p1}, Ll/ۢ۠۟;-><init>(Ll/ۜᩳ۟;)V
+
+    invoke-interface {p3, p4}, Lbin/mt/plugin/api/editor/TextEditorBaseMenu;->checkVisible(Lbin/mt/plugin/api/editor/TextEditor;)Z
+
+    move-result p1
+    :try_end_1e
+    .catchall {:try_start_a .. :try_end_1e} :catchall_1f
+
+    return p1
+
+    :catchall_1f
+    move-exception p1
+
+    move-object p3, p5
+
+    goto :goto_23
+
+    :catchall_22
+    move-exception p1
+
+    :goto_23
+    if-eqz p3, :cond_28
+
+    invoke-virtual {p3, p1}, Ll/ᩴ᩺۫;->֫(Ljava/lang/Throwable;)V
+
+    :cond_28
+    return p2
+.end method
+
+.method public final ۙ()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۙ۫ۙ;->֨:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final ܶ()Z
+    .registers 4
+
+    const/4 v0, 0x0
+
+    :try_start_1
+    invoke-direct {p0}, Ll/ۙ۫ۙ;->۫()Ll/ۤ۠;
+
+    move-result-object v1
+
+    iget-object v2, v1, Ll/ۤ۠;->֫:Ljava/lang/Object;
+
+    check-cast v2, Ll/ᩴ᩺۫;
+    :try_end_9
+    .catchall {:try_start_1 .. :try_end_9} :catchall_16
+
+    :try_start_9
+    iget-object v0, v1, Ll/ۤ۠;->֨:Ljava/lang/Object;
+
+    check-cast v0, Lbin/mt/plugin/api/editor/TextEditorBaseMenu;
+
+    invoke-interface {v0}, Lbin/mt/plugin/api/editor/TextEditorBaseMenu;->isEnabled()Z
+
+    move-result v0
+    :try_end_11
+    .catchall {:try_start_9 .. :try_end_11} :catchall_12
+
+    return v0
+
+    :catchall_12
+    move-exception v0
+
+    move-object v1, v0
+
+    move-object v0, v2
+
+    goto :goto_17
+
+    :catchall_16
+    move-exception v1
+
+    :goto_17
+    if-eqz v0, :cond_1c
+
+    invoke-virtual {v0, v1}, Ll/ᩴ᩺۫;->֫(Ljava/lang/Throwable;)V
+
+    :cond_1c
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ᩵()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۙ۫ۙ;->᩵:Ljava/lang/String;
+
+    return-object v0
+.end method

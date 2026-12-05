@@ -1,0 +1,34 @@
+.class public final synthetic Ll/۬۠۫;
+.super Ljava/lang/Object;
+.source "6AY4"
+
+# interfaces
+.implements Ll/ܰۡۨ;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/ۨܺ۫;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/ۨܺ۫;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/۬۠۫;->᩹:Ll/ۨܺ۫;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Landroid/content/Intent;I)V
+    .registers 4
+
+    iget-object v0, p0, Ll/۬۠۫;->᩹:Ll/ۨܺ۫;
+
+    invoke-static {v0, p2, p1}, Ll/ۨܺ۫;->֫(Ll/ۨܺ۫;ILandroid/content/Intent;)V
+
+    return-void
+.end method

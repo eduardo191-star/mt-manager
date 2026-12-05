@@ -1,0 +1,19 @@
+.class public final synthetic Ll/ܰۤۨ;
+.super Ljava/lang/Object;
+.source "V7AT"
+
+
+# instance fields
+.field public final synthetic ֫:Ll/ۤܺۨ;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/ۤܺۨ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܰۤۨ;->֫:Ll/ۤܺۨ;
+
+    return-void
+.end method

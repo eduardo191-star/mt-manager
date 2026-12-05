@@ -1,0 +1,61 @@
+.class public final Ll/ۘۛ;
+.super Landroid/view/ViewOutlineProvider;
+.source "V1C0"
+
+
+# instance fields
+.field public final synthetic ֫:Ll/ܺۛ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ܺۛ;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ۘۛ;->֫:Ll/ܺۛ;
+
+    invoke-direct {p0}, Landroid/view/ViewOutlineProvider;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getOutline(Landroid/view/View;Landroid/graphics/Outline;)V
+    .registers 9
+
+    iget-object p1, p0, Ll/ۘۛ;->֫:Ll/ܺۛ;
+
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+
+    move-result v3
+
+    invoke-virtual {p1}, Landroid/view/View;->getHeight()I
+
+    move-result v4
+
+    invoke-static {v3, v4}, Ljava/lang/Math;->min(II)I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    invoke-static {p1}, Ll/ܺۛ;->֫(Ll/ܺۛ;)F
+
+    move-result p1
+
+    mul-float v0, v0, p1
+
+    const/high16 p1, 0x40000000    # 2.0f
+
+    div-float v5, v0, p1
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    move-object v0, p2
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Outline;->setRoundRect(IIIIF)V
+
+    return-void
+.end method

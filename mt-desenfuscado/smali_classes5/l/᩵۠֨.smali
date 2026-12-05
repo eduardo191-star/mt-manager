@@ -1,0 +1,82 @@
+.class public final Ll/᩵۠֨;
+.super Ljava/lang/Object;
+.source "85MM"
+
+# interfaces
+.implements Landroid/view/animation/Animation$AnimationListener;
+
+
+# instance fields
+.field public final synthetic ֫:Ll/᩸۠֨;
+
+
+# direct methods
+.method public constructor <init>(Ll/᩸۠֨;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩵۠֨;->֫:Ll/᩸۠֨;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onAnimationEnd(Landroid/view/animation/Animation;)V
+    .registers 4
+
+    iget-object p1, p0, Ll/᩵۠֨;->֫:Ll/᩸۠֨;
+
+    iget-boolean v0, p1, Ll/᩸۠֨;->ܰ֫:Z
+
+    if-eqz v0, :cond_26
+
+    iget-object v0, p1, Ll/᩸۠֨;->۬֫:Ll/۟۠֨;
+
+    const/16 v1, 0xff
+
+    invoke-virtual {v0, v1}, Ll/۟۠֨;->setAlpha(I)V
+
+    iget-object v0, p1, Ll/᩸۠֨;->۬֫:Ll/۟۠֨;
+
+    invoke-virtual {v0}, Ll/۟۠֨;->start()V
+
+    iget-boolean v0, p1, Ll/᩸۠֨;->ܿ֫:Z
+
+    if-eqz v0, :cond_1d
+
+    iget-object v0, p1, Ll/᩸۠֨;->֨֫:Ll/֡۠֨;
+
+    if-eqz v0, :cond_1d
+
+    invoke-interface {v0}, Ll/֡۠֨;->ܶ()V
+
+    :cond_1d
+    iget-object v0, p1, Ll/᩸۠֨;->ۘ:Ll/ܳۘ֨;
+
+    invoke-virtual {v0}, Landroid/view/View;->getTop()I
+
+    move-result v0
+
+    iput v0, p1, Ll/᩸۠֨;->ܺ:I
+
+    return-void
+
+    :cond_26
+    invoke-virtual {p1}, Ll/᩸۠֨;->ۡ()V
+
+    return-void
+.end method
+
+.method public final onAnimationRepeat(Landroid/view/animation/Animation;)V
+    .registers 2
+
+    return-void
+.end method
+
+.method public final onAnimationStart(Landroid/view/animation/Animation;)V
+    .registers 2
+
+    return-void
+.end method

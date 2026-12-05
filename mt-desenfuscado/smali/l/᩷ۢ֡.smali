@@ -1,0 +1,592 @@
+.class public Ll/᩷ۢ֡;
+.super Ll/ᩳۢ֡;
+.source "L3BC"
+
+
+# instance fields
+.field public final ۙ:Ljava/lang/Character;
+
+.field public volatile ۟:Ll/ᩳۢ֡;
+
+.field public final ۡ:Ll/ۘۢ֡;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
+    .registers 5
+
+    const/16 v0, 0x3d
+
+    invoke-static {v0}, Ljava/lang/Character;->valueOf(C)Ljava/lang/Character;
+
+    move-result-object v0
+
+    new-instance v1, Ll/ۘۢ֡;
+
+    invoke-virtual {p2}, Ljava/lang/String;->toCharArray()[C
+
+    move-result-object p2
+
+    invoke-direct {v1, p1, p2}, Ll/ۘۢ֡;-><init>(Ljava/lang/String;[C)V
+
+    invoke-direct {p0, v1, v0}, Ll/᩷ۢ֡;-><init>(Ll/ۘۢ֡;Ljava/lang/Character;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/ۘۢ֡;Ljava/lang/Character;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iput-object p1, p0, Ll/᩷ۢ֡;->ۡ:Ll/ۘۢ֡;
+
+    if-eqz p2, :cond_17
+
+    invoke-virtual {p2}, Ljava/lang/Character;->charValue()C
+
+    move-result v0
+
+    invoke-virtual {p1, v0}, Ll/ۘۢ֡;->֨(C)Z
+
+    move-result p1
+
+    if-nez p1, :cond_15
+
+    goto :goto_17
+
+    :cond_15
+    const/4 p1, 0x0
+
+    goto :goto_18
+
+    :cond_17
+    :goto_17
+    const/4 p1, 0x1
+
+    :goto_18
+    const-string v0, "Padding character %s was already in alphabet"
+
+    invoke-static {p2, v0, p1}, Ll/᩺֫֡;->֫(Ljava/lang/Object;Ljava/lang/String;Z)V
+
+    iput-object p2, p0, Ll/᩷ۢ֡;->ۙ:Ljava/lang/Character;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 5
+
+    instance-of v0, p1, Ll/᩷ۢ֡;
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_1d
+
+    check-cast p1, Ll/᩷ۢ֡;
+
+    iget-object v0, p0, Ll/᩷ۢ֡;->ۡ:Ll/ۘۢ֡;
+
+    iget-object v2, p1, Ll/᩷ۢ֡;->ۡ:Ll/ۘۢ֡;
+
+    invoke-virtual {v0, v2}, Ll/ۘۢ֡;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1d
+
+    iget-object v0, p0, Ll/᩷ۢ֡;->ۙ:Ljava/lang/Character;
+
+    iget-object p1, p1, Ll/᩷ۢ֡;->ۙ:Ljava/lang/Character;
+
+    invoke-static {v0, p1}, Ll/֡ܿ᩸;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1d
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_1d
+    return v1
+.end method
+
+.method public final hashCode()I
+    .registers 3
+
+    iget-object v0, p0, Ll/᩷ۢ֡;->ۡ:Ll/ۘۢ֡;
+
+    invoke-virtual {v0}, Ll/ۘۢ֡;->hashCode()I
+
+    move-result v0
+
+    iget-object v1, p0, Ll/᩷ۢ֡;->ۙ:Ljava/lang/Character;
+
+    invoke-static {v1}, Ll/֡ܿ᩸;->hashCode(Ljava/lang/Object;)I
+
+    move-result v1
+
+    xor-int/2addr v0, v1
+
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 4
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "BaseEncoding."
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Ll/᩷ۢ֡;->ۡ:Ll/ۘۢ֡;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 v2, 0x8
+
+    iget v1, v1, Ll/ۘۢ֡;->֫:I
+
+    rem-int/2addr v2, v1
+
+    if-eqz v2, :cond_2a
+
+    iget-object v1, p0, Ll/᩷ۢ֡;->ۙ:Ljava/lang/Character;
+
+    if-nez v1, :cond_1d
+
+    const-string v1, ".omitPadding()"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto :goto_2a
+
+    :cond_1d
+    const-string v2, ".withPadChar(\'"
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, "\')"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :cond_2a
+    :goto_2a
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֨()Ll/ᩳۢ֡;
+    .registers 3
+
+    iget-object v0, p0, Ll/᩷ۢ֡;->ۙ:Ljava/lang/Character;
+
+    if-nez v0, :cond_5
+
+    return-object p0
+
+    :cond_5
+    iget-object v0, p0, Ll/᩷ۢ֡;->ۡ:Ll/ۘۢ֡;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p0, v0, v1}, Ll/᩷ۢ֡;->֫(Ll/ۘۢ֡;Ljava/lang/Character;)Ll/ᩳۢ֡;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public ֫([BLjava/lang/CharSequence;)I
+    .registers 19
+
+    move-object/from16 v0, p0
+
+    move-object/from16 v1, p2
+
+    invoke-virtual {v0, v1}, Ll/᩷ۢ֡;->֫(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Ljava/lang/CharSequence;->length()I
+
+    move-result v2
+
+    iget-object v3, v0, Ll/᩷ۢ֡;->ۡ:Ll/ۘۢ֡;
+
+    invoke-virtual {v3, v2}, Ll/ۘۢ֡;->֨(I)Z
+
+    move-result v2
+
+    iget v4, v3, Ll/ۘۢ֡;->֫:I
+
+    iget v5, v3, Ll/ۘۢ֡;->۟:I
+
+    if-eqz v2, :cond_5f
+
+    const/4 v2, 0x0
+
+    const/4 v6, 0x0
+
+    :goto_1a
+    invoke-interface {v1}, Ljava/lang/CharSequence;->length()I
+
+    move-result v7
+
+    if-ge v2, v7, :cond_5e
+
+    const-wide/16 v7, 0x0
+
+    const/4 v9, 0x0
+
+    const/4 v10, 0x0
+
+    :goto_24
+    if-ge v9, v5, :cond_40
+
+    shl-long/2addr v7, v4
+
+    add-int v11, v2, v9
+
+    invoke-interface {v1}, Ljava/lang/CharSequence;->length()I
+
+    move-result v12
+
+    if-ge v11, v12, :cond_3d
+
+    add-int/lit8 v11, v10, 0x1
+
+    add-int/2addr v10, v2
+
+    invoke-interface {v1, v10}, Ljava/lang/CharSequence;->charAt(I)C
+
+    move-result v10
+
+    invoke-virtual {v3, v10}, Ll/ۘۢ֡;->֫(C)I
+
+    move-result v10
+
+    int-to-long v12, v10
+
+    or-long/2addr v7, v12
+
+    move v10, v11
+
+    :cond_3d
+    add-int/lit8 v9, v9, 0x1
+
+    goto :goto_24
+
+    :cond_40
+    iget v9, v3, Ll/ۘۢ֡;->֨:I
+
+    mul-int/lit8 v11, v9, 0x8
+
+    mul-int v10, v10, v4
+
+    sub-int/2addr v11, v10
+
+    add-int/lit8 v9, v9, -0x1
+
+    mul-int/lit8 v9, v9, 0x8
+
+    :goto_4b
+    if-lt v9, v11, :cond_5c
+
+    add-int/lit8 v10, v6, 0x1
+
+    ushr-long v12, v7, v9
+
+    const-wide/16 v14, 0xff
+
+    and-long/2addr v12, v14
+
+    long-to-int v13, v12
+
+    int-to-byte v12, v13
+
+    aput-byte v12, p1, v6
+
+    add-int/lit8 v9, v9, -0x8
+
+    move v6, v10
+
+    goto :goto_4b
+
+    :cond_5c
+    add-int/2addr v2, v5
+
+    goto :goto_1a
+
+    :cond_5e
+    return v6
+
+    :cond_5f
+    new-instance v2, Ll/ۤۢ֡;
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    const-string v4, "Invalid input length "
+
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-interface {v1}, Ljava/lang/CharSequence;->length()I
+
+    move-result v1
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v2, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v2
+.end method
+
+.method public final ֫(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    .registers 5
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iget-object v0, p0, Ll/᩷ۢ֡;->ۙ:Ljava/lang/Character;
+
+    if-nez v0, :cond_8
+
+    return-object p1
+
+    :cond_8
+    invoke-virtual {v0}, Ljava/lang/Character;->charValue()C
+
+    move-result v0
+
+    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
+
+    move-result v1
+
+    :cond_10
+    add-int/lit8 v1, v1, -0x1
+
+    if-ltz v1, :cond_1a
+
+    invoke-interface {p1, v1}, Ljava/lang/CharSequence;->charAt(I)C
+
+    move-result v2
+
+    if-eq v2, v0, :cond_10
+
+    :cond_1a
+    const/4 v0, 0x0
+
+    add-int/lit8 v1, v1, 0x1
+
+    invoke-interface {p1, v0, v1}, Ljava/lang/CharSequence;->subSequence(II)Ljava/lang/CharSequence;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫()Ll/ᩳۢ֡;
+    .registers 3
+
+    iget-object v0, p0, Ll/᩷ۢ֡;->۟:Ll/ᩳۢ֡;
+
+    if-nez v0, :cond_18
+
+    iget-object v0, p0, Ll/᩷ۢ֡;->ۡ:Ll/ۘۢ֡;
+
+    invoke-virtual {v0}, Ll/ۘۢ֡;->֫()Ll/ۘۢ֡;
+
+    move-result-object v0
+
+    iget-object v1, p0, Ll/᩷ۢ֡;->ۡ:Ll/ۘۢ֡;
+
+    if-ne v0, v1, :cond_10
+
+    move-object v0, p0
+
+    goto :goto_16
+
+    :cond_10
+    iget-object v1, p0, Ll/᩷ۢ֡;->ۙ:Ljava/lang/Character;
+
+    invoke-virtual {p0, v0, v1}, Ll/᩷ۢ֡;->֫(Ll/ۘۢ֡;Ljava/lang/Character;)Ll/ᩳۢ֡;
+
+    move-result-object v0
+
+    :goto_16
+    iput-object v0, p0, Ll/᩷ۢ֡;->۟:Ll/ᩳۢ֡;
+
+    :cond_18
+    return-object v0
+.end method
+
+.method public ֫(Ll/ۘۢ֡;Ljava/lang/Character;)Ll/ᩳۢ֡;
+    .registers 4
+
+    new-instance v0, Ll/᩷ۢ֡;
+
+    invoke-direct {v0, p1, p2}, Ll/᩷ۢ֡;-><init>(Ll/ۘۢ֡;Ljava/lang/Character;)V
+
+    return-object v0
+.end method
+
+.method public ֫(Ljava/lang/StringBuilder;[BI)V
+    .registers 8
+
+    array-length v0, p2
+
+    const/4 v1, 0x0
+
+    invoke-static {v1, p3, v0}, Ll/᩺֫֡;->֫(III)V
+
+    :goto_5
+    if-ge v1, p3, :cond_18
+
+    iget-object v0, p0, Ll/᩷ۢ֡;->ۡ:Ll/ۘۢ֡;
+
+    iget v2, v0, Ll/ۘۢ֡;->֨:I
+
+    sub-int v3, p3, v1
+
+    invoke-static {v2, v3}, Ljava/lang/Math;->min(II)I
+
+    move-result v2
+
+    invoke-virtual {p0, p1, p2, v1, v2}, Ll/᩷ۢ֡;->֫(Ljava/lang/StringBuilder;[BII)V
+
+    iget v0, v0, Ll/ۘۢ֡;->֨:I
+
+    add-int/2addr v1, v0
+
+    goto :goto_5
+
+    :cond_18
+    return-void
+.end method
+
+.method public final ֫(Ljava/lang/StringBuilder;[BII)V
+    .registers 14
+
+    add-int v0, p3, p4
+
+    array-length v1, p2
+
+    invoke-static {p3, v0, v1}, Ll/᩺֫֡;->֫(III)V
+
+    iget-object v0, p0, Ll/᩷ۢ֡;->ۡ:Ll/ۘۢ֡;
+
+    iget v1, v0, Ll/ۘۢ֡;->֨:I
+
+    iget v2, v0, Ll/ۘۢ֡;->֫:I
+
+    const/4 v3, 0x0
+
+    if-gt p4, v1, :cond_11
+
+    const/4 v1, 0x1
+
+    goto :goto_12
+
+    :cond_11
+    const/4 v1, 0x0
+
+    :goto_12
+    invoke-static {v1}, Ll/᩺֫֡;->֫(Z)V
+
+    const-wide/16 v4, 0x0
+
+    const/4 v1, 0x0
+
+    :goto_18
+    const/16 v6, 0x8
+
+    if-ge v1, p4, :cond_28
+
+    add-int v7, p3, v1
+
+    aget-byte v7, p2, v7
+
+    and-int/lit16 v7, v7, 0xff
+
+    int-to-long v7, v7
+
+    or-long/2addr v4, v7
+
+    shl-long/2addr v4, v6
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_18
+
+    :cond_28
+    add-int/lit8 p2, p4, 0x1
+
+    mul-int/lit8 p2, p2, 0x8
+
+    sub-int/2addr p2, v2
+
+    :goto_2d
+    mul-int/lit8 p3, p4, 0x8
+
+    if-ge v3, p3, :cond_42
+
+    sub-int p3, p2, v3
+
+    ushr-long v6, v4, p3
+
+    long-to-int p3, v6
+
+    iget v1, v0, Ll/ۘۢ֡;->ܶ:I
+
+    and-int/2addr p3, v1
+
+    invoke-virtual {v0, p3}, Ll/ۘۢ֡;->֫(I)C
+
+    move-result p3
+
+    invoke-virtual {p1, p3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/Appendable;
+
+    add-int/2addr v3, v2
+
+    goto :goto_2d
+
+    :cond_42
+    iget-object p2, p0, Ll/᩷ۢ֡;->ۙ:Ljava/lang/Character;
+
+    if-eqz p2, :cond_55
+
+    :goto_46
+    iget p3, v0, Ll/ۘۢ֡;->֨:I
+
+    mul-int/lit8 p3, p3, 0x8
+
+    if-ge v3, p3, :cond_55
+
+    invoke-virtual {p2}, Ljava/lang/Character;->charValue()C
+
+    move-result p3
+
+    invoke-virtual {p1, p3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/Appendable;
+
+    add-int/2addr v3, v2
+
+    goto :goto_46
+
+    :cond_55
+    return-void
+.end method

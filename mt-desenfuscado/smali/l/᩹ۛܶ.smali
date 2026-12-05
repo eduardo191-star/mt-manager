@@ -1,0 +1,82 @@
+.class public final synthetic Ll/᩹ۛܶ;
+.super Ljava/lang/Object;
+.source "5AG2"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic ۗ:Ll/۠ۛܶ;
+
+.field public final synthetic ᩹:Ll/ۗۛܶ;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/ۗۛܶ;Ll/۠ۛܶ;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩹ۛܶ;->᩹:Ll/ۗۛܶ;
+
+    iput-object p2, p0, Ll/᩹ۛܶ;->ۗ:Ll/۠ۛܶ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .registers 6
+
+    iget-object v0, p0, Ll/᩹ۛܶ;->ۗ:Ll/۠ۛܶ;
+
+    const-wide/16 v1, 0x0
+
+    :try_start_4
+    invoke-interface {v0}, Ll/۠ۛܶ;->ܿ()I
+
+    move-result v3
+
+    const/16 v4, 0x64
+
+    if-lt v3, v4, :cond_11
+
+    const/16 v4, 0x12c
+
+    if-ge v3, v4, :cond_11
+
+    goto :goto_20
+
+    :cond_11
+    invoke-interface {v0}, Ll/۠ۛܶ;->ܶ()Ljava/io/IOException;
+
+    const/4 v3, 0x0
+
+    throw v3
+    :try_end_16
+    .catch Ljava/io/IOException; {:try_start_4 .. :try_end_16} :catch_20
+    .catchall {:try_start_4 .. :try_end_16} :catchall_16
+
+    :catchall_16
+    move-exception v3
+
+    invoke-interface {v0, v1, v2}, Ll/۠ۛܶ;->֫(J)V
+
+    sget v1, Ll/ۧۛܶ;->ܳ:I
+
+    invoke-static {v0}, Ll/۠ۜܶ;->֨(Ll/۠ۛܶ;)V
+
+    throw v3
+
+    :catch_20
+    :goto_20
+    invoke-interface {v0, v1, v2}, Ll/۠ۛܶ;->֫(J)V
+
+    sget v1, Ll/ۧۛܶ;->ܳ:I
+
+    invoke-static {v0}, Ll/۠ۜܶ;->֨(Ll/۠ۛܶ;)V
+
+    return-void
+.end method

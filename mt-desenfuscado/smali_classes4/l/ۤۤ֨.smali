@@ -1,0 +1,1147 @@
+.class public final Ll/ۤۤ֨;
+.super Ll/֨᩷֨;
+.source "560O"
+
+# interfaces
+.implements Landroid/graphics/drawable/Animatable;
+
+
+# instance fields
+.field public ۗ:Ll/۠ۤ֨;
+
+.field public ۧ:Landroid/content/Context;
+
+.field public final ܽ:Landroid/graphics/drawable/Drawable$Callback;
+
+.field public ᩴ:Ljava/util/ArrayList;
+
+.field public ᩶:Landroid/animation/Animator$AnimatorListener;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 3
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x0
+
+    invoke-direct {p0, v0, v1}, Ll/ۤۤ֨;-><init>(Landroid/content/Context;I)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;I)V
+    .registers 3
+
+    invoke-direct {p0}, Landroid/graphics/drawable/Drawable;-><init>()V
+
+    const/4 p2, 0x0
+
+    iput-object p2, p0, Ll/ۤۤ֨;->᩶:Landroid/animation/Animator$AnimatorListener;
+
+    iput-object p2, p0, Ll/ۤۤ֨;->ᩴ:Ljava/util/ArrayList;
+
+    new-instance p2, Ll/ۧۤ֨;
+
+    invoke-direct {p2, p0}, Ll/ۧۤ֨;-><init>(Ll/ۤۤ֨;)V
+
+    iput-object p2, p0, Ll/ۤۤ֨;->ܽ:Landroid/graphics/drawable/Drawable$Callback;
+
+    iput-object p1, p0, Ll/ۤۤ֨;->ۧ:Landroid/content/Context;
+
+    new-instance p1, Ll/۠ۤ֨;
+
+    invoke-direct {p1}, Landroid/graphics/drawable/Drawable$ConstantState;-><init>()V
+
+    iput-object p1, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    return-void
+.end method
+
+.method public static ֫(Landroid/content/Context;I)Ll/ۤۤ֨;
+    .registers 6
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x18
+
+    if-lt v0, v1, :cond_2b
+
+    new-instance v0, Ll/ۤۤ֨;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p0, v1}, Ll/ۤۤ֨;-><init>(Landroid/content/Context;I)V
+
+    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v1
+
+    invoke-virtual {p0}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
+
+    move-result-object p0
+
+    invoke-static {v1, p1, p0}, Ll/ܺܽ;->ۡ(Landroid/content/res/Resources;ILandroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
+
+    move-result-object p0
+
+    iput-object p0, v0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    iget-object p1, v0, Ll/ۤۤ֨;->ܽ:Landroid/graphics/drawable/Drawable$Callback;
+
+    invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
+
+    new-instance p0, Ll/ܺۤ֨;
+
+    iget-object p1, v0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->getConstantState()Landroid/graphics/drawable/Drawable$ConstantState;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Ll/ܺۤ֨;-><init>(Landroid/graphics/drawable/Drawable$ConstantState;)V
+
+    return-object v0
+
+    :cond_2b
+    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    :try_start_2f
+    invoke-virtual {v0, p1}, Landroid/content/res/Resources;->getXml(I)Landroid/content/res/XmlResourceParser;
+
+    move-result-object p1
+
+    invoke-static {p1}, Landroid/util/Xml;->asAttributeSet(Lorg/xmlpull/v1/XmlPullParser;)Landroid/util/AttributeSet;
+
+    move-result-object v0
+
+    :goto_37
+    invoke-interface {p1}, Lorg/xmlpull/v1/XmlPullParser;->next()I
+
+    move-result v1
+
+    const/4 v2, 0x2
+
+    if-eq v1, v2, :cond_42
+
+    const/4 v3, 0x1
+
+    if-eq v1, v3, :cond_42
+
+    goto :goto_37
+
+    :cond_42
+    if-ne v1, v2, :cond_51
+
+    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v1
+
+    invoke-virtual {p0}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
+
+    move-result-object v2
+
+    invoke-static {p0, v1, p1, v0, v2}, Ll/ۤۤ֨;->֫(Landroid/content/Context;Landroid/content/res/Resources;Landroid/content/res/XmlResourceParser;Landroid/util/AttributeSet;Landroid/content/res/Resources$Theme;)Ll/ۤۤ֨;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_51
+    new-instance p0, Lorg/xmlpull/v1/XmlPullParserException;
+
+    const-string p1, "No start tag found"
+
+    invoke-direct {p0, p1}, Lorg/xmlpull/v1/XmlPullParserException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+    :try_end_59
+    .catch Lorg/xmlpull/v1/XmlPullParserException; {:try_start_2f .. :try_end_59} :catch_59
+    .catch Ljava/io/IOException; {:try_start_2f .. :try_end_59} :catch_59
+
+    :catch_59
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public static ֫(Landroid/content/Context;Landroid/content/res/Resources;Landroid/content/res/XmlResourceParser;Landroid/util/AttributeSet;Landroid/content/res/Resources$Theme;)Ll/ۤۤ֨;
+    .registers 7
+
+    new-instance v0, Ll/ۤۤ֨;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p0, v1}, Ll/ۤۤ֨;-><init>(Landroid/content/Context;I)V
+
+    invoke-virtual {v0, p1, p2, p3, p4}, Ll/ۤۤ֨;->inflate(Landroid/content/res/Resources;Lorg/xmlpull/v1/XmlPullParser;Landroid/util/AttributeSet;Landroid/content/res/Resources$Theme;)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final applyTheme(Landroid/content/res/Resources$Theme;)V
+    .registers 3
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_7
+
+    invoke-static {v0, p1}, Ll/᩶ۧ;->֫(Landroid/graphics/drawable/Drawable;Landroid/content/res/Resources$Theme;)V
+
+    :cond_7
+    return-void
+.end method
+
+.method public final canApplyTheme()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_9
+
+    invoke-static {v0}, Ll/᩶ۧ;->֫(Landroid/graphics/drawable/Drawable;)Z
+
+    move-result v0
+
+    return v0
+
+    :cond_9
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final draw(Landroid/graphics/Canvas;)V
+    .registers 4
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_8
+
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
+
+    return-void
+
+    :cond_8
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v1, v0, Ll/۠ۤ֨;->۟:Ll/ۢ᩷֨;
+
+    invoke-virtual {v1, p1}, Ll/ۢ᩷֨;->draw(Landroid/graphics/Canvas;)V
+
+    iget-object p1, v0, Ll/۠ۤ֨;->֫:Landroid/animation/AnimatorSet;
+
+    invoke-virtual {p1}, Landroid/animation/AnimatorSet;->isStarted()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1a
+
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+
+    :cond_1a
+    return-void
+.end method
+
+.method public final getAlpha()I
+    .registers 2
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_9
+
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->getAlpha()I
+
+    move-result v0
+
+    return v0
+
+    :cond_9
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v0, v0, Ll/۠ۤ֨;->۟:Ll/ۢ᩷֨;
+
+    invoke-virtual {v0}, Ll/ۢ᩷֨;->getAlpha()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final getChangingConfigurations()I
+    .registers 3
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_9
+
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->getChangingConfigurations()I
+
+    move-result v0
+
+    return v0
+
+    :cond_9
+    invoke-super {p0}, Landroid/graphics/drawable/Drawable;->getChangingConfigurations()I
+
+    move-result v0
+
+    iget-object v1, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    return v0
+.end method
+
+.method public final getColorFilter()Landroid/graphics/ColorFilter;
+    .registers 2
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_9
+
+    invoke-static {v0}, Ll/᩶ۧ;->ۡ(Landroid/graphics/drawable/Drawable;)Landroid/graphics/ColorFilter;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_9
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v0, v0, Ll/۠ۤ֨;->۟:Ll/ۢ᩷֨;
+
+    invoke-virtual {v0}, Ll/ۢ᩷֨;->getColorFilter()Landroid/graphics/ColorFilter;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final getConstantState()Landroid/graphics/drawable/Drawable$ConstantState;
+    .registers 3
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_16
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x18
+
+    if-lt v0, v1, :cond_16
+
+    new-instance v0, Ll/ܺۤ֨;
+
+    iget-object v1, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    invoke-virtual {v1}, Landroid/graphics/drawable/Drawable;->getConstantState()Landroid/graphics/drawable/Drawable$ConstantState;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ll/ܺۤ֨;-><init>(Landroid/graphics/drawable/Drawable$ConstantState;)V
+
+    return-object v0
+
+    :cond_16
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final getIntrinsicHeight()I
+    .registers 2
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_9
+
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->getIntrinsicHeight()I
+
+    move-result v0
+
+    return v0
+
+    :cond_9
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v0, v0, Ll/۠ۤ֨;->۟:Ll/ۢ᩷֨;
+
+    invoke-virtual {v0}, Ll/ۢ᩷֨;->getIntrinsicHeight()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final getIntrinsicWidth()I
+    .registers 2
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_9
+
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->getIntrinsicWidth()I
+
+    move-result v0
+
+    return v0
+
+    :cond_9
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v0, v0, Ll/۠ۤ֨;->۟:Ll/ۢ᩷֨;
+
+    invoke-virtual {v0}, Ll/ۢ᩷֨;->getIntrinsicWidth()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final getOpacity()I
+    .registers 2
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_9
+
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->getOpacity()I
+
+    move-result v0
+
+    return v0
+
+    :cond_9
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v0, v0, Ll/۠ۤ֨;->۟:Ll/ۢ᩷֨;
+
+    invoke-virtual {v0}, Ll/ۢ᩷֨;->getOpacity()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final inflate(Landroid/content/res/Resources;Lorg/xmlpull/v1/XmlPullParser;Landroid/util/AttributeSet;)V
+    .registers 5
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, p1, p2, p3, v0}, Ll/ۤۤ֨;->inflate(Landroid/content/res/Resources;Lorg/xmlpull/v1/XmlPullParser;Landroid/util/AttributeSet;Landroid/content/res/Resources$Theme;)V
+
+    return-void
+.end method
+
+.method public final inflate(Landroid/content/res/Resources;Lorg/xmlpull/v1/XmlPullParser;Landroid/util/AttributeSet;Landroid/content/res/Resources$Theme;)V
+    .registers 12
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_8
+
+    invoke-static {v0, p1, p2, p3, p4}, Ll/᩶ۧ;->֫(Landroid/graphics/drawable/Drawable;Landroid/content/res/Resources;Lorg/xmlpull/v1/XmlPullParser;Landroid/util/AttributeSet;Landroid/content/res/Resources$Theme;)V
+
+    return-void
+
+    :cond_8
+    invoke-interface {p2}, Lorg/xmlpull/v1/XmlPullParser;->getEventType()I
+
+    move-result v0
+
+    invoke-interface {p2}, Lorg/xmlpull/v1/XmlPullParser;->getDepth()I
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    add-int/2addr v1, v2
+
+    :goto_12
+    iget-object v3, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    if-eq v0, v2, :cond_af
+
+    invoke-interface {p2}, Lorg/xmlpull/v1/XmlPullParser;->getDepth()I
+
+    move-result v4
+
+    if-ge v4, v1, :cond_1f
+
+    const/4 v4, 0x3
+
+    if-eq v0, v4, :cond_af
+
+    :cond_1f
+    const/4 v4, 0x2
+
+    if-ne v0, v4, :cond_a9
+
+    invoke-interface {p2}, Lorg/xmlpull/v1/XmlPullParser;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v4, "animated-vector"
+
+    invoke-virtual {v4, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    const/4 v5, 0x0
+
+    if-eqz v4, :cond_55
+
+    sget-object v0, Ll/ᩴۤ֨;->֫:[I
+
+    invoke-static {p1, p4, p3, v0}, Ll/ۤܽ;->֫(Landroid/content/res/Resources;Landroid/content/res/Resources$Theme;Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v5, v5}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    move-result v4
+
+    if-eqz v4, :cond_51
+
+    invoke-static {p1, v4, p4}, Ll/ۢ᩷֨;->֫(Landroid/content/res/Resources;ILandroid/content/res/Resources$Theme;)Ll/ۢ᩷֨;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Ll/ۢ᩷֨;->֫()V
+
+    iget-object v5, p0, Ll/ۤۤ֨;->ܽ:Landroid/graphics/drawable/Drawable$Callback;
+
+    invoke-virtual {v4, v5}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
+
+    iget-object v5, v3, Ll/۠ۤ֨;->۟:Ll/ۢ᩷֨;
+
+    if-eqz v5, :cond_4f
+
+    const/4 v6, 0x0
+
+    invoke-virtual {v5, v6}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
+
+    :cond_4f
+    iput-object v4, v3, Ll/۠ۤ֨;->۟:Ll/ۢ᩷֨;
+
+    :cond_51
+    invoke-virtual {v0}, Landroid/content/res/TypedArray;->recycle()V
+
+    goto :goto_a9
+
+    :cond_55
+    const-string v4, "target"
+
+    invoke-virtual {v4, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_a9
+
+    sget-object v0, Ll/ᩴۤ֨;->֨:[I
+
+    invoke-virtual {p1, p3, v0}, Landroid/content/res/Resources;->obtainAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v5}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v0, v2, v5}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    move-result v5
+
+    if-eqz v5, :cond_a6
+
+    iget-object v6, p0, Ll/ۤۤ֨;->ۧ:Landroid/content/Context;
+
+    if-eqz v6, :cond_9b
+
+    invoke-static {v6, v5}, Ll/ᩳۤ֨;->֫(Landroid/content/Context;I)Landroid/animation/Animator;
+
+    move-result-object v5
+
+    iget-object v6, v3, Ll/۠ۤ֨;->۟:Ll/ۢ᩷֨;
+
+    invoke-virtual {v6, v4}, Ll/ۢ᩷֨;->֫(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v6
+
+    invoke-virtual {v5, v6}, Landroid/animation/Animator;->setTarget(Ljava/lang/Object;)V
+
+    iget-object v6, v3, Ll/۠ۤ֨;->֨:Ljava/util/ArrayList;
+
+    if-nez v6, :cond_90
+
+    new-instance v6, Ljava/util/ArrayList;
+
+    invoke-direct {v6}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v6, v3, Ll/۠ۤ֨;->֨:Ljava/util/ArrayList;
+
+    new-instance v6, Ll/᩹᩸;
+
+    invoke-direct {v6}, Ll/᩹᩸;-><init>()V
+
+    iput-object v6, v3, Ll/۠ۤ֨;->ۡ:Ll/᩹᩸;
+
+    :cond_90
+    iget-object v6, v3, Ll/۠ۤ֨;->֨:Ljava/util/ArrayList;
+
+    invoke-virtual {v6, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    iget-object v3, v3, Ll/۠ۤ֨;->ۡ:Ll/᩹᩸;
+
+    invoke-virtual {v3, v5, v4}, Ll/ܺ᩸;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_a6
+
+    :cond_9b
+    invoke-virtual {v0}, Landroid/content/res/TypedArray;->recycle()V
+
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string p2, "Context can\'t be null when inflating animators"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_a6
+    :goto_a6
+    invoke-virtual {v0}, Landroid/content/res/TypedArray;->recycle()V
+
+    :cond_a9
+    :goto_a9
+    invoke-interface {p2}, Lorg/xmlpull/v1/XmlPullParser;->next()I
+
+    move-result v0
+
+    goto/16 :goto_12
+
+    :cond_af
+    iget-object p1, v3, Ll/۠ۤ֨;->֫:Landroid/animation/AnimatorSet;
+
+    if-nez p1, :cond_ba
+
+    new-instance p1, Landroid/animation/AnimatorSet;
+
+    invoke-direct {p1}, Landroid/animation/AnimatorSet;-><init>()V
+
+    iput-object p1, v3, Ll/۠ۤ֨;->֫:Landroid/animation/AnimatorSet;
+
+    :cond_ba
+    iget-object p1, v3, Ll/۠ۤ֨;->֫:Landroid/animation/AnimatorSet;
+
+    iget-object p2, v3, Ll/۠ۤ֨;->֨:Ljava/util/ArrayList;
+
+    invoke-virtual {p1, p2}, Landroid/animation/AnimatorSet;->playTogether(Ljava/util/Collection;)V
+
+    return-void
+.end method
+
+.method public final isAutoMirrored()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_9
+
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->isAutoMirrored()Z
+
+    move-result v0
+
+    return v0
+
+    :cond_9
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v0, v0, Ll/۠ۤ֨;->۟:Ll/ۢ᩷֨;
+
+    invoke-virtual {v0}, Ll/ۢ᩷֨;->isAutoMirrored()Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final isRunning()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_b
+
+    check-cast v0, Landroid/graphics/drawable/AnimatedVectorDrawable;
+
+    invoke-virtual {v0}, Landroid/graphics/drawable/AnimatedVectorDrawable;->isRunning()Z
+
+    move-result v0
+
+    return v0
+
+    :cond_b
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v0, v0, Ll/۠ۤ֨;->֫:Landroid/animation/AnimatorSet;
+
+    invoke-virtual {v0}, Landroid/animation/AnimatorSet;->isRunning()Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final isStateful()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_9
+
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->isStateful()Z
+
+    move-result v0
+
+    return v0
+
+    :cond_9
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v0, v0, Ll/۠ۤ֨;->۟:Ll/ۢ᩷֨;
+
+    invoke-virtual {v0}, Ll/ۢ᩷֨;->isStateful()Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final mutate()Landroid/graphics/drawable/Drawable;
+    .registers 2
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_7
+
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->mutate()Landroid/graphics/drawable/Drawable;
+
+    :cond_7
+    return-object p0
+.end method
+
+.method public final onBoundsChange(Landroid/graphics/Rect;)V
+    .registers 3
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_8
+
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setBounds(Landroid/graphics/Rect;)V
+
+    return-void
+
+    :cond_8
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v0, v0, Ll/۠ۤ֨;->۟:Ll/ۢ᩷֨;
+
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setBounds(Landroid/graphics/Rect;)V
+
+    return-void
+.end method
+
+.method public final onLevelChange(I)Z
+    .registers 3
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_9
+
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setLevel(I)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_9
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v0, v0, Ll/۠ۤ֨;->۟:Ll/ۢ᩷֨;
+
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setLevel(I)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final onStateChange([I)Z
+    .registers 3
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_9
+
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setState([I)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_9
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v0, v0, Ll/۠ۤ֨;->۟:Ll/ۢ᩷֨;
+
+    invoke-virtual {v0, p1}, Ll/֨᩷֨;->setState([I)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final setAlpha(I)V
+    .registers 3
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_8
+
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
+
+    return-void
+
+    :cond_8
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v0, v0, Ll/۠ۤ֨;->۟:Ll/ۢ᩷֨;
+
+    invoke-virtual {v0, p1}, Ll/ۢ᩷֨;->setAlpha(I)V
+
+    return-void
+.end method
+
+.method public final setAutoMirrored(Z)V
+    .registers 3
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_8
+
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setAutoMirrored(Z)V
+
+    return-void
+
+    :cond_8
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v0, v0, Ll/۠ۤ֨;->۟:Ll/ۢ᩷֨;
+
+    invoke-virtual {v0, p1}, Ll/ۢ᩷֨;->setAutoMirrored(Z)V
+
+    return-void
+.end method
+
+.method public final setColorFilter(Landroid/graphics/ColorFilter;)V
+    .registers 3
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_8
+
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setColorFilter(Landroid/graphics/ColorFilter;)V
+
+    return-void
+
+    :cond_8
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v0, v0, Ll/۠ۤ֨;->۟:Ll/ۢ᩷֨;
+
+    invoke-virtual {v0, p1}, Ll/ۢ᩷֨;->setColorFilter(Landroid/graphics/ColorFilter;)V
+
+    return-void
+.end method
+
+.method public final setTint(I)V
+    .registers 3
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_8
+
+    invoke-static {v0, p1}, Ll/᩶ۧ;->֨(Landroid/graphics/drawable/Drawable;I)V
+
+    return-void
+
+    :cond_8
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v0, v0, Ll/۠ۤ֨;->۟:Ll/ۢ᩷֨;
+
+    invoke-virtual {v0, p1}, Ll/ۢ᩷֨;->setTint(I)V
+
+    return-void
+.end method
+
+.method public final setTintList(Landroid/content/res/ColorStateList;)V
+    .registers 3
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_8
+
+    invoke-static {v0, p1}, Ll/᩶ۧ;->֫(Landroid/graphics/drawable/Drawable;Landroid/content/res/ColorStateList;)V
+
+    return-void
+
+    :cond_8
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v0, v0, Ll/۠ۤ֨;->۟:Ll/ۢ᩷֨;
+
+    invoke-virtual {v0, p1}, Ll/ۢ᩷֨;->setTintList(Landroid/content/res/ColorStateList;)V
+
+    return-void
+.end method
+
+.method public final setTintMode(Landroid/graphics/PorterDuff$Mode;)V
+    .registers 3
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_8
+
+    invoke-static {v0, p1}, Ll/᩶ۧ;->֫(Landroid/graphics/drawable/Drawable;Landroid/graphics/PorterDuff$Mode;)V
+
+    return-void
+
+    :cond_8
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v0, v0, Ll/۠ۤ֨;->۟:Ll/ۢ᩷֨;
+
+    invoke-virtual {v0, p1}, Ll/ۢ᩷֨;->setTintMode(Landroid/graphics/PorterDuff$Mode;)V
+
+    return-void
+.end method
+
+.method public final setVisible(ZZ)Z
+    .registers 4
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_9
+
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/drawable/Drawable;->setVisible(ZZ)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_9
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v0, v0, Ll/۠ۤ֨;->۟:Ll/ۢ᩷֨;
+
+    invoke-virtual {v0, p1, p2}, Ll/ۢ᩷֨;->setVisible(ZZ)Z
+
+    invoke-super {p0, p1, p2}, Landroid/graphics/drawable/Drawable;->setVisible(ZZ)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final start()V
+    .registers 3
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_a
+
+    check-cast v0, Landroid/graphics/drawable/AnimatedVectorDrawable;
+
+    invoke-virtual {v0}, Landroid/graphics/drawable/AnimatedVectorDrawable;->start()V
+
+    return-void
+
+    :cond_a
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v1, v0, Ll/۠ۤ֨;->֫:Landroid/animation/AnimatorSet;
+
+    invoke-virtual {v1}, Landroid/animation/AnimatorSet;->isStarted()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_15
+
+    return-void
+
+    :cond_15
+    iget-object v0, v0, Ll/۠ۤ֨;->֫:Landroid/animation/AnimatorSet;
+
+    invoke-virtual {v0}, Landroid/animation/AnimatorSet;->start()V
+
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+
+    return-void
+.end method
+
+.method public final stop()V
+    .registers 2
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_a
+
+    check-cast v0, Landroid/graphics/drawable/AnimatedVectorDrawable;
+
+    invoke-virtual {v0}, Landroid/graphics/drawable/AnimatedVectorDrawable;->stop()V
+
+    return-void
+
+    :cond_a
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v0, v0, Ll/۠ۤ֨;->֫:Landroid/animation/AnimatorSet;
+
+    invoke-virtual {v0}, Landroid/animation/AnimatorSet;->end()V
+
+    return-void
+.end method
+
+.method public final ֨(Ll/ܽۤ֨;)V
+    .registers 4
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_d
+
+    check-cast v0, Landroid/graphics/drawable/AnimatedVectorDrawable;
+
+    invoke-virtual {p1}, Ll/ܽۤ֨;->getPlatformCallback()Landroid/graphics/drawable/Animatable2$AnimationCallback;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Landroid/graphics/drawable/AnimatedVectorDrawable;->unregisterAnimationCallback(Landroid/graphics/drawable/Animatable2$AnimationCallback;)Z
+
+    :cond_d
+    iget-object v0, p0, Ll/ۤۤ֨;->ᩴ:Ljava/util/ArrayList;
+
+    if-eqz v0, :cond_2d
+
+    if-nez p1, :cond_14
+
+    goto :goto_2d
+
+    :cond_14
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+
+    iget-object p1, p0, Ll/ۤۤ֨;->ᩴ:Ljava/util/ArrayList;
+
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
+
+    move-result p1
+
+    if-nez p1, :cond_2d
+
+    iget-object p1, p0, Ll/ۤۤ֨;->᩶:Landroid/animation/Animator$AnimatorListener;
+
+    if-eqz p1, :cond_2d
+
+    iget-object v0, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object v0, v0, Ll/۠ۤ֨;->֫:Landroid/animation/AnimatorSet;
+
+    invoke-virtual {v0, p1}, Landroid/animation/Animator;->removeListener(Landroid/animation/Animator$AnimatorListener;)V
+
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Ll/ۤۤ֨;->᩶:Landroid/animation/Animator$AnimatorListener;
+
+    :cond_2d
+    :goto_2d
+    return-void
+.end method
+
+.method public final ֫(Ll/ܽۤ֨;)V
+    .registers 3
+
+    iget-object v0, p0, Ll/֨᩷֨;->᩹:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_e
+
+    check-cast v0, Landroid/graphics/drawable/AnimatedVectorDrawable;
+
+    invoke-virtual {p1}, Ll/ܽۤ֨;->getPlatformCallback()Landroid/graphics/drawable/Animatable2$AnimationCallback;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/AnimatedVectorDrawable;->registerAnimationCallback(Landroid/graphics/drawable/Animatable2$AnimationCallback;)V
+
+    return-void
+
+    :cond_e
+    if-nez p1, :cond_11
+
+    goto :goto_24
+
+    :cond_11
+    iget-object v0, p0, Ll/ۤۤ֨;->ᩴ:Ljava/util/ArrayList;
+
+    if-nez v0, :cond_1c
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v0, p0, Ll/ۤۤ֨;->ᩴ:Ljava/util/ArrayList;
+
+    :cond_1c
+    iget-object v0, p0, Ll/ۤۤ֨;->ᩴ:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_25
+
+    :goto_24
+    return-void
+
+    :cond_25
+    iget-object v0, p0, Ll/ۤۤ֨;->ᩴ:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    iget-object p1, p0, Ll/ۤۤ֨;->᩶:Landroid/animation/Animator$AnimatorListener;
+
+    if-nez p1, :cond_35
+
+    new-instance p1, Ll/ۘۤ֨;
+
+    invoke-direct {p1, p0}, Ll/ۘۤ֨;-><init>(Ll/ۤۤ֨;)V
+
+    iput-object p1, p0, Ll/ۤۤ֨;->᩶:Landroid/animation/Animator$AnimatorListener;
+
+    :cond_35
+    iget-object p1, p0, Ll/ۤۤ֨;->ۗ:Ll/۠ۤ֨;
+
+    iget-object p1, p1, Ll/۠ۤ֨;->֫:Landroid/animation/AnimatorSet;
+
+    iget-object v0, p0, Ll/ۤۤ֨;->᩶:Landroid/animation/Animator$AnimatorListener;
+
+    invoke-virtual {p1, v0}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+
+    return-void
+.end method

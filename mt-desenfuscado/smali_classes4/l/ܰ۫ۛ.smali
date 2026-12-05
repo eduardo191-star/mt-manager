@@ -1,0 +1,97 @@
+.class public Ll/ܰ۫ۛ;
+.super Ljava/lang/Object;
+.source "A451"
+
+
+# instance fields
+.field public ֨:[Ll/ܰ۫ۛ;
+
+.field public ֫:Ljava/lang/String;
+
+
+# direct methods
+.method public varargs constructor <init>(Ljava/lang/String;[Ll/ܰ۫ۛ;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܰ۫ۛ;->֫:Ljava/lang/String;
+
+    iput-object p2, p0, Ll/ܰ۫ۛ;->֨:[Ll/ܰ۫ۛ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public ֫(Ljava/lang/Object;)Z
+    .registers 7
+
+    check-cast p1, Ll/۬ۧۛ;
+
+    invoke-virtual {p1}, Ll/۬ۧۛ;->ۡ()[Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-virtual {p1}, Ll/۬ۧۛ;->֨()Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v2, p0, Ll/ܰ۫ۛ;->֫:Ljava/lang/String;
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->matches(Ljava/lang/String;)Z
+
+    move-result v1
+
+    const/4 v2, 0x0
+
+    if-eqz v1, :cond_32
+
+    iget-object v1, p0, Ll/ܰ۫ۛ;->֨:[Ll/ܰ۫ۛ;
+
+    array-length v3, v1
+
+    invoke-virtual {p1}, Ll/۬ۧۛ;->ۡ()[Ljava/lang/Object;
+
+    move-result-object p1
+
+    array-length p1, p1
+
+    if-eq v3, p1, :cond_1e
+
+    goto :goto_32
+
+    :cond_1e
+    const/4 p1, 0x0
+
+    :goto_1f
+    array-length v3, v0
+
+    if-ge p1, v3, :cond_30
+
+    aget-object v3, v1, p1
+
+    aget-object v4, v0, p1
+
+    invoke-virtual {v3, v4}, Ll/ܰ۫ۛ;->֫(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_2d
+
+    return v2
+
+    :cond_2d
+    add-int/lit8 p1, p1, 0x1
+
+    goto :goto_1f
+
+    :cond_30
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_32
+    :goto_32
+    return v2
+.end method

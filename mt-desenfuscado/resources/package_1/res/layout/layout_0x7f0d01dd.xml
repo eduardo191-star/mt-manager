@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:background="?attr/attr_0x7f040085"
+              android:paddingBottom="2.0dp"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <View android:background="?attr/attr_0x7f040081"
+        android:layout_width="fill_parent"
+        android:layout_height="?attr/attr_0x7f040082" />
+  <LinearLayout android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48.0dp"
+                android:paddingStart="8.0dp">
+    <TextView android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="@string/string_0x7f1207bc"
+              android:labelFor="@id/id_0x7f0a028c" />
+    <l.֡᩶ۢ android:textSize="16.0sp"
+           android:id="@id/id_0x7f0a028c"
+           android:layout_width="0.0dp"
+           android:layout_height="wrap_content"
+           android:minHeight="36.0dp"
+           android:singleLine="true"
+           android:layout_weight="1.0"
+           android:inputType="textNoSuggestions"
+           android:layout_marginStart="8.0dp" />
+    <FrameLayout android:id="@id/id_0x7f0a028e"
+                 android:focusable="true"
+                 android:clickable="true"
+                 android:layout_width="42.0dp"
+                 android:layout_height="48.0dp"
+                 android:contentDescription="@string/string_0x7f1203e8">
+      <l.᩵ۢ android:layout_gravity="center"
+            android:background="?attr/attr_0x7f040414"
+            android:padding="4.0dp"
+            android:duplicateParentState="true"
+            android:layout_width="28.0dp"
+            android:layout_height="28.0dp"
+            android:rotation="-90.0"
+            android:importantForAccessibility="no"
+            app:attr_0x7f040458="@drawable/drawable_0x7f080175"
+            app:attr_0x7f040504="?attr/attr_0x7f0400fe" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/id_0x7f0a028d"
+                 android:focusable="true"
+                 android:clickable="true"
+                 android:layout_width="42.0dp"
+                 android:layout_height="48.0dp"
+                 android:contentDescription="@string/string_0x7f1203e6">
+      <l.᩵ۢ android:layout_gravity="center"
+            android:background="?attr/attr_0x7f040414"
+            android:padding="4.0dp"
+            android:duplicateParentState="true"
+            android:layout_width="28.0dp"
+            android:layout_height="28.0dp"
+            android:rotation="90.0"
+            android:importantForAccessibility="no"
+            app:attr_0x7f040458="@drawable/drawable_0x7f080175"
+            app:attr_0x7f040504="?attr/attr_0x7f0400fe" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/id_0x7f0a028b"
+                 android:focusable="true"
+                 android:clickable="true"
+                 android:layout_width="40.0dp"
+                 android:layout_height="48.0dp"
+                 android:contentDescription="@string/string_0x7f12018c">
+      <l.᩵ۢ android:layout_gravity="center"
+            android:background="?attr/attr_0x7f040414"
+            android:padding="4.0dp"
+            android:duplicateParentState="true"
+            android:layout_width="28.0dp"
+            android:layout_height="28.0dp"
+            android:importantForAccessibility="no"
+            app:attr_0x7f040458="@drawable/drawable_0x7f08003f"
+            app:attr_0x7f040504="?attr/attr_0x7f0400fe" />
+    </FrameLayout>
+  </LinearLayout>
+</LinearLayout>

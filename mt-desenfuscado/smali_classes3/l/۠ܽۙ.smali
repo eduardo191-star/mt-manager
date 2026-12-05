@@ -1,0 +1,36 @@
+.class public final synthetic Ll/۠ܽۙ;
+.super Ljava/lang/Object;
+.source "P6HO"
+
+# interfaces
+.implements Landroid/view/ViewTreeObserver$OnPreDrawListener;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/ᩳܽۙ;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/ᩳܽۙ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/۠ܽۙ;->᩹:Ll/ᩳܽۙ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onPreDraw()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/۠ܽۙ;->᩹:Ll/ᩳܽۙ;
+
+    invoke-static {v0}, Ll/ᩳܽۙ;->֨(Ll/ᩳܽۙ;)V
+
+    const/4 v0, 0x1
+
+    return v0
+.end method

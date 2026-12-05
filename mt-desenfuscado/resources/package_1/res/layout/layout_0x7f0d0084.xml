@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<ScrollView android:layout_width="fill_parent"
+            android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <LinearLayout android:orientation="vertical"
+                android:id="@id/id_0x7f0a02fb"
+                android:paddingLeft="?attr/attr_0x7f04018a"
+                android:paddingRight="?attr/attr_0x7f04018a"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+    <TextView android:ellipsize="end"
+              android:gravity="start"
+              android:id="@id/title"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content"
+              android:layout_marginTop="@dimen/dimen_0x7f070025"
+              android:text="@string/string_0x7f1202e1"
+              android:singleLine="true"
+              android:textAlignment="viewStart"
+              style="?android:attr/windowTitleStyle" />
+    <l.۫ۤ۟ android:id="@id/id_0x7f0a0622"
+           android:paddingTop="10.0dp"
+           android:layout_width="fill_parent"
+           android:layout_height="wrap_content">
+      <l.᩻ۤ۟ android:id="@id/editText2"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content"
+             android:hint="@string/arsc_value_id"
+             android:singleLine="true"
+             android:maxLength="8"
+             android:digits="0123456789ABCDEFabcdef"
+             android:inputType="text" />
+      <TextView android:textSize="12.0sp"
+                android:id="@id/textView2"
+                android:paddingLeft="5.0dp"
+                android:paddingRight="5.0dp"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content" />
+    </l.۫ۤ۟>
+    <TextView android:textSize="12.0sp"
+              android:textColor="?android:attr/textColorHint"
+              android:gravity="center_vertical"
+              android:paddingLeft="4.0dp"
+              android:paddingTop="10.0dp"
+              android:paddingRight="4.0dp"
+              android:paddingBottom="10.0dp"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="@string/string_0x7f120c68"
+              style="@style/style_0x7f130025" />
+    <Spinner android:entries="@array/array_0x7f030004"
+             android:id="@id/spinner"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content" />
+    <l.۫ۤ۟ android:id="@id/id_0x7f0a0620"
+           android:paddingTop="10.0dp"
+           android:layout_width="fill_parent"
+           android:layout_height="wrap_content">
+      <l.᩻ۤ۟ android:id="@id/id_0x7f0a0186"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content"
+             android:hint="@string/string_0x7f1201f0"
+             android:inputType="textMultiLine"
+             app:attr_0x7f04044d="true" />
+    </l.۫ۤ۟>
+  </LinearLayout>
+</ScrollView>

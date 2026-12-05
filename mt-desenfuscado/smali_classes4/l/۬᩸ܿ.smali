@@ -1,0 +1,711 @@
+.class public final Ll/۬᩸ܿ;
+.super Ll/ۧ᩵ܿ;
+.source "0780"
+
+
+# instance fields
+.field public ֨:Lbin/mt/json/JSONObject;
+
+.field public ֫:Lbin/mt/json/JSONObject;
+
+.field public final ۡ:Ll/۫᩺ܿ;
+
+
+# direct methods
+.method public constructor <init>(Ll/۫᩺ܿ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ll/ۧ᩵ܿ;-><init>()V
+
+    iput-object p1, p0, Ll/۬᩸ܿ;->ۡ:Ll/۫᩺ܿ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "Build the current edit session into a new APK without modifying the source APK. All saved edits and deletions are included. Existing ZIP entries keep their compression method; new entries use APK compression rules. For pre-build content checks without producing an APK, use mt_apk_session_check with runBuildChecks=true; passing them does not guarantee this build will succeed. Use nextActions to inspect the built APK."
+
+    return-object v0
+.end method
+
+.method public final ֫()Lbin/mt/json/JSONObject;
+    .registers 4
+
+    invoke-static {}, Lbin/mt/json/JSON;->object()Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v1, "readOnlyHint"
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v1, v2}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Z)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/ۘ᩵ܿ;)Lbin/mt/json/JSONObject;
+    .registers 6
+
+    invoke-static {}, Lbin/mt/json/JSON;->object()Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    iget-object v1, p1, Ll/ۘ᩵ܿ;->ᩴ:Lbin/mt/json/JSONObject;
+
+    const-string v2, "workspaceId"
+
+    invoke-static {v1, v2, v0, v2}, Ll/ܽ۬᩻;->֫(Lbin/mt/json/JSONObject;Ljava/lang/String;Lbin/mt/json/JSONObject;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v2, "editSessionId"
+
+    invoke-static {v1, v2, v0, v2}, Ll/ܽ۬᩻;->֫(Lbin/mt/json/JSONObject;Ljava/lang/String;Lbin/mt/json/JSONObject;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v2, "outputPath"
+
+    invoke-static {v1, v2, v0, v2}, Ll/ܽ۬᩻;->֫(Lbin/mt/json/JSONObject;Ljava/lang/String;Lbin/mt/json/JSONObject;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const/4 v2, 0x0
+
+    const-string v3, "overlaySaved"
+
+    invoke-virtual {v1, v3, v2}, Lbin/mt/json/JSONObject;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result v2
+
+    invoke-virtual {v0, v3, v2}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Z)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v2, "failures"
+
+    invoke-virtual {v1, v2}, Lbin/mt/json/JSONObject;->getJSONArray(Ljava/lang/String;)Lbin/mt/json/JSONArray;
+
+    move-result-object v1
+
+    invoke-static {v1}, Ll/᩹ۖܿ;->֫(Lbin/mt/json/JSONArray;)Lbin/mt/json/JSONArray;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v2, v1}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    iget-object v1, p1, Ll/ۘ᩵ܿ;->ܽ:Lbin/mt/json/JSONArray;
+
+    invoke-static {p1, v0, v1}, Ll/᩵ۨۡ;->֫(Ll/ۘ᩵ܿ;Lbin/mt/json/JSONValue;Lbin/mt/json/JSONArray;)Lbin/mt/json/JSONObject;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(Lbin/mt/json/JSONObject;)Ll/۠᩵ܿ;
+    .registers 7
+
+    iget-object v0, p0, Ll/۬᩸ܿ;->ۡ:Ll/۫᩺ܿ;
+
+    const-string v1, "/"
+
+    :try_start_4
+    invoke-static {}, Ll/۬ܶܿ;->֫()V
+
+    invoke-static {}, Ll/ۙۙܿ;->֫()Ll/۟ۙܿ;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ll/۟ۙܿ;->֫()Ll/ܺۛܿ;
+
+    move-result-object v2
+
+    invoke-static {p1, v2}, Ll/ۛۖܿ;->֫(Lbin/mt/json/JSONObject;Ll/ܺۛܿ;)Ll/᩸᩺ܿ;
+
+    move-result-object p1
+
+    iget-object v3, p1, Ll/᩸᩺ܿ;->֨:Ljava/lang/String;
+
+    invoke-static {v3}, Ll/ۡۡܿ;->֫(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_2a
+
+    const/4 v4, 0x0
+
+    new-array v4, v4, [Ljava/lang/String;
+
+    invoke-static {v3, v4}, Ll/᩹᩺ۙ;->֫(Ljava/lang/String;[Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Ll/֨᩺ۙ;->getParent()Ljava/lang/String;
+
+    move-result-object v4
+
+    goto :goto_2c
+
+    :cond_2a
+    iget-object v4, v2, Ll/ܺۛܿ;->֨:Ljava/lang/String;
+
+    :goto_2c
+    if-nez v4, :cond_2f
+
+    move-object v4, v3
+
+    :cond_2f
+    invoke-virtual {v3, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_3b
+
+    invoke-virtual {v2, v3}, Ll/ܺۛܿ;->۟(Ljava/lang/String;)V
+
+    invoke-virtual {v2, v3}, Ll/ܺۛܿ;->֨(Ljava/lang/String;)V
+
+    :cond_3b
+    invoke-virtual {v2, v4}, Ll/ܺۛܿ;->۟(Ljava/lang/String;)V
+
+    invoke-static {}, Ll/ۙۙܿ;->֨()Ll/ۘᩴܿ;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v4}, Ll/ۘᩴܿ;->֨(Ljava/lang/String;)Ll/ۧᩴܿ;
+
+    move-result-object v1
+    :try_end_46
+    .catchall {:try_start_4 .. :try_end_46} :catchall_76
+
+    :try_start_46
+    invoke-virtual {v0}, Ll/۫᩺ܿ;->֨()Ll/ۧܿܿ;
+
+    move-result-object v3
+    :try_end_4a
+    .catchall {:try_start_46 .. :try_end_4a} :catchall_6c
+
+    :try_start_4a
+    iget-object v2, v2, Ll/ܺۛܿ;->֨:Ljava/lang/String;
+
+    invoke-virtual {v0, p1, v2}, Ll/۫᩺ܿ;->֫(Ll/᩸᩺ܿ;Ljava/lang/String;)Ll/ۨۚܿ;
+
+    move-result-object p1
+
+    sget v0, Ll/ۜܶܿ;->֫:I
+
+    new-instance v0, Ll/۠᩵ܿ;
+
+    invoke-static {p1}, Ll/ᩴ۬ۜ;->֫(Ll/ۨۚܿ;)Lbin/mt/json/JSONObject;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ll/۠᩵ܿ;-><init>(Lbin/mt/json/JSONObject;)V
+    :try_end_5b
+    .catchall {:try_start_4a .. :try_end_5b} :catchall_62
+
+    :try_start_5b
+    invoke-interface {v3}, Ljava/lang/AutoCloseable;->close()V
+    :try_end_5e
+    .catchall {:try_start_5b .. :try_end_5e} :catchall_6c
+
+    :try_start_5e
+    invoke-virtual {v1}, Ll/ۧᩴܿ;->close()V
+    :try_end_61
+    .catchall {:try_start_5e .. :try_end_61} :catchall_76
+
+    return-object v0
+
+    :catchall_62
+    move-exception p1
+
+    :try_start_63
+    invoke-interface {v3}, Ljava/lang/AutoCloseable;->close()V
+    :try_end_66
+    .catchall {:try_start_63 .. :try_end_66} :catchall_67
+
+    goto :goto_6b
+
+    :catchall_67
+    move-exception v0
+
+    :try_start_68
+    invoke-virtual {p1, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_6b
+    throw p1
+    :try_end_6c
+    .catchall {:try_start_68 .. :try_end_6c} :catchall_6c
+
+    :catchall_6c
+    move-exception p1
+
+    :try_start_6d
+    invoke-virtual {v1}, Ll/ۧᩴܿ;->close()V
+    :try_end_70
+    .catchall {:try_start_6d .. :try_end_70} :catchall_71
+
+    goto :goto_75
+
+    :catchall_71
+    move-exception v0
+
+    :try_start_72
+    invoke-virtual {p1, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_75
+    throw p1
+    :try_end_76
+    .catchall {:try_start_72 .. :try_end_76} :catchall_76
+
+    :catchall_76
+    move-exception p1
+
+    sget v0, Ll/ۜܶܿ;->֫:I
+
+    throw p1
+.end method
+
+.method public final ۙ()Lbin/mt/json/JSONObject;
+    .registers 12
+
+    iget-object v0, p0, Ll/۬᩸ܿ;->֨:Lbin/mt/json/JSONObject;
+
+    if-eqz v0, :cond_5
+
+    return-object v0
+
+    :cond_5
+    invoke-static {}, Lbin/mt/json/JSON;->object()Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v1, "string"
+
+    const-string v2, "Workspace id used for this build."
+
+    invoke-static {v1, v2}, Ll/ۡ᩵ܿ;->ۡ(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v3, "workspaceId"
+
+    invoke-virtual {v0, v3, v2}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v2, "Edit session id used for this build."
+
+    invoke-static {v1, v2}, Ll/ۡ᩵ܿ;->ۡ(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v4, "editSessionId"
+
+    invoke-virtual {v0, v4, v2}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v2, "Absolute path of the published APK output file."
+
+    invoke-static {v1, v2}, Ll/ۡ᩵ܿ;->֨(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v5, "outputPath"
+
+    invoke-virtual {v0, v5, v2}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v2, "Published APK file name."
+
+    invoke-static {v1, v2}, Ll/ۡ᩵ܿ;->֨(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v6, "apkFileName"
+
+    invoke-virtual {v0, v6, v2}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v2, "integer"
+
+    const-string v6, "Published APK size in bytes."
+
+    invoke-static {v2, v6}, Ll/ۡ᩵ܿ;->ۡ(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v6
+
+    const-string v7, "size"
+
+    invoke-virtual {v0, v7, v6}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v6, "boolean"
+
+    const-string v7, "Whether this build performed APK signing; false does not imply that preserved original signature data is absent."
+
+    invoke-static {v6, v7}, Ll/ۡ᩵ܿ;->ۡ(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v7
+
+    const-string v8, "signingPerformed"
+
+    invoke-virtual {v0, v8, v7}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v7, "Signing schemes requested by MT MCP settings when signingPerformed=true; empty when signingPerformed=false."
+
+    invoke-static {v7}, Ll/ۡ᩵ܿ;->֨(Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v7
+
+    const-string v8, "signSchemes"
+
+    invoke-virtual {v0, v8, v7}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const/4 v7, 0x0
+
+    invoke-static {v7}, Ll/֡ۖܿ;->֫(Z)Lbin/mt/json/JSONObject;
+
+    move-result-object v8
+
+    const-string v9, "Signature data summary read without full verification. When build signingPerformed=false, this may still report original V1 entries or preserved V2/V3 data. Use mt_apk_read_signature after opening the built APK for full certificate attributes."
+
+    const-string v10, "description"
+
+    invoke-virtual {v8, v10, v9}, Lbin/mt/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    const-string v9, "signatureSummary"
+
+    invoke-virtual {v0, v9, v8}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v8, "Dex entries rewritten or created during dex merge."
+
+    invoke-static {v8}, Ll/ۡ᩵ܿ;->֨(Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v8
+
+    const-string v9, "changedDexEntries"
+
+    invoke-virtual {v0, v9, v8}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v8, "Modified or deleted class count applied to the build."
+
+    invoke-static {v2, v8}, Ll/ۡ᩵ܿ;->ۡ(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v8
+
+    const-string v9, "changedClassCount"
+
+    invoke-virtual {v0, v9, v8}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v8, "Deleted class count applied to the build."
+
+    invoke-static {v2, v8}, Ll/ۡ᩵ܿ;->ۡ(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v8
+
+    const-string v9, "deletedClassCount"
+
+    invoke-virtual {v0, v9, v8}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v8, "New AXML or ordinary ZIP entries added by the edit session."
+
+    invoke-static {v8}, Ll/ۡ᩵ܿ;->֨(Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v8
+
+    const-string v9, "addedZipEntries"
+
+    invoke-virtual {v0, v9, v8}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v8, "Existing AXML or ordinary ZIP entries replaced by the edit session, including raw byte patches; resource patches appear here as resources.arsc."
+
+    invoke-static {v8}, Ll/ۡ᩵ܿ;->֨(Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v8
+
+    const-string v9, "changedZipEntries"
+
+    invoke-virtual {v0, v9, v8}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v8, "Existing AXML or ordinary ZIP entries deleted by the edit session."
+
+    invoke-static {v8}, Ll/ۡ᩵ܿ;->֨(Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v8
+
+    const-string v9, "deletedZipEntries"
+
+    invoke-virtual {v0, v9, v8}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v8, "Successful build data."
+
+    invoke-static {v0, v8}, Ll/ۡ᩵ܿ;->֫(Lbin/mt/json/JSONObject;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    invoke-static {}, Lbin/mt/json/JSON;->object()Lbin/mt/json/JSONObject;
+
+    move-result-object v8
+
+    const-string v9, "Workspace id, or null."
+
+    invoke-static {v1, v9}, Ll/ۡ᩵ܿ;->֨(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v9
+
+    invoke-virtual {v8, v3, v9}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v3
+
+    const-string v8, "Edit session id, or null."
+
+    invoke-static {v1, v8}, Ll/ۡ᩵ܿ;->֨(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v8
+
+    invoke-virtual {v3, v4, v8}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v3
+
+    const-string v4, "Output path related to the error, or null."
+
+    invoke-static {v1, v4}, Ll/ۡ᩵ܿ;->֨(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v4
+
+    invoke-virtual {v3, v5, v4}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v3
+
+    const-string v4, "Only interpret for SMALI_COMPILE_FAILED_IN_SESSION or EDIT_TEXT_PREPARE_FAILED_IN_SESSION; true means the failing text was already saved in the edit session."
+
+    invoke-static {v6, v4}, Ll/ۡ᩵ܿ;->ۡ(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v4
+
+    const-string v5, "overlaySaved"
+
+    invoke-virtual {v3, v5, v4}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v3
+
+    const-string v4, "array"
+
+    const-string v5, "Edit session prepare failures when build stops before packaging."
+
+    const-string v6, "type"
+
+    invoke-static {v6, v4, v10, v5}, Ll/֨᩵ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v4
+
+    invoke-static {}, Lbin/mt/json/JSON;->object()Lbin/mt/json/JSONObject;
+
+    move-result-object v5
+
+    const-string v6, "Failure text locator. Smali compile failures use dex_class because line and column are class-smali coordinates."
+
+    invoke-static {v1, v6}, Ll/ۡ᩵ܿ;->֨(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v6
+
+    const-string v8, "locator"
+
+    invoke-virtual {v5, v8, v6}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v5
+
+    const-string v6, "Dex class descriptor."
+
+    invoke-static {v1, v6}, Ll/ۡ᩵ܿ;->֨(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v6
+
+    const-string v8, "className"
+
+    invoke-virtual {v5, v8, v6}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v5
+
+    const-string v6, "Failure code."
+
+    invoke-static {v1, v6}, Ll/ۡ᩵ܿ;->֨(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v6
+
+    const-string v8, "errorCode"
+
+    invoke-virtual {v5, v8, v6}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v5
+
+    const-string v6, "Compiler error message."
+
+    invoke-static {v1, v6}, Ll/ۡ᩵ܿ;->֨(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v1
+
+    const-string v6, "message"
+
+    invoke-virtual {v5, v6, v1}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v1
+
+    const-string v5, "0-based line, or null."
+
+    invoke-static {v2, v5}, Ll/ۡ᩵ܿ;->֨(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v5
+
+    const-string v6, "line"
+
+    invoke-virtual {v1, v6, v5}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v1
+
+    const-string v5, "0-based column, or null."
+
+    invoke-static {v2, v5}, Ll/ۡ᩵ܿ;->֨(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v5, "column"
+
+    invoke-virtual {v1, v5, v2}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v1
+
+    const-string v2, "One edit session prepare failure."
+
+    invoke-static {v1, v2}, Ll/ۡ᩵ܿ;->֫(Lbin/mt/json/JSONObject;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v1
+
+    const-string v2, "items"
+
+    invoke-virtual {v4, v2, v1}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v1
+
+    const-string v2, "failures"
+
+    invoke-virtual {v3, v2, v1}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v1
+
+    const-string v2, "Build diagnostics."
+
+    invoke-static {v1, v2}, Ll/ۡ᩵ܿ;->֫(Lbin/mt/json/JSONObject;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v1
+
+    invoke-static {v1}, Ll/ۡ᩵ܿ;->֨(Lbin/mt/json/JSONObject;)Lbin/mt/json/JSONObject;
+
+    move-result-object v1
+
+    const-string v2, "inspect"
+
+    invoke-static {}, Ll/ܰᩴ۫;->ܶ()Lbin/mt/json/JSONObject;
+
+    move-result-object v3
+
+    const-string v4, "mt_apk_workspace_open"
+
+    invoke-static {v3, v4, v2}, Ll/ۡ᩵ܿ;->֫(Lbin/mt/json/JSONObject;Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const/4 v3, 0x1
+
+    new-array v3, v3, [Lbin/mt/json/JSONObject;
+
+    aput-object v2, v3, v7
+
+    const-string v2, "Successful build returns mt_apk_workspace_open with temporary=true for the published APK."
+
+    invoke-static {v2, v3}, Ll/ۡ᩵ܿ;->֫(Ljava/lang/String;[Lbin/mt/json/JSONObject;)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v3, "Result for mt_apk_build. data describes the published APK output, including signing results and changed dex/class counts."
+
+    invoke-static {v3, v0, v1, v2}, Ll/ۡ᩵ܿ;->֫(Ljava/lang/String;Lbin/mt/json/JSONObject;Lbin/mt/json/JSONObject;Lbin/mt/json/JSONObject;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/۬᩸ܿ;->֨:Lbin/mt/json/JSONObject;
+
+    return-object v0
+.end method
+
+.method public final ۟()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "mt_apk_build"
+
+    return-object v0
+.end method
+
+.method public final ۡ()Lbin/mt/json/JSONObject;
+    .registers 2
+
+    iget-object v0, p0, Ll/۬᩸ܿ;->֫:Lbin/mt/json/JSONObject;
+
+    if-eqz v0, :cond_5
+
+    return-object v0
+
+    :cond_5
+    const-string v0, "{\n  \"workspaceId\": {\n    \"type\": \"string\",\n    \"description\": \"Workspace id returned by mt_apk_workspace_open.\"\n  },\n  \"editSessionId\": {\n    \"type\": \"string\",\n    \"description\": \"Non-empty edit session id returned by mt_apk_session_create.\"\n  },\n  \"outputPath\": {\n    \"type\": \"string\",\n    \"description\": \"Output APK absolute path or Home-relative path, including subdirectories. Relative paths must stay inside Home; URIs are not accepted. The file and its existing parent directory must have MCP read-write access. Missing parent directories are not created. Use an empty string for <sourceBase>_mcp_<editSessionId>_sign.apk or <sourceBase>_mcp_<editSessionId>_unsigned.apk in Home; overwrite applies to this default path too.\"\n  },\n  \"overwrite\": {\n    \"type\": \"boolean\",\n    \"description\": \"Applies to both default and explicit output paths. If the output exists and overwrite=false, returns OUTPUT_ALREADY_EXISTS. Pass true only to allow replacement.\"\n  },\n  \"sign\": {\n    \"type\": \"boolean\",\n    \"description\": \"Pass true normally to sign with the key configured in MT MCP settings. false skips signing but may preserve original signature data; it does not guarantee a valid signature on the changed APK.\"\n  }\n}\n"
+
+    invoke-static {v0}, Ll/ᩳܿ۬;->֫(Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/۬᩸ܿ;->֫:Lbin/mt/json/JSONObject;
+
+    return-object v0
+.end method
+
+.method public final ᩵()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "Build APK"
+
+    return-object v0
+.end method

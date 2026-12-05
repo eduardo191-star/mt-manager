@@ -1,0 +1,1440 @@
+.class public final Ll/ۢ᩵᩺;
+.super Ljava/lang/Object;
+.source "M4F8"
+
+
+# instance fields
+.field public ֨:Ljava/lang/String;
+
+.field public ֫:Ljava/lang/String;
+
+.field public ۙ:Ljava/lang/String;
+
+.field public ۟:Ljava/util/ArrayList;
+
+.field public final ۡ:Ljava/util/ArrayList;
+
+.field public ܶ:I
+
+.field public ܿ:Ljava/lang/String;
+
+.field public ᩵:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const-string v0, ""
+
+    iput-object v0, p0, Ll/ۢ᩵᩺;->ۙ:Ljava/lang/String;
+
+    iput-object v0, p0, Ll/ۢ᩵᩺;->֨:Ljava/lang/String;
+
+    const/4 v1, -0x1
+
+    iput v1, p0, Ll/ۢ᩵᩺;->ܶ:I
+
+    new-instance v1, Ljava/util/ArrayList;
+
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v1, p0, Ll/ۢ᩵᩺;->ۡ:Ljava/util/ArrayList;
+
+    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    return-void
+.end method
+
+.method private ֫(IILjava/lang/String;)V
+    .registers 20
+
+    move/from16 v0, p1
+
+    move/from16 v1, p2
+
+    move-object/from16 v10, p3
+
+    if-ne v0, v1, :cond_c
+
+    move-object/from16 v12, p0
+
+    goto/16 :goto_c2
+
+    :cond_c
+    invoke-virtual {v10, v0}, Ljava/lang/String;->charAt(I)C
+
+    move-result v2
+
+    const/16 v3, 0x2f
+
+    const-string v11, ""
+
+    move-object/from16 v12, p0
+
+    iget-object v13, v12, Ll/ۢ᩵᩺;->ۡ:Ljava/util/ArrayList;
+
+    const/4 v14, 0x1
+
+    if-eq v2, v3, :cond_29
+
+    const/16 v3, 0x5c
+
+    if-ne v2, v3, :cond_20
+
+    goto :goto_29
+
+    :cond_20
+    invoke-virtual {v13}, Ljava/util/ArrayList;->size()I
+
+    move-result v2
+
+    sub-int/2addr v2, v14
+
+    invoke-virtual {v13, v2, v11}, Ljava/util/ArrayList;->set(ILjava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_31
+
+    :cond_29
+    :goto_29
+    invoke-virtual {v13}, Ljava/util/ArrayList;->clear()V
+
+    invoke-virtual {v13, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto/16 :goto_be
+
+    :cond_31
+    :goto_31
+    move v3, v0
+
+    if-ge v3, v1, :cond_c2
+
+    const-string v0, "/\\"
+
+    invoke-static {v10, v3, v1, v0}, Ll/ۙܶ᩺;->֫(Ljava/lang/String;IILjava/lang/String;)I
+
+    move-result v0
+
+    if-ge v0, v1, :cond_3f
+
+    const/4 v2, 0x1
+
+    const/4 v15, 0x1
+
+    goto :goto_41
+
+    :cond_3f
+    const/4 v2, 0x0
+
+    const/4 v15, 0x0
+
+    :goto_41
+    const/4 v8, 0x0
+
+    const/4 v9, 0x1
+
+    const-string v5, " \"<>^`{}|/\\?#"
+
+    const/4 v6, 0x1
+
+    const/4 v7, 0x0
+
+    move-object/from16 v2, p3
+
+    move v4, v0
+
+    invoke-static/range {v2 .. v9}, Ll/۬᩵᩺;->֫(Ljava/lang/String;IILjava/lang/String;ZZZZ)Ljava/lang/String;
+
+    move-result-object v2
+
+    const-string v3, "."
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_bc
+
+    const-string v3, "%2e"
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_5f
+
+    goto :goto_bc
+
+    :cond_5f
+    const-string v3, ".."
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_9e
+
+    const-string v3, "%2e."
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_9e
+
+    const-string v3, ".%2e"
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_9e
+
+    const-string v3, "%2e%2e"
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_80
+
+    goto :goto_9e
+
+    :cond_80
+    invoke-static {v13, v14}, Lcom/umeng/analytics/pro/j$$ExternalSyntheticOutline0;->m(Ljava/util/ArrayList;I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ljava/lang/String;
+
+    invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_95
+
+    invoke-virtual {v13}, Ljava/util/ArrayList;->size()I
+
+    move-result v3
+
+    sub-int/2addr v3, v14
+
+    invoke-virtual {v13, v3, v2}, Ljava/util/ArrayList;->set(ILjava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_98
+
+    :cond_95
+    invoke-virtual {v13, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :goto_98
+    if-eqz v15, :cond_bc
+
+    invoke-virtual {v13, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_bc
+
+    :cond_9e
+    :goto_9e
+    invoke-static {v13, v14}, Ll/ᩴ۫۟;->֫(Ljava/util/ArrayList;I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/String;
+
+    invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_b9
+
+    invoke-virtual {v13}, Ljava/util/ArrayList;->isEmpty()Z
+
+    move-result v2
+
+    if-nez v2, :cond_b9
+
+    invoke-virtual {v13}, Ljava/util/ArrayList;->size()I
+
+    move-result v2
+
+    sub-int/2addr v2, v14
+
+    invoke-virtual {v13, v2, v11}, Ljava/util/ArrayList;->set(ILjava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_bc
+
+    :cond_b9
+    invoke-virtual {v13, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :cond_bc
+    :goto_bc
+    if-eqz v15, :cond_31
+
+    :goto_be
+    add-int/lit8 v0, v0, 0x1
+
+    goto/16 :goto_31
+
+    :cond_c2
+    :goto_c2
+    return-void
+.end method
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .registers 6
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object v1, p0, Ll/ۢ᩵᩺;->ܿ:Ljava/lang/String;
+
+    if-eqz v1, :cond_12
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "://"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto :goto_17
+
+    :cond_12
+    const-string v1, "//"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :goto_17
+    iget-object v1, p0, Ll/ۢ᩵᩺;->ۙ:Ljava/lang/String;
+
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    const/16 v2, 0x3a
+
+    if-eqz v1, :cond_29
+
+    iget-object v1, p0, Ll/ۢ᩵᩺;->֨:Ljava/lang/String;
+
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_43
+
+    :cond_29
+    iget-object v1, p0, Ll/ۢ᩵᩺;->ۙ:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Ll/ۢ᩵᩺;->֨:Ljava/lang/String;
+
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_3e
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Ll/ۢ᩵᩺;->֨:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :cond_3e
+    const/16 v1, 0x40
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    :cond_43
+    iget-object v1, p0, Ll/ۢ᩵᩺;->᩵:Ljava/lang/String;
+
+    const/4 v3, -0x1
+
+    if-eqz v1, :cond_63
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v1
+
+    if-eq v1, v3, :cond_5e
+
+    const/16 v1, 0x5b
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Ll/ۢ᩵᩺;->᩵:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const/16 v1, 0x5d
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    goto :goto_63
+
+    :cond_5e
+    iget-object v1, p0, Ll/ۢ᩵᩺;->᩵:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :cond_63
+    :goto_63
+    iget v1, p0, Ll/ۢ᩵᩺;->ܶ:I
+
+    if-ne v1, v3, :cond_6b
+
+    iget-object v4, p0, Ll/ۢ᩵᩺;->ܿ:Ljava/lang/String;
+
+    if-eqz v4, :cond_84
+
+    :cond_6b
+    if-eq v1, v3, :cond_6e
+
+    goto :goto_74
+
+    :cond_6e
+    iget-object v1, p0, Ll/ۢ᩵᩺;->ܿ:Ljava/lang/String;
+
+    invoke-static {v1}, Ll/۬᩵᩺;->֨(Ljava/lang/String;)I
+
+    move-result v1
+
+    :goto_74
+    iget-object v3, p0, Ll/ۢ᩵᩺;->ܿ:Ljava/lang/String;
+
+    if-eqz v3, :cond_7e
+
+    invoke-static {v3}, Ll/۬᩵᩺;->֨(Ljava/lang/String;)I
+
+    move-result v3
+
+    if-eq v1, v3, :cond_84
+
+    :cond_7e
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :cond_84
+    iget-object v1, p0, Ll/ۢ᩵᩺;->ۡ:Ljava/util/ArrayList;
+
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
+
+    move-result v2
+
+    const/4 v3, 0x0
+
+    :goto_8b
+    if-ge v3, v2, :cond_9e
+
+    const/16 v4, 0x2f
+
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-interface {v1, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ljava/lang/String;
+
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_8b
+
+    :cond_9e
+    iget-object v1, p0, Ll/ۢ᩵᩺;->۟:Ljava/util/ArrayList;
+
+    if-eqz v1, :cond_ac
+
+    const/16 v1, 0x3f
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Ll/ۢ᩵᩺;->۟:Ljava/util/ArrayList;
+
+    invoke-static {v0, v1}, Ll/۬᩵᩺;->֫(Ljava/lang/StringBuilder;Ljava/util/List;)V
+
+    :cond_ac
+    iget-object v1, p0, Ll/ۢ᩵᩺;->֫:Ljava/lang/String;
+
+    if-eqz v1, :cond_ba
+
+    const/16 v1, 0x23
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Ll/ۢ᩵᩺;->֫:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :cond_ba
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֨()V
+    .registers 4
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x1
+
+    const-string v2, "/"
+
+    invoke-direct {p0, v0, v1, v2}, Ll/ۢ᩵᩺;->֫(IILjava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final ֫()Ll/۬᩵᩺;
+    .registers 3
+
+    iget-object v0, p0, Ll/ۢ᩵᩺;->ܿ:Ljava/lang/String;
+
+    if-eqz v0, :cond_16
+
+    iget-object v0, p0, Ll/ۢ᩵᩺;->᩵:Ljava/lang/String;
+
+    if-eqz v0, :cond_e
+
+    new-instance v0, Ll/۬᩵᩺;
+
+    invoke-direct {v0, p0}, Ll/۬᩵᩺;-><init>(Ll/ۢ᩵᩺;)V
+
+    return-object v0
+
+    :cond_e
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    const-string v1, "host == null"
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_16
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    const-string v1, "scheme == null"
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final ֫(Ll/۬᩵᩺;Ljava/lang/String;)V
+    .registers 28
+
+    move-object/from16 v0, p0
+
+    move-object/from16 v1, p1
+
+    move-object/from16 v9, p2
+
+    invoke-virtual/range {p2 .. p2}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    const/4 v10, 0x0
+
+    invoke-static {v10, v2, v9}, Ll/ۙܶ᩺;->֨(IILjava/lang/String;)I
+
+    move-result v8
+
+    invoke-virtual/range {p2 .. p2}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    invoke-static {v8, v2, v9}, Ll/ۙܶ᩺;->ۡ(IILjava/lang/String;)I
+
+    move-result v13
+
+    sub-int v2, v13, v8
+
+    const/16 v11, 0x3a
+
+    const/4 v12, -0x1
+
+    const/4 v14, 0x2
+
+    if-ge v2, v14, :cond_20
+
+    goto :goto_61
+
+    :cond_20
+    invoke-virtual {v9, v8}, Ljava/lang/String;->charAt(I)C
+
+    move-result v2
+
+    const/16 v3, 0x5a
+
+    const/16 v4, 0x41
+
+    const/16 v5, 0x7a
+
+    const/16 v6, 0x61
+
+    if-lt v2, v6, :cond_30
+
+    if-le v2, v5, :cond_35
+
+    :cond_30
+    if-lt v2, v4, :cond_61
+
+    if-le v2, v3, :cond_35
+
+    goto :goto_61
+
+    :cond_35
+    add-int/lit8 v2, v8, 0x1
+
+    :goto_37
+    if-ge v2, v13, :cond_61
+
+    invoke-virtual {v9, v2}, Ljava/lang/String;->charAt(I)C
+
+    move-result v7
+
+    if-lt v7, v6, :cond_41
+
+    if-le v7, v5, :cond_5e
+
+    :cond_41
+    if-lt v7, v4, :cond_45
+
+    if-le v7, v3, :cond_5e
+
+    :cond_45
+    const/16 v15, 0x30
+
+    if-lt v7, v15, :cond_4d
+
+    const/16 v15, 0x39
+
+    if-le v7, v15, :cond_5e
+
+    :cond_4d
+    const/16 v15, 0x2b
+
+    if-eq v7, v15, :cond_5e
+
+    const/16 v15, 0x2d
+
+    if-eq v7, v15, :cond_5e
+
+    const/16 v15, 0x2e
+
+    if-ne v7, v15, :cond_5a
+
+    goto :goto_5e
+
+    :cond_5a
+    if-ne v7, v11, :cond_61
+
+    move v15, v2
+
+    goto :goto_63
+
+    :cond_5e
+    :goto_5e
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_37
+
+    :cond_61
+    :goto_61
+    const/4 v2, -0x1
+
+    const/4 v15, -0x1
+
+    :goto_63
+    if-eq v15, v12, :cond_ac
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x6
+
+    const/4 v3, 0x1
+
+    const-string v5, "https:"
+
+    move-object/from16 v2, p2
+
+    move v4, v8
+
+    invoke-virtual/range {v2 .. v7}, Ljava/lang/String;->regionMatches(ZILjava/lang/String;II)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_7a
+
+    const-string v2, "https"
+
+    iput-object v2, v0, Ll/ۢ᩵᩺;->ܿ:Ljava/lang/String;
+
+    add-int/lit8 v8, v8, 0x6
+
+    goto :goto_b2
+
+    :cond_7a
+    const/4 v6, 0x0
+
+    const/4 v7, 0x5
+
+    const/4 v3, 0x1
+
+    const-string v5, "http:"
+
+    move-object/from16 v2, p2
+
+    move v4, v8
+
+    invoke-virtual/range {v2 .. v7}, Ljava/lang/String;->regionMatches(ZILjava/lang/String;II)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_8f
+
+    const-string v2, "http"
+
+    iput-object v2, v0, Ll/ۢ᩵᩺;->ܿ:Ljava/lang/String;
+
+    add-int/lit8 v8, v8, 0x5
+
+    goto :goto_b2
+
+    :cond_8f
+    new-instance v1, Ljava/lang/IllegalArgumentException;
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v3, "Expected URL scheme \'http\' or \'https\' but was \'"
+
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v9, v10, v15}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v3, "\'"
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_ac
+    if-eqz v1, :cond_2be
+
+    iget-object v2, v1, Ll/۬᩵᩺;->ܶ:Ljava/lang/String;
+
+    iput-object v2, v0, Ll/ۢ᩵᩺;->ܿ:Ljava/lang/String;
+
+    :goto_b2
+    const/4 v2, 0x0
+
+    move v3, v8
+
+    :goto_b4
+    const/16 v4, 0x2f
+
+    const/16 v5, 0x5c
+
+    if-ge v3, v13, :cond_c7
+
+    invoke-virtual {v9, v3}, Ljava/lang/String;->charAt(I)C
+
+    move-result v6
+
+    if-eq v6, v5, :cond_c2
+
+    if-ne v6, v4, :cond_c7
+
+    :cond_c2
+    add-int/lit8 v2, v2, 0x1
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_b4
+
+    :cond_c7
+    const/16 v15, 0x3f
+
+    const/16 v3, 0x23
+
+    if-ge v2, v14, :cond_127
+
+    if-eqz v1, :cond_127
+
+    iget-object v6, v1, Ll/۬᩵᩺;->ܶ:Ljava/lang/String;
+
+    iget-object v7, v0, Ll/ۢ᩵᩺;->ܿ:Ljava/lang/String;
+
+    invoke-virtual {v6, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_da
+
+    goto :goto_127
+
+    :cond_da
+    invoke-virtual/range {p1 .. p1}, Ll/۬᩵᩺;->ۙ()Ljava/lang/String;
+
+    move-result-object v2
+
+    iput-object v2, v0, Ll/ۢ᩵᩺;->ۙ:Ljava/lang/String;
+
+    invoke-virtual/range {p1 .. p1}, Ll/۬᩵᩺;->֫()Ljava/lang/String;
+
+    move-result-object v2
+
+    iput-object v2, v0, Ll/ۢ᩵᩺;->֨:Ljava/lang/String;
+
+    iget-object v2, v1, Ll/۬᩵᩺;->֨:Ljava/lang/String;
+
+    iput-object v2, v0, Ll/ۢ᩵᩺;->᩵:Ljava/lang/String;
+
+    iget v2, v1, Ll/۬᩵᩺;->ۙ:I
+
+    iput v2, v0, Ll/ۢ᩵᩺;->ܶ:I
+
+    iget-object v2, v0, Ll/ۢ᩵᩺;->ۡ:Ljava/util/ArrayList;
+
+    invoke-virtual {v2}, Ljava/util/ArrayList;->clear()V
+
+    invoke-virtual/range {p1 .. p1}, Ll/۬᩵᩺;->ۡ()Ljava/util/ArrayList;
+
+    move-result-object v4
+
+    invoke-virtual {v2, v4}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    if-eq v8, v13, :cond_102
+
+    invoke-virtual {v9, v8}, Ljava/lang/String;->charAt(I)C
+
+    move-result v2
+
+    if-ne v2, v3, :cond_124
+
+    :cond_102
+    invoke-virtual/range {p1 .. p1}, Ll/۬᩵᩺;->۟()Ljava/lang/String;
+
+    move-result-object v16
+
+    if-eqz v16, :cond_121
+
+    const/16 v17, 0x0
+
+    invoke-virtual/range {v16 .. v16}, Ljava/lang/String;->length()I
+
+    move-result v18
+
+    const-string v19, " \"\'<>#"
+
+    const/16 v20, 0x1
+
+    const/16 v21, 0x0
+
+    const/16 v22, 0x1
+
+    const/16 v23, 0x1
+
+    invoke-static/range {v16 .. v23}, Ll/۬᩵᩺;->֫(Ljava/lang/String;IILjava/lang/String;ZZZZ)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Ll/۬᩵᩺;->۟(Ljava/lang/String;)Ljava/util/ArrayList;
+
+    move-result-object v1
+
+    goto :goto_122
+
+    :cond_121
+    const/4 v1, 0x0
+
+    :goto_122
+    iput-object v1, v0, Ll/ۢ᩵᩺;->۟:Ljava/util/ArrayList;
+
+    :cond_124
+    move-object v11, v9
+
+    goto/16 :goto_253
+
+    :cond_127
+    :goto_127
+    add-int/2addr v8, v2
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    move v2, v8
+
+    move-object v1, v9
+
+    const/4 v14, 0x0
+
+    const/16 v16, 0x0
+
+    :goto_12f
+    const-string v6, "@/\\?#"
+
+    invoke-static {v1, v2, v13, v6}, Ll/ۙܶ᩺;->֫(Ljava/lang/String;IILjava/lang/String;)I
+
+    move-result v8
+
+    if-eq v8, v13, :cond_13c
+
+    invoke-virtual {v1, v8}, Ljava/lang/String;->charAt(I)C
+
+    move-result v6
+
+    goto :goto_13d
+
+    :cond_13c
+    const/4 v6, -0x1
+
+    :goto_13d
+    if-eq v6, v12, :cond_1c8
+
+    if-eq v6, v3, :cond_1c8
+
+    if-eq v6, v4, :cond_1c8
+
+    if-eq v6, v5, :cond_1c8
+
+    if-eq v6, v15, :cond_1c8
+
+    const/16 v3, 0x40
+
+    if-eq v6, v3, :cond_14d
+
+    goto/16 :goto_1bc
+
+    :cond_14d
+    const-string v7, "%40"
+
+    if-nez v14, :cond_194
+
+    invoke-static {v1, v2, v8, v11}, Ll/ۙܶ᩺;->֫(Ljava/lang/String;IIC)I
+
+    move-result v6
+
+    const/16 v17, 0x0
+
+    const/16 v18, 0x1
+
+    const-string v4, " \"\':;<=>@[]^`{}|/\\?#"
+
+    const/4 v5, 0x1
+
+    const/16 v19, 0x0
+
+    move-object/from16 v1, p2
+
+    move v3, v6
+
+    move v15, v6
+
+    move/from16 v6, v19
+
+    move-object v12, v7
+
+    move/from16 v7, v17
+
+    move v10, v8
+
+    move/from16 v8, v18
+
+    invoke-static/range {v1 .. v8}, Ll/۬᩵᩺;->֫(Ljava/lang/String;IILjava/lang/String;ZZZZ)Ljava/lang/String;
+
+    move-result-object v1
+
+    if-eqz v16, :cond_17b
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object v3, v0, Ll/ۢ᩵᩺;->ۙ:Ljava/lang/String;
+
+    invoke-static {v2, v3, v12, v1}, Ll/᩺᩻ۨ;->֫(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    :cond_17b
+    iput-object v1, v0, Ll/ۢ᩵᩺;->ۙ:Ljava/lang/String;
+
+    if-eq v15, v10, :cond_191
+
+    add-int/lit8 v2, v15, 0x1
+
+    const/4 v7, 0x0
+
+    const/4 v8, 0x1
+
+    const-string v4, " \"\':;<=>@[]^`{}|/\\?#"
+
+    const/4 v5, 0x1
+
+    const/4 v6, 0x0
+
+    move-object/from16 v1, p2
+
+    move v3, v10
+
+    invoke-static/range {v1 .. v8}, Ll/۬᩵᩺;->֫(Ljava/lang/String;IILjava/lang/String;ZZZZ)Ljava/lang/String;
+
+    move-result-object v1
+
+    iput-object v1, v0, Ll/ۢ᩵᩺;->֨:Ljava/lang/String;
+
+    const/4 v14, 0x1
+
+    :cond_191
+    const/16 v16, 0x1
+
+    goto :goto_1b9
+
+    :cond_194
+    move-object v12, v7
+
+    move v10, v8
+
+    new-instance v15, Ljava/lang/StringBuilder;
+
+    invoke-direct {v15}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object v1, v0, Ll/ۢ᩵᩺;->֨:Ljava/lang/String;
+
+    invoke-virtual {v15, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v15, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const/4 v7, 0x0
+
+    const/4 v8, 0x1
+
+    const-string v4, " \"\':;<=>@[]^`{}|/\\?#"
+
+    const/4 v5, 0x1
+
+    const/4 v6, 0x0
+
+    move-object/from16 v1, p2
+
+    move v3, v10
+
+    invoke-static/range {v1 .. v8}, Ll/۬᩵᩺;->֫(Ljava/lang/String;IILjava/lang/String;ZZZZ)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v15, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v15}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    iput-object v1, v0, Ll/ۢ᩵᩺;->֨:Ljava/lang/String;
+
+    :goto_1b9
+    add-int/lit8 v2, v10, 0x1
+
+    move-object v1, v9
+
+    :goto_1bc
+    const/16 v3, 0x23
+
+    const/16 v4, 0x2f
+
+    const/16 v5, 0x5c
+
+    const/4 v10, 0x0
+
+    const/4 v12, -0x1
+
+    const/16 v15, 0x3f
+
+    goto/16 :goto_12f
+
+    :cond_1c8
+    move v10, v8
+
+    move v8, v2
+
+    :goto_1ca
+    if-ge v8, v10, :cond_1e6
+
+    invoke-virtual {v1, v8}, Ljava/lang/String;->charAt(I)C
+
+    move-result v3
+
+    if-eq v3, v11, :cond_1e7
+
+    const/16 v4, 0x5b
+
+    if-eq v3, v4, :cond_1d7
+
+    goto :goto_1e3
+
+    :cond_1d7
+    add-int/lit8 v8, v8, 0x1
+
+    if-ge v8, v10, :cond_1e3
+
+    invoke-virtual {v1, v8}, Ljava/lang/String;->charAt(I)C
+
+    move-result v3
+
+    const/16 v4, 0x5d
+
+    if-ne v3, v4, :cond_1d7
+
+    :cond_1e3
+    :goto_1e3
+    add-int/lit8 v8, v8, 0x1
+
+    goto :goto_1ca
+
+    :cond_1e6
+    move v8, v10
+
+    :cond_1e7
+    add-int/lit8 v3, v8, 0x1
+
+    const/16 v4, 0x22
+
+    if-ge v3, v10, :cond_23a
+
+    const/4 v5, 0x0
+
+    invoke-static {v1, v2, v8, v5}, Ll/۬᩵᩺;->֫(Ljava/lang/String;IIZ)Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-static {v5}, Ll/ۙܶ᩺;->֫(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    iput-object v5, v0, Ll/ۢ᩵᩺;->᩵:Ljava/lang/String;
+
+    :try_start_1f8
+    const-string v20, ""
+
+    const/16 v23, 0x0
+
+    const/16 v24, 0x1
+
+    const/16 v21, 0x0
+
+    const/16 v22, 0x0
+
+    move-object/from16 v17, v1
+
+    move/from16 v18, v3
+
+    move/from16 v19, v10
+
+    invoke-static/range {v17 .. v24}, Ll/۬᩵᩺;->֫(Ljava/lang/String;IILjava/lang/String;ZZZZ)Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-static {v5}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result v5
+    :try_end_210
+    .catch Ljava/lang/NumberFormatException; {:try_start_1f8 .. :try_end_210} :catch_218
+
+    if-lez v5, :cond_218
+
+    const v6, 0xffff
+
+    if-gt v5, v6, :cond_218
+
+    goto :goto_219
+
+    :catch_218
+    :cond_218
+    const/4 v5, -0x1
+
+    :goto_219
+    iput v5, v0, Ll/ۢ᩵᩺;->ܶ:I
+
+    const/4 v6, -0x1
+
+    if-eq v5, v6, :cond_21f
+
+    goto :goto_24d
+
+    :cond_21f
+    new-instance v2, Ljava/lang/IllegalArgumentException;
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    const-string v6, "Invalid URL port: \""
+
+    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v3, v10}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v2, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v2
+
+    :cond_23a
+    const/4 v3, 0x0
+
+    invoke-static {v1, v2, v8, v3}, Ll/۬᩵᩺;->֫(Ljava/lang/String;IIZ)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {v3}, Ll/ۙܶ᩺;->֫(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    iput-object v3, v0, Ll/ۢ᩵᩺;->᩵:Ljava/lang/String;
+
+    iget-object v3, v0, Ll/ۢ᩵᩺;->ܿ:Ljava/lang/String;
+
+    invoke-static {v3}, Ll/۬᩵᩺;->֨(Ljava/lang/String;)I
+
+    move-result v3
+
+    iput v3, v0, Ll/ۢ᩵᩺;->ܶ:I
+
+    :goto_24d
+    iget-object v3, v0, Ll/ۢ᩵᩺;->᩵:Ljava/lang/String;
+
+    if-eqz v3, :cond_2a3
+
+    move-object v11, v1
+
+    move v8, v10
+
+    :goto_253
+    const-string v1, "?#"
+
+    invoke-static {v11, v8, v13, v1}, Ll/ۙܶ᩺;->֫(Ljava/lang/String;IILjava/lang/String;)I
+
+    move-result v1
+
+    invoke-direct {v0, v8, v1, v11}, Ll/ۢ᩵᩺;->֫(IILjava/lang/String;)V
+
+    if-ge v1, v13, :cond_287
+
+    invoke-virtual {v11, v1}, Ljava/lang/String;->charAt(I)C
+
+    move-result v2
+
+    const/16 v3, 0x3f
+
+    if-ne v2, v3, :cond_287
+
+    const/16 v2, 0x23
+
+    invoke-static {v11, v1, v13, v2}, Ll/ۙܶ᩺;->֫(Ljava/lang/String;IIC)I
+
+    move-result v3
+
+    add-int/lit8 v15, v1, 0x1
+
+    const/16 v20, 0x1
+
+    const/16 v21, 0x1
+
+    const-string v17, " \"\'<>#"
+
+    const/16 v18, 0x1
+
+    const/16 v19, 0x0
+
+    move-object v14, v11
+
+    move/from16 v16, v3
+
+    invoke-static/range {v14 .. v21}, Ll/۬᩵᩺;->֫(Ljava/lang/String;IILjava/lang/String;ZZZZ)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Ll/۬᩵᩺;->۟(Ljava/lang/String;)Ljava/util/ArrayList;
+
+    move-result-object v1
+
+    iput-object v1, v0, Ll/ۢ᩵᩺;->۟:Ljava/util/ArrayList;
+
+    move v1, v3
+
+    goto :goto_289
+
+    :cond_287
+    const/16 v2, 0x23
+
+    :goto_289
+    if-ge v1, v13, :cond_2a2
+
+    invoke-virtual {v11, v1}, Ljava/lang/String;->charAt(I)C
+
+    move-result v3
+
+    if-ne v3, v2, :cond_2a2
+
+    add-int/lit8 v12, v1, 0x1
+
+    const/16 v17, 0x0
+
+    const/16 v18, 0x0
+
+    const-string v14, ""
+
+    const/4 v15, 0x1
+
+    const/16 v16, 0x0
+
+    invoke-static/range {v11 .. v18}, Ll/۬᩵᩺;->֫(Ljava/lang/String;IILjava/lang/String;ZZZZ)Ljava/lang/String;
+
+    move-result-object v1
+
+    iput-object v1, v0, Ll/ۢ᩵᩺;->֫:Ljava/lang/String;
+
+    :cond_2a2
+    return-void
+
+    :cond_2a3
+    new-instance v3, Ljava/lang/IllegalArgumentException;
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    const-string v6, "Invalid URL host: \""
+
+    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v2, v8}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v3, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v3
+
+    :cond_2be
+    new-instance v1, Ljava/lang/IllegalArgumentException;
+
+    const-string v2, "Expected URL scheme \'http\' or \'https\' but no colon was found"
+
+    invoke-direct {v1, v2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+.end method
+
+.method public final ۙ()V
+    .registers 2
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Ll/ۢ᩵᩺;->۟:Ljava/util/ArrayList;
+
+    return-void
+.end method
+
+.method public final ۟()V
+    .registers 9
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    const-string v0, ""
+
+    const-string v3, " \"\':;<=>@[]^`{}|/\\?#"
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x1
+
+    invoke-static/range {v0 .. v7}, Ll/۬᩵᩺;->֫(Ljava/lang/String;IILjava/lang/String;ZZZZ)Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ۢ᩵᩺;->֨:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public final ۡ()V
+    .registers 2
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Ll/ۢ᩵᩺;->֫:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public final ᩵()V
+    .registers 9
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    const-string v0, ""
+
+    const-string v3, " \"\':;<=>@[]^`{}|/\\?#"
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x1
+
+    invoke-static/range {v0 .. v7}, Ll/۬᩵᩺;->֫(Ljava/lang/String;IILjava/lang/String;ZZZZ)Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ۢ᩵᩺;->ۙ:Ljava/lang/String;
+
+    return-void
+.end method

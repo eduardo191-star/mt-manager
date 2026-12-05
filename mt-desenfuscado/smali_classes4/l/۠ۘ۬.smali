@@ -1,0 +1,102 @@
+.class public final Ll/۠ۘ۬;
+.super Ljava/lang/Object;
+.source "TBH1"
+
+# interfaces
+.implements Ll/۟ۘ۬;
+
+
+# instance fields
+.field public final synthetic ֫:Ljava/util/ArrayList;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/ArrayList;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/۠ۘ۬;->֫:Ljava/util/ArrayList;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ll/ۙۘ۬;Ll/ۙۘ۬;)V
+    .registers 7
+
+    invoke-virtual {p1}, Ll/ۙۘ۬;->ۡ()Ljava/util/ArrayList;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    if-ne v0, v1, :cond_44
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p2, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, Ll/ܿۘ۬;
+
+    invoke-virtual {p2}, Ll/ܿۘ۬;->ܿ()Ll/ۧ᩶۬;
+
+    move-result-object p2
+
+    sget-object v1, Ll/۠᩶۬;->᩻֨:Ll/ۧ᩶۬;
+
+    if-ne p2, v1, :cond_44
+
+    invoke-virtual {p1}, Ll/ۙۘ۬;->ܶ()Ljava/util/BitSet;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Ljava/util/BitSet;->clone()Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, Ljava/util/BitSet;
+
+    invoke-virtual {p2, v0}, Ljava/util/BitSet;->nextSetBit(I)I
+
+    move-result v0
+
+    :goto_28
+    if-ltz v0, :cond_44
+
+    iget-object v1, p0, Ll/۠ۘ۬;->֫:Ljava/util/ArrayList;
+
+    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/ۙۘ۬;
+
+    invoke-virtual {p1}, Ll/ۙۘ۬;->֨()I
+
+    move-result v2
+
+    invoke-virtual {p1}, Ll/ۙۘ۬;->۫()I
+
+    move-result v3
+
+    invoke-virtual {v1, v2, v3}, Ll/ۙۘ۬;->֫(II)V
+
+    add-int/lit8 v0, v0, 0x1
+
+    invoke-virtual {p2, v0}, Ljava/util/BitSet;->nextSetBit(I)I
+
+    move-result v0
+
+    goto :goto_28
+
+    :cond_44
+    return-void
+.end method

@@ -1,0 +1,124 @@
+.class public final Ll/ۗܳۢ;
+.super Ljava/lang/Object;
+.source "86WH"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/ܽܳۢ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ܽܳۢ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۗܳۢ;->᩹:Ll/ܽܳۢ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .registers 10
+
+    iget-object v0, p0, Ll/ۗܳۢ;->᩹:Ll/ܽܳۢ;
+
+    invoke-static {v0}, Ll/ܽܳۢ;->۫(Ll/ܽܳۢ;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_5b
+
+    invoke-static {v0}, Ll/ܽܳۢ;->ܶ(Ll/ܽܳۢ;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_f
+
+    goto :goto_5b
+
+    :cond_f
+    invoke-static {}, Ljava/lang/System;->nanoTime()J
+
+    move-result-wide v1
+
+    invoke-static {v0}, Ll/ܽܳۢ;->ۨ(Ll/ܽܳۢ;)Ll/ۤܳۢ;
+
+    move-result-object v3
+
+    invoke-static {v0}, Ll/ܽܳۢ;->ۢ(Ll/ܽܳۢ;)J
+
+    move-result-wide v4
+
+    const-wide/16 v6, 0x0
+
+    cmp-long v8, v4, v6
+
+    if-nez v8, :cond_25
+
+    const v4, 0x3c888889
+
+    goto :goto_31
+
+    :cond_25
+    invoke-static {v0}, Ll/ܽܳۢ;->ۢ(Ll/ܽܳۢ;)J
+
+    move-result-wide v4
+
+    sub-long v4, v1, v4
+
+    long-to-float v4, v4
+
+    const v5, 0x3089705f    # 1.0E-9f
+
+    mul-float v4, v4, v5
+
+    :goto_31
+    invoke-virtual {v3, v4}, Ll/ۤܳۢ;->֫(F)V
+
+    invoke-static {v0, v1, v2}, Ll/ܽܳۢ;->֨(Ll/ܽܳۢ;J)V
+
+    invoke-static {v0}, Ll/ܽܳۢ;->ۨ(Ll/ܽܳۢ;)Ll/ۤܳۢ;
+
+    move-result-object v1
+
+    iget v1, v1, Ll/ۤܳۢ;->᩵:F
+
+    invoke-static {v0}, Ll/ܽܳۢ;->ۨ(Ll/ܽܳۢ;)Ll/ۤܳۢ;
+
+    move-result-object v2
+
+    iget v2, v2, Ll/ۤܳۢ;->ܶ:F
+
+    invoke-static {v0, v1, v2}, Ll/ܽܳۢ;->֫(Ll/ܽܳۢ;FF)V
+
+    invoke-static {v0}, Ll/ܽܳۢ;->ۨ(Ll/ܽܳۢ;)Ll/ۤܳۢ;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ll/ۤܳۢ;->֫()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_58
+
+    invoke-static {v0}, Ll/ܽܳۢ;->֡(Ll/ܽܳۢ;)Landroid/view/View;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p0}, Landroid/view/View;->postOnAnimation(Ljava/lang/Runnable;)V
+
+    return-void
+
+    :cond_58
+    invoke-static {v0}, Ll/ܽܳۢ;->ۚ(Ll/ܽܳۢ;)V
+
+    :cond_5b
+    :goto_5b
+    return-void
+.end method

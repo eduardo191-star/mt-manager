@@ -1,0 +1,45 @@
+.class public final synthetic Ll/ۜۨ᩸;
+.super Ljava/lang/Object;
+.source "N673"
+
+
+# direct methods
+.method public static $default$andThen(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/function/Function;
+    .registers 4
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/ᩳۨ᩸;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p0, p1, v1}, Ll/ᩳۨ᩸;-><init>(Ljava/util/function/Function;Ljava/util/function/Function;I)V
+
+    return-object v0
+.end method
+
+.method public static $default$compose(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/function/Function;
+    .registers 4
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/ᩳۨ᩸;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, p0, p1, v1}, Ll/ᩳۨ᩸;-><init>(Ljava/util/function/Function;Ljava/util/function/Function;I)V
+
+    return-object v0
+.end method
+
+.method public static identity()Ljava/util/function/Function;
+    .registers 2
+
+    new-instance v0, Ll/᩹ᩳ᩻;
+
+    const/16 v1, 0xb
+
+    invoke-direct {v0, v1}, Ll/᩹ᩳ᩻;-><init>(I)V
+
+    return-object v0
+.end method

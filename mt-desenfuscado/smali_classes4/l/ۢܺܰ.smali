@@ -1,0 +1,209 @@
+.class public final Ll/ۢܺܰ;
+.super Ll/ۚܺܰ;
+.source "P8CH"
+
+
+# instance fields
+.field public ֡:Ll/ܳ۠ܰ;
+
+.field public ۢ:D
+
+.field public ۨ:D
+
+.field public ۫:D
+
+.field public ۬:D
+
+.field public ܰ:D
+
+.field public ܿ:Ll/ۡܺܰ;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 3
+
+    invoke-direct {p0}, Ll/ۚܺܰ;-><init>()V
+
+    const-wide/16 v0, 0x0
+
+    iput-wide v0, p0, Ll/ۢܺܰ;->ܰ:D
+
+    const-wide/high16 v0, 0x3ff0000000000000L    # 1.0
+
+    iput-wide v0, p0, Ll/ۢܺܰ;->ۨ:D
+
+    new-instance v0, Ll/ܳ۠ܰ;
+
+    const-string v1, "Time"
+
+    invoke-direct {v0, v1}, Ll/ܳ۠ܰ;-><init>(Ljava/lang/String;)V
+
+    iput-object v0, p0, Ll/ۢܺܰ;->֡:Ll/ܳ۠ܰ;
+
+    invoke-virtual {p0, v0}, Ll/ۛܺܰ;->֫(Ll/֨ܺܰ;)V
+
+    new-instance v0, Ll/ۡܺܰ;
+
+    const-string v1, "Current"
+
+    invoke-direct {v0, v1}, Ll/֨ܺܰ;-><init>(Ljava/lang/String;)V
+
+    iput-object v0, p0, Ll/ۢܺܰ;->ܿ:Ll/ۡܺܰ;
+
+    invoke-virtual {p0, v0}, Ll/ۛܺܰ;->֫(Ll/֨ܺܰ;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨()V
+    .registers 14
+
+    iget-object v0, p0, Ll/ۚܺܰ;->ܶ:Ll/֫ܺܰ;
+
+    invoke-virtual {v0}, Ll/ܽ۠ܰ;->ۙ()[D
+
+    move-result-object v0
+
+    iget-object v1, p0, Ll/ۚܺܰ;->᩵:Ll/ܳ۠ܰ;
+
+    invoke-virtual {v1}, Ll/ܽ۠ܰ;->ۙ()[D
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    aget-wide v3, v1, v2
+
+    iget-object v1, p0, Ll/ۢܺܰ;->ܿ:Ll/ۡܺܰ;
+
+    invoke-virtual {v1}, Ll/ۡܺܰ;->۟()D
+
+    move-result-wide v5
+
+    iget-wide v7, p0, Ll/ۢܺܰ;->۬:D
+
+    cmpl-double v9, v3, v7
+
+    if-eqz v9, :cond_23
+
+    iput-wide v5, p0, Ll/ۢܺܰ;->ۢ:D
+
+    const-wide/16 v7, 0x0
+
+    iput-wide v7, p0, Ll/ۢܺܰ;->۫:D
+
+    iput-wide v3, p0, Ll/ۢܺܰ;->۬:D
+
+    :cond_23
+    iget-wide v3, p0, Ll/ۢܺܰ;->۬:D
+
+    const/16 v7, 0x8
+
+    cmpl-double v8, v5, v3
+
+    if-nez v8, :cond_32
+
+    :goto_2b
+    if-ge v2, v7, :cond_78
+
+    aput-wide v5, v0, v2
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_2b
+
+    :cond_32
+    iget-object v3, p0, Ll/ۢܺܰ;->֡:Ll/ܳ۠ܰ;
+
+    invoke-virtual {v3}, Ll/ܽ۠ܰ;->ۙ()[D
+
+    move-result-object v3
+
+    aget-wide v8, v3, v2
+
+    iget-wide v3, p0, Ll/ۢܺܰ;->ܰ:D
+
+    const-wide/high16 v10, 0x3ff0000000000000L    # 1.0
+
+    cmpl-double v12, v8, v3
+
+    if-eqz v12, :cond_59
+
+    iget-object v3, p0, Ll/ۛܺܰ;->ۙ:Ll/ܰ۠ܰ;
+
+    invoke-virtual {v3}, Ll/ܰ۠ܰ;->ۙ()D
+
+    move-result-wide v3
+
+    cmpg-double v12, v8, v3
+
+    if-gez v12, :cond_4e
+
+    move-wide v3, v10
+
+    goto :goto_55
+
+    :cond_4e
+    iget-object v3, p0, Ll/ۛܺܰ;->ۙ:Ll/ܰ۠ܰ;
+
+    invoke-virtual {v3}, Ll/ܰ۠ܰ;->ۡ()D
+
+    move-result-wide v3
+
+    div-double/2addr v3, v8
+
+    :goto_55
+    iput-wide v3, p0, Ll/ۢܺܰ;->ۨ:D
+
+    iput-wide v8, p0, Ll/ۢܺܰ;->ܰ:D
+
+    :cond_59
+    :goto_59
+    if-ge v2, v7, :cond_78
+
+    iget-wide v3, p0, Ll/ۢܺܰ;->۫:D
+
+    cmpg-double v5, v3, v10
+
+    if-gez v5, :cond_70
+
+    iget-wide v5, p0, Ll/ۢܺܰ;->ۢ:D
+
+    iget-wide v8, p0, Ll/ۢܺܰ;->۬:D
+
+    sub-double/2addr v8, v5
+
+    mul-double v8, v8, v3
+
+    add-double/2addr v8, v5
+
+    iget-wide v5, p0, Ll/ۢܺܰ;->ۨ:D
+
+    add-double/2addr v3, v5
+
+    iput-wide v3, p0, Ll/ۢܺܰ;->۫:D
+
+    move-wide v5, v8
+
+    goto :goto_73
+
+    :cond_70
+    iget-wide v3, p0, Ll/ۢܺܰ;->۬:D
+
+    move-wide v5, v3
+
+    :goto_73
+    aput-wide v5, v0, v2
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_59
+
+    :cond_78
+    invoke-virtual {v1, v5, v6}, Ll/ۡܺܰ;->֫(D)V
+
+    return-void
+.end method

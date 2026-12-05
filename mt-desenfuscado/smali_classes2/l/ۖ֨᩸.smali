@@ -1,0 +1,201 @@
+.class public final Ll/ۖ֨᩸;
+.super Ljava/lang/Object;
+.source "N673"
+
+# interfaces
+.implements Ljava/util/Iterator;
+.implements Ljava/io/Closeable;
+
+
+# instance fields
+.field public final a:Ll/ۧ֨᩸;
+
+.field public b:Ll/ۗ֨᩸;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    const-class v0, Ll/ۖ֨᩸;
+
+    return-void
+.end method
+
+.method public varargs constructor <init>(Ll/ۜܳ᩻;[Ll/֡ܳ᩻;)V
+    .registers 5
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ll/ۧ֨᩸;
+
+    invoke-static {p2}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object p2
+
+    const v1, 0x7fffffff
+
+    invoke-direct {v0, p2, v1}, Ll/ۧ֨᩸;-><init>(Ljava/util/Collection;I)V
+
+    iput-object v0, p0, Ll/ۖ֨᩸;->a:Ll/ۧ֨᩸;
+
+    iget-boolean p2, v0, Ll/ۧ֨᩸;->e:Z
+
+    if-nez p2, :cond_22
+
+    const/4 p2, 0x0
+
+    invoke-virtual {v0, p1, p2}, Ll/ۧ֨᩸;->e(Ll/ۜܳ᩻;Z)Ll/ۗ֨᩸;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ۖ֨᩸;->b:Ll/ۗ֨᩸;
+
+    iget-object p1, p1, Ll/ۗ֨᩸;->d:Ljava/io/IOException;
+
+    if-nez p1, :cond_21
+
+    return-void
+
+    :cond_21
+    throw p1
+
+    :cond_22
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string p2, "Closed"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+
+# virtual methods
+.method public final b()V
+    .registers 4
+
+    iget-object v0, p0, Ll/ۖ֨᩸;->b:Ll/ۗ֨᩸;
+
+    if-nez v0, :cond_26
+
+    iget-object v0, p0, Ll/ۖ֨᩸;->a:Ll/ۧ֨᩸;
+
+    invoke-virtual {v0}, Ll/ۧ֨᩸;->d()Ll/ۗ֨᩸;
+
+    move-result-object v0
+
+    :goto_a
+    if-eqz v0, :cond_26
+
+    iget-object v1, v0, Ll/ۗ֨᩸;->d:Ljava/io/IOException;
+
+    if-nez v1, :cond_20
+
+    iget-object v1, v0, Ll/ۗ֨᩸;->a:Ll/᩶֨᩸;
+
+    sget-object v2, Ll/᩶֨᩸;->END_DIRECTORY:Ll/᩶֨᩸;
+
+    if-eq v1, v2, :cond_19
+
+    iput-object v0, p0, Ll/ۖ֨᩸;->b:Ll/ۗ֨᩸;
+
+    return-void
+
+    :cond_19
+    iget-object v0, p0, Ll/ۖ֨᩸;->a:Ll/ۧ֨᩸;
+
+    invoke-virtual {v0}, Ll/ۧ֨᩸;->d()Ll/ۗ֨᩸;
+
+    move-result-object v0
+
+    goto :goto_a
+
+    :cond_20
+    new-instance v0, Ljava/io/UncheckedIOException;
+
+    invoke-direct {v0, v1}, Ljava/io/UncheckedIOException;-><init>(Ljava/io/IOException;)V
+
+    throw v0
+
+    :cond_26
+    return-void
+.end method
+
+.method public final close()V
+    .registers 2
+
+    iget-object v0, p0, Ll/ۖ֨᩸;->a:Ll/ۧ֨᩸;
+
+    invoke-virtual {v0}, Ll/ۧ֨᩸;->close()V
+
+    return-void
+.end method
+
+.method public final hasNext()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/ۖ֨᩸;->a:Ll/ۧ֨᩸;
+
+    iget-boolean v0, v0, Ll/ۧ֨᩸;->e:Z
+
+    if-nez v0, :cond_11
+
+    invoke-virtual {p0}, Ll/ۖ֨᩸;->b()V
+
+    iget-object v0, p0, Ll/ۖ֨᩸;->b:Ll/ۗ֨᩸;
+
+    if-eqz v0, :cond_f
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_f
+    const/4 v0, 0x0
+
+    return v0
+
+    :cond_11
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    invoke-direct {v0}, Ljava/lang/IllegalStateException;-><init>()V
+
+    throw v0
+.end method
+
+.method public final next()Ljava/lang/Object;
+    .registers 3
+
+    iget-object v0, p0, Ll/ۖ֨᩸;->a:Ll/ۧ֨᩸;
+
+    iget-boolean v0, v0, Ll/ۧ֨᩸;->e:Z
+
+    if-nez v0, :cond_17
+
+    invoke-virtual {p0}, Ll/ۖ֨᩸;->b()V
+
+    iget-object v0, p0, Ll/ۖ֨᩸;->b:Ll/ۗ֨᩸;
+
+    if-eqz v0, :cond_11
+
+    const/4 v1, 0x0
+
+    iput-object v1, p0, Ll/ۖ֨᩸;->b:Ll/ۗ֨᩸;
+
+    return-object v0
+
+    :cond_11
+    new-instance v0, Ljava/util/NoSuchElementException;
+
+    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
+
+    throw v0
+
+    :cond_17
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    invoke-direct {v0}, Ljava/lang/IllegalStateException;-><init>()V
+
+    throw v0
+.end method

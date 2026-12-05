@@ -1,0 +1,59 @@
+.class public final Ll/ۗܰۡ;
+.super Ljava/lang/ThreadLocal;
+.source "NATX"
+
+
+# instance fields
+.field public final ֫:Ll/ᩴܰۡ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ᩴܰۡ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/ThreadLocal;-><init>()V
+
+    iput-object p1, p0, Ll/ۗܰۡ;->֫:Ll/ᩴܰۡ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic get()Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/ۗܰۡ;->get()Ll/ۛܰۡ;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final get()Ll/ۛܰۡ;
+    .registers 2
+
+    invoke-super {p0}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ۛܰۡ;
+
+    invoke-static {v0}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public final initialValue()Ljava/lang/Object;
+    .registers 3
+
+    iget-object v0, p0, Ll/ۗܰۡ;->֫:Ll/ᩴܰۡ;
+
+    const-string v1, ""
+
+    invoke-virtual {v0, v1}, Ll/ᩴܰۡ;->matcher(Ljava/lang/CharSequence;)Ll/ۛܰۡ;
+
+    move-result-object v0
+
+    return-object v0
+.end method

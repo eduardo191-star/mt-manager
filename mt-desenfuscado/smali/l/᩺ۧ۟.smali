@@ -1,0 +1,278 @@
+.class public final Ll/᩺ۧ۟;
+.super Ljava/lang/Object;
+.source "G6UC"
+
+# interfaces
+.implements Ljava/lang/AutoCloseable;
+
+
+# instance fields
+.field public ۗ:I
+
+.field public final ᩴ:Ll/ᩴۘ۟;
+
+.field public final ᩹:[B
+
+
+# direct methods
+.method public constructor <init>([BLl/ᩴۘ۟;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x1
+
+    iput v0, p0, Ll/᩺ۧ۟;->ۗ:I
+
+    iput-object p1, p0, Ll/᩺ۧ۟;->᩹:[B
+
+    iput-object p2, p0, Ll/᩺ۧ۟;->ᩴ:Ll/ᩴۘ۟;
+
+    return-void
+.end method
+
+.method public static ֫(Ll/ۘۘ۟;JLl/᩵۠۟;)Ll/᩺ۧ۟;
+    .registers 10
+
+    iget v0, p3, Ll/᩵۠۟;->ۡ:I
+
+    const/16 v1, 0x2000
+
+    if-gt v0, v1, :cond_26
+
+    iget-object v1, p0, Ll/ۘۘ۟;->᩶:Ll/᩶ۘ۟;
+
+    int-to-long v2, v0
+
+    const-wide/16 v4, 0x17
+
+    add-long/2addr v2, v4
+
+    const-wide/16 v4, -0x8
+
+    and-long/2addr v2, v4
+
+    invoke-virtual {v1, v2, v3}, Ll/᩶ۘ۟;->֫(J)Ll/ᩴۘ۟;
+
+    move-result-object v0
+
+    :try_start_13
+    new-instance v1, Ll/᩺ۧ۟;
+
+    invoke-virtual {p0, p1, p2, p3}, Ll/ۘۘ۟;->֫(JLl/᩵۠۟;)[B
+
+    move-result-object p0
+
+    invoke-direct {v1, p0, v0}, Ll/᩺ۧ۟;-><init>([BLl/ᩴۘ۟;)V
+    :try_end_1c
+    .catch Ljava/io/IOException; {:try_start_13 .. :try_end_1c} :catch_21
+    .catch Ljava/lang/RuntimeException; {:try_start_13 .. :try_end_1c} :catch_1f
+    .catch Ljava/lang/Error; {:try_start_13 .. :try_end_1c} :catch_1d
+
+    return-object v1
+
+    :catch_1d
+    move-exception p0
+
+    goto :goto_22
+
+    :catch_1f
+    move-exception p0
+
+    goto :goto_22
+
+    :catch_21
+    move-exception p0
+
+    :goto_22
+    invoke-virtual {v0}, Ll/ᩴۘ۟;->close()V
+
+    throw p0
+
+    :cond_26
+    new-instance p0, Ljava/io/IOException;
+
+    const-string p1, "Session metadata is too large"
+
+    invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public static ֫(Ll/᩶ۘ۟;[B)Ll/᩺ۧ۟;
+    .registers 6
+
+    array-length v0, p1
+
+    const/16 v1, 0x2000
+
+    if-gt v0, v1, :cond_2a
+
+    if-nez p0, :cond_9
+
+    const/4 p0, 0x0
+
+    goto :goto_15
+
+    :cond_9
+    array-length v0, p1
+
+    int-to-long v0, v0
+
+    const-wide/16 v2, 0x17
+
+    add-long/2addr v0, v2
+
+    const-wide/16 v2, -0x8
+
+    and-long/2addr v0, v2
+
+    invoke-virtual {p0, v0, v1}, Ll/᩶ۘ۟;->֫(J)Ll/ᩴۘ۟;
+
+    move-result-object p0
+
+    :goto_15
+    :try_start_15
+    new-instance v0, Ll/᩺ۧ۟;
+
+    invoke-virtual {p1}, [B->clone()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, [B
+
+    invoke-direct {v0, p1, p0}, Ll/᩺ۧ۟;-><init>([BLl/ᩴۘ۟;)V
+    :try_end_20
+    .catch Ljava/lang/RuntimeException; {:try_start_15 .. :try_end_20} :catch_23
+    .catch Ljava/lang/Error; {:try_start_15 .. :try_end_20} :catch_21
+
+    return-object v0
+
+    :catch_21
+    move-exception p1
+
+    goto :goto_24
+
+    :catch_23
+    move-exception p1
+
+    :goto_24
+    if-eqz p0, :cond_29
+
+    invoke-virtual {p0}, Ll/ᩴۘ۟;->close()V
+
+    :cond_29
+    throw p1
+
+    :cond_2a
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    const-string p1, "Session metadata is too large"
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+
+# virtual methods
+.method public final declared-synchronized close()V
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget v1, p0, Ll/᩺ۧ۟;->ۗ:I
+
+    if-lez v1, :cond_15
+
+    add-int/lit8 v1, v1, -0x1
+
+    iput v1, p0, Ll/᩺ۧ۟;->ۗ:I
+
+    if-nez v1, :cond_13
+
+    iget-object v1, p0, Ll/᩺ۧ۟;->ᩴ:Ll/ᩴۘ۟;
+
+    if-eqz v1, :cond_13
+
+    invoke-virtual {v1}, Ll/ᩴۘ۟;->close()V
+    :try_end_13
+    .catchall {:try_start_2 .. :try_end_13} :catchall_1d
+
+    :cond_13
+    monitor-exit v0
+
+    return-void
+
+    :cond_15
+    :try_start_15
+    new-instance v1, Ljava/lang/IllegalStateException;
+
+    const-string v2, "Session metadata already released"
+
+    invoke-direct {v1, v2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :catchall_1d
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_1f
+    .catchall {:try_start_15 .. :try_end_1f} :catchall_1d
+
+    throw v1
+.end method
+
+.method public final ֫()[B
+    .registers 2
+
+    iget-object v0, p0, Ll/᩺ۧ۟;->᩹:[B
+
+    return-object v0
+.end method
+
+.method public final declared-synchronized ᩷֨()V
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget v1, p0, Ll/᩺ۧ۟;->ۗ:I
+
+    if-eqz v1, :cond_c
+
+    add-int/lit8 v1, v1, 0x1
+
+    iput v1, p0, Ll/᩺ۧ۟;->ۗ:I
+    :try_end_a
+    .catchall {:try_start_2 .. :try_end_a} :catchall_14
+
+    monitor-exit v0
+
+    return-void
+
+    :cond_c
+    :try_start_c
+    new-instance v1, Ljava/lang/IllegalStateException;
+
+    const-string v2, "Session metadata is closed"
+
+    invoke-direct {v1, v2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :catchall_14
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_16
+    .catchall {:try_start_c .. :try_end_16} :catchall_14
+
+    throw v1
+.end method

@@ -1,0 +1,52 @@
+.class public final Ll/ܶܿ֡;
+.super Ljava/lang/Object;
+.source "95IB"
+
+# interfaces
+.implements Ljava/io/Serializable;
+
+
+# static fields
+.field public static final serialVersionUID:J
+
+
+# instance fields
+.field public final ۗ:[Ljava/lang/Object;
+
+.field public final ᩹:Ljava/util/Comparator;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/Comparator;[Ljava/lang/Object;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܶܿ֡;->᩹:Ljava/util/Comparator;
+
+    iput-object p2, p0, Ll/ܶܿ֡;->ۗ:[Ljava/lang/Object;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public readResolve()Ljava/lang/Object;
+    .registers 3
+
+    new-instance v0, Ll/᩵ܿ֡;
+
+    iget-object v1, p0, Ll/ܶܿ֡;->᩹:Ljava/util/Comparator;
+
+    invoke-direct {v0, v1}, Ll/᩵ܿ֡;-><init>(Ljava/util/Comparator;)V
+
+    iget-object v1, p0, Ll/ܶܿ֡;->ۗ:[Ljava/lang/Object;
+
+    invoke-virtual {v0, v1}, Ll/᩵ܿ֡;->֨([Ljava/lang/Object;)V
+
+    invoke-virtual {v0}, Ll/᩵ܿ֡;->֫()Ll/ܿܿ֡;
+
+    move-result-object v0
+
+    return-object v0
+.end method

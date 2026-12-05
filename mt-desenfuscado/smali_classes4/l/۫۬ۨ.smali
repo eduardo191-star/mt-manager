@@ -1,0 +1,17 @@
+.class public final Ll/۫۬ۨ;
+.super Ll/۠᩸;
+.source "C19Y"
+
+
+# virtual methods
+.method public final ֨(Ljava/lang/Object;Ljava/lang/Object;)I
+    .registers 3
+
+    check-cast p1, Ljava/lang/String;
+
+    check-cast p2, [B
+
+    array-length p1, p2
+
+    return p1
+.end method

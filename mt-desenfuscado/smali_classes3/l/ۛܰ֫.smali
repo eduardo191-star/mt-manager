@@ -1,0 +1,15 @@
+.class public final Ll/ۛܰ֫;
+.super Ljava/lang/Object;
+.source "L8MG"
+
+
+# direct methods
+.method public static ֫(Landroid/media/AudioAttributes$Builder;)V
+    .registers 2
+
+    const/4 v0, 0x1
+
+    invoke-virtual {p0, v0}, Landroid/media/AudioAttributes$Builder;->setAllowedCapturePolicy(I)Landroid/media/AudioAttributes$Builder;
+
+    return-void
+.end method

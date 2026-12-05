@@ -1,0 +1,66 @@
+.class public final Ll/᩸᩸ۛ;
+.super Ll/֡᩸ۛ;
+.source "O44L"
+
+
+# instance fields
+.field public final synthetic ۟:Ll/ۚ᩸ۛ;
+
+.field public ۡ:Z
+
+
+# direct methods
+.method public constructor <init>(Ll/ۚ᩸ۛ;Z)V
+    .registers 4
+
+    iput-object p1, p0, Ll/᩸᩸ۛ;->۟:Ll/ۚ᩸ۛ;
+
+    const/4 v0, 0x4
+
+    invoke-direct {p0, p1, v0}, Ll/֡᩸ۛ;-><init>(Ll/ۚ᩸ۛ;I)V
+
+    iput-boolean p2, p0, Ll/᩸᩸ۛ;->ۡ:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .registers 2
+
+    iget-boolean v0, p0, Ll/᩸᩸ۛ;->ۡ:Z
+
+    if-eqz v0, :cond_7
+
+    const-string v0, "super"
+
+    return-object v0
+
+    :cond_7
+    const-string v0, "this"
+
+    return-object v0
+.end method
+
+.method public final ۟()Ll/֡᩸ۛ;
+    .registers 4
+
+    iget-object v0, p0, Ll/᩸᩸ۛ;->۟:Ll/ۚ᩸ۛ;
+
+    iget-object v1, v0, Ll/ۚ᩸ۛ;->֫:Ll/᩷᩻ۛ;
+
+    const/16 v2, 0x2a
+
+    invoke-virtual {v1, v2}, Ll/᩷᩻ۛ;->ۡ(I)V
+
+    invoke-static {v0}, Ll/ۚ᩸ۛ;->֫(Ll/ۚ᩸ۛ;)[Ll/֡᩸ۛ;
+
+    move-result-object v0
+
+    iget v1, p0, Ll/֡᩸ۛ;->֨:I
+
+    aget-object v0, v0, v1
+
+    return-object v0
+.end method

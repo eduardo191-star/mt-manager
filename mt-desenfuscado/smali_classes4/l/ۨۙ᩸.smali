@@ -1,0 +1,953 @@
+.class public final Ll/ۨۙ᩸;
+.super Ll/᩸۟᩸;
+.source "N673"
+
+
+# static fields
+.field public static final d:Ll/ܽۡ᩸;
+
+.field public static final serialVersionUID:J = -0x43cbddbf9310f03L
+
+
+# instance fields
+.field public final transient a:Ll/ܽۡ᩸;
+
+.field public final transient b:Ll/ۢۙ᩸;
+
+.field public final transient c:I
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 2
+
+    const/16 v0, 0x751
+
+    const/4 v1, 0x1
+
+    invoke-static {v0, v1, v1}, Ll/ܽۡ᩸;->of(III)Ll/ܽۡ᩸;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ۨۙ᩸;->d:Ll/ܽۡ᩸;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/ۢۙ᩸;ILl/ܽۡ᩸;)V
+    .registers 5
+
+    invoke-direct {p0}, Ll/᩸۟᩸;-><init>()V
+
+    sget-object v0, Ll/ۨۙ᩸;->d:Ll/ܽۡ᩸;
+
+    invoke-virtual {p3, v0}, Ll/ܽۡ᩸;->Y(Ll/۬۟᩸;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_12
+
+    iput-object p1, p0, Ll/ۨۙ᩸;->b:Ll/ۢۙ᩸;
+
+    iput p2, p0, Ll/ۨۙ᩸;->c:I
+
+    iput-object p3, p0, Ll/ۨۙ᩸;->a:Ll/ܽۡ᩸;
+
+    return-void
+
+    :cond_12
+    new-instance p1, Ll/ۗۡ᩸;
+
+    const-string p2, "JapaneseDate before Meiji 6 is not supported"
+
+    invoke-direct {p1, p2}, Ll/ۗۡ᩸;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public constructor <init>(Ll/ܽۡ᩸;)V
+    .registers 4
+
+    invoke-direct {p0}, Ll/᩸۟᩸;-><init>()V
+
+    sget-object v0, Ll/ۨۙ᩸;->d:Ll/ܽۡ᩸;
+
+    invoke-virtual {p1, v0}, Ll/ܽۡ᩸;->Y(Ll/۬۟᩸;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_23
+
+    invoke-static {p1}, Ll/ۢۙ᩸;->h(Ll/ܽۡ᩸;)Ll/ۢۙ᩸;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ۨۙ᩸;->b:Ll/ۢۙ᩸;
+
+    invoke-virtual {p1}, Ll/ܽۡ᩸;->getYear()I
+
+    move-result v1
+
+    iget-object v0, v0, Ll/ۢۙ᩸;->b:Ll/ܽۡ᩸;
+
+    invoke-virtual {v0}, Ll/ܽۡ᩸;->getYear()I
+
+    move-result v0
+
+    sub-int/2addr v1, v0
+
+    add-int/lit8 v1, v1, 0x1
+
+    iput v1, p0, Ll/ۨۙ᩸;->c:I
+
+    iput-object p1, p0, Ll/ۨۙ᩸;->a:Ll/ܽۡ᩸;
+
+    return-void
+
+    :cond_23
+    new-instance p1, Ll/ۗۡ᩸;
+
+    const-string v0, "JapaneseDate before Meiji 6 is not supported"
+
+    invoke-direct {p1, v0}, Ll/ۗۡ᩸;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method private readObject(Ljava/io/ObjectInputStream;)V
+    .registers 3
+
+    new-instance p1, Ljava/io/InvalidObjectException;
+
+    const-string v0, "Deserialization via serialization delegate"
+
+    invoke-direct {p1, v0}, Ljava/io/InvalidObjectException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method private writeReplace()Ljava/lang/Object;
+    .registers 3
+
+    new-instance v0, Ll/ۚ۟᩸;
+
+    const/4 v1, 0x4
+
+    invoke-direct {v0, v1, p0}, Ll/ۚ۟᩸;-><init>(BLjava/lang/Object;)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final C(Ll/۬ܶ᩸;)J
+    .registers 4
+
+    instance-of v0, p1, Ll/᩷᩵᩸;
+
+    if-eqz v0, :cond_4e
+
+    sget-object v0, Ll/۫ۙ᩸;->a:[I
+
+    move-object v1, p1
+
+    check-cast v1, Ll/᩷᩵᩸;
+
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    aget v0, v0, v1
+
+    packed-switch v0, :pswitch_data_54
+
+    iget-object v0, p0, Ll/ۨۙ᩸;->a:Ll/ܽۡ᩸;
+
+    invoke-virtual {v0, p1}, Ll/ܽۡ᩸;->C(Ll/۬ܶ᩸;)J
+
+    move-result-wide v0
+
+    return-wide v0
+
+    :pswitch_19
+    iget-object p1, p0, Ll/ۨۙ᩸;->b:Ll/ۢۙ᩸;
+
+    iget p1, p1, Ll/ۢۙ᩸;->a:I
+
+    int-to-long v0, p1
+
+    return-wide v0
+
+    :pswitch_1f
+    new-instance v0, Ll/ܰܶ᩸;
+
+    const-string v1, "Unsupported field: "
+
+    invoke-static {v1, p1}, Ll/᩵۟᩸;->a(Ljava/lang/String;Ll/۬ܶ᩸;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ll/ۗۡ᩸;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :pswitch_2b
+    iget p1, p0, Ll/ۨۙ᩸;->c:I
+
+    int-to-long v0, p1
+
+    return-wide v0
+
+    :pswitch_2f
+    iget p1, p0, Ll/ۨۙ᩸;->c:I
+
+    const/4 v0, 0x1
+
+    if-ne p1, v0, :cond_46
+
+    iget-object p1, p0, Ll/ۨۙ᩸;->a:Ll/ܽۡ᩸;
+
+    invoke-virtual {p1}, Ll/ܽۡ᩸;->W()I
+
+    move-result p1
+
+    iget-object v1, p0, Ll/ۨۙ᩸;->b:Ll/ۢۙ᩸;
+
+    iget-object v1, v1, Ll/ۢۙ᩸;->b:Ll/ܽۡ᩸;
+
+    invoke-virtual {v1}, Ll/ܽۡ᩸;->W()I
+
+    move-result v1
+
+    sub-int/2addr p1, v1
+
+    add-int/2addr p1, v0
+
+    int-to-long v0, p1
+
+    return-wide v0
+
+    :cond_46
+    iget-object p1, p0, Ll/ۨۙ᩸;->a:Ll/ܽۡ᩸;
+
+    invoke-virtual {p1}, Ll/ܽۡ᩸;->W()I
+
+    move-result p1
+
+    int-to-long v0, p1
+
+    return-wide v0
+
+    :cond_4e
+    invoke-interface {p1, p0}, Ll/۬ܶ᩸;->z(Ll/ܺ᩵᩸;)J
+
+    move-result-wide v0
+
+    return-wide v0
+
+    nop
+
+    :pswitch_data_54
+    .packed-switch 0x2
+        :pswitch_2f
+        :pswitch_2b
+        :pswitch_1f
+        :pswitch_1f
+        :pswitch_1f
+        :pswitch_1f
+        :pswitch_19
+    .end packed-switch
+.end method
+
+.method public final D()J
+    .registers 3
+
+    iget-object v0, p0, Ll/ۨۙ᩸;->a:Ll/ܽۡ᩸;
+
+    invoke-virtual {v0}, Ll/ܽۡ᩸;->D()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final E(Ll/ۘۡ᩸;)Ll/᩺۟᩸;
+    .registers 3
+
+    new-instance v0, Ll/᩹۟᩸;
+
+    invoke-direct {v0, p0, p1}, Ll/᩹۟᩸;-><init>(Ll/۬۟᩸;Ll/ۘۡ᩸;)V
+
+    return-object v0
+.end method
+
+.method public final G()Ll/ᩳ۟᩸;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۨۙ᩸;->b:Ll/ۢۙ᩸;
+
+    return-object v0
+.end method
+
+.method public final J(Ll/ۢܶ᩸;)Ll/۬۟᩸;
+    .registers 2
+
+    invoke-super {p0, p1}, Ll/᩸۟᩸;->J(Ll/ۢܶ᩸;)Ll/۬۟᩸;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ۨۙ᩸;
+
+    return-object p1
+.end method
+
+.method public final M()I
+    .registers 5
+
+    iget-object v0, p0, Ll/ۨۙ᩸;->b:Ll/ۢۙ᩸;
+
+    invoke-virtual {v0}, Ll/ۢۙ᩸;->l()Ll/ۢۙ᩸;
+
+    move-result-object v0
+
+    const/4 v1, 0x1
+
+    if-eqz v0, :cond_1f
+
+    iget-object v2, v0, Ll/ۢۙ᩸;->b:Ll/ܽۡ᩸;
+
+    invoke-virtual {v2}, Ll/ܽۡ᩸;->getYear()I
+
+    move-result v2
+
+    iget-object v3, p0, Ll/ۨۙ᩸;->a:Ll/ܽۡ᩸;
+
+    invoke-virtual {v3}, Ll/ܽۡ᩸;->getYear()I
+
+    move-result v3
+
+    if-ne v2, v3, :cond_1f
+
+    iget-object v0, v0, Ll/ۢۙ᩸;->b:Ll/ܽۡ᩸;
+
+    invoke-virtual {v0}, Ll/ܽۡ᩸;->W()I
+
+    move-result v0
+
+    sub-int/2addr v0, v1
+
+    goto :goto_25
+
+    :cond_1f
+    iget-object v0, p0, Ll/ۨۙ᩸;->a:Ll/ܽۡ᩸;
+
+    invoke-virtual {v0}, Ll/ܽۡ᩸;->M()I
+
+    move-result v0
+
+    :goto_25
+    iget v2, p0, Ll/ۨۙ᩸;->c:I
+
+    if-ne v2, v1, :cond_33
+
+    iget-object v2, p0, Ll/ۨۙ᩸;->b:Ll/ۢۙ᩸;
+
+    iget-object v2, v2, Ll/ۢۙ᩸;->b:Ll/ܽۡ᩸;
+
+    invoke-virtual {v2}, Ll/ܽۡ᩸;->W()I
+
+    move-result v2
+
+    sub-int/2addr v2, v1
+
+    sub-int/2addr v0, v2
+
+    :cond_33
+    return v0
+.end method
+
+.method public final T(J)Ll/۬۟᩸;
+    .registers 4
+
+    iget-object v0, p0, Ll/ۨۙ᩸;->a:Ll/ܽۡ᩸;
+
+    invoke-virtual {v0, p1, p2}, Ll/ܽۡ᩸;->g0(J)Ll/ܽۡ᩸;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ll/ۨۙ᩸;->Z(Ll/ܽۡ᩸;)Ll/ۨۙ᩸;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final U(J)Ll/۬۟᩸;
+    .registers 4
+
+    iget-object v0, p0, Ll/ۨۙ᩸;->a:Ll/ܽۡ᩸;
+
+    invoke-virtual {v0, p1, p2}, Ll/ܽۡ᩸;->h0(J)Ll/ܽۡ᩸;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ll/ۨۙ᩸;->Z(Ll/ܽۡ᩸;)Ll/ۨۙ᩸;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final V(J)Ll/۬۟᩸;
+    .registers 4
+
+    iget-object v0, p0, Ll/ۨۙ᩸;->a:Ll/ܽۡ᩸;
+
+    invoke-virtual {v0, p1, p2}, Ll/ܽۡ᩸;->j0(J)Ll/ܽۡ᩸;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ll/ۨۙ᩸;->Z(Ll/ܽۡ᩸;)Ll/ۨۙ᩸;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final W(JLl/ۘ᩵᩸;)Ll/ۨۙ᩸;
+    .registers 4
+
+    invoke-super {p0, p1, p2, p3}, Ll/᩸۟᩸;->c(JLl/ۤ᩵᩸;)Ll/۬۟᩸;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ۨۙ᩸;
+
+    return-object p1
+.end method
+
+.method public final X(JLl/۬ܶ᩸;)Ll/ۨۙ᩸;
+    .registers 11
+
+    instance-of v0, p3, Ll/᩷᩵᩸;
+
+    if-eqz v0, :cond_76
+
+    move-object v0, p3
+
+    check-cast v0, Ll/᩷᩵᩸;
+
+    invoke-virtual {p0, v0}, Ll/ۨۙ᩸;->C(Ll/۬ܶ᩸;)J
+
+    move-result-wide v1
+
+    cmp-long v3, v1, p1
+
+    if-nez v3, :cond_10
+
+    return-object p0
+
+    :cond_10
+    sget-object v1, Ll/۫ۙ᩸;->a:[I
+
+    invoke-virtual {v0}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v2
+
+    aget v2, v1, v2
+
+    const/16 v3, 0x9
+
+    const/16 v4, 0x8
+
+    const/4 v5, 0x3
+
+    if-eq v2, v5, :cond_24
+
+    if-eq v2, v4, :cond_24
+
+    if-eq v2, v3, :cond_24
+
+    goto :goto_3a
+
+    :cond_24
+    sget-object v2, Ll/ܿۙ᩸;->c:Ll/ܿۙ᩸;
+
+    invoke-virtual {v2, v0}, Ll/ܿۙ᩸;->s(Ll/᩷᩵᩸;)Ll/᩻ܶ᩸;
+
+    move-result-object v6
+
+    invoke-virtual {v6, p1, p2, v0}, Ll/᩻ܶ᩸;->a(JLl/۬ܶ᩸;)I
+
+    move-result v6
+
+    invoke-virtual {v0}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v0
+
+    aget v0, v1, v0
+
+    if-eq v0, v5, :cond_65
+
+    if-eq v0, v4, :cond_50
+
+    if-eq v0, v3, :cond_45
+
+    :goto_3a
+    iget-object v0, p0, Ll/ۨۙ᩸;->a:Ll/ܽۡ᩸;
+
+    invoke-virtual {v0, p1, p2, p3}, Ll/ܽۡ᩸;->l0(JLl/۬ܶ᩸;)Ll/ܽۡ᩸;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ll/ۨۙ᩸;->Z(Ll/ܽۡ᩸;)Ll/ۨۙ᩸;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_45
+    iget-object p1, p0, Ll/ۨۙ᩸;->a:Ll/ܽۡ᩸;
+
+    invoke-virtual {p1, v6}, Ll/ܽۡ᩸;->n0(I)Ll/ܽۡ᩸;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ll/ۨۙ᩸;->Z(Ll/ܽۡ᩸;)Ll/ۨۙ᩸;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_50
+    invoke-static {v6}, Ll/ۢۙ᩸;->m(I)Ll/ۢۙ᩸;
+
+    move-result-object p1
+
+    iget p2, p0, Ll/ۨۙ᩸;->c:I
+
+    invoke-virtual {v2, p1, p2}, Ll/ܿۙ᩸;->w(Ll/ᩳ۟᩸;I)I
+
+    move-result p1
+
+    iget-object p2, p0, Ll/ۨۙ᩸;->a:Ll/ܽۡ᩸;
+
+    invoke-virtual {p2, p1}, Ll/ܽۡ᩸;->n0(I)Ll/ܽۡ᩸;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ll/ۨۙ᩸;->Z(Ll/ܽۡ᩸;)Ll/ۨۙ᩸;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_65
+    iget-object p1, p0, Ll/ۨۙ᩸;->b:Ll/ۢۙ᩸;
+
+    invoke-virtual {v2, p1, v6}, Ll/ܿۙ᩸;->w(Ll/ᩳ۟᩸;I)I
+
+    move-result p1
+
+    iget-object p2, p0, Ll/ۨۙ᩸;->a:Ll/ܽۡ᩸;
+
+    invoke-virtual {p2, p1}, Ll/ܽۡ᩸;->n0(I)Ll/ܽۡ᩸;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ll/ۨۙ᩸;->Z(Ll/ܽۡ᩸;)Ll/ۨۙ᩸;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_76
+    invoke-super {p0, p1, p2, p3}, Ll/᩸۟᩸;->b(JLl/۬ܶ᩸;)Ll/۬۟᩸;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ۨۙ᩸;
+
+    return-object p1
+.end method
+
+.method public final Y(Ll/᩹ᩳ᩻;)Ll/ۨۙ᩸;
+    .registers 2
+
+    invoke-super {p0, p1}, Ll/᩸۟᩸;->y(Ll/۫ܶ᩸;)Ll/۬۟᩸;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ۨۙ᩸;
+
+    return-object p1
+.end method
+
+.method public final Z(Ll/ܽۡ᩸;)Ll/ۨۙ᩸;
+    .registers 3
+
+    iget-object v0, p0, Ll/ۨۙ᩸;->a:Ll/ܽۡ᩸;
+
+    invoke-virtual {p1, v0}, Ll/ܽۡ᩸;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_9
+
+    return-object p0
+
+    :cond_9
+    new-instance v0, Ll/ۨۙ᩸;
+
+    invoke-direct {v0, p1}, Ll/ۨۙ᩸;-><init>(Ll/ܽۡ᩸;)V
+
+    return-object v0
+.end method
+
+.method public final a()Ll/᩷۟᩸;
+    .registers 2
+
+    sget-object v0, Ll/ܿۙ᩸;->c:Ll/ܿۙ᩸;
+
+    return-object v0
+.end method
+
+.method public final bridge synthetic b(JLl/۬ܶ᩸;)Ll/۠᩵᩸;
+    .registers 4
+
+    invoke-virtual {p0, p1, p2, p3}, Ll/ۨۙ᩸;->X(JLl/۬ܶ᩸;)Ll/ۨۙ᩸;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final bridge synthetic b(JLl/۬ܶ᩸;)Ll/۬۟᩸;
+    .registers 4
+
+    invoke-virtual {p0, p1, p2, p3}, Ll/ۨۙ᩸;->X(JLl/۬ܶ᩸;)Ll/ۨۙ᩸;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final c(JLl/ۤ᩵᩸;)Ll/۠᩵᩸;
+    .registers 4
+
+    invoke-super {p0, p1, p2, p3}, Ll/᩸۟᩸;->c(JLl/ۤ᩵᩸;)Ll/۬۟᩸;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ۨۙ᩸;
+
+    return-object p1
+.end method
+
+.method public final c(JLl/ۤ᩵᩸;)Ll/۬۟᩸;
+    .registers 4
+
+    invoke-super {p0, p1, p2, p3}, Ll/᩸۟᩸;->c(JLl/ۤ᩵᩸;)Ll/۬۟᩸;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ۨۙ᩸;
+
+    return-object p1
+.end method
+
+.method public final d(Ll/۬ܶ᩸;)Z
+    .registers 3
+
+    sget-object v0, Ll/᩷᩵᩸;->ALIGNED_DAY_OF_WEEK_IN_MONTH:Ll/᩷᩵᩸;
+
+    if-eq p1, v0, :cond_26
+
+    sget-object v0, Ll/᩷᩵᩸;->ALIGNED_DAY_OF_WEEK_IN_YEAR:Ll/᩷᩵᩸;
+
+    if-eq p1, v0, :cond_26
+
+    sget-object v0, Ll/᩷᩵᩸;->ALIGNED_WEEK_OF_MONTH:Ll/᩷᩵᩸;
+
+    if-eq p1, v0, :cond_26
+
+    sget-object v0, Ll/᩷᩵᩸;->ALIGNED_WEEK_OF_YEAR:Ll/᩷᩵᩸;
+
+    if-ne p1, v0, :cond_11
+
+    goto :goto_26
+
+    :cond_11
+    instance-of v0, p1, Ll/᩷᩵᩸;
+
+    if-eqz v0, :cond_1c
+
+    check-cast p1, Ll/᩷᩵᩸;
+
+    invoke-virtual {p1}, Ll/᩷᩵᩸;->isDateBased()Z
+
+    move-result p1
+
+    return p1
+
+    :cond_1c
+    if-eqz p1, :cond_26
+
+    invoke-interface {p1, p0}, Ll/۬ܶ᩸;->i(Ll/ܺ᩵᩸;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_26
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_26
+    :goto_26
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 3
+
+    if-ne p0, p1, :cond_4
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_4
+    instance-of v0, p1, Ll/ۨۙ᩸;
+
+    if-eqz v0, :cond_13
+
+    check-cast p1, Ll/ۨۙ᩸;
+
+    iget-object v0, p0, Ll/ۨۙ᩸;->a:Ll/ܽۡ᩸;
+
+    iget-object p1, p1, Ll/ۨۙ᩸;->a:Ll/ܽۡ᩸;
+
+    invoke-virtual {v0, p1}, Ll/ܽۡ᩸;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_13
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final hashCode()I
+    .registers 3
+
+    sget-object v0, Ll/ܿۙ᩸;->c:Ll/ܿۙ᩸;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iget-object v0, p0, Ll/ۨۙ᩸;->a:Ll/ܽۡ᩸;
+
+    invoke-virtual {v0}, Ll/ܽۡ᩸;->hashCode()I
+
+    move-result v0
+
+    const v1, -0x29035c2f
+
+    xor-int/2addr v0, v1
+
+    return v0
+.end method
+
+.method public final j(Ll/ܽۡ᩸;)Ll/۠᩵᩸;
+    .registers 2
+
+    invoke-super {p0, p1}, Ll/᩸۟᩸;->y(Ll/۫ܶ᩸;)Ll/۬۟᩸;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ۨۙ᩸;
+
+    return-object p1
+.end method
+
+.method public final k(Ll/۬ܶ᩸;)Ll/᩻ܶ᩸;
+    .registers 7
+
+    instance-of v0, p1, Ll/᩷᩵᩸;
+
+    if-eqz v0, :cond_70
+
+    invoke-virtual {p0, p1}, Ll/ۨۙ᩸;->d(Ll/۬ܶ᩸;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_64
+
+    check-cast p1, Ll/᩷᩵᩸;
+
+    sget-object v0, Ll/۫ۙ᩸;->a:[I
+
+    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    aget v0, v0, v1
+
+    const/4 v1, 0x1
+
+    const-wide/16 v2, 0x1
+
+    if-eq v0, v1, :cond_58
+
+    const/4 v4, 0x2
+
+    if-eq v0, v4, :cond_4e
+
+    const/4 v4, 0x3
+
+    if-eq v0, v4, :cond_26
+
+    sget-object v0, Ll/ܿۙ᩸;->c:Ll/ܿۙ᩸;
+
+    invoke-virtual {v0, p1}, Ll/ܿۙ᩸;->s(Ll/᩷᩵᩸;)Ll/᩻ܶ᩸;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_26
+    iget-object p1, p0, Ll/ۨۙ᩸;->b:Ll/ۢۙ᩸;
+
+    iget-object p1, p1, Ll/ۢۙ᩸;->b:Ll/ܽۡ᩸;
+
+    invoke-virtual {p1}, Ll/ܽۡ᩸;->getYear()I
+
+    move-result p1
+
+    iget-object v0, p0, Ll/ۨۙ᩸;->b:Ll/ۢۙ᩸;
+
+    invoke-virtual {v0}, Ll/ۢۙ᩸;->l()Ll/ۢۙ᩸;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_44
+
+    iget-object v0, v0, Ll/ۢۙ᩸;->b:Ll/ܽۡ᩸;
+
+    invoke-virtual {v0}, Ll/ܽۡ᩸;->getYear()I
+
+    move-result v0
+
+    sub-int/2addr v0, p1
+
+    add-int/2addr v0, v1
+
+    int-to-long v0, v0
+
+    invoke-static {v2, v3, v0, v1}, Ll/᩻ܶ᩸;->f(JJ)Ll/᩻ܶ᩸;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_44
+    const v0, 0x3b9ac9ff
+
+    sub-int/2addr v0, p1
+
+    int-to-long v0, v0
+
+    invoke-static {v2, v3, v0, v1}, Ll/᩻ܶ᩸;->f(JJ)Ll/᩻ܶ᩸;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_4e
+    invoke-virtual {p0}, Ll/ۨۙ᩸;->M()I
+
+    move-result p1
+
+    int-to-long v0, p1
+
+    invoke-static {v2, v3, v0, v1}, Ll/᩻ܶ᩸;->f(JJ)Ll/᩻ܶ᩸;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_58
+    iget-object p1, p0, Ll/ۨۙ᩸;->a:Ll/ܽۡ᩸;
+
+    invoke-virtual {p1}, Ll/ܽۡ᩸;->Z()I
+
+    move-result p1
+
+    int-to-long v0, p1
+
+    invoke-static {v2, v3, v0, v1}, Ll/᩻ܶ᩸;->f(JJ)Ll/᩻ܶ᩸;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_64
+    new-instance v0, Ll/ܰܶ᩸;
+
+    const-string v1, "Unsupported field: "
+
+    invoke-static {v1, p1}, Ll/᩵۟᩸;->a(Ljava/lang/String;Ll/۬ܶ᩸;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ll/ۗۡ᩸;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_70
+    invoke-interface {p1, p0}, Ll/۬ܶ᩸;->j(Ll/ܺ᩵᩸;)Ll/᩻ܶ᩸;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final t(JLl/ۤ᩵᩸;)Ll/۬۟᩸;
+    .registers 4
+
+    invoke-super {p0, p1, p2, p3}, Ll/᩸۟᩸;->t(JLl/ۤ᩵᩸;)Ll/۬۟᩸;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ۨۙ᩸;
+
+    return-object p1
+.end method
+
+.method public final y(Ll/۫ܶ᩸;)Ll/۬۟᩸;
+    .registers 2
+
+    invoke-super {p0, p1}, Ll/᩸۟᩸;->y(Ll/۫ܶ᩸;)Ll/۬۟᩸;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ۨۙ᩸;
+
+    return-object p1
+.end method
+
+.method public final z(JLl/ۘ᩵᩸;)Ll/۠᩵᩸;
+    .registers 4
+
+    invoke-super {p0, p1, p2, p3}, Ll/᩸۟᩸;->t(JLl/ۤ᩵᩸;)Ll/۬۟᩸;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ۨۙ᩸;
+
+    return-object p1
+.end method

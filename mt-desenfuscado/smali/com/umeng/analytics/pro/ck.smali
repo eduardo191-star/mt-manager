@@ -1,0 +1,21 @@
+.class public Lcom/umeng/analytics/pro/ck;
+.super Ljava/lang/Object;
+.source "S46D"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lcom/umeng/analytics/pro/ci;)Lcom/umeng/analytics/pro/ci;
+    .registers 2
+
+    return-object p1
+.end method

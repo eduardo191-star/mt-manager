@@ -1,0 +1,54 @@
+.class public Lnet/engio/mbassy/dispatch/SynchronizedHandlerInvocation;
+.super Lnet/engio/mbassy/subscription/AbstractSubscriptionContextAware;
+.source "SynchronizedHandlerInvocation.java"
+
+# interfaces
+.implements Lnet/engio/mbassy/dispatch/IHandlerInvocation;
+
+
+# instance fields
+.field public delegate:Lnet/engio/mbassy/dispatch/IHandlerInvocation;
+
+
+# direct methods
+.method public constructor <init>(Lnet/engio/mbassy/dispatch/IHandlerInvocation;)V
+    .registers 3
+
+    invoke-interface {p1}, Lnet/engio/mbassy/subscription/ISubscriptionContextAware;->getContext()Lnet/engio/mbassy/subscription/SubscriptionContext;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lnet/engio/mbassy/subscription/AbstractSubscriptionContextAware;-><init>(Lnet/engio/mbassy/subscription/SubscriptionContext;)V
+
+    iput-object p1, p0, Lnet/engio/mbassy/dispatch/SynchronizedHandlerInvocation;->delegate:Lnet/engio/mbassy/dispatch/IHandlerInvocation;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public invoke(Ljava/lang/Object;Ljava/lang/Object;Lnet/engio/mbassy/bus/MessagePublication;)V
+    .registers 6
+
+    move-object v0, p1
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-object v1, p0, Lnet/engio/mbassy/dispatch/SynchronizedHandlerInvocation;->delegate:Lnet/engio/mbassy/dispatch/IHandlerInvocation;
+
+    invoke-interface {v1, p1, p2, p3}, Lnet/engio/mbassy/dispatch/IHandlerInvocation;->invoke(Ljava/lang/Object;Ljava/lang/Object;Lnet/engio/mbassy/bus/MessagePublication;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_9
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_b
+    .catchall {:try_start_2 .. :try_end_b} :catchall_9
+
+    throw p1
+.end method

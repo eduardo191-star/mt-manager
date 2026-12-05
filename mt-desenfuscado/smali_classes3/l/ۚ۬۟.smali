@@ -1,0 +1,67 @@
+.class public final Ll/ۚ۬۟;
+.super Ll/ܰ۬۟;
+.source "57CG"
+
+
+# instance fields
+.field public final synthetic ᩵:Ll/ۜ۬۟;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۜ۬۟;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ۚ۬۟;->᩵:Ll/ۜ۬۟;
+
+    invoke-direct {p0}, Landroid/os/Binder;-><init>()V
+
+    const-string p1, "bin.mt.dstr.ipc.IJavaHookProbeAidlInterface"
+
+    invoke-virtual {p0, p0, p1}, Landroid/os/Binder;->attachInterface(Landroid/os/IInterface;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final exit()V
+    .registers 2
+
+    iget-object v0, p0, Ll/ۚ۬۟;->᩵:Ll/ۜ۬۟;
+
+    invoke-virtual {v0}, Landroid/app/Service;->stopSelf()V
+
+    const/4 v0, 0x0
+
+    invoke-static {v0}, Ljava/lang/System;->exit(I)V
+
+    return-void
+.end method
+
+.method public final ۢ()Z
+    .registers 3
+
+    const/4 v0, 0x0
+
+    iget-object v1, p0, Ll/ۚ۬۟;->᩵:Ll/ۜ۬۟;
+
+    invoke-static {v1, v0}, Ll/ۜ۬۟;->֫(Ll/ۜ۬۟;Ljava/lang/Throwable;)V
+
+    :try_start_6
+    invoke-static {}, Ll/᩺۬۟;->ۙ()V
+    :try_end_9
+    .catchall {:try_start_6 .. :try_end_9} :catchall_b
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :catchall_b
+    move-exception v0
+
+    invoke-static {v1, v0}, Ll/ۜ۬۟;->֫(Ll/ۜ۬۟;Ljava/lang/Throwable;)V
+
+    const/4 v0, 0x0
+
+    return v0
+.end method

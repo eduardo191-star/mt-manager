@@ -1,0 +1,329 @@
+.class public final Ll/ۤ֫֡;
+.super Ljava/lang/Object;
+.source "Z2Y5"
+
+
+# instance fields
+.field public ֨:J
+
+.field public ֫:Z
+
+.field public final ۡ:Ll/᩵֨֡;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {}, Ll/᩵֨֡;->֨()Ll/᩵֨֡;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ۤ֫֡;->ۡ:Ll/᩵֨֡;
+
+    return-void
+.end method
+
+.method public static ۡ()Ll/ۤ֫֡;
+    .registers 1
+
+    new-instance v0, Ll/ۤ֫֡;
+
+    invoke-direct {v0}, Ll/ۤ֫֡;-><init>()V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .registers 10
+
+    iget-boolean v0, p0, Ll/ۤ֫֡;->֫:Z
+
+    const-wide/16 v1, 0x0
+
+    if-eqz v0, :cond_15
+
+    iget-object v0, p0, Ll/ۤ֫֡;->ۡ:Ll/᩵֨֡;
+
+    check-cast v0, Ll/ۙ֨֡;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {}, Ljava/lang/System;->nanoTime()J
+
+    move-result-wide v3
+
+    iget-wide v5, p0, Ll/ۤ֫֡;->֨:J
+
+    sub-long/2addr v3, v5
+
+    goto :goto_16
+
+    :cond_15
+    move-wide v3, v1
+
+    :goto_16
+    sget-object v0, Ljava/util/concurrent/TimeUnit;->DAYS:Ljava/util/concurrent/TimeUnit;
+
+    sget-object v5, Ljava/util/concurrent/TimeUnit;->NANOSECONDS:Ljava/util/concurrent/TimeUnit;
+
+    invoke-virtual {v0, v3, v4, v5}, Ljava/util/concurrent/TimeUnit;->convert(JLjava/util/concurrent/TimeUnit;)J
+
+    move-result-wide v6
+
+    cmp-long v8, v6, v1
+
+    if-lez v8, :cond_23
+
+    goto :goto_5b
+
+    :cond_23
+    sget-object v0, Ljava/util/concurrent/TimeUnit;->HOURS:Ljava/util/concurrent/TimeUnit;
+
+    invoke-virtual {v0, v3, v4, v5}, Ljava/util/concurrent/TimeUnit;->convert(JLjava/util/concurrent/TimeUnit;)J
+
+    move-result-wide v6
+
+    cmp-long v8, v6, v1
+
+    if-lez v8, :cond_2e
+
+    goto :goto_5b
+
+    :cond_2e
+    sget-object v0, Ljava/util/concurrent/TimeUnit;->MINUTES:Ljava/util/concurrent/TimeUnit;
+
+    invoke-virtual {v0, v3, v4, v5}, Ljava/util/concurrent/TimeUnit;->convert(JLjava/util/concurrent/TimeUnit;)J
+
+    move-result-wide v6
+
+    cmp-long v8, v6, v1
+
+    if-lez v8, :cond_39
+
+    goto :goto_5b
+
+    :cond_39
+    sget-object v0, Ljava/util/concurrent/TimeUnit;->SECONDS:Ljava/util/concurrent/TimeUnit;
+
+    invoke-virtual {v0, v3, v4, v5}, Ljava/util/concurrent/TimeUnit;->convert(JLjava/util/concurrent/TimeUnit;)J
+
+    move-result-wide v6
+
+    cmp-long v8, v6, v1
+
+    if-lez v8, :cond_44
+
+    goto :goto_5b
+
+    :cond_44
+    sget-object v0, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
+
+    invoke-virtual {v0, v3, v4, v5}, Ljava/util/concurrent/TimeUnit;->convert(JLjava/util/concurrent/TimeUnit;)J
+
+    move-result-wide v6
+
+    cmp-long v8, v6, v1
+
+    if-lez v8, :cond_4f
+
+    goto :goto_5b
+
+    :cond_4f
+    sget-object v0, Ljava/util/concurrent/TimeUnit;->MICROSECONDS:Ljava/util/concurrent/TimeUnit;
+
+    invoke-virtual {v0, v3, v4, v5}, Ljava/util/concurrent/TimeUnit;->convert(JLjava/util/concurrent/TimeUnit;)J
+
+    move-result-wide v6
+
+    cmp-long v8, v6, v1
+
+    if-lez v8, :cond_5a
+
+    goto :goto_5b
+
+    :cond_5a
+    move-object v0, v5
+
+    :goto_5b
+    long-to-double v1, v3
+
+    const-wide/16 v3, 0x1
+
+    invoke-virtual {v5, v3, v4, v0}, Ljava/util/concurrent/TimeUnit;->convert(JLjava/util/concurrent/TimeUnit;)J
+
+    move-result-wide v3
+
+    long-to-double v3, v3
+
+    div-double/2addr v1, v3
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    sget-object v4, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-static {v1, v2}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+
+    move-result-object v1
+
+    const/4 v2, 0x1
+
+    new-array v2, v2, [Ljava/lang/Object;
+
+    const/4 v5, 0x0
+
+    aput-object v1, v2, v5
+
+    const-string v1, "%.4g"
+
+    invoke-static {v4, v1, v2}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, " "
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    sget-object v1, Ll/ܺ֫֡;->֫:[I
+
+    invoke-virtual {v0}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v0
+
+    aget v0, v1, v0
+
+    packed-switch v0, :pswitch_data_b0
+
+    new-instance v0, Ljava/lang/AssertionError;
+
+    invoke-direct {v0}, Ljava/lang/AssertionError;-><init>()V
+
+    throw v0
+
+    :pswitch_94
+    const-string v0, "d"
+
+    goto :goto_a8
+
+    :pswitch_97
+    const-string v0, "h"
+
+    goto :goto_a8
+
+    :pswitch_9a
+    const-string v0, "min"
+
+    goto :goto_a8
+
+    :pswitch_9d
+    const-string v0, "s"
+
+    goto :goto_a8
+
+    :pswitch_a0
+    const-string v0, "ms"
+
+    goto :goto_a8
+
+    :pswitch_a3
+    const-string v0, "\u03bcs"
+
+    goto :goto_a8
+
+    :pswitch_a6
+    const-string v0, "ns"
+
+    :goto_a8
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+
+    :pswitch_data_b0
+    .packed-switch 0x1
+        :pswitch_a6
+        :pswitch_a3
+        :pswitch_a0
+        :pswitch_9d
+        :pswitch_9a
+        :pswitch_97
+        :pswitch_94
+    .end packed-switch
+.end method
+
+.method public final ֨()V
+    .registers 4
+
+    iget-boolean v0, p0, Ll/ۤ֫֡;->֫:Z
+
+    const/4 v1, 0x1
+
+    xor-int/2addr v0, v1
+
+    const-string v2, "This stopwatch is already running."
+
+    invoke-static {v2, v0}, Ll/᩺֫֡;->֨(Ljava/lang/String;Z)V
+
+    iput-boolean v1, p0, Ll/ۤ֫֡;->֫:Z
+
+    iget-object v0, p0, Ll/ۤ֫֡;->ۡ:Ll/᩵֨֡;
+
+    check-cast v0, Ll/ۙ֨֡;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {}, Ljava/lang/System;->nanoTime()J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Ll/ۤ֫֡;->֨:J
+
+    return-void
+.end method
+
+.method public final ֫()J
+    .registers 6
+
+    sget-object v0, Ljava/util/concurrent/TimeUnit;->NANOSECONDS:Ljava/util/concurrent/TimeUnit;
+
+    iget-boolean v1, p0, Ll/ۤ֫֡;->֫:Z
+
+    if-eqz v1, :cond_15
+
+    iget-object v1, p0, Ll/ۤ֫֡;->ۡ:Ll/᩵֨֡;
+
+    check-cast v1, Ll/ۙ֨֡;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {}, Ljava/lang/System;->nanoTime()J
+
+    move-result-wide v1
+
+    iget-wide v3, p0, Ll/ۤ֫֡;->֨:J
+
+    sub-long/2addr v1, v3
+
+    goto :goto_17
+
+    :cond_15
+    const-wide/16 v1, 0x0
+
+    :goto_17
+    invoke-virtual {v0, v1, v2, v0}, Ljava/util/concurrent/TimeUnit;->convert(JLjava/util/concurrent/TimeUnit;)J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method

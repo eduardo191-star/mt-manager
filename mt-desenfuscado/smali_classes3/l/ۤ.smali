@@ -1,0 +1,23 @@
+.class public final Ll/ۤ;
+.super Ljava/lang/Object;
+.source "J622"
+
+
+# direct methods
+.method public static ֫(Landroid/media/MediaDescription;)Landroid/net/Uri;
+    .registers 1
+
+    invoke-virtual {p0}, Landroid/media/MediaDescription;->getMediaUri()Landroid/net/Uri;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(Landroid/media/MediaDescription$Builder;Landroid/net/Uri;)V
+    .registers 2
+
+    invoke-virtual {p0, p1}, Landroid/media/MediaDescription$Builder;->setMediaUri(Landroid/net/Uri;)Landroid/media/MediaDescription$Builder;
+
+    return-void
+.end method

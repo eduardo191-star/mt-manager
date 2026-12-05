@@ -1,0 +1,358 @@
+.class public final Ll/᩷ۡ᩵;
+.super Ljava/lang/Object;
+.source "J9R5"
+
+
+# instance fields
+.field public ֨:Landroid/view/animation/Interpolator;
+
+.field public final ֫:Z
+
+.field public final ۙ:Ll/ܺۡ᩵;
+
+.field public final ۟:Ll/ܺۡ᩵;
+
+.field public ۡ:I
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ll/ۤۡ᩵;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    iput-object v0, p0, Ll/᩷ۡ᩵;->֨:Landroid/view/animation/Interpolator;
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/᩷ۡ᩵;->֫:Z
+
+    new-instance v0, Ll/ܺۡ᩵;
+
+    invoke-direct {v0, p1}, Ll/ܺۡ᩵;-><init>(Landroid/content/Context;)V
+
+    iput-object v0, p0, Ll/᩷ۡ᩵;->۟:Ll/ܺۡ᩵;
+
+    new-instance v0, Ll/ܺۡ᩵;
+
+    invoke-direct {v0, p1}, Ll/ܺۡ᩵;-><init>(Landroid/content/Context;)V
+
+    iput-object v0, p0, Ll/᩷ۡ᩵;->ۙ:Ll/ܺۡ᩵;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨()Z
+    .registers 10
+
+    invoke-virtual {p0}, Ll/᩷ۡ᩵;->۟()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_8
+
+    const/4 v0, 0x0
+
+    return v0
+
+    :cond_8
+    iget v0, p0, Ll/᩷ۡ᩵;->ۡ:I
+
+    const/4 v1, 0x1
+
+    iget-object v2, p0, Ll/᩷ۡ᩵;->ۙ:Ll/ܺۡ᩵;
+
+    iget-object v3, p0, Ll/᩷ۡ᩵;->۟:Ll/ܺۡ᩵;
+
+    if-eqz v0, :cond_3f
+
+    if-eq v0, v1, :cond_14
+
+    goto :goto_3e
+
+    :cond_14
+    invoke-static {v3}, Ll/ܺۡ᩵;->۟(Ll/ܺۡ᩵;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_29
+
+    invoke-virtual {v3}, Ll/ܺۡ᩵;->ۡ()Z
+
+    move-result v0
+
+    if-nez v0, :cond_29
+
+    invoke-virtual {v3}, Ll/ܺۡ᩵;->֫()Z
+
+    move-result v0
+
+    if-nez v0, :cond_29
+
+    invoke-virtual {v3}, Ll/ܺۡ᩵;->֨()V
+
+    :cond_29
+    invoke-static {v2}, Ll/ܺۡ᩵;->۟(Ll/ܺۡ᩵;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_3e
+
+    invoke-virtual {v2}, Ll/ܺۡ᩵;->ۡ()Z
+
+    move-result v0
+
+    if-nez v0, :cond_3e
+
+    invoke-virtual {v2}, Ll/ܺۡ᩵;->֫()Z
+
+    move-result v0
+
+    if-nez v0, :cond_3e
+
+    invoke-virtual {v2}, Ll/ܺۡ᩵;->֨()V
+
+    :cond_3e
+    :goto_3e
+    return v1
+
+    :cond_3f
+    invoke-static {}, Landroid/view/animation/AnimationUtils;->currentAnimationTimeMillis()J
+
+    move-result-wide v4
+
+    invoke-static {v3}, Ll/ܺۡ᩵;->ۙ(Ll/ܺۡ᩵;)J
+
+    move-result-wide v6
+
+    sub-long/2addr v4, v6
+
+    invoke-static {v3}, Ll/ܺۡ᩵;->ۡ(Ll/ܺۡ᩵;)I
+
+    move-result v0
+
+    int-to-long v6, v0
+
+    cmp-long v8, v4, v6
+
+    if-gez v8, :cond_63
+
+    long-to-float v4, v4
+
+    int-to-float v0, v0
+
+    div-float/2addr v4, v0
+
+    iget-object v0, p0, Ll/᩷ۡ᩵;->֨:Landroid/view/animation/Interpolator;
+
+    check-cast v0, Ll/ۤۡ᩵;
+
+    invoke-virtual {v0, v4}, Ll/ۤۡ᩵;->getInterpolation(F)F
+
+    move-result v0
+
+    invoke-virtual {v3, v0}, Ll/ܺۡ᩵;->֫(F)V
+
+    invoke-virtual {v2, v0}, Ll/ܺۡ᩵;->֫(F)V
+
+    return v1
+
+    :cond_63
+    invoke-virtual {p0}, Ll/᩷ۡ᩵;->֫()V
+
+    return v1
+.end method
+
+.method public final ֫()V
+    .registers 2
+
+    iget-object v0, p0, Ll/᩷ۡ᩵;->۟:Ll/ܺۡ᩵;
+
+    invoke-virtual {v0}, Ll/ܺۡ᩵;->֨()V
+
+    iget-object v0, p0, Ll/᩷ۡ᩵;->ۙ:Ll/ܺۡ᩵;
+
+    invoke-virtual {v0}, Ll/ܺۡ᩵;->֨()V
+
+    return-void
+.end method
+
+.method public final ֫(JJ)V
+    .registers 8
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Ll/᩷ۡ᩵;->ۡ:I
+
+    iget-object v0, p0, Ll/᩷ۡ᩵;->۟:Ll/ܺۡ᩵;
+
+    const-wide/16 v1, 0x0
+
+    invoke-virtual {v0, v1, v2, v1, v2}, Ll/ܺۡ᩵;->֫(JJ)V
+
+    iget-object v0, p0, Ll/᩷ۡ᩵;->ۙ:Ll/ܺۡ᩵;
+
+    invoke-virtual {v0, p1, p2, p3, p4}, Ll/ܺۡ᩵;->֫(JJ)V
+
+    return-void
+.end method
+
+.method public final ֫(JJJJ)V
+    .registers 31
+
+    move-object/from16 v0, p0
+
+    iget-boolean v1, v0, Ll/᩷ۡ᩵;->֫:Z
+
+    const-wide/16 v2, 0x0
+
+    if-eqz v1, :cond_3d
+
+    invoke-virtual/range {p0 .. p0}, Ll/᩷ۡ᩵;->۟()Z
+
+    move-result v1
+
+    if-nez v1, :cond_3d
+
+    iget-object v1, v0, Ll/᩷ۡ᩵;->۟:Ll/ܺۡ᩵;
+
+    invoke-static {v1}, Ll/ܺۡ᩵;->֫(Ll/ܺۡ᩵;)F
+
+    move-result v1
+
+    iget-object v4, v0, Ll/᩷ۡ᩵;->ۙ:Ll/ܺۡ᩵;
+
+    invoke-static {v4}, Ll/ܺۡ᩵;->֫(Ll/ܺۡ᩵;)F
+
+    move-result v4
+
+    long-to-float v5, v2
+
+    invoke-static {v5}, Ljava/lang/Math;->signum(F)F
+
+    move-result v6
+
+    invoke-static {v1}, Ljava/lang/Math;->signum(F)F
+
+    move-result v7
+
+    cmpl-float v6, v6, v7
+
+    if-nez v6, :cond_3d
+
+    move-wide/from16 v6, p3
+
+    long-to-float v8, v6
+
+    invoke-static {v8}, Ljava/lang/Math;->signum(F)F
+
+    move-result v9
+
+    invoke-static {v4}, Ljava/lang/Math;->signum(F)F
+
+    move-result v10
+
+    cmpl-float v9, v9, v10
+
+    if-nez v9, :cond_3f
+
+    add-float/2addr v5, v1
+
+    float-to-long v2, v5
+
+    add-float/2addr v8, v4
+
+    float-to-long v4, v8
+
+    move-wide v14, v2
+
+    move-wide v9, v4
+
+    goto :goto_41
+
+    :cond_3d
+    move-wide/from16 v6, p3
+
+    :cond_3f
+    move-wide v14, v2
+
+    move-wide v9, v6
+
+    :goto_41
+    const/4 v1, 0x1
+
+    iput v1, v0, Ll/᩷ۡ᩵;->ۡ:I
+
+    iget-object v11, v0, Ll/᩷ۡ᩵;->۟:Ll/ܺۡ᩵;
+
+    const-wide/16 v12, 0x0
+
+    const-wide/16 v16, 0x0
+
+    const-wide/16 v18, 0x0
+
+    const-wide/16 v20, 0x0
+
+    invoke-virtual/range {v11 .. v21}, Ll/ܺۡ᩵;->֫(JJJJJ)V
+
+    iget-object v6, v0, Ll/᩷ۡ᩵;->ۙ:Ll/ܺۡ᩵;
+
+    const-wide/16 v11, 0x0
+
+    move-wide/from16 v7, p1
+
+    move-wide/from16 v13, p5
+
+    move-wide/from16 v15, p7
+
+    invoke-virtual/range {v6 .. v16}, Ll/ܺۡ᩵;->֫(JJJJJ)V
+
+    return-void
+.end method
+
+.method public final ۟()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/᩷ۡ᩵;->۟:Ll/ܺۡ᩵;
+
+    invoke-static {v0}, Ll/ܺۡ᩵;->۟(Ll/ܺۡ᩵;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_12
+
+    iget-object v0, p0, Ll/᩷ۡ᩵;->ۙ:Ll/ܺۡ᩵;
+
+    invoke-static {v0}, Ll/ܺۡ᩵;->۟(Ll/ܺۡ᩵;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_12
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_12
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ۡ()J
+    .registers 3
+
+    iget-object v0, p0, Ll/᩷ۡ᩵;->ۙ:Ll/ܺۡ᩵;
+
+    invoke-static {v0}, Ll/ܺۡ᩵;->֨(Ll/ܺۡ᩵;)J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method

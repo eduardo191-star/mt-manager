@@ -1,0 +1,63 @@
+.class public Lcom/umeng/analytics/pro/ak;
+.super Ljava/lang/Object;
+.source "NBM2"
+
+# interfaces
+.implements Lcom/umeng/analytics/pro/z;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Landroid/content/Context;)Ljava/lang/String;
+    .registers 5
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x2
+
+    :try_start_2
+    invoke-static {}, Ll/֫֡ۜ;->֫()Z
+
+    move-result v2
+
+    if-nez v2, :cond_12
+
+    const-string p1, "\u5f53\u524d\u8bbe\u5907\u4e0d\u652f\u6301\u83b7\u53d6OAID"
+
+    filled-new-array {p1}, [Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {v1, p1}, Lcom/umeng/commonsdk/debug/UMLog;->mutlInfo(I[Ljava/lang/String;)V
+
+    return-object v0
+
+    :cond_12
+    invoke-static {p1}, Ll/֫֡ۜ;->֫(Landroid/content/Context;)Ljava/lang/String;
+
+    move-result-object p1
+    :try_end_16
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_16} :catch_17
+
+    return-object p1
+
+    :catch_17
+    const-string p1, "\u672a\u68c0\u6d4b\u5230\u60a8\u96c6\u6210OAID SDK\u5305"
+
+    filled-new-array {p1}, [Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {v1, p1}, Lcom/umeng/commonsdk/debug/UMLog;->mutlInfo(I[Ljava/lang/String;)V
+
+    return-object v0
+.end method

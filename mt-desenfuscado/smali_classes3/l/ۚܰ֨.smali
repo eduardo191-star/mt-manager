@@ -1,0 +1,139 @@
+.class public abstract Ll/ۚܰ֨;
+.super Ll/۬᩹֫;
+.source "E8J1"
+
+# interfaces
+.implements Ll/ۛܰ֨;
+
+
+# instance fields
+.field public final ᩻:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;)V
+    .registers 4
+
+    const/4 v0, 0x2
+
+    new-array v1, v0, [Ll/᩶ܰ֨;
+
+    new-array v0, v0, [Ll/ܽܰ֨;
+
+    invoke-direct {p0, v1, v0}, Ll/۬᩹֫;-><init>([Ll/ܿ᩹֫;[Ll/ۨ᩹֫;)V
+
+    iput-object p1, p0, Ll/ۚܰ֨;->᩻:Ljava/lang/String;
+
+    const/16 p1, 0x400
+
+    invoke-virtual {p0, p1}, Ll/۬᩹֫;->֫(I)V
+
+    return-void
+.end method
+
+.method public static synthetic ֫(Ll/ۚܰ֨;Ll/ۨ᩹֫;)V
+    .registers 2
+
+    invoke-virtual {p0, p1}, Ll/۬᩹֫;->֫(Ll/ۨ᩹֫;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getName()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۚܰ֨;->᩻:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public abstract ֫([BIZ)Ll/ۜܰ֨;
+.end method
+
+.method public final ֫(Ljava/lang/Throwable;)Ll/᩵᩹֫;
+    .registers 4
+
+    new-instance v0, Ll/᩹ܰ֨;
+
+    const-string v1, "Unexpected decode error"
+
+    invoke-direct {v0, v1, p1}, Ljava/lang/Exception;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/ܿ᩹֫;Ll/ۨ᩹֫;Z)Ll/᩵᩹֫;
+    .registers 10
+
+    check-cast p1, Ll/᩶ܰ֨;
+
+    check-cast p2, Ll/ܽܰ֨;
+
+    :try_start_4
+    iget-object v0, p1, Ll/ܿ᩹֫;->᩶:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {v0}, Ljava/nio/ByteBuffer;->array()[B
+
+    move-result-object v1
+
+    invoke-virtual {v0}, Ljava/nio/Buffer;->limit()I
+
+    move-result v0
+
+    invoke-virtual {p0, v1, v0, p3}, Ll/ۚܰ֨;->֫([BIZ)Ll/ۜܰ֨;
+
+    move-result-object v3
+
+    iget-wide v1, p1, Ll/ܿ᩹֫;->۠:J
+
+    iget-wide v4, p1, Ll/᩶ܰ֨;->ۤ:J
+
+    move-object v0, p2
+
+    invoke-virtual/range {v0 .. v5}, Ll/ܽܰ֨;->֫(JLl/ۜܰ֨;J)V
+
+    const/4 p1, 0x0
+
+    iput-boolean p1, p2, Ll/ۨ᩹֫;->ۗ:Z
+    :try_end_20
+    .catch Ll/᩹ܰ֨; {:try_start_4 .. :try_end_20} :catch_22
+
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :catch_22
+    move-exception p1
+
+    return-object p1
+.end method
+
+.method public final ֫(J)V
+    .registers 3
+
+    return-void
+.end method
+
+.method public final ۙ()Ll/ۨ᩹֫;
+    .registers 2
+
+    new-instance v0, Ll/᩺ܰ֨;
+
+    invoke-direct {v0, p0}, Ll/᩺ܰ֨;-><init>(Ll/ۚܰ֨;)V
+
+    return-object v0
+.end method
+
+.method public final ۟()Ll/ܿ᩹֫;
+    .registers 2
+
+    new-instance v0, Ll/᩶ܰ֨;
+
+    invoke-direct {v0}, Ll/᩶ܰ֨;-><init>()V
+
+    return-object v0
+.end method

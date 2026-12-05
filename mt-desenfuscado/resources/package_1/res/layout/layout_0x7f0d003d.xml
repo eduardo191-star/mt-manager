@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<FrameLayout android:layout_width="fill_parent"
+             android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android">
+  <LinearLayout android:orientation="vertical"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent">
+    <l.ܰ᩻ android:id="@id/id_0x7f0a068a"
+          android:background="?attr/attr_0x7f04011a"
+          android:layout_width="fill_parent"
+          android:layout_height="wrap_content" />
+    <FrameLayout android:layout_width="fill_parent"
+                 android:layout_height="fill_parent">
+      <View android:background="@drawable/drawable_0x7f0802c2"
+            android:layout_width="fill_parent"
+            android:layout_height="3.0dp"
+            android:alpha="?attr/attr_0x7f04043d" />
+      <LinearLayout android:orientation="vertical"
+                    android:layout_width="fill_parent"
+                    android:layout_height="fill_parent">
+        <com.google.android.material.tabs.TabLayout android:id="@id/tabLayout"
+                              android:layout_width="fill_parent"
+                              android:layout_height="wrap_content" />
+        <l.ܳᩴۢ android:id="@id/id_0x7f0a06d6"
+               android:layout_width="fill_parent"
+               android:layout_height="fill_parent" />
+      </LinearLayout>
+    </FrameLayout>
+  </LinearLayout>
+  <TextView android:textSize="20.0sp"
+            android:textColor="?android:attr/textColorSecondary"
+            android:gravity="center"
+            android:id="@id/id_0x7f0a019e"
+            android:paddingBottom="?attr/attr_0x7f040003"
+            android:visibility="gone"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_marginTop="?attr/attr_0x7f040003"
+            android:text="@string/string_0x7f120570" />
+  <FrameLayout android:id="@id/id_0x7f0a0306"
+               android:paddingBottom="?attr/attr_0x7f040003"
+               android:focusable="true"
+               android:focusableInTouchMode="true"
+               android:visibility="gone"
+               android:clickable="true"
+               android:layout_width="fill_parent"
+               android:layout_height="fill_parent"
+               android:layout_marginTop="?attr/attr_0x7f040003">
+    <ProgressBar android:layout_gravity="center"
+                 android:layout_width="60.0dp"
+                 android:layout_height="60.0dp" />
+  </FrameLayout>
+</FrameLayout>

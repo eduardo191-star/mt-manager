@@ -1,0 +1,51 @@
+.class public final Ll/֨ܳ;
+.super Ljava/lang/Object;
+.source "44RH"
+
+
+# instance fields
+.field public final ֫:Ljava/lang/Object;
+
+
+# direct methods
+.method public constructor <init>(Landroid/view/accessibility/AccessibilityNodeInfo$CollectionInfo;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/֨ܳ;->֫:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public static ֫(I)Ll/֨ܳ;
+    .registers 4
+
+    new-instance v0, Ll/֨ܳ;
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    invoke-static {p0, v1, v2}, Landroid/view/accessibility/AccessibilityNodeInfo$CollectionInfo;->obtain(IIZ)Landroid/view/accessibility/AccessibilityNodeInfo$CollectionInfo;
+
+    move-result-object p0
+
+    invoke-direct {v0, p0}, Ll/֨ܳ;-><init>(Landroid/view/accessibility/AccessibilityNodeInfo$CollectionInfo;)V
+
+    return-object v0
+.end method
+
+.method public static ֫(IIIZ)Ll/֨ܳ;
+    .registers 5
+
+    new-instance v0, Ll/֨ܳ;
+
+    invoke-static {p0, p1, p3, p2}, Landroid/view/accessibility/AccessibilityNodeInfo$CollectionInfo;->obtain(IIZI)Landroid/view/accessibility/AccessibilityNodeInfo$CollectionInfo;
+
+    move-result-object p0
+
+    invoke-direct {v0, p0}, Ll/֨ܳ;-><init>(Landroid/view/accessibility/AccessibilityNodeInfo$CollectionInfo;)V
+
+    return-object v0
+.end method

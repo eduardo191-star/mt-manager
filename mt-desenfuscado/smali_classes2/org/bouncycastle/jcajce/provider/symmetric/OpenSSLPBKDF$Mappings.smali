@@ -1,0 +1,50 @@
+.class public Lorg/bouncycastle/jcajce/provider/symmetric/OpenSSLPBKDF$Mappings;
+.super Lorg/bouncycastle/jcajce/provider/util/AlgorithmProvider;
+
+
+# static fields
+.field public static final PREFIX:Ljava/lang/String;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    const-class v0, Lorg/bouncycastle/jcajce/provider/symmetric/OpenSSLPBKDF;
+
+    invoke-virtual {v0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    sput-object v0, Lorg/bouncycastle/jcajce/provider/symmetric/OpenSSLPBKDF$Mappings;->PREFIX:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Lorg/bouncycastle/jcajce/provider/util/AlgorithmProvider;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public configure(Lorg/bouncycastle/jcajce/provider/config/ConfigurableProvider;)V
+    .registers 6
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    sget-object v1, Lorg/bouncycastle/jcajce/provider/symmetric/OpenSSLPBKDF$Mappings;->PREFIX:Ljava/lang/String;
+
+    const-string v2, "$PBKDF"
+
+    const-string v3, "SecretKeyFactory.PBKDF-OPENSSL"
+
+    invoke-static {v1, v2, v3, v0, p1}, Ll/᩷᩻ۙ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/StringBuilder;Lorg/bouncycastle/jcajce/provider/config/ConfigurableProvider;)V
+
+    return-void
+.end method

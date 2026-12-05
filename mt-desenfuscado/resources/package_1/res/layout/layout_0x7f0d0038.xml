@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<l.۠ۗۢ android:id="@id/id_0x7f0a0609"
+       android:layout_width="wrap_content"
+       android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android">
+  <LinearLayout android:orientation="vertical"
+                android:id="@id/id_0x7f0a0608"
+                android:background="?android:attr/colorBackground"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent">
+    <LinearLayout android:orientation="vertical"
+                  android:id="@id/id_0x7f0a060c"
+                  android:background="?attr/attr_0x7f04011c"
+                  android:layout_width="fill_parent"
+                  android:layout_height="wrap_content">
+      <l.ܰ᩻ android:id="@id/id_0x7f0a060b"
+            android:background="#00000000"
+            android:saveEnabled="false"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="fill_parent"
+                 android:layout_height="fill_parent">
+      <l.ۢۧ֨ android:id="@id/id_0x7f0a060a"
+             android:saveEnabled="false"
+             android:layout_width="fill_parent"
+             android:layout_height="fill_parent"
+             android:splitMotionEvents="false" />
+      <TextView android:textSize="18.0sp"
+                android:textColor="?android:attr/textColorSecondary"
+                android:layout_gravity="center"
+                android:id="@id/id_0x7f0a019d"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20.0dp" />
+      <View android:id="@id/id_0x7f0a0566"
+            android:background="@drawable/drawable_0x7f0802c2"
+            android:layout_width="fill_parent"
+            android:layout_height="5.0dp"
+            android:alpha="?attr/attr_0x7f04043d" />
+    </FrameLayout>
+  </LinearLayout>
+</l.۠ۗۢ>

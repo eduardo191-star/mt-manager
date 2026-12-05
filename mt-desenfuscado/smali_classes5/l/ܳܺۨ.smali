@@ -1,0 +1,238 @@
+.class public final Ll/ܳܺۨ;
+.super Ll/۟ۤۨ;
+.source "27BV"
+
+
+# instance fields
+.field public final synthetic ܿ:Ljava/util/ArrayList;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۙۤۨ;Ljava/lang/String;Ljava/util/LinkedHashMap;Ljava/util/ArrayList;)V
+    .registers 5
+
+    iput-object p4, p0, Ll/ܳܺۨ;->ܿ:Ljava/util/ArrayList;
+
+    invoke-direct {p0, p1, p2, p3}, Ll/۟ۤۨ;-><init>(Ll/ۙۤۨ;Ljava/lang/String;Ljava/util/LinkedHashMap;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ۟()V
+    .registers 13
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iget-object v1, p0, Ll/ܳܺۨ;->ܿ:Ljava/util/ArrayList;
+
+    invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    const-wide/16 v2, 0x0
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    move-wide v7, v2
+
+    const/4 v9, 0x0
+
+    const/4 v10, 0x0
+
+    :cond_12
+    :goto_12
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_49
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ll/ܿۢܶ;
+
+    invoke-virtual {p0}, Ll/۟ۤۨ;->ۡ()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_25
+
+    goto :goto_62
+
+    :cond_25
+    invoke-virtual {v2}, Ll/ܶۗ᩵;->isDirectory()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_3b
+
+    add-int/lit8 v10, v10, 0x1
+
+    invoke-virtual {v2}, Ll/ܶۗ᩵;->ۧ()Z
+
+    move-result v3
+
+    if-nez v3, :cond_12
+
+    invoke-virtual {v2}, Ll/ܿۢܶ;->ۛ֨()Ll/֨᩺ۙ;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_12
+
+    :cond_3b
+    add-int/lit8 v9, v9, 0x1
+
+    invoke-virtual {v2}, Ll/ܶۗ᩵;->ۧ()Z
+
+    move-result v3
+
+    if-nez v3, :cond_12
+
+    invoke-virtual {v2}, Ll/ܶۗ᩵;->getSize()J
+
+    move-result-wide v2
+
+    add-long/2addr v7, v2
+
+    goto :goto_12
+
+    :cond_49
+    const/4 v6, 0x0
+
+    move-object v1, p0
+
+    move v2, v9
+
+    move v3, v10
+
+    move-wide v4, v7
+
+    invoke-virtual/range {v1 .. v6}, Ll/۟ۤۨ;->֫(IIJZ)V
+
+    new-instance v11, Ljava/util/LinkedList;
+
+    invoke-direct {v11, v0}, Ljava/util/LinkedList;-><init>(Ljava/util/Collection;)V
+
+    :goto_56
+    invoke-virtual {v11}, Ljava/util/AbstractCollection;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_aa
+
+    invoke-virtual {p0}, Ll/۟ۤۨ;->ۡ()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_63
+
+    :goto_62
+    return-void
+
+    :cond_63
+    invoke-virtual {v11}, Ljava/util/LinkedList;->removeFirst()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/֨᩺ۙ;
+
+    const/4 v1, 0x1
+
+    invoke-virtual {v0, v1}, Ll/֨᩺ۙ;->֨(Z)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    move v7, v2
+
+    move v8, v3
+
+    move-wide v9, v4
+
+    :cond_75
+    :goto_75
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_a1
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/֨᩺ۙ;
+
+    invoke-virtual {v1}, Ll/֨᩺ۙ;->ۚ֫()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_93
+
+    add-int/lit8 v8, v8, 0x1
+
+    invoke-virtual {v1}, Ll/֨᩺ۙ;->᩹֫()Z
+
+    move-result v2
+
+    if-nez v2, :cond_75
+
+    invoke-virtual {v11, v1}, Ljava/util/LinkedList;->addLast(Ljava/lang/Object;)V
+
+    goto :goto_75
+
+    :cond_93
+    add-int/lit8 v7, v7, 0x1
+
+    invoke-virtual {v1}, Ll/֨᩺ۙ;->᩹֫()Z
+
+    move-result v2
+
+    if-nez v2, :cond_75
+
+    invoke-virtual {v1}, Ll/֨᩺ۙ;->᩷֫()J
+
+    move-result-wide v1
+
+    add-long/2addr v9, v1
+
+    goto :goto_75
+
+    :cond_a1
+    const/4 v6, 0x0
+
+    move-object v1, p0
+
+    move v2, v7
+
+    move v3, v8
+
+    move-wide v4, v9
+
+    invoke-virtual/range {v1 .. v6}, Ll/۟ۤۨ;->֫(IIJZ)V
+
+    goto :goto_56
+
+    :cond_aa
+    const/4 v6, 0x1
+
+    move-object v1, p0
+
+    invoke-virtual/range {v1 .. v6}, Ll/۟ۤۨ;->֫(IIJZ)V
+
+    return-void
+.end method

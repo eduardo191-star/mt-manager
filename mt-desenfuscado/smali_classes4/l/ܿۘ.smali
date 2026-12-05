@@ -1,0 +1,21 @@
+.class public final Ll/ܿۘ;
+.super Ljava/lang/Object;
+.source "0AM9"
+
+
+# direct methods
+.method public static final ֫(Landroid/os/Bundle;Ljava/lang/String;Landroid/util/Size;)V
+    .registers 3
+
+    invoke-virtual {p0, p1, p2}, Landroid/os/Bundle;->putSize(Ljava/lang/String;Landroid/util/Size;)V
+
+    return-void
+.end method
+
+.method public static final ֫(Landroid/os/Bundle;Ljava/lang/String;Landroid/util/SizeF;)V
+    .registers 3
+
+    invoke-virtual {p0, p1, p2}, Landroid/os/Bundle;->putSizeF(Ljava/lang/String;Landroid/util/SizeF;)V
+
+    return-void
+.end method

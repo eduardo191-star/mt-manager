@@ -1,0 +1,112 @@
+.class public final enum Ll/֡ۡۛ;
+.super Ll/᩸ۡۛ;
+.source "M43N"
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;ILl/۠᩶ۜ;)V
+    .registers 5
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, p1, p2, p3, v0}, Ll/᩸ۡۛ;-><init>(Ljava/lang/String;ILl/۠᩶ۜ;I)V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Ll/۠᩶ۜ;)V
+    .registers 4
+
+    const-string v0, "UPPER"
+
+    const/4 v1, 0x3
+
+    invoke-direct {p0, v0, v1, p1}, Ll/֡ۡۛ;-><init>(Ljava/lang/String;ILl/۠᩶ۜ;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public ۡ(Ll/᩷᩶ۜ;Ll/ۤۡۛ;)Ll/۟ܽۜ;
+    .registers 7
+
+    iget-object v0, p2, Ll/ۤۡۛ;->ۡ:Ll/᩹ۡۛ;
+
+    invoke-virtual {p0, p1, p2}, Ll/᩸ۡۛ;->֨(Ll/᩷᩶ۜ;Ll/ۤۡۛ;)Ll/᩹ۧۛ;
+
+    move-result-object p2
+
+    iget-object v1, p2, Ll/᩹ۧۛ;->ۗ:Ll/᩹ۧۛ;
+
+    iget-object v1, v1, Ll/᩹ۧۛ;->ۗ:Ll/᩹ۧۛ;
+
+    if-nez v1, :cond_11
+
+    iget-object v1, p2, Ll/᩹ۧۛ;->᩹:Ljava/lang/Object;
+
+    check-cast v1, Ll/۟ܽۜ;
+
+    goto :goto_17
+
+    :cond_11
+    iget-object v1, v0, Ll/᩹ۡۛ;->ܰ:Ll/ۢ۠ۜ;
+
+    invoke-virtual {v1, p2}, Ll/ۢ۠ۜ;->۟(Ll/᩹ۧۛ;)Ll/۟ܽۜ;
+
+    move-result-object v1
+
+    :goto_17
+    invoke-virtual {v1}, Ll/۟ܽۜ;->᩸֫()Z
+
+    move-result v2
+
+    if-nez v2, :cond_26
+
+    sget-object v2, Ll/ۗܽۜ;->ܳ:Ll/ۗܽۜ;
+
+    invoke-virtual {v1, v2}, Ll/۟ܽۜ;->֫(Ll/ۗܽۜ;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_26
+
+    return-object v1
+
+    :cond_26
+    iget-object v0, v0, Ll/᩹ۡۛ;->۟:Ll/ۙۧۛ;
+
+    iget-object p1, p1, Ll/۟᩶ۜ;->۠:Ll/۟ܽۜ;
+
+    sget-object v1, Ll/ۙ᩹ۛ;->֫:Ll/᩵ۧۛ;
+
+    new-instance v1, Ll/᩵ۧۛ;
+
+    const/4 v2, 0x2
+
+    new-array v2, v2, [Ljava/lang/Object;
+
+    const/4 v3, 0x0
+
+    aput-object p1, v2, v3
+
+    const/4 p1, 0x1
+
+    aput-object p2, v2, p1
+
+    const-string p1, "compiler"
+
+    const-string p2, "no.unique.maximal.instance.exists"
+
+    invoke-direct {v1, p1, p2, v2}, Ll/᩵ۧۛ;-><init>(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-virtual {v0, v1}, Ll/ۙۧۛ;->֫(Ll/᩵ۧۛ;)Ll/۬ۧۛ;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ll/᩹ۡۛ;->֫(Ll/۬ۧۛ;)Ll/ܶۡۛ;
+
+    move-result-object p1
+
+    throw p1
+.end method

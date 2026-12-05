@@ -1,0 +1,473 @@
+.class public final Ll/ᩳ᩶᩸;
+.super Ljava/lang/Object;
+.source "J6CM"
+
+
+# static fields
+.field public static final ۡ:Ljava/util/regex/Pattern;
+
+
+# instance fields
+.field public final ֨:Ljava/util/HashSet;
+
+.field public final ֫:Z
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    const-string v0, ".*(\\d+)$"
+
+    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ᩳ᩶᩸;->ۡ:Ljava/util/regex/Pattern;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/᩺᩶᩸;Ll/ۤܺ᩸;)V
+    .registers 6
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/util/HashSet;
+
+    invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
+
+    iput-object v0, p0, Ll/ᩳ᩶᩸;->֨:Ljava/util/HashSet;
+
+    invoke-virtual {p1}, Ll/᩺᩶᩸;->ܶ()Z
+
+    move-result v1
+
+    iput-boolean v1, p0, Ll/ᩳ᩶᩸;->֫:Z
+
+    invoke-virtual {p2}, Ll/ۤܺ᩸;->֨()Ll/ۘۧ᩸;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ll/ۘۧ᩸;->ܰ()Z
+
+    move-result v1
+
+    if-nez v1, :cond_24
+
+    const-string v1, "this"
+
+    invoke-virtual {v0, v1}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    const-string v1, "super"
+
+    invoke-virtual {v0, v1}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    :cond_24
+    invoke-virtual {p1}, Ll/᩺᩶᩸;->۟()Ll/ᩳ᩶᩸;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_2f
+
+    iget-object p1, p1, Ll/ᩳ᩶᩸;->֨:Ljava/util/HashSet;
+
+    invoke-interface {v0, p1}, Ljava/util/Set;->addAll(Ljava/util/Collection;)Z
+
+    :cond_2f
+    invoke-virtual {p2}, Ll/ۤܺ᩸;->ᩴ֫()Ll/ۢܺ᩸;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ll/ۢܺ᩸;->getFields()Ljava/util/List;
+
+    move-result-object p2
+
+    invoke-interface {p2}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p2
+
+    :cond_3b
+    :goto_3b
+    invoke-interface {p2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_55
+
+    invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/֡ܺ᩸;
+
+    invoke-virtual {v1}, Ll/֡ܺ᩸;->ܶ֫()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_3b
+
+    invoke-virtual {v1}, Ll/֡ܺ᩸;->ᩳ()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    goto :goto_3b
+
+    :cond_55
+    invoke-virtual {p1}, Ll/ۢܺ᩸;->᩸֫()Ljava/util/List;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :goto_5d
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result p2
+
+    if-eqz p2, :cond_75
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, Ll/ۢܺ᩸;
+
+    invoke-virtual {p2}, Ll/ۢܺ᩸;->ۙ֫()Ll/۠ۧ᩸;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Ll/۠ۧ᩸;->ܶ()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {v0, p2}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    goto :goto_5d
+
+    :cond_75
+    return-void
+.end method
+
+.method private ֫(Ljava/lang/String;)Ljava/lang/String;
+    .registers 7
+
+    iget-object v0, p0, Ll/ᩳ᩶᩸;->֨:Ljava/util/HashSet;
+
+    invoke-virtual {v0, p1}, Ljava/util/HashSet;->contains(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_c
+
+    invoke-virtual {v0, p1}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    return-object p1
+
+    :cond_c
+    sget-object v1, Ll/ᩳ᩶᩸;->ۡ:Ljava/util/regex/Pattern;
+
+    invoke-virtual {v1, p1}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/util/regex/Matcher;->matches()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_2c
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x1
+
+    invoke-virtual {v1, v3}, Ljava/util/regex/Matcher;->start(I)I
+
+    move-result v4
+
+    invoke-virtual {p1, v2, v4}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v1, v3}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result v1
+
+    add-int/2addr v1, v3
+
+    goto :goto_2d
+
+    :cond_2c
+    const/4 v1, 0x2
+
+    :goto_2d
+    invoke-static {p1}, Ll/ۡ᩷۫;->֫(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    add-int/lit8 v3, v1, 0x1
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/util/HashSet;->contains(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_44
+
+    invoke-virtual {v0, v1}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    return-object v1
+
+    :cond_44
+    move v1, v3
+
+    goto :goto_2d
+.end method
+
+
+# virtual methods
+.method public final ֫(Ll/ۖ۠᩸;)Ljava/lang/String;
+    .registers 4
+
+    invoke-virtual {p1}, Ll/ۖ۠᩸;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-boolean v1, p0, Ll/ᩳ᩶᩸;->֫:Z
+
+    if-eqz v1, :cond_9
+
+    return-object v0
+
+    :cond_9
+    invoke-direct {p0, v0}, Ll/ᩳ᩶᩸;->֫(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Ll/ۖ۠᩸;->setName(Ljava/lang/String;)V
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/ۚ۠᩸;)Ljava/lang/String;
+    .registers 4
+
+    invoke-virtual {p1}, Ll/ۚ۠᩸;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_c
+
+    iget-boolean v1, p0, Ll/ᩳ᩶᩸;->֫:Z
+
+    if-eqz v1, :cond_b
+
+    goto :goto_c
+
+    :cond_b
+    return-object v0
+
+    :cond_c
+    :goto_c
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "r"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ll/ۚ۠᩸;->֡֫()I
+
+    move-result p1
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(Ll/ۢۧ᩸;)Ljava/lang/String;
+    .registers 4
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "loop"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ll/ۢۧ᩸;->֫()Ll/ۨۧ᩸;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ll/ۨۧ᩸;->۟()I
+
+    move-result p1
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    iget-object v0, p0, Ll/ᩳ᩶᩸;->֨:Ljava/util/HashSet;
+
+    invoke-virtual {v0, p1}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    return-object p1
+.end method
+
+.method public final ֫(Ll/ۨ۠᩸;)Ljava/lang/String;
+    .registers 7
+
+    iget-boolean v0, p0, Ll/ᩳ᩶᩸;->֫:Z
+
+    const-string v1, "r"
+
+    const/4 v2, 0x0
+
+    const-string v3, "v"
+
+    if-eqz v0, :cond_2f
+
+    invoke-virtual {p1}, Ll/ۨ۠᩸;->۟()Ljava/util/List;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Ljava/util/List;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_14
+
+    return-object v3
+
+    :cond_14
+    invoke-interface {p1, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ᩴ۠᩸;
+
+    invoke-virtual {p1}, Ll/ᩴ۠᩸;->֫()Ll/ۚ۠᩸;
+
+    move-result-object p1
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ll/ۚ۠᩸;->֡֫()I
+
+    move-result p1
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_2f
+    invoke-virtual {p1}, Ll/ۨ۠᩸;->ܿ()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_38
+
+    const-string p1, "this"
+
+    return-object p1
+
+    :cond_38
+    invoke-virtual {p1}, Ll/ۨ۠᩸;->ۡ()Ljava/lang/String;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_45
+
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v4
+
+    if-nez v4, :cond_45
+
+    goto :goto_6b
+
+    :cond_45
+    invoke-virtual {p1}, Ll/ۨ۠᩸;->۟()Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_50
+
+    goto :goto_6a
+
+    :cond_50
+    invoke-interface {v0, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ᩴ۠᩸;
+
+    invoke-virtual {v0}, Ll/ᩴ۠᩸;->֫()Ll/ۚ۠᩸;
+
+    move-result-object v0
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0}, Ll/ۚ۠᩸;->֡֫()I
+
+    move-result v0
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    :goto_6a
+    move-object v0, v3
+
+    :goto_6b
+    invoke-direct {p0, v0}, Ll/ᩳ᩶᩸;->֫(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Ll/ۨ۠᩸;->֫(Ljava/lang/String;)V
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/ᩳ᩶᩸;)V
+    .registers 3
+
+    iget-object v0, p0, Ll/ᩳ᩶᩸;->֨:Ljava/util/HashSet;
+
+    iget-object p1, p1, Ll/ᩳ᩶᩸;->֨:Ljava/util/HashSet;
+
+    invoke-interface {v0, p1}, Ljava/util/Set;->addAll(Ljava/util/Collection;)Z
+
+    return-void
+.end method

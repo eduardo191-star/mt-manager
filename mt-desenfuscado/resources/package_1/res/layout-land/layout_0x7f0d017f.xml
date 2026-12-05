@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<com.google.android.material.button.MaterialButtonToggleGroup android:orientation="horizontal"
+                      android:id="@id/material_clock_period_toggle"
+                      android:visibility="gone"
+                      android:layout_width="wrap_content"
+                      android:layout_height="wrap_content"
+                      app:attr_0x7f0400b8="@id/id_0x7f0a034a"
+                      app:attr_0x7f040416="true"
+                      app:attr_0x7f040447="true" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <Button android:id="@id/id_0x7f0a034a"
+          android:layout_width="0.0dp"
+          android:text="@string/string_0x7f1205b8"
+          android:layout_weight="1.0"
+          android:insetTop="4.0dp"
+          android:insetBottom="4.0dp"
+          style="?attr/attr_0x7f040317" />
+  <Button android:id="@id/id_0x7f0a034b"
+          android:layout_width="0.0dp"
+          android:text="@string/string_0x7f1205bc"
+          android:layout_weight="1.0"
+          android:insetTop="4.0dp"
+          android:insetBottom="4.0dp"
+          style="?attr/attr_0x7f040317" />
+</com.google.android.material.button.MaterialButtonToggleGroup>

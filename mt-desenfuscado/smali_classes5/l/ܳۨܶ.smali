@@ -1,0 +1,29 @@
+.class public final synthetic Ll/ܳۨܶ;
+.super Ljava/lang/Object;
+.source "65FC"
+
+# interfaces
+.implements Ll/ۙ᩺֫;
+.implements Ll/ۡ۠᩵;
+
+
+# virtual methods
+.method public accept(Landroid/widget/TextView;)V
+    .registers 3
+
+    const-string v0, "0"
+
+    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    return-void
+.end method
+
+.method public invoke(Ljava/lang/Object;)V
+    .registers 2
+
+    check-cast p1, Ll/ۙۧ֫;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    return-void
+.end method

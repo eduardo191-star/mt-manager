@@ -1,0 +1,63 @@
+.class public final Ll/۟ۡ۟;
+.super Ljava/io/OutputStream;
+.source "51WE"
+
+
+# instance fields
+.field public final synthetic ۗ:Ljava/io/OutputStream;
+
+.field public final synthetic ᩹:Ll/ۙۡ۟;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۙۡ۟;Ljava/io/OutputStream;)V
+    .registers 3
+
+    iput-object p1, p0, Ll/۟ۡ۟;->᩹:Ll/ۙۡ۟;
+
+    iput-object p2, p0, Ll/۟ۡ۟;->ۗ:Ljava/io/OutputStream;
+
+    invoke-direct {p0}, Ljava/io/OutputStream;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final write(I)V
+    .registers 3
+
+    iget-object v0, p0, Ll/۟ۡ۟;->ۗ:Ljava/io/OutputStream;
+
+    invoke-virtual {v0, p1}, Ljava/io/OutputStream;->write(I)V
+
+    iget-object p1, p0, Ll/۟ۡ۟;->᩹:Ll/ۙۡ۟;
+
+    invoke-static {p1}, Ll/ۙۡ۟;->֫(Ll/ۙۡ۟;)Ll/᩵ۡ۟;
+
+    move-result-object p1
+
+    const/4 v0, 0x1
+
+    invoke-virtual {p1, v0}, Ll/᩵ۡ۟;->֫(I)V
+
+    return-void
+.end method
+
+.method public final write([BII)V
+    .registers 5
+
+    iget-object v0, p0, Ll/۟ۡ۟;->ۗ:Ljava/io/OutputStream;
+
+    invoke-virtual {v0, p1, p2, p3}, Ljava/io/OutputStream;->write([BII)V
+
+    iget-object p1, p0, Ll/۟ۡ۟;->᩹:Ll/ۙۡ۟;
+
+    invoke-static {p1}, Ll/ۙۡ۟;->֫(Ll/ۙۡ۟;)Ll/᩵ۡ۟;
+
+    move-result-object p1
+
+    invoke-virtual {p1, p3}, Ll/᩵ۡ۟;->֫(I)V
+
+    return-void
+.end method

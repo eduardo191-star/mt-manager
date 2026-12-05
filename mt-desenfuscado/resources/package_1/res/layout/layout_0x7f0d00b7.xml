@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<ScrollView android:layout_width="fill_parent"
+            android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <LinearLayout android:orientation="vertical"
+                android:paddingLeft="?attr/attr_0x7f04018a"
+                android:paddingRight="?attr/attr_0x7f04018a"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+    <LinearLayout android:orientation="horizontal"
+                  android:layout_width="fill_parent"
+                  android:layout_height="wrap_content">
+      <TextView android:ellipsize="end"
+                android:gravity="start"
+                android:id="@id/title"
+                android:paddingTop="@dimen/dimen_0x7f070025"
+                android:paddingBottom="10.0dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/string_0x7f12043e"
+                android:singleLine="true"
+                android:layout_weight="1.0"
+                android:textAlignment="viewStart"
+                style="?android:attr/windowTitleStyle" />
+      <RadioButton android:id="@id/id_0x7f0a04ce"
+                   android:layout_width="wrap_content"
+                   android:layout_height="fill_parent"
+                   android:layout_marginTop="@dimen/dimen_0x7f070025"
+                   android:layout_marginBottom="10.0dp"
+                   android:checked="true"
+                   android:text="JKS" />
+      <RadioButton android:id="@id/id_0x7f0a04c2"
+                   android:layout_width="wrap_content"
+                   android:layout_height="fill_parent"
+                   android:layout_marginTop="@dimen/dimen_0x7f070025"
+                   android:layout_marginBottom="10.0dp"
+                   android:text="BKS"
+                   android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+    <l.۫ۤ۟ android:id="@id/id_0x7f0a046d"
+           android:layout_width="fill_parent"
+           android:layout_height="wrap_content">
+      <l.᩻ۤ۟ android:layout_width="fill_parent"
+             android:layout_height="wrap_content"
+             android:hint="@string/string_0x7f120519"
+             android:singleLine="true">
+        <requestFocus />
+      </l.᩻ۤ۟>
+    </l.۫ۤ۟>
+    <l.۫ۤ۟ android:id="@id/id_0x7f0a0068"
+           android:layout_width="fill_parent"
+           android:layout_height="wrap_content">
+      <l.᩻ۤ۟ android:layout_width="fill_parent"
+             android:layout_height="wrap_content"
+             android:hint="@string/string_0x7f12050d"
+             android:singleLine="true" />
+    </l.۫ۤ۟>
+    <l.۫ۤ۟ android:id="@id/id_0x7f0a0069"
+           android:layout_width="fill_parent"
+           android:layout_height="wrap_content">
+      <l.᩻ۤ۟ android:layout_width="fill_parent"
+             android:layout_height="wrap_content"
+             android:hint="@string/string_0x7f12050e"
+             android:singleLine="true" />
+    </l.۫ۤ۟>
+    <l.۠ܰ android:id="@id/id_0x7f0a03f2"
+          android:layout_width="fill_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="2.0dp"
+          android:text="@string/string_0x7f1207f3" />
+    <LinearLayout android:orientation="vertical"
+                  android:id="@id/more"
+                  android:visibility="gone"
+                  android:layout_width="fill_parent"
+                  android:layout_height="wrap_content"
+                  android:layout_marginTop="5.0dp">
+      <l.۫ۤ۟ android:id="@id/id_0x7f0a06c2"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content">
+        <l.᩻ۤ۟ android:layout_width="fill_parent"
+               android:layout_height="wrap_content"
+               android:text="25"
+               android:hint="@string/string_0x7f12051b"
+               android:singleLine="true"
+               android:inputType="number" />
+      </l.۫ۤ۟>
+      <l.۫ۤ۟ android:id="@id/id_0x7f0a0418"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content">
+        <l.᩻ۤ۟ android:layout_width="fill_parent"
+               android:layout_height="wrap_content"
+               android:hint="@string/string_0x7f120516"
+               android:singleLine="true" />
+      </l.۫ۤ۟>
+      <l.۫ۤ۟ android:id="@id/id_0x7f0a045b"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content">
+        <l.᩻ۤ۟ android:layout_width="fill_parent"
+               android:layout_height="wrap_content"
+               android:hint="@string/string_0x7f120518"
+               android:singleLine="true" />
+      </l.۫ۤ۟>
+      <l.۫ۤ۟ android:id="@id/id_0x7f0a045a"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content">
+        <l.᩻ۤ۟ android:layout_width="fill_parent"
+               android:layout_height="wrap_content"
+               android:hint="@string/string_0x7f120517"
+               android:singleLine="true" />
+      </l.۫ۤ۟>
+      <l.۫ۤ۟ android:id="@id/id_0x7f0a0105"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content">
+        <l.᩻ۤ۟ android:layout_width="fill_parent"
+               android:layout_height="wrap_content"
+               android:hint="@string/string_0x7f120510"
+               android:singleLine="true" />
+      </l.۫ۤ۟>
+      <l.۫ۤ۟ android:id="@id/id_0x7f0a04b5"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content">
+        <l.᩻ۤ۟ android:layout_width="fill_parent"
+               android:layout_height="wrap_content"
+               android:hint="@string/string_0x7f12051a"
+               android:singleLine="true" />
+      </l.۫ۤ۟>
+      <l.۫ۤ۟ android:id="@id/id_0x7f0a0123"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content">
+        <l.᩻ۤ۟ android:layout_width="fill_parent"
+               android:layout_height="wrap_content"
+               android:hint="@string/string_0x7f120511"
+               android:singleLine="true"
+               android:maxLength="2" />
+      </l.۫ۤ۟>
+    </LinearLayout>
+  </LinearLayout>
+</ScrollView>

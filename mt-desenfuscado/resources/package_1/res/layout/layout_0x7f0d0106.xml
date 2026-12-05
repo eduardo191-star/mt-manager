@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<ScrollView android:layout_width="fill_parent"
+            android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <LinearLayout android:orientation="vertical"
+                android:paddingLeft="?attr/attr_0x7f04018a"
+                android:paddingRight="?attr/attr_0x7f04018a"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+    <TextView android:ellipsize="end"
+              android:gravity="start"
+              android:id="@id/title"
+              android:paddingTop="@dimen/dimen_0x7f070025"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content"
+              android:text="@string/string_0x7f120793"
+              android:singleLine="true"
+              android:textAlignment="viewStart"
+              style="?android:attr/windowTitleStyle" />
+    <RadioGroup android:paddingTop="12.0dp"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+      <RadioButton android:id="@id/radioButton3"
+                   android:visibility="gone"
+                   android:layout_width="fill_parent"
+                   android:layout_height="wrap_content"
+                   android:text="@string/string_0x7f12037b"
+                   style="@style/style_0x7f130025" />
+      <RadioButton android:id="@id/id_0x7f0a04c5"
+                   android:layout_width="fill_parent"
+                   android:layout_height="wrap_content"
+                   android:text="@string/string_0x7f12037a"
+                   style="@style/style_0x7f130025" />
+      <RadioButton android:id="@id/id_0x7f0a04c6"
+                   android:layout_width="fill_parent"
+                   android:layout_height="wrap_content"
+                   android:checked="true"
+                   android:text="@string/string_0x7f12036f"
+                   style="@style/style_0x7f130025" />
+    </RadioGroup>
+    <l.᩻ۤ۟ android:id="@id/id_0x7f0a0185"
+           android:layout_width="fill_parent"
+           android:layout_height="wrap_content"
+           android:inputType="text" />
+    <CheckBox android:id="@id/id_0x7f0a00e1"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content"
+              android:text="@string/string_0x7f120379" />
+    <CheckBox android:id="@id/checkBox2"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" />
+  </LinearLayout>
+</ScrollView>

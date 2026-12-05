@@ -1,0 +1,118 @@
+.class public Lorg/simpleframework/xml/stream/MyPullProvider;
+.super Ljava/lang/Object;
+.source "MyPullProvider.java"
+
+# interfaces
+.implements Lorg/simpleframework/xml/stream/Provider;
+
+
+# instance fields
+.field public final factory:Lorg/xmlpull/v1/XmlPullParserFactory;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {}, Lorg/xmlpull/v1/XmlPullParserFactory;->newInstance()Lorg/xmlpull/v1/XmlPullParserFactory;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lorg/simpleframework/xml/stream/MyPullProvider;->factory:Lorg/xmlpull/v1/XmlPullParserFactory;
+
+    const/4 v1, 0x1
+
+    invoke-virtual {v0, v1}, Lorg/xmlpull/v1/XmlPullParserFactory;->setNamespaceAware(Z)V
+
+    const-string v2, "http://xmlpull.org/v1/doc/features.html#relaxed"
+
+    invoke-virtual {v0, v2, v1}, Lorg/xmlpull/v1/XmlPullParserFactory;->setFeature(Ljava/lang/String;Z)V
+
+    return-void
+.end method
+
+.method public static inject()V
+    .registers 3
+
+    :try_start_0
+    const-class v0, Lorg/simpleframework/xml/stream/NodeBuilder;
+
+    const-string v1, "PROVIDER"
+
+    invoke-virtual {v0, v1}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+
+    move-result-object v0
+
+    const/4 v1, 0x1
+
+    invoke-virtual {v0, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+
+    new-instance v1, Lorg/simpleframework/xml/stream/MyPullProvider;
+
+    invoke-direct {v1}, Lorg/simpleframework/xml/stream/MyPullProvider;-><init>()V
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v2, v1}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
+    :try_end_15
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_15} :catch_16
+
+    return-void
+
+    :catch_16
+    move-exception v0
+
+    new-instance v1, Ljava/lang/RuntimeException;
+
+    invoke-direct {v1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw v1
+.end method
+
+
+# virtual methods
+.method public provide(Ljava/io/InputStream;)Lorg/simpleframework/xml/stream/EventReader;
+    .registers 4
+
+    iget-object v0, p0, Lorg/simpleframework/xml/stream/MyPullProvider;->factory:Lorg/xmlpull/v1/XmlPullParserFactory;
+
+    invoke-virtual {v0}, Lorg/xmlpull/v1/XmlPullParserFactory;->newPullParser()Lorg/xmlpull/v1/XmlPullParser;
+
+    move-result-object v0
+
+    if-eqz p1, :cond_c
+
+    const/4 v1, 0x0
+
+    invoke-interface {v0, p1, v1}, Lorg/xmlpull/v1/XmlPullParser;->setInput(Ljava/io/InputStream;Ljava/lang/String;)V
+
+    :cond_c
+    new-instance p1, Lorg/simpleframework/xml/stream/PullReader;
+
+    invoke-direct {p1, v0}, Lorg/simpleframework/xml/stream/PullReader;-><init>(Lorg/xmlpull/v1/XmlPullParser;)V
+
+    return-object p1
+.end method
+
+.method public provide(Ljava/io/Reader;)Lorg/simpleframework/xml/stream/EventReader;
+    .registers 3
+
+    iget-object v0, p0, Lorg/simpleframework/xml/stream/MyPullProvider;->factory:Lorg/xmlpull/v1/XmlPullParserFactory;
+
+    invoke-virtual {v0}, Lorg/xmlpull/v1/XmlPullParserFactory;->newPullParser()Lorg/xmlpull/v1/XmlPullParser;
+
+    move-result-object v0
+
+    if-eqz p1, :cond_b
+
+    invoke-interface {v0, p1}, Lorg/xmlpull/v1/XmlPullParser;->setInput(Ljava/io/Reader;)V
+
+    :cond_b
+    new-instance p1, Lorg/simpleframework/xml/stream/PullReader;
+
+    invoke-direct {p1, v0}, Lorg/simpleframework/xml/stream/PullReader;-><init>(Lorg/xmlpull/v1/XmlPullParser;)V
+
+    return-object p1
+.end method

@@ -1,0 +1,18 @@
+.class public final synthetic Ll/᩵֡֡;
+.super Ljava/lang/Object;
+.source "O7SL"
+
+# interfaces
+.implements Ljava/security/PrivilegedExceptionAction;
+
+
+# virtual methods
+.method public final run()Ljava/lang/Object;
+    .registers 2
+
+    invoke-static {}, Ll/ܶ֡֡;->֫()Lsun/misc/Unsafe;
+
+    move-result-object v0
+
+    return-object v0
+.end method

@@ -1,0 +1,86 @@
+.class public Lcom/amazonaws/util/AWSRequestMetrics;
+.super Ljava/lang/Object;
+.source "AWSRequestMetrics.java"
+
+
+# annotations
+.annotation runtime Ljava/lang/Deprecated;
+.end annotation
+
+
+# instance fields
+.field public final ֫:Lcom/amazonaws/util/TimingInfo;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 5
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Lcom/amazonaws/util/TimingInfo;
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    invoke-static {}, Ljava/lang/System;->nanoTime()J
+
+    move-result-wide v1
+
+    const/4 v3, 0x0
+
+    invoke-direct {v0, v1, v2, v3}, Lcom/amazonaws/util/TimingInfo;-><init>(JLjava/lang/Long;)V
+
+    iput-object v0, p0, Lcom/amazonaws/util/AWSRequestMetrics;->֫:Lcom/amazonaws/util/TimingInfo;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/amazonaws/util/TimingInfo;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/amazonaws/util/AWSRequestMetrics;->֫:Lcom/amazonaws/util/TimingInfo;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public ֨(Lcom/amazonaws/util/AWSRequestMetrics$Field;)V
+    .registers 2
+
+    return-void
+.end method
+
+.method public final ֫()Lcom/amazonaws/util/TimingInfo;
+    .registers 2
+
+    iget-object v0, p0, Lcom/amazonaws/util/AWSRequestMetrics;->֫:Lcom/amazonaws/util/TimingInfo;
+
+    return-object v0
+.end method
+
+.method public ֫(Lcom/amazonaws/util/AWSRequestMetrics$Field;)V
+    .registers 2
+
+    return-void
+.end method
+
+.method public ֫(Lcom/amazonaws/util/AWSRequestMetrics$Field;J)V
+    .registers 4
+
+    return-void
+.end method
+
+.method public ֫(Lcom/amazonaws/util/AWSRequestMetrics$Field;Ljava/io/Serializable;)V
+    .registers 3
+
+    return-void
+.end method
+
+.method public ۡ(Lcom/amazonaws/util/AWSRequestMetrics$Field;)V
+    .registers 2
+
+    return-void
+.end method

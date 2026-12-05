@@ -1,0 +1,113 @@
+.class public final synthetic Ll/᩵۫۟;
+.super Ljava/lang/Object;
+.source "61L9"
+
+# interfaces
+.implements Landroid/view/View$OnLayoutChangeListener;
+
+
+# instance fields
+.field public final synthetic ۗ:F
+
+.field public final synthetic ᩹:Landroid/widget/TextView;
+
+
+# direct methods
+.method public synthetic constructor <init>(Landroid/widget/TextView;F)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩵۫۟;->᩹:Landroid/widget/TextView;
+
+    iput p2, p0, Ll/᩵۫۟;->ۗ:F
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onLayoutChange(Landroid/view/View;IIIIIIII)V
+    .registers 10
+
+    sget p1, Ll/ۤ۫۟;->ܽ֨:I
+
+    sub-int/2addr p4, p2
+
+    iget-object p1, p0, Ll/᩵۫۟;->᩹:Landroid/widget/TextView;
+
+    invoke-virtual {p1}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
+
+    move-result-object p2
+
+    invoke-interface {p2}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    new-instance p3, Landroid/text/TextPaint;
+
+    invoke-virtual {p1}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
+
+    move-result-object p5
+
+    invoke-direct {p3, p5}, Landroid/text/TextPaint;-><init>(Landroid/graphics/Paint;)V
+
+    const/high16 p5, 0x41700000    # 15.0f
+
+    invoke-static {p5}, Ll/ᩳ֫۬;->ۡ(F)I
+
+    move-result p5
+
+    int-to-float p5, p5
+
+    iget p6, p0, Ll/᩵۫۟;->ۗ:F
+
+    invoke-virtual {p3, p6}, Landroid/graphics/Paint;->setTextSize(F)V
+
+    invoke-virtual {p3, p2}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    move-result p7
+
+    int-to-float p4, p4
+
+    cmpl-float p7, p7, p4
+
+    if-lez p7, :cond_47
+
+    :cond_2b
+    const/high16 p7, 0x3f800000    # 1.0f
+
+    sub-float/2addr p6, p7
+
+    invoke-virtual {p3, p6}, Landroid/graphics/Paint;->setTextSize(F)V
+
+    invoke-virtual {p3, p2}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    move-result p7
+
+    cmpl-float p7, p7, p4
+
+    if-lez p7, :cond_3d
+
+    cmpl-float p7, p6, p5
+
+    if-gtz p7, :cond_2b
+
+    :cond_3d
+    cmpg-float p2, p6, p5
+
+    if-gez p2, :cond_42
+
+    goto :goto_43
+
+    :cond_42
+    move p5, p6
+
+    :goto_43
+    const/4 p2, 0x0
+
+    invoke-virtual {p1, p2, p5}, Landroid/widget/TextView;->setTextSize(IF)V
+
+    :cond_47
+    return-void
+.end method

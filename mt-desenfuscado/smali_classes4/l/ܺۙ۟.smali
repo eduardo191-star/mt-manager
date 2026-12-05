@@ -1,0 +1,27 @@
+.class public Ll/ܺۙ۟;
+.super Ljava/lang/Object;
+.source "M5FD"
+
+
+# annotations
+.annotation runtime Ll/ۖ۟۟;
+    type = .enum Ll/ܺ۟۟;->ܽ:Ll/ܺ۟۟;
+.end annotation
+
+
+# instance fields
+.field public ֫:Ljava/lang/String;
+    .annotation runtime Ll/ܽ۟۟;
+        type = .enum Ll/ܺ۟۟;->۠:Ll/ܺ۟۟;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

@@ -1,0 +1,86 @@
+.class public Lcom/amazonaws/mobileconnectors/s3/transferutility/UploadPartTask$UploadPartTaskProgressListener;
+.super Ljava/lang/Object;
+.source "UploadPartTask.java"
+
+# interfaces
+.implements Lcom/amazonaws/event/ProgressListener;
+
+
+# instance fields
+.field public final synthetic ֨:Lcom/amazonaws/mobileconnectors/s3/transferutility/UploadPartTask;
+
+.field public ֫:J
+
+.field public final ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/UploadTask$UploadTaskProgressListener;
+
+
+# direct methods
+.method public constructor <init>(Lcom/amazonaws/mobileconnectors/s3/transferutility/UploadPartTask;Lcom/amazonaws/mobileconnectors/s3/transferutility/UploadTask$UploadTaskProgressListener;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/UploadPartTask$UploadPartTaskProgressListener;->֨:Lcom/amazonaws/mobileconnectors/s3/transferutility/UploadPartTask;
+
+    iput-object p2, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/UploadPartTask$UploadPartTaskProgressListener;->ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/UploadTask$UploadTaskProgressListener;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Lcom/amazonaws/event/ProgressEvent;)V
+    .registers 6
+
+    const/16 v0, 0x20
+
+    invoke-virtual {p1}, Lcom/amazonaws/event/ProgressEvent;->֨()I
+
+    move-result v1
+
+    if-ne v0, v1, :cond_16
+
+    invoke-static {}, Lcom/amazonaws/mobileconnectors/s3/transferutility/UploadPartTask;->֫()Lcom/amazonaws/logging/Log;
+
+    move-result-object p1
+
+    const-string v0, "Reset Event triggered. Resetting the bytesCurrent to 0."
+
+    invoke-interface {p1, v0}, Lcom/amazonaws/logging/Log;->֨(Ljava/lang/String;)V
+
+    const-wide/16 v0, 0x0
+
+    iput-wide v0, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/UploadPartTask$UploadPartTaskProgressListener;->֫:J
+
+    goto :goto_1f
+
+    :cond_16
+    iget-wide v0, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/UploadPartTask$UploadPartTaskProgressListener;->֫:J
+
+    invoke-virtual {p1}, Lcom/amazonaws/event/ProgressEvent;->֫()J
+
+    move-result-wide v2
+
+    add-long/2addr v2, v0
+
+    iput-wide v2, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/UploadPartTask$UploadPartTaskProgressListener;->֫:J
+
+    :goto_1f
+    iget-object p1, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/UploadPartTask$UploadPartTaskProgressListener;->֨:Lcom/amazonaws/mobileconnectors/s3/transferutility/UploadPartTask;
+
+    invoke-static {p1}, Lcom/amazonaws/mobileconnectors/s3/transferutility/UploadPartTask;->֫(Lcom/amazonaws/mobileconnectors/s3/transferutility/UploadPartTask;)Lcom/amazonaws/services/s3/model/UploadPartRequest;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lcom/amazonaws/services/s3/model/UploadPartRequest;->ۨ()I
+
+    move-result p1
+
+    iget-wide v0, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/UploadPartTask$UploadPartTaskProgressListener;->֫:J
+
+    iget-object v2, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/UploadPartTask$UploadPartTaskProgressListener;->ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/UploadTask$UploadTaskProgressListener;
+
+    invoke-virtual {v2, p1, v0, v1}, Lcom/amazonaws/mobileconnectors/s3/transferutility/UploadTask$UploadTaskProgressListener;->֫(IJ)V
+
+    return-void
+.end method

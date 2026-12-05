@@ -1,0 +1,28 @@
+.class public final synthetic Ll/ۧۚۡ;
+.super Ljava/lang/Object;
+.source "Z6QT"
+
+# interfaces
+.implements Ljava/util/Comparator;
+
+
+# virtual methods
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .registers 4
+
+    check-cast p1, [I
+
+    check-cast p2, [I
+
+    const/4 v0, 0x0
+
+    aget p1, p1, v0
+
+    aget p2, p2, v0
+
+    invoke-static {p1, p2}, Ljava/lang/Integer;->compare(II)I
+
+    move-result p1
+
+    return p1
+.end method

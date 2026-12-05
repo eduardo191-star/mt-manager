@@ -1,0 +1,277 @@
+.class public final Ll/֨ۜ᩺;
+.super Ljava/io/PushbackInputStream;
+.source "H4SF"
+
+# interfaces
+.implements Ll/᩷ᩳ᩻;
+
+
+# static fields
+.field public static final ۗ:[B
+
+.field public static final ᩴ:Z
+
+
+# instance fields
+.field public ᩹:I
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 2
+
+    invoke-static {}, Ljava/lang/System;->lineSeparator()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "\r\n"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    sput-boolean v0, Ll/֨ۜ᩺;->ᩴ:Z
+
+    invoke-static {}, Ljava/lang/System;->lineSeparator()Ljava/lang/String;
+
+    move-result-object v0
+
+    sget-object v1, Ljava/nio/charset/StandardCharsets;->US_ASCII:Ljava/nio/charset/Charset;
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+
+    move-result-object v0
+
+    sput-object v0, Ll/֨ۜ᩺;->ۗ:[B
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/io/BufferedInputStream;)V
+    .registers 3
+
+    sget-object v0, Ll/֨ۜ᩺;->ۗ:[B
+
+    array-length v0, v0
+
+    add-int/lit8 v0, v0, 0x1
+
+    invoke-direct {p0, p1, v0}, Ljava/io/PushbackInputStream;-><init>(Ljava/io/InputStream;I)V
+
+    return-void
+.end method
+
+.method private readInt()I
+    .registers 4
+
+    invoke-super {p0}, Ljava/io/PushbackInputStream;->read()I
+
+    move-result v0
+
+    const/16 v1, 0xd
+
+    if-ne v0, v1, :cond_26
+
+    invoke-super {p0}, Ljava/io/PushbackInputStream;->read()I
+
+    move-result v0
+
+    const/16 v2, 0xa
+
+    if-eq v0, v2, :cond_17
+
+    const/4 v2, -0x1
+
+    if-eq v0, v2, :cond_16
+
+    invoke-virtual {p0, v0}, Ljava/io/PushbackInputStream;->unread(I)V
+
+    :cond_16
+    return v1
+
+    :cond_17
+    sget-object v0, Ll/֨ۜ᩺;->ۗ:[B
+
+    invoke-virtual {p0, v0}, Ljava/io/PushbackInputStream;->unread([B)V
+
+    invoke-super {p0}, Ljava/io/PushbackInputStream;->read()I
+
+    move-result v0
+
+    iget v1, p0, Ll/֨ۜ᩺;->᩹:I
+
+    add-int/lit8 v1, v1, -0x1
+
+    iput v1, p0, Ll/֨ۜ᩺;->᩹:I
+
+    :cond_26
+    return v0
+.end method
+
+
+# virtual methods
+.method public final available()I
+    .registers 3
+
+    iget-object v0, p0, Ljava/io/PushbackInputStream;->in:Ljava/io/InputStream;
+
+    if-eqz v0, :cond_12
+
+    iget-object v0, p0, Ljava/io/PushbackInputStream;->buf:[B
+
+    array-length v0, v0
+
+    iget v1, p0, Ljava/io/PushbackInputStream;->pos:I
+
+    sub-int/2addr v0, v1
+
+    iget-object v1, p0, Ljava/io/PushbackInputStream;->in:Ljava/io/InputStream;
+
+    invoke-virtual {v1}, Ljava/io/InputStream;->available()I
+
+    move-result v1
+
+    add-int/2addr v1, v0
+
+    return v1
+
+    :cond_12
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Stream closed"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final read()I
+    .registers 2
+
+    sget-boolean v0, Ll/֨ۜ᩺;->ᩴ:Z
+
+    if-eqz v0, :cond_9
+
+    invoke-super {p0}, Ljava/io/PushbackInputStream;->read()I
+
+    move-result v0
+
+    return v0
+
+    :cond_9
+    invoke-direct {p0}, Ll/֨ۜ᩺;->readInt()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final read([B)I
+    .registers 4
+
+    const/4 v0, 0x0
+
+    array-length v1, p1
+
+    invoke-virtual {p0, p1, v0, v1}, Ll/֨ۜ᩺;->read([BII)I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final read([BII)I
+    .registers 8
+
+    sget-boolean v0, Ll/֨ۜ᩺;->ᩴ:Z
+
+    if-eqz v0, :cond_9
+
+    invoke-super {p0, p1, p2, p3}, Ljava/io/PushbackInputStream;->read([BII)I
+
+    move-result p1
+
+    return p1
+
+    :cond_9
+    const/4 v0, 0x1
+
+    if-ge p3, v0, :cond_e
+
+    const/4 p1, 0x0
+
+    return p1
+
+    :cond_e
+    invoke-virtual {p0}, Ll/֨ۜ᩺;->available()I
+
+    move-result v1
+
+    invoke-static {p3, v1}, Ljava/lang/Math;->min(II)I
+
+    move-result p3
+
+    iput p3, p0, Ll/֨ۜ᩺;->᩹:I
+
+    if-ge p3, v0, :cond_1c
+
+    iput v0, p0, Ll/֨ۜ᩺;->᩹:I
+
+    :cond_1c
+    invoke-direct {p0}, Ll/֨ۜ᩺;->readInt()I
+
+    move-result p3
+
+    const/4 v1, -0x1
+
+    if-ne p3, v1, :cond_24
+
+    return v1
+
+    :cond_24
+    move v2, p2
+
+    :goto_25
+    add-int/lit8 v3, v2, 0x1
+
+    int-to-byte p3, p3
+
+    aput-byte p3, p1, v2
+
+    iget p3, p0, Ll/֨ۜ᩺;->᩹:I
+
+    sub-int/2addr p3, v0
+
+    iput p3, p0, Ll/֨ۜ᩺;->᩹:I
+
+    if-lez p3, :cond_3a
+
+    invoke-direct {p0}, Ll/֨ۜ᩺;->readInt()I
+
+    move-result p3
+
+    if-ne p3, v1, :cond_38
+
+    goto :goto_3a
+
+    :cond_38
+    move v2, v3
+
+    goto :goto_25
+
+    :cond_3a
+    :goto_3a
+    sub-int/2addr v3, p2
+
+    return v3
+.end method
+
+.method public synthetic transferTo(Ljava/io/OutputStream;)J
+    .registers 4
+
+    invoke-static {p0, p1}, Ll/ܺᩳ᩻;->transferTo(Ljava/io/InputStream;Ljava/io/OutputStream;)J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method

@@ -1,0 +1,687 @@
+.class public Ll/᩺ۙ᩸;
+.super Ljava/lang/Object;
+.source "N673"
+
+
+# static fields
+.field public static final a:Ll/֡۫᩸;
+
+.field public static final b:Ll/᩻᩵᩸;
+
+.field public static final c:Ll/᩺ۙ᩸;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 4
+
+    new-instance v0, Ll/֡۫᩸;
+
+    const/high16 v1, 0x3f400000    # 0.75f
+
+    const/4 v2, 0x2
+
+    const/16 v3, 0x10
+
+    invoke-direct {v0, v3, v1, v2}, Ll/֡۫᩸;-><init>(IFI)V
+
+    sput-object v0, Ll/᩺ۙ᩸;->a:Ll/֡۫᩸;
+
+    new-instance v0, Ll/᩻᩵᩸;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Ll/᩺ۙ᩸;->b:Ll/᩻᩵᩸;
+
+    new-instance v0, Ll/᩺ۙ᩸;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Ll/᩺ۙ᩸;->c:Ll/᩺ۙ᩸;
+
+    return-void
+.end method
+
+.method public static a(Ll/۬ܶ᩸;Ljava/util/Locale;)Ljava/lang/Object;
+    .registers 19
+
+    move-object/from16 v0, p0
+
+    move-object/from16 v1, p1
+
+    new-instance v2, Ljava/util/AbstractMap$SimpleImmutableEntry;
+
+    invoke-direct {v2, v0, v1}, Ljava/util/AbstractMap$SimpleImmutableEntry;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    sget-object v3, Ll/᩺ۙ᩸;->a:Ll/֡۫᩸;
+
+    invoke-interface {v3, v2}, Ljava/util/concurrent/ConcurrentMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v4
+
+    if-nez v4, :cond_1f7
+
+    new-instance v4, Ljava/util/HashMap;
+
+    invoke-direct {v4}, Ljava/util/HashMap;-><init>()V
+
+    sget-object v5, Ll/᩷᩵᩸;->ERA:Ll/᩷᩵᩸;
+
+    const/4 v6, 0x0
+
+    if-ne v0, v5, :cond_77
+
+    invoke-static/range {p1 .. p1}, Ljava/text/DateFormatSymbols;->getInstance(Ljava/util/Locale;)Ljava/text/DateFormatSymbols;
+
+    move-result-object v0
+
+    new-instance v1, Ljava/util/HashMap;
+
+    invoke-direct {v1}, Ljava/util/HashMap;-><init>()V
+
+    new-instance v5, Ljava/util/HashMap;
+
+    invoke-direct {v5}, Ljava/util/HashMap;-><init>()V
+
+    invoke-virtual {v0}, Ljava/text/DateFormatSymbols;->getEras()[Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v7, 0x0
+
+    :goto_2e
+    array-length v8, v0
+
+    if-ge v7, v8, :cond_5b
+
+    aget-object v8, v0, v7
+
+    invoke-virtual {v8}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v8
+
+    if-nez v8, :cond_58
+
+    int-to-long v8, v7
+
+    invoke-static {v8, v9}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v10
+
+    aget-object v11, v0, v7
+
+    invoke-virtual {v1, v10, v11}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-static {v8, v9}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v8
+
+    aget-object v9, v0, v7
+
+    invoke-virtual {v9, v6}, Ljava/lang/String;->codePointAt(I)I
+
+    move-result v10
+
+    invoke-static {v10}, Ljava/lang/Character;->charCount(I)I
+
+    move-result v10
+
+    invoke-virtual {v9, v6, v10}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-virtual {v5, v8, v9}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_58
+    add-int/lit8 v7, v7, 0x1
+
+    goto :goto_2e
+
+    :cond_5b
+    invoke-virtual {v1}, Ljava/util/HashMap;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_70
+
+    sget-object v0, Ll/ۘۙ᩸;->FULL:Ll/ۘۙ᩸;
+
+    invoke-virtual {v4, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object v0, Ll/ۘۙ᩸;->SHORT:Ll/ۘۙ᩸;
+
+    invoke-virtual {v4, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object v0, Ll/ۘۙ᩸;->NARROW:Ll/ۘۙ᩸;
+
+    invoke-virtual {v4, v0, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_70
+    new-instance v0, Ll/᩸ۙ᩸;
+
+    invoke-direct {v0, v4}, Ll/᩸ۙ᩸;-><init>(Ljava/util/Map;)V
+
+    goto/16 :goto_1ef
+
+    :cond_77
+    sget-object v5, Ll/᩷᩵᩸;->MONTH_OF_YEAR:Ll/᩷᩵᩸;
+
+    const-wide/16 v7, 0x1
+
+    if-ne v0, v5, :cond_f1
+
+    invoke-static/range {p1 .. p1}, Ljava/text/DateFormatSymbols;->getInstance(Ljava/util/Locale;)Ljava/text/DateFormatSymbols;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/text/DateFormatSymbols;->getMonths()[Ljava/lang/String;
+
+    move-result-object v0
+
+    array-length v0, v0
+
+    new-instance v5, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v5}, Ljava/util/LinkedHashMap;-><init>()V
+
+    new-instance v9, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v9}, Ljava/util/LinkedHashMap;-><init>()V
+
+    new-instance v10, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v10}, Ljava/util/LinkedHashMap;-><init>()V
+
+    move-wide v11, v7
+
+    :goto_96
+    int-to-long v13, v0
+
+    cmp-long v15, v11, v13
+
+    if-gtz v15, :cond_ca
+
+    const-string v13, "LLLL"
+
+    invoke-static {v11, v12, v13, v1}, Ll/ۤ۟᩸;->i(JLjava/lang/String;Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v13
+
+    invoke-static {v11, v12}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v14
+
+    invoke-interface {v5, v14, v13}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-static {v11, v12}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v14
+
+    invoke-virtual {v13, v6}, Ljava/lang/String;->codePointAt(I)I
+
+    move-result v15
+
+    invoke-static {v15}, Ljava/lang/Character;->charCount(I)I
+
+    move-result v15
+
+    invoke-virtual {v13, v6, v15}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v13
+
+    invoke-interface {v9, v14, v13}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v13, "LLL"
+
+    invoke-static {v11, v12, v13, v1}, Ll/ۤ۟᩸;->i(JLjava/lang/String;Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v13
+
+    invoke-static {v11, v12}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v14
+
+    invoke-interface {v10, v14, v13}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    add-long/2addr v11, v7
+
+    goto :goto_96
+
+    :cond_ca
+    if-lez v0, :cond_ea
+
+    sget-object v0, Ll/ۘۙ᩸;->FULL_STANDALONE:Ll/ۘۙ᩸;
+
+    invoke-virtual {v4, v0, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object v0, Ll/ۘۙ᩸;->NARROW_STANDALONE:Ll/ۘۙ᩸;
+
+    invoke-virtual {v4, v0, v9}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object v0, Ll/ۘۙ᩸;->SHORT_STANDALONE:Ll/ۘۙ᩸;
+
+    invoke-virtual {v4, v0, v10}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object v0, Ll/ۘۙ᩸;->FULL:Ll/ۘۙ᩸;
+
+    invoke-virtual {v4, v0, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object v0, Ll/ۘۙ᩸;->NARROW:Ll/ۘۙ᩸;
+
+    invoke-virtual {v4, v0, v9}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object v0, Ll/ۘۙ᩸;->SHORT:Ll/ۘۙ᩸;
+
+    invoke-virtual {v4, v0, v10}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_ea
+    new-instance v0, Ll/᩸ۙ᩸;
+
+    invoke-direct {v0, v4}, Ll/᩸ۙ᩸;-><init>(Ljava/util/Map;)V
+
+    goto/16 :goto_1ef
+
+    :cond_f1
+    sget-object v5, Ll/᩷᩵᩸;->DAY_OF_WEEK:Ll/᩷᩵᩸;
+
+    if-ne v0, v5, :cond_18e
+
+    invoke-static/range {p1 .. p1}, Ljava/text/DateFormatSymbols;->getInstance(Ljava/util/Locale;)Ljava/text/DateFormatSymbols;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/text/DateFormatSymbols;->getWeekdays()[Ljava/lang/String;
+
+    move-result-object v0
+
+    array-length v0, v0
+
+    new-instance v5, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v5}, Ljava/util/LinkedHashMap;-><init>()V
+
+    new-instance v9, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v9}, Ljava/util/LinkedHashMap;-><init>()V
+
+    new-instance v10, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v10}, Ljava/util/LinkedHashMap;-><init>()V
+
+    sget-object v11, Ljava/util/Locale;->SIMPLIFIED_CHINESE:Ljava/util/Locale;
+
+    if-eq v1, v11, :cond_118
+
+    sget-object v11, Ljava/util/Locale;->TRADITIONAL_CHINESE:Ljava/util/Locale;
+
+    if-ne v1, v11, :cond_116
+
+    goto :goto_118
+
+    :cond_116
+    const/4 v11, 0x0
+
+    goto :goto_119
+
+    :cond_118
+    :goto_118
+    const/4 v11, 0x1
+
+    :goto_119
+    move-wide v12, v7
+
+    :goto_11a
+    int-to-long v14, v0
+
+    cmp-long v16, v12, v14
+
+    if-gtz v16, :cond_168
+
+    const-string v14, "cccc"
+
+    invoke-static {v12, v13, v14, v1}, Ll/ۤ۟᩸;->h(JLjava/lang/String;Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v14
+
+    invoke-static {v12, v13}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v15
+
+    invoke-interface {v5, v15, v14}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-static {v12, v13}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v15
+
+    if-eqz v11, :cond_148
+
+    invoke-virtual {v14}, Ljava/lang/String;->length()I
+
+    move-result v7
+
+    invoke-virtual {v14, v7}, Ljava/lang/String;->codePointBefore(I)I
+
+    move-result v7
+
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v8, v7}, Ljava/lang/StringBuilder;->appendCodePoint(I)Ljava/lang/StringBuilder;
+
+    move-result-object v7
+
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v7
+
+    goto :goto_154
+
+    :cond_148
+    invoke-virtual {v14, v6}, Ljava/lang/String;->codePointAt(I)I
+
+    move-result v7
+
+    invoke-static {v7}, Ljava/lang/Character;->charCount(I)I
+
+    move-result v7
+
+    invoke-virtual {v14, v6, v7}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v7
+
+    :goto_154
+    invoke-interface {v9, v15, v7}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v7, "ccc"
+
+    invoke-static {v12, v13, v7, v1}, Ll/ۤ۟᩸;->h(JLjava/lang/String;Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v7
+
+    invoke-static {v12, v13}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v8
+
+    invoke-interface {v10, v8, v7}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-wide/16 v7, 0x1
+
+    add-long/2addr v12, v7
+
+    goto :goto_11a
+
+    :cond_168
+    if-lez v0, :cond_188
+
+    sget-object v0, Ll/ۘۙ᩸;->FULL_STANDALONE:Ll/ۘۙ᩸;
+
+    invoke-virtual {v4, v0, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object v0, Ll/ۘۙ᩸;->NARROW_STANDALONE:Ll/ۘۙ᩸;
+
+    invoke-virtual {v4, v0, v9}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object v0, Ll/ۘۙ᩸;->SHORT_STANDALONE:Ll/ۘۙ᩸;
+
+    invoke-virtual {v4, v0, v10}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object v0, Ll/ۘۙ᩸;->FULL:Ll/ۘۙ᩸;
+
+    invoke-virtual {v4, v0, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object v0, Ll/ۘۙ᩸;->NARROW:Ll/ۘۙ᩸;
+
+    invoke-virtual {v4, v0, v9}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object v0, Ll/ۘۙ᩸;->SHORT:Ll/ۘۙ᩸;
+
+    invoke-virtual {v4, v0, v10}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_188
+    new-instance v0, Ll/᩸ۙ᩸;
+
+    invoke-direct {v0, v4}, Ll/᩸ۙ᩸;-><init>(Ljava/util/Map;)V
+
+    goto :goto_1ef
+
+    :cond_18e
+    sget-object v5, Ll/᩷᩵᩸;->AMPM_OF_DAY:Ll/᩷᩵᩸;
+
+    if-ne v0, v5, :cond_1ed
+
+    invoke-static/range {p1 .. p1}, Ljava/text/DateFormatSymbols;->getInstance(Ljava/util/Locale;)Ljava/text/DateFormatSymbols;
+
+    move-result-object v0
+
+    new-instance v1, Ljava/util/HashMap;
+
+    invoke-direct {v1}, Ljava/util/HashMap;-><init>()V
+
+    new-instance v5, Ljava/util/HashMap;
+
+    invoke-direct {v5}, Ljava/util/HashMap;-><init>()V
+
+    invoke-virtual {v0}, Ljava/text/DateFormatSymbols;->getAmPmStrings()[Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v7, 0x0
+
+    :goto_1a5
+    array-length v8, v0
+
+    if-ge v7, v8, :cond_1d2
+
+    aget-object v8, v0, v7
+
+    invoke-virtual {v8}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v8
+
+    if-nez v8, :cond_1cf
+
+    int-to-long v8, v7
+
+    invoke-static {v8, v9}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v10
+
+    aget-object v11, v0, v7
+
+    invoke-virtual {v1, v10, v11}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-static {v8, v9}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v8
+
+    aget-object v9, v0, v7
+
+    invoke-virtual {v9, v6}, Ljava/lang/String;->codePointAt(I)I
+
+    move-result v10
+
+    invoke-static {v10}, Ljava/lang/Character;->charCount(I)I
+
+    move-result v10
+
+    invoke-virtual {v9, v6, v10}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-virtual {v5, v8, v9}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_1cf
+    add-int/lit8 v7, v7, 0x1
+
+    goto :goto_1a5
+
+    :cond_1d2
+    invoke-virtual {v1}, Ljava/util/HashMap;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1e7
+
+    sget-object v0, Ll/ۘۙ᩸;->FULL:Ll/ۘۙ᩸;
+
+    invoke-virtual {v4, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object v0, Ll/ۘۙ᩸;->SHORT:Ll/ۘۙ᩸;
+
+    invoke-virtual {v4, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object v0, Ll/ۘۙ᩸;->NARROW:Ll/ۘۙ᩸;
+
+    invoke-virtual {v4, v0, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_1e7
+    new-instance v0, Ll/᩸ۙ᩸;
+
+    invoke-direct {v0, v4}, Ll/᩸ۙ᩸;-><init>(Ljava/util/Map;)V
+
+    goto :goto_1ef
+
+    :cond_1ed
+    const-string v0, ""
+
+    :goto_1ef
+    invoke-interface {v3, v2, v0}, Ljava/util/concurrent/ConcurrentMap;->putIfAbsent(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-interface {v3, v2}, Ljava/util/concurrent/ConcurrentMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_1f7
+    return-object v4
+.end method
+
+
+# virtual methods
+.method public b(Ll/᩷۟᩸;Ll/۬ܶ᩸;JLl/ۘۙ᩸;Ljava/util/Locale;)Ljava/lang/String;
+    .registers 13
+
+    sget-object v0, Ll/ۙۙ᩸;->c:Ll/ۙۙ᩸;
+
+    if-eq p1, v0, :cond_b
+
+    instance-of p1, p2, Ll/᩷᩵᩸;
+
+    if-nez p1, :cond_9
+
+    goto :goto_b
+
+    :cond_9
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :cond_b
+    :goto_b
+    move-object v0, p0
+
+    move-object v1, p2
+
+    move-wide v2, p3
+
+    move-object v4, p5
+
+    move-object v5, p6
+
+    invoke-virtual/range {v0 .. v5}, Ll/᩺ۙ᩸;->c(Ll/۬ܶ᩸;JLl/ۘۙ᩸;Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public c(Ll/۬ܶ᩸;JLl/ۘۙ᩸;Ljava/util/Locale;)Ljava/lang/String;
+    .registers 6
+
+    invoke-static {p1, p5}, Ll/᩺ۙ᩸;->a(Ll/۬ܶ᩸;Ljava/util/Locale;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    instance-of p5, p1, Ll/᩸ۙ᩸;
+
+    if-eqz p5, :cond_f
+
+    check-cast p1, Ll/᩸ۙ᩸;
+
+    invoke-virtual {p1, p2, p3, p4}, Ll/᩸ۙ᩸;->a(JLl/ۘۙ᩸;)Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_f
+    const/4 p1, 0x0
+
+    return-object p1
+.end method
+
+.method public d(Ll/᩷۟᩸;Ll/۬ܶ᩸;Ll/ۘۙ᩸;Ljava/util/Locale;)Ljava/util/Iterator;
+    .registers 6
+
+    sget-object v0, Ll/ۙۙ᩸;->c:Ll/ۙۙ᩸;
+
+    if-eq p1, v0, :cond_b
+
+    instance-of p1, p2, Ll/᩷᩵᩸;
+
+    if-nez p1, :cond_9
+
+    goto :goto_b
+
+    :cond_9
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :cond_b
+    :goto_b
+    invoke-virtual {p0, p2, p3, p4}, Ll/᩺ۙ᩸;->e(Ll/۬ܶ᩸;Ll/ۘۙ᩸;Ljava/util/Locale;)Ljava/util/Iterator;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public e(Ll/۬ܶ᩸;Ll/ۘۙ᩸;Ljava/util/Locale;)Ljava/util/Iterator;
+    .registers 5
+
+    invoke-static {p1, p3}, Ll/᩺ۙ᩸;->a(Ll/۬ܶ᩸;Ljava/util/Locale;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    instance-of p3, p1, Ll/᩸ۙ᩸;
+
+    const/4 v0, 0x0
+
+    if-eqz p3, :cond_1c
+
+    check-cast p1, Ll/᩸ۙ᩸;
+
+    iget-object p1, p1, Ll/᩸ۙ᩸;->b:Ljava/util/Map;
+
+    check-cast p1, Ljava/util/HashMap;
+
+    invoke-virtual {p1, p2}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/util/List;
+
+    if-eqz p1, :cond_1c
+
+    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_1c
+    return-object v0
+.end method

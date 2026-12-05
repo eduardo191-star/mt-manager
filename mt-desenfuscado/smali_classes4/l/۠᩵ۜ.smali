@@ -1,0 +1,87 @@
+.class public final Ll/۠᩵ۜ;
+.super Ll/᩹ܳۚ;
+.source "F7CM"
+
+
+# instance fields
+.field public ᩴ:Ljava/lang/String;
+
+.field public ᩶:Ll/ܽ֫ۜ;
+
+
+# direct methods
+.method public constructor <init>(Ll/᩵ۡۜ;Ljava/lang/String;)V
+    .registers 4
+
+    sget-object v0, Ll/ܶܳۚ;->᩹֫:Ll/ܶܳۚ;
+
+    invoke-direct {p0, p1, v0}, Ll/᩹ܳۚ;-><init>(Ll/᩵ۡۜ;Ll/ܶܳۚ;)V
+
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Ll/۠᩵ۜ;->᩶:Ll/ܽ֫ۜ;
+
+    iput-object p2, p0, Ll/۠᩵ۜ;->ᩴ:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨()I
+    .registers 2
+
+    const/4 v0, 0x2
+
+    return v0
+.end method
+
+.method public final ֫(Ll/ܺܳۚ;)V
+    .registers 3
+
+    iget-object v0, p0, Ll/۠᩵ۜ;->᩶:Ll/ܽ֫ۜ;
+
+    if-eqz v0, :cond_10
+
+    invoke-super {p0, p1}, Ll/᩹ܳۚ;->֫(Ll/ܺܳۚ;)V
+
+    iget-object v0, p0, Ll/۠᩵ۜ;->᩶:Ll/ܽ֫ۜ;
+
+    iget v0, v0, Ll/ۗۡۜ;->᩹:I
+
+    check-cast p1, Ll/ۨ֫ۜ;
+
+    invoke-virtual {p1, v0}, Ll/ۨ֫ۜ;->ۡ(I)V
+
+    :cond_10
+    return-void
+.end method
+
+.method public final ֫(Ll/᩵ۡۜ;Ljava/util/function/Function;)V
+    .registers 4
+
+    invoke-virtual {p1, p2}, Ll/᩵ۡۜ;->֫(Ljava/util/function/Function;)Ll/ܽ֫ۜ;
+
+    move-result-object p2
+
+    iput-object p2, p0, Ll/۠᩵ۜ;->᩶:Ll/ܽ֫ۜ;
+
+    iget-object v0, p0, Ll/۠᩵ۜ;->ᩴ:Ljava/lang/String;
+
+    if-eqz p2, :cond_f
+
+    iget-object p1, p2, Ll/ܽ֫ۜ;->᩶:Ll/ۧ֫ۜ;
+
+    iput-object v0, p1, Ll/ۧ֫ۜ;->֨:Ljava/lang/Object;
+
+    return-void
+
+    :cond_f
+    invoke-virtual {p1, v0}, Ll/᩵ۡۜ;->֫(Ljava/lang/String;)Ll/ܽ֫ۜ;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/۠᩵ۜ;->᩶:Ll/ܽ֫ۜ;
+
+    return-void
+.end method

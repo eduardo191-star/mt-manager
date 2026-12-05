@@ -1,0 +1,119 @@
+.class public final Ll/ܺۧۙ;
+.super Ljava/lang/Object;
+.source "L9CC"
+
+
+# instance fields
+.field public final ֨:Landroid/view/ContextThemeWrapper;
+
+.field public final ֫:Landroid/view/View;
+
+.field public final synthetic ۙ:Ll/ۤۧۙ;
+
+.field public final ۟:I
+
+.field public final ۡ:I
+
+
+# direct methods
+.method public constructor <init>(Ll/ۤۧۙ;Landroid/view/ContextThemeWrapper;I)V
+    .registers 6
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܺۧۙ;->ۙ:Ll/ۤۧۙ;
+
+    iput-object p2, p0, Ll/ܺۧۙ;->֨:Landroid/view/ContextThemeWrapper;
+
+    iput p3, p0, Ll/ܺۧۙ;->ۡ:I
+
+    invoke-virtual {p2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    const v1, 0x7f0700c5
+
+    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v0
+
+    iput v0, p0, Ll/ܺۧۙ;->۟:I
+
+    const/4 v1, 0x0
+
+    invoke-static {p1, p2, v1, p3}, Ll/ۤۧۙ;->֫(Ll/ۤۧۙ;Landroid/view/ContextThemeWrapper;Landroid/view/MenuItem;I)Landroid/view/View;
+
+    move-result-object p1
+
+    const/4 p2, 0x0
+
+    invoke-virtual {p1, v0, p2, v0, p2}, Landroid/view/View;->setPadding(IIII)V
+
+    iput-object p1, p0, Ll/ܺۧۙ;->֫:Landroid/view/View;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Landroid/view/MenuItem;)I
+    .registers 5
+
+    iget-object v0, p0, Ll/ܺۧۙ;->ۙ:Ll/ۤۧۙ;
+
+    iget-object v1, p0, Ll/ܺۧۙ;->֫:Landroid/view/View;
+
+    iget v2, p0, Ll/ܺۧۙ;->ۡ:I
+
+    invoke-static {v0, v1, p1, v2}, Ll/ۤۧۙ;->֫(Ll/ۤۧۙ;Landroid/view/View;Landroid/view/MenuItem;I)V
+
+    const/4 p1, 0x0
+
+    invoke-virtual {v1, p1, p1}, Landroid/view/View;->measure(II)V
+
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final ֫(Landroid/view/MenuItem;ILandroid/view/View;)Landroid/view/View;
+    .registers 6
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    iget v0, p0, Ll/ܺۧۙ;->ۡ:I
+
+    iget-object v1, p0, Ll/ܺۧۙ;->ۙ:Ll/ۤۧۙ;
+
+    if-eqz p3, :cond_d
+
+    invoke-static {v1, p3, p1, v0}, Ll/ۤۧۙ;->֫(Ll/ۤۧۙ;Landroid/view/View;Landroid/view/MenuItem;I)V
+
+    goto :goto_21
+
+    :cond_d
+    iget-object p3, p0, Ll/ܺۧۙ;->֨:Landroid/view/ContextThemeWrapper;
+
+    invoke-static {v1, p3, p1, v0}, Ll/ۤۧۙ;->֫(Ll/ۤۧۙ;Landroid/view/ContextThemeWrapper;Landroid/view/MenuItem;I)Landroid/view/View;
+
+    move-result-object p3
+
+    iget p1, p0, Ll/ܺۧۙ;->۟:I
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p3, p1, v0, p1, v0}, Landroid/view/View;->setPadding(IIII)V
+
+    new-instance p1, Ll/ܶۧۙ;
+
+    invoke-direct {p1, v1}, Ll/ܶۧۙ;-><init>(Ll/ۤۧۙ;)V
+
+    invoke-virtual {p3, p1}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
+
+    :goto_21
+    invoke-virtual {p3, p2}, Landroid/view/View;->setMinimumWidth(I)V
+
+    return-object p3
+.end method

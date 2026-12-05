@@ -1,0 +1,39 @@
+.class public final Ll/ܺᩳ᩻;
+.super Ljava/lang/Object;
+.source "N673"
+
+
+# direct methods
+.method public static transferTo(Ljava/io/InputStream;Ljava/io/OutputStream;)J
+    .registers 8
+
+    const-string v0, "out"
+
+    invoke-static {p1, v0}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    const/16 v0, 0x2000
+
+    new-array v1, v0, [B
+
+    const-wide/16 v2, 0x0
+
+    :goto_b
+    const/4 v4, 0x0
+
+    invoke-virtual {p0, v1, v4, v0}, Ljava/io/InputStream;->read([BII)I
+
+    move-result v5
+
+    if-ltz v5, :cond_18
+
+    invoke-virtual {p1, v1, v4, v5}, Ljava/io/OutputStream;->write([BII)V
+
+    int-to-long v4, v5
+
+    add-long/2addr v2, v4
+
+    goto :goto_b
+
+    :cond_18
+    return-wide v2
+.end method

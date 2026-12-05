@@ -1,0 +1,24 @@
+.class public abstract Ll/ۜܽ۬;
+.super Ll/ۤܽ۬;
+.source "TBF2"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ll/ۤܽ۬;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract ۖ()J
+.end method
+
+.method public abstract ۬()Z
+.end method
+
+.method public abstract ᩻()I
+.end method

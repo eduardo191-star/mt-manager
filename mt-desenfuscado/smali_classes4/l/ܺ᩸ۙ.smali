@@ -1,0 +1,58 @@
+.class public final Ll/ܺ᩸ۙ;
+.super Landroid/database/DataSetObserver;
+.source "N15M"
+
+
+# instance fields
+.field public final synthetic ֨:Ll/ᩳ᩸ۙ;
+
+.field public final synthetic ֫:Ll/᩷ۤۨ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ᩳ᩸ۙ;Ll/᩷ۤۨ;)V
+    .registers 3
+
+    iput-object p1, p0, Ll/ܺ᩸ۙ;->֨:Ll/ᩳ᩸ۙ;
+
+    iput-object p2, p0, Ll/ܺ᩸ۙ;->֫:Ll/᩷ۤۨ;
+
+    invoke-direct {p0}, Landroid/database/DataSetObserver;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onChanged()V
+    .registers 2
+
+    iget-object v0, p0, Ll/ܺ᩸ۙ;->֨:Ll/ᩳ᩸ۙ;
+
+    invoke-static {v0}, Ll/ᩳ᩸ۙ;->֨(Ll/ᩳ᩸ۙ;)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_11
+
+    iget-object v0, p0, Ll/ܺ᩸ۙ;->֫:Ll/᩷ۤۨ;
+
+    invoke-virtual {v0}, Ll/᩷ۤۨ;->dismiss()V
+
+    :cond_11
+    return-void
+.end method
+
+.method public final onInvalidated()V
+    .registers 2
+
+    iget-object v0, p0, Ll/ܺ᩸ۙ;->֫:Ll/᩷ۤۨ;
+
+    invoke-virtual {v0}, Ll/᩷ۤۨ;->dismiss()V
+
+    return-void
+.end method

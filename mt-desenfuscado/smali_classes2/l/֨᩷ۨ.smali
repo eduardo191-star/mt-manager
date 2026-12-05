@@ -1,0 +1,54 @@
+.class public final synthetic Ll/֨᩷ۨ;
+.super Ljava/lang/Object;
+.source "Z1XI"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic ᩹:I
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .registers 2
+
+    iput p1, p0, Ll/֨᩷ۨ;->᩹:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .registers 2
+
+    iget v0, p0, Ll/֨᩷ۨ;->᩹:I
+
+    packed-switch v0, :pswitch_data_14
+
+    invoke-static {}, Ll/᩻᩺۫;->ܶ()V
+
+    return-void
+
+    :pswitch_9
+    invoke-static {}, Ll/۟ۘۨ;->ۙ()V
+
+    return-void
+
+    :pswitch_d
+    const v0, 0x7f120056
+
+    invoke-static {v0}, Ll/۟᩷ۨ;->֫(I)Ll/۟᩷ۨ;
+
+    return-void
+
+    :pswitch_data_14
+    .packed-switch 0x0
+        :pswitch_d
+        :pswitch_9
+    .end packed-switch
+.end method

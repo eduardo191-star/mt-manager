@@ -1,0 +1,33 @@
+.class public Ll/۫᩺۬;
+.super Ljava/lang/Object;
+.source "5BHG"
+
+
+# instance fields
+.field public ֫:I
+
+
+# direct methods
+.method public constructor <init>(I)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Ll/۫᩺۬;->֫:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public ֫()I
+    .registers 3
+
+    iget v0, p0, Ll/۫᩺۬;->֫:I
+
+    add-int/lit8 v1, v0, 0x1
+
+    iput v1, p0, Ll/۫᩺۬;->֫:I
+
+    return v0
+.end method

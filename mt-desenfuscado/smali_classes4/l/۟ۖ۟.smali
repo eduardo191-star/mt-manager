@@ -1,0 +1,38 @@
+.class public final synthetic Ll/۟ۖ۟;
+.super Ljava/lang/Object;
+.source "T6QN"
+
+# interfaces
+.implements Ll/ۢܰۖ;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/ܰۖ۟;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/ܰۖ۟;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/۟ۖ۟;->᩹:Ll/ܰۖ۟;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 2
+
+    check-cast p1, Ljava/lang/Void;
+
+    iget-object p1, p0, Ll/۟ۖ۟;->᩹:Ll/ܰۖ۟;
+
+    invoke-static {p1}, Ll/ܰۖ۟;->֨(Ll/ܰۖ۟;)Ll/᩻֡ۖ;
+
+    move-result-object p1
+
+    return-object p1
+.end method

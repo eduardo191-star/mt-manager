@@ -1,0 +1,140 @@
+.class public final synthetic Ll/۬۟ۡ;
+.super Ljava/lang/Object;
+.source "B53K"
+
+# interfaces
+.implements Ll/۟ۗ᩻;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/ܰ۟ۡ;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/ܰ۟ۡ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/۬۟ۡ;->᩹:Ll/ܰ۟ۡ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public synthetic andThen(Ljava/util/function/Function;)Ljava/util/function/Function;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۜۨ᩸;->$default$andThen(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/function/Function;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final apply(I)Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0, p1}, Ll/۬۟ۡ;->get(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0, p1}, Ll/۬۟ۡ;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final compose(Ljava/util/function/Function;)Ljava/util/function/Function;
+    .registers 2
+
+    new-instance p1, Ljava/lang/NoSuchMethodError;
+
+    invoke-direct {p1}, Ljava/lang/NoSuchMethodError;-><init>()V
+
+    throw p1
+.end method
+
+.method public final synthetic containsKey(Ljava/lang/Object;)Z
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۡۗ᩻;->֫(Ll/۟ۗ᩻;Ljava/lang/Object;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final get(I)Ljava/lang/Object;
+    .registers 3
+
+    iget-object v0, p0, Ll/۬۟ۡ;->᩹:Ll/ܰ۟ۡ;
+
+    invoke-interface {v0, p1}, Ll/ۡܶۡ;->᩻(I)Ll/֫ܶۡ;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final synthetic get(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۡۗ᩻;->֨(Ll/۟ۗ᩻;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final remove(I)Ljava/lang/Object;
+    .registers 2
+
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {p1}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    throw p1
+.end method
+
+.method public final synthetic size()I
+    .registers 2
+
+    const/4 v0, -0x1
+
+    return v0
+.end method
+
+.method public final synthetic ֨()Ljava/lang/Object;
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final ֫(ILjava/lang/Object;)Ljava/lang/Object;
+    .registers 3
+
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {p1}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    throw p1
+.end method
+
+.method public final synthetic ֫(I)Z
+    .registers 2
+
+    const/4 p1, 0x1
+
+    return p1
+.end method

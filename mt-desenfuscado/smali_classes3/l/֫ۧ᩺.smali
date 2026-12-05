@@ -1,0 +1,76 @@
+.class public final Ll/֫ۧ᩺;
+.super Ll/ۙۘ᩺;
+.source "C4UC"
+
+
+# static fields
+.field public static ۗ:Ll/ۖۨ۬;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 2
+
+    new-instance v0, Ll/ۖۨ۬;
+
+    const/16 v1, 0xc8
+
+    invoke-direct {v0, v1}, Ll/ۖۨ۬;-><init>(I)V
+
+    sput-object v0, Ll/֫ۧ᩺;->ۗ:Ll/ۖۨ۬;
+
+    return-void
+.end method
+
+.method public static ֫(I)Ll/֫ۧ᩺;
+    .registers 2
+
+    sget-object v0, Ll/֫ۧ᩺;->ۗ:Ll/ۖۨ۬;
+
+    invoke-virtual {v0}, Ll/ۖۨ۬;->ۡ()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/֫ۧ᩺;
+
+    if-eqz v0, :cond_d
+
+    iput p0, v0, Ll/ۙۘ᩺;->᩹:I
+
+    return-object v0
+
+    :cond_d
+    new-instance v0, Ll/֫ۧ᩺;
+
+    invoke-direct {v0, p0}, Ll/ۙۘ᩺;-><init>(I)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final ֫(Ll/۫ۗۚ;)Z
+    .registers 2
+
+    const/4 p1, 0x1
+
+    return p1
+.end method
+
+.method public final ۙ()V
+    .registers 2
+
+    sget-object v0, Ll/֫ۧ᩺;->ۗ:Ll/ۖۨ۬;
+
+    invoke-virtual {v0, p0}, Ll/ۖۨ۬;->֫(Ljava/lang/Object;)Z
+
+    return-void
+.end method
+
+.method public final ۟()D
+    .registers 3
+
+    const-wide v0, 0x41dfffffffc00000L    # 2.147483647E9
+
+    return-wide v0
+.end method

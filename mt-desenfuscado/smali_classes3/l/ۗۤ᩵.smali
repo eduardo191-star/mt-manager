@@ -1,0 +1,51 @@
+.class public final synthetic Ll/ۗۤ᩵;
+.super Ljava/lang/Object;
+.source "Y4ZV"
+
+# interfaces
+.implements Ll/ۗ֡;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/۠ۤ᩵;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/۠ۤ᩵;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۗۤ᩵;->᩹:Ll/۠ۤ᩵;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onMenuItemClick(Landroid/view/MenuItem;)Z
+    .registers 3
+
+    invoke-interface {p1}, Landroid/view/MenuItem;->getItemId()I
+
+    move-result p1
+
+    const v0, 0x7f1202d5
+
+    if-ne p1, v0, :cond_12
+
+    iget-object p1, p0, Ll/ۗۤ᩵;->᩹:Ll/۠ۤ᩵;
+
+    iget-object p1, p1, Ll/ᩳ۠᩵;->᩹:Lbin/mt/plus/Main;
+
+    invoke-virtual {p1}, Lbin/mt/plus/Main;->ۢ֫()V
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_12
+    const/4 p1, 0x0
+
+    return p1
+.end method

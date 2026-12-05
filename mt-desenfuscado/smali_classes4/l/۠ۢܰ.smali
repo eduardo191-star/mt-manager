@@ -1,0 +1,17 @@
+.class public final Ll/۠ۢܰ;
+.super Ll/֨᩸ܰ;
+.source "N9E5"
+
+
+# direct methods
+.method public constructor <init>([B)V
+    .registers 3
+
+    new-instance v0, Ll/֫ۢܰ;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    invoke-direct {p0, v0, p1}, Ll/֨᩸ܰ;-><init>(Ll/ܳ᩻ܰ;[B)V
+
+    return-void
+.end method

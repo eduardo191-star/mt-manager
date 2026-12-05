@@ -1,0 +1,102 @@
+.class public final Ll/֫᩶۬;
+.super Ll/ܶ۠۬;
+.source "9BJ3"
+
+
+# static fields
+.field public static final ᩴ:Ll/֫᩶۬;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 2
+
+    new-instance v0, Ll/֫᩶۬;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Ll/ܶ۠۬;-><init>(I)V
+
+    sput-object v0, Ll/֫᩶۬;->ᩴ:Ll/֫᩶۬;
+
+    return-void
+.end method
+
+.method public static ֫(Ll/֫᩶۬;Ll/֫᩶۬;)Ll/֫᩶۬;
+    .registers 8
+
+    invoke-virtual {p0}, Ll/ܶ۠۬;->size()I
+
+    move-result v0
+
+    invoke-virtual {p1}, Ll/ܶ۠۬;->size()I
+
+    move-result v1
+
+    if-ne v0, v1, :cond_39
+
+    new-instance v1, Ll/֫᩶۬;
+
+    invoke-direct {v1, v0}, Ll/ܶ۠۬;-><init>(I)V
+
+    const/4 v2, 0x0
+
+    :goto_10
+    if-ge v2, v0, :cond_35
+
+    invoke-virtual {p0, v2}, Ll/ܶ۠۬;->֫(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ll/ܳᩴ۬;
+
+    invoke-virtual {p1, v2}, Ll/ܶ۠۬;->֫(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ll/ܳᩴ۬;
+
+    new-instance v5, Ll/ܳᩴ۬;
+
+    invoke-direct {v5}, Ll/ܳᩴ۬;-><init>()V
+
+    invoke-virtual {v5, v3}, Ll/ܳᩴ۬;->֫(Ll/ܳᩴ۬;)V
+
+    invoke-virtual {v5, v4}, Ll/ܳᩴ۬;->֫(Ll/ܳᩴ۬;)V
+
+    invoke-virtual {v5}, Ll/ۖ۠۬;->۬()V
+
+    invoke-virtual {v5}, Ll/ۖ۠۬;->ۖ()V
+
+    invoke-virtual {v1, v2, v5}, Ll/ܶ۠۬;->֫(ILjava/lang/Object;)V
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_10
+
+    :cond_35
+    invoke-virtual {v1}, Ll/ۖ۠۬;->۬()V
+
+    return-object v1
+
+    :cond_39
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    const-string p1, "list1.size() != list2.size()"
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+
+# virtual methods
+.method public final ֫(ILl/ܳᩴ۬;)V
+    .registers 3
+
+    invoke-virtual {p2}, Ll/ۖ۠۬;->ۖ()V
+
+    invoke-virtual {p0, p1, p2}, Ll/ܶ۠۬;->֫(ILjava/lang/Object;)V
+
+    return-void
+.end method

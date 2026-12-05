@@ -11,6 +11,9 @@ Contenido del repositorio:
   invisibles de MT Manager. Ver `mt-tool/README.md` y `ANALYSIS.md`.
 - `output/` — resultados sobre el APK real: proyecto decodificado (`MT2.26.11-decoded.zip`),
   APK reconstruido y firmado (`MT2.26.11-rebuilt-signed.apk`) y el informe de análisis.
+- `mt-desenfuscado/` — el APK desenfuscado subido directamente al repo: proyecto
+  decodificado extraído (manifest, recursos legibles, 33.489 smali, informe de
+  protección) y el APK reconstruido y firmado. Ver `mt-desenfuscado/README.md`.
 
 ## Uso del descargador
 

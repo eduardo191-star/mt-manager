@@ -1,0 +1,65 @@
+.class public final synthetic Ll/ۤ֫ۖ;
+.super Ljava/lang/Object;
+.source "A6I0"
+
+# interfaces
+.implements Ljava/util/function/BiConsumer;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/ۤܺ᩸;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/ۤܺ᩸;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۤ֫ۖ;->᩹:Ll/ۤܺ᩸;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;Ljava/lang/Object;)V
+    .registers 3
+
+    check-cast p1, Ll/ۙ᩷᩸;
+
+    check-cast p2, Ljava/util/List;
+
+    invoke-interface {p2}, Ljava/util/List;->isEmpty()Z
+
+    move-result p2
+
+    if-eqz p2, :cond_1a
+
+    invoke-virtual {p1}, Ll/ۙ᩷᩸;->֡()V
+
+    iget-object p2, p0, Ll/ۤ֫ۖ;->᩹:Ll/ۤܺ᩸;
+
+    invoke-virtual {p2}, Ll/ۤܺ᩸;->֡֫()Ll/֨ܺ᩸;
+
+    move-result-object p2
+
+    invoke-virtual {p1}, Ll/ۙ᩷᩸;->᩵()Ll/֨ܺ᩸;
+
+    move-result-object p1
+
+    invoke-static {p2, p1}, Ll/ۢ֨ۖ;->ۡ(Ll/֨ܺ᩸;Ll/֨ܺ᩸;)V
+
+    :cond_1a
+    return-void
+.end method
+
+.method public synthetic andThen(Ljava/util/function/BiConsumer;)Ljava/util/function/BiConsumer;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/᩻ۨ᩸;->$default$andThen(Ljava/util/function/BiConsumer;Ljava/util/function/BiConsumer;)Ljava/util/function/BiConsumer;
+
+    move-result-object p1
+
+    return-object p1
+.end method

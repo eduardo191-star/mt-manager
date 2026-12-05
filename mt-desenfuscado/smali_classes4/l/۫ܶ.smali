@@ -1,0 +1,179 @@
+.class public final Ll/۫ܶ;
+.super Ll/ۛܶ;
+.source "Y22J"
+
+
+# instance fields
+.field public ֨֫:Ll/ۧ᩸;
+
+.field public ֫֫:Ll/ۤ᩸;
+
+
+# direct methods
+.method public constructor <init>(Ll/۫ܶ;Ll/ܰܶ;Landroid/content/res/Resources;)V
+    .registers 4
+
+    invoke-direct {p0, p1, p2, p3}, Ll/ۖܶ;-><init>(Ll/ۛܶ;Ll/᩹ܶ;Landroid/content/res/Resources;)V
+
+    if-eqz p1, :cond_a
+
+    iget-object p2, p1, Ll/ۛܶ;->ܳ:[[I
+
+    iput-object p2, p0, Ll/ۛܶ;->ܳ:[[I
+
+    goto :goto_11
+
+    :cond_a
+    iget-object p2, p0, Ll/ۖܶ;->ۜ:[Landroid/graphics/drawable/Drawable;
+
+    array-length p2, p2
+
+    new-array p2, p2, [[I
+
+    iput-object p2, p0, Ll/ۛܶ;->ܳ:[[I
+
+    :goto_11
+    if-eqz p1, :cond_1c
+
+    iget-object p2, p1, Ll/۫ܶ;->֨֫:Ll/ۧ᩸;
+
+    iput-object p2, p0, Ll/۫ܶ;->֨֫:Ll/ۧ᩸;
+
+    iget-object p1, p1, Ll/۫ܶ;->֫֫:Ll/ۤ᩸;
+
+    iput-object p1, p0, Ll/۫ܶ;->֫֫:Ll/ۤ᩸;
+
+    return-void
+
+    :cond_1c
+    new-instance p1, Ll/ۧ᩸;
+
+    invoke-direct {p1}, Ll/ۧ᩸;-><init>()V
+
+    iput-object p1, p0, Ll/۫ܶ;->֨֫:Ll/ۧ᩸;
+
+    new-instance p1, Ll/ۤ᩸;
+
+    invoke-direct {p1}, Ll/ۤ᩸;-><init>()V
+
+    iput-object p1, p0, Ll/۫ܶ;->֫֫:Ll/ۤ᩸;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final newDrawable()Landroid/graphics/drawable/Drawable;
+    .registers 3
+
+    new-instance v0, Ll/ܰܶ;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p0, v1}, Ll/ܰܶ;-><init>(Ll/۫ܶ;Landroid/content/res/Resources;)V
+
+    return-object v0
+.end method
+
+.method public final newDrawable(Landroid/content/res/Resources;)Landroid/graphics/drawable/Drawable;
+    .registers 3
+
+    new-instance v0, Ll/ܰܶ;
+
+    invoke-direct {v0, p0, p1}, Ll/ܰܶ;-><init>(Ll/۫ܶ;Landroid/content/res/Resources;)V
+
+    return-object v0
+.end method
+
+.method public final ֫(IILandroid/graphics/drawable/Drawable;Z)I
+    .registers 21
+
+    move-object/from16 v0, p0
+
+    move-object/from16 v1, p3
+
+    invoke-virtual {v0, v1}, Ll/ۖܶ;->֫(Landroid/graphics/drawable/Drawable;)I
+
+    move-result v1
+
+    move/from16 v2, p1
+
+    int-to-long v2, v2
+
+    const/16 v4, 0x20
+
+    shl-long v5, v2, v4
+
+    move/from16 v7, p2
+
+    int-to-long v7, v7
+
+    or-long/2addr v5, v7
+
+    if-eqz p4, :cond_1b
+
+    const-wide v9, 0x200000000L
+
+    goto :goto_1d
+
+    :cond_1b
+    const-wide/16 v9, 0x0
+
+    :goto_1d
+    iget-object v11, v0, Ll/۫ܶ;->֨֫:Ll/ۧ᩸;
+
+    int-to-long v12, v1
+
+    or-long v14, v12, v9
+
+    invoke-static {v14, v15}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v14
+
+    invoke-virtual {v11, v5, v6, v14}, Ll/ۧ᩸;->֫(JLjava/lang/Long;)V
+
+    if-eqz p4, :cond_3e
+
+    shl-long v4, v7, v4
+
+    or-long/2addr v2, v4
+
+    iget-object v4, v0, Ll/۫ܶ;->֨֫:Ll/ۧ᩸;
+
+    const-wide v5, 0x100000000L
+
+    or-long/2addr v5, v12
+
+    or-long/2addr v5, v9
+
+    invoke-static {v5, v6}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v5
+
+    invoke-virtual {v4, v2, v3, v5}, Ll/ۧ᩸;->֫(JLjava/lang/Long;)V
+
+    :cond_3e
+    return v1
+.end method
+
+.method public final ۙ()V
+    .registers 2
+
+    iget-object v0, p0, Ll/۫ܶ;->֨֫:Ll/ۧ᩸;
+
+    invoke-virtual {v0}, Ll/ۧ᩸;->clone()Ll/ۧ᩸;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/۫ܶ;->֨֫:Ll/ۧ᩸;
+
+    iget-object v0, p0, Ll/۫ܶ;->֫֫:Ll/ۤ᩸;
+
+    invoke-virtual {v0}, Ll/ۤ᩸;->clone()Ll/ۤ᩸;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/۫ܶ;->֫֫:Ll/ۤ᩸;
+
+    return-void
+.end method

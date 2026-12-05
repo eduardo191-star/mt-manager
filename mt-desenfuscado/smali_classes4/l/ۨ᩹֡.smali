@@ -1,0 +1,43 @@
+.class public Ll/ۨ᩹֡;
+.super Ljava/lang/Object;
+.source "E87U"
+
+# interfaces
+.implements Ll/ܰ᩺֡;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ll/ۜۖ֡;Ll/ۚ᩹֡;)Ll/֡᩺֡;
+    .registers 3
+
+    invoke-virtual {p2}, Ll/ۚ᩹֡;->֫()Ljava/lang/Class;
+
+    move-result-object p1
+
+    const-class p2, Ljava/sql/Date;
+
+    if-ne p1, p2, :cond_f
+
+    new-instance p1, Ll/ۢ᩹֡;
+
+    const/4 p2, 0x0
+
+    invoke-direct {p1, p2}, Ll/ۢ᩹֡;-><init>(I)V
+
+    return-object p1
+
+    :cond_f
+    const/4 p1, 0x0
+
+    return-object p1
+.end method

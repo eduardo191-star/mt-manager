@@ -1,0 +1,302 @@
+.class public final Ll/᩵᩶۟;
+.super Ljava/io/InputStream;
+.source "V6SW"
+
+# interfaces
+.implements Ll/᩷ᩳ᩻;
+
+
+# instance fields
+.field public ۗ:Ljava/io/InputStream;
+
+.field public final synthetic ۧ:Ll/ۨ᩶۟;
+
+.field public ܽ:Z
+
+.field public ᩴ:I
+
+.field public final ᩶:[B
+
+.field public ᩹:Z
+
+
+# direct methods
+.method public constructor <init>(Ll/ۨ᩶۟;)V
+    .registers 3
+
+    iput-object p1, p0, Ll/᩵᩶۟;->ۧ:Ll/ۨ᩶۟;
+
+    invoke-direct {p0}, Ljava/io/InputStream;-><init>()V
+
+    const/4 v0, 0x1
+
+    new-array v0, v0, [B
+
+    iput-object v0, p0, Ll/᩵᩶۟;->᩶:[B
+
+    new-instance v0, Ljava/io/ByteArrayInputStream;
+
+    invoke-static {p1}, Ll/ۨ᩶۟;->ۡ(Ll/ۨ᩶۟;)[B
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/io/ByteArrayInputStream;-><init>([B)V
+
+    iput-object v0, p0, Ll/᩵᩶۟;->ۗ:Ljava/io/InputStream;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 2
+
+    iget-boolean v0, p0, Ll/᩵᩶۟;->᩹:Z
+
+    if-nez v0, :cond_11
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/᩵᩶۟;->᩹:Z
+
+    iget-object v0, p0, Ll/᩵᩶۟;->ۗ:Ljava/io/InputStream;
+
+    if-eqz v0, :cond_11
+
+    invoke-virtual {v0}, Ljava/io/InputStream;->close()V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Ll/᩵᩶۟;->ۗ:Ljava/io/InputStream;
+
+    :cond_11
+    return-void
+.end method
+
+.method public final read()I
+    .registers 5
+
+    const/4 v0, 0x1
+
+    iget-object v1, p0, Ll/᩵᩶۟;->᩶:[B
+
+    const/4 v2, 0x0
+
+    invoke-virtual {p0, v1, v2, v0}, Ll/᩵᩶۟;->read([BII)I
+
+    move-result v0
+
+    const/4 v3, -0x1
+
+    if-ne v0, v3, :cond_c
+
+    return v3
+
+    :cond_c
+    aget-byte v0, v1, v2
+
+    and-int/lit16 v0, v0, 0xff
+
+    return v0
+.end method
+
+.method public final read([BII)I
+    .registers 10
+
+    array-length v0, p1
+
+    invoke-static {p2, p3, v0}, Ll/֡ܿ᩸;->checkFromIndexSize(III)I
+
+    iget-boolean v0, p0, Ll/᩵᩶۟;->᩹:Z
+
+    if-nez v0, :cond_a3
+
+    iget-object v0, p0, Ll/᩵᩶۟;->ۧ:Ll/ۨ᩶۟;
+
+    invoke-static {v0}, Ll/ۨ᩶۟;->֫(Ll/ۨ᩶۟;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_a3
+
+    const/4 v1, 0x0
+
+    if-nez p3, :cond_14
+
+    return v1
+
+    :cond_14
+    :goto_14
+    iget-object v2, p0, Ll/᩵᩶۟;->ۗ:Ljava/io/InputStream;
+
+    const/4 v3, -0x1
+
+    if-eqz v2, :cond_a2
+
+    invoke-virtual {v2, p1, p2, p3}, Ljava/io/InputStream;->read([BII)I
+
+    move-result v2
+
+    if-eq v2, v3, :cond_20
+
+    return v2
+
+    :cond_20
+    iget-object v2, p0, Ll/᩵᩶۟;->ۗ:Ljava/io/InputStream;
+
+    invoke-virtual {v2}, Ljava/io/InputStream;->close()V
+
+    const/4 v2, 0x0
+
+    iput-object v2, p0, Ll/᩵᩶۟;->ۗ:Ljava/io/InputStream;
+
+    iget-boolean v2, p0, Ll/᩵᩶۟;->ܽ:Z
+
+    if-eqz v2, :cond_5a
+
+    invoke-static {v0}, Ll/ۨ᩶۟;->֨(Ll/ۨ᩶۟;)Ljava/util/List;
+
+    move-result-object v2
+
+    iget v3, p0, Ll/᩵᩶۟;->ᩴ:I
+
+    add-int/lit8 v4, v3, 0x1
+
+    iput v4, p0, Ll/᩵᩶۟;->ᩴ:I
+
+    check-cast v2, Ljava/util/ArrayList;
+
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ll/ܿ᩶۟;
+
+    iget-object v3, v2, Ll/ܿ᩶۟;->֨:Ll/᩻᩶۟;
+
+    if-nez v3, :cond_4a
+
+    new-instance v3, Ljava/io/ByteArrayInputStream;
+
+    iget-object v2, v2, Ll/ܿ᩶۟;->֫:[B
+
+    invoke-direct {v3, v2}, Ljava/io/ByteArrayInputStream;-><init>([B)V
+
+    goto :goto_55
+
+    :cond_4a
+    iget-object v2, v3, Ll/᩻᩶۟;->ۡ:Ll/᩸᩶۟;
+
+    invoke-static {v2}, Ll/᩸᩶۟;->֨(Ll/᩸᩶۟;)V
+
+    new-instance v2, Ll/ܰ᩶۟;
+
+    invoke-direct {v2, v3}, Ll/ܰ᩶۟;-><init>(Ll/᩻᩶۟;)V
+
+    move-object v3, v2
+
+    :goto_55
+    iput-object v3, p0, Ll/᩵᩶۟;->ۗ:Ljava/io/InputStream;
+
+    iput-boolean v1, p0, Ll/᩵᩶۟;->ܽ:Z
+
+    goto :goto_14
+
+    :cond_5a
+    iget v2, p0, Ll/᩵᩶۟;->ᩴ:I
+
+    invoke-static {v0}, Ll/ۨ᩶۟;->֨(Ll/ۨ᩶۟;)Ljava/util/List;
+
+    move-result-object v3
+
+    check-cast v3, Ljava/util/ArrayList;
+
+    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
+
+    move-result v3
+
+    if-ge v2, v3, :cond_14
+
+    invoke-static {v0}, Ll/ۨ᩶۟;->֨(Ll/ۨ᩶۟;)Ljava/util/List;
+
+    move-result-object v2
+
+    iget v3, p0, Ll/᩵᩶۟;->ᩴ:I
+
+    check-cast v2, Ljava/util/ArrayList;
+
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ll/ܿ᩶۟;
+
+    new-instance v3, Ll/ۚܿۡ;
+
+    const/16 v4, 0xc
+
+    invoke-direct {v3, v4}, Ll/ۚܿۡ;-><init>(I)V
+
+    iget v4, v2, Ll/ܿ᩶۟;->ۡ:I
+
+    invoke-virtual {v3, v4}, Ll/ۚܿۡ;->writeInt(I)V
+
+    iget-object v4, v2, Ll/ܿ᩶۟;->֨:Ll/᩻᩶۟;
+
+    if-nez v4, :cond_8b
+
+    iget-object v2, v2, Ll/ܿ᩶۟;->֫:[B
+
+    array-length v2, v2
+
+    int-to-long v4, v2
+
+    goto :goto_8f
+
+    :cond_8b
+    invoke-virtual {v4}, Ll/᩻᩶۟;->֫()J
+
+    move-result-wide v4
+
+    :goto_8f
+    invoke-virtual {v3, v4, v5}, Ll/ۚܿۡ;->֨(J)V
+
+    new-instance v2, Ljava/io/ByteArrayInputStream;
+
+    invoke-virtual {v3}, Ll/ۚܿۡ;->ܶ()[B
+
+    move-result-object v3
+
+    invoke-direct {v2, v3}, Ljava/io/ByteArrayInputStream;-><init>([B)V
+
+    iput-object v2, p0, Ll/᩵᩶۟;->ۗ:Ljava/io/InputStream;
+
+    const/4 v2, 0x1
+
+    iput-boolean v2, p0, Ll/᩵᩶۟;->ܽ:Z
+
+    goto/16 :goto_14
+
+    :cond_a2
+    return v3
+
+    :cond_a3
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "Legacy app state stream is closed"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public synthetic transferTo(Ljava/io/OutputStream;)J
+    .registers 4
+
+    invoke-static {p0, p1}, Ll/ܺᩳ᩻;->transferTo(Ljava/io/InputStream;Ljava/io/OutputStream;)J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method

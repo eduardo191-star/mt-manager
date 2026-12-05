@@ -1,0 +1,24 @@
+.class public final Ll/ۨܺۖ;
+.super Ljava/lang/Object;
+.source "I1MH"
+
+# interfaces
+.implements Ljava/io/Serializable;
+
+
+# instance fields
+.field public ᩹:I
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .registers 2
+
+    iget v0, p0, Ll/ۨܺۖ;->᩹:I
+
+    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

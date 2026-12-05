@@ -1,0 +1,105 @@
+.class public final Ll/᩹ᩴ᩸;
+.super Ljava/lang/Object;
+.source "H6IG"
+
+# interfaces
+.implements Ljava/util/function/BiFunction;
+
+
+# instance fields
+.field public ᩹:I
+
+
+# virtual methods
+.method public synthetic andThen(Ljava/util/function/Function;)Ljava/util/function/BiFunction;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/᩸ۨ᩸;->$default$andThen(Ljava/util/function/BiFunction;Ljava/util/function/Function;)Ljava/util/function/BiFunction;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final apply(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 7
+
+    check-cast p1, Ljava/lang/Integer;
+
+    check-cast p2, Ll/ۨ᩹᩸;
+
+    sget-object v0, Ll/ۗᩴ᩸;->֫:[I
+
+    invoke-interface {p2}, Ll/ۨ᩹᩸;->ۛ()Ll/۫᩹᩸;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    aget v1, v0, v1
+
+    const/4 v2, 0x3
+
+    const/4 v3, 0x1
+
+    if-eq v1, v2, :cond_21
+
+    const/4 p2, 0x4
+
+    if-eq v1, p2, :cond_18
+
+    goto :goto_3c
+
+    :cond_18
+    iget p2, p0, Ll/᩹ᩴ᩸;->᩹:I
+
+    if-nez p2, :cond_1d
+
+    return-object p1
+
+    :cond_1d
+    sub-int/2addr p2, v3
+
+    iput p2, p0, Ll/᩹ᩴ᩸;->᩹:I
+
+    goto :goto_3c
+
+    :cond_21
+    check-cast p2, Ll/ܰ᩹᩸;
+
+    invoke-virtual {p2}, Ll/ܰ᩹᩸;->ۡ()Ll/۬᩹᩸;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Ll/ۨ᩹᩸;->ۛ()Ll/۫᩹᩸;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result p1
+
+    aget p1, v0, p1
+
+    if-eq p1, v3, :cond_37
+
+    const/4 p2, 0x2
+
+    if-eq p1, p2, :cond_37
+
+    goto :goto_3c
+
+    :cond_37
+    iget p1, p0, Ll/᩹ᩴ᩸;->᩹:I
+
+    add-int/2addr p1, v3
+
+    iput p1, p0, Ll/᩹ᩴ᩸;->᩹:I
+
+    :goto_3c
+    const/4 p1, 0x0
+
+    return-object p1
+.end method

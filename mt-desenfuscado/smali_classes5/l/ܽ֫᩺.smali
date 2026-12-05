@@ -1,0 +1,238 @@
+.class public final Ll/ܽ֫᩺;
+.super Ll/۠֫᩺;
+.source "1ANI"
+
+
+# instance fields
+.field public final ֫:Ljava/util/concurrent/atomic/AtomicReference;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 3
+
+    invoke-direct {p0}, Ll/۠֫᩺;-><init>()V
+
+    new-instance v0, Ljava/util/concurrent/atomic/AtomicReference;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicReference;-><init>(Ljava/lang/Object;)V
+
+    iput-object v0, p0, Ll/ܽ֫᩺;->֫:Ljava/util/concurrent/atomic/AtomicReference;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨(Ljava/lang/Object;)V
+    .registers 3
+
+    iget-object p1, p0, Ll/ܽ֫᩺;->֫:Ljava/util/concurrent/atomic/AtomicReference;
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, v0}, Ljava/util/concurrent/atomic/AtomicReference;->set(Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public final ֨()Z
+    .registers 3
+
+    iget-object v0, p0, Ll/ܽ֫᩺;->֫:Ljava/util/concurrent/atomic/AtomicReference;
+
+    invoke-static {}, Ll/᩶֫᩺;->֫()Ll/ᩳ֨᩺;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/util/concurrent/atomic/AtomicReference;->getAndSet(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/᩵ܺۖ;->֫(Ljava/lang/Object;)V
+
+    invoke-static {}, Ll/᩶֫᩺;->֨()Ll/ᩳ֨᩺;
+
+    move-result-object v1
+
+    if-ne v0, v1, :cond_15
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_15
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ֫(Ll/֫ۘۖ;)Ljava/lang/Object;
+    .registers 5
+
+    new-instance v0, Ll/ۢ᩷ۖ;
+
+    invoke-static {p1}, Ll/ܳۨۡ;->֫(Ll/֫ۘۖ;)Ll/֫ۘۖ;
+
+    move-result-object p1
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, p1, v1}, Ll/ۢ᩷ۖ;-><init>(Ll/֫ۘۖ;I)V
+
+    invoke-virtual {v0}, Ll/ۢ᩷ۖ;->ܶ()V
+
+    invoke-static {}, Ll/᩶֫᩺;->֫()Ll/ᩳ֨᩺;
+
+    move-result-object p1
+
+    :cond_11
+    iget-object v1, p0, Ll/ܽ֫᩺;->֫:Ljava/util/concurrent/atomic/AtomicReference;
+
+    invoke-virtual {v1, p1, v0}, Ljava/util/concurrent/atomic/AtomicReference;->compareAndSet(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1a
+
+    goto :goto_25
+
+    :cond_1a
+    invoke-virtual {v1}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    move-result-object v1
+
+    if-eq v1, p1, :cond_11
+
+    sget-object p1, Ll/ۨܽۖ;->֫:Ll/ۨܽۖ;
+
+    invoke-virtual {v0, p1}, Ll/ۢ᩷ۖ;->֫(Ljava/lang/Object;)V
+
+    :goto_25
+    invoke-virtual {v0}, Ll/ۢ᩷ۖ;->᩵()Ljava/lang/Object;
+
+    move-result-object p1
+
+    sget-object v0, Ll/۬ۘۖ;->ᩴ:Ll/۬ۘۖ;
+
+    if-ne p1, v0, :cond_2e
+
+    return-object p1
+
+    :cond_2e
+    sget-object p1, Ll/ۨܽۖ;->֫:Ll/ۨܽۖ;
+
+    return-object p1
+.end method
+
+.method public final ֫()V
+    .registers 5
+
+    :goto_0
+    iget-object v0, p0, Ll/ܽ֫᩺;->֫:Ljava/util/concurrent/atomic/AtomicReference;
+
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    move-result-object v1
+
+    if-nez v1, :cond_9
+
+    goto :goto_f
+
+    :cond_9
+    invoke-static {}, Ll/᩶֫᩺;->֨()Ll/ᩳ֨᩺;
+
+    move-result-object v2
+
+    if-ne v1, v2, :cond_10
+
+    :goto_f
+    return-void
+
+    :cond_10
+    invoke-static {}, Ll/᩶֫᩺;->֫()Ll/ᩳ֨᩺;
+
+    move-result-object v2
+
+    if-ne v1, v2, :cond_28
+
+    invoke-static {}, Ll/᩶֫᩺;->֨()Ll/ᩳ֨᩺;
+
+    move-result-object v2
+
+    :cond_1a
+    invoke-virtual {v0, v1, v2}, Ljava/util/concurrent/atomic/AtomicReference;->compareAndSet(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_21
+
+    return-void
+
+    :cond_21
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    move-result-object v3
+
+    if-eq v3, v1, :cond_1a
+
+    goto :goto_0
+
+    :cond_28
+    invoke-static {}, Ll/᩶֫᩺;->֫()Ll/ᩳ֨᩺;
+
+    move-result-object v2
+
+    :cond_2c
+    invoke-virtual {v0, v1, v2}, Ljava/util/concurrent/atomic/AtomicReference;->compareAndSet(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_3a
+
+    check-cast v1, Ll/ۢ᩷ۖ;
+
+    sget-object v0, Ll/ۨܽۖ;->֫:Ll/ۨܽۖ;
+
+    invoke-interface {v1, v0}, Ll/֫ۘۖ;->֫(Ljava/lang/Object;)V
+
+    return-void
+
+    :cond_3a
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    move-result-object v3
+
+    if-eq v3, v1, :cond_2c
+
+    goto :goto_0
+.end method
+
+.method public final ֫(Ljava/lang/Object;)Z
+    .registers 3
+
+    iget-object p1, p0, Ll/ܽ֫᩺;->֫:Ljava/util/concurrent/atomic/AtomicReference;
+
+    invoke-virtual {p1}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_a
+
+    const/4 p1, 0x0
+
+    return p1
+
+    :cond_a
+    invoke-static {}, Ll/᩶֫᩺;->֫()Ll/ᩳ֨᩺;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Ljava/util/concurrent/atomic/AtomicReference;->set(Ljava/lang/Object;)V
+
+    const/4 p1, 0x1
+
+    return p1
+.end method

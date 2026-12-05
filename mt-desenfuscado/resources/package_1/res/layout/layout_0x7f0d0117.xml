@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:paddingLeft="?attr/attr_0x7f04018a"
+              android:paddingRight="?attr/attr_0x7f04018a"
+              android:paddingBottom="@dimen/dimen_0x7f070025"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <TextView android:ellipsize="end"
+            android:gravity="start"
+            android:id="@id/title"
+            android:paddingTop="15.0dp"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:textAlignment="viewStart"
+            style="?android:attr/windowTitleStyle" />
+  <TextView android:ellipsize="start"
+            android:id="@id/id_0x7f0a03f4"
+            android:paddingTop="12.0dp"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            style="@style/style_0x7f130025" />
+  <ProgressBar android:id="@id/id_0x7f0a04a5"
+               android:paddingBottom="5.0dp"
+               android:layout_width="fill_parent"
+               android:layout_height="wrap_content"
+               style="?android:attr/progressBarStyleHorizontal" />
+  <TextView android:id="@id/textView"
+            android:paddingTop="5.0dp"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/string_0x7f120c58"
+            android:singleLine="true"
+            style="@style/style_0x7f130025" />
+  <ProgressBar android:id="@id/id_0x7f0a04a6"
+               android:layout_width="fill_parent"
+               android:layout_height="wrap_content"
+               style="?android:attr/progressBarStyleHorizontal" />
+</LinearLayout>

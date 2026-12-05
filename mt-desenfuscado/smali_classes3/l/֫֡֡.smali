@@ -1,0 +1,38 @@
+.class public abstract Ll/֫֡֡;
+.super Ll/֨֡֡;
+.source "B3B1"
+
+# interfaces
+.implements Ll/ܳ۬֡;
+
+
+# virtual methods
+.method public final get()Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/۫֡֡;->֨()Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final get(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Object;
+    .registers 4
+
+    invoke-virtual {p0, p1, p2, p3}, Ll/۫֡֡;->֫(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final isCancelled()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/۫֡֡;->ۗ:Ljava/lang/Object;
+
+    instance-of v0, v0, Ll/۠۬֡;
+
+    return v0
+.end method

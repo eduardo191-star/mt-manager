@@ -1,0 +1,135 @@
+.class public abstract Ll/᩹ᩳܰ;
+.super Ljava/lang/Object;
+.source "Z2OJ"
+
+
+# instance fields
+.field public final ֫:Ll/ۗᩳܰ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۗᩳܰ;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    if-eqz p1, :cond_8
+
+    iput-object p1, p0, Ll/᩹ᩳܰ;->֫:Ll/ۗᩳܰ;
+
+    return-void
+
+    :cond_8
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "Expecting non-null transport"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+
+# virtual methods
+.method public final varargs ֫(Ll/ܿᩳܰ;[Ll/֨ᩳܰ;)Ll/ۨᩳܰ;
+    .registers 8
+
+    iget-object v0, p0, Ll/᩹ᩳܰ;->֫:Ll/ۗᩳܰ;
+
+    invoke-virtual {v0, p1}, Ll/ۗᩳܰ;->֫(Ll/ܿᩳܰ;)Ll/ۨᩳܰ;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ll/ܳ᩷ܰ;->᩵()I
+
+    move-result v0
+
+    array-length v1, p2
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    :goto_d
+    if-ge v3, v1, :cond_1d
+
+    aget-object v4, p2, v3
+
+    if-eqz v4, :cond_1a
+
+    invoke-virtual {v4, v0}, Ll/֨ᩳܰ;->֫(I)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_1a
+
+    return-object p1
+
+    :cond_1a
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_d
+
+    :cond_1d
+    new-instance p1, Ll/ۗ᩷ܰ;
+
+    invoke-static {v0}, Ll/֨ᩳܰ;->֨(I)Ll/֨ᩳܰ;
+
+    move-result-object p2
+
+    if-nez p2, :cond_28
+
+    const-string p2, ""
+
+    goto :goto_3b
+
+    :cond_28
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v3, "("
+
+    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string p2, ")"
+
+    invoke-virtual {v1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    :goto_3b
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    const/4 v3, 0x3
+
+    new-array v3, v3, [Ljava/lang/Object;
+
+    const-string v4, "NetrShareEnum[1]"
+
+    aput-object v4, v3, v2
+
+    const/4 v2, 0x1
+
+    aput-object v1, v3, v2
+
+    const/4 v1, 0x2
+
+    aput-object p2, v3, v1
+
+    const-string p2, "%s returned error code: 0x%08X %s"
+
+    invoke-static {p2, v3}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    invoke-static {v0}, Ll/֨ᩳܰ;->֨(I)Ll/֨ᩳܰ;
+
+    throw p1
+.end method

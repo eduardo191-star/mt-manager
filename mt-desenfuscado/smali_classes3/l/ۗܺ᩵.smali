@@ -1,0 +1,24 @@
+.class public abstract Ll/ۗܺ᩵;
+.super Ll/ᩳ۠᩵;
+.source "24NC"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# static fields
+.field public static final ۗ:Ll/ۢ۫۬;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    invoke-static {}, Ll/ۢ۫۬;->ۙ()Ll/ۢ۫۬;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ۗܺ᩵;->ۗ:Ll/ۢ۫۬;
+
+    return-void
+.end method

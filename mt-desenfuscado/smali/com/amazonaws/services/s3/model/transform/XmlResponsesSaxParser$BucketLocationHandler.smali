@@ -1,0 +1,48 @@
+.class public Lcom/amazonaws/services/s3/model/transform/XmlResponsesSaxParser$BucketLocationHandler;
+.super Lcom/amazonaws/services/s3/model/transform/AbstractHandler;
+.source "XmlResponsesSaxParser.java"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Lcom/amazonaws/services/s3/model/transform/AbstractHandler;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ljava/lang/String;Lorg/xml/sax/Attributes;)V
+    .registers 3
+
+    return-void
+.end method
+
+.method public final ᩵(Ljava/lang/String;)V
+    .registers 3
+
+    invoke-virtual {p0}, Lcom/amazonaws/services/s3/model/transform/AbstractHandler;->֫()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_15
+
+    const-string v0, "LocationConstraint"
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_15
+
+    invoke-virtual {p0}, Lcom/amazonaws/services/s3/model/transform/AbstractHandler;->֨()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    :cond_15
+    return-void
+.end method

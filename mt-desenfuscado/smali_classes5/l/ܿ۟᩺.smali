@@ -1,0 +1,669 @@
+.class public final Ll/ܿ۟᩺;
+.super Ll/᩷֨ۢ;
+.source "68AX"
+
+
+# static fields
+.field public static final ֨:Ll/᩷֨ۢ;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 2
+
+    new-instance v0, Ll/ܿ۟᩺;
+
+    const/4 v1, 0x5
+
+    invoke-direct {v0, v1}, Ll/᩷֨ۢ;-><init>(I)V
+
+    sput-object v0, Ll/ܿ۟᩺;->֨:Ll/᩷֨ۢ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(II[B[B)I
+    .registers 24
+
+    move/from16 v0, p1
+
+    move/from16 v5, p2
+
+    move-object/from16 v1, p3
+
+    move-object/from16 v3, p4
+
+    const/4 v2, 0x0
+
+    invoke-static {v2, v0, v1}, Ll/᩻ۗۖ;->֫(II[B)V
+
+    invoke-static {v2, v5, v3}, Ll/᩻ۗۖ;->֫(II[B)V
+
+    const v2, 0x1000b
+
+    const-string v4, "maxDestLen is too small"
+
+    const/16 v6, 0xf
+
+    const/4 v7, 0x1
+
+    if-ge v0, v2, :cond_117
+
+    add-int/lit8 v2, v0, -0x5
+
+    add-int/lit8 v8, v0, -0xc
+
+    const/16 v9, 0xd
+
+    if-lt v0, v9, :cond_106
+
+    const/16 v9, 0x2000
+
+    new-array v9, v9, [S
+
+    const/4 v10, 0x1
+
+    const/4 v11, 0x0
+
+    const/4 v12, 0x0
+
+    :goto_28
+    sget v13, Ll/ܺۡ᩺;->֫:I
+
+    shl-int/2addr v7, v13
+
+    const/4 v13, 0x1
+
+    :goto_2c
+    const v14, -0x61c8864f
+
+    add-int/2addr v13, v10
+
+    add-int/lit8 v15, v7, 0x1
+
+    sget v16, Ll/ܺۡ᩺;->֫:I
+
+    ushr-int v7, v7, v16
+
+    if-le v13, v8, :cond_3a
+
+    goto/16 :goto_b9
+
+    :cond_3a
+    invoke-static {v10, v1}, Ll/᩻ۗۖ;->֫(I[B)I
+
+    move-result v16
+
+    mul-int v16, v16, v14
+
+    ushr-int/lit8 v16, v16, 0x13
+
+    aget-short v17, v9, v16
+
+    const v18, 0xffff
+
+    and-int v14, v17, v18
+
+    move/from16 v17, v7
+
+    int-to-short v7, v10
+
+    aput-short v7, v9, v16
+
+    invoke-static {v14, v10, v1}, Ll/ۢ۟᩺;->֫(II[B)Z
+
+    move-result v7
+
+    if-eqz v7, :cond_100
+
+    invoke-static {v14, v1, v10, v11}, Ll/ۢ۟᩺;->֨(I[BII)I
+
+    move-result v7
+
+    sub-int/2addr v10, v7
+
+    sub-int/2addr v14, v7
+
+    sub-int v7, v10, v11
+
+    add-int/lit8 v13, v12, 0x1
+
+    add-int v15, v13, v7
+
+    add-int/lit8 v15, v15, 0x8
+
+    ushr-int/lit8 v16, v7, 0x8
+
+    add-int v15, v15, v16
+
+    if-gt v15, v5, :cond_fa
+
+    if-lt v7, v6, :cond_76
+
+    const/16 v6, 0xf0
+
+    int-to-byte v6, v6
+
+    aput-byte v6, v3, v12
+
+    add-int/lit8 v6, v7, -0xf
+
+    invoke-static {v6, v13, v3}, Ll/ۢ۟᩺;->֨(II[B)I
+
+    move-result v13
+
+    goto :goto_7b
+
+    :cond_76
+    shl-int/lit8 v6, v7, 0x4
+
+    int-to-byte v6, v6
+
+    aput-byte v6, v3, v12
+
+    :goto_7b
+    invoke-static {v11, v1, v13, v3, v7}, Ll/ۢ۟᩺;->֫(I[BI[BI)V
+
+    add-int/2addr v13, v7
+
+    :goto_7f
+    sub-int v6, v10, v14
+
+    int-to-short v6, v6
+
+    add-int/lit8 v7, v13, 0x1
+
+    int-to-byte v11, v6
+
+    aput-byte v11, v3, v13
+
+    ushr-int/lit8 v6, v6, 0x8
+
+    int-to-byte v6, v6
+
+    aput-byte v6, v3, v7
+
+    add-int/lit8 v6, v13, 0x2
+
+    add-int/lit8 v10, v10, 0x4
+
+    add-int/lit8 v14, v14, 0x4
+
+    invoke-static {v14, v1, v10, v2}, Ll/ۢ۟᩺;->֫(I[BII)I
+
+    move-result v7
+
+    add-int/lit8 v13, v13, 0x8
+
+    ushr-int/lit8 v11, v7, 0x8
+
+    add-int/2addr v13, v11
+
+    if-gt v13, v5, :cond_f4
+
+    add-int/2addr v10, v7
+
+    const/16 v11, 0xf
+
+    if-lt v7, v11, :cond_af
+
+    aget-byte v13, v3, v12
+
+    or-int/2addr v11, v13
+
+    int-to-byte v11, v11
+
+    aput-byte v11, v3, v12
+
+    add-int/lit8 v7, v7, -0xf
+
+    invoke-static {v7, v6, v3}, Ll/ۢ۟᩺;->֨(II[B)I
+
+    move-result v6
+
+    goto :goto_b5
+
+    :cond_af
+    aget-byte v11, v3, v12
+
+    or-int/2addr v7, v11
+
+    int-to-byte v7, v7
+
+    aput-byte v7, v3, v12
+
+    :goto_b5
+    move v12, v6
+
+    if-le v10, v8, :cond_bb
+
+    move v11, v10
+
+    :goto_b9
+    move v4, v12
+
+    goto :goto_109
+
+    :cond_bb
+    add-int/lit8 v6, v10, -0x2
+
+    invoke-static {v6, v1}, Ll/᩻ۗۖ;->֫(I[B)I
+
+    move-result v7
+
+    const v14, -0x61c8864f
+
+    mul-int v7, v7, v14
+
+    ushr-int/lit8 v7, v7, 0x13
+
+    int-to-short v6, v6
+
+    aput-short v6, v9, v7
+
+    invoke-static {v10, v1}, Ll/᩻ۗۖ;->֫(I[B)I
+
+    move-result v6
+
+    mul-int v6, v6, v14
+
+    ushr-int/lit8 v6, v6, 0x13
+
+    aget-short v7, v9, v6
+
+    and-int v7, v7, v18
+
+    int-to-short v11, v10
+
+    aput-short v11, v9, v6
+
+    invoke-static {v10, v7, v1}, Ll/ۢ۟᩺;->֫(II[B)Z
+
+    move-result v6
+
+    if-nez v6, :cond_ec
+
+    add-int/lit8 v6, v10, 0x1
+
+    const/16 v7, 0xf
+
+    const/4 v11, 0x1
+
+    move v11, v10
+
+    const/4 v7, 0x1
+
+    move v10, v6
+
+    const/16 v6, 0xf
+
+    goto/16 :goto_28
+
+    :cond_ec
+    add-int/lit8 v13, v12, 0x1
+
+    const/4 v6, 0x0
+
+    int-to-byte v6, v6
+
+    aput-byte v6, v3, v12
+
+    move v14, v7
+
+    goto :goto_7f
+
+    :cond_f4
+    new-instance v0, Ll/ۤۡ᩺;
+
+    invoke-direct {v0, v4}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_fa
+    new-instance v0, Ll/ۤۡ᩺;
+
+    invoke-direct {v0, v4}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_100
+    move v10, v13
+
+    move v7, v15
+
+    move/from16 v13, v17
+
+    goto/16 :goto_2c
+
+    :cond_106
+    const/4 v2, 0x0
+
+    const/4 v4, 0x0
+
+    const/4 v11, 0x0
+
+    :goto_109
+    sub-int v2, v0, v11
+
+    move-object/from16 v0, p3
+
+    move v1, v11
+
+    move-object/from16 v3, p4
+
+    move/from16 v5, p2
+
+    invoke-static/range {v0 .. v5}, Ll/ۢ۟᩺;->֫([BII[BII)I
+
+    move-result v0
+
+    return v0
+
+    :cond_117
+    const v2, -0x61c8864f
+
+    const/4 v6, 0x1
+
+    add-int/lit8 v7, v0, -0x5
+
+    add-int/lit8 v8, v0, -0xc
+
+    const/16 v9, 0x1000
+
+    new-array v9, v9, [I
+
+    const/4 v10, 0x0
+
+    invoke-static {v9, v10}, Ljava/util/Arrays;->fill([II)V
+
+    const/4 v11, 0x0
+
+    const/4 v12, 0x1
+
+    :goto_129
+    sget v13, Ll/ܺۡ᩺;->֫:I
+
+    shl-int v13, v6, v13
+
+    const/4 v14, 0x1
+
+    :goto_12e
+    add-int/2addr v14, v12
+
+    add-int/lit8 v15, v13, 0x1
+
+    sget v16, Ll/ܺۡ᩺;->֫:I
+
+    ushr-int v13, v13, v16
+
+    if-le v14, v8, :cond_13b
+
+    move v12, v10
+
+    :goto_138
+    move v4, v11
+
+    goto/16 :goto_1ba
+
+    :cond_13b
+    invoke-static {v12, v1}, Ll/᩻ۗۖ;->֫(I[B)I
+
+    move-result v16
+
+    mul-int v16, v16, v2
+
+    ushr-int/lit8 v16, v16, 0x14
+
+    aget v6, v9, v16
+
+    sub-int v2, v12, v6
+
+    aput v12, v9, v16
+
+    move/from16 v16, v13
+
+    const/high16 v13, 0x10000
+
+    if-ge v2, v13, :cond_20d
+
+    invoke-static {v6, v12, v1}, Ll/ۢ۟᩺;->֫(II[B)Z
+
+    move-result v13
+
+    if-eqz v13, :cond_20d
+
+    invoke-static {v6, v1, v12, v10}, Ll/ۢ۟᩺;->֨(I[BII)I
+
+    move-result v13
+
+    sub-int/2addr v12, v13
+
+    sub-int/2addr v6, v13
+
+    sub-int v13, v12, v10
+
+    add-int/lit8 v14, v11, 0x1
+
+    add-int v15, v14, v13
+
+    add-int/lit8 v15, v15, 0x8
+
+    ushr-int/lit8 v16, v13, 0x8
+
+    add-int v15, v15, v16
+
+    if-gt v15, v5, :cond_207
+
+    const/16 v15, 0xf
+
+    if-lt v13, v15, :cond_179
+
+    const/16 v15, 0xf0
+
+    int-to-byte v15, v15
+
+    aput-byte v15, v3, v11
+
+    add-int/lit8 v15, v13, -0xf
+
+    invoke-static {v15, v14, v3}, Ll/ۢ۟᩺;->֨(II[B)I
+
+    move-result v14
+
+    goto :goto_17e
+
+    :cond_179
+    shl-int/lit8 v15, v13, 0x4
+
+    int-to-byte v15, v15
+
+    aput-byte v15, v3, v11
+
+    :goto_17e
+    invoke-static {v10, v1, v14, v3, v13}, Ll/ۢ۟᩺;->֫(I[BI[BI)V
+
+    add-int/2addr v14, v13
+
+    :goto_182
+    add-int/lit8 v10, v14, 0x1
+
+    int-to-byte v13, v2
+
+    aput-byte v13, v3, v14
+
+    ushr-int/lit8 v2, v2, 0x8
+
+    int-to-byte v2, v2
+
+    aput-byte v2, v3, v10
+
+    add-int/lit8 v2, v14, 0x2
+
+    add-int/lit8 v12, v12, 0x4
+
+    add-int/lit8 v6, v6, 0x4
+
+    invoke-static {v6, v1, v12, v7}, Ll/ۢ۟᩺;->֫(I[BII)I
+
+    move-result v6
+
+    add-int/lit8 v14, v14, 0x8
+
+    ushr-int/lit8 v10, v6, 0x8
+
+    add-int/2addr v14, v10
+
+    if-gt v14, v5, :cond_201
+
+    add-int/2addr v12, v6
+
+    const/16 v10, 0xf
+
+    if-lt v6, v10, :cond_1af
+
+    aget-byte v13, v3, v11
+
+    or-int/2addr v10, v13
+
+    int-to-byte v10, v10
+
+    aput-byte v10, v3, v11
+
+    add-int/lit8 v6, v6, -0xf
+
+    invoke-static {v6, v2, v3}, Ll/ۢ۟᩺;->֨(II[B)I
+
+    move-result v2
+
+    goto :goto_1b5
+
+    :cond_1af
+    aget-byte v10, v3, v11
+
+    or-int/2addr v6, v10
+
+    int-to-byte v6, v6
+
+    aput-byte v6, v3, v11
+
+    :goto_1b5
+    move v11, v2
+
+    if-le v12, v8, :cond_1c8
+
+    goto/16 :goto_138
+
+    :goto_1ba
+    sub-int v2, v0, v12
+
+    move-object/from16 v0, p3
+
+    move v1, v12
+
+    move-object/from16 v3, p4
+
+    move/from16 v5, p2
+
+    invoke-static/range {v0 .. v5}, Ll/ۢ۟᩺;->֫([BII[BII)I
+
+    move-result v0
+
+    return v0
+
+    :cond_1c8
+    add-int/lit8 v2, v12, -0x2
+
+    invoke-static {v2, v1}, Ll/᩻ۗۖ;->֫(I[B)I
+
+    move-result v6
+
+    const v13, -0x61c8864f
+
+    mul-int v6, v6, v13
+
+    ushr-int/lit8 v6, v6, 0x14
+
+    aput v2, v9, v6
+
+    invoke-static {v12, v1}, Ll/᩻ۗۖ;->֫(I[B)I
+
+    move-result v2
+
+    mul-int v2, v2, v13
+
+    ushr-int/lit8 v2, v2, 0x14
+
+    aget v6, v9, v2
+
+    aput v12, v9, v2
+
+    sub-int v2, v12, v6
+
+    const/high16 v10, 0x10000
+
+    if-ge v2, v10, :cond_1f7
+
+    invoke-static {v6, v12, v1}, Ll/ۢ۟᩺;->֫(II[B)Z
+
+    move-result v10
+
+    if-nez v10, :cond_1f0
+
+    goto :goto_1f7
+
+    :cond_1f0
+    add-int/lit8 v14, v11, 0x1
+
+    const/4 v10, 0x0
+
+    int-to-byte v10, v10
+
+    aput-byte v10, v3, v11
+
+    goto :goto_182
+
+    :cond_1f7
+    :goto_1f7
+    add-int/lit8 v2, v12, 0x1
+
+    move v10, v12
+
+    const/4 v6, 0x1
+
+    move v12, v2
+
+    const v2, -0x61c8864f
+
+    goto/16 :goto_129
+
+    :cond_201
+    new-instance v0, Ll/ۤۡ᩺;
+
+    invoke-direct {v0, v4}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_207
+    new-instance v0, Ll/ۤۡ᩺;
+
+    invoke-direct {v0, v4}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_20d
+    const v13, -0x61c8864f
+
+    move v12, v14
+
+    move v13, v15
+
+    move/from16 v14, v16
+
+    const v2, -0x61c8864f
+
+    const/4 v6, 0x1
+
+    goto/16 :goto_12e
+.end method

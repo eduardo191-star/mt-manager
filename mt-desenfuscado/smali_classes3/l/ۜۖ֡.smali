@@ -1,0 +1,877 @@
+.class public final Ll/ۜۖ֡;
+.super Ljava/lang/Object;
+.source "688Y"
+
+
+# instance fields
+.field public final ֨:Ljava/util/List;
+
+.field public final ֫:Ljava/util/List;
+
+.field public final ۙ:Ll/᩺ۖ֡;
+
+.field public final ۟:Ljava/util/List;
+
+.field public final ۡ:Ll/ۜ᩺֡;
+
+.field public final ۨ:Ll/֡۫᩸;
+
+.field public final ۫:Ljava/lang/ThreadLocal;
+
+.field public final ܶ:Ll/۫ۜ֡;
+
+.field public final ܿ:Ljava/util/List;
+
+.field public final ᩵:Z
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 4
+
+    sget-object v0, Ll/ۛۖ֡;->ܰ:Ll/ۛۖ֡;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v1, Ljava/lang/ThreadLocal;
+
+    invoke-direct {v1}, Ljava/lang/ThreadLocal;-><init>()V
+
+    iput-object v1, p0, Ll/ۜۖ֡;->۫:Ljava/lang/ThreadLocal;
+
+    new-instance v1, Ll/֡۫᩸;
+
+    invoke-direct {v1}, Ll/֡۫᩸;-><init>()V
+
+    iput-object v1, p0, Ll/ۜۖ֡;->ۨ:Ll/֡۫᩸;
+
+    iget-object v1, v0, Ll/ۛۖ֡;->ۡ:Ll/᩹᩺֡;
+
+    new-instance v1, Ljava/util/HashMap;
+
+    iget-object v2, v0, Ll/ۛۖ֡;->ܿ:Ljava/util/HashMap;
+
+    invoke-direct {v1, v2}, Ljava/util/HashMap;-><init>(Ljava/util/Map;)V
+
+    iget-boolean v1, v0, Ll/ۛۖ֡;->֨:Z
+
+    iput-boolean v1, p0, Ll/ۜۖ֡;->᩵:Z
+
+    iget-object v1, v0, Ll/ۛۖ֡;->᩵:Ll/᩺ۖ֡;
+
+    iput-object v1, p0, Ll/ۜۖ֡;->ۙ:Ll/᩺ۖ֡;
+
+    iget-object v1, v0, Ll/ۛۖ֡;->۟:Ljava/util/ArrayList;
+
+    invoke-static {v1}, Ll/ۛۖ֡;->֫(Ljava/util/AbstractCollection;)Ljava/util/List;
+
+    move-result-object v1
+
+    iput-object v1, p0, Ll/ۜۖ֡;->֫:Ljava/util/List;
+
+    iget-object v1, v0, Ll/ۛۖ֡;->ܶ:Ljava/util/ArrayList;
+
+    invoke-static {v1}, Ll/ۛۖ֡;->֫(Ljava/util/AbstractCollection;)Ljava/util/List;
+
+    move-result-object v1
+
+    iput-object v1, p0, Ll/ۜۖ֡;->֨:Ljava/util/List;
+
+    iget-object v0, v0, Ll/ۛۖ֡;->۬:Ljava/util/ArrayDeque;
+
+    invoke-static {v0}, Ll/ۛۖ֡;->֫(Ljava/util/AbstractCollection;)Ljava/util/List;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ۜۖ֡;->ܿ:Ljava/util/List;
+
+    sget-object v0, Ll/ۛۖ֡;->᩻:Ll/ۜ᩺֡;
+
+    iput-object v0, p0, Ll/ۜۖ֡;->ۡ:Ll/ۜ᩺֡;
+
+    sget-object v0, Ll/ۛۖ֡;->᩺:Ll/۫ۜ֡;
+
+    iput-object v0, p0, Ll/ۜۖ֡;->ܶ:Ll/۫ۜ֡;
+
+    sget-object v0, Ll/ۛۖ֡;->ۛ:Ljava/util/List;
+
+    iput-object v0, p0, Ll/ۜۖ֡;->۟:Ljava/util/List;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .registers 3
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "{serializeNulls:false,factories:"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Ll/ۜۖ֡;->۟:Ljava/util/List;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ",instanceCreators:"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Ll/ۜۖ֡;->ۡ:Ll/ۜ᩺֡;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, "}"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֫(Ljava/lang/String;)Ljava/lang/Object;
+    .registers 12
+
+    const-class v0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferUtilityOptions;
+
+    invoke-static {v0}, Ll/ۚ᩹֡;->֫(Ljava/lang/Class;)Ll/ۚ᩹֡;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    if-nez p1, :cond_a
+
+    return-object v1
+
+    :cond_a
+    new-instance v2, Ljava/io/StringReader;
+
+    invoke-direct {v2, p1}, Ljava/io/StringReader;-><init>(Ljava/lang/String;)V
+
+    new-instance p1, Ll/ۛ᩹֡;
+
+    invoke-direct {p1, v2}, Ll/ۛ᩹֡;-><init>(Ljava/io/StringReader;)V
+
+    sget-object v2, Ll/ۙ᩺֡;->ۗ:Ll/ۙ᩺֡;
+
+    invoke-virtual {p1, v2}, Ll/ۛ᩹֡;->֫(Ll/ۙ᩺֡;)V
+
+    const-string v3, "AssertionError (Gson 2.15.0): "
+
+    const-string v4, "Type adapter \'"
+
+    invoke-virtual {p1}, Ll/ۛ᩹֡;->ܰ()Ll/ۙ᩺֡;
+
+    move-result-object v5
+
+    invoke-virtual {p1}, Ll/ۛ᩹֡;->ܰ()Ll/ۙ᩺֡;
+
+    move-result-object v6
+
+    if-ne v6, v2, :cond_2c
+
+    sget-object v2, Ll/ۙ᩺֡;->ᩴ:Ll/ۙ᩺֡;
+
+    invoke-virtual {p1, v2}, Ll/ۛ᩹֡;->֫(Ll/ۙ᩺֡;)V
+
+    :cond_2c
+    :try_start_2c
+    invoke-virtual {p1}, Ll/ۛ᩹֡;->۠()Ll/᩹᩹֡;
+    :try_end_2f
+    .catch Ljava/io/EOFException; {:try_start_2c .. :try_end_2f} :catch_a6
+    .catch Ljava/lang/IllegalStateException; {:try_start_2c .. :try_end_2f} :catch_9f
+    .catch Ljava/io/IOException; {:try_start_2c .. :try_end_2f} :catch_98
+    .catch Ljava/lang/AssertionError; {:try_start_2c .. :try_end_2f} :catch_81
+    .catchall {:try_start_2c .. :try_end_2f} :catchall_7f
+
+    const/4 v2, 0x0
+
+    :try_start_30
+    invoke-virtual {p0, v0}, Ll/ۜۖ֡;->֫(Ll/ۚ᩹֡;)Ll/֡᩺֡;
+
+    move-result-object v6
+
+    invoke-virtual {v6, p1}, Ll/֡᩺֡;->֫(Ll/ۛ᩹֡;)Ljava/lang/Object;
+
+    move-result-object v7
+
+    invoke-virtual {v0}, Ll/ۚ᩹֡;->֫()Ljava/lang/Class;
+
+    move-result-object v8
+
+    invoke-static {v8}, Ll/᩷֫۬;->֫(Ljava/lang/Class;)Ljava/lang/Class;
+
+    move-result-object v8
+
+    if-eqz v7, :cond_78
+
+    invoke-virtual {v8, v7}, Ljava/lang/Class;->isInstance(Ljava/lang/Object;)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_49
+
+    goto :goto_78
+
+    :cond_49
+    new-instance v8, Ljava/lang/ClassCastException;
+
+    new-instance v9, Ljava/lang/StringBuilder;
+
+    invoke-direct {v9, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v9, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v4, "\' returned wrong type; requested "
+
+    invoke-virtual {v9, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ll/ۚ᩹֡;->֫()Ljava/lang/Class;
+
+    move-result-object v0
+
+    invoke-virtual {v9, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v0, " but got instance of "
+
+    invoke-virtual {v9, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    invoke-virtual {v9, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v0, "\nVerify that the adapter was registered for the correct type."
+
+    invoke-virtual {v9, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {v8, v0}, Ljava/lang/ClassCastException;-><init>(Ljava/lang/String;)V
+
+    throw v8
+    :try_end_78
+    .catch Ljava/io/EOFException; {:try_start_30 .. :try_end_78} :catch_7d
+    .catch Ljava/lang/IllegalStateException; {:try_start_30 .. :try_end_78} :catch_9f
+    .catch Ljava/io/IOException; {:try_start_30 .. :try_end_78} :catch_98
+    .catch Ljava/lang/AssertionError; {:try_start_30 .. :try_end_78} :catch_81
+    .catchall {:try_start_30 .. :try_end_78} :catchall_7f
+
+    :cond_78
+    :goto_78
+    invoke-virtual {p1, v5}, Ll/ۛ᩹֡;->֫(Ll/ۙ᩺֡;)V
+
+    move-object v1, v7
+
+    goto :goto_ad
+
+    :catch_7d
+    move-exception v0
+
+    goto :goto_a8
+
+    :catchall_7f
+    move-exception v0
+
+    goto :goto_d5
+
+    :catch_81
+    move-exception v0
+
+    :try_start_82
+    new-instance v1, Ljava/lang/AssertionError;
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2, v0}, Ljava/lang/AssertionError;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw v1
+
+    :catch_98
+    move-exception v0
+
+    new-instance v1, Ll/ᩳۖ֡;
+
+    invoke-direct {v1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw v1
+
+    :catch_9f
+    move-exception v0
+
+    new-instance v1, Ll/ᩳۖ֡;
+
+    invoke-direct {v1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw v1
+    :try_end_a6
+    .catchall {:try_start_82 .. :try_end_a6} :catchall_7f
+
+    :catch_a6
+    move-exception v0
+
+    const/4 v2, 0x1
+
+    :goto_a8
+    if-eqz v2, :cond_cf
+
+    invoke-virtual {p1, v5}, Ll/ۛ᩹֡;->֫(Ll/ۙ᩺֡;)V
+
+    :goto_ad
+    if-eqz v1, :cond_ce
+
+    :try_start_af
+    invoke-virtual {p1}, Ll/ۛ᩹֡;->۠()Ll/᩹᩹֡;
+
+    move-result-object p1
+
+    sget-object v0, Ll/᩹᩹֡;->ۧ:Ll/᩹᩹֡;
+
+    if-ne p1, v0, :cond_b8
+
+    goto :goto_ce
+
+    :cond_b8
+    new-instance p1, Ll/ᩳۖ֡;
+
+    const-string v0, "JSON document was not fully consumed."
+
+    invoke-direct {p1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+    :try_end_c0
+    .catch Ll/ᩴ᩹֡; {:try_start_af .. :try_end_c0} :catch_c7
+    .catch Ljava/io/IOException; {:try_start_af .. :try_end_c0} :catch_c0
+
+    :catch_c0
+    move-exception p1
+
+    new-instance v0, Ll/ܽۖ֡;
+
+    invoke-direct {v0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw v0
+
+    :catch_c7
+    move-exception p1
+
+    new-instance v0, Ll/ᩳۖ֡;
+
+    invoke-direct {v0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw v0
+
+    :cond_ce
+    :goto_ce
+    return-object v1
+
+    :cond_cf
+    :try_start_cf
+    new-instance v1, Ll/ᩳۖ֡;
+
+    invoke-direct {v1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw v1
+    :try_end_d5
+    .catchall {:try_start_cf .. :try_end_d5} :catchall_7f
+
+    :goto_d5
+    invoke-virtual {p1, v5}, Ll/ۛ᩹֡;->֫(Ll/ۙ᩺֡;)V
+
+    throw v0
+.end method
+
+.method public final ֫(Ll/ۚ᩹֡;)Ll/֡᩺֡;
+    .registers 10
+
+    const-string v0, "type must not be null"
+
+    invoke-static {p1, v0}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    iget-object v0, p0, Ll/ۜۖ֡;->ۨ:Ll/֡۫᩸;
+
+    invoke-virtual {v0, p1}, Ll/֡۫᩸;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/֡᩺֡;
+
+    if-eqz v1, :cond_10
+
+    return-object v1
+
+    :cond_10
+    iget-object v1, p0, Ll/ۜۖ֡;->۫:Ljava/lang/ThreadLocal;
+
+    invoke-virtual {v1}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/util/Map;
+
+    if-nez v2, :cond_24
+
+    new-instance v2, Ljava/util/HashMap;
+
+    invoke-direct {v2}, Ljava/util/HashMap;-><init>()V
+
+    invoke-virtual {v1, v2}, Ljava/lang/ThreadLocal;->set(Ljava/lang/Object;)V
+
+    const/4 v3, 0x1
+
+    goto :goto_2e
+
+    :cond_24
+    invoke-interface {v2, p1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ll/֡᩺֡;
+
+    if-eqz v3, :cond_2d
+
+    return-object v3
+
+    :cond_2d
+    const/4 v3, 0x0
+
+    :goto_2e
+    :try_start_2e
+    new-instance v4, Ll/ۚۖ֡;
+
+    invoke-direct {v4}, Ll/ۚۖ֡;-><init>()V
+
+    invoke-interface {v2, p1, v4}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    iget-object v5, p0, Ll/ۜۖ֡;->۟:Ljava/util/List;
+
+    invoke-interface {v5}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v5
+
+    const/4 v6, 0x0
+
+    :cond_3d
+    invoke-interface {v5}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v7
+
+    if-eqz v7, :cond_55
+
+    invoke-interface {v5}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, Ll/ܰ᩺֡;
+
+    invoke-interface {v6, p0, p1}, Ll/ܰ᩺֡;->֫(Ll/ۜۖ֡;Ll/ۚ᩹֡;)Ll/֡᩺֡;
+
+    move-result-object v6
+
+    if-eqz v6, :cond_3d
+
+    invoke-virtual {v4, v6}, Ll/ۚۖ֡;->֫(Ll/֡᩺֡;)V
+
+    invoke-interface {v2, p1, v6}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    :try_end_55
+    .catchall {:try_start_2e .. :try_end_55} :catchall_76
+
+    :cond_55
+    if-eqz v3, :cond_5a
+
+    invoke-virtual {v1}, Ljava/lang/ThreadLocal;->remove()V
+
+    :cond_5a
+    if-eqz v6, :cond_62
+
+    if-eqz v3, :cond_61
+
+    invoke-virtual {v0, v2}, Ll/֡۫᩸;->putAll(Ljava/util/Map;)V
+
+    :cond_61
+    return-object v6
+
+    :cond_62
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "Gson (2.15.0) cannot handle "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :catchall_76
+    move-exception p1
+
+    if-eqz v3, :cond_7c
+
+    invoke-virtual {v1}, Ljava/lang/ThreadLocal;->remove()V
+
+    :cond_7c
+    throw p1
+.end method
+
+.method public final ֫(Ll/ܰ᩺֡;Ll/ۚ᩹֡;)Ll/֡᩺֡;
+    .registers 6
+
+    const-string v0, "skipPast must not be null"
+
+    invoke-static {p1, v0}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    const-string v0, "type must not be null"
+
+    invoke-static {p2, v0}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    iget-object v0, p0, Ll/ۜۖ֡;->ܶ:Ll/۫ۜ֡;
+
+    invoke-virtual {v0, p1, p2}, Ll/۫ۜ֡;->֫(Ll/ܰ᩺֡;Ll/ۚ᩹֡;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_13
+
+    move-object p1, v0
+
+    :cond_13
+    iget-object v0, p0, Ll/ۜۖ֡;->۟:Ljava/util/List;
+
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    :cond_1a
+    :goto_1a
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_33
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ll/ܰ᩺֡;
+
+    if-nez v1, :cond_2c
+
+    if-ne v2, p1, :cond_1a
+
+    const/4 v1, 0x1
+
+    goto :goto_1a
+
+    :cond_2c
+    invoke-interface {v2, p0, p2}, Ll/ܰ᩺֡;->֫(Ll/ۜۖ֡;Ll/ۚ᩹֡;)Ll/֡᩺֡;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_1a
+
+    return-object v2
+
+    :cond_33
+    if-nez v1, :cond_3a
+
+    invoke-virtual {p0, p2}, Ll/ۜۖ֡;->֫(Ll/ۚ᩹֡;)Ll/֡᩺֡;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_3a
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "Gson cannot serialize or deserialize "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֫(Ljava/io/Writer;)Ll/ۗ᩹֡;
+    .registers 3
+
+    new-instance v0, Ll/ۗ᩹֡;
+
+    invoke-direct {v0, p1}, Ll/ۗ᩹֡;-><init>(Ljava/io/Writer;)V
+
+    iget-object p1, p0, Ll/ۜۖ֡;->ۙ:Ll/᩺ۖ֡;
+
+    invoke-virtual {v0, p1}, Ll/ۗ᩹֡;->֫(Ll/᩺ۖ֡;)V
+
+    iget-boolean p1, p0, Ll/ۜۖ֡;->᩵:Z
+
+    invoke-virtual {v0, p1}, Ll/ۗ᩹֡;->֫(Z)V
+
+    sget-object p1, Ll/ۙ᩺֡;->ۗ:Ll/ۙ᩺֡;
+
+    invoke-virtual {v0, p1}, Ll/ۗ᩹֡;->֫(Ll/ۙ᩺֡;)V
+
+    const/4 p1, 0x0
+
+    invoke-virtual {v0, p1}, Ll/ۗ᩹֡;->֨(Z)V
+
+    return-object v0
+.end method
+
+.method public final ֫(Ljava/lang/Object;Ljava/lang/Class;Ll/ۗ᩹֡;)V
+    .registers 9
+
+    const-string v0, "AssertionError (Gson 2.15.0): "
+
+    invoke-static {p2}, Ll/ۚ᩹֡;->֫(Ljava/lang/reflect/Type;)Ll/ۚ᩹֡;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p2}, Ll/ۜۖ֡;->֫(Ll/ۚ᩹֡;)Ll/֡᩺֡;
+
+    move-result-object p2
+
+    invoke-virtual {p3}, Ll/ۗ᩹֡;->ܿ()Ll/ۙ᩺֡;
+
+    move-result-object v1
+
+    invoke-virtual {p3}, Ll/ۗ᩹֡;->ܿ()Ll/ۙ᩺֡;
+
+    move-result-object v2
+
+    sget-object v3, Ll/ۙ᩺֡;->ۗ:Ll/ۙ᩺֡;
+
+    if-ne v2, v3, :cond_1b
+
+    sget-object v2, Ll/ۙ᩺֡;->ᩴ:Ll/ۙ᩺֡;
+
+    invoke-virtual {p3, v2}, Ll/ۗ᩹֡;->֫(Ll/ۙ᩺֡;)V
+
+    :cond_1b
+    invoke-virtual {p3}, Ll/ۗ᩹֡;->֡()Z
+
+    move-result v2
+
+    invoke-virtual {p3}, Ll/ۗ᩹֡;->ܶ()Z
+
+    move-result v3
+
+    iget-boolean v4, p0, Ll/ۜۖ֡;->᩵:Z
+
+    invoke-virtual {p3, v4}, Ll/ۗ᩹֡;->֫(Z)V
+
+    const/4 v4, 0x0
+
+    invoke-virtual {p3, v4}, Ll/ۗ᩹֡;->֨(Z)V
+
+    :try_start_2c
+    invoke-virtual {p2, p3, p1}, Ll/֡᩺֡;->֫(Ll/ۗ᩹֡;Ljava/lang/Object;)V
+    :try_end_2f
+    .catch Ljava/io/IOException; {:try_start_2c .. :try_end_2f} :catch_52
+    .catch Ljava/lang/AssertionError; {:try_start_2c .. :try_end_2f} :catch_3b
+    .catchall {:try_start_2c .. :try_end_2f} :catchall_39
+
+    invoke-virtual {p3, v1}, Ll/ۗ᩹֡;->֫(Ll/ۙ᩺֡;)V
+
+    invoke-virtual {p3, v2}, Ll/ۗ᩹֡;->֫(Z)V
+
+    invoke-virtual {p3, v3}, Ll/ۗ᩹֡;->֨(Z)V
+
+    return-void
+
+    :catchall_39
+    move-exception p1
+
+    goto :goto_59
+
+    :catch_3b
+    move-exception p1
+
+    :try_start_3c
+    new-instance p2, Ljava/lang/AssertionError;
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p2, v0, p1}, Ljava/lang/AssertionError;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw p2
+
+    :catch_52
+    move-exception p1
+
+    new-instance p2, Ll/ܽۖ֡;
+
+    invoke-direct {p2, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw p2
+    :try_end_59
+    .catchall {:try_start_3c .. :try_end_59} :catchall_39
+
+    :goto_59
+    invoke-virtual {p3, v1}, Ll/ۗ᩹֡;->֫(Ll/ۙ᩺֡;)V
+
+    invoke-virtual {p3, v2}, Ll/ۗ᩹֡;->֫(Z)V
+
+    invoke-virtual {p3, v3}, Ll/ۗ᩹֡;->֨(Z)V
+
+    throw p1
+.end method
+
+.method public final ֫(Ll/᩶ۖ֡;Ll/ۗ᩹֡;)V
+    .registers 9
+
+    const-string v0, "AssertionError (Gson 2.15.0): "
+
+    invoke-virtual {p2}, Ll/ۗ᩹֡;->ܿ()Ll/ۙ᩺֡;
+
+    move-result-object v1
+
+    invoke-virtual {p2}, Ll/ۗ᩹֡;->֡()Z
+
+    move-result v2
+
+    invoke-virtual {p2}, Ll/ۗ᩹֡;->ܶ()Z
+
+    move-result v3
+
+    iget-boolean v4, p0, Ll/ۜۖ֡;->᩵:Z
+
+    invoke-virtual {p2, v4}, Ll/ۗ᩹֡;->֫(Z)V
+
+    const/4 v4, 0x0
+
+    invoke-virtual {p2, v4}, Ll/ۗ᩹֡;->֨(Z)V
+
+    invoke-virtual {p2}, Ll/ۗ᩹֡;->ܿ()Ll/ۙ᩺֡;
+
+    move-result-object v4
+
+    sget-object v5, Ll/ۙ᩺֡;->ۗ:Ll/ۙ᩺֡;
+
+    if-ne v4, v5, :cond_24
+
+    sget-object v4, Ll/ۙ᩺֡;->ᩴ:Ll/ۙ᩺֡;
+
+    invoke-virtual {p2, v4}, Ll/ۗ᩹֡;->֫(Ll/ۙ᩺֡;)V
+
+    :cond_24
+    :try_start_24
+    sget-object v4, Ll/ۢۜ֡;->֫:Ll/ۢۜ֡;
+
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {p1, p2}, Ll/ۢۜ֡;->֫(Ll/᩶ۖ֡;Ll/ۗ᩹֡;)V
+    :try_end_2c
+    .catch Ljava/io/IOException; {:try_start_24 .. :try_end_2c} :catch_4f
+    .catch Ljava/lang/AssertionError; {:try_start_24 .. :try_end_2c} :catch_38
+    .catchall {:try_start_24 .. :try_end_2c} :catchall_36
+
+    invoke-virtual {p2, v1}, Ll/ۗ᩹֡;->֫(Ll/ۙ᩺֡;)V
+
+    invoke-virtual {p2, v2}, Ll/ۗ᩹֡;->֫(Z)V
+
+    invoke-virtual {p2, v3}, Ll/ۗ᩹֡;->֨(Z)V
+
+    return-void
+
+    :catchall_36
+    move-exception p1
+
+    goto :goto_56
+
+    :catch_38
+    move-exception p1
+
+    :try_start_39
+    new-instance v4, Ljava/lang/AssertionError;
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {v4, v0, p1}, Ljava/lang/AssertionError;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw v4
+
+    :catch_4f
+    move-exception p1
+
+    new-instance v0, Ll/ܽۖ֡;
+
+    invoke-direct {v0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw v0
+    :try_end_56
+    .catchall {:try_start_39 .. :try_end_56} :catchall_36
+
+    :goto_56
+    invoke-virtual {p2, v1}, Ll/ۗ᩹֡;->֫(Ll/ۙ᩺֡;)V
+
+    invoke-virtual {p2, v2}, Ll/ۗ᩹֡;->֫(Z)V
+
+    invoke-virtual {p2, v3}, Ll/ۗ᩹֡;->֨(Z)V
+
+    throw p1
+.end method

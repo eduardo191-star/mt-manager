@@ -1,0 +1,73 @@
+.class public final synthetic Ll/۬۠ۙ;
+.super Ljava/lang/Object;
+.source "6AK0"
+
+# interfaces
+.implements Ll/᩶۠ۙ;
+
+
+# instance fields
+.field public final synthetic ֨:Ljava/util/ArrayList;
+
+.field public final synthetic ֫:Ljava/util/HashMap;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/util/HashMap;Ljava/util/ArrayList;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/۬۠ۙ;->֫:Ljava/util/HashMap;
+
+    iput-object p2, p0, Ll/۬۠ۙ;->֨:Ljava/util/ArrayList;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final test(Ljava/lang/Object;Ljava/lang/Object;)Z
+    .registers 5
+
+    check-cast p1, Ljava/lang/String;
+
+    check-cast p2, Ll/ۗ۠ۙ;
+
+    iget-object v0, p2, Ll/ۗ۠ۙ;->᩶:Ljava/lang/String;
+
+    const-string v1, "/"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_20
+
+    iget-object v0, p0, Ll/۬۠ۙ;->֫:Ljava/util/HashMap;
+
+    invoke-virtual {v0, p1}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_17
+
+    goto :goto_1e
+
+    :cond_17
+    iget-object p1, p2, Ll/ۗ۠ۙ;->᩶:Ljava/lang/String;
+
+    iget-object p2, p0, Ll/۬۠ۙ;->֨:Ljava/util/ArrayList;
+
+    invoke-virtual {p2, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :goto_1e
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_20
+    const/4 p1, 0x0
+
+    return p1
+.end method

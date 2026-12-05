@@ -1,0 +1,81 @@
+.class public final synthetic Ll/ۢ᩸ۡ;
+.super Ljava/lang/Object;
+.source "G7I1"
+
+# interfaces
+.implements Ll/ۤۖۡ;
+
+
+# instance fields
+.field public final synthetic ֫:I
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Ll/ۢ᩸ۡ;->֫:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final negate()Ll/۠᩸ۡ;
+    .registers 2
+
+    sget-object v0, Ll/֫ۜۡ;->֨:Ll/᩶᩺ۡ;
+
+    invoke-static {p0}, Ll/۠᩸ۡ;->ۡ(Ll/ۤۖۡ;)Ll/۠᩸ۡ;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final synthetic ֨(Ll/ۤۖۡ;)Ll/ۤۖۡ;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ܺۖۡ;->֨(Ll/ۤۖۡ;Ll/ۤۖۡ;)Ll/ۤۖۡ;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final synthetic ֫(Ll/ۤۖۡ;)Ll/ۤۖۡ;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ܺۖۡ;->֫(Ll/ۤۖۡ;Ll/ۤۖۡ;)Ll/ۤۖۡ;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(I)Z
+    .registers 4
+
+    invoke-static {p1}, Ll/ᩴ۬ۖ;->֫(I)I
+
+    move-result p1
+
+    const/4 v0, 0x1
+
+    shl-int p1, v0, p1
+
+    iget v1, p0, Ll/ۢ᩸ۡ;->֫:I
+
+    and-int/2addr p1, v1
+
+    if-eqz p1, :cond_d
+
+    return v0
+
+    :cond_d
+    const/4 p1, 0x0
+
+    return p1
+.end method

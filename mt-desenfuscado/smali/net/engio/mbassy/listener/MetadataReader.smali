@@ -1,0 +1,341 @@
+.class public Lnet/engio/mbassy/listener/MetadataReader;
+.super Ljava/lang/Object;
+.source "MetadataReader.java"
+
+
+# static fields
+.field public static final AllMessageHandlers:Lnet/engio/mbassy/common/IPredicate;
+
+
+# instance fields
+.field public final filterCache:Ljava/util/Map;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Lnet/engio/mbassy/listener/MetadataReader$1;
+
+    invoke-direct {v0}, Lnet/engio/mbassy/listener/MetadataReader$1;-><init>()V
+
+    sput-object v0, Lnet/engio/mbassy/listener/MetadataReader;->AllMessageHandlers:Lnet/engio/mbassy/common/IPredicate;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/util/HashMap;
+
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+
+    iput-object v0, p0, Lnet/engio/mbassy/listener/MetadataReader;->filterCache:Ljava/util/Map;
+
+    return-void
+.end method
+
+.method private getFilter(Lnet/engio/mbassy/listener/Handler;)[Lnet/engio/mbassy/listener/IMessageFilter;
+    .registers 9
+
+    invoke-interface {p1}, Lnet/engio/mbassy/listener/Handler;->filters()[Lnet/engio/mbassy/listener/Filter;
+
+    move-result-object v0
+
+    array-length v0, v0
+
+    if-nez v0, :cond_9
+
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :cond_9
+    invoke-interface {p1}, Lnet/engio/mbassy/listener/Handler;->filters()[Lnet/engio/mbassy/listener/Filter;
+
+    move-result-object v0
+
+    array-length v0, v0
+
+    new-array v0, v0, [Lnet/engio/mbassy/listener/IMessageFilter;
+
+    invoke-interface {p1}, Lnet/engio/mbassy/listener/Handler;->filters()[Lnet/engio/mbassy/listener/Filter;
+
+    move-result-object p1
+
+    array-length v1, p1
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    :goto_17
+    if-ge v2, v1, :cond_4b
+
+    aget-object v4, p1, v2
+
+    iget-object v5, p0, Lnet/engio/mbassy/listener/MetadataReader;->filterCache:Ljava/util/Map;
+
+    invoke-interface {v4}, Lnet/engio/mbassy/listener/Filter;->value()Ljava/lang/Class;
+
+    move-result-object v6
+
+    invoke-interface {v5, v6}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Lnet/engio/mbassy/listener/IMessageFilter;
+
+    if-nez v5, :cond_44
+
+    :try_start_29
+    invoke-interface {v4}, Lnet/engio/mbassy/listener/Filter;->value()Ljava/lang/Class;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Ljava/lang/Class;->newInstance()Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Lnet/engio/mbassy/listener/IMessageFilter;
+
+    iget-object v6, p0, Lnet/engio/mbassy/listener/MetadataReader;->filterCache:Ljava/util/Map;
+
+    invoke-interface {v4}, Lnet/engio/mbassy/listener/Filter;->value()Ljava/lang/Class;
+
+    move-result-object v4
+
+    invoke-interface {v6, v4, v5}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    :try_end_3c
+    .catch Ljava/lang/Exception; {:try_start_29 .. :try_end_3c} :catch_3d
+
+    goto :goto_44
+
+    :catch_3d
+    move-exception p1
+
+    new-instance v0, Ljava/lang/RuntimeException;
+
+    invoke-direct {v0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw v0
+
+    :cond_44
+    :goto_44
+    aput-object v5, v0, v3
+
+    add-int/lit8 v3, v3, 0x1
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_17
+
+    :cond_4b
+    return-object v0
+.end method
+
+.method private isValidMessageHandler(Ljava/lang/reflect/Method;)Z
+    .registers 6
+
+    const/4 v0, 0x0
+
+    if-eqz p1, :cond_63
+
+    const-class v1, Lnet/engio/mbassy/listener/Handler;
+
+    invoke-static {p1, v1}, Lnet/engio/mbassy/common/ReflectionUtils;->getAnnotation(Ljava/lang/reflect/AnnotatedElement;Ljava/lang/Class;)Ljava/lang/annotation/Annotation;
+
+    move-result-object v1
+
+    if-nez v1, :cond_c
+
+    goto :goto_63
+
+    :cond_c
+    invoke-virtual {p1}, Ljava/lang/reflect/Method;->getParameterTypes()[Ljava/lang/Class;
+
+    move-result-object v1
+
+    array-length v1, v1
+
+    const/4 v2, 0x1
+
+    if-eq v1, v2, :cond_31
+
+    sget-object v1, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v3, "Found no or more than one parameter in messageHandler ["
+
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ljava/lang/reflect/Method;->getName()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, "]. A messageHandler must define exactly one parameter"
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v1, p1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    return v0
+
+    :cond_31
+    const-class v1, Lnet/engio/mbassy/listener/Enveloped;
+
+    invoke-static {p1, v1}, Lnet/engio/mbassy/common/ReflectionUtils;->getAnnotation(Ljava/lang/reflect/AnnotatedElement;Ljava/lang/Class;)Ljava/lang/annotation/Annotation;
+
+    move-result-object v1
+
+    check-cast v1, Lnet/engio/mbassy/listener/Enveloped;
+
+    if-eqz v1, :cond_51
+
+    invoke-virtual {p1}, Ljava/lang/reflect/Method;->getParameterTypes()[Ljava/lang/Class;
+
+    move-result-object p1
+
+    aget-object p1, p1, v0
+
+    const-class v3, Lnet/engio/mbassy/subscription/MessageEnvelope;
+
+    invoke-virtual {v3, p1}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_51
+
+    sget-object p1, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
+    const-string v1, "Message envelope configured but no subclass of MessageEnvelope found as parameter"
+
+    invoke-virtual {p1, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    return v0
+
+    :cond_51
+    if-eqz v1, :cond_62
+
+    invoke-interface {v1}, Lnet/engio/mbassy/listener/Enveloped;->messages()[Ljava/lang/Class;
+
+    move-result-object p1
+
+    array-length p1, p1
+
+    if-nez p1, :cond_62
+
+    sget-object p1, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
+    const-string v1, "Message envelope configured but message types defined for handler"
+
+    invoke-virtual {p1, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    return v0
+
+    :cond_62
+    return v2
+
+    :cond_63
+    :goto_63
+    return v0
+.end method
+
+
+# virtual methods
+.method public getMessageListener(Ljava/lang/Class;)Lnet/engio/mbassy/listener/MessageListener;
+    .registers 9
+
+    new-instance v0, Lnet/engio/mbassy/listener/MessageListener;
+
+    invoke-direct {v0, p1}, Lnet/engio/mbassy/listener/MessageListener;-><init>(Ljava/lang/Class;)V
+
+    sget-object v1, Lnet/engio/mbassy/listener/MetadataReader;->AllMessageHandlers:Lnet/engio/mbassy/common/IPredicate;
+
+    invoke-static {v1, p1}, Lnet/engio/mbassy/common/ReflectionUtils;->getMethods(Lnet/engio/mbassy/common/IPredicate;Ljava/lang/Class;)[Ljava/lang/reflect/Method;
+
+    move-result-object v1
+
+    array-length v2, v1
+
+    const/4 v3, 0x0
+
+    :goto_d
+    if-ge v3, v2, :cond_47
+
+    aget-object v4, v1, v3
+
+    invoke-static {v1, v4}, Lnet/engio/mbassy/common/ReflectionUtils;->containsOverridingMethod([Ljava/lang/reflect/Method;Ljava/lang/reflect/Method;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_44
+
+    const-class v5, Lnet/engio/mbassy/listener/Handler;
+
+    invoke-static {v4, v5}, Lnet/engio/mbassy/common/ReflectionUtils;->getAnnotation(Ljava/lang/reflect/AnnotatedElement;Ljava/lang/Class;)Ljava/lang/annotation/Annotation;
+
+    move-result-object v5
+
+    check-cast v5, Lnet/engio/mbassy/listener/Handler;
+
+    invoke-interface {v5}, Lnet/engio/mbassy/listener/Handler;->enabled()Z
+
+    move-result v6
+
+    if-eqz v6, :cond_44
+
+    invoke-direct {p0, v4}, Lnet/engio/mbassy/listener/MetadataReader;->isValidMessageHandler(Ljava/lang/reflect/Method;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_2c
+
+    goto :goto_44
+
+    :cond_2c
+    invoke-static {v4, p1}, Lnet/engio/mbassy/common/ReflectionUtils;->getOverridingMethod(Ljava/lang/reflect/Method;Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v6
+
+    if-nez v6, :cond_33
+
+    goto :goto_34
+
+    :cond_33
+    move-object v4, v6
+
+    :goto_34
+    invoke-direct {p0, v5}, Lnet/engio/mbassy/listener/MetadataReader;->getFilter(Lnet/engio/mbassy/listener/Handler;)[Lnet/engio/mbassy/listener/IMessageFilter;
+
+    move-result-object v6
+
+    invoke-static {v4, v5, v6, v0}, Lnet/engio/mbassy/listener/MessageHandler$Properties;->Create(Ljava/lang/reflect/Method;Lnet/engio/mbassy/listener/Handler;[Lnet/engio/mbassy/listener/IMessageFilter;Lnet/engio/mbassy/listener/MessageListener;)Ljava/util/Map;
+
+    move-result-object v4
+
+    new-instance v5, Lnet/engio/mbassy/listener/MessageHandler;
+
+    invoke-direct {v5, v4}, Lnet/engio/mbassy/listener/MessageHandler;-><init>(Ljava/util/Map;)V
+
+    invoke-virtual {v0, v5}, Lnet/engio/mbassy/listener/MessageListener;->addHandler(Lnet/engio/mbassy/listener/MessageHandler;)Z
+
+    :cond_44
+    :goto_44
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_d
+
+    :cond_47
+    return-object v0
+.end method

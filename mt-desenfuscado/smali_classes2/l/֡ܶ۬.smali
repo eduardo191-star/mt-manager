@@ -1,0 +1,232 @@
+.class public final Ll/֡ܶ۬;
+.super Ljava/io/OutputStream;
+.source "OA5R"
+
+
+# instance fields
+.field public final synthetic ۗ:Ll/ܰܶ۬;
+
+.field public final synthetic ᩴ:J
+
+.field public final synthetic ᩶:Ll/ۨۨ᩺;
+
+.field public ᩹:J
+
+
+# direct methods
+.method public constructor <init>(Ll/ܰܶ۬;JLl/ۨۨ᩺;)V
+    .registers 5
+
+    iput-object p1, p0, Ll/֡ܶ۬;->ۗ:Ll/ܰܶ۬;
+
+    iput-wide p2, p0, Ll/֡ܶ۬;->ᩴ:J
+
+    iput-object p4, p0, Ll/֡ܶ۬;->᩶:Ll/ۨۨ᩺;
+
+    invoke-direct {p0}, Ljava/io/OutputStream;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 6
+
+    iget-object v0, p0, Ll/֡ܶ۬;->ۗ:Ll/ܰܶ۬;
+
+    invoke-static {v0}, Ll/ܰܶ۬;->֫(Ll/ܰܶ۬;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_9
+
+    goto :goto_37
+
+    :cond_9
+    invoke-static {v0}, Ll/ܰܶ۬;->֨(Ll/ܰܶ۬;)V
+
+    iget-object v0, p0, Ll/֡ܶ۬;->᩶:Ll/ۨۨ᩺;
+
+    invoke-interface {v0}, Ll/ᩳۨ᩺;->close()V
+
+    const-wide/16 v0, -0x1
+
+    iget-wide v2, p0, Ll/֡ܶ۬;->ᩴ:J
+
+    cmp-long v4, v2, v0
+
+    if-eqz v4, :cond_37
+
+    iget-wide v0, p0, Ll/֡ܶ۬;->᩹:J
+
+    cmp-long v4, v0, v2
+
+    if-ltz v4, :cond_20
+
+    goto :goto_37
+
+    :cond_20
+    new-instance v0, Ljava/net/ProtocolException;
+
+    const-string v1, "expected "
+
+    const-string v4, " bytes but received "
+
+    invoke-static {v1, v4, v2, v3}, Ll/ۤܿ֨;->֫(Ljava/lang/String;Ljava/lang/String;J)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    iget-wide v2, p0, Ll/֡ܶ۬;->᩹:J
+
+    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/net/ProtocolException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_37
+    :goto_37
+    return-void
+.end method
+
+.method public final flush()V
+    .registers 2
+
+    iget-object v0, p0, Ll/֡ܶ۬;->ۗ:Ll/ܰܶ۬;
+
+    invoke-static {v0}, Ll/ܰܶ۬;->֫(Ll/ܰܶ۬;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_9
+
+    return-void
+
+    :cond_9
+    iget-object v0, p0, Ll/֡ܶ۬;->᩶:Ll/ۨۨ᩺;
+
+    invoke-interface {v0}, Ll/ۨۨ᩺;->flush()V
+
+    return-void
+.end method
+
+.method public final write(I)V
+    .registers 5
+
+    int-to-byte p1, p1
+
+    const/4 v0, 0x1
+
+    new-array v1, v0, [B
+
+    const/4 v2, 0x0
+
+    aput-byte p1, v1, v2
+
+    invoke-virtual {p0, v1, v2, v0}, Ll/֡ܶ۬;->write([BII)V
+
+    return-void
+.end method
+
+.method public final write([BII)V
+    .registers 10
+
+    iget-object v0, p0, Ll/֡ܶ۬;->ۗ:Ll/ܰܶ۬;
+
+    invoke-static {v0}, Ll/ܰܶ۬;->֫(Ll/ܰܶ۬;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_4a
+
+    const-wide/16 v0, -0x1
+
+    iget-wide v2, p0, Ll/֡ܶ۬;->ᩴ:J
+
+    cmp-long v4, v2, v0
+
+    if-eqz v4, :cond_33
+
+    iget-wide v0, p0, Ll/֡ܶ۬;->᩹:J
+
+    int-to-long v4, p3
+
+    add-long/2addr v0, v4
+
+    cmp-long v4, v0, v2
+
+    if-gtz v4, :cond_19
+
+    goto :goto_33
+
+    :cond_19
+    new-instance p1, Ljava/net/ProtocolException;
+
+    const-string p2, "expected "
+
+    const-string v0, " bytes but received "
+
+    invoke-static {p2, v0, v2, v3}, Ll/ۤܿ֨;->֫(Ljava/lang/String;Ljava/lang/String;J)Ljava/lang/StringBuilder;
+
+    move-result-object p2
+
+    iget-wide v0, p0, Ll/֡ܶ۬;->᩹:J
+
+    invoke-virtual {p2, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p2, p3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2}, Ljava/net/ProtocolException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_33
+    :goto_33
+    iget-wide v0, p0, Ll/֡ܶ۬;->᩹:J
+
+    int-to-long v2, p3
+
+    add-long/2addr v0, v2
+
+    iput-wide v0, p0, Ll/֡ܶ۬;->᩹:J
+
+    :try_start_39
+    iget-object v0, p0, Ll/֡ܶ۬;->᩶:Ll/ۨۨ᩺;
+
+    invoke-interface {v0, p2, p3, p1}, Ll/ۨۨ᩺;->۟(II[B)Ll/ۨۨ᩺;
+    :try_end_3e
+    .catch Ljava/io/InterruptedIOException; {:try_start_39 .. :try_end_3e} :catch_3f
+
+    return-void
+
+    :catch_3f
+    move-exception p1
+
+    new-instance p2, Ljava/net/SocketTimeoutException;
+
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p2, p1}, Ljava/net/SocketTimeoutException;-><init>(Ljava/lang/String;)V
+
+    throw p2
+
+    :cond_4a
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "closed"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method

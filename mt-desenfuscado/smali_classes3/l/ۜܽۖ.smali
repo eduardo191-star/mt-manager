@@ -1,0 +1,34 @@
+.class public abstract Ll/ۜܽۖ;
+.super Ljava/util/AbstractList;
+.source "19M0"
+
+# interfaces
+.implements Ljava/util/List;
+
+
+# virtual methods
+.method public final bridge remove(I)Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0, p1}, Ll/ۜܽۖ;->֫(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final bridge size()I
+    .registers 2
+
+    invoke-virtual {p0}, Ll/ۜܽۖ;->֨()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public abstract ֨()I
+.end method
+
+.method public abstract ֫(I)Ljava/lang/Object;
+.end method

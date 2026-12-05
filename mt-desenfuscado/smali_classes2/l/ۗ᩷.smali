@@ -1,0 +1,13 @@
+.class public final Ll/ۗ᩷;
+.super Ljava/lang/Object;
+.source "63SN"
+
+
+# direct methods
+.method public static ֫(Landroid/view/Window;Z)V
+    .registers 2
+
+    invoke-virtual {p0, p1}, Landroid/view/Window;->setDecorFitsSystemWindows(Z)V
+
+    return-void
+.end method

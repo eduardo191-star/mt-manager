@@ -1,0 +1,56 @@
+.class public final Ll/ۧۚ֡;
+.super Ll/ۡ᩹֡;
+.source "26GL"
+
+
+# virtual methods
+.method public final ֫([J)Ljava/lang/Object;
+    .registers 7
+
+    const/4 v0, 0x0
+
+    aget-wide v0, p1, v0
+
+    long-to-int p1, v0
+
+    int-to-long v2, p1
+
+    cmp-long v4, v0, v2
+
+    if-nez v4, :cond_e
+
+    invoke-static {p1}, Ll/ܳۡ᩸;->of(I)Ll/ܳۡ᩸;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_e
+    new-instance p1, Ljava/lang/ArithmeticException;
+
+    invoke-direct {p1}, Ljava/lang/ArithmeticException;-><init>()V
+
+    throw p1
+.end method
+
+.method public final ֫(Ljava/lang/Object;)[J
+    .registers 5
+
+    check-cast p1, Ll/ܳۡ᩸;
+
+    invoke-virtual {p1}, Ll/ܳۡ᩸;->getValue()I
+
+    move-result p1
+
+    int-to-long v0, p1
+
+    const/4 p1, 0x1
+
+    new-array p1, p1, [J
+
+    const/4 v2, 0x0
+
+    aput-wide v0, p1, v2
+
+    return-object p1
+.end method

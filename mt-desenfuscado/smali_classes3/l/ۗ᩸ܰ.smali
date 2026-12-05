@@ -1,0 +1,1066 @@
+.class public final Ll/ۗ᩸ܰ;
+.super Ll/᩻᩸ܰ;
+.source "84DG"
+
+# interfaces
+.implements Ljava/io/Closeable;
+.implements Ll/ۘܰܰ;
+
+
+# static fields
+.field public static final ۙ֫:Ll/ۢ֡ۜ;
+
+.field public static final ۟֫:Ll/᩹᩸ܰ;
+
+
+# instance fields
+.field public ֨֫:Ll/᩵ۖܰ;
+
+.field public ֫֫:Ll/ۙۖܰ;
+
+.field public final ۗ:Ll/ۛۖܰ;
+
+.field public final ۘ:Ljava/util/concurrent/locks/ReentrantLock;
+
+.field public ۠:Ll/ܽ᩸ܰ;
+
+.field public ۡ֫:Ll/֫ۚܰ;
+
+.field public ۤ:Ll/ܺۖܰ;
+
+.field public ۧ:Ll/ۘ᩸ܰ;
+
+.field public final ܳ:Ll/ܳۖܰ;
+
+.field public ܺ:Ll/ۖۖܰ;
+
+.field public ܽ:Ll/ᩴ᩸ܰ;
+
+.field public ᩳ:Ll/۟ۖܰ;
+
+.field public final ᩴ:Ll/ۙ᩸ܰ;
+
+.field public ᩶:Ll/ܶ᩸ܰ;
+
+.field public ᩷:Ll/ۙۖܰ;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 7
+
+    const-class v0, Ll/ۗ᩸ܰ;
+
+    invoke-static {v0}, Ll/۬֡ۜ;->֫(Ljava/lang/Class;)Ll/ۢ֡ۜ;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ۗ᩸ܰ;->ۙ֫:Ll/ۢ֡ۜ;
+
+    new-instance v0, Ll/᩹᩸ܰ;
+
+    new-instance v1, Ll/ᩳۢܰ;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    new-instance v2, Ll/ܺۢܰ;
+
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+
+    new-instance v3, Ll/᩹ۢܰ;
+
+    invoke-direct {v3}, Ljava/lang/Object;-><init>()V
+
+    new-instance v4, Ll/᩷ۨܰ;
+
+    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
+
+    const/4 v5, 0x4
+
+    new-array v5, v5, [Ll/ܽܰܰ;
+
+    const/4 v6, 0x0
+
+    aput-object v1, v5, v6
+
+    const/4 v1, 0x1
+
+    aput-object v2, v5, v1
+
+    const/4 v1, 0x2
+
+    aput-object v3, v5, v1
+
+    const/4 v1, 0x3
+
+    aput-object v4, v5, v1
+
+    invoke-direct {v0, v5}, Ll/᩹᩸ܰ;-><init>([Ll/ܽܰܰ;)V
+
+    sput-object v0, Ll/ۗ᩸ܰ;->۟֫:Ll/᩹᩸ܰ;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/ܶ᩸ܰ;Ll/ۙ᩸ܰ;Ll/ۛۖܰ;Ll/ܳۖܰ;)V
+    .registers 11
+
+    invoke-direct {p0}, Ll/᩻᩸ܰ;-><init>()V
+
+    new-instance v0, Ll/ۙۖܰ;
+
+    invoke-direct {v0}, Ll/ۙۖܰ;-><init>()V
+
+    iput-object v0, p0, Ll/ۗ᩸ܰ;->֫֫:Ll/ۙۖܰ;
+
+    new-instance v1, Ll/ۙۖܰ;
+
+    invoke-direct {v1}, Ll/ۙۖܰ;-><init>()V
+
+    iput-object v1, p0, Ll/ۗ᩸ܰ;->᩷:Ll/ۙۖܰ;
+
+    new-instance v1, Ll/ܽ᩸ܰ;
+
+    invoke-direct {v1}, Ll/ܽ᩸ܰ;-><init>()V
+
+    iput-object v1, p0, Ll/ۗ᩸ܰ;->۠:Ll/ܽ᩸ܰ;
+
+    new-instance v2, Ll/ۖۢܰ;
+
+    invoke-direct {v2}, Ll/ۖۢܰ;-><init>()V
+
+    new-instance v3, Ljava/util/concurrent/locks/ReentrantLock;
+
+    invoke-direct {v3}, Ljava/util/concurrent/locks/ReentrantLock;-><init>()V
+
+    iput-object v3, p0, Ll/ۗ᩸ܰ;->ۘ:Ljava/util/concurrent/locks/ReentrantLock;
+
+    iput-object p1, p0, Ll/ۗ᩸ܰ;->᩶:Ll/ܶ᩸ܰ;
+
+    iput-object p2, p0, Ll/ۗ᩸ܰ;->ᩴ:Ll/ۙ᩸ܰ;
+
+    invoke-virtual {p1}, Ll/ܶ᩸ܰ;->ܰ()Ll/۠ۡܶ;
+
+    move-result-object p2
+
+    new-instance v3, Ll/ۧܰܰ;
+
+    new-instance v4, Ll/۫ܿ۬;
+
+    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
+
+    sget-object v5, Ll/ۗ᩸ܰ;->۟֫:Ll/᩹᩸ܰ;
+
+    invoke-direct {v3, v4, p0, v5}, Ll/ۧܰܰ;-><init>(Ll/۫ܿ۬;Ll/ۗ᩸ܰ;Ll/ܽܰܰ;)V
+
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance p2, Ll/֫ۚܰ;
+
+    invoke-virtual {p1}, Ll/ܶ᩸ܰ;->۫()Ljavax/net/SocketFactory;
+
+    move-result-object v4
+
+    invoke-virtual {p1}, Ll/ܶ᩸ܰ;->ܿ()I
+
+    move-result v5
+
+    invoke-direct {p2, v4, v5, v3}, Ll/֫ۚܰ;-><init>(Ljavax/net/SocketFactory;ILl/ۧܰܰ;)V
+
+    iput-object p2, p0, Ll/ۗ᩸ܰ;->ۡ֫:Ll/֫ۚܰ;
+
+    iput-object p3, p0, Ll/ۗ᩸ܰ;->ۗ:Ll/ۛۖܰ;
+
+    iput-object p4, p0, Ll/ۗ᩸ܰ;->ܳ:Ll/ܳۖܰ;
+
+    invoke-virtual {p3, p0}, Ll/ۛۖܰ;->֫(Ljava/lang/AutoCloseable;)V
+
+    new-instance p2, Ll/۟ۖܰ;
+
+    invoke-direct {p2}, Ll/۟ۖܰ;-><init>()V
+
+    iput-object p2, p0, Ll/ۗ᩸ܰ;->ᩳ:Ll/۟ۖܰ;
+
+    invoke-virtual {p1}, Ll/ܶ᩸ܰ;->᩺()Z
+
+    move-result p2
+
+    if-eqz p2, :cond_6a
+
+    new-instance p2, Ll/ܺ᩸ܰ;
+
+    invoke-virtual {p1}, Ll/ܶ᩸ܰ;->ܶ()Ll/ܺ᩻ܰ;
+
+    move-result-object p3
+
+    invoke-direct {p2, p3}, Ll/ܺ᩸ܰ;-><init>(Ll/ܺ᩻ܰ;)V
+
+    iput-object p2, p0, Ll/ۗ᩸ܰ;->֨֫:Ll/᩵ۖܰ;
+
+    goto :goto_78
+
+    :cond_6a
+    sget-object p2, Ll/ۗ᩸ܰ;->ۙ֫:Ll/ۢ֡ۜ;
+
+    const-string p3, "Signing is disabled for this connection."
+
+    invoke-interface {p2, p3}, Ll/ۢ֡ۜ;->۟(Ljava/lang/String;)V
+
+    new-instance p2, Ll/ܿ۠۬;
+
+    invoke-direct {p2}, Ljava/lang/Object;-><init>()V
+
+    iput-object p2, p0, Ll/ۗ᩸ܰ;->֨֫:Ll/᩵ۖܰ;
+
+    :goto_78
+    new-instance p2, Ll/ۘ᩸ܰ;
+
+    invoke-virtual {p1}, Ll/ܶ᩸ܰ;->ܶ()Ll/ܺ᩻ܰ;
+
+    move-result-object p1
+
+    invoke-direct {p2, p1}, Ll/ۘ᩸ܰ;-><init>(Ll/ܺ᩻ܰ;)V
+
+    iput-object p2, p0, Ll/ۗ᩸ܰ;->ۧ:Ll/ۘ᩸ܰ;
+
+    new-instance p1, Ll/ۖۖܰ;
+
+    iget-object p2, p0, Ll/ۗ᩸ܰ;->ۧ:Ll/ۘ᩸ܰ;
+
+    invoke-direct {p1, v0, p2}, Ll/ۖۖܰ;-><init>(Ll/ۙۖܰ;Ll/ۘ᩸ܰ;)V
+
+    new-instance p2, Ll/ۢۖܰ;
+
+    invoke-direct {p2}, Ljava/lang/Object;-><init>()V
+
+    new-instance p3, Ll/֡ۖܰ;
+
+    invoke-direct {p3, v1}, Ll/֡ۖܰ;-><init>(Ll/ܽ᩸ܰ;)V
+
+    new-instance p4, Ll/᩸ۖܰ;
+
+    iget-object v3, p0, Ll/ۗ᩸ܰ;->֨֫:Ll/᩵ۖܰ;
+
+    invoke-direct {p4, v0, v3}, Ll/᩸ۖܰ;-><init>(Ll/ۙۖܰ;Ll/᩵ۖܰ;)V
+
+    new-instance v0, Ll/۬ۖܰ;
+
+    iget-object v3, p0, Ll/ۗ᩸ܰ;->ᩳ:Ll/۟ۖܰ;
+
+    invoke-direct {v0, v3}, Ll/۬ۖܰ;-><init>(Ll/۟ۖܰ;)V
+
+    new-instance v3, Ll/ۨۖܰ;
+
+    invoke-direct {v3, v1}, Ll/ۨۖܰ;-><init>(Ll/ܽ᩸ܰ;)V
+
+    new-instance v4, Ll/᩻ۖܰ;
+
+    invoke-direct {v4, v2, v1}, Ll/᩻ۖܰ;-><init>(Ll/ۖۢܰ;Ll/ܽ᩸ܰ;)V
+
+    new-instance v1, Ll/۫ۖܰ;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    new-instance v2, Ll/ܿۖܰ;
+
+    invoke-direct {v2}, Ll/ܿۖܰ;-><init>()V
+
+    invoke-virtual {v1, v2}, Ll/ܶۖܰ;->֫(Ll/ܶۖܰ;)V
+
+    invoke-virtual {v4, v1}, Ll/ܶۖܰ;->֫(Ll/ܶۖܰ;)V
+
+    invoke-virtual {v3, v4}, Ll/ܶۖܰ;->֫(Ll/ܶۖܰ;)V
+
+    invoke-virtual {v0, v3}, Ll/ܶۖܰ;->֫(Ll/ܶۖܰ;)V
+
+    invoke-virtual {p4, v0}, Ll/ܶۖܰ;->֫(Ll/ܶۖܰ;)V
+
+    invoke-virtual {p3, p4}, Ll/ܶۖܰ;->֫(Ll/ܶۖܰ;)V
+
+    invoke-virtual {p2, p3}, Ll/ܶۖܰ;->֫(Ll/ܶۖܰ;)V
+
+    invoke-virtual {p1, p2}, Ll/ܶۖܰ;->֫(Ll/ܶۖܰ;)V
+
+    iput-object p1, p0, Ll/ۗ᩸ܰ;->ܺ:Ll/ۖۖܰ;
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֨(Ll/ۗ᩸ܰ;)Ll/ܶ᩸ܰ;
+    .registers 1
+
+    iget-object p0, p0, Ll/ۗ᩸ܰ;->᩶:Ll/ܶ᩸ܰ;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic ֫(Ll/ۗ᩸ܰ;)Ll/ۛۖܰ;
+    .registers 1
+
+    iget-object p0, p0, Ll/ۗ᩸ܰ;->ۗ:Ll/ۛۖܰ;
+
+    return-object p0
+.end method
+
+.method private ֫(Ll/ۗۖܰ;)V
+    .registers 4
+    .annotation runtime Lnet/engio/mbassy/listener/Handler;
+    .end annotation
+
+    invoke-virtual {p1}, Ll/᩹ۖܰ;->֫()J
+
+    move-result-wide v0
+
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v0
+
+    iget-object v1, p0, Ll/ۗ᩸ܰ;->֫֫:Ll/ۙۖܰ;
+
+    invoke-virtual {v1, v0}, Ll/ۙۖܰ;->֨(Ljava/lang/Long;)V
+
+    invoke-virtual {p1}, Ll/᩹ۖܰ;->֫()J
+
+    move-result-wide v0
+
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object p1
+
+    sget-object v0, Ll/ۗ᩸ܰ;->ۙ֫:Ll/ۢ֡ۜ;
+
+    const-string v1, "Session << {} >> logged off"
+
+    invoke-interface {v0, p1, v1}, Ll/ۢ֡ۜ;->ۙ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public static bridge synthetic ۖ()Ll/ۢ֡ۜ;
+    .registers 1
+
+    sget-object v0, Ll/ۗ᩸ܰ;->ۙ֫:Ll/ۢ֡ۜ;
+
+    return-object v0
+.end method
+
+.method public static bridge synthetic ۙ(Ll/ۗ᩸ܰ;)Ll/ܺۖܰ;
+    .registers 1
+
+    iget-object p0, p0, Ll/ۗ᩸ܰ;->ۤ:Ll/ܺۖܰ;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic ۟(Ll/ۗ᩸ܰ;)Ll/ۘ᩸ܰ;
+    .registers 1
+
+    iget-object p0, p0, Ll/ۗ᩸ܰ;->ۧ:Ll/ۘ᩸ܰ;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic ۡ(Ll/ۗ᩸ܰ;)Ll/ᩴ᩸ܰ;
+    .registers 1
+
+    iget-object p0, p0, Ll/ۗ᩸ܰ;->ܽ:Ll/ᩴ᩸ܰ;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic ܶ(Ll/ۗ᩸ܰ;)Ll/᩵ۖܰ;
+    .registers 1
+
+    iget-object p0, p0, Ll/ۗ᩸ܰ;->֨֫:Ll/᩵ۖܰ;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic ᩵(Ll/ۗ᩸ܰ;)Ll/ۙۖܰ;
+    .registers 1
+
+    iget-object p0, p0, Ll/ۗ᩸ܰ;->֫֫:Ll/ۙۖܰ;
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 2
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, v0}, Ll/ۗ᩸ܰ;->֫(Z)V
+
+    return-void
+.end method
+
+.method public final ֡()Ll/ۙۖܰ;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۗ᩸ܰ;->᩷:Ll/ۙۖܰ;
+
+    return-object v0
+.end method
+
+.method public final ֨(ILjava/lang/String;)V
+    .registers 6
+
+    iget-object v0, p0, Ll/ۗ᩸ܰ;->ۡ֫:Ll/֫ۚܰ;
+
+    invoke-virtual {v0}, Ll/֫ۚܰ;->֨()Z
+
+    move-result v1
+
+    if-nez v1, :cond_41
+
+    new-instance v1, Ljava/net/InetSocketAddress;
+
+    invoke-direct {v1, p2, p1}, Ljava/net/InetSocketAddress;-><init>(Ljava/lang/String;I)V
+
+    invoke-virtual {v0, v1}, Ll/֫ۚܰ;->֫(Ljava/net/InetSocketAddress;)V
+
+    new-instance v0, Ll/ᩴ᩸ܰ;
+
+    iget-object v1, p0, Ll/ۗ᩸ܰ;->᩶:Ll/ܶ᩸ܰ;
+
+    invoke-virtual {v1}, Ll/ܶ᩸ܰ;->֨()Ljava/util/UUID;
+
+    move-result-object v2
+
+    invoke-direct {v0, v2, p2, p1, v1}, Ll/ᩴ᩸ܰ;-><init>(Ljava/util/UUID;Ljava/lang/String;ILl/ܶ᩸ܰ;)V
+
+    iput-object v0, p0, Ll/ۗ᩸ܰ;->ܽ:Ll/ᩴ᩸ܰ;
+
+    new-instance p1, Ll/ܳ᩸ܰ;
+
+    iget-object p2, p0, Ll/ۗ᩸ܰ;->ܽ:Ll/ᩴ᩸ܰ;
+
+    invoke-direct {p1, p0, v1, p2}, Ll/ܳ᩸ܰ;-><init>(Ll/ۗ᩸ܰ;Ll/ܶ᩸ܰ;Ll/ᩴ᩸ܰ;)V
+
+    invoke-virtual {p1}, Ll/ܳ᩸ܰ;->֫()V
+
+    iget-object p1, p0, Ll/ۗ᩸ܰ;->ۧ:Ll/ۘ᩸ܰ;
+
+    iget-object p2, p0, Ll/ۗ᩸ܰ;->ܽ:Ll/ᩴ᩸ܰ;
+
+    invoke-virtual {p1, p2}, Ll/ۘ᩸ܰ;->֫(Ll/ᩴ᩸ܰ;)V
+
+    new-instance p1, Ll/᩷ۖܰ;
+
+    invoke-direct {p1}, Ll/᩷ۖܰ;-><init>()V
+
+    iput-object p1, p0, Ll/ۗ᩸ܰ;->ۤ:Ll/ܺۖܰ;
+
+    const-string p1, "Successfully connected to: {}"
+
+    invoke-virtual {p0}, Ll/ۗ᩸ܰ;->ܰ()Ljava/lang/String;
+
+    move-result-object p2
+
+    sget-object v0, Ll/ۗ᩸ܰ;->ۙ֫:Ll/ۢ֡ۜ;
+
+    invoke-interface {v0, p2, p1}, Ll/ۢ֡ۜ;->֨(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-void
+
+    :cond_41
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    invoke-virtual {p0}, Ll/ۗ᩸ܰ;->ܰ()Ljava/lang/String;
+
+    move-result-object p2
+
+    const-string v0, "This connection is already connected to "
+
+    invoke-static {v0, p2}, Ll/ۢۖ۟;->֫(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֫(Ll/ۜۢܰ;)Ll/ۜۢܰ;
+    .registers 5
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, p1, v0}, Ll/ۗ᩸ܰ;->֫(Ll/ۜۢܰ;Z)Ll/᩺ܰܰ;
+
+    move-result-object p1
+
+    iget-object v0, p0, Ll/ۗ᩸ܰ;->᩶:Ll/ܶ᩸ܰ;
+
+    invoke-virtual {v0}, Ll/ܶ᩸ܰ;->֡()J
+
+    move-result-wide v0
+
+    sget-object v2, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
+
+    sget-object v2, Ll/ܺܰܰ;->᩹:Ll/ۚܰܰ;
+
+    invoke-static {v0, v1, p1}, Ll/ۜܰܰ;->֫(JLjava/util/concurrent/Future;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ۜۢܰ;
+
+    return-object p1
+.end method
+
+.method public final ֫(Ll/۫᩸ܰ;)Ll/ۡ᩺ܰ;
+    .registers 5
+
+    new-instance v0, Ll/ۡۖܰ;
+
+    new-instance v1, Ll/ۜ᩸ܰ;
+
+    invoke-direct {v1, p0}, Ll/ۜ᩸ܰ;-><init>(Ll/ۗ᩸ܰ;)V
+
+    iget-object v2, p0, Ll/ۗ᩸ܰ;->᩶:Ll/ܶ᩸ܰ;
+
+    invoke-direct {v0, p0, v2, v1}, Ll/ۡۖܰ;-><init>(Ll/ۗ᩸ܰ;Ll/ܶ᩸ܰ;Ll/֨ۖܰ;)V
+
+    invoke-virtual {v0, p1}, Ll/ۡۖܰ;->֫(Ll/۫᩸ܰ;)Ll/ۡ᩺ܰ;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(Ll/ۜۢܰ;Z)Ll/᩺ܰܰ;
+    .registers 16
+
+    iget-object v0, p0, Ll/ۗ᩸ܰ;->ᩳ:Ll/۟ۖܰ;
+
+    invoke-virtual {p1}, Ll/ۜۢܰ;->᩵()Ll/ۜۢܰ;
+
+    move-result-object v1
+
+    instance-of v1, v1, Ll/ۡ۬ܰ;
+
+    if-nez v1, :cond_cf
+
+    iget-object v1, p0, Ll/ۗ᩸ܰ;->ۘ:Ljava/util/concurrent/locks/ReentrantLock;
+
+    invoke-virtual {v1}, Ljava/util/concurrent/locks/ReentrantLock;->lock()V
+
+    :try_start_f
+    invoke-virtual {v0}, Ll/۟ۖܰ;->֫()I
+
+    move-result v2
+
+    invoke-virtual {p1}, Ll/ۜۢܰ;->ۙ()I
+
+    move-result v3
+
+    const/4 v4, 0x1
+
+    sub-int/2addr v3, v4
+
+    const/high16 v5, 0x10000
+
+    div-int/2addr v3, v5
+
+    invoke-static {v3}, Ljava/lang/Math;->abs(I)I
+
+    move-result v3
+    :try_end_20
+    .catchall {:try_start_f .. :try_end_20} :catchall_ca
+
+    add-int/2addr v3, v4
+
+    sget-object v5, Ll/ۗ᩸ܰ;->ۙ֫:Ll/ۢ֡ۜ;
+
+    if-le v3, v4, :cond_37
+
+    :try_start_25
+    iget-object v6, p0, Ll/ۗ᩸ܰ;->ܽ:Ll/ᩴ᩸ܰ;
+
+    invoke-virtual {v6}, Ll/ᩴ᩸ܰ;->۬()Z
+
+    move-result v6
+
+    if-nez v6, :cond_37
+
+    const-string v3, "Connection to {} does not support multi-credit requests."
+
+    invoke-virtual {p0}, Ll/ۗ᩸ܰ;->ܰ()Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-interface {v5, v6, v3}, Ll/ۢ֡ۜ;->ۡ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    goto :goto_41
+
+    :cond_37
+    if-ge v3, v2, :cond_3a
+
+    goto :goto_42
+
+    :cond_3a
+    if-le v3, v4, :cond_41
+
+    if-le v2, v4, :cond_41
+
+    add-int/lit8 v3, v2, -0x1
+
+    goto :goto_42
+
+    :cond_41
+    :goto_41
+    const/4 v3, 0x1
+
+    :goto_42
+    invoke-virtual {p1}, Ll/֫᩸ܰ;->֨()Ll/ܳ᩻ܰ;
+
+    move-result-object v6
+
+    check-cast v6, Ll/ᩴۢܰ;
+
+    invoke-virtual {v6, v3}, Ll/ᩴۢܰ;->֫(I)V
+
+    if-nez v2, :cond_5c
+
+    const-string v6, "There are no credits left to send {}, will block until there are more credits available."
+
+    invoke-virtual {p1}, Ll/֫᩸ܰ;->֨()Ll/ܳ᩻ܰ;
+
+    move-result-object v7
+
+    check-cast v7, Ll/ᩴۢܰ;
+
+    invoke-virtual {v7}, Ll/ᩴۢܰ;->ܶ()Ll/᩻ۢܰ;
+
+    move-result-object v7
+
+    invoke-interface {v5, v7, v6}, Ll/ۢ֡ۜ;->۟(Ljava/lang/Object;Ljava/lang/String;)V
+    :try_end_5c
+    .catchall {:try_start_25 .. :try_end_5c} :catchall_ca
+
+    :cond_5c
+    :try_start_5c
+    invoke-virtual {v0, v3}, Ll/۟ۖܰ;->֨(I)[J
+
+    move-result-object v0
+    :try_end_60
+    .catchall {:try_start_5c .. :try_end_60} :catchall_c8
+
+    :try_start_60
+    invoke-virtual {p1}, Ll/֫᩸ܰ;->֨()Ll/ܳ᩻ܰ;
+
+    move-result-object v6
+
+    check-cast v6, Ll/ᩴۢܰ;
+
+    const/4 v7, 0x0
+
+    aget-wide v8, v0, v7
+
+    invoke-virtual {v6, v8, v9}, Ll/ᩴۢܰ;->֨(J)V
+
+    invoke-virtual {p1}, Ll/֫᩸ܰ;->֨()Ll/ܳ᩻ܰ;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ᩴۢܰ;
+
+    rsub-int v6, v2, 0x200
+
+    sub-int/2addr v6, v3
+
+    invoke-static {v6, v3}, Ljava/lang/Math;->max(II)I
+
+    move-result v6
+
+    invoke-virtual {v0, v6}, Ll/ᩴۢܰ;->֨(I)V
+
+    const-string v0, "Granted {} (out of {}) credits to {}"
+
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v3
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    const/4 v6, 0x3
+
+    new-array v6, v6, [Ljava/lang/Object;
+
+    aput-object v3, v6, v7
+
+    aput-object v2, v6, v4
+
+    const/4 v2, 0x2
+
+    aput-object p1, v6, v2
+
+    invoke-interface {v5, v0, v6}, Ll/ۢ֡ۜ;->֨(Ljava/lang/String;[Ljava/lang/Object;)V
+    :try_end_93
+    .catchall {:try_start_60 .. :try_end_93} :catchall_ca
+
+    invoke-virtual {v1}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
+
+    new-instance v0, Ll/ۤ᩸ܰ;
+
+    invoke-virtual {p1}, Ll/ۜۢܰ;->᩵()Ll/ۜۢܰ;
+
+    move-result-object v8
+
+    invoke-virtual {p1}, Ll/֫᩸ܰ;->֨()Ll/ܳ᩻ܰ;
+
+    move-result-object v1
+
+    check-cast v1, Ll/ᩴۢܰ;
+
+    invoke-virtual {v1}, Ll/ᩴۢܰ;->ܿ()J
+
+    move-result-wide v9
+
+    invoke-static {}, Ljava/util/UUID;->randomUUID()Ljava/util/UUID;
+
+    move-result-object v11
+
+    move-object v7, v0
+
+    move v12, p2
+
+    invoke-direct/range {v7 .. v12}, Ll/ۤ᩸ܰ;-><init>(Ll/֫᩸ܰ;JLjava/util/UUID;Z)V
+
+    iget-object p2, p0, Ll/ۗ᩸ܰ;->۠:Ll/ܽ᩸ܰ;
+
+    invoke-virtual {p2, v0}, Ll/ܽ᩸ܰ;->֫(Ll/ۤ᩸ܰ;)V
+
+    new-instance p2, Ll/ۛ᩸ܰ;
+
+    invoke-virtual {p1}, Ll/֫᩸ܰ;->֨()Ll/ܳ᩻ܰ;
+
+    move-result-object v1
+
+    check-cast v1, Ll/ᩴۢܰ;
+
+    invoke-virtual {v1}, Ll/ᩴۢܰ;->ۨ()J
+
+    move-result-wide v1
+
+    invoke-direct {p2, p0, v0, v1, v2}, Ll/ۛ᩸ܰ;-><init>(Ll/ۗ᩸ܰ;Ll/ۤ᩸ܰ;J)V
+
+    invoke-virtual {v0, p2}, Ll/ۤ᩸ܰ;->֫(Ll/ۖܰܰ;)Ll/᩺ܰܰ;
+
+    move-result-object p2
+
+    goto :goto_d0
+
+    :catchall_c8
+    move-exception p1
+
+    :try_start_c9
+    throw p1
+    :try_end_ca
+    .catchall {:try_start_c9 .. :try_end_ca} :catchall_ca
+
+    :catchall_ca
+    move-exception p1
+
+    invoke-virtual {v1}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
+
+    throw p1
+
+    :cond_cf
+    const/4 p2, 0x0
+
+    :goto_d0
+    iget-object v0, p0, Ll/ۗ᩸ܰ;->ۡ֫:Ll/֫ۚܰ;
+
+    invoke-virtual {v0, p1}, Ll/֫ۚܰ;->֫(Ll/֫᩸ܰ;)V
+
+    return-object p2
+.end method
+
+.method public final ֫(Ll/ܳ֡ܰ;)V
+    .registers 3
+
+    check-cast p1, Ll/֨᩸ܰ;
+
+    iget-object v0, p0, Ll/ۗ᩸ܰ;->ܺ:Ll/ۖۖܰ;
+
+    invoke-virtual {v0, p1}, Ll/ܶۖܰ;->ۡ(Ll/֨᩸ܰ;)V
+
+    return-void
+.end method
+
+.method public final ֫(Ll/ܺܰܰ;)V
+    .registers 5
+
+    iget-object v0, p0, Ll/ۗ᩸ܰ;->۠:Ll/ܽ᩸ܰ;
+
+    invoke-virtual {v0, p1}, Ll/ܽ᩸ܰ;->֫(Ll/ܺܰܰ;)V
+
+    const/4 p1, 0x0
+
+    :try_start_6
+    invoke-virtual {p0, p1}, Ll/ۗ᩸ܰ;->֫(Z)V
+    :try_end_9
+    .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_9} :catch_a
+
+    return-void
+
+    :catch_a
+    move-exception p1
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "{} while closing connection on error, ignoring: {}"
+
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p1
+
+    sget-object v2, Ll/ۗ᩸ܰ;->ۙ֫:Ll/ۢ֡ۜ;
+
+    invoke-interface {v2, v1, v0, p1}, Ll/ۢ֡ۜ;->֫(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public final ֫(Z)V
+    .registers 11
+
+    if-nez p1, :cond_9
+
+    invoke-virtual {p0}, Ll/᩻᩸ܰ;->֨()Z
+
+    move-result v0
+
+    if-nez v0, :cond_9
+
+    return-void
+
+    :cond_9
+    iget-object v0, p0, Ll/ۗ᩸ܰ;->ۗ:Ll/ۛۖܰ;
+
+    const-string v1, "Closed connection to {}"
+
+    iget-object v2, p0, Ll/ۗ᩸ܰ;->ۡ֫:Ll/֫ۚܰ;
+
+    sget-object v3, Ll/ۗ᩸ܰ;->ۙ֫:Ll/ۢ֡ۜ;
+
+    if-nez p1, :cond_64
+
+    :try_start_13
+    iget-object p1, p0, Ll/ۗ᩸ܰ;->֫֫:Ll/ۙۖܰ;
+
+    invoke-virtual {p1}, Ll/ۙۖܰ;->֫()Ljava/util/ArrayList;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :goto_1d
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_64
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ll/ۡ᩺ܰ;
+    :try_end_29
+    .catchall {:try_start_13 .. :try_end_29} :catchall_3c
+
+    :try_start_29
+    invoke-virtual {v4}, Ll/ۡ᩺ܰ;->ܶ()V
+    :try_end_2c
+    .catch Ljava/io/IOException; {:try_start_29 .. :try_end_2c} :catch_2d
+    .catchall {:try_start_29 .. :try_end_2c} :catchall_3c
+
+    goto :goto_1d
+
+    :catch_2d
+    move-exception v5
+
+    :try_start_2e
+    const-string v6, "Exception while closing session {}"
+
+    invoke-virtual {v4}, Ll/ۡ᩺ܰ;->ۡ()J
+
+    move-result-wide v7
+
+    invoke-static {v7, v8}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v4
+
+    invoke-interface {v3, v6, v4, v5}, Ll/ۢ֡ۜ;->ۡ(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V
+    :try_end_3b
+    .catchall {:try_start_2e .. :try_end_3b} :catchall_3c
+
+    goto :goto_1d
+
+    :catchall_3c
+    move-exception p1
+
+    invoke-virtual {v2}, Ll/֫ۚܰ;->֫()V
+
+    invoke-virtual {p0}, Ll/ۗ᩸ܰ;->ܰ()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-interface {v3, v2, v1}, Ll/ۢ֡ۜ;->֨(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance v1, Ll/᩺ۖܰ;
+
+    iget-object v2, p0, Ll/ۗ᩸ܰ;->ܽ:Ll/ᩴ᩸ܰ;
+
+    invoke-virtual {v2}, Ll/ᩴ᩸ܰ;->۫()Ll/ᩳۖܰ;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ll/ᩳۖܰ;->ۙ()Ljava/lang/String;
+
+    move-result-object v2
+
+    iget-object v3, p0, Ll/ۗ᩸ܰ;->ܽ:Ll/ᩴ᩸ܰ;
+
+    invoke-virtual {v3}, Ll/ᩴ᩸ܰ;->۫()Ll/ᩳۖܰ;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ll/ᩳۖܰ;->֨()I
+
+    move-result v3
+
+    invoke-direct {v1, v2, v3}, Ll/᩺ۖܰ;-><init>(Ljava/lang/String;I)V
+
+    invoke-virtual {v0, v1}, Ll/ۛۖܰ;->֫(Ll/ۚۖܰ;)V
+
+    throw p1
+
+    :cond_64
+    invoke-virtual {v2}, Ll/֫ۚܰ;->֫()V
+
+    invoke-virtual {p0}, Ll/ۗ᩸ܰ;->ܰ()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-interface {v3, p1, v1}, Ll/ۢ֡ۜ;->֨(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance p1, Ll/᩺ۖܰ;
+
+    iget-object v1, p0, Ll/ۗ᩸ܰ;->ܽ:Ll/ᩴ᩸ܰ;
+
+    invoke-virtual {v1}, Ll/ᩴ᩸ܰ;->۫()Ll/ᩳۖܰ;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ll/ᩳۖܰ;->ۙ()Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v2, p0, Ll/ۗ᩸ܰ;->ܽ:Ll/ᩴ᩸ܰ;
+
+    invoke-virtual {v2}, Ll/ᩴ᩸ܰ;->۫()Ll/ᩳۖܰ;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ll/ᩳۖܰ;->֨()I
+
+    move-result v2
+
+    invoke-direct {p1, v1, v2}, Ll/᩺ۖܰ;-><init>(Ljava/lang/String;I)V
+
+    invoke-virtual {v0, p1}, Ll/ۛۖܰ;->֫(Ll/ۚۖܰ;)V
+
+    return-void
+.end method
+
+.method public final ۡ()I
+    .registers 2
+
+    iget-object v0, p0, Ll/ۗ᩸ܰ;->ᩳ:Ll/۟ۖܰ;
+
+    invoke-virtual {v0}, Ll/۟ۖܰ;->֫()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final ܰ()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۗ᩸ܰ;->ܽ:Ll/ᩴ᩸ܰ;
+
+    invoke-virtual {v0}, Ll/ᩴ᩸ܰ;->۫()Ll/ᩳۖܰ;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ll/ᩳۖܰ;->ۙ()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ܶ()Ll/ᩴ᩸ܰ;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۗ᩸ܰ;->ܽ:Ll/ᩴ᩸ܰ;
+
+    return-object v0
+.end method
+
+.method public final ܿ()Ll/᩶᩸ܰ;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۗ᩸ܰ;->ܽ:Ll/ᩴ᩸ܰ;
+
+    invoke-virtual {v0}, Ll/ᩴ᩸ܰ;->᩵()Ll/᩶᩸ܰ;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ᩵()Ll/ۙ᩸ܰ;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۗ᩸ܰ;->ᩴ:Ll/ۙ᩸ܰ;
+
+    return-object v0
+.end method
+
+.method public final ᩸()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/ۗ᩸ܰ;->ۡ֫:Ll/֫ۚܰ;
+
+    invoke-virtual {v0}, Ll/֫ۚܰ;->֨()Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final ᩻()Ll/ۙۖܰ;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۗ᩸ܰ;->֫֫:Ll/ۙۖܰ;
+
+    return-object v0
+.end method

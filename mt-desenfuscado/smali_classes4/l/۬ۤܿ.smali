@@ -1,0 +1,38 @@
+.class public final synthetic Ll/۬ۤܿ;
+.super Ljava/lang/Object;
+.source "K74T"
+
+# interfaces
+.implements Ljava/util/function/ToLongFunction;
+
+
+# virtual methods
+.method public final applyAsLong(Ljava/lang/Object;)J
+    .registers 4
+
+    check-cast p1, Ll/֡᩷֫;
+
+    iget-object p1, p1, Ll/֡᩷֫;->ۡ:Ll/᩵᩻֫;
+
+    iget v0, p1, Ll/᩵᩻֫;->ۡ:I
+
+    if-lez v0, :cond_a
+
+    int-to-long v0, v0
+
+    return-wide v0
+
+    :cond_a
+    iget p1, p1, Ll/᩵᩻֫;->ۤ:I
+
+    if-lez p1, :cond_10
+
+    int-to-long v0, p1
+
+    return-wide v0
+
+    :cond_10
+    const-wide v0, 0x7fffffffffffffffL
+
+    return-wide v0
+.end method

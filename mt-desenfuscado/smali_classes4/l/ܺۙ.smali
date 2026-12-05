@@ -1,0 +1,58 @@
+.class public final Ll/ܺۙ;
+.super Ljava/lang/Object;
+.source "422Y"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/ۜ᩵;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۜ᩵;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܺۙ;->᩹:Ll/ۜ᩵;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .registers 4
+
+    iget-object v0, p0, Ll/ܺۙ;->᩹:Ll/ۜ᩵;
+
+    iget v1, v0, Ll/ۜ᩵;->᩶֫:I
+
+    and-int/lit8 v1, v1, 0x1
+
+    const/4 v2, 0x0
+
+    if-eqz v1, :cond_c
+
+    invoke-virtual {v0, v2}, Ll/ۜ᩵;->ܶ(I)V
+
+    :cond_c
+    iget v1, v0, Ll/ۜ᩵;->᩶֫:I
+
+    and-int/lit16 v1, v1, 0x1000
+
+    if-eqz v1, :cond_17
+
+    const/16 v1, 0x6c
+
+    invoke-virtual {v0, v1}, Ll/ۜ᩵;->ܶ(I)V
+
+    :cond_17
+    iput-boolean v2, v0, Ll/ۜ᩵;->ܽ֫:Z
+
+    iput v2, v0, Ll/ۜ᩵;->᩶֫:I
+
+    return-void
+.end method

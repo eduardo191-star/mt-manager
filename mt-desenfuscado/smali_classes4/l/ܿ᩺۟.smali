@@ -1,0 +1,393 @@
+.class public final Ll/ܿ᩺۟;
+.super Ljava/lang/Object;
+.source "1AOV"
+
+
+# static fields
+.field public static ۙ:Z
+
+.field public static final synthetic ۟:I
+
+.field public static ܶ:Z
+
+.field public static ᩵:I
+
+
+# instance fields
+.field public final ֨:Ll/۫᩺۟;
+
+.field public final ֫:Ljava/util/function/BooleanSupplier;
+
+.field public final ۡ:Ll/ܰ᩺۟;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 3
+
+    sget-object v0, Ll/֡ᩴ۫;->᩶:Ll/ۘ۫۬;
+
+    const-string v1, "tfcgi"
+
+    const/4 v2, 0x0
+
+    invoke-interface {v0, v1, v2}, Ll/ۘ۫۬;->getInt(Ljava/lang/String;I)I
+
+    move-result v0
+
+    sput v0, Ll/ܿ᩺۟;->᩵:I
+
+    sget-object v0, Ll/֡ᩴ۫;->᩶:Ll/ۘ۫۬;
+
+    const-string v1, "tfcge"
+
+    invoke-interface {v0, v1, v2}, Ll/ۘ۫۬;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    sput-boolean v0, Ll/ܿ᩺۟;->ۙ:Z
+
+    sget-object v0, Ll/֡ᩴ۫;->᩶:Ll/ۘ۫۬;
+
+    const-string v1, "tfrge"
+
+    invoke-interface {v0, v1, v2}, Ll/ۘ۫۬;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    sput-boolean v0, Ll/ܿ᩺۟;->ܶ:Z
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/view/View;Ljava/util/function/BooleanSupplier;Ll/ܺܳ۟;)V
+    .registers 5
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p2, p0, Ll/ܿ᩺۟;->֫:Ljava/util/function/BooleanSupplier;
+
+    const p2, 0x7f0a05eb
+
+    invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p2
+
+    check-cast p2, Ll/ܰ᩺۟;
+
+    iput-object p2, p0, Ll/ܿ᩺۟;->ۡ:Ll/ܰ᩺۟;
+
+    const v0, 0x7f0a05ec
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p1
+
+    check-cast p1, Ll/۫᩺۟;
+
+    iput-object p1, p0, Ll/ܿ᩺۟;->֨:Ll/۫᩺۟;
+
+    invoke-virtual {p0}, Ll/ܿ᩺۟;->֫()V
+
+    instance-of v0, p3, Landroid/view/View;
+
+    if-eqz v0, :cond_26
+
+    move-object v0, p3
+
+    check-cast v0, Landroid/view/View;
+
+    goto :goto_27
+
+    :cond_26
+    const/4 v0, 0x0
+
+    :goto_27
+    invoke-virtual {p1, p2, p3, v0}, Ll/۫᩺۟;->֫(Ll/ܰ᩺۟;Ll/ܺܳ۟;Landroid/view/View;)V
+
+    new-instance p1, Ll/ܶ᩺۟;
+
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+
+    invoke-virtual {p2, p1}, Ll/ܰ᩺۟;->֫(Ll/֫ᩳ֨;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/view/View;Ll/ۜᩳ۟;)V
+    .registers 4
+
+    invoke-static {p2}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/۟᩺۟;
+
+    invoke-direct {v0, p2}, Ll/۟᩺۟;-><init>(Ll/ۜᩳ۟;)V
+
+    invoke-direct {p0, p1, v0, p2}, Ll/ܿ᩺۟;-><init>(Landroid/view/View;Ljava/util/function/BooleanSupplier;Ll/ܺܳ۟;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/֨᩺۟;Ll/ۜᩳ۟;)V
+    .registers 5
+
+    invoke-static {p2}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/۟᩺۟;
+
+    invoke-direct {v0, p2}, Ll/۟᩺۟;-><init>(Ll/ۜᩳ۟;)V
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object v0, p0, Ll/ܿ᩺۟;->֫:Ljava/util/function/BooleanSupplier;
+
+    const v0, 0x7f0a05eb
+
+    invoke-virtual {p1, v0}, Ll/֡᩶۫;->֨(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ܰ᩺۟;
+
+    iput-object v0, p0, Ll/ܿ᩺۟;->ۡ:Ll/ܰ᩺۟;
+
+    const v1, 0x7f0a05ec
+
+    invoke-virtual {p1, v1}, Ll/֡᩶۫;->֨(I)Landroid/view/View;
+
+    move-result-object p1
+
+    check-cast p1, Ll/۫᩺۟;
+
+    iput-object p1, p0, Ll/ܿ᩺۟;->֨:Ll/۫᩺۟;
+
+    invoke-virtual {p0}, Ll/ܿ᩺۟;->֫()V
+
+    invoke-virtual {p1, v0, p2, p2}, Ll/۫᩺۟;->֫(Ll/ܰ᩺۟;Ll/ܺܳ۟;Landroid/view/View;)V
+
+    new-instance p1, Ll/ܶ᩺۟;
+
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+
+    invoke-virtual {v0, p1}, Ll/ܰ᩺۟;->֫(Ll/֫ᩳ֨;)V
+
+    return-void
+.end method
+
+.method public static synthetic ֨()V
+    .registers 3
+
+    sget-object v0, Ll/֡ᩴ۫;->᩶:Ll/ۘ۫۬;
+
+    invoke-interface {v0}, Ll/ۘ۫۬;->edit()Ll/ۧ۫۬;
+
+    move-result-object v0
+
+    sget-boolean v1, Ll/ܿ᩺۟;->ۙ:Z
+
+    const-string v2, "tfcge"
+
+    invoke-interface {v0, v2, v1}, Ll/ۧ۫۬;->putBoolean(Ljava/lang/String;Z)Ll/ۧ۫۬;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ll/ۧ۫۬;->apply()V
+
+    return-void
+.end method
+
+.method public static ֨(Z)V
+    .registers 4
+
+    sget-boolean v0, Ll/ܿ᩺۟;->ۙ:Z
+
+    if-eq v0, p0, :cond_13
+
+    sput-boolean p0, Ll/ܿ᩺۟;->ۙ:Z
+
+    new-instance p0, Ll/ۡ᩺۟;
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, Ll/ۡ᩺۟;-><init>(I)V
+
+    const-string v0, "tfcge"
+
+    const-wide/16 v1, 0x1388
+
+    invoke-static {v0, v1, v2, p0}, Ll/֫ۢ۬;->֫(Ljava/lang/Object;JLjava/lang/Runnable;)V
+
+    :cond_13
+    return-void
+.end method
+
+.method public static bridge synthetic ֫(I)V
+    .registers 1
+
+    sput p0, Ll/ܿ᩺۟;->᩵:I
+
+    return-void
+.end method
+
+.method public static synthetic ֫(Ll/ܿ᩺۟;)V
+    .registers 3
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-static {}, Ll/ۢܿۙ;->ۡ()Ljava/util/List;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    iget-object v1, p0, Ll/ܿ᩺۟;->ۡ:Ll/ܰ᩺۟;
+
+    invoke-virtual {v1, v0}, Ll/ܰ᩺۟;->֫(Ljava/util/ArrayList;)V
+
+    invoke-virtual {p0}, Ll/ܿ᩺۟;->֫()V
+
+    return-void
+.end method
+
+.method public static ۙ()Z
+    .registers 1
+
+    sget-boolean v0, Ll/ܿ᩺۟;->ܶ:Z
+
+    return v0
+.end method
+
+.method public static ۟()Z
+    .registers 1
+
+    sget-boolean v0, Ll/ܿ᩺۟;->ۙ:Z
+
+    return v0
+.end method
+
+.method public static bridge synthetic ۡ()I
+    .registers 1
+
+    sget v0, Ll/ܿ᩺۟;->᩵:I
+
+    return v0
+.end method
+
+.method public static ۡ(Z)V
+    .registers 3
+
+    sget-object v0, Ll/֡ᩴ۫;->᩶:Ll/ۘ۫۬;
+
+    const-string v1, "tfrge"
+
+    invoke-static {v0, v1, p0}, Ll/ۚܳ᩵;->֫(Ll/ۘ۫۬;Ljava/lang/String;Z)V
+
+    sput-boolean p0, Ll/ܿ᩺۟;->ܶ:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫()V
+    .registers 4
+
+    sget-object v0, Ll/֡ᩴ۫;->ᩴ:Landroid/content/SharedPreferences;
+
+    const-string v1, "symbol_input"
+
+    const/4 v2, 0x1
+
+    invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_14
+
+    iget-object v0, p0, Ll/ܿ᩺۟;->֫:Ljava/util/function/BooleanSupplier;
+
+    invoke-interface {v0}, Ljava/util/function/BooleanSupplier;->getAsBoolean()Z
+
+    move-result v0
+
+    if-nez v0, :cond_14
+
+    goto :goto_15
+
+    :cond_14
+    const/4 v2, 0x0
+
+    :goto_15
+    invoke-virtual {p0, v2}, Ll/ܿ᩺۟;->֫(Z)V
+
+    return-void
+.end method
+
+.method public final ֫(Ll/ۡۢ֫;Ll/ܽ᩵ۙ;Ll/᩻ۤ۟;Ll/᩻ۤ۟;)V
+    .registers 8
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-static {}, Ll/ۢܿۙ;->ۡ()Ljava/util/List;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    invoke-interface {p2}, Ll/ܽ᩵ۙ;->֫()Ll/ۜᩳ۟;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ll/ۜᩳ۟;->ܶ֨()I
+
+    move-result v1
+
+    iget-object v2, p0, Ll/ܿ᩺۟;->ۡ:Ll/ܰ᩺۟;
+
+    invoke-virtual {v2, v1}, Landroid/view/View;->setBackgroundColor(I)V
+
+    invoke-virtual {v2, v0, p2, p3, p4}, Ll/ܰ᩺۟;->֫(Ljava/util/ArrayList;Ll/ܽ᩵ۙ;Ll/᩻ۤ۟;Ll/᩻ۤ۟;)V
+
+    sget p2, Ll/ܿ᩺۟;->᩵:I
+
+    invoke-virtual {v2, p2}, Ll/ܰ᩺۟;->֫(I)V
+
+    invoke-static {}, Ll/ۢܿۙ;->֨()Ll/֡ۢ֫;
+
+    move-result-object p2
+
+    new-instance p3, Ll/ۙ᩺۟;
+
+    invoke-direct {p3, p0}, Ll/ۙ᩺۟;-><init>(Ll/ܿ᩺۟;)V
+
+    invoke-virtual {p2, p1, p3}, Ll/۬ۢ֫;->֫(Ll/ۡۢ֫;Ll/ܰۢ֫;)V
+
+    return-void
+.end method
+
+.method public final ֫(Z)V
+    .registers 4
+
+    iget-object v0, p0, Ll/ܿ᩺۟;->֨:Ll/۫᩺۟;
+
+    iget-object v1, p0, Ll/ܿ᩺۟;->ۡ:Ll/ܰ᩺۟;
+
+    if-eqz p1, :cond_e
+
+    const/4 p1, 0x0
+
+    invoke-virtual {v1, p1}, Landroid/view/View;->setVisibility(I)V
+
+    invoke-virtual {v0, p1}, Landroid/view/View;->setVisibility(I)V
+
+    return-void
+
+    :cond_e
+    const/16 p1, 0x8
+
+    invoke-virtual {v1, p1}, Landroid/view/View;->setVisibility(I)V
+
+    invoke-virtual {v0, p1}, Landroid/view/View;->setVisibility(I)V
+
+    return-void
+.end method

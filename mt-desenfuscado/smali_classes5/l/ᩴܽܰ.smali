@@ -1,0 +1,151 @@
+.class public abstract Ll/ᩴܽܰ;
+.super Ljava/lang/Object;
+.source "07ZJ"
+
+# interfaces
+.implements Ll/ۗ᩹ܰ;
+
+
+# instance fields
+.field public ֫:Lorg/bouncycastle/crypto/modes/CTRModeCipher;
+
+
+# virtual methods
+.method public final synthetic ֨()I
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic ֨(I[BI[BI)V
+    .registers 6
+
+    return-void
+.end method
+
+.method public final synthetic ֫(I)V
+    .registers 2
+
+    return-void
+.end method
+
+.method public ֫(I[BI[BI)V
+    .registers 12
+
+    iget-object v0, p0, Ll/ᩴܽܰ;->֫:Lorg/bouncycastle/crypto/modes/CTRModeCipher;
+
+    move-object v1, p2
+
+    move v2, p1
+
+    move v3, p3
+
+    move-object v4, p4
+
+    move v5, p5
+
+    invoke-interface/range {v0 .. v5}, Lorg/bouncycastle/crypto/StreamCipher;->processBytes([BII[BI)I
+
+    return-void
+.end method
+
+.method public ֫(I[B[B)V
+    .registers 8
+
+    array-length v0, p3
+
+    const/4 v1, 0x0
+
+    const/16 v2, 0x10
+
+    if-le v0, v2, :cond_c
+
+    new-array v0, v2, [B
+
+    invoke-static {p3, v1, v0, v1, v2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    move-object p3, v0
+
+    :cond_c
+    invoke-interface {p0}, Ll/ۗ᩹ܰ;->getBlockSize()I
+
+    move-result v0
+
+    array-length v2, p2
+
+    if-le v2, v0, :cond_19
+
+    new-array v2, v0, [B
+
+    invoke-static {p2, v1, v2, v1, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    move-object p2, v2
+
+    :cond_19
+    :try_start_19
+    new-instance v0, Lorg/bouncycastle/crypto/params/ParametersWithIV;
+
+    new-instance v2, Lorg/bouncycastle/crypto/params/KeyParameter;
+
+    array-length v3, p2
+
+    invoke-direct {v2, p2, v1, v3}, Lorg/bouncycastle/crypto/params/KeyParameter;-><init>([BII)V
+
+    array-length p2, p3
+
+    invoke-direct {v0, v2, p3, v1, p2}, Lorg/bouncycastle/crypto/params/ParametersWithIV;-><init>(Lorg/bouncycastle/crypto/CipherParameters;[BII)V
+
+    new-instance p2, Lorg/bouncycastle/crypto/engines/TwofishEngine;
+
+    invoke-direct {p2}, Lorg/bouncycastle/crypto/engines/TwofishEngine;-><init>()V
+
+    invoke-static {p2}, Lorg/bouncycastle/crypto/modes/SICBlockCipher;->newInstance(Lorg/bouncycastle/crypto/BlockCipher;)Lorg/bouncycastle/crypto/modes/CTRModeCipher;
+
+    move-result-object p2
+
+    iput-object p2, p0, Ll/ᩴܽܰ;->֫:Lorg/bouncycastle/crypto/modes/CTRModeCipher;
+
+    if-nez p1, :cond_33
+
+    const/4 v1, 0x1
+
+    :cond_33
+    invoke-interface {p2, v1, v0}, Lorg/bouncycastle/crypto/BlockCipher;->init(ZLorg/bouncycastle/crypto/CipherParameters;)V
+    :try_end_36
+    .catch Ljava/lang/Exception; {:try_start_19 .. :try_end_36} :catch_37
+
+    return-void
+
+    :catch_37
+    move-exception p1
+
+    const/4 p2, 0x0
+
+    iput-object p2, p0, Ll/ᩴܽܰ;->֫:Lorg/bouncycastle/crypto/modes/CTRModeCipher;
+
+    throw p1
+.end method
+
+.method public final synthetic ֫([B)V
+    .registers 2
+
+    return-void
+.end method
+
+.method public final synthetic ۙ()Z
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic ۡ()Z
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method

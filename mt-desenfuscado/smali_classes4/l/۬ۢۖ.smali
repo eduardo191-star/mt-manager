@@ -1,0 +1,47 @@
+.class public final Ll/۬ۢۖ;
+.super Ll/᩵۬ۖ;
+.source "Y6HM"
+
+
+# virtual methods
+.method public final ֫(Ll/ۨۢۖ;ILl/᩺۬ۖ;)V
+    .registers 7
+
+    invoke-virtual {p1}, Ll/ۨۢۖ;->֨()[I
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    invoke-static {p2}, Ll/᩵۬ۖ;->֫(I)I
+
+    move-result v2
+
+    aput v2, v0, v1
+
+    invoke-virtual {p3}, Ll/᩺۬ۖ;->ۨ()I
+
+    move-result p3
+
+    int-to-long v0, p3
+
+    and-int/lit16 p2, p2, 0xff
+
+    const/16 p3, 0x15
+
+    if-ne p2, p3, :cond_19
+
+    const/16 p2, 0x10
+
+    goto :goto_1b
+
+    :cond_19
+    const/16 p2, 0x30
+
+    :goto_1b
+    shl-long p2, v0, p2
+
+    invoke-virtual {p1, p2, p3}, Ll/ۨۢۖ;->֫(J)V
+
+    return-void
+.end method

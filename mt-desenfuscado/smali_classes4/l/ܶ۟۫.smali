@@ -1,0 +1,142 @@
+.class public final synthetic Ll/ܶ۟۫;
+.super Ljava/lang/Object;
+.source "N7FV"
+
+# interfaces
+.implements Ljava/util/Comparator;
+
+
+# instance fields
+.field public final synthetic ᩹:Z
+
+
+# direct methods
+.method public synthetic constructor <init>(Z)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-boolean p1, p0, Ll/ܶ۟۫;->᩹:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .registers 6
+
+    check-cast p1, Ll/۫۟۫;
+
+    check-cast p2, Ll/۫۟۫;
+
+    invoke-virtual {p1}, Ll/۫۟۫;->᩵()Z
+
+    move-result v0
+
+    invoke-virtual {p2}, Ll/۫۟۫;->᩵()Z
+
+    move-result v1
+
+    if-eq v0, v1, :cond_18
+
+    invoke-virtual {p1}, Ll/۫۟۫;->᩵()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_16
+
+    const/4 p1, -0x1
+
+    return p1
+
+    :cond_16
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_18
+    invoke-virtual {p1}, Ll/۫۟۫;->ۡ()I
+
+    move-result v0
+
+    invoke-virtual {p2}, Ll/۫۟۫;->ۡ()I
+
+    move-result v1
+
+    invoke-static {v0, v1}, Ljava/lang/Integer;->compare(II)I
+
+    move-result v0
+
+    if-eqz v0, :cond_27
+
+    return v0
+
+    :cond_27
+    invoke-virtual {p1}, Ll/۫۟۫;->֫()Ll/ۤ᩸᩵;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ll/ۤ᩸᩵;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-boolean v1, p0, Ll/ܶ۟۫;->᩹:Z
+
+    if-eqz v1, :cond_39
+
+    sget-object v2, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {v0, v2}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v0
+
+    :cond_39
+    invoke-virtual {p2}, Ll/۫۟۫;->֫()Ll/ۤ᩸᩵;
+
+    move-result-object v2
+
+    invoke-interface {v2}, Ll/ۤ᩸᩵;->getName()Ljava/lang/String;
+
+    move-result-object v2
+
+    if-eqz v1, :cond_49
+
+    sget-object v1, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {v2, v1}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v2
+
+    :cond_49
+    invoke-virtual {v0, v2}, Ljava/lang/String;->compareTo(Ljava/lang/String;)I
+
+    move-result v0
+
+    if-eqz v0, :cond_50
+
+    return v0
+
+    :cond_50
+    invoke-virtual {p1}, Ll/۫۟۫;->֫()Ll/ۤ᩸᩵;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Ll/ۤ᩸᩵;->getPath()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p2}, Ll/۫۟۫;->֫()Ll/ۤ᩸᩵;
+
+    move-result-object p2
+
+    invoke-interface {p2}, Ll/ۤ᩸᩵;->getPath()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Ljava/lang/String;->compareTo(Ljava/lang/String;)I
+
+    move-result p1
+
+    return p1
+.end method

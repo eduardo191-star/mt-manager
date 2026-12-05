@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<ScrollView android:layout_width="fill_parent"
+            android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <l.۬᩹ android:orientation="vertical"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+    <TextView android:gravity="start"
+              android:id="@id/title"
+              android:layout_width="0.0dp"
+              android:layout_height="wrap_content"
+              android:layout_marginTop="@dimen/dimen_0x7f070025"
+              android:maxLines="5"
+              android:singleLine="false"
+              android:textIsSelectable="true"
+              android:textAlignment="viewStart"
+              android:layout_marginStart="?attr/attr_0x7f04018a"
+              app:attr_0x7f0402c5="@id/help"
+              app:attr_0x7f0402d7="id_0x7f0a0469"
+              app:attr_0x7f0402db="id_0x7f0a0469"
+              app:attr_0x7f0402e7="?attr/attr_0x7f04018a"
+              style="?android:attr/windowTitleStyle" />
+    <ImageView android:id="@id/help"
+               android:focusable="true"
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:src="@drawable/drawable_0x7f080220"
+               android:layout_marginEnd="8.0dp"
+               app:attr_0x7f0402be="@id/title"
+               app:attr_0x7f0402c4="id_0x7f0a0469"
+               app:attr_0x7f0402db="@id/title"
+               app:attr_0x7f040504="?attr/attr_0x7f0400fe"
+               style="?attr/attr_0x7f04000b" />
+    <l.᩻ۤ۟ android:id="@id/id_0x7f0a0186"
+           android:layout_width="fill_parent"
+           android:layout_height="wrap_content"
+           android:layout_marginTop="10.0dp"
+           android:maxLines="5"
+           android:inputType="textMultiLine"
+           android:layout_marginStart="?attr/attr_0x7f04018a"
+           android:layout_marginEnd="?attr/attr_0x7f04018a"
+           app:attr_0x7f0402d7="id_0x7f0a0469"
+           app:attr_0x7f0402da="@id/title"
+           app:attr_0x7f04044d="true" />
+    <TextView android:id="@id/text"
+              android:paddingTop="5.0dp"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content"
+              android:text="@string/string_0x7f120033"
+              android:layout_marginStart="?attr/attr_0x7f04018a"
+              android:layout_marginEnd="?attr/attr_0x7f04018a"
+              app:attr_0x7f0402d7="id_0x7f0a0469"
+              app:attr_0x7f0402da="@id/id_0x7f0a0186"
+              style="@style/style_0x7f130025" />
+    <l.᩻ۤ۟ android:id="@id/editText2"
+           android:layout_width="fill_parent"
+           android:layout_height="wrap_content"
+           android:maxLines="5"
+           android:inputType="textMultiLine"
+           android:layout_marginStart="?attr/attr_0x7f04018a"
+           android:layout_marginEnd="?attr/attr_0x7f04018a"
+           app:attr_0x7f0402d7="id_0x7f0a0469"
+           app:attr_0x7f0402da="@id/text"
+           app:attr_0x7f04044d="true">
+      <requestFocus />
+    </l.᩻ۤ۟>
+  </l.۬᩹>
+</ScrollView>

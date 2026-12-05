@@ -1,0 +1,30 @@
+.class public final synthetic Ll/ۤ۬۬;
+.super Ljava/lang/Object;
+.source "A5XF"
+
+# interfaces
+.implements Ljava/util/Comparator;
+
+
+# virtual methods
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .registers 5
+
+    check-cast p1, Ll/ܽ۬۬;
+
+    check-cast p2, Ll/ܽ۬۬;
+
+    invoke-virtual {p1}, Ll/ܽ۬۬;->֡()J
+
+    move-result-wide v0
+
+    invoke-virtual {p2}, Ll/ܽ۬۬;->֡()J
+
+    move-result-wide p1
+
+    invoke-static {v0, v1, p1, p2}, Ljava/lang/Long;->compare(JJ)I
+
+    move-result p1
+
+    return p1
+.end method

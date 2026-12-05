@@ -1,0 +1,54 @@
+.class public Lcom/alipay/sdk/m/y/q$b;
+.super Ljava/lang/Object;
+.source "N673"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:Ljava/lang/Runnable;
+
+.field public final synthetic b:Landroid/os/ConditionVariable;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Runnable;Landroid/os/ConditionVariable;)V
+    .registers 3
+
+    iput-object p1, p0, Lcom/alipay/sdk/m/y/q$b;->a:Ljava/lang/Runnable;
+
+    iput-object p2, p0, Lcom/alipay/sdk/m/y/q$b;->b:Landroid/os/ConditionVariable;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .registers 3
+
+    :try_start_0
+    iget-object v0, p0, Lcom/alipay/sdk/m/y/q$b;->a:Ljava/lang/Runnable;
+
+    invoke-interface {v0}, Ljava/lang/Runnable;->run()V
+    :try_end_5
+    .catchall {:try_start_0 .. :try_end_5} :catchall_b
+
+    iget-object v0, p0, Lcom/alipay/sdk/m/y/q$b;->b:Landroid/os/ConditionVariable;
+
+    invoke-virtual {v0}, Landroid/os/ConditionVariable;->open()V
+
+    return-void
+
+    :catchall_b
+    move-exception v0
+
+    iget-object v1, p0, Lcom/alipay/sdk/m/y/q$b;->b:Landroid/os/ConditionVariable;
+
+    invoke-virtual {v1}, Landroid/os/ConditionVariable;->open()V
+
+    throw v0
+.end method

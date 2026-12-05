@@ -1,0 +1,675 @@
+.class public final Ll/᩷ܶܿ;
+.super Ljava/lang/Object;
+.source "4778"
+
+
+# instance fields
+.field public ֨:Z
+
+.field public final ֫:Ll/֨᩺ۙ;
+
+.field public final ۙ:[B
+
+.field public final ۟:Ljava/util/HashMap;
+
+.field public final ۡ:J
+
+
+# direct methods
+.method public constructor <init>(Ll/֨᩺ۙ;J[BLjava/util/HashMap;)V
+    .registers 6
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩷ܶܿ;->֫:Ll/֨᩺ۙ;
+
+    iput-wide p2, p0, Ll/᩷ܶܿ;->ۡ:J
+
+    iput-object p4, p0, Ll/᩷ܶܿ;->ۙ:[B
+
+    iput-object p5, p0, Ll/᩷ܶܿ;->۟:Ljava/util/HashMap;
+
+    return-void
+.end method
+
+.method public static ֫(JJ)J
+    .registers 7
+
+    const/4 v0, 0x0
+
+    :goto_1
+    const/16 v1, 0x8
+
+    if-ge v0, v1, :cond_18
+
+    mul-int/lit8 v1, v0, 0x8
+
+    ushr-long v1, p2, v1
+
+    long-to-int v2, v1
+
+    and-int/lit16 v1, v2, 0xff
+
+    int-to-long v1, v1
+
+    xor-long/2addr p0, v1
+
+    const-wide v1, 0x100000001b3L
+
+    mul-long p0, p0, v1
+
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_1
+
+    :cond_18
+    return-wide p0
+.end method
+
+.method public static ֫(Ll/֨᩺ۙ;Ljava/util/ArrayList;)Ll/᩷ܶܿ;
+    .registers 19
+
+    invoke-virtual/range {p1 .. p1}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    int-to-long v0, v0
+
+    const-wide v2, -0x340d631b7bdddcdbL    # -7.302176725335867E57
+
+    invoke-static {v2, v3, v0, v1}, Ll/᩷ܶܿ;->֫(JJ)J
+
+    move-result-wide v0
+
+    invoke-virtual/range {p1 .. p1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v2
+
+    move-wide v5, v0
+
+    :goto_13
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_59
+
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ۧۖܿ;
+
+    iget-object v3, v0, Ll/ۧۖܿ;->֫:Ljava/lang/String;
+
+    invoke-virtual {v3}, Ljava/lang/String;->length()I
+
+    move-result v4
+
+    int-to-long v7, v4
+
+    invoke-static {v5, v6, v7, v8}, Ll/᩷ܶܿ;->֫(JJ)J
+
+    move-result-wide v4
+
+    :goto_2b
+    invoke-virtual {v3}, Ljava/lang/String;->length()I
+
+    move-result v6
+
+    if-ge v1, v6, :cond_49
+
+    invoke-virtual {v3, v1}, Ljava/lang/String;->charAt(I)C
+
+    move-result v6
+
+    and-int/lit16 v7, v6, 0xff
+
+    int-to-long v7, v7
+
+    xor-long/2addr v4, v7
+
+    const-wide v7, 0x100000001b3L
+
+    mul-long v4, v4, v7
+
+    ushr-int/lit8 v6, v6, 0x8
+
+    int-to-long v9, v6
+
+    xor-long/2addr v4, v9
+
+    mul-long v4, v4, v7
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_2b
+
+    :cond_49
+    iget-object v0, v0, Ll/ۧۖܿ;->֨:Ljava/lang/Long;
+
+    if-nez v0, :cond_50
+
+    const-wide/high16 v0, -0x8000000000000000L
+
+    goto :goto_54
+
+    :cond_50
+    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v0
+
+    :goto_54
+    invoke-static {v4, v5, v0, v1}, Ll/᩷ܶܿ;->֫(JJ)J
+
+    move-result-wide v5
+
+    goto :goto_13
+
+    :cond_59
+    new-instance v8, Ljava/util/HashMap;
+
+    invoke-virtual/range {p1 .. p1}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    const/4 v2, 0x2
+
+    mul-int/lit8 v0, v0, 0x2
+
+    invoke-direct {v8, v0}, Ljava/util/HashMap;-><init>(I)V
+
+    const/4 v0, 0x0
+
+    :goto_66
+    invoke-virtual/range {p1 .. p1}, Ljava/util/ArrayList;->size()I
+
+    move-result v3
+
+    if-ge v0, v3, :cond_80
+
+    move-object/from16 v3, p1
+
+    invoke-virtual {v3, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ll/ۧۖܿ;
+
+    iget-object v4, v4, Ll/ۧۖܿ;->֫:Ljava/lang/String;
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v7
+
+    invoke-virtual {v8, v4, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_66
+
+    :cond_80
+    move-object/from16 v3, p1
+
+    const-string v0, "axml_kind.bin"
+
+    move-object/from16 v4, p0
+
+    invoke-virtual {v4, v0}, Ll/֨᩺ۙ;->۟(Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object v0
+
+    invoke-virtual/range {p1 .. p1}, Ljava/util/ArrayList;->size()I
+
+    move-result v7
+
+    invoke-virtual {v0}, Ll/֨᩺ۙ;->ۜ֫()Z
+
+    move-result v9
+
+    const/4 v10, 0x0
+
+    if-nez v9, :cond_96
+
+    goto :goto_f0
+
+    :cond_96
+    invoke-virtual {v0}, Ll/֨᩺ۙ;->᩷֫()J
+
+    move-result-wide v11
+
+    int-to-long v13, v7
+
+    const-wide/16 v15, 0x18
+
+    add-long/2addr v15, v13
+
+    cmp-long v9, v11, v15
+
+    if-eqz v9, :cond_a3
+
+    goto :goto_f0
+
+    :cond_a3
+    :try_start_a3
+    new-instance v9, Ll/ۖܿۡ;
+
+    invoke-virtual {v0}, Ll/֨᩺ۙ;->ܰ֨()[B
+
+    move-result-object v0
+
+    invoke-direct {v9, v0}, Ll/ۖܿۡ;-><init>([B)V
+
+    invoke-virtual {v9}, Ll/ۖܿۡ;->readInt()I
+
+    move-result v0
+
+    const v11, 0x4d415843    # 2.0273669E8f
+
+    if-ne v0, v11, :cond_f0
+
+    invoke-virtual {v9}, Ll/ۖܿۡ;->readInt()I
+
+    move-result v0
+
+    const/4 v11, 0x1
+
+    if-ne v0, v11, :cond_f0
+
+    invoke-virtual {v9}, Ll/ۖܿۡ;->readInt()I
+
+    move-result v0
+
+    if-ne v0, v7, :cond_f0
+
+    invoke-virtual {v9}, Ll/ۖܿۡ;->readLong()J
+
+    move-result-wide v15
+
+    cmp-long v0, v15, v5
+
+    if-eqz v0, :cond_cb
+
+    goto :goto_f0
+
+    :cond_cb
+    invoke-virtual {v9}, Ll/ۖܿۡ;->readInt()I
+
+    move-result v0
+
+    if-ne v0, v7, :cond_f0
+
+    invoke-virtual {v9}, Ll/ۖܿۡ;->available()J
+
+    move-result-wide v15
+
+    cmp-long v0, v15, v13
+
+    if-eqz v0, :cond_da
+
+    goto :goto_f0
+
+    :cond_da
+    new-array v0, v7, [B
+
+    invoke-virtual {v9, v7, v0}, Ll/ۖܿۡ;->֫(I[B)V
+
+    :goto_df
+    if-ge v1, v7, :cond_ed
+
+    aget-byte v9, v0, v1
+    :try_end_e3
+    .catch Ljava/io/IOException; {:try_start_a3 .. :try_end_e3} :catch_ef
+    .catch Ljava/lang/RuntimeException; {:try_start_a3 .. :try_end_e3} :catch_ef
+
+    if-eqz v9, :cond_ea
+
+    if-eq v9, v11, :cond_ea
+
+    if-eq v9, v2, :cond_ea
+
+    goto :goto_f0
+
+    :cond_ea
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_df
+
+    :cond_ed
+    move-object v10, v0
+
+    goto :goto_f0
+
+    :catch_ef
+    nop
+
+    :cond_f0
+    :goto_f0
+    if-nez v10, :cond_fa
+
+    invoke-virtual/range {p1 .. p1}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    new-array v0, v0, [B
+
+    move-object v7, v0
+
+    goto :goto_fb
+
+    :cond_fa
+    move-object v7, v10
+
+    :goto_fb
+    new-instance v0, Ll/᩷ܶܿ;
+
+    move-object v3, v0
+
+    move-object/from16 v4, p0
+
+    invoke-direct/range {v3 .. v8}, Ll/᩷ܶܿ;-><init>(Ll/֨᩺ۙ;J[BLjava/util/HashMap;)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final ֨()Ll/ۤܶܿ;
+    .registers 2
+
+    new-instance v0, Ll/ۤܶܿ;
+
+    invoke-direct {v0, p0}, Ll/ۤܶܿ;-><init>(Ll/᩷ܶܿ;)V
+
+    return-object v0
+.end method
+
+.method public final declared-synchronized ֫(Ljava/lang/String;)I
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-object v1, p0, Ll/᩷ܶܿ;->۟:Ljava/util/HashMap;
+
+    invoke-virtual {v1, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Integer;
+
+    if-nez p1, :cond_e
+
+    const/4 p1, 0x0
+
+    goto :goto_18
+
+    :cond_e
+    iget-object v1, p0, Ll/᩷ܶܿ;->ۙ:[B
+
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p1
+
+    aget-byte p1, v1, p1
+    :try_end_16
+    .catchall {:try_start_2 .. :try_end_16} :catchall_1a
+
+    and-int/lit16 p1, p1, 0xff
+
+    :goto_18
+    monitor-exit v0
+
+    return p1
+
+    :catchall_1a
+    move-exception p1
+
+    :try_start_1b
+    monitor-exit v0
+    :try_end_1c
+    .catchall {:try_start_1b .. :try_end_1c} :catchall_1a
+
+    throw p1
+.end method
+
+.method public final declared-synchronized ֫()V
+    .registers 8
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-boolean v1, p0, Ll/᩷ܶܿ;->֨:Z
+    :try_end_4
+    .catchall {:try_start_2 .. :try_end_4} :catchall_6e
+
+    if-nez v1, :cond_8
+
+    monitor-exit v0
+
+    return-void
+
+    :cond_8
+    :try_start_8
+    iget-object v1, p0, Ll/᩷ܶܿ;->֫:Ll/֨᩺ۙ;
+
+    const-string v2, ".axml_kind.bin.tmp"
+
+    invoke-virtual {v1, v2}, Ll/֨᩺ۙ;->۟(Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object v1
+
+    iget-object v2, p0, Ll/᩷ܶܿ;->֫:Ll/֨᩺ۙ;
+
+    const-string v3, "axml_kind.bin"
+
+    invoke-virtual {v2, v3}, Ll/֨᩺ۙ;->۟(Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object v2
+    :try_end_18
+    .catchall {:try_start_8 .. :try_end_18} :catchall_6e
+
+    const/4 v3, 0x0
+
+    :try_start_19
+    iget-object v4, p0, Ll/᩷ܶܿ;->֫:Ll/֨᩺ۙ;
+
+    invoke-virtual {v4}, Ll/֨᩺ۙ;->ܺ()V
+
+    invoke-virtual {v1}, Ll/֨᩺ۙ;->ۧ()Z
+
+    new-instance v4, Ll/ۚܿۡ;
+
+    iget-object v5, p0, Ll/᩷ܶܿ;->ۙ:[B
+
+    array-length v5, v5
+
+    add-int/lit8 v5, v5, 0x10
+
+    invoke-direct {v4, v5}, Ll/ۚܿۡ;-><init>(I)V
+
+    const v5, 0x4d415843    # 2.0273669E8f
+
+    invoke-virtual {v4, v5}, Ll/ۚܿۡ;->writeInt(I)V
+
+    const/4 v5, 0x1
+
+    invoke-virtual {v4, v5}, Ll/ۚܿۡ;->writeInt(I)V
+
+    iget-object v5, p0, Ll/᩷ܶܿ;->ۙ:[B
+
+    array-length v5, v5
+
+    invoke-virtual {v4, v5}, Ll/ۚܿۡ;->writeInt(I)V
+
+    iget-wide v5, p0, Ll/᩷ܶܿ;->ۡ:J
+
+    invoke-virtual {v4, v5, v6}, Ll/ۚܿۡ;->֨(J)V
+
+    iget-object v5, p0, Ll/᩷ܶܿ;->ۙ:[B
+
+    invoke-virtual {v4, v5}, Ll/ۚܿۡ;->֨([B)V
+
+    invoke-virtual {v1, v4}, Ll/֨᩺ۙ;->֫(Ll/ۚܿۡ;)V
+
+    invoke-virtual {v2}, Ll/֨᩺ۙ;->ۧ()Z
+
+    invoke-virtual {v1, v2}, Ll/֨᩺ۙ;->֨(Ll/֨᩺ۙ;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_5a
+
+    iput-boolean v3, p0, Ll/᩷ܶܿ;->֨:Z
+    :try_end_53
+    .catch Ljava/io/IOException; {:try_start_19 .. :try_end_53} :catch_69
+    .catch Ljava/lang/RuntimeException; {:try_start_19 .. :try_end_53} :catch_69
+    .catchall {:try_start_19 .. :try_end_53} :catchall_62
+
+    :try_start_53
+    invoke-static {}, Ll/֨᩹ܿ;->֫()V
+    :try_end_56
+    .catch Ljava/io/IOException; {:try_start_53 .. :try_end_56} :catch_6c
+    .catch Ljava/lang/RuntimeException; {:try_start_53 .. :try_end_56} :catch_6c
+    .catchall {:try_start_53 .. :try_end_56} :catchall_57
+
+    goto :goto_6c
+
+    :catchall_57
+    move-exception v2
+
+    const/4 v3, 0x1
+
+    goto :goto_63
+
+    :cond_5a
+    :try_start_5a
+    new-instance v2, Ljava/io/IOException;
+
+    const-string v4, "Failed to publish AXML kind cache"
+
+    invoke-direct {v2, v4}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v2
+    :try_end_62
+    .catch Ljava/io/IOException; {:try_start_5a .. :try_end_62} :catch_69
+    .catch Ljava/lang/RuntimeException; {:try_start_5a .. :try_end_62} :catch_69
+    .catchall {:try_start_5a .. :try_end_62} :catchall_62
+
+    :catchall_62
+    move-exception v2
+
+    :goto_63
+    if-nez v3, :cond_68
+
+    :try_start_65
+    invoke-virtual {v1}, Ll/֨᩺ۙ;->ۧ()Z
+
+    :cond_68
+    throw v2
+
+    :catch_69
+    invoke-virtual {v1}, Ll/֨᩺ۙ;->ۧ()Z
+    :try_end_6c
+    .catchall {:try_start_65 .. :try_end_6c} :catchall_6e
+
+    :catch_6c
+    :goto_6c
+    monitor-exit v0
+
+    return-void
+
+    :catchall_6e
+    move-exception v1
+
+    :try_start_6f
+    monitor-exit v0
+    :try_end_70
+    .catchall {:try_start_6f .. :try_end_70} :catchall_6e
+
+    throw v1
+.end method
+
+.method public final declared-synchronized ֫(Ljava/lang/String;Z)V
+    .registers 7
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-object v1, p0, Ll/᩷ܶܿ;->۟:Ljava/util/HashMap;
+
+    invoke-virtual {v1, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Integer;
+    :try_end_a
+    .catchall {:try_start_2 .. :try_end_a} :catchall_2b
+
+    if-nez p1, :cond_e
+
+    monitor-exit v0
+
+    return-void
+
+    :cond_e
+    const/4 v1, 0x1
+
+    if-eqz p2, :cond_13
+
+    const/4 p2, 0x2
+
+    goto :goto_14
+
+    :cond_13
+    const/4 p2, 0x1
+
+    :goto_14
+    int-to-byte p2, p2
+
+    :try_start_15
+    iget-object v2, p0, Ll/᩷ܶܿ;->ۙ:[B
+
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result v3
+
+    aget-byte v2, v2, v3
+
+    if-eq v2, p2, :cond_29
+
+    iget-object v2, p0, Ll/᩷ܶܿ;->ۙ:[B
+
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p1
+
+    aput-byte p2, v2, p1
+
+    iput-boolean v1, p0, Ll/᩷ܶܿ;->֨:Z
+    :try_end_29
+    .catchall {:try_start_15 .. :try_end_29} :catchall_2b
+
+    :cond_29
+    monitor-exit v0
+
+    return-void
+
+    :catchall_2b
+    move-exception p1
+
+    :try_start_2c
+    monitor-exit v0
+    :try_end_2d
+    .catchall {:try_start_2c .. :try_end_2d} :catchall_2b
+
+    throw p1
+.end method

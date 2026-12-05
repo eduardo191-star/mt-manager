@@ -1,0 +1,203 @@
+.class public final Ll/۠۟۬;
+.super Ljava/lang/Object;
+.source "R1TU"
+
+
+# direct methods
+.method public static ֫(Ll/ۖܿۡ;Ll/ۘ۟۬;)V
+    .registers 8
+
+    const v0, 0x4025b06
+
+    invoke-static {p0, v0}, Ll/֡ܿۡ;->֫(Ll/ܰܿۡ;I)V
+
+    invoke-virtual {p0}, Ll/ۖܿۡ;->available()J
+
+    move-result-wide v1
+
+    const-wide/16 v3, 0xd
+
+    cmp-long v5, v1, v3
+
+    if-ltz v5, :cond_b0
+
+    invoke-virtual {p0}, Ll/ۖܿۡ;->available()J
+
+    move-result-wide v1
+
+    const-wide/16 v3, 0x8
+
+    sub-long/2addr v1, v3
+
+    long-to-int v2, v1
+
+    invoke-virtual {p0, v2}, Ll/ۖܿۡ;->skipBytes(I)V
+
+    invoke-virtual {p0}, Ll/ۖܿۡ;->readInt()I
+
+    move-result v1
+
+    invoke-static {p0, v0}, Ll/֡ܿۡ;->֫(Ll/ܰܿۡ;I)V
+
+    int-to-long v0, v1
+
+    invoke-virtual {p0, v0, v1}, Ll/ۖܿۡ;->seek(J)V
+
+    invoke-virtual {p0}, Ll/ۖܿۡ;->readInt()I
+
+    move-result v0
+
+    new-instance v1, Ll/ܰۗۚ;
+
+    invoke-direct {v1, v0}, Ll/ܰۗۚ;-><init>(I)V
+
+    const/4 v2, 0x0
+
+    :goto_30
+    if-ge v2, v0, :cond_3c
+
+    invoke-virtual {p0}, Ll/ۖܿۡ;->ᩴ()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v1, v2, v3}, Ll/ܰۗۚ;->֫(ILjava/lang/Comparable;)V
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_30
+
+    :cond_3c
+    const-wide/16 v2, 0x4
+
+    invoke-virtual {p0, v2, v3}, Ll/ۖܿۡ;->seek(J)V
+
+    :goto_41
+    invoke-virtual {p0}, Ll/ۖܿۡ;->readByte()B
+
+    move-result v0
+
+    and-int/lit16 v0, v0, 0xff
+
+    if-eqz v0, :cond_af
+
+    const/4 v2, 0x1
+
+    if-eq v0, v2, :cond_97
+
+    const/4 v2, 0x2
+
+    if-eq v0, v2, :cond_75
+
+    const/4 v2, 0x3
+
+    if-eq v0, v2, :cond_53
+
+    goto :goto_41
+
+    :cond_53
+    invoke-virtual {p0}, Ll/ۖܿۡ;->readInt()I
+
+    move-result v0
+
+    invoke-virtual {v1, v0}, Ll/ܰۗۚ;->֫(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    invoke-virtual {p0}, Ll/ۖܿۡ;->readInt()I
+
+    move-result v2
+
+    invoke-virtual {v1, v2}, Ll/ܰۗۚ;->֫(I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/String;
+
+    invoke-virtual {p0}, Ll/ۖܿۡ;->readInt()I
+
+    move-result v3
+
+    invoke-virtual {v1, v3}, Ll/ܰۗۚ;->֫(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ljava/lang/String;
+
+    invoke-interface {p1, v0, v2, v3}, Ll/ۘ۟۬;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    goto :goto_41
+
+    :cond_75
+    invoke-virtual {p0}, Ll/ۖܿۡ;->readInt()I
+
+    move-result v0
+
+    invoke-virtual {v1, v0}, Ll/ܰۗۚ;->֫(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    invoke-virtual {p0}, Ll/ۖܿۡ;->readInt()I
+
+    move-result v2
+
+    invoke-virtual {v1, v2}, Ll/ܰۗۚ;->֫(I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/String;
+
+    invoke-virtual {p0}, Ll/ۖܿۡ;->readInt()I
+
+    move-result v3
+
+    invoke-virtual {v1, v3}, Ll/ܰۗۚ;->֫(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ljava/lang/String;
+
+    invoke-interface {p1, v0, v2, v3}, Ll/ۘ۟۬;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    goto :goto_41
+
+    :cond_97
+    invoke-virtual {p0}, Ll/ۖܿۡ;->readInt()I
+
+    move-result v0
+
+    invoke-virtual {v1, v0}, Ll/ܰۗۚ;->֫(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    invoke-virtual {p0}, Ll/ۖܿۡ;->readInt()I
+
+    move-result v2
+
+    invoke-virtual {v1, v2}, Ll/ܰۗۚ;->֫(I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/String;
+
+    invoke-interface {p1, v0, v2}, Ll/ۘ۟۬;->֫(Ljava/lang/String;Ljava/lang/String;)V
+
+    goto :goto_41
+
+    :cond_af
+    return-void
+
+    :cond_b0
+    new-instance p0, Ljava/io/IOException;
+
+    const-string p1, "Bad mapping file"
+
+    invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method

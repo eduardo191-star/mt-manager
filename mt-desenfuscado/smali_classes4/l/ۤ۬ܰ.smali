@@ -1,0 +1,141 @@
+.class public final Ll/ۤ۬ܰ;
+.super Ll/ۚۢܰ;
+.source "09F6"
+
+
+# instance fields
+.field public final ܶ:Ll/ۢۢܰ;
+
+.field public final ᩵:Ll/᩶ۖܰ;
+
+
+# direct methods
+.method public constructor <init>(Ll/᩵ۢܰ;Ll/ۢۢܰ;JJLl/᩶ۖܰ;I)V
+    .registers 19
+
+    move-object v9, p0
+
+    sget-object v3, Ll/᩻ۢܰ;->ܿ֫:Ll/᩻ۢܰ;
+
+    invoke-virtual/range {p7 .. p7}, Ll/᩶ۖܰ;->֫()I
+
+    move-result v0
+
+    move/from16 v1, p8
+
+    invoke-static {v1, v0}, Ljava/lang/Math;->min(II)I
+
+    move-result v8
+
+    const/16 v1, 0x31
+
+    move-object v0, p0
+
+    move-object v2, p1
+
+    move-wide v4, p3
+
+    move-wide v6, p5
+
+    invoke-direct/range {v0 .. v8}, Ll/ۚۢܰ;-><init>(ILl/᩵ۢܰ;Ll/᩻ۢܰ;JJI)V
+
+    move-object v0, p2
+
+    iput-object v0, v9, Ll/ۤ۬ܰ;->ܶ:Ll/ۢۢܰ;
+
+    move-object/from16 v0, p7
+
+    iput-object v0, v9, Ll/ۤ۬ܰ;->᩵:Ll/᩶ۖܰ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ۟(Ll/ᩳ᩻ܰ;)V
+    .registers 9
+
+    iget v0, p0, Ll/ۜۢܰ;->۟:I
+
+    invoke-virtual {p1, v0}, Ll/ۢܰܰ;->֨(I)V
+
+    const/16 v0, 0x70
+
+    invoke-virtual {p1, v0}, Ll/ۢܰܰ;->֨(I)V
+
+    invoke-virtual {p0}, Ll/ۚۢܰ;->ܿ()I
+
+    move-result v0
+
+    int-to-long v0, v0
+
+    invoke-virtual {p1, v0, v1}, Ll/ۢܰܰ;->֨(J)V
+
+    iget-object v0, p0, Ll/ۤ۬ܰ;->᩵:Ll/᩶ۖܰ;
+
+    invoke-virtual {v0}, Ll/ܽۖܰ;->ۡ()J
+
+    move-result-wide v1
+
+    invoke-virtual {p1, v1, v2}, Ll/ۢܰܰ;->ۡ(J)V
+
+    iget-object v1, p0, Ll/ۤ۬ܰ;->ܶ:Ll/ۢۢܰ;
+
+    invoke-virtual {v1, p1}, Ll/ۢۢܰ;->֫(Ll/ᩳ᩻ܰ;)V
+
+    const-wide/16 v1, 0x0
+
+    invoke-virtual {p1, v1, v2}, Ll/ۢܰܰ;->֨(J)V
+
+    invoke-virtual {v0}, Ll/᩶ۖܰ;->֫()I
+
+    move-result v3
+
+    invoke-virtual {p0}, Ll/ۚۢܰ;->ܿ()I
+
+    move-result v4
+
+    sub-int/2addr v3, v4
+
+    const/4 v4, 0x0
+
+    invoke-static {v4, v3}, Ljava/lang/Math;->max(II)I
+
+    move-result v3
+
+    int-to-long v5, v3
+
+    invoke-virtual {p1, v5, v6}, Ll/ۢܰܰ;->֨(J)V
+
+    invoke-virtual {p1, v4}, Ll/ۢܰܰ;->֨(I)V
+
+    invoke-virtual {p1, v4}, Ll/ۢܰܰ;->֨(I)V
+
+    invoke-virtual {p1, v1, v2}, Ll/ۢܰܰ;->֨(J)V
+
+    invoke-virtual {p0}, Ll/֫᩸ܰ;->֨()Ll/ܳ᩻ܰ;
+
+    move-result-object v1
+
+    check-cast v1, Ll/ᩴۢܰ;
+
+    invoke-virtual {v1}, Ll/ᩴۢܰ;->۟()I
+
+    move-result v1
+
+    invoke-virtual {v0, p1, v1}, Ll/ܽۖܰ;->֫(Ll/ᩳ᩻ܰ;I)V
+
+    return-void
+.end method
+
+.method public final ۡ()I
+    .registers 2
+
+    invoke-virtual {p0}, Ll/ۚۢܰ;->ܿ()I
+
+    move-result v0
+
+    add-int/lit8 v0, v0, 0x70
+
+    return v0
+.end method

@@ -1,0 +1,25 @@
+.class public final Ll/۫ܺۚ;
+.super Ll/ܶܺۚ;
+.source "G1JT"
+
+
+# instance fields
+.field public accessFlags:I
+
+.field public artMethod:J
+
+.field public declaringClass:Ll/ܿܺۚ;
+
+.field public declaringClassOfOverriddenMethod:Ll/ܿܺۚ;
+
+.field public parameters:[Ljava/lang/Object;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ll/ܶܺۚ;-><init>()V
+
+    return-void
+.end method

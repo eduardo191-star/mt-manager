@@ -1,0 +1,18 @@
+.class public abstract Ll/᩸ᩳۖ;
+.super Ll/۬ᩳۖ;
+.source "VAXO"
+
+
+# virtual methods
+.method public ֫(JLl/֡ᩳۖ;)V
+    .registers 5
+
+    sget-object v0, Ll/ۡᩳۖ;->ܺ:Ll/ۡᩳۖ;
+
+    invoke-virtual {v0, p1, p2, p3}, Ll/᩻ᩳۖ;->֨(JLl/֡ᩳۖ;)V
+
+    return-void
+.end method
+
+.method public abstract ᩴ()Ljava/lang/Thread;
+.end method

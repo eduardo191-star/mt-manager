@@ -1,0 +1,71 @@
+.class public final synthetic Ll/ۚۡܶ;
+.super Ljava/lang/Object;
+.source "J4L7"
+
+# interfaces
+.implements Ljava/util/function/Supplier;
+
+
+# instance fields
+.field public final synthetic ᩹:I
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .registers 2
+
+    iput p1, p0, Ll/ۚۡܶ;->᩹:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final get()Ljava/lang/Object;
+    .registers 3
+
+    iget v0, p0, Ll/ۚۡܶ;->᩹:I
+
+    packed-switch v0, :pswitch_data_1c
+
+    sget-object v0, Ll/᩵۫۬;->֨:[C
+
+    goto :goto_d
+
+    :pswitch_8
+    invoke-static {}, Ll/֡۬ۡ;->۟()Ll/ܰ۬ۡ;
+
+    move-result-object v0
+
+    return-object v0
+
+    :goto_d
+    :try_start_d
+    const-string v0, "SHA-384"
+
+    invoke-static {v0}, Ljava/security/MessageDigest;->getInstance(Ljava/lang/String;)Ljava/security/MessageDigest;
+
+    move-result-object v0
+    :try_end_13
+    .catch Ljava/security/NoSuchAlgorithmException; {:try_start_d .. :try_end_13} :catch_14
+
+    return-object v0
+
+    :catch_14
+    move-exception v0
+
+    new-instance v1, Ljava/lang/RuntimeException;
+
+    invoke-direct {v1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw v1
+
+    nop
+
+    :pswitch_data_1c
+    .packed-switch 0x0
+        :pswitch_8
+    .end packed-switch
+.end method

@@ -1,0 +1,256 @@
+.class public abstract Ll/ۗ᩺᩺;
+.super Ljava/lang/Object;
+.source "S4VX"
+
+
+# static fields
+.field public static final ֨:Ll/ۗ᩺᩺;
+
+.field public static final ۡ:Ll/ۗ᩺᩺;
+
+
+# instance fields
+.field public final ֫:Z
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 2
+
+    new-instance v0, Ll/ۛ᩺᩺;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1}, Ll/ۗ᩺᩺;-><init>(Z)V
+
+    sput-object v0, Ll/ۗ᩺᩺;->֨:Ll/ۗ᩺᩺;
+
+    new-instance v0, Ll/᩹᩺᩺;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Ll/ۗ᩺᩺;-><init>(Z)V
+
+    sput-object v0, Ll/ۗ᩺᩺;->ۡ:Ll/ۗ᩺᩺;
+
+    return-void
+.end method
+
+.method public constructor <init>(Z)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-boolean p1, p0, Ll/ۗ᩺᩺;->֫:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨(Ljava/lang/CharSequence;Ljava/lang/String;)Z
+    .registers 6
+
+    const/4 v0, 0x0
+
+    if-eqz p2, :cond_18
+
+    if-nez p1, :cond_6
+
+    goto :goto_18
+
+    :cond_6
+    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
+
+    move-result v1
+
+    invoke-virtual {p2}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    if-le v1, v2, :cond_11
+
+    goto :goto_1c
+
+    :cond_11
+    iget-boolean v2, p0, Ll/ۗ᩺᩺;->֫:Z
+
+    invoke-static {v0, v1, p2, p1, v2}, Ll/᩸᩺᩺;->֫(IILjava/lang/CharSequence;Ljava/lang/CharSequence;Z)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_18
+    :goto_18
+    if-ne p2, p1, :cond_1c
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_1c
+    :goto_1c
+    return v0
+.end method
+
+.method public abstract ֫(Ljava/lang/CharSequence;Ljava/lang/CharSequence;I)I
+.end method
+
+.method public final ֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .registers 11
+
+    invoke-static {p1}, Ll/ۜ᩺᩺;->֫(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_57
+
+    invoke-static {p2}, Ll/ۜ᩺᩺;->֫(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_57
+
+    if-eqz p3, :cond_57
+
+    iget-boolean v0, p0, Ll/ۗ᩺᩺;->֫:Z
+
+    if-eqz v0, :cond_16
+
+    invoke-virtual {p2}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
+    move-result-object p2
+
+    :cond_16
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, p1, p2, v0}, Ll/ۗ᩺᩺;->֫(Ljava/lang/CharSequence;Ljava/lang/CharSequence;I)I
+
+    move-result v1
+
+    const/4 v2, -0x1
+
+    if-ne v1, v2, :cond_1f
+
+    goto :goto_57
+
+    :cond_1f
+    invoke-virtual {p2}, Ljava/lang/String;->length()I
+
+    move-result v3
+
+    invoke-virtual {p3}, Ljava/lang/String;->length()I
+
+    move-result v4
+
+    sub-int/2addr v4, v3
+
+    invoke-static {v4, v0}, Ljava/lang/Math;->max(II)I
+
+    move-result v4
+
+    mul-int/lit8 v4, v4, 0x10
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result v6
+
+    add-int/2addr v6, v4
+
+    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(I)V
+
+    const/4 v4, -0x1
+
+    :goto_39
+    if-eq v1, v2, :cond_4c
+
+    invoke-virtual {v5, p1, v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/CharSequence;II)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    add-int v0, v1, v3
+
+    add-int/2addr v4, v2
+
+    if-nez v4, :cond_47
+
+    goto :goto_4c
+
+    :cond_47
+    invoke-virtual {p0, p1, p2, v0}, Ll/ۗ᩺᩺;->֫(Ljava/lang/CharSequence;Ljava/lang/CharSequence;I)I
+
+    move-result v1
+
+    goto :goto_39
+
+    :cond_4c
+    :goto_4c
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result p2
+
+    invoke-virtual {v5, p1, v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/CharSequence;II)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    :cond_57
+    :goto_57
+    return-object p1
+.end method
+
+.method public final ֫(Ljava/lang/CharSequence;Ljava/lang/String;)Z
+    .registers 6
+
+    if-eqz p2, :cond_1c
+
+    if-nez p1, :cond_5
+
+    goto :goto_1c
+
+    :cond_5
+    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
+
+    move-result v0
+
+    invoke-virtual {p2}, Ljava/lang/String;->length()I
+
+    move-result v1
+
+    if-le v0, v1, :cond_10
+
+    goto :goto_20
+
+    :cond_10
+    invoke-virtual {p2}, Ljava/lang/String;->length()I
+
+    move-result v1
+
+    sub-int/2addr v1, v0
+
+    iget-boolean v2, p0, Ll/ۗ᩺᩺;->֫:Z
+
+    invoke-static {v1, v0, p2, p1, v2}, Ll/᩸᩺᩺;->֫(IILjava/lang/CharSequence;Ljava/lang/CharSequence;Z)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_1c
+    :goto_1c
+    if-ne p2, p1, :cond_20
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_20
+    :goto_20
+    const/4 p1, 0x0
+
+    return p1
+.end method

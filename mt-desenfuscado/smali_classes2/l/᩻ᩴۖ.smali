@@ -1,0 +1,19 @@
+.class public final Ll/᩻ᩴۖ;
+.super Ll/ۖᩴۖ;
+.source "A9TJ"
+
+
+# static fields
+.field public static final serialVersionUID:J = 0x42561742c886960L
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    const-string v0, "Unexpectedly reached end of file"
+
+    invoke-direct {p0, v0}, Ll/ۖᩴۖ;-><init>(Ljava/lang/String;)V
+
+    return-void
+.end method

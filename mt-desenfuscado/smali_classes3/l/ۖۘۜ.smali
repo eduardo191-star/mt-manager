@@ -1,0 +1,53 @@
+.class public final Ll/ۖۘۜ;
+.super Ll/ۜ᩹ۜ;
+.source "X43L"
+
+
+# instance fields
+.field public ۙ:Ll/ۜ᩹ۜ;
+
+
+# virtual methods
+.method public final ֨()I
+    .registers 2
+
+    iget-object v0, p0, Ll/ۖۘۜ;->ۙ:Ll/ۜ᩹ۜ;
+
+    invoke-virtual {v0}, Ll/ۜ᩹ۜ;->֨()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final ֫(Ljava/util/function/Predicate;Ll/ܳ᩹ۜ;)Ljava/lang/Iterable;
+    .registers 5
+
+    iget-object v0, p0, Ll/ۖۘۜ;->ۙ:Ll/ۜ᩹ۜ;
+
+    new-instance v1, Ll/᩸ۘۜ;
+
+    invoke-direct {v1, p1}, Ll/᩸ۘۜ;-><init>(Ljava/util/function/Predicate;)V
+
+    invoke-virtual {v0, v1, p2}, Ll/ۜ᩹ۜ;->֫(Ljava/util/function/Predicate;Ll/ܳ᩹ۜ;)Ljava/lang/Iterable;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(Ll/ۙۘۛ;Ljava/util/function/Predicate;Ll/ܳ᩹ۜ;)Ljava/lang/Iterable;
+    .registers 6
+
+    iget-object v0, p0, Ll/ۖۘۜ;->ۙ:Ll/ۜ᩹ۜ;
+
+    new-instance v1, Ll/᩸ۘۜ;
+
+    invoke-direct {v1, p2}, Ll/᩸ۘۜ;-><init>(Ljava/util/function/Predicate;)V
+
+    invoke-virtual {v0, p1, v1, p3}, Ll/ۜ᩹ۜ;->֫(Ll/ۙۘۛ;Ljava/util/function/Predicate;Ll/ܳ᩹ۜ;)Ljava/lang/Iterable;
+
+    move-result-object p1
+
+    return-object p1
+.end method

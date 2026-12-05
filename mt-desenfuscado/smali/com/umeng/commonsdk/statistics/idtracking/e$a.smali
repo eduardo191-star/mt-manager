@@ -1,0 +1,275 @@
+.class public Lcom/umeng/commonsdk/statistics/idtracking/e$a;
+.super Ljava/lang/Object;
+.source "V4QJ"
+
+
+# instance fields
+.field public a:Landroid/content/Context;
+
+.field public b:Ljava/util/Set;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/util/HashSet;
+
+    invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
+
+    iput-object v0, p0, Lcom/umeng/commonsdk/statistics/idtracking/e$a;->b:Ljava/util/Set;
+
+    iput-object p1, p0, Lcom/umeng/commonsdk/statistics/idtracking/e$a;->a:Landroid/content/Context;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public declared-synchronized a()V
+    .registers 5
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-object v1, p0, Lcom/umeng/commonsdk/statistics/idtracking/e$a;->b:Ljava/util/Set;
+
+    invoke-interface {v1}, Ljava/util/Set;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_4a
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object v2, p0, Lcom/umeng/commonsdk/statistics/idtracking/e$a;->b:Ljava/util/Set;
+
+    invoke-interface {v2}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :goto_15
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_2a
+
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ljava/lang/String;
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const/16 v3, 0x2c
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    goto :goto_15
+
+    :cond_2a
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->length()I
+
+    move-result v2
+
+    add-int/lit8 v2, v2, -0x1
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->deleteCharAt(I)Ljava/lang/StringBuilder;
+
+    iget-object v2, p0, Lcom/umeng/commonsdk/statistics/idtracking/e$a;->a:Landroid/content/Context;
+
+    invoke-static {v2}, Lcom/umeng/commonsdk/statistics/internal/PreferenceWrapper;->getDefault(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v2
+
+    invoke-interface {v2}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v2
+
+    const-string v3, "invld_id"
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-interface {v2, v3, v1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Landroid/content/SharedPreferences$Editor;->commit()Z
+    :try_end_4a
+    .catchall {:try_start_2 .. :try_end_4a} :catchall_4c
+
+    :cond_4a
+    monitor-exit v0
+
+    return-void
+
+    :catchall_4c
+    move-exception v1
+
+    :try_start_4d
+    monitor-exit v0
+    :try_end_4e
+    .catchall {:try_start_4d .. :try_end_4e} :catchall_4c
+
+    throw v1
+.end method
+
+.method public declared-synchronized a(Ljava/lang/String;)Z
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-object v1, p0, Lcom/umeng/commonsdk/statistics/idtracking/e$a;->b:Ljava/util/Set;
+
+    invoke-interface {v1, p1}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result p1
+    :try_end_8
+    .catchall {:try_start_2 .. :try_end_8} :catchall_c
+
+    xor-int/lit8 p1, p1, 0x1
+
+    monitor-exit v0
+
+    return p1
+
+    :catchall_c
+    move-exception p1
+
+    :try_start_d
+    monitor-exit v0
+    :try_end_e
+    .catchall {:try_start_d .. :try_end_e} :catchall_c
+
+    throw p1
+.end method
+
+.method public declared-synchronized b()V
+    .registers 7
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-object v1, p0, Lcom/umeng/commonsdk/statistics/idtracking/e$a;->a:Landroid/content/Context;
+
+    invoke-static {v1}, Lcom/umeng/commonsdk/statistics/internal/PreferenceWrapper;->getDefault(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v1
+
+    const-string v2, "invld_id"
+
+    const/4 v3, 0x0
+
+    invoke-interface {v1, v2, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_31
+
+    const-string v2, ","
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_31
+
+    array-length v2, v1
+
+    const/4 v3, 0x0
+
+    :goto_1f
+    if-ge v3, v2, :cond_31
+
+    aget-object v4, v1, v3
+
+    invoke-static {v4}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_2e
+
+    iget-object v5, p0, Lcom/umeng/commonsdk/statistics/idtracking/e$a;->b:Ljava/util/Set;
+
+    invoke-interface {v5, v4}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
+    :try_end_2e
+    .catchall {:try_start_2 .. :try_end_2e} :catchall_33
+
+    :cond_2e
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_1f
+
+    :cond_31
+    monitor-exit v0
+
+    return-void
+
+    :catchall_33
+    move-exception v1
+
+    :try_start_34
+    monitor-exit v0
+    :try_end_35
+    .catchall {:try_start_34 .. :try_end_35} :catchall_33
+
+    throw v1
+.end method
+
+.method public declared-synchronized b(Ljava/lang/String;)V
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-object v1, p0, Lcom/umeng/commonsdk/statistics/idtracking/e$a;->b:Ljava/util/Set;
+
+    invoke-interface {v1, p1}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
+    :try_end_7
+    .catchall {:try_start_2 .. :try_end_7} :catchall_9
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_9
+    move-exception p1
+
+    :try_start_a
+    monitor-exit v0
+    :try_end_b
+    .catchall {:try_start_a .. :try_end_b} :catchall_9
+
+    throw p1
+.end method
+
+.method public c(Ljava/lang/String;)V
+    .registers 3
+
+    iget-object v0, p0, Lcom/umeng/commonsdk/statistics/idtracking/e$a;->b:Ljava/util/Set;
+
+    invoke-interface {v0, p1}, Ljava/util/Set;->remove(Ljava/lang/Object;)Z
+
+    return-void
+.end method

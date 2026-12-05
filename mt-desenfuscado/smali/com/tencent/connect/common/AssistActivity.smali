@@ -1,0 +1,1733 @@
+.class public Lcom/tencent/connect/common/AssistActivity;
+.super Landroid/app/Activity;
+.source "51RR"
+
+
+# instance fields
+.field public ۗ:Landroid/os/Handler;
+
+.field public ۘ:Z
+
+.field public ۠:Ll/֡֫᩻;
+
+.field public ۧ:Ll/᩺֫᩻;
+
+.field public ܽ:Ljava/lang/String;
+
+.field public final ᩴ:Ljava/lang/String;
+
+.field public ᩶:Z
+
+.field public ᩹:Z
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 3
+
+    invoke-direct {p0}, Landroid/app/Activity;-><init>()V
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "openSDK_LOG.AssistActivity_"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/tencent/connect/common/AssistActivity;->ᩴ:Ljava/lang/String;
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Lcom/tencent/connect/common/AssistActivity;->᩶:Z
+
+    iput-boolean v0, p0, Lcom/tencent/connect/common/AssistActivity;->᩹:Z
+
+    new-instance v0, Ll/֡֫᩻;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Ll/֡֫᩻;-><init>(I)V
+
+    iput-object v0, p0, Lcom/tencent/connect/common/AssistActivity;->۠:Ll/֡֫᩻;
+
+    new-instance v0, Ll/᩻֫᩻;
+
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    move-result-object v1
+
+    invoke-direct {v0, p0, v1}, Ll/᩻֫᩻;-><init>(Lcom/tencent/connect/common/AssistActivity;Landroid/os/Looper;)V
+
+    iput-object v0, p0, Lcom/tencent/connect/common/AssistActivity;->ۗ:Landroid/os/Handler;
+
+    return-void
+.end method
+
+.method public static synthetic ֫(Lcom/tencent/connect/common/AssistActivity;)Ljava/lang/String;
+    .registers 1
+
+    iget-object p0, p0, Lcom/tencent/connect/common/AssistActivity;->ᩴ:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method private ֫(Landroid/content/Intent;Z)V
+    .registers 5
+
+    sget-object v0, Ll/ۜ֫᩻;->֨:Ljava/lang/String;
+
+    invoke-virtual {p1, v0}, Landroid/content/Intent;->getBundleExtra(Ljava/lang/String;)Landroid/os/Bundle;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_24
+
+    if-eqz p2, :cond_d
+
+    const-string p2, "0"
+
+    goto :goto_f
+
+    :cond_d
+    const-string p2, "1"
+
+    :goto_f
+    const-string v1, "result"
+
+    invoke-virtual {v0, v1, p2}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
+    sget-object p2, Ll/ۜ֫᩻;->ۡ:Ljava/lang/String;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p1, p2, v1}, Landroid/content/Intent;->getBooleanExtra(Ljava/lang/String;Z)Z
+
+    move-result p1
+
+    invoke-static {}, Ll/᩸֨᩻;->֨()Ll/᩸֨᩻;
+
+    move-result-object p2
+
+    iget-object v1, p0, Lcom/tencent/connect/common/AssistActivity;->ܽ:Ljava/lang/String;
+
+    invoke-virtual {p2, v0, v1, p1}, Ll/᩸֨᩻;->֫(Landroid/os/Bundle;Ljava/lang/String;Z)V
+
+    :cond_24
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onActivityResult(IILandroid/content/Intent;)V
+    .registers 12
+
+    const-string v0, " | resultCode: "
+
+    const-string v1, "data = null ? "
+
+    const-string v2, "--onActivityResult--requestCode: "
+
+    invoke-static {v2, p1, v0, v1, p2}, Ll/۠ۖۙ;->֫(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;I)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    if-nez p3, :cond_f
+
+    const/4 v2, 0x1
+
+    goto :goto_10
+
+    :cond_f
+    const/4 v2, 0x0
+
+    :goto_10
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v2, p0, Lcom/tencent/connect/common/AssistActivity;->ᩴ:Ljava/lang/String;
+
+    invoke-static {v2, v0}, Ll/ۗ֨᩻;->ۡ(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-super {p0, p1, p2, p3}, Landroid/app/Activity;->onActivityResult(IILandroid/content/Intent;)V
+
+    if-nez p1, :cond_23
+
+    goto/16 :goto_12d
+
+    :cond_23
+    invoke-static {p0}, Ll/ܰ֫᩻;->֫(Lcom/tencent/connect/common/AssistActivity;)Z
+
+    move-result p2
+
+    if-eqz p2, :cond_42
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string p2, "onActivityResult callPack: "
+
+    invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Landroid/app/Activity;->getCallingPackage()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {v2, p1}, Ll/ۗ֨᩻;->֨(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+
+    return-void
+
+    :cond_42
+    if-eqz p3, :cond_4b
+
+    const-string p2, "key_action"
+
+    const-string v0, "action_login"
+
+    invoke-virtual {p3, p2, v0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    :cond_4b
+    if-nez p3, :cond_4f
+
+    const/4 p2, 0x0
+
+    goto :goto_53
+
+    :cond_4f
+    invoke-virtual {p3}, Landroid/content/Intent;->getExtras()Landroid/os/Bundle;
+
+    move-result-object p2
+
+    :goto_53
+    const-string p3, ""
+
+    if-nez p2, :cond_73
+
+    const-string p2, "--setResultData--bundle is null, setResult ACTIVITY_CANCEL"
+
+    invoke-static {v2, p2}, Ll/ۗ֨᩻;->ۙ(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {p0, v1}, Landroid/app/Activity;->setResult(I)V
+
+    const/16 p2, 0x2b5d
+
+    if-ne p1, p2, :cond_10d
+
+    invoke-static {}, Ll/۬֨᩻;->֫()Ll/۬֨᩻;
+
+    move-result-object p1
+
+    iget-object p2, p0, Lcom/tencent/connect/common/AssistActivity;->ܽ:Ljava/lang/String;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const-string p1, "2"
+
+    invoke-static {p3, p2, p1}, Ll/۬֨᩻;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    goto/16 :goto_10d
+
+    :cond_73
+    :try_start_73
+    const-string p1, "key_response"
+
+    invoke-virtual {p2, p1}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v0, "--setResultDataForLogin-- "
+
+    invoke-static {v2, v0}, Ll/ۗ֨᩻;->֫(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v0, Landroid/content/Intent;
+
+    invoke-direct {v0}, Landroid/content/Intent;-><init>()V
+
+    invoke-virtual {v0, p2}, Landroid/content/Intent;->putExtras(Landroid/os/Bundle;)Landroid/content/Intent;
+
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result p2
+
+    const/4 v3, -0x1
+
+    if-nez p2, :cond_f9
+
+    new-instance p2, Lorg/json/JSONObject;
+
+    invoke-direct {p2, p1}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
+
+    const-string p1, "openid"
+
+    invoke-virtual {p2, p1}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v4, "access_token"
+
+    invoke-virtual {p2, v4}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    const-string v5, "proxy_code"
+
+    invoke-virtual {p2, v5}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    const-string v6, "proxy_expires_in"
+
+    invoke-virtual {p2, v6}, Lorg/json/JSONObject;->optLong(Ljava/lang/String;)J
+
+    move-result-wide v6
+
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result p2
+
+    if-nez p2, :cond_cd
+
+    invoke-static {v4}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result p2
+
+    if-nez p2, :cond_cd
+
+    const-string p2, "--setResultData--openid and token not empty, setResult ACTIVITY_OK"
+
+    invoke-static {v2, p2}, Ll/ۗ֨᩻;->ۡ(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {p0, v3, v0}, Landroid/app/Activity;->setResult(ILandroid/content/Intent;)V
+
+    invoke-static {}, Ll/۬֨᩻;->֫()Ll/۬֨᩻;
+
+    move-result-object p2
+
+    iget-object p3, p0, Lcom/tencent/connect/common/AssistActivity;->ܽ:Ljava/lang/String;
+
+    const-string v0, "0"
+
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {p1, p3, v0}, Ll/۬֨᩻;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    goto :goto_10d
+
+    :cond_cd
+    invoke-static {v5}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_e2
+
+    const-wide/16 p1, 0x0
+
+    cmp-long v4, v6, p1
+
+    if-eqz v4, :cond_e2
+
+    const-string p1, "--setResultData--proxy_code and proxy_expires_in are valid"
+
+    invoke-static {v2, p1}, Ll/ۗ֨᩻;->ۡ(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {p0, v3, v0}, Landroid/app/Activity;->setResult(ILandroid/content/Intent;)V
+
+    goto :goto_10d
+
+    :cond_e2
+    const-string p1, "--setResultData--openid or token is empty, setResult ACTIVITY_CANCEL"
+
+    invoke-static {v2, p1}, Ll/ۗ֨᩻;->ۙ(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {p0, v1, v0}, Landroid/app/Activity;->setResult(ILandroid/content/Intent;)V
+
+    invoke-static {}, Ll/۬֨᩻;->֫()Ll/۬֨᩻;
+
+    move-result-object p1
+
+    iget-object p2, p0, Lcom/tencent/connect/common/AssistActivity;->ܽ:Ljava/lang/String;
+
+    const-string v0, "1"
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {p3, p2, v0}, Ll/۬֨᩻;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    goto :goto_10d
+
+    :cond_f9
+    const-string p1, "--setResultData--response is empty, setResult ACTIVITY_OK"
+
+    invoke-static {v2, p1}, Ll/ۗ֨᩻;->ۙ(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {p0, v3, v0}, Landroid/app/Activity;->setResult(ILandroid/content/Intent;)V
+    :try_end_101
+    .catch Ljava/lang/Exception; {:try_start_73 .. :try_end_101} :catch_102
+
+    goto :goto_10d
+
+    :catch_102
+    move-exception p1
+
+    const-string p2, "--setResultData--parse response failed"
+
+    invoke-static {v2, p2}, Ll/ۗ֨᩻;->֨(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string p2, "--setResultData--parse response exception"
+
+    invoke-static {v2, p2, p1}, Ll/ۗ֨᩻;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    :cond_10d
+    :goto_10d
+    iget-boolean p1, p0, Lcom/tencent/connect/common/AssistActivity;->ۘ:Z
+
+    if-nez p1, :cond_11a
+
+    const-string p1, "onActivityResult finish immediate"
+
+    invoke-static {v2, p1}, Ll/ۗ֨᩻;->ۡ(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+
+    goto :goto_12d
+
+    :cond_11a
+    new-instance p1, Landroid/os/Handler;
+
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    new-instance p2, Ll/ۖ֫᩻;
+
+    invoke-direct {p2, p0}, Ll/ۖ֫᩻;-><init>(Lcom/tencent/connect/common/AssistActivity;)V
+
+    const-wide/16 v0, 0xc8
+
+    invoke-virtual {p1, p2, v0, v1}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    :goto_12d
+    return-void
+.end method
+
+.method public final onCreate(Landroid/os/Bundle;)V
+    .registers 31
+
+    move-object/from16 v8, p0
+
+    move-object/from16 v0, p1
+
+    const-string v9, "--onCreate--startActException"
+
+    const-string v10, "--onCreate--startActivity exception, ActivityNotFoundException : "
+
+    const-string v11, "--onCreate--startActivity exception: "
+
+    invoke-virtual/range {p0 .. p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
+
+    move-result-object v1
+
+    const/high16 v2, 0x4000000
+
+    invoke-virtual {v1, v2}, Landroid/view/Window;->addFlags(I)V
+
+    const/4 v12, 0x1
+
+    invoke-virtual {v8, v12}, Landroid/app/Activity;->requestWindowFeature(I)Z
+
+    invoke-static/range {p0 .. p0}, Ll/֨ۡ᩻;->֫(Lcom/tencent/connect/common/AssistActivity;)V
+
+    invoke-super/range {p0 .. p1}, Landroid/app/Activity;->onCreate(Landroid/os/Bundle;)V
+
+    iget-object v1, v8, Lcom/tencent/connect/common/AssistActivity;->۠:Ll/֡֫᩻;
+
+    const/4 v13, 0x0
+
+    invoke-virtual {v1, v13}, Ll/֡֫᩻;->֫(I)V
+
+    invoke-static/range {p0 .. p0}, Ll/ܰ֫᩻;->֫(Lcom/tencent/connect/common/AssistActivity;)Z
+
+    move-result v1
+
+    iget-object v14, v8, Lcom/tencent/connect/common/AssistActivity;->ᩴ:Ljava/lang/String;
+
+    if-eqz v1, :cond_44
+
+    invoke-virtual/range {p0 .. p0}, Landroid/app/Activity;->getCallingPackage()Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "--onCreate-- callPack: "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v14, v0}, Ll/ۗ֨᩻;->֨(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual/range {p0 .. p0}, Landroid/app/Activity;->finish()V
+
+    return-void
+
+    :cond_44
+    invoke-virtual/range {p0 .. p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+
+    move-result-object v1
+
+    sget-object v2, Ll/ۜ֫᩻;->۟:Ljava/lang/String;
+
+    invoke-virtual {v1, v2, v13}, Landroid/content/Intent;->getBooleanExtra(Ljava/lang/String;Z)Z
+
+    move-result v1
+
+    iput-boolean v1, v8, Lcom/tencent/connect/common/AssistActivity;->ۘ:Z
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "--onCreate-- mRestoreLandscape="
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-boolean v2, v8, Lcom/tencent/connect/common/AssistActivity;->ۘ:Z
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v14, v1}, Ll/ۗ֨᩻;->ۡ(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual/range {p0 .. p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+
+    move-result-object v1
+
+    if-nez v1, :cond_71
+
+    const-string v1, "-->onCreate--getIntent() returns null"
+
+    invoke-static {v14, v1}, Ll/ۗ֨᩻;->֨(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual/range {p0 .. p0}, Landroid/app/Activity;->finish()V
+
+    :cond_71
+    invoke-virtual/range {p0 .. p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+
+    move-result-object v1
+
+    const-string v2, "openSDK_LOG.AssistActivity.ExtraIntent"
+
+    invoke-virtual {v1, v2}, Landroid/content/Intent;->getParcelableExtra(Ljava/lang/String;)Landroid/os/Parcelable;
+
+    move-result-object v1
+
+    move-object v15, v1
+
+    check-cast v15, Landroid/content/Intent;
+
+    if-nez v15, :cond_83
+
+    const/4 v1, 0x0
+
+    const/4 v7, 0x0
+
+    goto :goto_8a
+
+    :cond_83
+    const-string v1, "key_request_code"
+
+    invoke-virtual {v15, v1, v13}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
+
+    move-result v1
+
+    move v7, v1
+
+    :goto_8a
+    const-string v6, ""
+
+    if-nez v15, :cond_90
+
+    move-object v1, v6
+
+    goto :goto_96
+
+    :cond_90
+    const-string v1, "appid"
+
+    invoke-virtual {v15, v1}, Landroid/content/Intent;->getStringExtra(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    :goto_96
+    iput-object v1, v8, Lcom/tencent/connect/common/AssistActivity;->ܽ:Ljava/lang/String;
+
+    invoke-virtual/range {p0 .. p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+
+    move-result-object v1
+
+    const-string v2, "h5_share_data"
+
+    invoke-virtual {v1, v2}, Landroid/content/Intent;->getBundleExtra(Ljava/lang/String;)Landroid/os/Bundle;
+
+    move-result-object v1
+
+    if-eqz v0, :cond_b4
+
+    const-string v2, "RESTART_FLAG"
+
+    invoke-virtual {v0, v2}, Landroid/os/Bundle;->getBoolean(Ljava/lang/String;)Z
+
+    move-result v2
+
+    iput-boolean v2, v8, Lcom/tencent/connect/common/AssistActivity;->᩶:Z
+
+    const-string v2, "RESUME_FLAG"
+
+    invoke-virtual {v0, v2, v13}, Landroid/os/Bundle;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    iput-boolean v0, v8, Lcom/tencent/connect/common/AssistActivity;->᩹:Z
+
+    :cond_b4
+    iget-boolean v0, v8, Lcom/tencent/connect/common/AssistActivity;->᩶:Z
+
+    if-nez v0, :cond_28c
+
+    if-nez v1, :cond_1d4
+
+    invoke-virtual/range {p0 .. p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+
+    move-result-object v0
+
+    const-string v1, "key_extra_pending_intent"
+
+    invoke-virtual {v0, v1}, Landroid/content/Intent;->getParcelableExtra(Ljava/lang/String;)Landroid/os/Parcelable;
+
+    move-result-object v0
+
+    move-object v1, v0
+
+    check-cast v1, Landroid/app/PendingIntent;
+
+    if-eqz v15, :cond_1ad
+
+    if-eqz v1, :cond_1ad
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v2, "--onCreate--activityIntent not null, will start activity, reqcode = "
+
+    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v14, v0}, Ll/ۗ֨᩻;->ۡ(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v0, "com.tencent.tauth.opensdk.SHARE_SUCCESS_AND_STAY_QQ_"
+
+    :try_start_de
+    invoke-virtual {v15}, Landroid/content/Intent;->getData()Landroid/net/Uri;
+
+    move-result-object v2
+
+    if-nez v2, :cond_e5
+
+    goto :goto_120
+
+    :cond_e5
+    const-string v3, "share_id"
+
+    invoke-virtual {v2, v3}, Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v2, Landroid/content/IntentFilter;
+
+    invoke-direct {v2, v0}, Landroid/content/IntentFilter;-><init>(Ljava/lang/String;)V
+
+    iget-object v0, v8, Lcom/tencent/connect/common/AssistActivity;->ۧ:Ll/᩺֫᩻;
+
+    if-nez v0, :cond_107
+
+    new-instance v0, Ll/᩺֫᩻;
+
+    invoke-direct {v0, v8}, Ll/᩺֫᩻;-><init>(Lcom/tencent/connect/common/AssistActivity;)V
+
+    iput-object v0, v8, Lcom/tencent/connect/common/AssistActivity;->ۧ:Ll/᩺֫᩻;
+
+    :cond_107
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v3, 0x21
+
+    if-lt v0, v3, :cond_114
+
+    iget-object v0, v8, Lcom/tencent/connect/common/AssistActivity;->ۧ:Ll/᩺֫᩻;
+
+    const/4 v3, 0x2
+
+    invoke-virtual {v8, v0, v2, v3}, Landroid/app/Activity;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;I)Landroid/content/Intent;
+
+    goto :goto_120
+
+    :cond_114
+    iget-object v0, v8, Lcom/tencent/connect/common/AssistActivity;->ۧ:Ll/᩺֫᩻;
+
+    invoke-virtual {v8, v0, v2}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
+    :try_end_119
+    .catch Ljava/lang/Exception; {:try_start_de .. :try_end_119} :catch_11a
+
+    goto :goto_120
+
+    :catch_11a
+    move-exception v0
+
+    const-string v2, "registerReceiver exception: "
+
+    invoke-static {v14, v2, v0}, Ll/ۗ֨᩻;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    :goto_120
+    :try_start_120
+    invoke-virtual {v1}, Landroid/app/PendingIntent;->getIntentSender()Landroid/content/IntentSender;
+
+    move-result-object v2
+
+    const-string v0, "for_result"
+
+    invoke-virtual {v15, v0, v12}, Landroid/content/Intent;->getBooleanExtra(Ljava/lang/String;Z)Z
+
+    move-result v0
+    :try_end_12a
+    .catch Landroid/content/ActivityNotFoundException; {:try_start_120 .. :try_end_12a} :catch_172
+    .catch Ljava/lang/Exception; {:try_start_120 .. :try_end_12a} :catch_13e
+    .catchall {:try_start_120 .. :try_end_12a} :catchall_153
+
+    if-eqz v0, :cond_142
+
+    const/4 v0, 0x0
+
+    const/16 v16, 0x0
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    move-object/from16 v1, p0
+
+    move v3, v7
+
+    move-object v13, v6
+
+    move v6, v0
+
+    move/from16 v17, v7
+
+    move/from16 v7, v16
+
+    :try_start_13a
+    invoke-virtual/range {v1 .. v7}, Landroid/app/Activity;->startIntentSenderForResult(Landroid/content/IntentSender;ILandroid/content/Intent;III)V
+
+    goto :goto_14e
+
+    :catch_13e
+    move-exception v0
+
+    goto :goto_155
+
+    :catch_140
+    move-exception v0
+
+    goto :goto_176
+
+    :cond_142
+    move-object v13, v6
+
+    move/from16 v17, v7
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    move-object/from16 v1, p0
+
+    invoke-virtual/range {v1 .. v6}, Landroid/content/Context;->startIntentSender(Landroid/content/IntentSender;Landroid/content/Intent;III)V
+
+    :goto_14e
+    invoke-direct {v8, v15, v12}, Lcom/tencent/connect/common/AssistActivity;->֫(Landroid/content/Intent;Z)V
+    :try_end_151
+    .catch Landroid/content/ActivityNotFoundException; {:try_start_13a .. :try_end_151} :catch_140
+    .catch Ljava/lang/Exception; {:try_start_13a .. :try_end_151} :catch_13e
+    .catchall {:try_start_13a .. :try_end_151} :catchall_153
+
+    goto/16 :goto_291
+
+    :catchall_153
+    move-exception v0
+
+    goto :goto_1a3
+
+    :goto_155
+    :try_start_155
+    invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v11}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v14, v0}, Ll/ۗ֨᩻;->֨(Ljava/lang/String;Ljava/lang/String;)V
+    :try_end_168
+    .catchall {:try_start_155 .. :try_end_168} :catchall_170
+
+    invoke-static {v14, v9}, Ll/ۗ֨᩻;->֨(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual/range {p0 .. p0}, Landroid/app/Activity;->finish()V
+
+    goto/16 :goto_291
+
+    :catchall_170
+    move-exception v0
+
+    goto :goto_1a4
+
+    :catch_172
+    move-exception v0
+
+    move-object v13, v6
+
+    move/from16 v17, v7
+
+    :goto_176
+    :try_start_176
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v10}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v14, v0}, Ll/ۗ֨᩻;->֨(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-static {}, Ll/ۗ֫᩻;->֫()Ll/ۗ֫᩻;
+
+    move-result-object v0
+
+    move/from16 v1, v17
+
+    invoke-virtual {v0, v1}, Ll/ۗ֫᩻;->֫(I)Ll/ۧۡ᩻;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_19d
+
+    new-instance v1, Ll/۠ۡ᩻;
+
+    const-string v2, "\u624bQ\u7248\u672c\u8fc7\u4f4e\uff0c\u8bf7\u4e0b\u8f7d\u5b89\u88c5\u6700\u65b0\u7248\u624bQ"
+
+    const/16 v3, -0x14
+
+    invoke-direct {v1, v3, v2, v13}, Ll/۠ۡ᩻;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+
+    invoke-interface {v0, v1}, Ll/ۧۡ᩻;->֫(Ll/۠ۡ᩻;)V
+
+    :cond_19d
+    const/4 v1, 0x0
+
+    invoke-direct {v8, v15, v1}, Lcom/tencent/connect/common/AssistActivity;->֫(Landroid/content/Intent;Z)V
+    :try_end_1a1
+    .catchall {:try_start_176 .. :try_end_1a1} :catchall_153
+
+    goto/16 :goto_291
+
+    :goto_1a3
+    const/4 v12, 0x0
+
+    :goto_1a4
+    if-eqz v12, :cond_1ac
+
+    invoke-static {v14, v9}, Ll/ۗ֨᩻;->֨(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual/range {p0 .. p0}, Landroid/app/Activity;->finish()V
+
+    :cond_1ac
+    throw v0
+
+    :cond_1ad
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v2, "--onCreate--activityIntent or pendingIntent is null. activityIntent is null? "
+
+    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    if-nez v15, :cond_1b8
+
+    const/4 v2, 0x1
+
+    goto :goto_1b9
+
+    :cond_1b8
+    const/4 v2, 0x0
+
+    :goto_1b9
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v2, ", pendingIntent is null? "
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    if-nez v1, :cond_1c4
+
+    goto :goto_1c5
+
+    :cond_1c4
+    const/4 v12, 0x0
+
+    :goto_1c5
+    invoke-virtual {v0, v12}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v14, v0}, Ll/ۗ֨᩻;->֨(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual/range {p0 .. p0}, Landroid/app/Activity;->finish()V
+
+    goto/16 :goto_291
+
+    :cond_1d4
+    move-object v13, v6
+
+    const-string v0, "--onCreate--h5 bundle not null, will open browser"
+
+    invoke-static {v14, v0}, Ll/ۗ֨᩻;->ۙ(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v0, "viaShareType"
+
+    invoke-virtual {v1, v0}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v23
+
+    const-string v0, "callbackAction"
+
+    invoke-virtual {v1, v0}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v2, "url"
+
+    invoke-virtual {v1, v2}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    const-string v3, "openId"
+
+    invoke-virtual {v1, v3}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v17
+
+    const-string v3, "appId"
+
+    invoke-virtual {v1, v3}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v3, "shareToQQ"
+
+    invoke-virtual {v3, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_206
+
+    const-string v3, "ANDROIDQQ.SHARETOQQ.XX"
+
+    const-string v4, "10"
+
+    :goto_204
+    move-object v6, v4
+
+    goto :goto_213
+
+    :cond_206
+    const-string v3, "shareToQzone"
+
+    invoke-virtual {v3, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_218
+
+    const-string v3, "ANDROIDQQ.SHARETOQZ.XX"
+
+    const-string v4, "11"
+
+    goto :goto_204
+
+    :goto_213
+    move-object/from16 v20, v3
+
+    move-object/from16 v18, v6
+
+    goto :goto_21c
+
+    :cond_218
+    move-object/from16 v18, v13
+
+    move-object/from16 v20, v18
+
+    :goto_21c
+    invoke-static {v8, v2}, Ll/ۖۡ᩻;->֫(Landroid/content/Context;Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_25f
+
+    invoke-static {}, Ll/ۗ֫᩻;->֫()Ll/ۗ֫᩻;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v0}, Ll/ۗ֫᩻;->֫(Ljava/lang/String;)Ll/ۧۡ᩻;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_238
+
+    new-instance v2, Ll/۠ۡ᩻;
+
+    const/4 v3, -0x6
+
+    const-string v4, "\u6253\u5f00\u6d4f\u89c8\u5668\u5931\u8d25!"
+
+    const/4 v5, 0x0
+
+    invoke-direct {v2, v3, v4, v5}, Ll/۠ۡ᩻;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+
+    invoke-interface {v0, v2}, Ll/ۧۡ᩻;->֫(Ll/۠ۡ᩻;)V
+
+    :cond_238
+    invoke-static {}, Ll/۬֨᩻;->֫()Ll/۬֨᩻;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const-string v24, ""
+
+    const-string v25, ""
+
+    const-string v19, "3"
+
+    const-string v22, "1"
+
+    const-string v26, "0"
+
+    const-string v27, "2"
+
+    const-string v28, "0"
+
+    move-object/from16 v21, v1
+
+    invoke-static/range {v17 .. v28}, Ll/ۖۡ᩻;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/os/Bundle;
+
+    move-result-object v0
+
+    invoke-static {}, Ll/᩸֨᩻;->֨()Ll/᩸֨᩻;
+
+    move-result-object v2
+
+    const/4 v3, 0x0
+
+    invoke-virtual {v2, v0, v1, v3}, Ll/᩸֨᩻;->֫(Landroid/os/Bundle;Ljava/lang/String;Z)V
+
+    invoke-virtual/range {p0 .. p0}, Landroid/app/Activity;->finish()V
+
+    goto :goto_282
+
+    :cond_25f
+    invoke-static {}, Ll/۬֨᩻;->֫()Ll/۬֨᩻;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const-string v24, ""
+
+    const-string v25, ""
+
+    const-string v19, "3"
+
+    const-string v22, "0"
+
+    const-string v26, "0"
+
+    const-string v27, "2"
+
+    const-string v28, "0"
+
+    move-object/from16 v21, v1
+
+    invoke-static/range {v17 .. v28}, Ll/ۖۡ᩻;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/os/Bundle;
+
+    move-result-object v0
+
+    invoke-static {}, Ll/᩸֨᩻;->֨()Ll/᩸֨᩻;
+
+    move-result-object v2
+
+    const/4 v3, 0x0
+
+    invoke-virtual {v2, v0, v1, v3}, Ll/᩸֨᩻;->֫(Landroid/os/Bundle;Ljava/lang/String;Z)V
+
+    :goto_282
+    invoke-virtual/range {p0 .. p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+
+    move-result-object v0
+
+    const-string v1, "shareH5"
+
+    invoke-virtual {v0, v1}, Landroid/content/Intent;->removeExtra(Ljava/lang/String;)V
+
+    goto :goto_291
+
+    :cond_28c
+    const-string v0, "is restart"
+
+    invoke-static {v14, v0}, Ll/ۗ֨᩻;->֫(Ljava/lang/String;Ljava/lang/String;)V
+
+    :goto_291
+    const v0, 0x1020002
+
+    invoke-virtual {v8, v0}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    if-nez v0, :cond_29b
+
+    goto :goto_2a3
+
+    :cond_29b
+    new-instance v1, Ll/᩸֫᩻;
+
+    invoke-direct {v1, v8}, Ll/᩸֫᩻;-><init>(Lcom/tencent/connect/common/AssistActivity;)V
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
+
+    :goto_2a3
+    return-void
+.end method
+
+.method public final onDestroy()V
+    .registers 3
+
+    iget-object v0, p0, Lcom/tencent/connect/common/AssistActivity;->ᩴ:Ljava/lang/String;
+
+    const-string v1, "-->onDestroy"
+
+    invoke-static {v0, v1}, Ll/ۗ֨᩻;->ۡ(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-super {p0}, Landroid/app/Activity;->onDestroy()V
+
+    iget-object v0, p0, Lcom/tencent/connect/common/AssistActivity;->۠:Ll/֡֫᩻;
+
+    const/4 v1, 0x5
+
+    invoke-virtual {v0, v1}, Ll/֡֫᩻;->֫(I)V
+
+    iget-object v0, p0, Lcom/tencent/connect/common/AssistActivity;->ۧ:Ll/᩺֫᩻;
+
+    if-eqz v0, :cond_17
+
+    invoke-virtual {p0, v0}, Landroid/content/Context;->unregisterReceiver(Landroid/content/BroadcastReceiver;)V
+
+    :cond_17
+    return-void
+.end method
+
+.method public final onNewIntent(Landroid/content/Intent;)V
+    .registers 10
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "--onNewIntent: "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/tencent/connect/common/AssistActivity;->ᩴ:Ljava/lang/String;
+
+    invoke-static {v1, v0}, Ll/ۗ֨᩻;->ۡ(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-super {p0, p1}, Landroid/app/Activity;->onNewIntent(Landroid/content/Intent;)V
+
+    iget-object v0, p0, Lcom/tencent/connect/common/AssistActivity;->۠:Ll/֡֫᩻;
+
+    const/4 v2, 0x6
+
+    invoke-virtual {v0, v2}, Ll/֡֫᩻;->֫(I)V
+
+    if-eqz p1, :cond_2b
+
+    invoke-virtual {p1}, Landroid/content/Intent;->getFlags()I
+
+    move-result v0
+
+    and-int/lit16 v0, v0, -0xc4
+
+    invoke-virtual {p1, v0}, Landroid/content/Intent;->setFlags(I)Landroid/content/Intent;
+
+    :cond_2b
+    const-string v0, "key_request_code"
+
+    const/4 v2, -0x1
+
+    invoke-virtual {p1, v0, v2}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
+
+    move-result v0
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    const-string v4, "--onNewIntent callbackRequestCode= "
+
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {v1, v3}, Ll/ۗ֨᩻;->ۡ(Ljava/lang/String;Ljava/lang/String;)V
+
+    const/16 v3, 0x277c
+
+    const/4 v4, 0x1
+
+    const/4 v5, 0x0
+
+    const-string v6, "stay_back_stack"
+
+    const-string v7, "key_action"
+
+    if-ne v0, v3, :cond_68
+
+    const-string v0, "action_request_avatar"
+
+    invoke-virtual {p1, v7, v0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    invoke-virtual {p1, v6, v5}, Landroid/content/Intent;->getBooleanExtra(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_5b
+
+    invoke-virtual {p0, v4}, Landroid/app/Activity;->moveTaskToBack(Z)Z
+
+    :cond_5b
+    invoke-virtual {p0, v2, p1}, Landroid/app/Activity;->setResult(ILandroid/content/Intent;)V
+
+    invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
+
+    move-result p1
+
+    if-nez p1, :cond_132
+
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+
+    return-void
+
+    :cond_68
+    const/16 v3, 0x277d
+
+    if-ne v0, v3, :cond_87
+
+    const-string v0, "action_request_set_emotion"
+
+    invoke-virtual {p1, v7, v0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    invoke-virtual {p1, v6, v5}, Landroid/content/Intent;->getBooleanExtra(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_7a
+
+    invoke-virtual {p0, v4}, Landroid/app/Activity;->moveTaskToBack(Z)Z
+
+    :cond_7a
+    invoke-virtual {p0, v2, p1}, Landroid/app/Activity;->setResult(ILandroid/content/Intent;)V
+
+    invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
+
+    move-result p1
+
+    if-nez p1, :cond_132
+
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+
+    return-void
+
+    :cond_87
+    const/16 v3, 0x277e
+
+    if-ne v0, v3, :cond_a6
+
+    const-string v0, "action_request_dynamic_avatar"
+
+    invoke-virtual {p1, v7, v0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    invoke-virtual {p1, v6, v5}, Landroid/content/Intent;->getBooleanExtra(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_99
+
+    invoke-virtual {p0, v4}, Landroid/app/Activity;->moveTaskToBack(Z)Z
+
+    :cond_99
+    invoke-virtual {p0, v2, p1}, Landroid/app/Activity;->setResult(ILandroid/content/Intent;)V
+
+    invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
+
+    move-result p1
+
+    if-nez p1, :cond_132
+
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+
+    return-void
+
+    :cond_a6
+    const/16 v3, 0x277f
+
+    if-ne v0, v3, :cond_c5
+
+    const-string v0, "joinGroup"
+
+    invoke-virtual {p1, v7, v0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    invoke-virtual {p1, v6, v5}, Landroid/content/Intent;->getBooleanExtra(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_b8
+
+    invoke-virtual {p0, v4}, Landroid/app/Activity;->moveTaskToBack(Z)Z
+
+    :cond_b8
+    invoke-virtual {p0, v2, p1}, Landroid/app/Activity;->setResult(ILandroid/content/Intent;)V
+
+    invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
+
+    move-result p1
+
+    if-nez p1, :cond_132
+
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+
+    return-void
+
+    :cond_c5
+    const/16 v3, 0x2780
+
+    if-ne v0, v3, :cond_e4
+
+    const-string v0, "bindGroup"
+
+    invoke-virtual {p1, v7, v0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    invoke-virtual {p1, v6, v5}, Landroid/content/Intent;->getBooleanExtra(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_d7
+
+    invoke-virtual {p0, v4}, Landroid/app/Activity;->moveTaskToBack(Z)Z
+
+    :cond_d7
+    invoke-virtual {p0, v2, p1}, Landroid/app/Activity;->setResult(ILandroid/content/Intent;)V
+
+    invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
+
+    move-result p1
+
+    if-nez p1, :cond_132
+
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+
+    return-void
+
+    :cond_e4
+    const/16 v3, 0x2781
+
+    const-string v4, "action"
+
+    const-string v5, "--onNewIntent--activity not finished, finish now"
+
+    if-ne v0, v3, :cond_103
+
+    invoke-virtual {p1, v4}, Landroid/content/Intent;->getStringExtra(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v7, v0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    invoke-virtual {p0, v2, p1}, Landroid/app/Activity;->setResult(ILandroid/content/Intent;)V
+
+    invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
+
+    move-result p1
+
+    if-nez p1, :cond_132
+
+    invoke-static {v1, v5}, Ll/ۗ֨᩻;->ۡ(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+
+    return-void
+
+    :cond_103
+    const/16 v3, 0x2782
+
+    if-eq v0, v3, :cond_11c
+
+    const-string v0, "action_share"
+
+    invoke-virtual {p1, v7, v0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    invoke-virtual {p0, v2, p1}, Landroid/app/Activity;->setResult(ILandroid/content/Intent;)V
+
+    invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
+
+    move-result p1
+
+    if-nez p1, :cond_132
+
+    invoke-static {v1, v5}, Ll/ۗ֨᩻;->ۡ(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+
+    return-void
+
+    :cond_11c
+    invoke-virtual {p1, v4}, Landroid/content/Intent;->getStringExtra(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v7, v0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    invoke-virtual {p0, v2, p1}, Landroid/app/Activity;->setResult(ILandroid/content/Intent;)V
+
+    invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
+
+    move-result p1
+
+    if-nez p1, :cond_132
+
+    invoke-static {v1, v5}, Ll/ۗ֨᩻;->ۡ(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+
+    :cond_132
+    return-void
+.end method
+
+.method public final onPause()V
+    .registers 3
+
+    iget-object v0, p0, Lcom/tencent/connect/common/AssistActivity;->ᩴ:Ljava/lang/String;
+
+    const-string v1, "-->onPause"
+
+    invoke-static {v0, v1}, Ll/ۗ֨᩻;->ۡ(Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v0, p0, Lcom/tencent/connect/common/AssistActivity;->ۗ:Landroid/os/Handler;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->removeMessages(I)V
+
+    invoke-super {p0}, Landroid/app/Activity;->onPause()V
+
+    iget-object v0, p0, Lcom/tencent/connect/common/AssistActivity;->۠:Ll/֡֫᩻;
+
+    const/4 v1, 0x3
+
+    invoke-virtual {v0, v1}, Ll/֡֫᩻;->֫(I)V
+
+    return-void
+.end method
+
+.method public final onResume()V
+    .registers 5
+
+    iget-object v0, p0, Lcom/tencent/connect/common/AssistActivity;->ᩴ:Ljava/lang/String;
+
+    const-string v1, "-->onResume"
+
+    invoke-static {v0, v1}, Ll/ۗ֨᩻;->ۡ(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-super {p0}, Landroid/app/Activity;->onResume()V
+
+    const/4 v0, 0x2
+
+    iget-object v1, p0, Lcom/tencent/connect/common/AssistActivity;->۠:Ll/֡֫᩻;
+
+    invoke-virtual {v1, v0}, Ll/֡֫᩻;->֫(I)V
+
+    invoke-virtual {p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+
+    move-result-object v0
+
+    const-string v2, "is_login"
+
+    const/4 v3, 0x0
+
+    invoke-virtual {v0, v2, v3}, Landroid/content/Intent;->getBooleanExtra(Ljava/lang/String;Z)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1e
+
+    return-void
+
+    :cond_1e
+    const-string v2, "is_qq_mobile_share"
+
+    invoke-virtual {v0, v2, v3}, Landroid/content/Intent;->getBooleanExtra(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    if-nez v0, :cond_33
+
+    iget-boolean v0, p0, Lcom/tencent/connect/common/AssistActivity;->᩶:Z
+
+    if-eqz v0, :cond_33
+
+    invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
+
+    move-result v0
+
+    if-nez v0, :cond_33
+
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+
+    :cond_33
+    iget-boolean v0, p0, Lcom/tencent/connect/common/AssistActivity;->᩹:Z
+
+    if-eqz v0, :cond_47
+
+    invoke-virtual {v1}, Ll/֡֫᩻;->֫()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_47
+
+    iget-object v0, p0, Lcom/tencent/connect/common/AssistActivity;->ۗ:Landroid/os/Handler;
+
+    invoke-virtual {v0, v3}, Landroid/os/Handler;->obtainMessage(I)Landroid/os/Message;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
+
+    return-void
+
+    :cond_47
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lcom/tencent/connect/common/AssistActivity;->᩹:Z
+
+    return-void
+.end method
+
+.method public final onSaveInstanceState(Landroid/os/Bundle;)V
+    .registers 4
+
+    iget-object v0, p0, Lcom/tencent/connect/common/AssistActivity;->ᩴ:Ljava/lang/String;
+
+    const-string v1, "--onSaveInstanceState--"
+
+    invoke-static {v0, v1}, Ll/ۗ֨᩻;->ۡ(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v0, "RESTART_FLAG"
+
+    const/4 v1, 0x1
+
+    invoke-virtual {p1, v0, v1}, Landroid/os/Bundle;->putBoolean(Ljava/lang/String;Z)V
+
+    const-string v0, "RESUME_FLAG"
+
+    iget-boolean v1, p0, Lcom/tencent/connect/common/AssistActivity;->᩹:Z
+
+    invoke-virtual {p1, v0, v1}, Landroid/os/Bundle;->putBoolean(Ljava/lang/String;Z)V
+
+    invoke-super {p0, p1}, Landroid/app/Activity;->onSaveInstanceState(Landroid/os/Bundle;)V
+
+    return-void
+.end method
+
+.method public final onStart()V
+    .registers 3
+
+    iget-object v0, p0, Lcom/tencent/connect/common/AssistActivity;->ᩴ:Ljava/lang/String;
+
+    const-string v1, "-->onStart"
+
+    invoke-static {v0, v1}, Ll/ۗ֨᩻;->ۡ(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-super {p0}, Landroid/app/Activity;->onStart()V
+
+    iget-object v0, p0, Lcom/tencent/connect/common/AssistActivity;->۠:Ll/֡֫᩻;
+
+    const/4 v1, 0x1
+
+    invoke-virtual {v0, v1}, Ll/֡֫᩻;->֫(I)V
+
+    return-void
+.end method
+
+.method public final onStop()V
+    .registers 6
+
+    const-string v0, "getRequestedOrientation= "
+
+    const-string v1, "-->onStop"
+
+    iget-object v2, p0, Lcom/tencent/connect/common/AssistActivity;->ᩴ:Ljava/lang/String;
+
+    invoke-static {v2, v1}, Ll/ۗ֨᩻;->ۡ(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-super {p0}, Landroid/app/Activity;->onStop()V
+
+    iget-object v1, p0, Lcom/tencent/connect/common/AssistActivity;->۠:Ll/֡֫᩻;
+
+    const/4 v3, 0x4
+
+    invoke-virtual {v1, v3}, Ll/֡֫᩻;->֫(I)V
+
+    :try_start_12
+    invoke-virtual {p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+
+    move-result-object v1
+
+    const-string v3, "key_request_orientation"
+
+    const/4 v4, -0x1
+
+    invoke-virtual {v1, v3, v4}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
+
+    move-result v1
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v2, v0}, Ll/ۗ֨᩻;->ۡ(Ljava/lang/String;Ljava/lang/String;)V
+
+    if-eq v1, v4, :cond_31
+
+    invoke-virtual {p0, v1}, Lcom/tencent/connect/common/AssistActivity;->setRequestedOrientation(I)V
+    :try_end_31
+    .catchall {:try_start_12 .. :try_end_31} :catchall_32
+
+    :cond_31
+    return-void
+
+    :catchall_32
+    move-exception v0
+
+    const-string v1, "reset requestedOrientation catch exception"
+
+    invoke-static {v2, v1, v0}, Ll/ۗ֨᩻;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    return-void
+.end method
+
+.method public final setRequestedOrientation(I)V
+    .registers 3
+
+    invoke-static {p0}, Ll/֨ۡ᩻;->֨(Lcom/tencent/connect/common/AssistActivity;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_7
+
+    return-void
+
+    :cond_7
+    invoke-super {p0, p1}, Landroid/app/Activity;->setRequestedOrientation(I)V
+
+    return-void
+.end method

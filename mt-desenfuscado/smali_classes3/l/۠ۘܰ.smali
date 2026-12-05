@@ -1,0 +1,91 @@
+.class public final Ll/۠ۘܰ;
+.super Ljava/lang/Object;
+.source "97UZ"
+
+# interfaces
+.implements Ljava/lang/Cloneable;
+
+
+# instance fields
+.field public ۗ:[B
+
+.field public ܽ:I
+
+.field public ᩴ:J
+
+.field public ᩶:[B
+
+.field public ᩹:[B
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/16 v0, 0xff
+
+    iput v0, p0, Ll/۠ۘܰ;->ܽ:I
+
+    const-wide/16 v0, 0x0
+
+    iput-wide v0, p0, Ll/۠ۘܰ;->ᩴ:J
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final clone()Ljava/lang/Object;
+    .registers 6
+
+    invoke-super {p0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/۠ۘܰ;
+
+    iget-object v1, v0, Ll/۠ۘܰ;->ۗ:[B
+
+    const/4 v2, 0x0
+
+    if-eqz v1, :cond_13
+
+    array-length v3, v1
+
+    new-array v4, v3, [B
+
+    invoke-static {v1, v2, v4, v2, v3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    iput-object v4, v0, Ll/۠ۘܰ;->ۗ:[B
+
+    :cond_13
+    iget-object v1, v0, Ll/۠ۘܰ;->᩶:[B
+
+    if-eqz v1, :cond_1f
+
+    array-length v3, v1
+
+    new-array v4, v3, [B
+
+    invoke-static {v1, v2, v4, v2, v3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    iput-object v4, v0, Ll/۠ۘܰ;->᩶:[B
+
+    :cond_1f
+    iget-object v1, v0, Ll/۠ۘܰ;->᩹:[B
+
+    if-eqz v1, :cond_2b
+
+    array-length v3, v1
+
+    new-array v4, v3, [B
+
+    invoke-static {v1, v2, v4, v2, v3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    iput-object v4, v0, Ll/۠ۘܰ;->᩹:[B
+
+    :cond_2b
+    return-object v0
+.end method

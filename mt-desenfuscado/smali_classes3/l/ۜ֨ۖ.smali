@@ -1,0 +1,33 @@
+.class public final synthetic Ll/ۜ֨ۖ;
+.super Ljava/lang/Object;
+.source "P6HD"
+
+# interfaces
+.implements Ljava/util/function/ToIntFunction;
+
+
+# virtual methods
+.method public final applyAsInt(Ljava/lang/Object;)I
+    .registers 2
+
+    check-cast p1, Ll/ۚ۠᩸;
+
+    if-eqz p1, :cond_f
+
+    invoke-virtual {p1}, Ll/۬۠᩸;->ᩳ()Ll/ۧܺ᩸;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_f
+
+    invoke-virtual {p1}, Ll/ۧܺ᩸;->getOffset()I
+
+    move-result p1
+
+    return p1
+
+    :cond_f
+    const/4 p1, -0x1
+
+    return p1
+.end method

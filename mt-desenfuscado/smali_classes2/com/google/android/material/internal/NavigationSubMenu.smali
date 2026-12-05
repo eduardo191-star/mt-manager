@@ -1,0 +1,31 @@
+.class public Lcom/google/android/material/internal/NavigationSubMenu;
+.super Ll/᩺۫;
+.source "NavigationSubMenu.java"
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;Lcom/google/android/material/internal/NavigationMenu;Ll/᩷ܿ;)V
+    .registers 4
+
+    invoke-direct {p0, p1, p2, p3}, Ll/᩺۫;-><init>(Landroid/content/Context;Ll/ۘܿ;Ll/᩷ܿ;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onItemsChanged(Z)V
+    .registers 3
+
+    invoke-super {p0, p1}, Ll/ۘܿ;->onItemsChanged(Z)V
+
+    invoke-virtual {p0}, Ll/᩺۫;->getParentMenu()Landroid/view/Menu;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ۘܿ;
+
+    invoke-virtual {v0, p1}, Ll/ۘܿ;->onItemsChanged(Z)V
+
+    return-void
+.end method

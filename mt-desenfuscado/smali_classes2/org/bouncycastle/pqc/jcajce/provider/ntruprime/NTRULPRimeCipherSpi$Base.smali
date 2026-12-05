@@ -1,0 +1,14 @@
+.class public Lorg/bouncycastle/pqc/jcajce/provider/ntruprime/NTRULPRimeCipherSpi$Base;
+.super Lorg/bouncycastle/pqc/jcajce/provider/ntruprime/NTRULPRimeCipherSpi;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    const-string v0, "NTRULPRime"
+
+    invoke-direct {p0, v0}, Lorg/bouncycastle/pqc/jcajce/provider/ntruprime/NTRULPRimeCipherSpi;-><init>(Ljava/lang/String;)V
+
+    return-void
+.end method

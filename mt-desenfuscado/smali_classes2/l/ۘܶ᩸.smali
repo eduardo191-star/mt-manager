@@ -1,0 +1,106 @@
+.class public final synthetic Ll/ۘܶ᩸;
+.super Ljava/lang/Object;
+.source "N673"
+
+
+# direct methods
+.method public static $default$parallelStream(Ljava/util/Collection;)Ll/ۖ۬᩸;
+    .registers 2
+
+    invoke-static {p0}, Ll/۠ܶ᩸;->b(Ljava/util/Collection;)Ll/᩷ܿ᩸;
+
+    move-result-object p0
+
+    const/4 v0, 0x1
+
+    invoke-static {p0, v0}, Ll/᩺۬᩸;->stream(Ll/᩷ܿ᩸;Z)Ll/ۖ۬᩸;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static $default$removeIf(Ljava/util/Collection;Ljava/util/function/Predicate;)Z
+    .registers 4
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-interface {p0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    const/4 v0, 0x0
+
+    :cond_8
+    :goto_8
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1d
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    invoke-interface {p1, v1}, Ljava/util/function/Predicate;->test(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_8
+
+    invoke-interface {p0}, Ljava/util/Iterator;->remove()V
+
+    const/4 v0, 0x1
+
+    goto :goto_8
+
+    :cond_1d
+    return v0
+.end method
+
+.method public static $default$spliterator(Ljava/util/Collection;)Ll/᩷ܿ᩸;
+    .registers 2
+
+    const/4 v0, 0x0
+
+    invoke-static {p0, v0}, Ll/ܳܿ᩸;->spliterator(Ljava/util/Collection;I)Ll/᩷ܿ᩸;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static $default$stream(Ljava/util/Collection;)Ll/ۖ۬᩸;
+    .registers 2
+
+    invoke-static {p0}, Ll/۠ܶ᩸;->b(Ljava/util/Collection;)Ll/᩷ܿ᩸;
+
+    move-result-object p0
+
+    const/4 v0, 0x0
+
+    invoke-static {p0, v0}, Ll/᩺۬᩸;->stream(Ll/᩷ܿ᩸;Z)Ll/ۖ۬᩸;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static $default$toArray(Ljava/util/Collection;Ljava/util/function/IntFunction;)[Ljava/lang/Object;
+    .registers 3
+
+    const/4 v0, 0x0
+
+    invoke-interface {p1, v0}, Ljava/util/function/IntFunction;->apply(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, [Ljava/lang/Object;
+
+    invoke-interface {p0, p1}, Ljava/util/Collection;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method

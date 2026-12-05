@@ -1,0 +1,334 @@
+.class public final enum Lcom/amazonaws/util/ClassLoaderHelper;
+.super Ljava/lang/Enum;
+.source "ClassLoaderHelper.java"
+
+
+# static fields
+.field public static final synthetic ᩹:[Lcom/amazonaws/util/ClassLoaderHelper;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    const/4 v0, 0x0
+
+    new-array v0, v0, [Lcom/amazonaws/util/ClassLoaderHelper;
+
+    sput-object v0, Lcom/amazonaws/util/ClassLoaderHelper;->᩹:[Lcom/amazonaws/util/ClassLoaderHelper;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;I)V
+    .registers 3
+
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lcom/amazonaws/util/ClassLoaderHelper;
+    .registers 2
+
+    const-class v0, Lcom/amazonaws/util/ClassLoaderHelper;
+
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/amazonaws/util/ClassLoaderHelper;
+
+    return-object p0
+.end method
+
+.method public static values()[Lcom/amazonaws/util/ClassLoaderHelper;
+    .registers 1
+
+    sget-object v0, Lcom/amazonaws/util/ClassLoaderHelper;->᩹:[Lcom/amazonaws/util/ClassLoaderHelper;
+
+    invoke-virtual {v0}, [Lcom/amazonaws/util/ClassLoaderHelper;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [Lcom/amazonaws/util/ClassLoaderHelper;
+
+    return-object v0
+.end method
+
+.method public static varargs ֨(Ljava/lang/String;Z[Ljava/lang/Class;)Ljava/io/InputStream;
+    .registers 3
+
+    invoke-static {p0, p1, p2}, Lcom/amazonaws/util/ClassLoaderHelper;->֫(Ljava/lang/String;Z[Ljava/lang/Class;)Ljava/net/URL;
+
+    move-result-object p0
+
+    const/4 p1, 0x0
+
+    if-eqz p0, :cond_c
+
+    :try_start_7
+    invoke-virtual {p0}, Ljava/net/URL;->openStream()Ljava/io/InputStream;
+
+    move-result-object p0
+    :try_end_b
+    .catch Ljava/io/IOException; {:try_start_7 .. :try_end_b} :catch_c
+
+    return-object p0
+
+    :catch_c
+    :cond_c
+    return-object p1
+.end method
+
+.method public static varargs ֨(Ljava/lang/String;[Ljava/lang/Class;)Ljava/io/InputStream;
+    .registers 3
+
+    const/4 v0, 0x0
+
+    invoke-static {p0, v0, p1}, Lcom/amazonaws/util/ClassLoaderHelper;->֨(Ljava/lang/String;Z[Ljava/lang/Class;)Ljava/io/InputStream;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֨(Ljava/lang/String;)Ljava/lang/Class;
+    .registers 3
+
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Thread;->getContextClassLoader()Ljava/lang/ClassLoader;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_c
+
+    return-object v1
+
+    :cond_c
+    :try_start_c
+    invoke-virtual {v0, p0}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object p0
+    :try_end_10
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_c .. :try_end_10} :catch_11
+
+    return-object p0
+
+    :catch_11
+    return-object v1
+.end method
+
+.method public static ֫(Ljava/lang/String;)Ljava/net/URL;
+    .registers 2
+
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Thread;->getContextClassLoader()Ljava/lang/ClassLoader;
+
+    move-result-object v0
+
+    if-nez v0, :cond_c
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_c
+    invoke-virtual {v0, p0}, Ljava/lang/ClassLoader;->getResource(Ljava/lang/String;)Ljava/net/URL;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static varargs ֫(Ljava/lang/String;Z[Ljava/lang/Class;)Ljava/net/URL;
+    .registers 3
+
+    if-eqz p1, :cond_d
+
+    invoke-static {p0, p2}, Lcom/amazonaws/util/ClassLoaderHelper;->ۡ(Ljava/lang/String;[Ljava/lang/Class;)Ljava/net/URL;
+
+    move-result-object p1
+
+    if-nez p1, :cond_17
+
+    invoke-static {p0}, Lcom/amazonaws/util/ClassLoaderHelper;->֫(Ljava/lang/String;)Ljava/net/URL;
+
+    move-result-object p1
+
+    goto :goto_17
+
+    :cond_d
+    invoke-static {p0}, Lcom/amazonaws/util/ClassLoaderHelper;->֫(Ljava/lang/String;)Ljava/net/URL;
+
+    move-result-object p1
+
+    if-nez p1, :cond_17
+
+    invoke-static {p0, p2}, Lcom/amazonaws/util/ClassLoaderHelper;->ۡ(Ljava/lang/String;[Ljava/lang/Class;)Ljava/net/URL;
+
+    move-result-object p1
+
+    :cond_17
+    :goto_17
+    if-nez p1, :cond_20
+
+    const-class p1, Lcom/amazonaws/util/ClassLoaderHelper;
+
+    invoke-virtual {p1, p0}, Ljava/lang/Class;->getResource(Ljava/lang/String;)Ljava/net/URL;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_20
+    return-object p1
+.end method
+
+.method public static varargs ֫(Ljava/lang/String;[Ljava/lang/Class;)Ljava/net/URL;
+    .registers 3
+
+    const/4 v0, 0x0
+
+    invoke-static {p0, v0, p1}, Lcom/amazonaws/util/ClassLoaderHelper;->֫(Ljava/lang/String;Z[Ljava/lang/Class;)Ljava/net/URL;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ۙ(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/Class;
+    .registers 5
+
+    if-eqz p1, :cond_16
+
+    array-length v0, p1
+
+    const/4 v1, 0x0
+
+    :goto_4
+    if-ge v1, v0, :cond_16
+
+    aget-object v2, p1, v1
+
+    invoke-virtual {v2}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_13
+
+    :try_start_e
+    invoke-virtual {v2, p0}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object p0
+    :try_end_12
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_e .. :try_end_12} :catch_13
+
+    return-object p0
+
+    :catch_13
+    :cond_13
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_4
+
+    :cond_16
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public static varargs ۟(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/Class;
+    .registers 3
+
+    const/4 v0, 0x1
+
+    invoke-static {p0, v0, p1}, Lcom/amazonaws/util/ClassLoaderHelper;->ۡ(Ljava/lang/String;Z[Ljava/lang/Class;)Ljava/lang/Class;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static varargs ۡ(Ljava/lang/String;Z[Ljava/lang/Class;)Ljava/lang/Class;
+    .registers 3
+
+    if-eqz p1, :cond_d
+
+    invoke-static {p0, p2}, Lcom/amazonaws/util/ClassLoaderHelper;->ۙ(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/Class;
+
+    move-result-object p1
+
+    if-nez p1, :cond_17
+
+    invoke-static {p0}, Lcom/amazonaws/util/ClassLoaderHelper;->֨(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object p1
+
+    goto :goto_17
+
+    :cond_d
+    invoke-static {p0}, Lcom/amazonaws/util/ClassLoaderHelper;->֨(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object p1
+
+    if-nez p1, :cond_17
+
+    invoke-static {p0, p2}, Lcom/amazonaws/util/ClassLoaderHelper;->ۙ(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/Class;
+
+    move-result-object p1
+
+    :cond_17
+    :goto_17
+    if-nez p1, :cond_1e
+
+    invoke-static {p0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_1e
+    return-object p1
+.end method
+
+.method public static ۡ(Ljava/lang/String;[Ljava/lang/Class;)Ljava/net/URL;
+    .registers 5
+
+    if-eqz p1, :cond_12
+
+    array-length v0, p1
+
+    const/4 v1, 0x0
+
+    :goto_4
+    if-ge v1, v0, :cond_12
+
+    aget-object v2, p1, v1
+
+    invoke-virtual {v2, p0}, Ljava/lang/Class;->getResource(Ljava/lang/String;)Ljava/net/URL;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_f
+
+    return-object v2
+
+    :cond_f
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_4
+
+    :cond_12
+    const/4 p0, 0x0
+
+    return-object p0
+.end method

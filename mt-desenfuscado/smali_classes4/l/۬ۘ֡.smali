@@ -1,0 +1,35 @@
+.class public abstract Ll/۬ۘ֡;
+.super Ll/֡ۘ֡;
+.source "14W6"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract ֨()Ll/ᩳۧ֡;
+.end method
+
+.method public abstract ֫(Ljava/lang/Object;)Ljava/lang/Object;
+.end method
+
+.method public abstract ֫(Ll/᩹ܺ֡;)Ljava/lang/Object;
+.end method
+
+.method public final ֫()Z
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public abstract ۡ()Ll/ۗۤ֡;
+.end method

@@ -1,0 +1,407 @@
+.class public final Ll/۫ۚۖ;
+.super Ljava/lang/Object;
+.source "M9V7"
+
+# interfaces
+.implements Ll/ܺۗۖ;
+.implements Ll/۫ۖۖ;
+
+
+# instance fields
+.field public final ֫֫:Z
+
+.field public ۗ:J
+
+.field public ۘ:I
+
+.field public ۠:I
+
+.field public ۤ:J
+
+.field public ۧ:J
+
+.field public ܳ:Ljava/lang/String;
+
+.field public ܺ:Ljava/lang/String;
+
+.field public ܽ:I
+
+.field public ᩳ:I
+
+.field public final ᩴ:Ll/ܿۖۖ;
+
+.field public ᩶:J
+
+.field public ᩷:J
+
+.field public ᩹:J
+
+
+# direct methods
+.method public constructor <init>(Ll/ܿۖۖ;Z)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/۫ۚۖ;->ᩴ:Ll/ܿۖۖ;
+
+    iput-boolean p2, p0, Ll/۫ۚۖ;->֫֫:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getAttributes()I
+    .registers 2
+
+    iget v0, p0, Ll/۫ۚۖ;->ۘ:I
+
+    return v0
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/۫ۚۖ;->ܺ:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final getType()I
+    .registers 2
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final length()J
+    .registers 3
+
+    iget-wide v0, p0, Ll/۫ۚۖ;->ۧ:J
+
+    return-wide v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 6
+
+    new-instance v0, Ljava/lang/String;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "SmbFindFileBothDirectoryInfo[nextEntryOffset="
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v2, p0, Ll/۫ۚۖ;->ᩳ:I
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v2, ",fileIndex="
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v2, p0, Ll/۫ۚۖ;->۠:I
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v2, ",creationTime="
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    new-instance v2, Ljava/util/Date;
+
+    iget-wide v3, p0, Ll/۫ۚۖ;->᩶:J
+
+    invoke-direct {v2, v3, v4}, Ljava/util/Date;-><init>(J)V
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v2, ",lastAccessTime="
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    new-instance v2, Ljava/util/Date;
+
+    iget-wide v3, p0, Ll/۫ۚۖ;->ۤ:J
+
+    invoke-direct {v2, v3, v4}, Ljava/util/Date;-><init>(J)V
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v2, ",lastWriteTime="
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    new-instance v2, Ljava/util/Date;
+
+    iget-wide v3, p0, Ll/۫ۚۖ;->᩷:J
+
+    invoke-direct {v2, v3, v4}, Ljava/util/Date;-><init>(J)V
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v2, ",changeTime="
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    new-instance v2, Ljava/util/Date;
+
+    iget-wide v3, p0, Ll/۫ۚۖ;->ۗ:J
+
+    invoke-direct {v2, v3, v4}, Ljava/util/Date;-><init>(J)V
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v2, ",endOfFile="
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v2, p0, Ll/۫ۚۖ;->ۧ:J
+
+    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v2, ",allocationSize="
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v2, p0, Ll/۫ۚۖ;->᩹:J
+
+    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v2, ",extFileAttributes="
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v2, p0, Ll/۫ۚۖ;->ۘ:I
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v2, ",eaSize="
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v2, p0, Ll/۫ۚۖ;->ܽ:I
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v2, ",shortName="
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v2, p0, Ll/۫ۚۖ;->ܳ:Ljava/lang/String;
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, ",filename="
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v2, p0, Ll/۫ۚۖ;->ܺ:Ljava/lang/String;
+
+    const-string v3, "]"
+
+    invoke-static {v1, v2, v3}, Ll/᩷᩻ۙ;->֫(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/lang/String;-><init>(Ljava/lang/String;)V
+
+    return-object v0
+.end method
+
+.method public final ֫(II[B)I
+    .registers 7
+
+    invoke-static {p1, p3}, Ll/᩶᩹ۖ;->֨(I[B)I
+
+    move-result p2
+
+    iput p2, p0, Ll/۫ۚۖ;->ᩳ:I
+
+    add-int/lit8 p2, p1, 0x4
+
+    invoke-static {p2, p3}, Ll/᩶᩹ۖ;->֨(I[B)I
+
+    move-result p2
+
+    iput p2, p0, Ll/۫ۚۖ;->۠:I
+
+    add-int/lit8 p2, p1, 0x8
+
+    invoke-static {p2, p3}, Ll/᩶᩹ۖ;->۟(I[B)J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Ll/۫ۚۖ;->᩶:J
+
+    add-int/lit8 p2, p1, 0x10
+
+    invoke-static {p2, p3}, Ll/᩶᩹ۖ;->۟(I[B)J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Ll/۫ۚۖ;->ۤ:J
+
+    add-int/lit8 p2, p1, 0x18
+
+    invoke-static {p2, p3}, Ll/᩶᩹ۖ;->۟(I[B)J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Ll/۫ۚۖ;->᩷:J
+
+    add-int/lit8 p2, p1, 0x20
+
+    invoke-static {p2, p3}, Ll/᩶᩹ۖ;->۟(I[B)J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Ll/۫ۚۖ;->ۗ:J
+
+    add-int/lit8 p2, p1, 0x28
+
+    invoke-static {p2, p3}, Ll/᩶᩹ۖ;->ۡ(I[B)J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Ll/۫ۚۖ;->ۧ:J
+
+    add-int/lit8 p2, p1, 0x30
+
+    invoke-static {p2, p3}, Ll/᩶᩹ۖ;->ۡ(I[B)J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Ll/۫ۚۖ;->᩹:J
+
+    add-int/lit8 p2, p1, 0x38
+
+    invoke-static {p2, p3}, Ll/᩶᩹ۖ;->֨(I[B)I
+
+    move-result p2
+
+    iput p2, p0, Ll/۫ۚۖ;->ۘ:I
+
+    add-int/lit8 p2, p1, 0x3c
+
+    invoke-static {p2, p3}, Ll/᩶᩹ۖ;->֨(I[B)I
+
+    move-result p2
+
+    add-int/lit8 v0, p1, 0x40
+
+    invoke-static {v0, p3}, Ll/᩶᩹ۖ;->֨(I[B)I
+
+    move-result v0
+
+    iput v0, p0, Ll/۫ۚۖ;->ܽ:I
+
+    add-int/lit8 v0, p1, 0x44
+
+    aget-byte v0, p3, v0
+
+    and-int/lit16 v0, v0, 0xff
+
+    add-int/lit8 v1, p1, 0x46
+
+    invoke-static {v1, v0, p3}, Ll/ۜ᩶ۖ;->ۡ(II[B)Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/۫ۚۖ;->ܳ:Ljava/lang/String;
+
+    add-int/lit8 v0, p1, 0x5e
+
+    iget-boolean v1, p0, Ll/۫ۚۖ;->֫֫:Z
+
+    if-eqz v1, :cond_7f
+
+    if-lez p2, :cond_7a
+
+    add-int v1, v0, p2
+
+    add-int/lit8 v2, v1, -0x1
+
+    aget-byte v2, p3, v2
+
+    if-nez v2, :cond_7a
+
+    add-int/lit8 v1, v1, -0x2
+
+    aget-byte v1, p3, v1
+
+    if-nez v1, :cond_7a
+
+    add-int/lit8 p2, p2, -0x2
+
+    :cond_7a
+    invoke-static {v0, p2, p3}, Ll/ۜ᩶ۖ;->ۡ(II[B)Ljava/lang/String;
+
+    move-result-object p3
+
+    goto :goto_91
+
+    :cond_7f
+    if-lez p2, :cond_8b
+
+    add-int v1, v0, p2
+
+    add-int/lit8 v1, v1, -0x1
+
+    aget-byte v1, p3, v1
+
+    if-nez v1, :cond_8b
+
+    add-int/lit8 p2, p2, -0x1
+
+    :cond_8b
+    iget-object v1, p0, Ll/۫ۚۖ;->ᩴ:Ll/ܿۖۖ;
+
+    invoke-static {p3, v0, p2, v1}, Ll/ۜ᩶ۖ;->֫([BIILl/ܿۖۖ;)Ljava/lang/String;
+
+    move-result-object p3
+
+    :goto_91
+    iput-object p3, p0, Ll/۫ۚۖ;->ܺ:Ljava/lang/String;
+
+    add-int/2addr v0, p2
+
+    sub-int/2addr p1, v0
+
+    return p1
+.end method
+
+.method public final ۙ()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/۫ۚۖ;->ܺ:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final ۡ()I
+    .registers 2
+
+    iget v0, p0, Ll/۫ۚۖ;->۠:I
+
+    return v0
+.end method
+
+.method public final ᩵()I
+    .registers 2
+
+    iget v0, p0, Ll/۫ۚۖ;->ᩳ:I
+
+    return v0
+.end method
+
+.method public final ᩺()J
+    .registers 3
+
+    iget-wide v0, p0, Ll/۫ۚۖ;->᩷:J
+
+    return-wide v0
+.end method

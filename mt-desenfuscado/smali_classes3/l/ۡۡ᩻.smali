@@ -1,0 +1,169 @@
+.class public final Ll/ۡۡ᩻;
+.super Ljava/lang/Object;
+.source "51RR"
+
+
+# instance fields
+.field public ֨:[B
+
+.field public ֫:Ljava/util/Properties;
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .registers 3
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "ApkExternalInfo [p="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Ll/ۡۡ᩻;->֫:Ljava/util/Properties;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", otherData="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Ll/ۡۡ᩻;->֨:[B
+
+    invoke-static {v1}, Ljava/util/Arrays;->toString([B)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "]"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֫([B)V
+    .registers 8
+
+    if-nez p1, :cond_3
+
+    goto :goto_51
+
+    :cond_3
+    invoke-static {p1}, Ljava/nio/ByteBuffer;->wrap([B)Ljava/nio/ByteBuffer;
+
+    move-result-object v0
+
+    const/4 v1, 0x2
+
+    new-array v2, v1, [B
+
+    invoke-virtual {v0, v2}, Ljava/nio/ByteBuffer;->get([B)Ljava/nio/ByteBuffer;
+
+    invoke-static {}, Ll/۟ۡ᩻;->֫()Ll/ۚۡ᩻;
+
+    move-result-object v3
+
+    new-instance v4, Ll/ۚۡ᩻;
+
+    invoke-direct {v4, v2}, Ll/ۚۡ᩻;-><init>([B)V
+
+    invoke-virtual {v3, v4}, Ll/ۚۡ᩻;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_52
+
+    array-length v2, p1
+
+    sub-int/2addr v2, v1
+
+    if-gt v2, v1, :cond_21
+
+    goto :goto_51
+
+    :cond_21
+    new-array v2, v1, [B
+
+    invoke-virtual {v0, v2}, Ljava/nio/ByteBuffer;->get([B)Ljava/nio/ByteBuffer;
+
+    new-instance v3, Ll/ۚۡ᩻;
+
+    invoke-direct {v3, v2}, Ll/ۚۡ᩻;-><init>([B)V
+
+    invoke-virtual {v3}, Ll/ۚۡ᩻;->֫()I
+
+    move-result v2
+
+    array-length v3, p1
+
+    add-int/lit8 v3, v3, -0x4
+
+    if-ge v3, v2, :cond_35
+
+    goto :goto_51
+
+    :cond_35
+    new-array v3, v2, [B
+
+    invoke-virtual {v0, v3}, Ljava/nio/ByteBuffer;->get([B)Ljava/nio/ByteBuffer;
+
+    iget-object v4, p0, Ll/ۡۡ᩻;->֫:Ljava/util/Properties;
+
+    new-instance v5, Ljava/io/ByteArrayInputStream;
+
+    invoke-direct {v5, v3}, Ljava/io/ByteArrayInputStream;-><init>([B)V
+
+    invoke-virtual {v4, v5}, Ljava/util/Properties;->load(Ljava/io/InputStream;)V
+
+    array-length p1, p1
+
+    sub-int/2addr p1, v1
+
+    sub-int/2addr p1, v2
+
+    sub-int/2addr p1, v1
+
+    if-lez p1, :cond_51
+
+    new-array p1, p1, [B
+
+    iput-object p1, p0, Ll/ۡۡ᩻;->֨:[B
+
+    invoke-virtual {v0, p1}, Ljava/nio/ByteBuffer;->get([B)Ljava/nio/ByteBuffer;
+
+    :cond_51
+    :goto_51
+    return-void
+
+    :cond_52
+    new-instance v0, Ljava/net/ProtocolException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "unknow protocl ["
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {p1}, Ljava/util/Arrays;->toString([B)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, "]"
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/net/ProtocolException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method

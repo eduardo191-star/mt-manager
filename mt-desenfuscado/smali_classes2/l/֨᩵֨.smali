@@ -1,0 +1,15 @@
+.class public final synthetic Ll/֨᩵֨;
+.super Ljava/lang/Object;
+.source "F8QN"
+
+
+# direct methods
+.method public static ֫(Ljava/util/concurrent/ExecutorService;Ll/ᩳۗ۫;)Ll/۟᩵֨;
+    .registers 3
+
+    new-instance v0, Ll/ۡ᩵֨;
+
+    invoke-direct {v0, p0, p1}, Ll/ۡ᩵֨;-><init>(Ljava/util/concurrent/Executor;Ll/ᩳۗ۫;)V
+
+    return-object v0
+.end method

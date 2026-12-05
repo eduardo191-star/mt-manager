@@ -1,0 +1,58 @@
+.class public final synthetic Ll/۫ܿ۟;
+.super Ljava/lang/Object;
+.source "T5WJ"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field public final synthetic ۗ:Landroid/widget/BaseAdapter;
+
+.field public final synthetic ᩹:[Z
+
+
+# direct methods
+.method public synthetic constructor <init>([ZLandroid/widget/BaseAdapter;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/۫ܿ۟;->᩹:[Z
+
+    iput-object p2, p0, Ll/۫ܿ۟;->ۗ:Landroid/widget/BaseAdapter;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .registers 4
+
+    const/4 p1, 0x0
+
+    :goto_1
+    iget-object v0, p0, Ll/۫ܿ۟;->᩹:[Z
+
+    array-length v1, v0
+
+    if-ge p1, v1, :cond_f
+
+    aget-boolean v1, v0, p1
+
+    xor-int/lit8 v1, v1, 0x1
+
+    aput-boolean v1, v0, p1
+
+    add-int/lit8 p1, p1, 0x1
+
+    goto :goto_1
+
+    :cond_f
+    iget-object p1, p0, Ll/۫ܿ۟;->ۗ:Landroid/widget/BaseAdapter;
+
+    invoke-virtual {p1}, Landroid/widget/BaseAdapter;->notifyDataSetChanged()V
+
+    return-void
+.end method

@@ -1,0 +1,126 @@
+.class public final Ll/۠۠ۨ;
+.super Ljava/lang/Object;
+.source "6782"
+
+
+# direct methods
+.method public static ֨(Ljava/lang/String;)I
+    .registers 2
+
+    const-string v0, "name"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_a
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_a
+    const-string v0, "date"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_14
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_14
+    const-string v0, "size"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1e
+
+    const/4 p0, 0x2
+
+    return p0
+
+    :cond_1e
+    const-string v0, "type"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_28
+
+    const/4 p0, 0x3
+
+    return p0
+
+    :cond_28
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "invalid sort method"
+
+    invoke-direct {p0, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    invoke-static {p0}, Ll/ۗܺۨ;->֫(Ljava/lang/RuntimeException;)Ll/᩹ܺۨ;
+
+    move-result-object p0
+
+    throw p0
+.end method
+
+.method public static ֫(Ljava/lang/String;)Ll/ۘ۠ۨ;
+    .registers 4
+
+    sget-object v0, Ll/֡ܽ۫;->۬:Ljava/util/HashMap;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "local:"
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/Integer;
+
+    if-nez p0, :cond_1a
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_1a
+    new-instance v0, Ll/ۘ۠ۨ;
+
+    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
+
+    move-result v1
+
+    invoke-static {v1}, Ll/ܳ֨ܶ;->֫(I)I
+
+    move-result v1
+
+    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
+
+    move-result p0
+
+    invoke-static {p0}, Ll/ܳ֨ܶ;->֨(I)Z
+
+    move-result p0
+
+    invoke-direct {v0, v1, p0}, Ll/ۘ۠ۨ;-><init>(IZ)V
+
+    return-object v0
+.end method

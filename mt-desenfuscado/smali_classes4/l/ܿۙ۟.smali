@@ -1,0 +1,15 @@
+.class public final Ll/ܿۙ۟;
+.super Ljava/lang/Object;
+.source "L1VX"
+
+
+# direct methods
+.method public static ֫(II[B)Ll/ۙۙ۟;
+    .registers 4
+
+    new-instance v0, Ll/ۙۙ۟;
+
+    invoke-direct {v0, p2, p0, p1}, Ll/ۙۙ۟;-><init>([BII)V
+
+    return-object v0
+.end method

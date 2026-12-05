@@ -1,0 +1,42 @@
+.class public final Ll/۠ۤ;
+.super Ljava/lang/Object;
+.source "95QI"
+
+
+# direct methods
+.method public static ֫(Landroid/view/View;)Ll/ۛᩳ;
+    .registers 3
+
+    invoke-virtual {p0}, Landroid/view/View;->getRootWindowInsets()Landroid/view/WindowInsets;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_8
+
+    return-object v1
+
+    :cond_8
+    invoke-static {v1, v0}, Ll/ۛᩳ;->֫(Landroid/view/View;Landroid/view/WindowInsets;)Ll/ۛᩳ;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v0}, Ll/ۛᩳ;->֫(Ll/ۛᩳ;)V
+
+    invoke-virtual {p0}, Landroid/view/View;->getRootView()Landroid/view/View;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ll/ۛᩳ;->֫(Landroid/view/View;)V
+
+    return-object v0
+.end method
+
+.method public static ֫(Landroid/view/View;II)V
+    .registers 3
+
+    invoke-virtual {p0, p1, p2}, Landroid/view/View;->setScrollIndicators(II)V
+
+    return-void
+.end method

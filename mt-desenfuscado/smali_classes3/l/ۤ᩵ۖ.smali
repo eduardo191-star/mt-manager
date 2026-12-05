@@ -1,0 +1,83 @@
+.class public final Ll/ۤ᩵ۖ;
+.super Ljava/lang/Object;
+.source "R6IG"
+
+# interfaces
+.implements Ljava/util/Comparator;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/᩷᩵ۖ;
+
+
+# direct methods
+.method public constructor <init>(Ll/᩷᩵ۖ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۤ᩵ۖ;->᩹:Ll/᩷᩵ۖ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .registers 4
+
+    check-cast p1, Ll/۫۠᩸;
+
+    check-cast p2, Ll/۫۠᩸;
+
+    iget-object v0, p0, Ll/ۤ᩵ۖ;->᩹:Ll/᩷᩵ۖ;
+
+    invoke-virtual {v0, p1, p2}, Ll/᩷᩵ۖ;->֫(Ll/۫۠᩸;Ll/۫۠᩸;)Ll/ᩳ᩵ۖ;
+
+    move-result-object p1
+
+    sget-object p2, Ll/ܺ᩵ۖ;->֨:[I
+
+    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result p1
+
+    aget p1, p2, p1
+
+    const/4 p2, 0x1
+
+    if-eq p1, p2, :cond_26
+
+    const/4 v0, 0x2
+
+    if-eq p1, v0, :cond_24
+
+    const/4 v0, 0x3
+
+    if-eq p1, v0, :cond_24
+
+    const/4 v0, 0x4
+
+    if-eq p1, v0, :cond_23
+
+    const/4 v0, 0x5
+
+    if-eq p1, v0, :cond_23
+
+    const/4 p1, 0x0
+
+    return p1
+
+    :cond_23
+    return p2
+
+    :cond_24
+    const/4 p1, -0x1
+
+    return p1
+
+    :cond_26
+    const/4 p1, -0x2
+
+    return p1
+.end method

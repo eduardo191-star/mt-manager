@@ -1,0 +1,129 @@
+.class public Lcom/alipay/sdk/m/y/p;
+.super Ljava/lang/Object;
+.source "N673"
+
+
+# static fields
+.field public static final a:Ljava/lang/String; = "content://com.alipay.android.app.settings.data.ServerProvider/current_server"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static a()Ljava/lang/String;
+    .registers 1
+
+    sget-object v0, Lcom/alipay/sdk/m/n/a;->b:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public static a(Landroid/content/Context;)Ljava/lang/String;
+    .registers 7
+
+    invoke-virtual {p0}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
+
+    move-result-object v0
+
+    const-string p0, "content://com.alipay.android.app.settings.data.ServerProvider/current_server"
+
+    invoke-static {p0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+
+    move-result-object v1
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    invoke-virtual/range {v0 .. v5}, Landroid/content/ContentResolver;->query(Landroid/net/Uri;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
+
+    move-result-object p0
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_2e
+
+    invoke-interface {p0}, Landroid/database/Cursor;->getCount()I
+
+    move-result v1
+
+    if-lez v1, :cond_2e
+
+    invoke-interface {p0}, Landroid/database/Cursor;->moveToFirst()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2b
+
+    const-string v0, "url"
+
+    invoke-interface {p0, v0}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+
+    move-result v0
+
+    invoke-interface {p0, v0}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    :cond_2b
+    invoke-interface {p0}, Landroid/database/Cursor;->close()V
+
+    :cond_2e
+    return-object v0
+.end method
+
+.method public static b(Landroid/content/Context;)Ljava/lang/String;
+    .registers 2
+
+    invoke-static {}, Lcom/alipay/sdk/app/EnvUtils;->isPreSandBox()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_9
+
+    const-string p0, "https://mobilegw.alipaydev.com/mgw.htm"
+
+    return-object p0
+
+    :cond_9
+    invoke-static {}, Lcom/alipay/sdk/app/EnvUtils;->isNewSanBox()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_12
+
+    const-string p0, "https://mobilegw.dl.alipaydev.com/mgw.htm"
+
+    return-object p0
+
+    :cond_12
+    if-nez p0, :cond_17
+
+    sget-object p0, Lcom/alipay/sdk/m/n/a;->a:Ljava/lang/String;
+
+    return-object p0
+
+    :cond_17
+    sget-object p0, Lcom/alipay/sdk/m/n/a;->a:Ljava/lang/String;
+
+    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_21
+
+    sget-object p0, Lcom/alipay/sdk/m/n/a;->a:Ljava/lang/String;
+
+    :cond_21
+    return-object p0
+.end method

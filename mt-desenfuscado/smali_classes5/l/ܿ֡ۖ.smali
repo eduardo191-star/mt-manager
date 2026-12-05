@@ -1,0 +1,76 @@
+.class public abstract Ll/ܿ֡ۖ;
+.super Ll/ۡ֡ۖ;
+.source "I6PU"
+
+
+# instance fields
+.field public ۤ:Ljava/util/concurrent/Executor;
+
+.field public ܺ:Ll/᩻֡ۖ;
+
+.field public ᩷:Ll/᩻֡ۖ;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/concurrent/Executor;Ll/᩻֡ۖ;Ll/᩻֡ۖ;)V
+    .registers 4
+
+    invoke-direct {p0}, Ll/ۡ֡ۖ;-><init>()V
+
+    iput-object p1, p0, Ll/ܿ֡ۖ;->ۤ:Ljava/util/concurrent/Executor;
+
+    iput-object p2, p0, Ll/ܿ֡ۖ;->ܺ:Ll/᩻֡ۖ;
+
+    iput-object p3, p0, Ll/ܿ֡ۖ;->᩷:Ll/᩻֡ۖ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ܿ()Z
+    .registers 4
+
+    iget-object v0, p0, Ll/ܿ֡ۖ;->ۤ:Ljava/util/concurrent/Executor;
+
+    invoke-virtual {p0}, Ll/ܳ֡ۖ;->֫()Z
+
+    move-result v1
+
+    const/4 v2, 0x0
+
+    if-eqz v1, :cond_13
+
+    if-nez v0, :cond_d
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_d
+    const/4 v1, 0x0
+
+    iput-object v1, p0, Ll/ܿ֡ۖ;->ۤ:Ljava/util/concurrent/Executor;
+
+    invoke-interface {v0, p0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
+    :cond_13
+    return v2
+.end method
+
+.method public final ᩵()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/ܿ֡ۖ;->ܺ:Ll/᩻֡ۖ;
+
+    if-eqz v0, :cond_6
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_6
+    const/4 v0, 0x0
+
+    return v0
+.end method

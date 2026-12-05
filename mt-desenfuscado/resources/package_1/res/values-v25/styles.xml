@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<resources>
+  <style name="style_0x7f13018d" parent="@style/style_0x7f130198" />
+  <style name="style_0x7f13018e" parent="@style/style_0x7f130199" />
+  <style name="style_0x7f130198" parent="@android:style/Theme.Material.NoActionBar" />
+  <style name="style_0x7f130199" parent="@android:style/Theme.Material.Light.NoActionBar" />
+</resources>

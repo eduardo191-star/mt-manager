@@ -1,0 +1,25 @@
+.class public final Ll/ܿܿܰ;
+.super Ll/ܰܿܰ;
+.source "U9KG"
+
+
+# virtual methods
+.method public final ֫(Ll/۠ۡܶ;)Ll/ۤܶܰ;
+    .registers 3
+
+    new-instance v0, Ll/ۨ۫ܰ;
+
+    invoke-direct {v0, p1}, Ll/ۤܶܰ;-><init>(Ll/۠ۡܶ;)V
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/۫ᩴۖ;)Ll/᩷ܶܰ;
+    .registers 3
+
+    new-instance v0, Ll/ۢ۫ܰ;
+
+    invoke-direct {v0, p1}, Ll/᩷ܶܰ;-><init>(Ll/۫ᩴۖ;)V
+
+    return-object v0
+.end method

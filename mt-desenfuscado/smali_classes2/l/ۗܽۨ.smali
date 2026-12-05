@@ -1,0 +1,89 @@
+.class public final Ll/ۗܽۨ;
+.super Ljava/lang/Object;
+.source "I764"
+
+
+# direct methods
+.method public static ֫(Lbin/mt/json/JSONObject;Ljava/lang/String;J)J
+    .registers 4
+
+    invoke-virtual {p0, p1}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object p0
+
+    if-nez p0, :cond_7
+
+    return-wide p2
+
+    :cond_7
+    invoke-virtual {p0}, Lbin/mt/json/JSONValue;->isNumber()Z
+
+    move-result p1
+
+    if-nez p1, :cond_12
+
+    invoke-virtual {p0}, Lbin/mt/json/JSONValue;->asLong()J
+
+    move-result-wide p0
+
+    return-wide p0
+
+    :cond_12
+    invoke-virtual {p0}, Lbin/mt/json/JSONValue;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    const/16 p1, 0xa
+
+    :try_start_18
+    invoke-static {p0, p1}, Ljava/lang/Long;->parseLong(Ljava/lang/String;I)J
+
+    move-result-wide p0
+    :try_end_1c
+    .catch Ljava/lang/NumberFormatException; {:try_start_18 .. :try_end_1c} :catch_1d
+
+    return-wide p0
+
+    :catch_1d
+    move-exception p1
+
+    :try_start_1e
+    invoke-static {p0}, Ll/᩷᩻ۙ;->֨(Ljava/lang/String;)J
+
+    move-result-wide p0
+    :try_end_22
+    .catch Ljava/lang/NumberFormatException; {:try_start_1e .. :try_end_22} :catch_23
+
+    return-wide p0
+
+    :catch_23
+    throw p1
+.end method
+
+.method public static ֫(Ljava/lang/String;)Lbin/mt/json/JSONObject;
+    .registers 3
+
+    :try_start_0
+    invoke-static {p0}, Lbin/mt/json/JSON;->parse(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Lbin/mt/json/JSONValue;->asObject()Lbin/mt/json/JSONObject;
+
+    move-result-object p0
+    :try_end_8
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_8} :catch_9
+
+    return-object p0
+
+    :catch_9
+    move-exception p0
+
+    new-instance v0, Ll/ܰܽۨ;
+
+    const-string v1, "Unable to parse radare2 native response"
+
+    invoke-direct {v0, v1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw v0
+.end method

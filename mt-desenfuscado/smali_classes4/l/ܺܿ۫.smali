@@ -1,0 +1,285 @@
+.class public final Ll/ܺܿ۫;
+.super Ljava/lang/Object;
+.source "E6MO"
+
+# interfaces
+.implements Ljava/lang/AutoCloseable;
+
+
+# instance fields
+.field public ۗ:Z
+
+.field public final ᩴ:Ll/ۤܿ۫;
+
+.field public ᩹:J
+
+
+# direct methods
+.method public constructor <init>(Ll/ۤܿ۫;J)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܺܿ۫;->ᩴ:Ll/ۤܿ۫;
+
+    iput-wide p2, p0, Ll/ܺܿ۫;->᩹:J
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 10
+
+    iget-object v0, p0, Ll/ܺܿ۫;->ᩴ:Ll/ۤܿ۫;
+
+    monitor-enter v0
+
+    :try_start_3
+    iget-boolean v1, p0, Ll/ܺܿ۫;->ۗ:Z
+
+    if-eqz v1, :cond_9
+
+    monitor-exit v0
+
+    return-void
+
+    :cond_9
+    iget-wide v1, p0, Ll/ܺܿ۫;->᩹:J
+
+    const-wide/16 v3, 0x0
+
+    cmp-long v5, v1, v3
+
+    if-lez v5, :cond_18
+
+    iget-object v1, p0, Ll/ܺܿ۫;->ᩴ:Ll/ۤܿ۫;
+
+    invoke-static {v1}, Ll/ۤܿ۫;->ۡ(Ll/ۤܿ۫;)Ljava/lang/Runnable;
+
+    move-result-object v1
+
+    goto :goto_19
+
+    :cond_18
+    const/4 v1, 0x0
+
+    :goto_19
+    iget-object v2, p0, Ll/ܺܿ۫;->ᩴ:Ll/ۤܿ۫;
+
+    invoke-static {v2}, Ll/ۤܿ۫;->۟(Ll/ۤܿ۫;)J
+
+    move-result-wide v5
+
+    iget-wide v7, p0, Ll/ܺܿ۫;->᩹:J
+
+    sub-long/2addr v5, v7
+
+    invoke-static {v2, v5, v6}, Ll/ۤܿ۫;->֨(Ll/ۤܿ۫;J)V
+
+    iput-wide v3, p0, Ll/ܺܿ۫;->᩹:J
+
+    const/4 v2, 0x1
+
+    iput-boolean v2, p0, Ll/ܺܿ۫;->ۗ:Z
+
+    monitor-exit v0
+    :try_end_2b
+    .catchall {:try_start_3 .. :try_end_2b} :catchall_31
+
+    if-eqz v1, :cond_30
+
+    invoke-interface {v1}, Ljava/lang/Runnable;->run()V
+
+    :cond_30
+    return-void
+
+    :catchall_31
+    move-exception v1
+
+    :try_start_32
+    monitor-exit v0
+    :try_end_33
+    .catchall {:try_start_32 .. :try_end_33} :catchall_31
+
+    throw v1
+.end method
+
+.method public final ֨(J)Z
+    .registers 10
+
+    const-wide/16 v0, 0x0
+
+    cmp-long v2, p1, v0
+
+    if-ltz v2, :cond_71
+
+    iget-object v0, p0, Ll/ܺܿ۫;->ᩴ:Ll/ۤܿ۫;
+
+    monitor-enter v0
+
+    :try_start_9
+    iget-boolean v1, p0, Ll/ܺܿ۫;->ۗ:Z
+
+    if-nez v1, :cond_6b
+
+    iget-object v1, p0, Ll/ܺܿ۫;->ᩴ:Ll/ۤܿ۫;
+
+    invoke-static {v1}, Ll/ۤܿ۫;->֫(Ll/ۤܿ۫;)J
+
+    move-result-wide v1
+
+    iget-object v3, p0, Ll/ܺܿ۫;->ᩴ:Ll/ۤܿ۫;
+
+    invoke-static {v3}, Ll/ۤܿ۫;->۟(Ll/ۤܿ۫;)J
+
+    move-result-wide v3
+
+    iget-wide v5, p0, Ll/ܺܿ۫;->᩹:J
+
+    sub-long/2addr v3, v5
+
+    sub-long/2addr v1, v3
+
+    cmp-long v3, p1, v1
+
+    if-gtz v3, :cond_6b
+
+    iget-object v1, p0, Ll/ܺܿ۫;->ᩴ:Ll/ۤܿ۫;
+
+    invoke-static {v1}, Ll/ۤܿ۫;->۟(Ll/ۤܿ۫;)J
+
+    move-result-wide v2
+
+    iget-wide v4, p0, Ll/ܺܿ۫;->᩹:J
+
+    sub-long/2addr v2, v4
+
+    add-long/2addr v2, p1
+
+    invoke-static {v1, v2, v3}, Ll/ۤܿ۫;->ۡ(Ll/ۤܿ۫;J)Z
+
+    move-result v1
+
+    if-nez v1, :cond_32
+
+    goto :goto_6b
+
+    :cond_32
+    iget-wide v1, p0, Ll/ܺܿ۫;->᩹:J
+
+    cmp-long v3, p1, v1
+
+    if-gez v3, :cond_3f
+
+    iget-object v1, p0, Ll/ܺܿ۫;->ᩴ:Ll/ۤܿ۫;
+
+    invoke-static {v1}, Ll/ۤܿ۫;->ۡ(Ll/ۤܿ۫;)Ljava/lang/Runnable;
+
+    move-result-object v1
+
+    goto :goto_40
+
+    :cond_3f
+    const/4 v1, 0x0
+
+    :goto_40
+    iget-object v2, p0, Ll/ܺܿ۫;->ᩴ:Ll/ۤܿ۫;
+
+    invoke-static {v2}, Ll/ۤܿ۫;->۟(Ll/ۤܿ۫;)J
+
+    move-result-wide v3
+
+    iget-wide v5, p0, Ll/ܺܿ۫;->᩹:J
+
+    sub-long v5, p1, v5
+
+    add-long/2addr v5, v3
+
+    invoke-static {v2, v5, v6}, Ll/ۤܿ۫;->֨(Ll/ۤܿ۫;J)V
+
+    iput-wide p1, p0, Ll/ܺܿ۫;->᩹:J
+
+    iget-object p1, p0, Ll/ܺܿ۫;->ᩴ:Ll/ۤܿ۫;
+
+    invoke-static {p1}, Ll/ۤܿ۫;->֨(Ll/ۤܿ۫;)J
+
+    move-result-wide v2
+
+    iget-object p2, p0, Ll/ܺܿ۫;->ᩴ:Ll/ۤܿ۫;
+
+    invoke-static {p2}, Ll/ۤܿ۫;->۟(Ll/ۤܿ۫;)J
+
+    move-result-wide v4
+
+    invoke-static {v2, v3, v4, v5}, Ljava/lang/Math;->max(JJ)J
+
+    move-result-wide v2
+
+    invoke-static {p1, v2, v3}, Ll/ۤܿ۫;->֫(Ll/ۤܿ۫;J)V
+
+    monitor-exit v0
+    :try_end_64
+    .catchall {:try_start_9 .. :try_end_64} :catchall_6e
+
+    if-eqz v1, :cond_69
+
+    invoke-interface {v1}, Ljava/lang/Runnable;->run()V
+
+    :cond_69
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_6b
+    :goto_6b
+    const/4 p1, 0x0
+
+    :try_start_6c
+    monitor-exit v0
+
+    return p1
+
+    :catchall_6e
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_70
+    .catchall {:try_start_6c .. :try_end_70} :catchall_6e
+
+    throw p1
+
+    :cond_71
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string p2, "Allocation must not be negative"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֫()J
+    .registers 4
+
+    iget-object v0, p0, Ll/ܺܿ۫;->ᩴ:Ll/ۤܿ۫;
+
+    monitor-enter v0
+
+    :try_start_3
+    iget-wide v1, p0, Ll/ܺܿ۫;->᩹:J
+
+    monitor-exit v0
+
+    return-wide v1
+
+    :catchall_7
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_9
+    .catchall {:try_start_3 .. :try_end_9} :catchall_7
+
+    throw v1
+.end method

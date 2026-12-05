@@ -1,0 +1,537 @@
+.class public Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;
+.super Ljava/lang/Object;
+.source "TransferDBBase.java"
+
+
+# static fields
+.field public static final ۙ:Ljava/lang/Object;
+
+.field public static final ᩵:Lcom/amazonaws/logging/Log;
+
+
+# instance fields
+.field public ֨:Landroid/database/sqlite/SQLiteDatabase;
+
+.field public final ֫:Landroid/net/Uri;
+
+.field public final ۟:Landroid/content/UriMatcher;
+
+.field public final ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDatabaseHelper;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    const-class v0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;
+
+    invoke-static {v0}, Lcom/amazonaws/logging/LogFactory;->֫(Ljava/lang/Class;)Lcom/amazonaws/logging/Log;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->᩵:Lcom/amazonaws/logging/Log;
+
+    new-instance v0, Ljava/lang/Object;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->ۙ:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;)V
+    .registers 5
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v1, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDatabaseHelper;
+
+    invoke-direct {v1, p1}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDatabaseHelper;-><init>(Landroid/content/Context;)V
+
+    iput-object v1, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDatabaseHelper;
+
+    invoke-virtual {v1}, Landroid/database/sqlite/SQLiteOpenHelper;->getWritableDatabase()Landroid/database/sqlite/SQLiteDatabase;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֨:Landroid/database/sqlite/SQLiteDatabase;
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string v1, "content://"
+
+    invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "/transfers"
+
+    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p1}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֫:Landroid/net/Uri;
+
+    new-instance p1, Landroid/content/UriMatcher;
+
+    const/4 v1, -0x1
+
+    invoke-direct {p1, v1}, Landroid/content/UriMatcher;-><init>(I)V
+
+    iput-object p1, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->۟:Landroid/content/UriMatcher;
+
+    const-string v1, "transfers"
+
+    const/16 v2, 0xa
+
+    invoke-virtual {p1, v0, v1, v2}, Landroid/content/UriMatcher;->addURI(Ljava/lang/String;Ljava/lang/String;I)V
+
+    const-string v1, "transfers/#"
+
+    const/16 v2, 0x14
+
+    invoke-virtual {p1, v0, v1, v2}, Landroid/content/UriMatcher;->addURI(Ljava/lang/String;Ljava/lang/String;I)V
+
+    const-string v1, "transfers/part/#"
+
+    const/16 v2, 0x1e
+
+    invoke-virtual {p1, v0, v1, v2}, Landroid/content/UriMatcher;->addURI(Ljava/lang/String;Ljava/lang/String;I)V
+
+    const-string v1, "transfers/state/*"
+
+    const/16 v2, 0x28
+
+    invoke-virtual {p1, v0, v1, v2}, Landroid/content/UriMatcher;->addURI(Ljava/lang/String;Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+.method private ֨()V
+    .registers 3
+
+    sget-object v0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->ۙ:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    :try_start_3
+    iget-object v1, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֨:Landroid/database/sqlite/SQLiteDatabase;
+
+    invoke-virtual {v1}, Landroid/database/sqlite/SQLiteDatabase;->isOpen()Z
+
+    move-result v1
+
+    if-nez v1, :cond_13
+
+    iget-object v1, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDatabaseHelper;
+
+    invoke-virtual {v1}, Landroid/database/sqlite/SQLiteOpenHelper;->getWritableDatabase()Landroid/database/sqlite/SQLiteDatabase;
+
+    move-result-object v1
+
+    iput-object v1, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֨:Landroid/database/sqlite/SQLiteDatabase;
+
+    :cond_13
+    monitor-exit v0
+
+    return-void
+
+    :catchall_15
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_17
+    .catchall {:try_start_3 .. :try_end_17} :catchall_15
+
+    throw v1
+.end method
+
+
+# virtual methods
+.method public final ֫(Landroid/net/Uri;)I
+    .registers 7
+
+    iget-object v0, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->۟:Landroid/content/UriMatcher;
+
+    invoke-virtual {v0, p1}, Landroid/content/UriMatcher;->match(Landroid/net/Uri;)I
+
+    move-result v0
+
+    invoke-direct {p0}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֨()V
+
+    const/16 v1, 0xa
+
+    const/4 v2, 0x0
+
+    const-string v3, "awstransfer"
+
+    if-eq v0, v1, :cond_54
+
+    const/16 v1, 0x14
+
+    if-ne v0, v1, :cond_40
+
+    invoke-virtual {p1}, Landroid/net/Uri;->getLastPathSegment()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    const-string v1, "_id="
+
+    if-eqz v0, :cond_33
+
+    iget-object v0, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֨:Landroid/database/sqlite/SQLiteDatabase;
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v0, v3, p1, v2}, Landroid/database/sqlite/SQLiteDatabase;->delete(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)I
+
+    move-result p1
+
+    return p1
+
+    :cond_33
+    iget-object v0, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֨:Landroid/database/sqlite/SQLiteDatabase;
+
+    const-string v4, " and null"
+
+    invoke-static {v1, p1, v4}, Ll/᩹ܽ֫;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v0, v3, p1, v2}, Landroid/database/sqlite/SQLiteDatabase;->delete(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)I
+
+    move-result p1
+
+    return p1
+
+    :cond_40
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "Unknown URI: "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_54
+    iget-object p1, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֨:Landroid/database/sqlite/SQLiteDatabase;
+
+    invoke-virtual {p1, v3, v2, v2}, Landroid/database/sqlite/SQLiteDatabase;->delete(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final declared-synchronized ֫(Landroid/net/Uri;Landroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/String;)I
+    .registers 11
+
+    const-string v1, "Unknown URI: "
+
+    const-string v2, "_id="
+
+    const-string v3, "_id="
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_8
+    iget-object v4, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->۟:Landroid/content/UriMatcher;
+
+    invoke-virtual {v4, p1}, Landroid/content/UriMatcher;->match(Landroid/net/Uri;)I
+
+    move-result v4
+
+    invoke-direct {p0}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֨()V
+
+    const/16 v5, 0xa
+
+    if-eq v4, v5, :cond_68
+
+    const/16 v5, 0x14
+
+    if-ne v4, v5, :cond_56
+
+    invoke-virtual {p1}, Landroid/net/Uri;->getLastPathSegment()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_39
+
+    iget-object p3, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֨:Landroid/database/sqlite/SQLiteDatabase;
+
+    const-string p4, "awstransfer"
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p3, p4, p2, p1, v1}, Landroid/database/sqlite/SQLiteDatabase;->update(Ljava/lang/String;Landroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/String;)I
+
+    move-result p1
+
+    goto :goto_70
+
+    :cond_39
+    iget-object v1, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֨:Landroid/database/sqlite/SQLiteDatabase;
+
+    const-string v3, "awstransfer"
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, " and "
+
+    invoke-virtual {v4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v1, v3, p2, p1, p4}, Landroid/database/sqlite/SQLiteDatabase;->update(Ljava/lang/String;Landroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/String;)I
+
+    move-result p1
+
+    goto :goto_70
+
+    :cond_56
+    new-instance p2, Ljava/lang/IllegalArgumentException;
+
+    new-instance p3, Ljava/lang/StringBuilder;
+
+    invoke-direct {p3, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p2, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p2
+
+    :cond_68
+    iget-object p1, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֨:Landroid/database/sqlite/SQLiteDatabase;
+
+    const-string v1, "awstransfer"
+
+    invoke-virtual {p1, v1, p2, p3, p4}, Landroid/database/sqlite/SQLiteDatabase;->update(Ljava/lang/String;Landroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/String;)I
+
+    move-result p1
+    :try_end_70
+    .catchall {:try_start_8 .. :try_end_70} :catchall_72
+
+    :goto_70
+    monitor-exit v0
+
+    return p1
+
+    :catchall_72
+    move-exception p1
+
+    :try_start_73
+    monitor-exit v0
+    :try_end_74
+    .catchall {:try_start_73 .. :try_end_74} :catchall_72
+
+    throw p1
+.end method
+
+.method public final ֫(Landroid/net/Uri;Ljava/lang/String;[Ljava/lang/String;)Landroid/database/Cursor;
+    .registers 12
+
+    new-instance v0, Landroid/database/sqlite/SQLiteQueryBuilder;
+
+    invoke-direct {v0}, Landroid/database/sqlite/SQLiteQueryBuilder;-><init>()V
+
+    const-string v1, "awstransfer"
+
+    invoke-virtual {v0, v1}, Landroid/database/sqlite/SQLiteQueryBuilder;->setTables(Ljava/lang/String;)V
+
+    iget-object v1, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->۟:Landroid/content/UriMatcher;
+
+    invoke-virtual {v1, p1}, Landroid/content/UriMatcher;->match(Landroid/net/Uri;)I
+
+    move-result v1
+
+    const/16 v2, 0xa
+
+    if-eq v1, v2, :cond_6d
+
+    const/16 v2, 0x14
+
+    if-eq v1, v2, :cond_57
+
+    const/16 v2, 0x1e
+
+    if-eq v1, v2, :cond_41
+
+    const/16 v2, 0x28
+
+    if-ne v1, v2, :cond_2d
+
+    const-string v1, "state="
+
+    invoke-virtual {v0, v1}, Landroid/database/sqlite/SQLiteQueryBuilder;->appendWhere(Ljava/lang/CharSequence;)V
+
+    invoke-virtual {p1}, Landroid/net/Uri;->getLastPathSegment()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Landroid/database/sqlite/SQLiteQueryBuilder;->appendWhereEscapeString(Ljava/lang/String;)V
+
+    goto :goto_72
+
+    :cond_2d
+    new-instance p2, Ljava/lang/IllegalArgumentException;
+
+    new-instance p3, Ljava/lang/StringBuilder;
+
+    const-string v0, "Unknown URI: "
+
+    invoke-direct {p3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p2, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p2
+
+    :cond_41
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "main_upload_id="
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Landroid/net/Uri;->getLastPathSegment()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Landroid/database/sqlite/SQLiteQueryBuilder;->appendWhere(Ljava/lang/CharSequence;)V
+
+    goto :goto_72
+
+    :cond_57
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "_id="
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Landroid/net/Uri;->getLastPathSegment()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Landroid/database/sqlite/SQLiteQueryBuilder;->appendWhere(Ljava/lang/CharSequence;)V
+
+    goto :goto_72
+
+    :cond_6d
+    const-string p1, "part_num=0"
+
+    invoke-virtual {v0, p1}, Landroid/database/sqlite/SQLiteQueryBuilder;->appendWhere(Ljava/lang/CharSequence;)V
+
+    :goto_72
+    invoke-direct {p0}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֨()V
+
+    iget-object v1, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֨:Landroid/database/sqlite/SQLiteDatabase;
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v7, 0x0
+
+    move-object v3, p2
+
+    move-object v4, p3
+
+    invoke-virtual/range {v0 .. v7}, Landroid/database/sqlite/SQLiteQueryBuilder;->query(Landroid/database/sqlite/SQLiteDatabase;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫()Landroid/net/Uri;
+    .registers 2
+
+    iget-object v0, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֫:Landroid/net/Uri;
+
+    return-object v0
+.end method

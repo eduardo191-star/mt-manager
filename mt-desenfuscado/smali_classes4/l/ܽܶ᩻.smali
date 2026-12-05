@@ -1,0 +1,20 @@
+.class public abstract Ll/ܽܶ᩻;
+.super Ljava/lang/Object;
+.source "491A"
+
+
+# direct methods
+.method public static ֫()Ll/ܽܶ᩻;
+    .registers 1
+
+    new-instance v0, Ll/᩶ܶ᩻;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public abstract ֫(Ljava/lang/String;)Ljava/lang/Iterable;
+.end method

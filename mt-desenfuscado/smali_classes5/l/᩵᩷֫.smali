@@ -1,0 +1,29 @@
+.class public final Ll/᩵᩷֫;
+.super Ll/۫᩷֫;
+.source "U7MS"
+
+
+# instance fields
+.field public final ܳ:Z
+
+.field public final ᩳ:Z
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ll/ܿ᩷֫;JIJLl/֨᩻֫;Ljava/lang/String;Ljava/lang/String;JJZZZ)V
+    .registers 20
+
+    move-object v0, p0
+
+    invoke-direct/range {p0 .. p15}, Ll/۫᩷֫;-><init>(Ljava/lang/String;Ll/ܿ᩷֫;JIJLl/֨᩻֫;Ljava/lang/String;Ljava/lang/String;JJZ)V
+
+    move/from16 v1, p16
+
+    iput-boolean v1, v0, Ll/᩵᩷֫;->ᩳ:Z
+
+    move/from16 v1, p17
+
+    iput-boolean v1, v0, Ll/᩵᩷֫;->ܳ:Z
+
+    return-void
+.end method

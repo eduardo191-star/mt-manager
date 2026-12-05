@@ -1,0 +1,133 @@
+.class public Ll/᩵ۛ۫;
+.super Ll/ۖۛ۫;
+.source "17MX"
+
+# interfaces
+.implements Lbin/mt/plugin/api/ui/PluginLinearLayout;
+
+
+# instance fields
+.field public ܿ:I
+
+
+# direct methods
+.method public constructor <init>(Lbin/mt/plugin/api/ui/PluginUI;Lbin/mt/plugin/api/ui/PluginViewGroup;)V
+    .registers 3
+
+    invoke-direct {p0, p1, p2}, Ll/ۖۛ۫;-><init>(Lbin/mt/plugin/api/ui/PluginUI;Lbin/mt/plugin/api/ui/PluginViewGroup;)V
+
+    const p1, 0x800033
+
+    iput p1, p0, Ll/᩵ۛ۫;->ܿ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getGravity()I
+    .registers 3
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x18
+
+    if-ge v0, v1, :cond_9
+
+    iget v0, p0, Ll/᩵ۛ۫;->ܿ:I
+
+    return v0
+
+    :cond_9
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/LinearLayout;
+
+    invoke-virtual {v0}, Landroid/widget/LinearLayout;->getGravity()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final isHorizontal()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/LinearLayout;
+
+    invoke-virtual {v0}, Landroid/widget/LinearLayout;->getOrientation()I
+
+    move-result v0
+
+    if-nez v0, :cond_c
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_c
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final isVertical()Z
+    .registers 3
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/LinearLayout;
+
+    invoke-virtual {v0}, Landroid/widget/LinearLayout;->getOrientation()I
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    if-ne v0, v1, :cond_c
+
+    return v1
+
+    :cond_c
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final setGravity(I)V
+    .registers 4
+
+    invoke-static {}, Ll/֨ۢ۬;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_16
+
+    iget-object v0, p0, Ll/ۚۛ۫;->ۙ:Landroid/view/View;
+
+    check-cast v0, Landroid/widget/LinearLayout;
+
+    invoke-virtual {v0, p1}, Landroid/widget/LinearLayout;->setGravity(I)V
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x18
+
+    if-ge v0, v1, :cond_15
+
+    iput p1, p0, Ll/᩵ۛ۫;->ܿ:I
+
+    :cond_15
+    return-void
+
+    :cond_16
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "This method must be called on the UI thread"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method

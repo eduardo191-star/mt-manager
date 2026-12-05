@@ -1,0 +1,786 @@
+.class public final Lcom/google/android/material/drawable/DrawableUtils;
+.super Ljava/lang/Object;
+.source "DrawableUtils.java"
+
+
+# static fields
+.field public static final INTRINSIC_SIZE:I = -0x1
+
+.field public static final UNSPECIFIED_HEIGHT:I = -0x1
+
+.field public static final UNSPECIFIED_WIDTH:I = -0x1
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static compositeTwoLayeredDrawable(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)Landroid/graphics/drawable/Drawable;
+    .registers 3
+
+    const/4 v0, -0x1
+
+    invoke-static {p0, p1, v0, v0}, Lcom/google/android/material/drawable/DrawableUtils;->compositeTwoLayeredDrawable(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;II)Landroid/graphics/drawable/Drawable;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static compositeTwoLayeredDrawable(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;II)Landroid/graphics/drawable/Drawable;
+    .registers 20
+
+    move-object/from16 v0, p1
+
+    move/from16 v1, p2
+
+    move/from16 v2, p3
+
+    if-nez p0, :cond_9
+
+    return-object v0
+
+    :cond_9
+    if-nez v0, :cond_c
+
+    return-object p0
+
+    :cond_c
+    const/4 v3, 0x0
+
+    const/4 v4, 0x1
+
+    const/4 v5, -0x1
+
+    if-eq v1, v5, :cond_15
+
+    if-eq v2, v5, :cond_15
+
+    const/4 v6, 0x1
+
+    goto :goto_16
+
+    :cond_15
+    const/4 v6, 0x0
+
+    :goto_16
+    if-ne v1, v5, :cond_1c
+
+    invoke-static/range {p0 .. p1}, Lcom/google/android/material/drawable/DrawableUtils;->getTopLayerIntrinsicWidth(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)I
+
+    move-result v1
+
+    :cond_1c
+    if-ne v2, v5, :cond_22
+
+    invoke-static/range {p0 .. p1}, Lcom/google/android/material/drawable/DrawableUtils;->getTopLayerIntrinsicHeight(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)I
+
+    move-result v2
+
+    :cond_22
+    invoke-virtual/range {p0 .. p0}, Landroid/graphics/drawable/Drawable;->getIntrinsicWidth()I
+
+    move-result v5
+
+    if-gt v1, v5, :cond_2f
+
+    invoke-virtual/range {p0 .. p0}, Landroid/graphics/drawable/Drawable;->getIntrinsicHeight()I
+
+    move-result v5
+
+    if-gt v2, v5, :cond_2f
+
+    goto :goto_54
+
+    :cond_2f
+    int-to-float v1, v1
+
+    int-to-float v2, v2
+
+    div-float/2addr v1, v2
+
+    invoke-virtual/range {p0 .. p0}, Landroid/graphics/drawable/Drawable;->getIntrinsicWidth()I
+
+    move-result v2
+
+    int-to-float v2, v2
+
+    invoke-virtual/range {p0 .. p0}, Landroid/graphics/drawable/Drawable;->getIntrinsicHeight()I
+
+    move-result v5
+
+    int-to-float v5, v5
+
+    div-float/2addr v2, v5
+
+    cmpl-float v2, v1, v2
+
+    if-ltz v2, :cond_4c
+
+    invoke-virtual/range {p0 .. p0}, Landroid/graphics/drawable/Drawable;->getIntrinsicWidth()I
+
+    move-result v2
+
+    int-to-float v5, v2
+
+    div-float/2addr v5, v1
+
+    float-to-int v1, v5
+
+    move v15, v2
+
+    move v2, v1
+
+    move v1, v15
+
+    goto :goto_54
+
+    :cond_4c
+    invoke-virtual/range {p0 .. p0}, Landroid/graphics/drawable/Drawable;->getIntrinsicHeight()I
+
+    move-result v2
+
+    int-to-float v5, v2
+
+    mul-float v1, v1, v5
+
+    float-to-int v1, v1
+
+    :goto_54
+    sget v5, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v7, 0x17
+
+    const/4 v8, 0x2
+
+    if-lt v5, v7, :cond_6f
+
+    new-instance v5, Landroid/graphics/drawable/LayerDrawable;
+
+    new-array v6, v8, [Landroid/graphics/drawable/Drawable;
+
+    aput-object p0, v6, v3
+
+    aput-object v0, v6, v4
+
+    invoke-direct {v5, v6}, Landroid/graphics/drawable/LayerDrawable;-><init>([Landroid/graphics/drawable/Drawable;)V
+
+    invoke-virtual {v5, v4, v1, v2}, Landroid/graphics/drawable/LayerDrawable;->setLayerSize(III)V
+
+    const/16 v0, 0x11
+
+    invoke-virtual {v5, v4, v0}, Landroid/graphics/drawable/LayerDrawable;->setLayerGravity(II)V
+
+    return-object v5
+
+    :cond_6f
+    if-eqz v6, :cond_77
+
+    new-instance v5, Lcom/google/android/material/drawable/ScaledDrawableWrapper;
+
+    invoke-direct {v5, v0, v1, v2}, Lcom/google/android/material/drawable/ScaledDrawableWrapper;-><init>(Landroid/graphics/drawable/Drawable;II)V
+
+    move-object v0, v5
+
+    :cond_77
+    new-instance v5, Landroid/graphics/drawable/LayerDrawable;
+
+    new-array v6, v8, [Landroid/graphics/drawable/Drawable;
+
+    aput-object p0, v6, v3
+
+    aput-object v0, v6, v4
+
+    invoke-direct {v5, v6}, Landroid/graphics/drawable/LayerDrawable;-><init>([Landroid/graphics/drawable/Drawable;)V
+
+    invoke-virtual/range {p0 .. p0}, Landroid/graphics/drawable/Drawable;->getIntrinsicWidth()I
+
+    move-result v0
+
+    sub-int/2addr v0, v1
+
+    div-int/2addr v0, v8
+
+    invoke-static {v0, v3}, Ljava/lang/Math;->max(II)I
+
+    move-result v13
+
+    invoke-virtual/range {p0 .. p0}, Landroid/graphics/drawable/Drawable;->getIntrinsicHeight()I
+
+    move-result v0
+
+    sub-int/2addr v0, v2
+
+    div-int/2addr v0, v8
+
+    invoke-static {v0, v3}, Ljava/lang/Math;->max(II)I
+
+    move-result v14
+
+    const/4 v10, 0x1
+
+    move-object v9, v5
+
+    move v11, v13
+
+    move v12, v14
+
+    invoke-virtual/range {v9 .. v14}, Landroid/graphics/drawable/LayerDrawable;->setLayerInset(IIIII)V
+
+    return-object v5
+.end method
+
+.method public static createTintableDrawableIfNeeded(Landroid/graphics/drawable/Drawable;Landroid/content/res/ColorStateList;Landroid/graphics/PorterDuff$Mode;)Landroid/graphics/drawable/Drawable;
+    .registers 4
+
+    const/4 v0, 0x0
+
+    invoke-static {p0, p1, p2, v0}, Lcom/google/android/material/drawable/DrawableUtils;->createTintableMutatedDrawableIfNeeded(Landroid/graphics/drawable/Drawable;Landroid/content/res/ColorStateList;Landroid/graphics/PorterDuff$Mode;Z)Landroid/graphics/drawable/Drawable;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static createTintableMutatedDrawableIfNeeded(Landroid/graphics/drawable/Drawable;Landroid/content/res/ColorStateList;Landroid/graphics/PorterDuff$Mode;)Landroid/graphics/drawable/Drawable;
+    .registers 5
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x17
+
+    if-ge v0, v1, :cond_8
+
+    const/4 v0, 0x1
+
+    goto :goto_9
+
+    :cond_8
+    const/4 v0, 0x0
+
+    :goto_9
+    invoke-static {p0, p1, p2, v0}, Lcom/google/android/material/drawable/DrawableUtils;->createTintableMutatedDrawableIfNeeded(Landroid/graphics/drawable/Drawable;Landroid/content/res/ColorStateList;Landroid/graphics/PorterDuff$Mode;Z)Landroid/graphics/drawable/Drawable;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static createTintableMutatedDrawableIfNeeded(Landroid/graphics/drawable/Drawable;Landroid/content/res/ColorStateList;Landroid/graphics/PorterDuff$Mode;Z)Landroid/graphics/drawable/Drawable;
+    .registers 4
+
+    if-nez p0, :cond_4
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_4
+    if-eqz p1, :cond_14
+
+    invoke-static {p0}, Ll/᩶ۧ;->᩵(Landroid/graphics/drawable/Drawable;)Landroid/graphics/drawable/Drawable;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->mutate()Landroid/graphics/drawable/Drawable;
+
+    move-result-object p0
+
+    if-eqz p2, :cond_13
+
+    invoke-static {p0, p2}, Ll/᩶ۧ;->֫(Landroid/graphics/drawable/Drawable;Landroid/graphics/PorterDuff$Mode;)V
+
+    :cond_13
+    return-object p0
+
+    :cond_14
+    if-eqz p3, :cond_19
+
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->mutate()Landroid/graphics/drawable/Drawable;
+
+    :cond_19
+    return-object p0
+.end method
+
+.method public static getCheckedState([I)[I
+    .registers 4
+
+    const/4 v0, 0x0
+
+    :goto_1
+    array-length v1, p0
+
+    const v2, 0x10100a0
+
+    if-ge v0, v1, :cond_1a
+
+    aget v1, p0, v0
+
+    if-ne v1, v2, :cond_c
+
+    return-object p0
+
+    :cond_c
+    if-nez v1, :cond_17
+
+    invoke-virtual {p0}, [I->clone()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, [I
+
+    aput v2, p0, v0
+
+    return-object p0
+
+    :cond_17
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_1
+
+    :cond_1a
+    array-length v0, p0
+
+    add-int/lit8 v0, v0, 0x1
+
+    invoke-static {p0, v0}, Ljava/util/Arrays;->copyOf([II)[I
+
+    move-result-object v0
+
+    array-length p0, p0
+
+    aput v2, v0, p0
+
+    return-object v0
+.end method
+
+.method public static getColorStateListOrNull(Landroid/graphics/drawable/Drawable;)Landroid/content/res/ColorStateList;
+    .registers 3
+
+    instance-of v0, p0, Landroid/graphics/drawable/ColorDrawable;
+
+    if-eqz v0, :cond_f
+
+    check-cast p0, Landroid/graphics/drawable/ColorDrawable;
+
+    invoke-virtual {p0}, Landroid/graphics/drawable/ColorDrawable;->getColor()I
+
+    move-result p0
+
+    invoke-static {p0}, Landroid/content/res/ColorStateList;->valueOf(I)Landroid/content/res/ColorStateList;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_f
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x1d
+
+    if-lt v0, v1, :cond_20
+
+    instance-of v0, p0, Landroid/graphics/drawable/ColorStateListDrawable;
+
+    if-eqz v0, :cond_20
+
+    check-cast p0, Landroid/graphics/drawable/ColorStateListDrawable;
+
+    invoke-virtual {p0}, Landroid/graphics/drawable/ColorStateListDrawable;->getColorStateList()Landroid/content/res/ColorStateList;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_20
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public static getTopLayerIntrinsicHeight(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)I
+    .registers 3
+
+    invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->getIntrinsicHeight()I
+
+    move-result p1
+
+    const/4 v0, -0x1
+
+    if-eq p1, v0, :cond_8
+
+    return p1
+
+    :cond_8
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->getIntrinsicHeight()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static getTopLayerIntrinsicWidth(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)I
+    .registers 3
+
+    invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->getIntrinsicWidth()I
+
+    move-result p1
+
+    const/4 v0, -0x1
+
+    if-eq p1, v0, :cond_8
+
+    return p1
+
+    :cond_8
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->getIntrinsicWidth()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static getUncheckedState([I)[I
+    .registers 7
+
+    array-length v0, p0
+
+    new-array v0, v0, [I
+
+    array-length v1, p0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    :goto_6
+    if-ge v2, v1, :cond_17
+
+    aget v4, p0, v2
+
+    const v5, 0x10100a0
+
+    if-eq v4, v5, :cond_14
+
+    add-int/lit8 v5, v3, 0x1
+
+    aput v4, v0, v3
+
+    move v3, v5
+
+    :cond_14
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_6
+
+    :cond_17
+    return-object v0
+.end method
+
+.method public static parseDrawableXml(Landroid/content/Context;ILjava/lang/CharSequence;)Landroid/util/AttributeSet;
+    .registers 6
+
+    :try_start_0
+    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p0
+
+    invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getXml(I)Landroid/content/res/XmlResourceParser;
+
+    move-result-object p0
+
+    :cond_8
+    invoke-interface {p0}, Lorg/xmlpull/v1/XmlPullParser;->next()I
+
+    move-result v0
+
+    const/4 v1, 0x2
+
+    if-eq v0, v1, :cond_12
+
+    const/4 v2, 0x1
+
+    if-ne v0, v2, :cond_8
+
+    :cond_12
+    if-ne v0, v1, :cond_3f
+
+    invoke-interface {p0}, Lorg/xmlpull/v1/XmlPullParser;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0, p2}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_23
+
+    invoke-static {p0}, Landroid/util/Xml;->asAttributeSet(Lorg/xmlpull/v1/XmlPullParser;)Landroid/util/AttributeSet;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_23
+    new-instance p0, Lorg/xmlpull/v1/XmlPullParserException;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v1, "Must have a <"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string p2, "> start tag"
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-direct {p0, p2}, Lorg/xmlpull/v1/XmlPullParserException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_3f
+    new-instance p0, Lorg/xmlpull/v1/XmlPullParserException;
+
+    const-string p2, "No start tag found"
+
+    invoke-direct {p0, p2}, Lorg/xmlpull/v1/XmlPullParserException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+    :try_end_47
+    .catch Lorg/xmlpull/v1/XmlPullParserException; {:try_start_0 .. :try_end_47} :catch_49
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_47} :catch_47
+
+    :catch_47
+    move-exception p0
+
+    goto :goto_4a
+
+    :catch_49
+    move-exception p0
+
+    :goto_4a
+    new-instance p2, Landroid/content/res/Resources$NotFoundException;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "Can\'t load badge resource ID #0x"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {v0, p1}, Ll/֫ܺ֫;->֫(Ljava/lang/StringBuilder;I)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p2, p1}, Landroid/content/res/Resources$NotFoundException;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p2, p0}, Ljava/lang/Throwable;->initCause(Ljava/lang/Throwable;)Ljava/lang/Throwable;
+
+    throw p2
+.end method
+
+.method public static setOutlineToPath(Landroid/graphics/Outline;Landroid/graphics/Path;)V
+    .registers 4
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x1e
+
+    if-lt v0, v1, :cond_a
+
+    invoke-static {p0, p1}, Lcom/google/android/material/drawable/DrawableUtils$OutlineCompatR;->setPath(Landroid/graphics/Outline;Landroid/graphics/Path;)V
+
+    return-void
+
+    :cond_a
+    const/16 v1, 0x1d
+
+    if-lt v0, v1, :cond_12
+
+    :try_start_e
+    invoke-static {p0, p1}, Lcom/google/android/material/drawable/DrawableUtils$OutlineCompatL;->setConvexPath(Landroid/graphics/Outline;Landroid/graphics/Path;)V
+    :try_end_11
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_e .. :try_end_11} :catch_11
+
+    :catch_11
+    return-void
+
+    :cond_12
+    invoke-virtual {p1}, Landroid/graphics/Path;->isConvex()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1b
+
+    invoke-static {p0, p1}, Lcom/google/android/material/drawable/DrawableUtils$OutlineCompatL;->setConvexPath(Landroid/graphics/Outline;Landroid/graphics/Path;)V
+
+    :cond_1b
+    return-void
+.end method
+
+.method public static setRippleDrawableRadius(Landroid/graphics/drawable/RippleDrawable;I)V
+    .registers 8
+    .annotation build Landroid/annotation/TargetApi;
+        value = 0x15
+    .end annotation
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x17
+
+    if-lt v0, v1, :cond_a
+
+    invoke-virtual {p0, p1}, Landroid/graphics/drawable/RippleDrawable;->setRadius(I)V
+
+    return-void
+
+    :cond_a
+    :try_start_a
+    const-class v0, Landroid/graphics/drawable/RippleDrawable;
+
+    const-string v1, "setMaxRadius"
+
+    const/4 v2, 0x1
+
+    new-array v3, v2, [Ljava/lang/Class;
+
+    sget-object v4, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+
+    const/4 v5, 0x0
+
+    aput-object v4, v3, v5
+
+    invoke-virtual {v0, v1, v3}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v0
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p1
+
+    new-array v1, v2, [Ljava/lang/Object;
+
+    aput-object p1, v1, v5
+
+    invoke-virtual {v0, p0, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    :try_end_25
+    .catch Ljava/lang/NoSuchMethodException; {:try_start_a .. :try_end_25} :catch_2a
+    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_a .. :try_end_25} :catch_28
+    .catch Ljava/lang/IllegalAccessException; {:try_start_a .. :try_end_25} :catch_26
+
+    return-void
+
+    :catch_26
+    move-exception p0
+
+    goto :goto_2b
+
+    :catch_28
+    move-exception p0
+
+    goto :goto_2b
+
+    :catch_2a
+    move-exception p0
+
+    :goto_2b
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "Couldn\'t set RippleDrawable radius"
+
+    invoke-direct {p1, v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw p1
+.end method
+
+.method public static setTint(Landroid/graphics/drawable/Drawable;I)V
+    .registers 6
+
+    if-eqz p1, :cond_4
+
+    const/4 v0, 0x1
+
+    goto :goto_5
+
+    :cond_4
+    const/4 v0, 0x0
+
+    :goto_5
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v2, 0x15
+
+    const/4 v3, 0x0
+
+    if-ne v1, v2, :cond_18
+
+    if-eqz v0, :cond_14
+
+    sget-object v0, Landroid/graphics/PorterDuff$Mode;->SRC_IN:Landroid/graphics/PorterDuff$Mode;
+
+    invoke-virtual {p0, p1, v0}, Landroid/graphics/drawable/Drawable;->setColorFilter(ILandroid/graphics/PorterDuff$Mode;)V
+
+    return-void
+
+    :cond_14
+    invoke-virtual {p0, v3}, Landroid/graphics/drawable/Drawable;->setColorFilter(Landroid/graphics/ColorFilter;)V
+
+    return-void
+
+    :cond_18
+    if-eqz v0, :cond_1e
+
+    invoke-static {p0, p1}, Ll/᩶ۧ;->֨(Landroid/graphics/drawable/Drawable;I)V
+
+    return-void
+
+    :cond_1e
+    invoke-static {p0, v3}, Ll/᩶ۧ;->֫(Landroid/graphics/drawable/Drawable;Landroid/content/res/ColorStateList;)V
+
+    return-void
+.end method
+
+.method public static updateTintFilter(Landroid/graphics/drawable/Drawable;Landroid/content/res/ColorStateList;Landroid/graphics/PorterDuff$Mode;)Landroid/graphics/PorterDuffColorFilter;
+    .registers 4
+
+    if-eqz p1, :cond_14
+
+    if-nez p2, :cond_5
+
+    goto :goto_14
+
+    :cond_5
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->getState()[I
+
+    move-result-object p0
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, p0, v0}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+
+    move-result p0
+
+    new-instance p1, Landroid/graphics/PorterDuffColorFilter;
+
+    invoke-direct {p1, p0, p2}, Landroid/graphics/PorterDuffColorFilter;-><init>(ILandroid/graphics/PorterDuff$Mode;)V
+
+    return-object p1
+
+    :cond_14
+    :goto_14
+    const/4 p0, 0x0
+
+    return-object p0
+.end method

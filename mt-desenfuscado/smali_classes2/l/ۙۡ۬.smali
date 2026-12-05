@@ -1,0 +1,178 @@
+.class public final Ll/ۙۡ۬;
+.super Ljava/lang/Object;
+.source "N9T7"
+
+
+# instance fields
+.field public final ֨:Ljava/util/concurrent/locks/Condition;
+
+.field public final ֫:[I
+
+.field public final ۙ:Ljava/util/concurrent/locks/Lock;
+
+.field public final ۟:I
+
+.field public final ۡ:Ljava/util/concurrent/locks/Condition;
+
+
+# direct methods
+.method public constructor <init>(ILjava/util/concurrent/locks/ReentrantLock;Ljava/util/concurrent/locks/Condition;Ljava/util/concurrent/locks/Condition;[I)V
+    .registers 6
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Ll/ۙۡ۬;->۟:I
+
+    iput-object p2, p0, Ll/ۙۡ۬;->ۙ:Ljava/util/concurrent/locks/Lock;
+
+    iput-object p3, p0, Ll/ۙۡ۬;->֨:Ljava/util/concurrent/locks/Condition;
+
+    iput-object p4, p0, Ll/ۙۡ۬;->ۡ:Ljava/util/concurrent/locks/Condition;
+
+    iput-object p5, p0, Ll/ۙۡ۬;->֫:[I
+
+    return-void
+.end method
+
+.method public static ۡ()[Ll/ۙۡ۬;
+    .registers 15
+
+    const/4 v0, 0x2
+
+    new-array v1, v0, [Ll/ۙۡ۬;
+
+    new-instance v8, Ljava/util/concurrent/locks/ReentrantLock;
+
+    invoke-direct {v8}, Ljava/util/concurrent/locks/ReentrantLock;-><init>()V
+
+    new-array v9, v0, [Ljava/util/concurrent/locks/Condition;
+
+    const/4 v10, 0x0
+
+    const/4 v2, 0x0
+
+    :goto_c
+    if-ge v2, v0, :cond_17
+
+    invoke-virtual {v8}, Ljava/util/concurrent/locks/ReentrantLock;->newCondition()Ljava/util/concurrent/locks/Condition;
+
+    move-result-object v3
+
+    aput-object v3, v9, v2
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_c
+
+    :cond_17
+    filled-new-array {v10}, [I
+
+    move-result-object v11
+
+    const/4 v2, 0x0
+
+    const/4 v12, 0x0
+
+    :goto_1d
+    if-ge v12, v0, :cond_38
+
+    aget-object v5, v9, v12
+
+    add-int/lit8 v13, v12, 0x1
+
+    if-ne v13, v0, :cond_28
+
+    aget-object v2, v9, v10
+
+    goto :goto_2a
+
+    :cond_28
+    aget-object v2, v9, v13
+
+    :goto_2a
+    move-object v6, v2
+
+    new-instance v14, Ll/ۙۡ۬;
+
+    move-object v2, v14
+
+    move v3, v12
+
+    move-object v4, v8
+
+    move-object v7, v11
+
+    invoke-direct/range {v2 .. v7}, Ll/ۙۡ۬;-><init>(ILjava/util/concurrent/locks/ReentrantLock;Ljava/util/concurrent/locks/Condition;Ljava/util/concurrent/locks/Condition;[I)V
+
+    aput-object v14, v1, v12
+
+    move v12, v13
+
+    goto :goto_1d
+
+    :cond_38
+    return-object v1
+.end method
+
+
+# virtual methods
+.method public final ֨()V
+    .registers 5
+
+    iget-object v0, p0, Ll/ۙۡ۬;->ۙ:Ljava/util/concurrent/locks/Lock;
+
+    :try_start_2
+    iget-object v1, p0, Ll/ۙۡ۬;->֫:[I
+
+    const/4 v2, 0x0
+
+    aget v3, v1, v2
+
+    add-int/lit8 v3, v3, 0x1
+
+    aput v3, v1, v2
+
+    iget-object v1, p0, Ll/ۙۡ۬;->ۡ:Ljava/util/concurrent/locks/Condition;
+
+    invoke-interface {v1}, Ljava/util/concurrent/locks/Condition;->signal()V
+    :try_end_10
+    .catchall {:try_start_2 .. :try_end_10} :catchall_14
+
+    invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->unlock()V
+
+    return-void
+
+    :catchall_14
+    move-exception v1
+
+    invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->unlock()V
+
+    throw v1
+.end method
+
+.method public final ֫()V
+    .registers 3
+
+    iget-object v0, p0, Ll/ۙۡ۬;->ۙ:Ljava/util/concurrent/locks/Lock;
+
+    invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->lock()V
+
+    iget-object v0, p0, Ll/ۙۡ۬;->֫:[I
+
+    const/4 v1, 0x0
+
+    aget v0, v0, v1
+
+    rem-int/lit8 v0, v0, 0x2
+
+    iget v1, p0, Ll/ۙۡ۬;->۟:I
+
+    if-eq v0, v1, :cond_15
+
+    iget-object v0, p0, Ll/ۙۡ۬;->֨:Ljava/util/concurrent/locks/Condition;
+
+    invoke-interface {v0}, Ljava/util/concurrent/locks/Condition;->await()V
+
+    :cond_15
+    return-void
+.end method

@@ -1,0 +1,564 @@
+.class public final Ll/ܿۗۙ;
+.super Ljava/lang/Object;
+.source "N4Y9"
+
+
+# static fields
+.field public static ֨:Ljava/util/HashSet;
+
+.field public static final ֫:Z
+
+.field public static ۡ:Ljava/util/HashMap;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 2
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x1e
+
+    if-lt v0, v1, :cond_e
+
+    invoke-static {}, Landroid/os/Environment;->isExternalStorageManager()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_e
+
+    const/4 v0, 0x1
+
+    goto :goto_f
+
+    :cond_e
+    const/4 v0, 0x0
+
+    :goto_f
+    sput-boolean v0, Ll/ܿۗۙ;->֫:Z
+
+    new-instance v0, Ljava/util/HashMap;
+
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+
+    sput-object v0, Ll/ܿۗۙ;->ۡ:Ljava/util/HashMap;
+
+    new-instance v0, Ljava/util/HashSet;
+
+    invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
+
+    sput-object v0, Ll/ܿۗۙ;->֨:Ljava/util/HashSet;
+
+    return-void
+.end method
+
+.method public static ֨(Ll/۬ᩴۙ;)Landroid/net/Uri;
+    .registers 13
+
+    iget-object v0, p0, Ll/۬ᩴۙ;->ۡ:Ljava/io/File;
+
+    invoke-virtual {v0}, Ljava/io/File;->getPath()Ljava/lang/String;
+
+    move-result-object v0
+
+    sget-object v1, Ll/ܿۗۙ;->ۡ:Ljava/util/HashMap;
+
+    invoke-virtual {v1, v0}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Landroid/net/Uri;
+
+    if-nez v2, :cond_72
+
+    iget-object p0, p0, Ll/۬ᩴۙ;->۟:Ljava/lang/String;
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, ":"
+
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    const/4 v2, 0x1
+
+    invoke-static {p0, v2}, Ll/۟ۗۙ;->֫(Ljava/lang/String;Z)Landroid/net/Uri;
+
+    move-result-object p0
+
+    sget-object v3, Ll/ܿۗۙ;->֨:Ljava/util/HashSet;
+
+    invoke-virtual {v3, p0}, Ljava/util/HashSet;->contains(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    const/4 v5, 0x0
+
+    if-eqz v4, :cond_32
+
+    return-object v5
+
+    :cond_32
+    invoke-static {}, Ll/ۗ֨ۨ;->ۙ()Landroid/app/Application;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
+
+    move-result-object v6
+
+    const/4 v4, 0x0
+
+    :try_start_3b
+    invoke-static {p0}, Ll/۟ۗۙ;->֨(Landroid/net/Uri;)Landroid/net/Uri;
+
+    move-result-object v7
+
+    const-string v8, "document_id"
+
+    filled-new-array {v8}, [Ljava/lang/String;
+
+    move-result-object v8
+
+    const/4 v10, 0x0
+
+    const/4 v11, 0x0
+
+    const/4 v9, 0x0
+
+    invoke-virtual/range {v6 .. v11}, Landroid/content/ContentResolver;->query(Landroid/net/Uri;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
+
+    move-result-object v6
+    :try_end_4c
+    .catchall {:try_start_3b .. :try_end_4c} :catchall_67
+
+    if-eqz v6, :cond_5f
+
+    :try_start_4e
+    invoke-interface {v6}, Landroid/database/Cursor;->getCount()I
+
+    move-result v7
+    :try_end_52
+    .catchall {:try_start_4e .. :try_end_52} :catchall_55
+
+    if-lez v7, :cond_5f
+
+    goto :goto_60
+
+    :catchall_55
+    move-exception v2
+
+    :try_start_56
+    invoke-interface {v6}, Landroid/database/Cursor;->close()V
+    :try_end_59
+    .catchall {:try_start_56 .. :try_end_59} :catchall_5a
+
+    goto :goto_5e
+
+    :catchall_5a
+    move-exception v6
+
+    :try_start_5b
+    invoke-virtual {v2, v6}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_5e
+    throw v2
+
+    :cond_5f
+    const/4 v2, 0x0
+
+    :goto_60
+    if-eqz v6, :cond_65
+
+    invoke-interface {v6}, Landroid/database/Cursor;->close()V
+    :try_end_65
+    .catchall {:try_start_5b .. :try_end_65} :catchall_67
+
+    :cond_65
+    move v4, v2
+
+    goto :goto_68
+
+    :catchall_67
+    nop
+
+    :goto_68
+    if-nez v4, :cond_6e
+
+    invoke-virtual {v3, p0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    return-object v5
+
+    :cond_6e
+    invoke-virtual {v1, v0, p0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-object p0
+
+    :cond_72
+    return-object v2
+.end method
+
+.method public static bridge synthetic ֨()Ljava/util/HashMap;
+    .registers 1
+
+    sget-object v0, Ll/ܿۗۙ;->ۡ:Ljava/util/HashMap;
+
+    return-object v0
+.end method
+
+.method public static bridge synthetic ֫(Ll/۬ᩴۙ;)Landroid/net/Uri;
+    .registers 1
+
+    invoke-static {p0}, Ll/ܿۗۙ;->֨(Ll/۬ᩴۙ;)Landroid/net/Uri;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic ֫()Ljava/util/HashSet;
+    .registers 1
+
+    sget-object v0, Ll/ܿۗۙ;->֨:Ljava/util/HashSet;
+
+    return-object v0
+.end method
+
+.method public static ֫(Ljava/io/File;)Ll/֨᩺ۙ;
+    .registers 10
+
+    invoke-virtual {p0}, Ljava/io/File;->getPath()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/֡ᩴۙ;->֫(Ljava/lang/String;)Ll/۬ᩴۙ;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_c
+
+    return-object v2
+
+    :cond_c
+    invoke-static {}, Ll/ܿۗۙ;->ۡ()Z
+
+    move-result v3
+
+    const/4 v4, 0x0
+
+    if-eqz v3, :cond_10c
+
+    invoke-static {v1}, Ll/ܿۗۙ;->֨(Ll/۬ᩴۙ;)Landroid/net/Uri;
+
+    move-result-object v3
+
+    if-nez v3, :cond_1a
+
+    return-object v2
+
+    :cond_1a
+    iget-object v1, v1, Ll/۬ᩴۙ;->ۡ:Ljava/io/File;
+
+    invoke-virtual {v1}, Ljava/io/File;->getPath()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+
+    move-result v5
+
+    if-ne v2, v5, :cond_30
+
+    new-instance v0, Ll/᩵ۗۙ;
+
+    invoke-direct {v0, p0, v3}, Ll/᩵ۗۙ;-><init>(Ljava/io/File;Landroid/net/Uri;)V
+
+    return-object v0
+
+    :cond_30
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    add-int/2addr v1, v2
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v1, Ll/᩵ۗۙ;
+
+    invoke-static {v3}, Ll/۟ۗۙ;->ۙ(Landroid/net/Uri;)Ljava/lang/String;
+
+    move-result-object v5
+
+    if-eqz v5, :cond_f8
+
+    const-string v6, "/"
+
+    invoke-virtual {v0, v6}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v7
+
+    if-eqz v7, :cond_4f
+
+    invoke-virtual {v0, v2}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v7
+
+    goto :goto_50
+
+    :cond_4f
+    move-object v7, v0
+
+    :goto_50
+    invoke-virtual {v7, v6}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_5a
+
+    invoke-static {v2, v4, v7}, Ll/۠ۖۙ;->֫(IILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object v7
+
+    :cond_5a
+    invoke-virtual {v7}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v4
+
+    if-nez v4, :cond_ec
+
+    invoke-virtual {v3}, Landroid/net/Uri;->getPathSegments()Ljava/util/List;
+
+    move-result-object v0
+
+    new-instance v4, Landroid/net/Uri$Builder;
+
+    invoke-direct {v4}, Landroid/net/Uri$Builder;-><init>()V
+
+    invoke-virtual {v3}, Landroid/net/Uri;->getScheme()Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-virtual {v4, v8}, Landroid/net/Uri$Builder;->scheme(Ljava/lang/String;)Landroid/net/Uri$Builder;
+
+    move-result-object v4
+
+    invoke-virtual {v3}, Landroid/net/Uri;->getAuthority()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v4, v3}, Landroid/net/Uri$Builder;->authority(Ljava/lang/String;)Landroid/net/Uri$Builder;
+
+    move-result-object v3
+
+    const-string v4, "tree"
+
+    invoke-virtual {v3, v4}, Landroid/net/Uri$Builder;->appendPath(Ljava/lang/String;)Landroid/net/Uri$Builder;
+
+    move-result-object v3
+
+    invoke-interface {v0, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ljava/lang/String;
+
+    invoke-virtual {v3, v4}, Landroid/net/Uri$Builder;->appendPath(Ljava/lang/String;)Landroid/net/Uri$Builder;
+
+    move-result-object v3
+
+    const-string v4, "document"
+
+    invoke-virtual {v3, v4}, Landroid/net/Uri$Builder;->appendPath(Ljava/lang/String;)Landroid/net/Uri$Builder;
+
+    move-result-object v3
+
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v4
+
+    const/4 v8, 0x2
+
+    if-ne v4, v8, :cond_a6
+
+    invoke-interface {v0, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    invoke-virtual {v5}, Ljava/lang/String;->length()I
+
+    move-result v4
+
+    add-int/2addr v4, v2
+
+    invoke-virtual {v0, v4}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    goto :goto_b6
+
+    :cond_a6
+    const/4 v4, 0x3
+
+    invoke-interface {v0, v4}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    invoke-virtual {v5}, Ljava/lang/String;->length()I
+
+    move-result v4
+
+    add-int/2addr v4, v2
+
+    invoke-virtual {v0, v4}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    :goto_b6
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_bd
+
+    goto :goto_cc
+
+    :cond_bd
+    invoke-virtual {v0, v6}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_c8
+
+    invoke-virtual {v0, v7}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v7
+
+    goto :goto_cc
+
+    :cond_c8
+    invoke-static {v0, v6, v7}, Ll/ۖ᩶᩺;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v7
+
+    :goto_cc
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, ":"
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v3, v0}, Landroid/net/Uri$Builder;->appendPath(Ljava/lang/String;)Landroid/net/Uri$Builder;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/net/Uri$Builder;->build()Landroid/net/Uri;
+
+    move-result-object v0
+
+    invoke-direct {v1, p0, v0}, Ll/᩵ۗۙ;-><init>(Ljava/io/File;Landroid/net/Uri;)V
+
+    return-object v1
+
+    :cond_ec
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    const-string v1, "Invalid Child name: "
+
+    invoke-virtual {v1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_f8
+    new-instance p0, Ljava/lang/RuntimeException;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "Invalid tree uri: "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_10c
+    new-instance v0, Ll/ᩳᩴۙ;
+
+    invoke-direct {v0, p0, v4}, Ll/ᩳᩴۙ;-><init>(Ljava/io/File;Z)V
+
+    return-object v0
+.end method
+
+.method public static ۡ()Z
+    .registers 4
+
+    sget-boolean v0, Ll/ܿۗۙ;->֫:Z
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_6
+
+    return v1
+
+    :cond_6
+    sget-object v0, Ll/ۗ֨ۨ;->᩵:Landroid/content/SharedPreferences;
+
+    sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v3, 0x1e
+
+    if-ge v2, v3, :cond_f
+
+    const/4 v1, 0x1
+
+    :cond_f
+    const-string v2, "use_external_storage_api"
+
+    invoke-interface {v0, v2, v1}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    return v0
+.end method

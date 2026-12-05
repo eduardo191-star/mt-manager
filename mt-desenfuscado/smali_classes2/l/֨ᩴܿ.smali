@@ -1,0 +1,829 @@
+.class public final Ll/֨ᩴܿ;
+.super Ljava/lang/Object;
+.source "U6XZ"
+
+
+# instance fields
+.field public final ֨:Ll/ۤۛܿ;
+
+.field public final ֫:Ll/۟ۙܿ;
+
+.field public final ۡ:Ll/ۘᩴܿ;
+
+
+# direct methods
+.method public constructor <init>(Ll/۟ۙܿ;Ll/ۘᩴܿ;)V
+    .registers 4
+
+    new-instance v0, Ll/ۤۛܿ;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/֨ᩴܿ;->֫:Ll/۟ۙܿ;
+
+    const-string p1, "pathCoordinator"
+
+    invoke-static {p2, p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    iput-object p2, p0, Ll/֨ᩴܿ;->ۡ:Ll/ۘᩴܿ;
+
+    iput-object v0, p0, Ll/֨ᩴܿ;->֨:Ll/ۤۛܿ;
+
+    return-void
+.end method
+
+.method public static ֨(Ljava/lang/String;Ll/ܺۛܿ;Ljava/lang/String;)Ljava/lang/String;
+    .registers 4
+
+    const/4 v0, 0x0
+
+    invoke-static {p1, p0, p2, v0}, Ll/᩶᩹ܿ;->֫(Ll/ܺۛܿ;Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p1, p0}, Ll/ܺۛܿ;->۟(Ljava/lang/String;)V
+
+    invoke-virtual {p1, p0}, Ll/ܺۛܿ;->֨(Ljava/lang/String;)V
+
+    return-object p0
+.end method
+
+.method public static ֫(Ljava/lang/String;Ll/ܺۛܿ;Ljava/lang/String;)Ljava/lang/String;
+    .registers 4
+
+    const/4 v0, 0x0
+
+    invoke-static {p1, p0, p2, v0}, Ll/᩶᩹ܿ;->֫(Ll/ܺۛܿ;Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p1, p0}, Ll/ܺۛܿ;->ۡ(Ljava/lang/String;)V
+
+    return-object p0
+.end method
+
+.method public static ֫(Ljava/lang/RuntimeException;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+    .registers 2
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p1, p0}, Ll/֨ᩴܿ;->֫(Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(Ljava/lang/String;Ljava/io/IOException;)Ll/ۘ᩵ܿ;
+    .registers 2
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p0, p1}, Ll/֨ᩴܿ;->֫(Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+    .registers 5
+
+    const-string v0, "operation"
+
+    const-string v1, "read"
+
+    const-string v2, "path"
+
+    invoke-static {v2, p0, v0, v1}, Ll/֨᩵ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object p0
+
+    const-string v0, "backendReason"
+
+    invoke-virtual {p0, v0, p1}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object p0
+
+    const-string p1, "FILE_STORAGE_ERROR"
+
+    const-string v0, "Failed to read local file content."
+
+    const-string v1, "warning"
+
+    const/4 v2, 0x0
+
+    invoke-static {p1, v0, v1, v2, p0}, Ll/ۘ᩵ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lbin/mt/json/JSONArray;Lbin/mt/json/JSONObject;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ll/ܶ᩺ۙ;)Ll/ۘ᩵ܿ;
+    .registers 9
+
+    sget-object v0, Ll/ܳۗܿ;->֨:[I
+
+    invoke-virtual {p3}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    aget v0, v0, v1
+
+    const/4 v1, 0x1
+
+    if-eq v0, v1, :cond_29
+
+    const/4 v1, 0x2
+
+    if-eq v0, v1, :cond_26
+
+    const/4 v1, 0x3
+
+    if-eq v0, v1, :cond_23
+
+    const/4 v1, 0x4
+
+    if-eq v0, v1, :cond_20
+
+    const/4 v1, 0x5
+
+    if-ne v0, v1, :cond_1a
+
+    const-string v0, "missing path"
+
+    goto :goto_2b
+
+    :cond_1a
+    new-instance p0, Ljava/lang/IncompatibleClassChangeError;
+
+    invoke-direct {p0}, Ljava/lang/IncompatibleClassChangeError;-><init>()V
+
+    throw p0
+
+    :cond_20
+    const-string v0, "special node"
+
+    goto :goto_2b
+
+    :cond_23
+    const-string v0, "symbolic link"
+
+    goto :goto_2b
+
+    :cond_26
+    const-string v0, "directory"
+
+    goto :goto_2b
+
+    :cond_29
+    const-string v0, "regular file"
+
+    :goto_2b
+    const-string v1, "operation"
+
+    const-string v2, "stat"
+
+    const-string v3, "path"
+
+    invoke-static {v3, p2, v1, v2}, Ll/֨᩵ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object p2
+
+    invoke-virtual {p3}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
+    move-result-object v1
+
+    sget-object v2, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "backendReason"
+
+    invoke-virtual {p2, v2, v1}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object p2
+
+    const-string v1, "FILE_NOT_REGULAR"
+
+    invoke-virtual {v1, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    const/4 v2, 0x0
+
+    const-string v3, "."
+
+    const-string v4, " Found: "
+
+    if-eqz v1, :cond_56
+
+    sget-object v1, Ll/ܶ᩺ۙ;->ۗ:Ll/ܶ᩺ۙ;
+
+    if-eq p3, v1, :cond_62
+
+    :cond_56
+    const-string v1, "FILE_NOT_DIRECTORY"
+
+    invoke-virtual {v1, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_7e
+
+    sget-object v1, Ll/ܶ᩺ۙ;->ۧ:Ll/ܶ᩺ۙ;
+
+    if-ne p3, v1, :cond_7e
+
+    :cond_62
+    new-instance p3, Ljava/lang/StringBuilder;
+
+    invoke-direct {p3}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {p3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p3, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string p3, "warning"
+
+    invoke-static {p0, p1, p3, v2, p2}, Ll/ۘ᩵ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lbin/mt/json/JSONArray;Lbin/mt/json/JSONObject;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_7e
+    new-instance p3, Ljava/lang/StringBuilder;
+
+    invoke-direct {p3}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {p3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p3, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string p3, "fatal"
+
+    invoke-static {p0, p1, p3, v2, p2}, Ll/ۘ᩵ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lbin/mt/json/JSONArray;Lbin/mt/json/JSONObject;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(Ll/۟᩺ۙ;)Ll/ۘ᩵ܿ;
+    .registers 7
+
+    sget-object v0, Ll/ܳۗܿ;->֫:[I
+
+    invoke-virtual {p0}, Ll/۟᩺ۙ;->ۡ()Ll/ۡ᩺ۙ;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    aget v0, v0, v1
+
+    const/4 v1, 0x0
+
+    packed-switch v0, :pswitch_data_8c
+
+    const-string v0, "FILE_STORAGE_ERROR"
+
+    goto :goto_27
+
+    :pswitch_13
+    const-string v0, "FILE_BACKEND_UNSUPPORTED"
+
+    goto :goto_28
+
+    :pswitch_16
+    const-string v0, "FILE_ACCESS_DENIED"
+
+    goto :goto_28
+
+    :pswitch_19
+    const-string v0, "FILE_DIRECTORY_NOT_EMPTY"
+
+    goto :goto_27
+
+    :pswitch_1c
+    const-string v0, "FILE_NOT_DIRECTORY"
+
+    goto :goto_28
+
+    :pswitch_1f
+    const-string v0, "FILE_NOT_REGULAR"
+
+    goto :goto_28
+
+    :pswitch_22
+    const-string v0, "FILE_ALREADY_EXISTS"
+
+    goto :goto_27
+
+    :pswitch_25
+    const-string v0, "FILE_NOT_FOUND"
+
+    :goto_27
+    const/4 v1, 0x1
+
+    :goto_28
+    invoke-static {}, Lbin/mt/json/JSON;->object()Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v3, "path"
+
+    invoke-virtual {p0}, Ll/۟᩺ۙ;->֨()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v2, v3, v4}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    invoke-virtual {p0}, Ll/۟᩺ۙ;->۟()Ljava/lang/String;
+
+    move-result-object v3
+
+    if-nez v3, :cond_3f
+
+    sget-object v3, Lbin/mt/json/JSON;->NULL:Lbin/mt/json/JSONValue;
+
+    goto :goto_47
+
+    :cond_3f
+    invoke-virtual {p0}, Ll/۟᩺ۙ;->۟()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {v3}, Lbin/mt/json/JSON;->value(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v3
+
+    :goto_47
+    const-string v4, "targetPath"
+
+    invoke-virtual {v2, v4, v3}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    invoke-virtual {p0}, Ll/۟᩺ۙ;->֫()Ll/ܿ᩺ۙ;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
+    move-result-object v3
+
+    sget-object v4, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v3
+
+    const-string v5, "operation"
+
+    invoke-virtual {v2, v5, v3}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    invoke-virtual {p0}, Ll/۟᩺ۙ;->ۡ()Ll/ۡ᩺ۙ;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v3
+
+    const-string v4, "backendReason"
+
+    invoke-virtual {v2, v4, v3}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const/4 v3, 0x0
+
+    if-eqz v1, :cond_81
+
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string v1, "warning"
+
+    invoke-static {v0, p0, v1, v3, v2}, Ll/ۘ᩵ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lbin/mt/json/JSONArray;Lbin/mt/json/JSONObject;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_81
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string v1, "fatal"
+
+    invoke-static {v0, p0, v1, v3, v2}, Ll/ۘ᩵ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lbin/mt/json/JSONArray;Lbin/mt/json/JSONObject;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_data_8c
+    .packed-switch 0x1
+        :pswitch_25
+        :pswitch_22
+        :pswitch_1f
+        :pswitch_1c
+        :pswitch_19
+        :pswitch_16
+        :pswitch_13
+        :pswitch_13
+    .end packed-switch
+.end method
+
+.method public static ۙ(Ljava/lang/String;)Ll/ۘ᩵ܿ;
+    .registers 5
+
+    const-string v0, "operation"
+
+    const-string v1, "stat"
+
+    const-string v2, "path"
+
+    invoke-static {v2, p0, v0, v1}, Ll/֨᩵ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object p0
+
+    const-string v0, "FILE_NOT_FOUND"
+
+    const-string v1, "The requested file path does not exist."
+
+    const-string v2, "warning"
+
+    const/4 v3, 0x0
+
+    invoke-static {v0, v1, v2, v3, p0}, Ll/ۘ᩵ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lbin/mt/json/JSONArray;Lbin/mt/json/JSONObject;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final ֨(Ljava/lang/String;)Ll/ۧᩴܿ;
+    .registers 3
+
+    iget-object v0, p0, Ll/֨ᩴܿ;->ۡ:Ll/ۘᩴܿ;
+
+    invoke-virtual {v0, p1}, Ll/ۘᩴܿ;->֨(Ljava/lang/String;)Ll/ۧᩴܿ;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(Ljava/lang/String;)Ll/ۧᩴܿ;
+    .registers 3
+
+    iget-object v0, p0, Ll/֨ᩴܿ;->ۡ:Ll/ۘᩴܿ;
+
+    invoke-virtual {v0, p1}, Ll/ۘᩴܿ;->֫(Ljava/lang/String;)Ll/ۧᩴܿ;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(Ljava/util/List;)Ll/ۧᩴܿ;
+    .registers 3
+
+    iget-object v0, p0, Ll/֨ᩴܿ;->ۡ:Ll/ۘᩴܿ;
+
+    invoke-virtual {v0, p1}, Ll/ۘᩴܿ;->֫(Ljava/util/Collection;)Ll/ۧᩴܿ;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫()Ll/ܺۛܿ;
+    .registers 2
+
+    iget-object v0, p0, Ll/֨ᩴܿ;->֫:Ll/۟ۙܿ;
+
+    invoke-virtual {v0}, Ll/۟ۙܿ;->֫()Ll/ܺۛܿ;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/֨᩺ۙ;)V
+    .registers 3
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    instance-of v0, p1, Ll/ᩴ᩹ۙ;
+
+    if-eqz v0, :cond_18
+
+    invoke-virtual {p1}, Ll/֨᩺ۙ;->۟()Ll/ᩴ᩹ۙ;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ll/ᩴ᩹ۙ;->ᩴ֨()Ll/ᩳᩴۙ;
+
+    move-result-object v0
+
+    if-nez v0, :cond_18
+
+    invoke-virtual {p1}, Ll/֨᩺ۙ;->᩸֫()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_18
+
+    return-void
+
+    :cond_18
+    new-instance v0, Ll/ۚۡۙ;
+
+    invoke-direct {v0, p1}, Ll/ۚۡۙ;-><init>(Ljava/lang/Object;)V
+
+    invoke-virtual {p0, p1, v0}, Ll/֨ᩴܿ;->֫(Ll/֨᩺ۙ;Ll/֫ᩴܿ;)V
+
+    return-void
+.end method
+
+.method public final ֫(Ll/֨᩺ۙ;Ll/֫ᩴܿ;)V
+    .registers 8
+
+    const-string v0, "FILE_LINK_CHECK_FAILED"
+
+    invoke-virtual {p1}, Ll/֨᩺ۙ;->ܽ֫()Z
+
+    move-result v1
+
+    if-nez v1, :cond_12
+
+    instance-of v1, p1, Ll/᩶ۗۙ;
+
+    if-nez v1, :cond_12
+
+    instance-of v1, p1, Ll/ᩴ᩹ۙ;
+
+    if-nez v1, :cond_12
+
+    goto/16 :goto_9a
+
+    :cond_12
+    invoke-virtual {p1}, Ll/֨᩺ۙ;->getParent()Ljava/lang/String;
+
+    move-result-object p1
+
+    const/4 v1, 0x1
+
+    :goto_17
+    if-eqz p1, :cond_9a
+
+    iget-object v2, p0, Ll/֨ᩴܿ;->֨:Ll/ۤۛܿ;
+
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/4 v2, 0x0
+
+    new-array v2, v2, [Ljava/lang/String;
+
+    invoke-static {p1, v2}, Ll/᩹᩺ۙ;->֫(Ljava/lang/String;[Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object p1
+
+    :try_start_25
+    invoke-virtual {p1}, Ll/֨᩺ۙ;->ۗ()Ll/ۨ᩺ۙ;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ll/ۨ᩺ۙ;->ܿ()Ll/۫᩺ۙ;
+
+    move-result-object v2
+    :try_end_2d
+    .catch Ll/۟᩺ۙ; {:try_start_25 .. :try_end_2d} :catch_84
+
+    invoke-virtual {v2}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v3
+
+    sget-object v4, Ll/ܶ᩺ۙ;->ᩴ:Ll/ܶ᩺ۙ;
+
+    if-eq v3, v4, :cond_79
+
+    invoke-virtual {v2}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v3
+
+    sget-object v4, Ll/ܶ᩺ۙ;->᩶:Ll/ܶ᩺ۙ;
+
+    if-ne v3, v4, :cond_54
+
+    if-eqz v1, :cond_41
+
+    const-string v0, "FILE_PARENT_NOT_FOUND"
+
+    :cond_41
+    if-eqz v1, :cond_46
+
+    const-string p1, "The target parent directory does not exist."
+
+    goto :goto_48
+
+    :cond_46
+    const-string p1, "An existing parent chain could not be verified safely."
+
+    :goto_48
+    if-eqz v1, :cond_4d
+
+    const-string v1, "parent_missing"
+
+    goto :goto_4f
+
+    :cond_4d
+    const-string v1, "ancestor_missing"
+
+    :goto_4f
+    invoke-interface {p2, v0, p1, v1}, Ll/֫ᩴܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object p1
+
+    throw p1
+
+    :cond_54
+    invoke-virtual {v2}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v1
+
+    sget-object v3, Ll/ܶ᩺ۙ;->ۗ:Ll/ܶ᩺ۙ;
+
+    if-ne v1, v3, :cond_62
+
+    invoke-virtual {p1}, Ll/֨᩺ۙ;->getParent()Ljava/lang/String;
+
+    move-result-object p1
+
+    const/4 v1, 0x0
+
+    goto :goto_17
+
+    :cond_62
+    invoke-virtual {v2}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
+    move-result-object p1
+
+    sget-object v0, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v0, "FILE_NOT_DIRECTORY"
+
+    const-string v1, "A target parent is not a directory."
+
+    invoke-interface {p2, v0, v1, p1}, Ll/֫ᩴܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object p1
+
+    throw p1
+
+    :cond_79
+    const-string p1, "A symbolic-link parent cannot be traversed by a file tool."
+
+    const-string v0, "parent_is_link"
+
+    const-string v1, "FILE_IS_SYMLINK"
+
+    invoke-interface {p2, v1, p1, v0}, Ll/֫ᩴܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object p1
+
+    throw p1
+
+    :catch_84
+    move-exception p1
+
+    invoke-virtual {p1}, Ll/۟᩺ۙ;->ۡ()Ll/ۡ᩺ۙ;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
+    move-result-object p1
+
+    sget-object v1, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {p1, v1}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v1, "A parent link status could not be verified safely."
+
+    invoke-interface {p2, v0, v1, p1}, Ll/֫ᩴܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object p1
+
+    throw p1
+
+    :cond_9a
+    :goto_9a
+    return-void
+.end method
+
+.method public final ۟(Ljava/lang/String;)Ll/۫᩺ۙ;
+    .registers 3
+
+    iget-object v0, p0, Ll/֨ᩴܿ;->֨:Ll/ۤۛܿ;
+
+    invoke-virtual {v0, p1}, Ll/ۤۛܿ;->֫(Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object p1
+
+    :try_start_6
+    invoke-virtual {p1}, Ll/֨᩺ۙ;->ۗ()Ll/ۨ᩺ۙ;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ll/ۨ᩺ۙ;->ܿ()Ll/۫᩺ۙ;
+
+    move-result-object p1
+    :try_end_e
+    .catch Ll/۟᩺ۙ; {:try_start_6 .. :try_end_e} :catch_f
+
+    return-object p1
+
+    :catch_f
+    move-exception p1
+
+    invoke-static {p1}, Ll/֨ᩴܿ;->֫(Ll/۟᩺ۙ;)Ll/ۘ᩵ܿ;
+
+    move-result-object p1
+
+    throw p1
+.end method
+
+.method public final ۡ(Ljava/lang/String;)Ll/֨᩺ۙ;
+    .registers 3
+
+    iget-object v0, p0, Ll/֨ᩴܿ;->֨:Ll/ۤۛܿ;
+
+    invoke-virtual {v0, p1}, Ll/ۤۛܿ;->֫(Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object p1
+
+    return-object p1
+.end method

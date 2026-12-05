@@ -1,0 +1,50 @@
+.class public abstract Ll/ۢܳ᩺;
+.super Ljava/lang/Object;
+.source "W59C"
+
+# interfaces
+.implements Ll/۬ۨۚ;
+
+
+# virtual methods
+.method public final compareTo(Ljava/lang/Object;)I
+    .registers 3
+
+    check-cast p1, Ll/۬ۨۚ;
+
+    const/16 v0, 0x1e
+
+    invoke-interface {p1}, Ll/۬ۨۚ;->֡()I
+
+    move-result p1
+
+    invoke-static {v0, p1}, Ljava/lang/Integer;->compare(II)I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 2
+
+    instance-of p1, p1, Ll/ۢܳ᩺;
+
+    return p1
+.end method
+
+.method public final hashCode()I
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ֡()I
+    .registers 2
+
+    const/16 v0, 0x1e
+
+    return v0
+.end method

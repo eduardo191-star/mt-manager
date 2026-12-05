@@ -1,0 +1,640 @@
+.class public final Ll/ۘ᩹۟;
+.super Ljava/lang/Object;
+.source "N6J6"
+
+# interfaces
+.implements Ljava/lang/AutoCloseable;
+
+
+# static fields
+.field public static final ܳ:[I
+
+
+# instance fields
+.field public final ۗ:Landroid/view/MenuItem;
+
+.field public final ۘ:Ll/ۘܿ;
+
+.field public ۠:Ll/۫ܰ۟;
+
+.field public ۤ:Z
+
+.field public final ۧ:Ll/۬ܿ;
+
+.field public final ܺ:Landroid/view/MenuItem;
+
+.field public final ܽ:Ll/ۧ᩹۟;
+
+.field public final ᩳ:Ll/ܰ᩻;
+
+.field public ᩴ:Z
+
+.field public final ᩶:Landroid/view/MenuItem;
+
+.field public ᩷:I
+
+.field public ᩹:Z
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 4
+
+    const v0, 0x7f0a03ca
+
+    const v1, 0x7f0a038d
+
+    const v2, 0x7f0a0391
+
+    const v3, 0x7f0a03cf
+
+    filled-new-array {v2, v3, v0, v1}, [I
+
+    move-result-object v0
+
+    sput-object v0, Ll/ۘ᩹۟;->ܳ:[I
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/ܰ᩻;Landroid/view/Menu;)V
+    .registers 6
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ll/ۧ᩹۟;
+
+    invoke-direct {v0, p0}, Ll/ۧ᩹۟;-><init>(Ll/ۘ᩹۟;)V
+
+    iput-object v0, p0, Ll/ۘ᩹۟;->ܽ:Ll/ۧ᩹۟;
+
+    iput-object p1, p0, Ll/ۘ᩹۟;->ᩳ:Ll/ܰ᩻;
+
+    move-object v1, p2
+
+    check-cast v1, Ll/ۘܿ;
+
+    iput-object v1, p0, Ll/ۘ᩹۟;->ۘ:Ll/ۘܿ;
+
+    const v1, 0x7f0a039a
+
+    invoke-interface {p2, v1}, Landroid/view/Menu;->findItem(I)Landroid/view/MenuItem;
+
+    move-result-object v1
+
+    iput-object v1, p0, Ll/ۘ᩹۟;->ۗ:Landroid/view/MenuItem;
+
+    const v1, 0x7f0a039b
+
+    invoke-interface {p2, v1}, Landroid/view/Menu;->findItem(I)Landroid/view/MenuItem;
+
+    move-result-object v1
+
+    iput-object v1, p0, Ll/ۘ᩹۟;->᩶:Landroid/view/MenuItem;
+
+    const v1, 0x7f0a03a7
+
+    invoke-interface {p2, v1}, Landroid/view/Menu;->findItem(I)Landroid/view/MenuItem;
+
+    move-result-object p2
+
+    iput-object p2, p0, Ll/ۘ᩹۟;->ܺ:Landroid/view/MenuItem;
+
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object p2
+
+    invoke-static {p2}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+
+    move-result-object p2
+
+    const v1, 0x7f0d0002
+
+    const/4 v2, 0x0
+
+    invoke-virtual {p2, v1, p1, v2}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    move-result-object p2
+
+    check-cast p2, Ll/۬ܿ;
+
+    iput-object p2, p0, Ll/ۘ᩹۟;->ۧ:Ll/۬ܿ;
+
+    invoke-virtual {p1}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v0}, Landroid/view/ViewTreeObserver;->addOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
+
+    return-void
+.end method
+
+.method private ֫(Landroid/view/MenuItem;)I
+    .registers 4
+
+    check-cast p1, Ll/᩷ܿ;
+
+    iget-object v0, p0, Ll/ۘ᩹۟;->ۧ:Ll/۬ܿ;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, p1, v1}, Ll/۬ܿ;->initialize(Ll/᩷ܿ;I)V
+
+    invoke-static {v1, v1}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result p1
+
+    invoke-virtual {v0, p1, p1}, Landroid/view/View;->measure(II)V
+
+    invoke-virtual {v0}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result p1
+
+    invoke-static {v0}, Ll/ۘ᩹۟;->֫(Landroid/view/View;)I
+
+    move-result v0
+
+    add-int/2addr p1, v0
+
+    return p1
+.end method
+
+.method public static ֫(Landroid/view/View;)I
+    .registers 2
+
+    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object p0
+
+    instance-of v0, p0, Landroid/view/ViewGroup$MarginLayoutParams;
+
+    if-eqz v0, :cond_10
+
+    check-cast p0, Landroid/view/ViewGroup$MarginLayoutParams;
+
+    iget v0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
+
+    iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
+
+    add-int/2addr v0, p0
+
+    return v0
+
+    :cond_10
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method private ֫()V
+    .registers 9
+
+    iget-boolean v0, p0, Ll/ۘ᩹۟;->᩹:Z
+
+    if-eqz v0, :cond_5
+
+    return-void
+
+    :cond_5
+    iget-object v0, p0, Ll/ۘ᩹۟;->ᩳ:Ll/ܰ᩻;
+
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
+
+    move-result v1
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
+
+    move-result v2
+
+    sub-int/2addr v1, v2
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingRight()I
+
+    move-result v2
+
+    sub-int/2addr v1, v2
+
+    invoke-static {v0}, Ll/ᩳ᩶ۢ;->֨(Ll/ܰ᩻;)Landroid/widget/ImageButton;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_2d
+
+    invoke-virtual {v2}, Landroid/view/View;->getVisibility()I
+
+    move-result v3
+
+    const/16 v4, 0x8
+
+    if-eq v3, v4, :cond_2d
+
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v3
+
+    invoke-static {v2}, Ll/ۘ᩹۟;->֫(Landroid/view/View;)I
+
+    move-result v2
+
+    add-int/2addr v3, v2
+
+    goto :goto_2e
+
+    :cond_2d
+    const/4 v3, 0x0
+
+    :goto_2e
+    invoke-virtual {v0}, Ll/ܰ᩻;->getCurrentContentInsetStart()I
+
+    move-result v2
+
+    invoke-static {v2, v3}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    sub-int/2addr v1, v2
+
+    invoke-static {v0}, Ll/ᩳ᩶ۢ;->֫(Ll/ܰ᩻;)Ll/֡ۨ;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_4c
+
+    invoke-static {v2}, Ll/ۘ᩹۟;->֫(Landroid/view/View;)I
+
+    move-result v3
+
+    invoke-virtual {v2}, Landroid/view/View;->getPaddingLeft()I
+
+    move-result v4
+
+    add-int/2addr v4, v3
+
+    invoke-virtual {v2}, Landroid/view/View;->getPaddingRight()I
+
+    move-result v2
+
+    add-int/2addr v2, v4
+
+    sub-int/2addr v1, v2
+
+    :cond_4c
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    :goto_4e
+    iget-object v4, p0, Ll/ۘ᩹۟;->ۘ:Ll/ۘܿ;
+
+    invoke-virtual {v4}, Ll/ۘܿ;->size()I
+
+    move-result v5
+
+    iget-object v6, p0, Ll/ۘ᩹۟;->ۗ:Landroid/view/MenuItem;
+
+    iget-object v7, p0, Ll/ۘ᩹۟;->ܺ:Landroid/view/MenuItem;
+
+    if-ge v2, v5, :cond_78
+
+    invoke-virtual {v4, v2}, Ll/ۘܿ;->getItem(I)Landroid/view/MenuItem;
+
+    move-result-object v4
+
+    check-cast v4, Ll/᩷ܿ;
+
+    if-eq v4, v6, :cond_75
+
+    if-eq v4, v7, :cond_75
+
+    invoke-virtual {v4}, Ll/᩷ܿ;->isVisible()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_75
+
+    invoke-virtual {v4}, Ll/᩷ܿ;->֨()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_75
+
+    invoke-direct {p0, v4}, Ll/ۘ᩹۟;->֫(Landroid/view/MenuItem;)I
+
+    move-result v4
+
+    add-int/2addr v3, v4
+
+    :cond_75
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_4e
+
+    :cond_78
+    invoke-virtual {v0}, Ll/ܰ᩻;->getCurrentContentInsetEnd()I
+
+    move-result v0
+
+    if-lt v1, v0, :cond_80
+
+    const/4 v0, 0x1
+
+    goto :goto_81
+
+    :cond_80
+    const/4 v0, 0x0
+
+    :goto_81
+    sub-int/2addr v1, v3
+
+    invoke-direct {p0, v6}, Ll/ۘ᩹۟;->֫(Landroid/view/MenuItem;)I
+
+    move-result v2
+
+    iget-boolean v3, p0, Ll/ۘ᩹۟;->ᩴ:Z
+
+    if-eqz v3, :cond_90
+
+    if-eqz v0, :cond_90
+
+    if-lt v1, v2, :cond_90
+
+    const/4 v5, 0x1
+
+    goto :goto_91
+
+    :cond_90
+    const/4 v5, 0x0
+
+    :goto_91
+    if-eqz v5, :cond_94
+
+    sub-int/2addr v1, v2
+
+    :cond_94
+    iget v2, p0, Ll/ۘ᩹۟;->᩷:I
+
+    if-eqz v2, :cond_a6
+
+    if-eqz v0, :cond_a6
+
+    if-eqz v3, :cond_9e
+
+    if-eqz v5, :cond_a6
+
+    :cond_9e
+    invoke-direct {p0, v7}, Ll/ۘ᩹۟;->֫(Landroid/view/MenuItem;)I
+
+    move-result v0
+
+    if-lt v1, v0, :cond_a6
+
+    const/4 v0, 0x1
+
+    goto :goto_a7
+
+    :cond_a6
+    const/4 v0, 0x0
+
+    :goto_a7
+    invoke-virtual {v4}, Ll/ۘܿ;->stopDispatchingItemsChanged()V
+
+    :try_start_aa
+    invoke-interface {v6}, Landroid/view/MenuItem;->isVisible()Z
+
+    move-result v1
+
+    if-eq v1, v5, :cond_b3
+
+    invoke-interface {v6, v5}, Landroid/view/MenuItem;->setVisible(Z)Landroid/view/MenuItem;
+
+    :cond_b3
+    iget-object v1, p0, Ll/ۘ᩹۟;->᩶:Landroid/view/MenuItem;
+
+    iget-boolean v2, p0, Ll/ۘ᩹۟;->ᩴ:Z
+
+    if-eqz v2, :cond_bd
+
+    if-nez v5, :cond_bd
+
+    const/4 v2, 0x1
+
+    goto :goto_be
+
+    :cond_bd
+    const/4 v2, 0x0
+
+    :goto_be
+    invoke-interface {v1}, Landroid/view/MenuItem;->isVisible()Z
+
+    move-result v3
+
+    if-eq v3, v2, :cond_c7
+
+    invoke-interface {v1, v2}, Landroid/view/MenuItem;->setVisible(Z)Landroid/view/MenuItem;
+
+    :cond_c7
+    invoke-interface {v7}, Landroid/view/MenuItem;->isVisible()Z
+
+    move-result v1
+
+    if-eq v1, v0, :cond_d0
+
+    invoke-interface {v7, v0}, Landroid/view/MenuItem;->setVisible(Z)Landroid/view/MenuItem;
+
+    :cond_d0
+    iget-boolean v1, p0, Ll/ۘ᩹۟;->ۤ:Z
+
+    invoke-interface {v7}, Landroid/view/MenuItem;->isEnabled()Z
+
+    move-result v2
+
+    if-eq v2, v1, :cond_db
+
+    invoke-interface {v7, v1}, Landroid/view/MenuItem;->setEnabled(Z)Landroid/view/MenuItem;
+
+    :cond_db
+    sget-object v1, Ll/ۘ᩹۟;->ܳ:[I
+
+    const/4 v2, 0x0
+
+    :goto_de
+    const/4 v3, 0x4
+
+    if-ge v2, v3, :cond_107
+
+    aget v3, v1, v2
+
+    invoke-virtual {v4, v3}, Ll/ۘܿ;->findItem(I)Landroid/view/MenuItem;
+
+    move-result-object v5
+
+    iget v6, p0, Ll/ۘ᩹۟;->᩷:I
+
+    if-ne v3, v6, :cond_ef
+
+    if-nez v0, :cond_ef
+
+    const/4 v3, 0x1
+
+    goto :goto_f0
+
+    :cond_ef
+    const/4 v3, 0x0
+
+    :goto_f0
+    invoke-interface {v5}, Landroid/view/MenuItem;->isVisible()Z
+
+    move-result v6
+
+    if-eq v6, v3, :cond_f9
+
+    invoke-interface {v5, v3}, Landroid/view/MenuItem;->setVisible(Z)Landroid/view/MenuItem;
+
+    :cond_f9
+    iget-boolean v3, p0, Ll/ۘ᩹۟;->ۤ:Z
+
+    invoke-interface {v5}, Landroid/view/MenuItem;->isEnabled()Z
+
+    move-result v6
+
+    if-eq v6, v3, :cond_104
+
+    invoke-interface {v5, v3}, Landroid/view/MenuItem;->setEnabled(Z)Landroid/view/MenuItem;
+    :try_end_104
+    .catchall {:try_start_aa .. :try_end_104} :catchall_10b
+
+    :cond_104
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_de
+
+    :cond_107
+    invoke-virtual {v4}, Ll/ۘܿ;->startDispatchingItemsChanged()V
+
+    return-void
+
+    :catchall_10b
+    move-exception v0
+
+    invoke-virtual {v4}, Ll/ۘܿ;->startDispatchingItemsChanged()V
+
+    throw v0
+.end method
+
+.method public static synthetic ֫(Ll/ۘ᩹۟;)V
+    .registers 1
+
+    invoke-direct {p0}, Ll/ۘ᩹۟;->֫()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 3
+
+    iget-boolean v0, p0, Ll/ۘ᩹۟;->᩹:Z
+
+    if-eqz v0, :cond_5
+
+    goto :goto_1d
+
+    :cond_5
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ۘ᩹۟;->᩹:Z
+
+    iget-object v0, p0, Ll/ۘ᩹۟;->ᩳ:Ll/ܰ᩻;
+
+    invoke-virtual {v0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+
+    move-result-object v0
+
+    iget-object v1, p0, Ll/ۘ᩹۟;->ܽ:Ll/ۧ᩹۟;
+
+    invoke-virtual {v0, v1}, Landroid/view/ViewTreeObserver;->removeOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
+
+    iget-object v0, p0, Ll/ۘ᩹۟;->۠:Ll/۫ܰ۟;
+
+    if-eqz v0, :cond_1d
+
+    invoke-virtual {v0}, Ll/۫ܰ۟;->run()V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Ll/ۘ᩹۟;->۠:Ll/۫ܰ۟;
+
+    :cond_1d
+    :goto_1d
+    return-void
+.end method
+
+.method public final ֫(IZZ)V
+    .registers 5
+
+    iget-boolean v0, p0, Ll/ۘ᩹۟;->᩹:Z
+
+    if-eqz v0, :cond_5
+
+    return-void
+
+    :cond_5
+    iput-boolean p2, p0, Ll/ۘ᩹۟;->ᩴ:Z
+
+    iput-boolean p3, p0, Ll/ۘ᩹۟;->ۤ:Z
+
+    iget p2, p0, Ll/ۘ᩹۟;->᩷:I
+
+    if-eq p2, p1, :cond_31
+
+    iput p1, p0, Ll/ۘ᩹۟;->᩷:I
+
+    if-eqz p1, :cond_31
+
+    const p2, 0x7f0a0391
+
+    if-eq p1, p2, :cond_29
+
+    const p2, 0x7f0a03ca
+
+    if-ne p1, p2, :cond_1c
+
+    goto :goto_29
+
+    :cond_1c
+    const p2, 0x7f0a03cf
+
+    if-ne p1, p2, :cond_25
+
+    const p1, 0x7f0801e7
+
+    goto :goto_2c
+
+    :cond_25
+    const p1, 0x7f0801ce
+
+    goto :goto_2c
+
+    :cond_29
+    :goto_29
+    const p1, 0x7f0801cf
+
+    :goto_2c
+    iget-object p2, p0, Ll/ۘ᩹۟;->ܺ:Landroid/view/MenuItem;
+
+    invoke-interface {p2, p1}, Landroid/view/MenuItem;->setIcon(I)Landroid/view/MenuItem;
+
+    :cond_31
+    invoke-direct {p0}, Ll/ۘ᩹۟;->֫()V
+
+    return-void
+.end method
+
+.method public final ֫(Ll/۫ܰ۟;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ۘ᩹۟;->۠:Ll/۫ܰ۟;
+
+    return-void
+.end method

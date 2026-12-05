@@ -1,0 +1,21 @@
+.class public final Ll/᩶ۢ֫;
+.super Ljava/lang/Object;
+.source "P96C"
+
+
+# direct methods
+.method public static ֫(Landroid/app/Activity;)V
+    .registers 2
+
+    const-string v0, "activity"
+
+    invoke-static {p0, v0}, Ll/᩵ܺۖ;->ۡ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance v0, Ll/ܽۢ֫;
+
+    invoke-direct {v0}, Ll/ܽۢ֫;-><init>()V
+
+    invoke-virtual {p0, v0}, Landroid/app/Activity;->registerActivityLifecycleCallbacks(Landroid/app/Application$ActivityLifecycleCallbacks;)V
+
+    return-void
+.end method

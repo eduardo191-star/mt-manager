@@ -1,0 +1,88 @@
+.class public final Ll/᩵ۢ۫;
+.super Ljava/io/OutputStream;
+.source "S6MO"
+
+
+# instance fields
+.field public final synthetic ۗ:Ll/ܽ᩶۫;
+
+.field public final synthetic ᩴ:Ll/ܶۢ۫;
+
+.field public final synthetic ᩶:Ljava/io/FileOutputStream;
+
+.field public final synthetic ᩹:Ll/۫ۢ۫;
+
+
+# direct methods
+.method public constructor <init>(Ll/۫ۢ۫;Ll/ܶۢ۫;Ll/ܽ᩶۫;Ljava/io/FileOutputStream;)V
+    .registers 5
+
+    iput-object p1, p0, Ll/᩵ۢ۫;->᩹:Ll/۫ۢ۫;
+
+    iput-object p2, p0, Ll/᩵ۢ۫;->ᩴ:Ll/ܶۢ۫;
+
+    iput-object p3, p0, Ll/᩵ۢ۫;->ۗ:Ll/ܽ᩶۫;
+
+    iput-object p4, p0, Ll/᩵ۢ۫;->᩶:Ljava/io/FileOutputStream;
+
+    invoke-direct {p0}, Ljava/io/OutputStream;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final write(I)V
+    .registers 6
+
+    const/4 v0, 0x1
+
+    iget-object v1, p0, Ll/᩵ۢ۫;->ۗ:Ll/ܽ᩶۫;
+
+    iget-object v2, p0, Ll/᩵ۢ۫;->᩹:Ll/۫ۢ۫;
+
+    iget-object v3, p0, Ll/᩵ۢ۫;->ᩴ:Ll/ܶۢ۫;
+
+    invoke-static {v2, v3, v0, v1}, Ll/۫ۢ۫;->֫(Ll/۫ۢ۫;Ll/ܶۢ۫;ILl/ܽ᩶۫;)V
+
+    iget-object v0, p0, Ll/᩵ۢ۫;->᩶:Ljava/io/FileOutputStream;
+
+    invoke-virtual {v0, p1}, Ljava/io/FileOutputStream;->write(I)V
+
+    return-void
+.end method
+
+.method public final write([BII)V
+    .registers 7
+
+    if-ltz p2, :cond_17
+
+    if-ltz p3, :cond_17
+
+    array-length v0, p1
+
+    sub-int/2addr v0, p3
+
+    if-gt p2, v0, :cond_17
+
+    iget-object v0, p0, Ll/᩵ۢ۫;->ᩴ:Ll/ܶۢ۫;
+
+    iget-object v1, p0, Ll/᩵ۢ۫;->ۗ:Ll/ܽ᩶۫;
+
+    iget-object v2, p0, Ll/᩵ۢ۫;->᩹:Ll/۫ۢ۫;
+
+    invoke-static {v2, v0, p3, v1}, Ll/۫ۢ۫;->֫(Ll/۫ۢ۫;Ll/ܶۢ۫;ILl/ܽ᩶۫;)V
+
+    iget-object v0, p0, Ll/᩵ۢ۫;->᩶:Ljava/io/FileOutputStream;
+
+    invoke-virtual {v0, p1, p2, p3}, Ljava/io/FileOutputStream;->write([BII)V
+
+    return-void
+
+    :cond_17
+    new-instance p1, Ljava/lang/IndexOutOfBoundsException;
+
+    invoke-direct {p1}, Ljava/lang/IndexOutOfBoundsException;-><init>()V
+
+    throw p1
+.end method

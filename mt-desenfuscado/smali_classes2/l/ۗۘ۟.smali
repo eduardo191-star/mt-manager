@@ -1,0 +1,41 @@
+.class public final Ll/ۗۘ۟;
+.super Ljava/lang/Object;
+.source "56UC"
+
+
+# instance fields
+.field public final ֨:Ljava/util/zip/CRC32;
+
+.field public final ֫:[B
+
+.field public final ۟:Ll/ᩴۘ۟;
+
+.field public final ۡ:Ll/ۖܿۡ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ᩴۘ۟;I)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/util/zip/CRC32;
+
+    invoke-direct {v0}, Ljava/util/zip/CRC32;-><init>()V
+
+    iput-object v0, p0, Ll/ۗۘ۟;->֨:Ljava/util/zip/CRC32;
+
+    iput-object p1, p0, Ll/ۗۘ۟;->۟:Ll/ᩴۘ۟;
+
+    new-array p1, p2, [B
+
+    iput-object p1, p0, Ll/ۗۘ۟;->֫:[B
+
+    new-instance p2, Ll/ۖܿۡ;
+
+    invoke-direct {p2, p1}, Ll/ۖܿۡ;-><init>([B)V
+
+    iput-object p2, p0, Ll/ۗۘ۟;->ۡ:Ll/ۖܿۡ;
+
+    return-void
+.end method

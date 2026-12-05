@@ -1,0 +1,20 @@
+.class public Lcom/amazonaws/util/ValidationUtils;
+.super Ljava/lang/Object;
+.source "ValidationUtils.java"
+
+
+# direct methods
+.method public static ֫(Ljava/lang/Object;Ljava/lang/String;)V
+    .registers 2
+
+    if-eqz p0, :cond_3
+
+    return-void
+
+    :cond_3
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method

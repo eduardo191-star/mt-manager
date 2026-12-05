@@ -1,0 +1,50 @@
+.class public final Ll/ܺ֡;
+.super Ljava/lang/Object;
+.source "WW6"
+
+
+# direct methods
+.method public static ֫()V
+    .registers 3
+
+    invoke-static {}, Ll/۟ܰ;->֫()Ll/۟ܰ;
+
+    move-result-object v0
+
+    :try_start_4
+    const-class v1, Ll/۟ܰ;
+
+    const-string v2, "\u1a75"
+
+    invoke-virtual {v1, v2}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+
+    move-result-object v1
+
+    const/4 v2, 0x1
+
+    invoke-virtual {v1, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+
+    invoke-virtual {v1, v0}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/util/Map;
+
+    if-eqz v0, :cond_1b
+
+    invoke-interface {v0}, Ljava/util/Map;->clear()V
+    :try_end_1b
+    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_1b} :catch_1c
+
+    :cond_1b
+    return-void
+
+    :catch_1c
+    move-exception v0
+
+    new-instance v1, Ljava/lang/RuntimeException;
+
+    invoke-direct {v1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw v1
+.end method

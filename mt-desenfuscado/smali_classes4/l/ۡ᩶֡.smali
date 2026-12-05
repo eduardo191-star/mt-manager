@@ -1,0 +1,319 @@
+.class public final enum Ll/ۡ᩶֡;
+.super Ljava/lang/Enum;
+.source "T9Q9"
+
+# interfaces
+.implements Ll/᩻᩷֡;
+
+
+# static fields
+.field public static final synthetic ۗ:[Ll/ۡ᩶֡;
+
+.field public static final enum ۘ:Ll/ۡ᩶֡;
+
+.field public static final ۠:I = 0x2
+
+.field public static final ۤ:I = 0x3
+
+.field public static final ۧ:I = 0x0
+
+.field public static final enum ܺ:Ll/ۡ᩶֡;
+
+.field public static final enum ܽ:Ll/ۡ᩶֡;
+
+.field public static final ᩳ:Ll/۫ܺ֡;
+
+.field public static final enum ᩴ:Ll/ۡ᩶֡;
+
+.field public static final ᩶:I = 0x1
+
+.field public static final ᩷:[Ll/ۡ᩶֡;
+
+
+# instance fields
+.field public final ᩹:I
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 9
+
+    new-instance v0, Ll/ۡ᩶֡;
+
+    const-string v1, "FIELD_PRESENCE_UNKNOWN"
+
+    const/4 v2, 0x0
+
+    invoke-direct {v0, v1, v2, v2}, Ll/ۡ᩶֡;-><init>(Ljava/lang/String;II)V
+
+    sput-object v0, Ll/ۡ᩶֡;->ܽ:Ll/ۡ᩶֡;
+
+    new-instance v1, Ll/ۡ᩶֡;
+
+    const-string v3, "EXPLICIT"
+
+    const/4 v4, 0x1
+
+    invoke-direct {v1, v3, v4, v4}, Ll/ۡ᩶֡;-><init>(Ljava/lang/String;II)V
+
+    sput-object v1, Ll/ۡ᩶֡;->ᩴ:Ll/ۡ᩶֡;
+
+    new-instance v3, Ll/ۡ᩶֡;
+
+    const-string v5, "IMPLICIT"
+
+    const/4 v6, 0x2
+
+    invoke-direct {v3, v5, v6, v6}, Ll/ۡ᩶֡;-><init>(Ljava/lang/String;II)V
+
+    sput-object v3, Ll/ۡ᩶֡;->ۘ:Ll/ۡ᩶֡;
+
+    new-instance v5, Ll/ۡ᩶֡;
+
+    const-string v7, "LEGACY_REQUIRED"
+
+    const/4 v8, 0x3
+
+    invoke-direct {v5, v7, v8, v8}, Ll/ۡ᩶֡;-><init>(Ljava/lang/String;II)V
+
+    sput-object v5, Ll/ۡ᩶֡;->ܺ:Ll/ۡ᩶֡;
+
+    const/4 v7, 0x4
+
+    new-array v7, v7, [Ll/ۡ᩶֡;
+
+    aput-object v0, v7, v2
+
+    aput-object v1, v7, v4
+
+    aput-object v3, v7, v6
+
+    aput-object v5, v7, v8
+
+    sput-object v7, Ll/ۡ᩶֡;->ۗ:[Ll/ۡ᩶֡;
+
+    sget-object v0, Ll/ᩴ᩷֡;->ᩴ:Ll/ᩴ᩷֡;
+
+    const-class v1, Ll/ۡ᩶֡;
+
+    invoke-virtual {v1}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Ll/᩶᩷֡;->֫(Ll/ᩴ᩷֡;Ljava/lang/String;)V
+
+    new-instance v0, Ll/֨᩶֡;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Ll/ۡ᩶֡;->ᩳ:Ll/۫ܺ֡;
+
+    invoke-static {}, Ll/ۡ᩶֡;->values()[Ll/ۡ᩶֡;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ۡ᩶֡;->᩷:[Ll/ۡ᩶֡;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;II)V
+    .registers 4
+
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    iput p3, p0, Ll/ۡ᩶֡;->᩹:I
+
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Ll/ۡ᩶֡;
+    .registers 2
+
+    const-class v0, Ll/ۡ᩶֡;
+
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    move-result-object p0
+
+    check-cast p0, Ll/ۡ᩶֡;
+
+    return-object p0
+.end method
+
+.method public static values()[Ll/ۡ᩶֡;
+    .registers 1
+
+    sget-object v0, Ll/ۡ᩶֡;->ۗ:[Ll/ۡ᩶֡;
+
+    invoke-virtual {v0}, [Ll/ۡ᩶֡;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [Ll/ۡ᩶֡;
+
+    return-object v0
+.end method
+
+.method public static ֨(I)Ll/ۡ᩶֡;
+    .registers 1
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    invoke-static {p0}, Ll/ۡ᩶֡;->֫(I)Ll/ۡ᩶֡;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(I)Ll/ۡ᩶֡;
+    .registers 2
+
+    if-eqz p0, :cond_16
+
+    const/4 v0, 0x1
+
+    if-eq p0, v0, :cond_13
+
+    const/4 v0, 0x2
+
+    if-eq p0, v0, :cond_10
+
+    const/4 v0, 0x3
+
+    if-eq p0, v0, :cond_d
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_d
+    sget-object p0, Ll/ۡ᩶֡;->ܺ:Ll/ۡ᩶֡;
+
+    return-object p0
+
+    :cond_10
+    sget-object p0, Ll/ۡ᩶֡;->ۘ:Ll/ۡ᩶֡;
+
+    return-object p0
+
+    :cond_13
+    sget-object p0, Ll/ۡ᩶֡;->ᩴ:Ll/ۡ᩶֡;
+
+    return-object p0
+
+    :cond_16
+    sget-object p0, Ll/ۡ᩶֡;->ܽ:Ll/ۡ᩶֡;
+
+    return-object p0
+.end method
+
+.method public static ֫(Ll/۠ۧ֡;)Ll/ۡ᩶֡;
+    .registers 3
+
+    invoke-virtual {p0}, Ll/۠ۧ֡;->getType()Ll/ܽۧ֡;
+
+    move-result-object v0
+
+    invoke-static {}, Ll/ۡ᩶֡;->ۙ()Ll/ܽۧ֡;
+
+    move-result-object v1
+
+    if-ne v0, v1, :cond_13
+
+    sget-object v0, Ll/ۡ᩶֡;->᩷:[Ll/ۡ᩶֡;
+
+    invoke-virtual {p0}, Ll/۠ۧ֡;->۬()I
+
+    move-result p0
+
+    aget-object p0, v0, p0
+
+    return-object p0
+
+    :cond_13
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "EnumValueDescriptor is not for this type."
+
+    invoke-direct {p0, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public static final ۙ()Ll/ܽۧ֡;
+    .registers 2
+
+    sget v0, Ll/۬᩶֡;->ۤ:I
+
+    invoke-static {}, Ll/᩺ۧ֡;->ۙ֫()Ll/ۜۧ֡;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ll/ۜۧ֡;->᩻()Ljava/util/List;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    invoke-interface {v0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ܽۧ֡;
+
+    return-object v0
+.end method
+
+.method public static ܶ()Ll/۫ܺ֡;
+    .registers 1
+
+    sget-object v0, Ll/ۡ᩶֡;->ᩳ:Ll/۫ܺ֡;
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final getNumber()I
+    .registers 2
+
+    iget v0, p0, Ll/ۡ᩶֡;->᩹:I
+
+    return v0
+.end method
+
+.method public final ֫()Ll/ܽۧ֡;
+    .registers 2
+
+    invoke-static {}, Ll/ۡ᩶֡;->ۙ()Ll/ܽۧ֡;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ۟()Ll/۠ۧ֡;
+    .registers 3
+
+    invoke-static {}, Ll/ۡ᩶֡;->ۙ()Ll/ܽۧ֡;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ll/ܽۧ֡;->۬()Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-virtual {p0}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    invoke-interface {v0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/۠ۧ֡;
+
+    return-object v0
+.end method

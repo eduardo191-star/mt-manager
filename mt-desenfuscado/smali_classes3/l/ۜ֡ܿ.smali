@@ -1,0 +1,80 @@
+.class public final Ll/ۜ֡ܿ;
+.super Ll/ۗ۟ۡ;
+.source "Q77G"
+
+
+# instance fields
+.field public final ܽ:Ll/ۚ֡ܿ;
+
+
+# direct methods
+.method public constructor <init>(Ll/᩺֡ܿ;IIILl/ۚ֡ܿ;)V
+    .registers 6
+
+    invoke-direct {p0, p1}, Ll/ۗ۟ۡ;-><init>(Ll/ۡ۟ۡ;)V
+
+    iput p2, p0, Ll/ۗ۟ۡ;->ᩴ:I
+
+    iput p3, p0, Ll/ۗ۟ۡ;->᩶:I
+
+    iput p4, p0, Ll/ۗ۟ۡ;->ۗ:I
+
+    iput-object p5, p0, Ll/ۜ֡ܿ;->ܽ:Ll/ۚ֡ܿ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ۙ֨()Ll/ܰܶۡ;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۜ֡ܿ;->ܽ:Ll/ۚ֡ܿ;
+
+    return-object v0
+.end method
+
+.method public final ۫֫()I
+    .registers 4
+
+    invoke-virtual {p0}, Ll/ۗ۟ۡ;->getEntry()Ll/᩷᩵ۡ;
+
+    move-result-object v0
+
+    check-cast v0, Ll/᩺֡ܿ;
+
+    const/4 v1, 0x0
+
+    :goto_7
+    invoke-static {v0}, Ll/᩺֡ܿ;->֫(Ll/᩺֡ܿ;)Ljava/util/ArrayList;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+
+    move-result v2
+
+    if-ge v1, v2, :cond_1f
+
+    invoke-static {v0}, Ll/᩺֡ܿ;->֫(Ll/᩺֡ܿ;)Ljava/util/ArrayList;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    if-ne v2, p0, :cond_1c
+
+    return v1
+
+    :cond_1c
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_7
+
+    :cond_1f
+    const/4 v0, -0x1
+
+    return v0
+.end method

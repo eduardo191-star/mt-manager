@@ -1,0 +1,35 @@
+.class public final Ll/֡ܽ᩵;
+.super Ll/ۗ۠ۙ;
+.source "XAJ9"
+
+
+# instance fields
+.field public final ۧ:Ljava/io/IOException;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/io/IOException;)V
+    .registers 6
+
+    new-instance v0, Ljava/lang/Object;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    const-wide/16 v1, 0x0
+
+    invoke-direct {p0, p1, v1, v2, v0}, Ll/ۗ۠ۙ;-><init>(Ljava/lang/String;JLjava/lang/Object;)V
+
+    iput-object p2, p0, Ll/֡ܽ᩵;->ۧ:Ljava/io/IOException;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫()Ljava/io/InputStream;
+    .registers 2
+
+    iget-object v0, p0, Ll/֡ܽ᩵;->ۧ:Ljava/io/IOException;
+
+    throw v0
+.end method

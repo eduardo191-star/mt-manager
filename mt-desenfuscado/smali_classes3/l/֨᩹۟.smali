@@ -1,0 +1,248 @@
+.class public final Ll/֨᩹۟;
+.super Ll/ۘᩳ۟;
+.source "3B3L"
+
+
+# instance fields
+.field public final synthetic ۡ:Ll/ܽ᩹۟;
+
+
+# direct methods
+.method public constructor <init>(Ll/ܽ᩹۟;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/֨᩹۟;->ۡ:Ll/ܽ᩹۟;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨()Ljava/lang/String;
+    .registers 3
+
+    iget-object v0, p0, Ll/֨᩹۟;->ۡ:Ll/ܽ᩹۟;
+
+    iget-object v0, v0, Ll/ᩳ֡۟;->᩹:Landroid/os/Bundle;
+
+    const-string v1, "filePath"
+
+    invoke-virtual {v0, v1}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    if-nez v0, :cond_f
+
+    const-string v0, "untitled"
+
+    return-object v0
+
+    :cond_f
+    invoke-static {v0}, Ll/ۨ۫۬;->֨(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֫()I
+    .registers 3
+
+    iget-object v0, p0, Ll/֨᩹۟;->ۡ:Ll/ܽ᩹۟;
+
+    invoke-static {v0}, Ll/ܽ᩹۟;->ۘ(Ll/ܽ᩹۟;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_f
+
+    invoke-static {v0}, Ll/ܽ᩹۟;->᩺(Ll/ܽ᩹۟;)Ll/ܰۖ۟;
+
+    move-result-object v0
+
+    iget v0, v0, Ll/ܰۖ۟;->ۢ:I
+
+    return v0
+
+    :cond_f
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ֫(ILbin/mt/plugin/api/util/ResultCallback;)V
+    .registers 5
+
+    iget-object v0, p0, Ll/֨᩹۟;->ۡ:Ll/ܽ᩹۟;
+
+    invoke-static {v0}, Ll/ܽ᩹۟;->ۘ(Ll/ܽ᩹۟;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_10
+
+    if-eqz p2, :cond_f
+
+    const-string p1, "Unsupported operation"
+
+    invoke-interface {p2, p1}, Lbin/mt/plugin/api/util/ResultCallback;->onFailure(Ljava/lang/String;)V
+
+    :cond_f
+    return-void
+
+    :cond_10
+    const/4 v1, 0x0
+
+    invoke-static {v0, p1, v1}, Ll/ܽ᩹۟;->֫(Ll/ܽ᩹۟;ILl/֫۟ۙ;)Ll/᩻֡ۖ;
+
+    move-result-object p1
+
+    new-instance v0, Ll/᩶᩸۟;
+
+    const/4 v1, 0x2
+
+    invoke-direct {v0, v1, p2}, Ll/᩶᩸۟;-><init>(ILjava/lang/Object;)V
+
+    invoke-virtual {p1, v0}, Ll/᩻֡ۖ;->֫(Ll/۫ܰۖ;)Ll/᩻֡ۖ;
+
+    return-void
+.end method
+
+.method public final ֫(Lbin/mt/plugin/api/util/ResultCallback;)V
+    .registers 6
+
+    iget-object v0, p0, Ll/֨᩹۟;->ۡ:Ll/ܽ᩹۟;
+
+    invoke-virtual {v0}, Ll/ᩳ֡۟;->֡()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_29
+
+    invoke-static {v0}, Ll/ܽ᩹۟;->֡(Ll/ܽ᩹۟;)Ll/ۜ۠۫;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_29
+
+    invoke-static {v0, p1}, Ll/ܽ᩹۟;->֫(Ll/ܽ᩹۟;Lbin/mt/plugin/api/util/ResultCallback;)V
+
+    invoke-static {v0}, Ll/ܽ᩹۟;->֡(Ll/ܽ᩹۟;)Ll/ۜ۠۫;
+
+    move-result-object p1
+
+    sget-object v1, Landroid/os/Bundle;->EMPTY:Landroid/os/Bundle;
+
+    invoke-virtual {v0}, Ll/ᩳ֡۟;->ۡ()Ll/ܺ᩹۟;
+
+    move-result-object v0
+
+    iget-object v0, v0, Ll/ܺ᩹۟;->֫:Ll/֨᩺ۙ;
+
+    invoke-virtual {v0}, Ll/֨᩺ۙ;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v2, 0x0
+
+    const v3, 0x7f1207b9
+
+    invoke-virtual {p1, v2, v3, v0, v1}, Ll/ۜ۠۫;->֫(Ljava/lang/String;ILjava/lang/String;Landroid/os/Bundle;)V
+
+    return-void
+
+    :cond_29
+    invoke-virtual {v0}, Ll/ۨܶ֫;->requireActivity()Ll/᩸ܶ֫;
+
+    move-result-object v1
+
+    check-cast v1, Ll/ᩴۚ۟;
+
+    invoke-virtual {v0, v1, p1}, Ll/ܽ᩹۟;->֫(Ll/ᩴۚ۟;Lbin/mt/plugin/api/util/ResultCallback;)V
+
+    return-void
+.end method
+
+.method public final ۙ()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/֨᩹۟;->ۡ:Ll/ܽ᩹۟;
+
+    invoke-virtual {v0}, Ll/ᩳ֡۟;->ܿ()Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final ۟()I
+    .registers 3
+
+    iget-object v0, p0, Ll/֨᩹۟;->ۡ:Ll/ܽ᩹۟;
+
+    invoke-static {v0}, Ll/ܽ᩹۟;->ۘ(Ll/ܽ᩹۟;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_13
+
+    invoke-static {v0}, Ll/ܽ᩹۟;->᩺(Ll/ܽ᩹۟;)Ll/ܰۖ۟;
+
+    move-result-object v0
+
+    iget-object v0, v0, Ll/ܰۖ۟;->᩵:Ll/ܳܰ۟;
+
+    invoke-virtual {v0}, Ll/ܳܰ۟;->ۡ()I
+
+    move-result v0
+
+    return v0
+
+    :cond_13
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ۡ()Ljava/lang/String;
+    .registers 3
+
+    iget-object v0, p0, Ll/֨᩹۟;->ۡ:Ll/ܽ᩹۟;
+
+    iget-object v0, v0, Ll/ᩳ֡۟;->᩹:Landroid/os/Bundle;
+
+    const-string v1, "filePath"
+
+    invoke-virtual {v0, v1}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_15
+
+    const-string v1, "untitled"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_15
+
+    const/4 v0, 0x0
+
+    :cond_15
+    return-object v0
+.end method
+
+.method public final ᩵()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/֨᩹۟;->ۡ:Ll/ܽ᩹۟;
+
+    invoke-static {v0}, Ll/ܽ᩹۟;->ۘ(Ll/ܽ᩹۟;)Z
+
+    move-result v0
+
+    return v0
+.end method

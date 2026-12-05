@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<l.۬᩹ android:layout_width="wrap_content"
+      android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <TextView android:textSize="12.0sp"
+            android:id="@id/double_row_menu_tip_text"
+            android:paddingLeft="10.0dp"
+            android:paddingTop="6.0dp"
+            android:paddingRight="4.0dp"
+            android:paddingBottom="6.0dp"
+            android:layout_width="0.0dp"
+            android:layout_height="wrap_content"
+            android:maxLines="4"
+            app:attr_0x7f0402c5="@id/double_row_menu_tip_close"
+            app:attr_0x7f0402d7="@id/id_0x7f0a051b"
+            app:attr_0x7f0402db="id_0x7f0a0469" />
+  <ImageView android:id="@id/double_row_menu_tip_close"
+             android:background="?attr/attr_0x7f040414"
+             android:padding="4.0dp"
+             android:layout_width="20.0dp"
+             android:layout_height="20.0dp"
+             android:layout_marginRight="4.0dp"
+             android:scaleType="centerInside"
+             android:contentDescription="@string/string_0x7f12018c"
+             app:attr_0x7f0402be="@id/double_row_menu_tip_text"
+             app:attr_0x7f0402c4="@id/id_0x7f0a051b"
+             app:attr_0x7f0402db="@id/double_row_menu_tip_text"
+             app:attr_0x7f040458="@drawable/drawable_0x7f0801f9" />
+  <View android:id="@id/divider"
+        android:background="@color/color_0x7f060052"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0px"
+        app:attr_0x7f0402d7="id_0x7f0a0469"
+        app:attr_0x7f0402da="@id/double_row_menu_tip_text" />
+  <ScrollView android:id="@id/id_0x7f0a051b"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              app:attr_0x7f0402be="id_0x7f0a0469"
+              app:attr_0x7f0402c4="id_0x7f0a0469"
+              app:attr_0x7f0402d7="id_0x7f0a0469"
+              app:attr_0x7f0402da="@id/divider">
+    <LinearLayout android:orientation="vertical"
+                  android:id="@id/linearLayout"
+                  android:layout_width="wrap_content"
+                  android:layout_height="wrap_content"
+                  android:splitMotionEvents="false" />
+  </ScrollView>
+  <l.᩶᩹ android:id="@id/id_0x7f0a0169"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:attr_0x7f04013d="double_row_menu_tip_text,double_row_menu_tip_close,divider" />
+</l.۬᩹>

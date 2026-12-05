@@ -1,0 +1,72 @@
+.class public Lpl/droidsonroids/gif/GifIOException;
+.super Ljava/io/IOException;
+.source "GifIOException.java"
+
+
+# static fields
+.field public static final serialVersionUID:J = 0xbdbbd5fa1b9L
+
+
+# instance fields
+.field public final ۗ:Ll/᩸᩸ۜ;
+
+.field public final ᩹:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(ILjava/lang/String;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/io/IOException;-><init>()V
+
+    invoke-static {p1}, Ll/᩸᩸ۜ;->֫(I)Ll/᩸᩸ۜ;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lpl/droidsonroids/gif/GifIOException;->ۗ:Ll/᩸᩸ۜ;
+
+    iput-object p2, p0, Lpl/droidsonroids/gif/GifIOException;->᩹:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getMessage()Ljava/lang/String;
+    .registers 4
+
+    iget-object v0, p0, Lpl/droidsonroids/gif/GifIOException;->ۗ:Ll/᩸᩸ۜ;
+
+    iget-object v1, p0, Lpl/droidsonroids/gif/GifIOException;->᩹:Ljava/lang/String;
+
+    if-nez v1, :cond_b
+
+    invoke-virtual {v0}, Ll/᩸᩸ۜ;->۟()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_b
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v0}, Ll/᩸᩸ۜ;->۟()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, ": "
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

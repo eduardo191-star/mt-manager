@@ -1,0 +1,33 @@
+.class public final Ll/᩺֨ܶ;
+.super Ll/ۚ֨ܶ;
+.source "D4TJ"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, Ll/ۚ֨ܶ;-><init>(Z)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨()Ll/᩺֨ܶ;
+    .registers 1
+
+    return-object p0
+.end method
+
+.method public final ֫()Ll/ۖ֨ܶ;
+    .registers 2
+
+    new-instance v0, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {v0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    throw v0
+.end method

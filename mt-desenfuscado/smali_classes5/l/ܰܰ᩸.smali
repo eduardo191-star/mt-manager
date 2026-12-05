@@ -1,0 +1,83 @@
+.class public final Ll/ܰܰ᩸;
+.super Ll/֡᩻᩸;
+.source "N673"
+
+# interfaces
+.implements Ll/ۤۢ᩸;
+.implements Ljava/util/function/DoubleConsumer;
+
+
+# instance fields
+.field public f:D
+
+
+# virtual methods
+.method public final accept(D)V
+    .registers 3
+
+    iput-wide p1, p0, Ll/ܰܰ᩸;->f:D
+
+    return-void
+.end method
+
+.method public final synthetic andThen(Ljava/util/function/DoubleConsumer;)Ljava/util/function/DoubleConsumer;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۤ۟᩸;->a(Ljava/util/function/DoubleConsumer;Ljava/util/function/DoubleConsumer;)Ll/ۤۨ᩸;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final b(Ll/᩷ܿ᩸;)Ll/᩷ܿ᩸;
+    .registers 3
+
+    check-cast p1, Ll/ۤۢ᩸;
+
+    new-instance v0, Ll/ܰܰ᩸;
+
+    invoke-direct {v0, p1, p0}, Ll/۬᩸᩸;-><init>(Ll/᩷ܿ᩸;Ll/۬᩸᩸;)V
+
+    return-object v0
+.end method
+
+.method public final synthetic forEachRemaining(Ljava/util/function/Consumer;)V
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۤ۟᩸;->b(Ll/ۤۢ᩸;Ljava/util/function/Consumer;)V
+
+    return-void
+.end method
+
+.method public final g(Ljava/lang/Object;)V
+    .registers 4
+
+    check-cast p1, Ljava/util/function/DoubleConsumer;
+
+    iget-wide v0, p0, Ll/ܰܰ᩸;->f:D
+
+    invoke-interface {p1, v0, v1}, Ljava/util/function/DoubleConsumer;->accept(D)V
+
+    return-void
+.end method
+
+.method public final j(I)Ll/ۛۖ᩸;
+    .registers 3
+
+    new-instance v0, Ll/᩹᩸᩸;
+
+    invoke-direct {v0, p1}, Ll/᩹᩸᩸;-><init>(I)V
+
+    return-object v0
+.end method
+
+.method public final synthetic tryAdvance(Ljava/util/function/Consumer;)Z
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۤ۟᩸;->g(Ll/ۤۢ᩸;Ljava/util/function/Consumer;)Z
+
+    move-result p1
+
+    return p1
+.end method

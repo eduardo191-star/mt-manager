@@ -1,0 +1,120 @@
+.class public final Ll/ܺ᩵᩻;
+.super Ljava/lang/Object;
+.source "I8YA"
+
+# interfaces
+.implements Landroid/text/style/LeadingMarginSpan;
+
+
+# instance fields
+.field public final ۗ:Landroid/graphics/Rect;
+
+.field public final ᩴ:Ll/᩵᩵᩻;
+
+.field public final ᩹:Landroid/graphics/Paint;
+
+
+# direct methods
+.method public constructor <init>(Ll/᩵᩵᩻;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {}, Ll/᩶᩵᩻;->֨()Landroid/graphics/Rect;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ܺ᩵᩻;->ۗ:Landroid/graphics/Rect;
+
+    invoke-static {}, Ll/᩶᩵᩻;->֫()Landroid/graphics/Paint;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ܺ᩵᩻;->᩹:Landroid/graphics/Paint;
+
+    iput-object p1, p0, Ll/ܺ᩵᩻;->ᩴ:Ll/᩵᩵᩻;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final drawLeadingMargin(Landroid/graphics/Canvas;Landroid/graphics/Paint;IIIIILjava/lang/CharSequence;IIZLandroid/text/Layout;)V
+    .registers 14
+
+    const/4 p6, 0x2
+
+    invoke-static {p7, p5, p6, p5}, Ll/ۚܳ᩵;->֫(IIII)I
+
+    move-result p5
+
+    iget-object p6, p0, Ll/ܺ᩵᩻;->᩹:Landroid/graphics/Paint;
+
+    invoke-virtual {p6, p2}, Landroid/graphics/Paint;->set(Landroid/graphics/Paint;)V
+
+    iget-object p2, p0, Ll/ܺ᩵᩻;->ᩴ:Ll/᩵᩵᩻;
+
+    invoke-virtual {p2, p6}, Ll/᩵᩵᩻;->۟(Landroid/graphics/Paint;)V
+
+    invoke-virtual {p6}, Landroid/graphics/Paint;->getStrokeWidth()F
+
+    move-result p2
+
+    const/high16 p7, 0x3f000000    # 0.5f
+
+    add-float/2addr p2, p7
+
+    float-to-int p2, p2
+
+    int-to-float p2, p2
+
+    const/high16 p8, 0x40000000    # 2.0f
+
+    div-float/2addr p2, p8
+
+    add-float/2addr p2, p7
+
+    float-to-int p2, p2
+
+    if-lez p4, :cond_24
+
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->getWidth()I
+
+    move-result p4
+
+    goto :goto_2d
+
+    :cond_24
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->getWidth()I
+
+    move-result p4
+
+    sub-int p4, p3, p4
+
+    move v0, p4
+
+    move p4, p3
+
+    move p3, v0
+
+    :goto_2d
+    sub-int p7, p5, p2
+
+    add-int/2addr p5, p2
+
+    iget-object p2, p0, Ll/ܺ᩵᩻;->ۗ:Landroid/graphics/Rect;
+
+    invoke-virtual {p2, p3, p7, p4, p5}, Landroid/graphics/Rect;->set(IIII)V
+
+    invoke-virtual {p1, p2, p6}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/Rect;Landroid/graphics/Paint;)V
+
+    return-void
+.end method
+
+.method public final getLeadingMargin(Z)I
+    .registers 2
+
+    const/4 p1, 0x0
+
+    return p1
+.end method

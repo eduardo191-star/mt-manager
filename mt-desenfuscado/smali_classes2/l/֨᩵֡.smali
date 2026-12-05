@@ -1,0 +1,191 @@
+.class public abstract Ll/֨᩵֡;
+.super Ljava/lang/Object;
+.source "O2OZ"
+
+# interfaces
+.implements Ljava/util/Iterator;
+
+
+# instance fields
+.field public ۗ:I
+
+.field public ᩴ:I
+
+.field public final synthetic ᩶:Ll/᩵᩵֡;
+
+.field public ᩹:I
+
+
+# direct methods
+.method public constructor <init>(Ll/᩵᩵֡;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/֨᩵֡;->᩶:Ll/᩵᩵֡;
+
+    invoke-static {p1}, Ll/᩵᩵֡;->֫(Ll/᩵᩵֡;)I
+
+    move-result v0
+
+    iput v0, p0, Ll/֨᩵֡;->ۗ:I
+
+    invoke-virtual {p1}, Ll/᩵᩵֡;->isEmpty()Z
+
+    move-result p1
+
+    const/4 v0, -0x1
+
+    if-eqz p1, :cond_14
+
+    const/4 p1, -0x1
+
+    goto :goto_15
+
+    :cond_14
+    const/4 p1, 0x0
+
+    :goto_15
+    iput p1, p0, Ll/֨᩵֡;->᩹:I
+
+    iput v0, p0, Ll/֨᩵֡;->ᩴ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final hasNext()Z
+    .registers 2
+
+    iget v0, p0, Ll/֨᩵֡;->᩹:I
+
+    if-ltz v0, :cond_6
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_6
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final next()Ljava/lang/Object;
+    .registers 4
+
+    iget-object v0, p0, Ll/֨᩵֡;->᩶:Ll/᩵᩵֡;
+
+    invoke-static {v0}, Ll/᩵᩵֡;->֫(Ll/᩵᩵֡;)I
+
+    move-result v1
+
+    iget v2, p0, Ll/֨᩵֡;->ۗ:I
+
+    if-ne v1, v2, :cond_27
+
+    invoke-virtual {p0}, Ll/֨᩵֡;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_21
+
+    iget v1, p0, Ll/֨᩵֡;->᩹:I
+
+    iput v1, p0, Ll/֨᩵֡;->ᩴ:I
+
+    invoke-virtual {p0, v1}, Ll/֨᩵֡;->֨(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    iget v2, p0, Ll/֨᩵֡;->᩹:I
+
+    invoke-virtual {v0, v2}, Ll/᩵᩵֡;->֨(I)I
+
+    move-result v0
+
+    iput v0, p0, Ll/֨᩵֡;->᩹:I
+
+    return-object v1
+
+    :cond_21
+    new-instance v0, Ljava/util/NoSuchElementException;
+
+    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
+
+    throw v0
+
+    :cond_27
+    new-instance v0, Ljava/util/ConcurrentModificationException;
+
+    invoke-direct {v0}, Ljava/util/ConcurrentModificationException;-><init>()V
+
+    throw v0
+.end method
+
+.method public final remove()V
+    .registers 4
+
+    iget-object v0, p0, Ll/֨᩵֡;->᩶:Ll/᩵᩵֡;
+
+    invoke-static {v0}, Ll/᩵᩵֡;->֫(Ll/᩵᩵֡;)I
+
+    move-result v1
+
+    iget v2, p0, Ll/֨᩵֡;->ۗ:I
+
+    if-ne v1, v2, :cond_2f
+
+    iget v1, p0, Ll/֨᩵֡;->ᩴ:I
+
+    if-ltz v1, :cond_10
+
+    const/4 v1, 0x1
+
+    goto :goto_11
+
+    :cond_10
+    const/4 v1, 0x0
+
+    :goto_11
+    const-string v2, "no calls to next() since the last call to remove()"
+
+    invoke-static {v2, v1}, Ll/᩺֫֡;->֨(Ljava/lang/String;Z)V
+
+    iget v1, p0, Ll/֨᩵֡;->ۗ:I
+
+    add-int/lit8 v1, v1, 0x20
+
+    iput v1, p0, Ll/֨᩵֡;->ۗ:I
+
+    iget v1, p0, Ll/֨᩵֡;->ᩴ:I
+
+    invoke-static {v0, v1}, Ll/᩵᩵֡;->֫(Ll/᩵᩵֡;I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ll/᩵᩵֡;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+    iget v0, p0, Ll/֨᩵֡;->᩹:I
+
+    add-int/lit8 v0, v0, -0x1
+
+    iput v0, p0, Ll/֨᩵֡;->᩹:I
+
+    const/4 v0, -0x1
+
+    iput v0, p0, Ll/֨᩵֡;->ᩴ:I
+
+    return-void
+
+    :cond_2f
+    new-instance v0, Ljava/util/ConcurrentModificationException;
+
+    invoke-direct {v0}, Ljava/util/ConcurrentModificationException;-><init>()V
+
+    throw v0
+.end method
+
+.method public abstract ֨(I)Ljava/lang/Object;
+.end method

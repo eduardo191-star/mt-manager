@@ -1,0 +1,575 @@
+.class public final Ll/᩸۟ۚ;
+.super Ll/᩸֨ۚ;
+.source "T65P"
+
+
+# static fields
+.field public static final ۘ:[B
+
+.field public static final ۧ:[B
+
+
+# instance fields
+.field public final ܽ:Ll/᩵۟ۚ;
+
+.field public final ᩶:Z
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 2
+
+    const/4 v0, 0x4
+
+    new-array v1, v0, [B
+
+    fill-array-data v1, :array_10
+
+    sput-object v1, Ll/᩸۟ۚ;->ۧ:[B
+
+    new-array v0, v0, [B
+
+    fill-array-data v0, :array_16
+
+    sput-object v0, Ll/᩸۟ۚ;->ۘ:[B
+
+    return-void
+
+    :array_10
+    .array-data 1
+        0x7ft
+        0x45t
+        0x4ct
+        0x46t
+    .end array-data
+
+    :array_16
+    .array-data 1
+        0x6ft
+        0x61t
+        0x74t
+        0xat
+    .end array-data
+.end method
+
+.method public constructor <init>([B)V
+    .registers 11
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, p1, v0}, Ll/᩸֨ۚ;-><init>([BI)V
+
+    array-length v1, p1
+
+    const/16 v2, 0x34
+
+    if-lt v1, v2, :cond_102
+
+    const/4 v1, 0x0
+
+    :goto_a
+    const/4 v2, 0x4
+
+    if-ge v1, v2, :cond_1e
+
+    aget-byte v2, p1, v1
+
+    sget-object v3, Ll/᩸۟ۚ;->ۧ:[B
+
+    aget-byte v3, v3, v1
+
+    if-ne v2, v3, :cond_18
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_a
+
+    :cond_18
+    new-instance p1, Ll/۟۟ۚ;
+
+    invoke-direct {p1}, Ljava/lang/RuntimeException;-><init>()V
+
+    throw p1
+
+    :cond_1e
+    aget-byte v1, p1, v2
+
+    const/4 v3, 0x1
+
+    if-ne v1, v3, :cond_26
+
+    iput-boolean v0, p0, Ll/᩸۟ۚ;->᩶:Z
+
+    goto :goto_2b
+
+    :cond_26
+    const/4 v4, 0x2
+
+    if-ne v1, v4, :cond_eb
+
+    iput-boolean v3, p0, Ll/᩸۟ۚ;->᩶:Z
+
+    :goto_2b
+    invoke-direct {p0}, Ll/᩸۟ۚ;->ܶ()Ljava/util/List;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/util/AbstractList;
+
+    invoke-virtual {p1}, Ljava/util/AbstractList;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :cond_35
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_e3
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/۫۟ۚ;
+
+    iget-object v1, v0, Ll/۫۟ۚ;->֨:Ll/᩸۟ۚ;
+
+    iget v3, v0, Ll/۫۟ۚ;->֫:I
+
+    add-int/2addr v3, v2
+
+    invoke-virtual {v1, v3}, Ll/᩸֨ۚ;->֨(I)I
+
+    move-result v1
+
+    const/16 v3, 0xb
+
+    if-ne v1, v3, :cond_35
+
+    new-instance p1, Ll/᩻۟ۚ;
+
+    invoke-direct {p1, p0, v0}, Ll/᩻۟ۚ;-><init>(Ll/᩸۟ۚ;Ll/۫۟ۚ;)V
+
+    new-instance v0, Ll/ۢ۟ۚ;
+
+    invoke-direct {v0, p1}, Ll/ۢ۟ۚ;-><init>(Ll/᩻۟ۚ;)V
+
+    invoke-virtual {v0}, Ljava/util/AbstractList;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :cond_5c
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_c0
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ܰ۟ۚ;
+
+    invoke-virtual {v0}, Ll/ܰ۟ۚ;->֫()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "oatdata"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_5c
+
+    new-instance p1, Ll/᩵۟ۚ;
+
+    :try_start_76
+    iget-object v1, v0, Ll/ܰ۟ۚ;->֨:Ll/᩻۟ۚ;
+
+    iget-object v1, v1, Ll/᩻۟ۚ;->ۙ:Ll/᩸۟ۚ;
+
+    invoke-direct {v1}, Ll/᩸۟ۚ;->ܶ()Ljava/util/List;
+
+    move-result-object v1
+
+    invoke-virtual {v0}, Ll/ܰ۟ۚ;->֨()I
+
+    move-result v2
+
+    check-cast v1, Ll/֫۟ۚ;
+
+    invoke-virtual {v1, v2}, Ll/֫۟ۚ;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/۫۟ۚ;
+    :try_end_8a
+    .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_76 .. :try_end_8a} :catch_b8
+
+    invoke-virtual {v1}, Ll/۫۟ۚ;->֫()J
+
+    move-result-wide v2
+
+    invoke-virtual {v1}, Ll/۫۟ۚ;->۟()I
+
+    move-result v4
+
+    invoke-virtual {v1}, Ll/۫۟ۚ;->ۙ()I
+
+    move-result v1
+
+    invoke-virtual {v0}, Ll/ܰ۟ۚ;->ۡ()J
+
+    move-result-wide v5
+
+    cmp-long v7, v5, v2
+
+    if-ltz v7, :cond_b0
+
+    int-to-long v7, v1
+
+    add-long/2addr v7, v2
+
+    cmp-long v1, v5, v7
+
+    if-gez v1, :cond_b0
+
+    int-to-long v4, v4
+
+    invoke-virtual {v0}, Ll/ܰ۟ۚ;->ۡ()J
+
+    move-result-wide v0
+
+    sub-long/2addr v0, v2
+
+    add-long/2addr v0, v4
+
+    long-to-int v1, v0
+
+    invoke-direct {p1, p0, v1}, Ll/᩵۟ۚ;-><init>(Ll/᩸۟ۚ;I)V
+
+    goto :goto_c1
+
+    :cond_b0
+    new-instance p1, Ll/ۡ۟ۚ;
+
+    const-string v0, "symbol address lies outside it\'s associated section"
+
+    invoke-direct {p1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :catch_b8
+    new-instance p1, Ll/ۡ۟ۚ;
+
+    const-string v0, "Section index for symbol is out of bounds"
+
+    invoke-direct {p1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_c0
+    const/4 p1, 0x0
+
+    :goto_c1
+    if-eqz p1, :cond_db
+
+    iput-object p1, p0, Ll/᩸۟ۚ;->ܽ:Ll/᩵۟ۚ;
+
+    invoke-virtual {p1}, Ll/᩵۟ۚ;->۟()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_d3
+
+    invoke-virtual {p1}, Ll/᩵۟ۚ;->ۡ()I
+
+    move-result p1
+
+    invoke-static {p1}, Ll/ۙᩳ᩺;->ۡ(I)V
+
+    return-void
+
+    :cond_d3
+    new-instance p1, Ll/ۡ۟ۚ;
+
+    const-string v0, "Invalid oat magic value"
+
+    invoke-direct {p1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_db
+    new-instance p1, Ll/ۡ۟ۚ;
+
+    const-string v0, "Oat file has no oatdata symbol"
+
+    invoke-direct {p1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_e3
+    new-instance p1, Ll/ۡ۟ۚ;
+
+    const-string v0, "Oat file has no symbol table"
+
+    invoke-direct {p1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_eb
+    new-instance v1, Ll/ۡ۟ۚ;
+
+    const/4 v2, 0x5
+
+    aget-byte p1, p1, v2
+
+    invoke-static {p1}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
+
+    move-result-object p1
+
+    new-array v2, v3, [Ljava/lang/Object;
+
+    aput-object p1, v2, v0
+
+    const-string p1, "Invalid word-size value: %x"
+
+    invoke-static {p1, v2}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v1, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_102
+    new-instance p1, Ll/۟۟ۚ;
+
+    invoke-direct {p1}, Ljava/lang/RuntimeException;-><init>()V
+
+    throw p1
+.end method
+
+.method public static bridge synthetic ֨(Ll/᩸۟ۚ;)Ll/᩵۟ۚ;
+    .registers 1
+
+    iget-object p0, p0, Ll/᩸۟ۚ;->ܽ:Ll/᩵۟ۚ;
+
+    return-object p0
+.end method
+
+.method public static ֫(Ljava/io/BufferedInputStream;)Ll/᩸۟ۚ;
+    .registers 6
+
+    invoke-virtual {p0}, Ljava/io/InputStream;->markSupported()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3f
+
+    const/4 v0, 0x4
+
+    invoke-virtual {p0, v0}, Ljava/io/InputStream;->mark(I)V
+
+    new-array v1, v0, [B
+
+    const/4 v2, 0x0
+
+    :try_start_d
+    invoke-static {p0, v1, v2, v0}, Ll/֫۬֡;->֫(Ljava/io/InputStream;[BII)V
+    :try_end_10
+    .catch Ljava/io/EOFException; {:try_start_d .. :try_end_10} :catch_35
+    .catchall {:try_start_d .. :try_end_10} :catchall_33
+
+    invoke-virtual {p0}, Ljava/io/InputStream;->reset()V
+
+    :goto_13
+    if-ge v2, v0, :cond_26
+
+    aget-byte v3, v1, v2
+
+    sget-object v4, Ll/᩸۟ۚ;->ۧ:[B
+
+    aget-byte v4, v4, v2
+
+    if-ne v3, v4, :cond_20
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_13
+
+    :cond_20
+    new-instance p0, Ll/۟۟ۚ;
+
+    invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
+
+    throw p0
+
+    :cond_26
+    invoke-virtual {p0}, Ljava/io/InputStream;->reset()V
+
+    invoke-static {p0}, Ll/֫۬֡;->֫(Ljava/io/InputStream;)[B
+
+    move-result-object p0
+
+    new-instance v0, Ll/᩸۟ۚ;
+
+    invoke-direct {v0, p0}, Ll/᩸۟ۚ;-><init>([B)V
+
+    return-object v0
+
+    :catchall_33
+    move-exception v0
+
+    goto :goto_3b
+
+    :catch_35
+    :try_start_35
+    new-instance v0, Ll/۟۟ۚ;
+
+    invoke-direct {v0}, Ljava/lang/RuntimeException;-><init>()V
+
+    throw v0
+    :try_end_3b
+    .catchall {:try_start_35 .. :try_end_3b} :catchall_33
+
+    :goto_3b
+    invoke-virtual {p0}, Ljava/io/InputStream;->reset()V
+
+    throw v0
+
+    :cond_3f
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "InputStream must support mark"
+
+    invoke-direct {p0, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public static bridge synthetic ֫(Ll/᩸۟ۚ;)Z
+    .registers 1
+
+    iget-boolean p0, p0, Ll/᩸۟ۚ;->᩶:Z
+
+    return p0
+.end method
+
+.method public static bridge synthetic ۡ(Ll/᩸۟ۚ;)Ljava/util/List;
+    .registers 1
+
+    invoke-direct {p0}, Ll/᩸۟ۚ;->ܶ()Ljava/util/List;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private ܶ()Ljava/util/List;
+    .registers 6
+
+    iget-boolean v0, p0, Ll/᩸۟ۚ;->᩶:Z
+
+    if-eqz v0, :cond_17
+
+    const/16 v0, 0x28
+
+    invoke-virtual {p0, v0}, Ll/ۤۡۚ;->۟(I)I
+
+    move-result v0
+
+    const/16 v1, 0x3a
+
+    invoke-virtual {p0, v1}, Ll/ۤۡۚ;->ۨ(I)I
+
+    move-result v1
+
+    const/16 v2, 0x3c
+
+    invoke-virtual {p0, v2}, Ll/ۤۡۚ;->ۨ(I)I
+
+    move-result v2
+
+    goto :goto_29
+
+    :cond_17
+    const/16 v0, 0x20
+
+    invoke-virtual {p0, v0}, Ll/ۤۡۚ;->ܿ(I)I
+
+    move-result v0
+
+    const/16 v1, 0x2e
+
+    invoke-virtual {p0, v1}, Ll/ۤۡۚ;->ۨ(I)I
+
+    move-result v1
+
+    const/16 v2, 0x30
+
+    invoke-virtual {p0, v2}, Ll/ۤۡۚ;->ۨ(I)I
+
+    move-result v2
+
+    :goto_29
+    mul-int v3, v1, v2
+
+    add-int/2addr v3, v0
+
+    invoke-virtual {p0}, Ll/᩸֨ۚ;->length()I
+
+    move-result v4
+
+    if-gt v3, v4, :cond_38
+
+    new-instance v3, Ll/֫۟ۚ;
+
+    invoke-direct {v3, p0, v2, v0, v1}, Ll/֫۟ۚ;-><init>(Ll/᩸۟ۚ;III)V
+
+    return-object v3
+
+    :cond_38
+    new-instance v0, Ll/ۡ۟ۚ;
+
+    const-string v1, "The ELF section headers extend past the end of the file"
+
+    invoke-direct {v0, v1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public static bridge synthetic ᩵()[B
+    .registers 1
+
+    sget-object v0, Ll/᩸۟ۚ;->ۘ:[B
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final ֨()Ljava/util/List;
+    .registers 2
+
+    new-instance v0, Ll/ܳۡۚ;
+
+    invoke-direct {v0, p0}, Ll/ܳۡۚ;-><init>(Ll/᩸۟ۚ;)V
+
+    return-object v0
+.end method
+
+.method public final ۡ()I
+    .registers 2
+
+    iget-object v0, p0, Ll/᩸۟ۚ;->ܽ:Ll/᩵۟ۚ;
+
+    invoke-virtual {v0}, Ll/᩵۟ۚ;->ۡ()I
+
+    move-result v0
+
+    return v0
+.end method

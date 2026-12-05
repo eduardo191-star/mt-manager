@@ -1,0 +1,527 @@
+.class public final Ll/᩻ۡۜ;
+.super Ll/᩹ܳۚ;
+.source "T7DJ"
+
+# interfaces
+.implements Ljava/util/Collection;
+.implements Ll/ܺܶ᩸;
+
+
+# instance fields
+.field public ᩴ:Z
+
+.field public final ᩶:Ljava/util/ArrayList;
+
+
+# direct methods
+.method public constructor <init>(Ll/᩵ۡۜ;Ll/ܶܳۚ;)V
+    .registers 5
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    const/4 v1, 0x0
+
+    invoke-direct {p0, p1, p2, v1, v0}, Ll/᩻ۡۜ;-><init>(Ll/᩵ۡۜ;Ll/ܶܳۚ;ZLjava/util/ArrayList;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/᩵ۡۜ;Ll/ܶܳۚ;I)V
+    .registers 5
+
+    new-instance p3, Ljava/util/ArrayList;
+
+    invoke-direct {p3}, Ljava/util/ArrayList;-><init>()V
+
+    const/4 v0, 0x1
+
+    invoke-direct {p0, p1, p2, v0, p3}, Ll/᩻ۡۜ;-><init>(Ll/᩵ۡۜ;Ll/ܶܳۚ;ZLjava/util/ArrayList;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/᩵ۡۜ;Ll/ܶܳۚ;Ljava/util/ArrayList;)V
+    .registers 5
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, p1, p2, v0, p3}, Ll/᩻ۡۜ;-><init>(Ll/᩵ۡۜ;Ll/ܶܳۚ;ZLjava/util/ArrayList;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/᩵ۡۜ;Ll/ܶܳۚ;ZLjava/util/ArrayList;)V
+    .registers 5
+
+    invoke-direct {p0, p1, p2}, Ll/᩹ܳۚ;-><init>(Ll/᩵ۡۜ;Ll/ܶܳۚ;)V
+
+    iput-object p4, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    iput-boolean p3, p0, Ll/᩻ۡۜ;->ᩴ:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final add(Ljava/lang/Object;)Z
+    .registers 3
+
+    check-cast p1, Ll/᩸ۡۜ;
+
+    iget-object v0, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final addAll(Ljava/util/Collection;)Z
+    .registers 3
+
+    iget-object v0, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final clear()V
+    .registers 2
+
+    iget-object v0, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
+
+    return-void
+.end method
+
+.method public final contains(Ljava/lang/Object;)Z
+    .registers 2
+
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final containsAll(Ljava/util/Collection;)Z
+    .registers 3
+
+    iget-object v0, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, p1}, Ljava/util/AbstractCollection;->containsAll(Ljava/util/Collection;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public synthetic forEach(Ljava/util/function/Consumer;)V
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ܳᩳ᩻;->$default$forEach(Ljava/lang/Iterable;Ljava/util/function/Consumer;)V
+
+    return-void
+.end method
+
+.method public final get(I)Ll/᩸ۡۜ;
+    .registers 3
+
+    iget-object v0, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ll/᩸ۡۜ;
+
+    return-object p1
+.end method
+
+.method public final getElements()Ljava/util/ArrayList;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    return-object v0
+.end method
+
+.method public final isEmpty()Z
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final iterator()Ljava/util/Iterator;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public synthetic parallelStream()Ljava/util/stream/Stream;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/᩻ۡۜ;->parallelStream()Ll/ۖ۬᩸;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/᩸۬᩸;->convert(Ll/ۖ۬᩸;)Ljava/util/stream/Stream;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public synthetic parallelStream()Ll/ۖ۬᩸;
+    .registers 2
+
+    invoke-static {p0}, Ll/ۘܶ᩸;->$default$parallelStream(Ljava/util/Collection;)Ll/ۖ۬᩸;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final remove(Ljava/lang/Object;)Z
+    .registers 3
+
+    iget-object v0, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final removeAll(Ljava/util/Collection;)Z
+    .registers 3
+
+    iget-object v0, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->removeAll(Ljava/util/Collection;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public synthetic removeIf(Ljava/util/function/Predicate;)Z
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۘܶ᩸;->$default$removeIf(Ljava/util/Collection;Ljava/util/function/Predicate;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final retainAll(Ljava/util/Collection;)Z
+    .registers 3
+
+    iget-object v0, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->retainAll(Ljava/util/Collection;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final size()I
+    .registers 2
+
+    iget-object v0, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public synthetic spliterator()Ljava/util/Spliterator;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/᩻ۡۜ;->spliterator()Ll/᩷ܿ᩸;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/ۤܿ᩸;->convert(Ll/᩷ܿ᩸;)Ljava/util/Spliterator;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public synthetic spliterator()Ll/᩷ܿ᩸;
+    .registers 2
+
+    invoke-static {p0}, Ll/ۘܶ᩸;->$default$spliterator(Ljava/util/Collection;)Ll/᩷ܿ᩸;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public synthetic stream()Ljava/util/stream/Stream;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/᩻ۡۜ;->stream()Ll/ۖ۬᩸;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/᩸۬᩸;->convert(Ll/ۖ۬᩸;)Ljava/util/stream/Stream;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final stream()Ll/ۖ۬᩸;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    invoke-static {v0}, Ll/۠ܶ᩸;->stream(Ljava/util/Collection;)Ll/ۖ۬᩸;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final toArray()[Ljava/lang/Object;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->toArray()[Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public synthetic toArray(Ljava/util/function/IntFunction;)[Ljava/lang/Object;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۘܶ᩸;->$default$toArray(Ljava/util/Collection;Ljava/util/function/IntFunction;)[Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    .registers 3
+
+    iget-object v0, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֨()I
+    .registers 3
+
+    iget-object v0, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    invoke-static {v0}, Ll/۠ܶ᩸;->stream(Ljava/util/Collection;)Ll/ۖ۬᩸;
+
+    move-result-object v0
+
+    new-instance v1, Ll/۬ۡۜ;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    invoke-interface {v0, v1}, Ll/ۖ۬᩸;->mapToInt(Ljava/util/function/ToIntFunction;)Ll/֡۬᩸;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ll/֡۬᩸;->sum()I
+
+    move-result v0
+
+    iget-boolean v1, p0, Ll/᩻ۡۜ;->ᩴ:Z
+
+    if-eqz v1, :cond_19
+
+    const/4 v1, 0x1
+
+    goto :goto_1a
+
+    :cond_19
+    const/4 v1, 0x2
+
+    :goto_1a
+    add-int/2addr v0, v1
+
+    return v0
+.end method
+
+.method public final ֫(Ll/ۜ֫ۜ;)Ll/ܰܿ᩸;
+    .registers 3
+
+    iget-object v0, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    invoke-static {v0}, Ll/۠ܶ᩸;->stream(Ljava/util/Collection;)Ll/ۖ۬᩸;
+
+    move-result-object v0
+
+    invoke-interface {v0, p1}, Ll/ۖ۬᩸;->filter(Ljava/util/function/Predicate;)Ll/ۖ۬᩸;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Ll/ۖ۬᩸;->findFirst()Ll/ܰܿ᩸;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(ILl/ۨ۟ۜ;)V
+    .registers 4
+
+    iget-object v0, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, p1, p2}, Ljava/util/ArrayList;->set(ILjava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ll/᩸ۡۜ;
+
+    return-void
+.end method
+
+.method public final ֫(Ljava/util/ArrayList;)V
+    .registers 3
+
+    iget-object v0, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    return-void
+.end method
+
+.method public final ֫(Ll/ۖ۬᩸;)V
+    .registers 4
+
+    new-instance v0, Ll/֡ۡۜ;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    invoke-interface {p1, v0}, Ll/ۖ۬᩸;->filter(Ljava/util/function/Predicate;)Ll/ۖ۬᩸;
+
+    move-result-object p1
+
+    iget-object v0, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    invoke-static {v0}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v1, Ll/ܰۡۜ;
+
+    invoke-direct {v1, v0}, Ll/ܰۡۜ;-><init>(Ljava/util/ArrayList;)V
+
+    invoke-interface {p1, v1}, Ll/ۖ۬᩸;->forEach(Ljava/util/function/Consumer;)V
+
+    return-void
+.end method
+
+.method public final ֫(Ll/ܺܳۚ;)V
+    .registers 5
+
+    invoke-super {p0, p1}, Ll/᩹ܳۚ;->֫(Ll/ܺܳۚ;)V
+
+    iget-object v0, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    invoke-static {v0}, Ll/۠ܶ᩸;->stream(Ljava/util/Collection;)Ll/ۖ۬᩸;
+
+    move-result-object v1
+
+    new-instance v2, Ll/ۢۡۜ;
+
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+
+    invoke-interface {v1, v2}, Ll/ۖ۬᩸;->filter(Ljava/util/function/Predicate;)Ll/ۖ۬᩸;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Ll/ۖ۬᩸;->count()J
+
+    move-result-wide v1
+
+    long-to-int v2, v1
+
+    iget-boolean v1, p0, Ll/᩻ۡۜ;->ᩴ:Z
+
+    if-eqz v1, :cond_22
+
+    move-object v1, p1
+
+    check-cast v1, Ll/ۨ֫ۜ;
+
+    invoke-virtual {v1, v2}, Ll/ۨ֫ۜ;->֫(I)V
+
+    goto :goto_28
+
+    :cond_22
+    move-object v1, p1
+
+    check-cast v1, Ll/ۨ֫ۜ;
+
+    invoke-virtual {v1, v2}, Ll/ۨ֫ۜ;->ۡ(I)V
+
+    :goto_28
+    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :goto_2c
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_3c
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/᩸ۡۜ;
+
+    invoke-interface {v1, p1}, Ll/᩸ۡۜ;->֫(Ll/ܺܳۚ;)V
+
+    goto :goto_2c
+
+    :cond_3c
+    return-void
+.end method
+
+.method public final ֫(Ll/᩸ۡۜ;)V
+    .registers 3
+
+    iget-object v0, p0, Ll/᩻ۡۜ;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    return-void
+.end method

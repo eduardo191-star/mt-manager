@@ -1,0 +1,66 @@
+.class public final Ll/ܳܿۖ;
+.super Ljava/lang/Object;
+.source "BIYL"
+
+
+# instance fields
+.field public final ֨:Ljava/util/IdentityHashMap;
+
+.field public final ֫:Ljava/util/concurrent/ExecutorService;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/util/IdentityHashMap;
+
+    invoke-direct {v0}, Ljava/util/IdentityHashMap;-><init>()V
+
+    iput-object v0, p0, Ll/ܳܿۖ;->֨:Ljava/util/IdentityHashMap;
+
+    new-instance v0, Ll/ᩳܿۖ;
+
+    invoke-direct {v0}, Ll/ᩳܿۖ;-><init>()V
+
+    invoke-static {v0}, Ljava/util/concurrent/Executors;->newSingleThreadExecutor(Ljava/util/concurrent/ThreadFactory;)Ljava/util/concurrent/ExecutorService;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ܳܿۖ;->֫:Ljava/util/concurrent/ExecutorService;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final declared-synchronized ֫()V
+    .registers 3
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-object v1, p0, Ll/ܳܿۖ;->֨:Ljava/util/IdentityHashMap;
+
+    invoke-virtual {v1}, Ljava/util/IdentityHashMap;->clear()V
+    :try_end_7
+    .catchall {:try_start_2 .. :try_end_7} :catchall_9
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_9
+    move-exception v1
+
+    :try_start_a
+    monitor-exit v0
+    :try_end_b
+    .catchall {:try_start_a .. :try_end_b} :catchall_9
+
+    throw v1
+.end method

@@ -1,0 +1,109 @@
+.class public final Ll/ۨۜܶ;
+.super Ljava/lang/Object;
+.source "TAIM"
+
+# interfaces
+.implements Ll/ۜᩴۙ;
+
+
+# instance fields
+.field public final synthetic ۗ:Ll/۫ۡܶ;
+
+.field public final synthetic ᩹:Ll/ۢۜܶ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۢۜܶ;Ll/۫ۡܶ;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۨۜܶ;->᩹:Ll/ۢۜܶ;
+
+    iput-object p2, p0, Ll/ۨۜܶ;->ۗ:Ll/۫ۡܶ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(JJJJ)V
+    .registers 9
+
+    iget-object p3, p0, Ll/ۨۜܶ;->ۗ:Ll/۫ۡܶ;
+
+    invoke-virtual {p3, p1, p2}, Ll/۫ۡܶ;->֫(J)V
+
+    iget-object p1, p0, Ll/ۨۜܶ;->᩹:Ll/ۢۜܶ;
+
+    iget-object p2, p1, Ll/ۢۜܶ;->᩵:Ll/ܶ۠ۙ;
+
+    invoke-virtual {p2, p3}, Ll/ܶ۠ۙ;->֫(Ll/۫ۡܶ;)V
+
+    iget-object p2, p1, Ll/ۢۜܶ;->᩵:Ll/ܶ۠ۙ;
+
+    invoke-virtual {p2, p7, p8}, Ll/ܶ۠ۙ;->֫(J)V
+
+    iget-object p1, p1, Ll/ۢۜܶ;->᩵:Ll/ܶ۠ۙ;
+
+    invoke-virtual {p3}, Ll/۫ۡܶ;->ۡ()I
+
+    move-result p2
+
+    invoke-virtual {p1, p2}, Ll/ܶ۠ۙ;->֫(I)V
+
+    return-void
+.end method
+
+.method public final synthetic ۫֫()V
+    .registers 1
+
+    return-void
+.end method
+
+.method public final ۬֫()Ll/ܶۚۙ;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۨۜܶ;->᩹:Ll/ۢۜܶ;
+
+    iget-object v0, v0, Ll/ۢۜܶ;->ܿ:Ll/ܶۚۙ;
+
+    return-object v0
+.end method
+
+.method public final ܶ()Z
+    .registers 3
+
+    iget-object v0, p0, Ll/ۨۜܶ;->᩹:Ll/ۢۜܶ;
+
+    iget-object v1, v0, Ll/ۢۜܶ;->᩵:Ll/ܶ۠ۙ;
+
+    invoke-virtual {v1}, Ll/ܶ۠ۙ;->۟()Z
+
+    move-result v1
+
+    if-nez v1, :cond_17
+
+    iget-object v0, v0, Ll/ۢۜܶ;->ۢ:Ll/᩷ۨ֫;
+
+    invoke-virtual {v0}, Ll/᩷ۨ֫;->֫()Ll/ۤۨ֫;
+
+    move-result-object v0
+
+    sget-object v1, Ll/ۤۨ֫;->᩶:Ll/ۤۨ֫;
+
+    if-ne v0, v1, :cond_15
+
+    goto :goto_17
+
+    :cond_15
+    const/4 v0, 0x0
+
+    return v0
+
+    :cond_17
+    :goto_17
+    const/4 v0, 0x1
+
+    return v0
+.end method

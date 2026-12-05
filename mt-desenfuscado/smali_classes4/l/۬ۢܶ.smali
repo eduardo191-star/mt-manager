@@ -1,0 +1,78 @@
+.class public final synthetic Ll/۬ۢܶ;
+.super Ljava/lang/Object;
+.source "22BV"
+
+# interfaces
+.implements Ljava/util/function/BooleanSupplier;
+
+
+# instance fields
+.field public final synthetic ᩹:Landroid/net/Uri;
+
+
+# direct methods
+.method public synthetic constructor <init>(Landroid/net/Uri;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/۬ۢܶ;->᩹:Landroid/net/Uri;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getAsBoolean()Z
+    .registers 5
+
+    iget-object v0, p0, Ll/۬ۢܶ;->᩹:Landroid/net/Uri;
+
+    const/4 v1, 0x1
+
+    :try_start_3
+    invoke-static {}, Ll/ۗ֨ۨ;->۟()Landroid/content/ContentResolver;
+
+    move-result-object v2
+
+    const-string v3, "r"
+
+    invoke-virtual {v2, v0, v3}, Landroid/content/ContentResolver;->openFileDescriptor(Landroid/net/Uri;Ljava/lang/String;)Landroid/os/ParcelFileDescriptor;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_12
+
+    invoke-virtual {v0}, Landroid/os/ParcelFileDescriptor;->close()V
+    :try_end_12
+    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_12} :catch_13
+
+    :cond_12
+    return v1
+
+    :catch_13
+    move-exception v0
+
+    invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_24
+
+    const-string v2, "Permission denied"
+
+    invoke-virtual {v0, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_23
+
+    goto :goto_24
+
+    :cond_23
+    const/4 v1, 0x0
+
+    :cond_24
+    :goto_24
+    return v1
+.end method

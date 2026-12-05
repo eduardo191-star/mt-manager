@@ -1,0 +1,127 @@
+.class public final Ll/֫ۨ֡;
+.super Ll/۫ܶ֡;
+.source "G552"
+
+
+# static fields
+.field public static final ۧ:Ll/۫ܶ֡;
+
+
+# instance fields
+.field public final transient ܽ:I
+
+.field public final transient ᩶:[Ljava/lang/Object;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 3
+
+    new-instance v0, Ll/֫ۨ֡;
+
+    const/4 v1, 0x0
+
+    new-array v2, v1, [Ljava/lang/Object;
+
+    invoke-direct {v0, v1, v2}, Ll/֫ۨ֡;-><init>(I[Ljava/lang/Object;)V
+
+    sput-object v0, Ll/֫ۨ֡;->ۧ:Ll/۫ܶ֡;
+
+    return-void
+.end method
+
+.method public constructor <init>(I[Ljava/lang/Object;)V
+    .registers 3
+
+    invoke-direct {p0}, Ll/۫ܶ֡;-><init>()V
+
+    iput-object p2, p0, Ll/֫ۨ֡;->᩶:[Ljava/lang/Object;
+
+    iput p1, p0, Ll/֫ۨ֡;->ܽ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final get(I)Ljava/lang/Object;
+    .registers 3
+
+    iget v0, p0, Ll/֫ۨ֡;->ܽ:I
+
+    invoke-static {p1, v0}, Ll/᩺֫֡;->֫(II)V
+
+    iget-object v0, p0, Ll/֫ۨ֡;->᩶:[Ljava/lang/Object;
+
+    aget-object p1, v0, p1
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-object p1
+.end method
+
+.method public final size()I
+    .registers 2
+
+    iget v0, p0, Ll/֫ۨ֡;->ܽ:I
+
+    return v0
+.end method
+
+.method public writeReplace()Ljava/lang/Object;
+    .registers 2
+
+    invoke-super {p0}, Ll/۫ܶ֡;->writeReplace()Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֫(I[Ljava/lang/Object;)I
+    .registers 6
+
+    iget-object v0, p0, Ll/֫ۨ֡;->᩶:[Ljava/lang/Object;
+
+    const/4 v1, 0x0
+
+    iget v2, p0, Ll/֫ۨ֡;->ܽ:I
+
+    invoke-static {v0, v1, p2, p1, v2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    add-int/2addr p1, v2
+
+    return p1
+.end method
+
+.method public final ۙ()I
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ۟()I
+    .registers 2
+
+    iget v0, p0, Ll/֫ۨ֡;->ܽ:I
+
+    return v0
+.end method
+
+.method public final ۡ()[Ljava/lang/Object;
+    .registers 2
+
+    iget-object v0, p0, Ll/֫ۨ֡;->᩶:[Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public final ᩵()Z
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method

@@ -1,0 +1,336 @@
+.class public abstract Ll/ۧܰۖ;
+.super Ljava/lang/Object;
+.source "S9US"
+
+
+# instance fields
+.field public final ֨:Ljava/util/List;
+
+.field public final ֫:Ljava/util/List;
+
+.field public ۙ:I
+
+.field public ۟:I
+
+.field public final ۡ:Ljava/util/List;
+
+.field public final ܶ:Ljava/util/List;
+
+.field public ᩵:Z
+
+
+# direct methods
+.method public constructor <init>(IIZ)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Ll/ۧܰۖ;->۟:I
+
+    iput p2, p0, Ll/ۧܰۖ;->ۙ:I
+
+    iput-boolean p3, p0, Ll/ۧܰۖ;->᩵:Z
+
+    new-instance p1, Ljava/util/LinkedList;
+
+    invoke-direct {p1}, Ljava/util/LinkedList;-><init>()V
+
+    invoke-static {p1}, Ll/֫ܿ᩸;->synchronizedList(Ljava/util/List;)Ljava/util/List;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ۧܰۖ;->ܶ:Ljava/util/List;
+
+    new-instance p1, Ljava/util/LinkedList;
+
+    invoke-direct {p1}, Ljava/util/LinkedList;-><init>()V
+
+    invoke-static {p1}, Ll/֫ܿ᩸;->synchronizedList(Ljava/util/List;)Ljava/util/List;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ۧܰۖ;->֨:Ljava/util/List;
+
+    new-instance p1, Ljava/util/LinkedList;
+
+    invoke-direct {p1}, Ljava/util/LinkedList;-><init>()V
+
+    invoke-static {p1}, Ll/֫ܿ᩸;->synchronizedList(Ljava/util/List;)Ljava/util/List;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ۧܰۖ;->ۡ:Ljava/util/List;
+
+    new-instance p1, Ljava/util/LinkedList;
+
+    invoke-direct {p1}, Ljava/util/LinkedList;-><init>()V
+
+    invoke-static {p1}, Ll/֫ܿ᩸;->synchronizedList(Ljava/util/List;)Ljava/util/List;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ۧܰۖ;->֫:Ljava/util/List;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֡()Z
+    .registers 2
+
+    iget v0, p0, Ll/ۧܰۖ;->۟:I
+
+    and-int/lit8 v0, v0, 0xf
+
+    if-nez v0, :cond_8
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_8
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ֨()Ljava/util/List;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۧܰۖ;->֨:Ljava/util/List;
+
+    return-object v0
+.end method
+
+.method public final ֨(I)V
+    .registers 2
+
+    iput p1, p0, Ll/ۧܰۖ;->ۙ:I
+
+    return-void
+.end method
+
+.method public final ֫()Ljava/util/ArrayList;
+    .registers 7
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    iget-object v1, p0, Ll/ۧܰۖ;->֨:Ljava/util/List;
+
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    move-result v2
+
+    iget-object v3, p0, Ll/ۧܰۖ;->ۡ:Ljava/util/List;
+
+    invoke-interface {v3}, Ljava/util/List;->size()I
+
+    move-result v4
+
+    add-int/2addr v4, v2
+
+    iget-object v2, p0, Ll/ۧܰۖ;->֫:Ljava/util/List;
+
+    invoke-interface {v2}, Ljava/util/List;->size()I
+
+    move-result v5
+
+    add-int/2addr v5, v4
+
+    invoke-direct {v0, v5}, Ljava/util/ArrayList;-><init>(I)V
+
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    return-object v0
+.end method
+
+.method public final ֫(I)V
+    .registers 2
+
+    iput p1, p0, Ll/ۧܰۖ;->۟:I
+
+    return-void
+.end method
+
+.method public final ۙ()I
+    .registers 2
+
+    iget v0, p0, Ll/ۧܰۖ;->۟:I
+
+    and-int/lit16 v0, v0, 0x7800
+
+    shr-int/lit8 v0, v0, 0xb
+
+    return v0
+.end method
+
+.method public final ۟()I
+    .registers 2
+
+    iget-boolean v0, p0, Ll/ۧܰۖ;->᩵:Z
+
+    if-eqz v0, :cond_6
+
+    const/4 v0, 0x0
+
+    return v0
+
+    :cond_6
+    iget v0, p0, Ll/ۧܰۖ;->ۙ:I
+
+    return v0
+.end method
+
+.method public final ۡ()I
+    .registers 2
+
+    iget v0, p0, Ll/ۧܰۖ;->۟:I
+
+    return v0
+.end method
+
+.method public final ۢ()Z
+    .registers 3
+
+    iget v0, p0, Ll/ۧܰۖ;->۟:I
+
+    const v1, 0x8000
+
+    and-int/2addr v0, v1
+
+    if-ne v0, v1, :cond_a
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_a
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ۨ()Z
+    .registers 3
+
+    iget v0, p0, Ll/ۧܰۖ;->۟:I
+
+    const v1, 0x8000
+
+    and-int/2addr v0, v1
+
+    if-nez v0, :cond_a
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_a
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ۫()Z
+    .registers 2
+
+    iget-boolean v0, p0, Ll/ۧܰۖ;->᩵:Z
+
+    return v0
+.end method
+
+.method public final ۬()Z
+    .registers 2
+
+    iget v0, p0, Ll/ۧܰۖ;->۟:I
+
+    and-int/lit16 v0, v0, 0x200
+
+    if-eqz v0, :cond_8
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_8
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ܶ()Z
+    .registers 2
+
+    iget v0, p0, Ll/ۧܰۖ;->۟:I
+
+    and-int/lit16 v0, v0, 0x400
+
+    if-eqz v0, :cond_8
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_8
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ܿ()Z
+    .registers 3
+
+    iget-object v0, p0, Ll/ۧܰۖ;->ܶ:Ljava/util/List;
+
+    invoke-interface {v0}, Ljava/util/Collection;->size()I
+
+    move-result v0
+
+    iget-object v1, p0, Ll/ۧܰۖ;->֨:Ljava/util/List;
+
+    invoke-interface {v1}, Ljava/util/Collection;->size()I
+
+    move-result v1
+
+    add-int/2addr v1, v0
+
+    iget-object v0, p0, Ll/ۧܰۖ;->ۡ:Ljava/util/List;
+
+    invoke-interface {v0}, Ljava/util/Collection;->size()I
+
+    move-result v0
+
+    add-int/2addr v0, v1
+
+    iget-object v1, p0, Ll/ۧܰۖ;->֫:Ljava/util/List;
+
+    invoke-interface {v1}, Ljava/util/Collection;->size()I
+
+    move-result v1
+
+    add-int/2addr v1, v0
+
+    if-nez v1, :cond_1f
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_1f
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ᩵()Ljava/util/List;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۧܰۖ;->ܶ:Ljava/util/List;
+
+    return-object v0
+.end method

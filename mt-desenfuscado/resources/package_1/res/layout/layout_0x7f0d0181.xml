@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<merge android:layout_gravity="center"
+       android:id="@id/id_0x7f0a0347"
+       android:layout_width="256.0dp"
+       android:layout_height="256.0dp" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <com.google.android.material.timepicker.ClockHandView android:id="@id/id_0x7f0a0348"
+                        android:tag="skip"
+                        android:layout_width="fill_parent"
+                        android:layout_height="fill_parent"
+                        app:attr_0x7f0402be="id_0x7f0a0469"
+                        app:attr_0x7f0402c4="id_0x7f0a0469"
+                        app:attr_0x7f0402d7="id_0x7f0a0469"
+                        app:attr_0x7f0402db="id_0x7f0a0469"
+                        app:attr_0x7f040417="24.0dp" />
+</merge>

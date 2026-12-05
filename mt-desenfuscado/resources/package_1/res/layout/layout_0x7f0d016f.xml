@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:gravity="center_vertical"
+              android:background="?android:attr/selectableItemBackground"
+              android:paddingLeft="?android:attr/listPreferredItemPaddingLeft"
+              android:paddingRight="?android:attr/listPreferredItemPaddingRight"
+              android:clipToPadding="false"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content"
+              android:baselineAligned="false"
+              android:minHeight="?android:attr/listPreferredItemHeightSmall"
+              android:paddingStart="?android:attr/listPreferredItemPaddingStart"
+              android:paddingEnd="?android:attr/listPreferredItemPaddingEnd" xmlns:android="http://schemas.android.com/apk/res/android">
+  <RelativeLayout android:paddingTop="16.0dp"
+                  android:paddingBottom="16.0dp"
+                  android:layout_width="0.0dp"
+                  android:layout_height="wrap_content"
+                  android:layout_weight="1.0">
+    <TextView android:textAppearance="?android:attr/textAppearanceListItem"
+              android:ellipsize="marquee"
+              android:id="@android:id/title"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:singleLine="true" />
+    <TextView android:textColor="?android:attr/textColorSecondary"
+              android:layout_gravity="start"
+              android:id="@android:id/summary"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:layout_below="@android:id/title"
+              android:layout_alignLeft="@android:id/title"
+              android:textAlignment="viewStart"
+              android:layout_alignStart="@android:id/title"
+              style="@style/style_0x7f1301b7" />
+  </RelativeLayout>
+  <l.۠ܰ android:id="@id/id_0x7f0a05e8"
+        android:background="@null"
+        android:focusable="false"
+        android:clickable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+</LinearLayout>

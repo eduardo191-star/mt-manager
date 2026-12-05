@@ -1,0 +1,839 @@
+.class public Ll/֡᩺ۙ;
+.super Landroid/content/ContentProvider;
+.source "X13G"
+
+
+# static fields
+.field public static final ۗ:[Ljava/lang/String;
+
+.field public static ᩴ:Ljava/util/Set;
+
+.field public static final ᩹:Ljava/lang/String;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 2
+
+    sget-object v0, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
+
+    sput-object v0, Ll/֡᩺ۙ;->ᩴ:Ljava/util/Set;
+
+    invoke-static {}, Ll/ۗ֨ۨ;->᩻()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, ".fp"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    sput-object v0, Ll/֡᩺ۙ;->᩹:Ljava/lang/String;
+
+    const-string v0, "_display_name"
+
+    const-string v1, "_size"
+
+    filled-new-array {v0, v1}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    sput-object v0, Ll/֡᩺ۙ;->ۗ:[Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Landroid/content/ContentProvider;-><init>()V
+
+    return-void
+.end method
+
+.method public static ֨(Ll/֨᩺ۙ;)Landroid/os/ParcelFileDescriptor;
+    .registers 5
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x1a
+
+    if-lt v0, v1, :cond_33
+
+    const-string v0, "storage"
+
+    invoke-static {}, Ll/ۗ֨ۨ;->ۙ()Landroid/app/Application;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    instance-of v1, v0, Landroid/os/storage/StorageManager;
+
+    if-eqz v1, :cond_33
+
+    check-cast v0, Landroid/os/storage/StorageManager;
+
+    invoke-virtual {p0}, Ll/֨᩺ۙ;->᩷֫()J
+
+    move-result-wide v1
+
+    const-string v3, "r"
+
+    invoke-virtual {p0, v3}, Ll/֨᩺ۙ;->ۨ(Ljava/lang/String;)Ll/ܳ۬ۡ;
+
+    move-result-object p0
+
+    :try_start_20
+    new-instance v3, Ll/۬᩺ۙ;
+
+    invoke-direct {v3, v1, v2, p0}, Ll/۬᩺ۙ;-><init>(JLl/ܳ۬ۡ;)V
+
+    invoke-static {}, Ll/֫ۢ۬;->֨()Landroid/os/Handler;
+
+    move-result-object v1
+
+    const/high16 v2, 0x10000000
+
+    invoke-virtual {v0, v2, v3, v1}, Landroid/os/storage/StorageManager;->openProxyFileDescriptor(ILandroid/os/ProxyFileDescriptorCallback;Landroid/os/Handler;)Landroid/os/ParcelFileDescriptor;
+
+    move-result-object p0
+    :try_end_2f
+    .catch Ljava/io/IOException; {:try_start_20 .. :try_end_2f} :catch_30
+
+    return-object p0
+
+    :catch_30
+    invoke-static {p0}, Ll/ۖ۫۬;->֫(Ljava/lang/AutoCloseable;)V
+
+    :cond_33
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public static ֫(Ljava/lang/String;)Landroid/net/Uri;
+    .registers 3
+
+    sget-object v0, Ll/֡᩺ۙ;->ᩴ:Ljava/util/Set;
+
+    invoke-interface {v0}, Ljava/util/Collection;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_c
+
+    const/4 v0, 0x0
+
+    invoke-static {v0}, Ll/֡᩺ۙ;->֫(Ljava/util/ArrayList;)V
+
+    :cond_c
+    new-instance v0, Landroid/net/Uri$Builder;
+
+    invoke-direct {v0}, Landroid/net/Uri$Builder;-><init>()V
+
+    const-string v1, "content"
+
+    invoke-virtual {v0, v1}, Landroid/net/Uri$Builder;->scheme(Ljava/lang/String;)Landroid/net/Uri$Builder;
+
+    move-result-object v0
+
+    sget-object v1, Ll/֡᩺ۙ;->᩹:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Landroid/net/Uri$Builder;->authority(Ljava/lang/String;)Landroid/net/Uri$Builder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p0}, Landroid/net/Uri$Builder;->path(Ljava/lang/String;)Landroid/net/Uri$Builder;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/net/Uri$Builder;->build()Landroid/net/Uri;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(Ll/֨᩺ۙ;)Landroid/net/Uri;
+    .registers 8
+
+    sget-object v0, Ll/ۗ֨ۨ;->᩵:Landroid/content/SharedPreferences;
+
+    const-string v1, "apk_installation_prevents_deletion"
+
+    const/4 v2, 0x0
+
+    invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_4f
+
+    invoke-virtual {p0}, Ll/֨᩺ۙ;->ۢ֫()Ljava/lang/String;
+
+    move-result-object v0
+
+    sget-object v1, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+
+    move-result-object v0
+
+    const/16 v1, 0xb
+
+    invoke-static {v0, v1}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v3
+
+    const/16 v1, 0x20
+
+    ushr-long v5, v3, v1
+
+    xor-long/2addr v3, v5
+
+    long-to-int v1, v3
+
+    int-to-long v3, v1
+
+    const-wide v5, 0xffffffffL
+
+    and-long/2addr v3, v5
+
+    invoke-static {v3, v4}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v1
+
+    invoke-virtual {p0}, Ll/֨᩺ۙ;->getName()Ljava/lang/String;
+
+    move-result-object p0
+
+    const/4 v3, 0x4
+
+    new-array v3, v3, [Ljava/lang/Object;
+
+    const-string v4, "/NOT_DELETE/"
+
+    aput-object v4, v3, v2
+
+    const/4 v2, 0x1
+
+    aput-object v1, v3, v2
+
+    const/4 v1, 0x2
+
+    aput-object v0, v3, v1
+
+    const/4 v0, 0x3
+
+    aput-object p0, v3, v0
+
+    const-string p0, "%s%08X/%s/%s"
+
+    invoke-static {p0, v3}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ll/֡᩺ۙ;->֫(Ljava/lang/String;)Landroid/net/Uri;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_4f
+    invoke-virtual {p0}, Ll/֨᩺ۙ;->۬֫()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ll/֡᩺ۙ;->֫(Ljava/lang/String;)Landroid/net/Uri;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(Landroid/net/Uri;)Ll/֨᩺ۙ;
+    .registers 7
+
+    invoke-virtual {p0}, Landroid/net/Uri;->getPath()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v0, "/NOT_DELETE/"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_45
+
+    const/16 v0, 0x15
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    const/16 v0, 0x2f
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->lastIndexOf(I)I
+
+    move-result v0
+
+    if-lez v0, :cond_27
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {p0, v1, v0}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object p0
+
+    goto :goto_29
+
+    :cond_27
+    const-string v2, ""
+
+    :goto_29
+    :try_start_29
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    new-instance v3, Ljava/lang/String;
+
+    const/16 v4, 0xb
+
+    invoke-static {p0, v4}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+
+    move-result-object v4
+
+    sget-object v5, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    invoke-direct {v3, v4, v5}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+    :try_end_45
+    .catchall {:try_start_29 .. :try_end_45} :catchall_45
+
+    :catchall_45
+    :cond_45
+    new-array v0, v1, [Ljava/lang/String;
+
+    invoke-static {p0, v0}, Ll/᩹᩺ۙ;->֫(Ljava/lang/String;[Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(Ljava/util/ArrayList;)V
+    .registers 2
+
+    if-eqz p0, :cond_f
+
+    invoke-virtual {p0}, Ljava/util/ArrayList;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_9
+
+    goto :goto_f
+
+    :cond_9
+    new-instance v0, Ljava/util/HashSet;
+
+    invoke-direct {v0, p0}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
+
+    goto :goto_11
+
+    :cond_f
+    :goto_f
+    sget-object v0, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
+
+    :goto_11
+    sput-object v0, Ll/֡᩺ۙ;->ᩴ:Ljava/util/Set;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final attachInfo(Landroid/content/Context;Landroid/content/pm/ProviderInfo;)V
+    .registers 3
+
+    invoke-super {p0, p1, p2}, Landroid/content/ContentProvider;->attachInfo(Landroid/content/Context;Landroid/content/pm/ProviderInfo;)V
+
+    iget-boolean p1, p2, Landroid/content/pm/ProviderInfo;->exported:Z
+
+    if-nez p1, :cond_24
+
+    iget-boolean p1, p2, Landroid/content/pm/ProviderInfo;->grantUriPermissions:Z
+
+    if-eqz p1, :cond_1c
+
+    iget-object p1, p2, Landroid/content/pm/ProviderInfo;->authority:Ljava/lang/String;
+
+    sget-object p2, Ll/֡᩺ۙ;->᩹:Ljava/lang/String;
+
+    invoke-virtual {p1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_16
+
+    return-void
+
+    :cond_16
+    new-instance p1, Ljava/lang/RuntimeException;
+
+    invoke-direct {p1}, Ljava/lang/RuntimeException;-><init>()V
+
+    throw p1
+
+    :cond_1c
+    new-instance p1, Ljava/lang/SecurityException;
+
+    const-string p2, "Provider must grant uri permissions"
+
+    invoke-direct {p1, p2}, Ljava/lang/SecurityException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_24
+    new-instance p1, Ljava/lang/SecurityException;
+
+    const-string p2, "Provider must not be exported"
+
+    invoke-direct {p1, p2}, Ljava/lang/SecurityException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final delete(Landroid/net/Uri;Ljava/lang/String;[Ljava/lang/String;)I
+    .registers 4
+
+    invoke-virtual {p1}, Landroid/net/Uri;->getPath()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string p2, "/NOT_DELETE/"
+
+    invoke-virtual {p1, p2}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result p2
+
+    if-eqz p2, :cond_11
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_11
+    const/4 p2, 0x0
+
+    new-array p2, p2, [Ljava/lang/String;
+
+    invoke-static {p1, p2}, Ll/᩹᩺ۙ;->֫(Ljava/lang/String;[Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ll/֨᩺ۙ;->ۧ()Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final getType(Landroid/net/Uri;)Ljava/lang/String;
+    .registers 4
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->toString(Ljava/lang/Object;)Ljava/lang/String;
+
+    invoke-static {p1}, Ll/֡᩺ۙ;->֫(Landroid/net/Uri;)Ll/֨᩺ۙ;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ll/֨᩺ۙ;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    const/16 v1, 0x2e
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->lastIndexOf(I)I
+
+    move-result v0
+
+    if-ltz v0, :cond_28
+
+    invoke-virtual {p1}, Ll/֨᩺ۙ;->getName()Ljava/lang/String;
+
+    move-result-object p1
+
+    add-int/lit8 v0, v0, 0x1
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {}, Landroid/webkit/MimeTypeMap;->getSingleton()Landroid/webkit/MimeTypeMap;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1}, Landroid/webkit/MimeTypeMap;->getMimeTypeFromExtension(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_28
+
+    return-object p1
+
+    :cond_28
+    const-string p1, "application/octet-stream"
+
+    return-object p1
+.end method
+
+.method public final insert(Landroid/net/Uri;Landroid/content/ContentValues;)Landroid/net/Uri;
+    .registers 3
+
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    const-string p2, "No external inserts"
+
+    invoke-direct {p1, p2}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final onCreate()Z
+    .registers 2
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final openFile(Landroid/net/Uri;Ljava/lang/String;)Landroid/os/ParcelFileDescriptor;
+    .registers 7
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->toString(Ljava/lang/Object;)Ljava/lang/String;
+
+    :try_start_3
+    invoke-static {p1}, Ll/֡᩺ۙ;->֫(Landroid/net/Uri;)Ll/֨᩺ۙ;
+
+    move-result-object p1
+
+    invoke-virtual {p1, p2}, Ll/֨᩺ۙ;->ܿ(Ljava/lang/String;)Landroid/os/ParcelFileDescriptor;
+
+    move-result-object p2
+
+    if-eqz p2, :cond_e
+
+    return-object p2
+
+    :cond_e
+    invoke-static {p1}, Ll/֡᩺ۙ;->֨(Ll/֨᩺ۙ;)Landroid/os/ParcelFileDescriptor;
+
+    move-result-object p2
+
+    if-eqz p2, :cond_15
+
+    return-object p2
+
+    :cond_15
+    invoke-static {}, Landroid/os/ParcelFileDescriptor;->createPipe()[Landroid/os/ParcelFileDescriptor;
+
+    move-result-object p2
+
+    invoke-virtual {p1}, Ll/֨᩺ۙ;->ۨ֨()Ljava/io/InputStream;
+
+    move-result-object p1
+
+    new-instance v0, Landroid/os/ParcelFileDescriptor$AutoCloseOutputStream;
+
+    const/4 v1, 0x1
+
+    aget-object v1, p2, v1
+
+    invoke-direct {v0, v1}, Landroid/os/ParcelFileDescriptor$AutoCloseOutputStream;-><init>(Landroid/os/ParcelFileDescriptor;)V
+
+    sget-object v1, Ll/֫ۢ۬;->֨:Ljava/util/concurrent/ExecutorService;
+
+    new-instance v2, Ll/ۢ᩺ۙ;
+
+    const/4 v3, 0x0
+
+    invoke-direct {v2, v3, p1, v0}, Ll/ۢ᩺ۙ;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-interface {v1, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
+    const/4 p1, 0x0
+
+    aget-object p1, p2, p1
+    :try_end_33
+    .catch Ljava/io/FileNotFoundException; {:try_start_3 .. :try_end_33} :catch_42
+    .catch Ljava/io/IOException; {:try_start_3 .. :try_end_33} :catch_34
+
+    return-object p1
+
+    :catch_34
+    move-exception p1
+
+    new-instance p2, Ljava/io/FileNotFoundException;
+
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p2, v0}, Ljava/io/FileNotFoundException;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p2, p1}, Ljava/lang/Throwable;->initCause(Ljava/lang/Throwable;)Ljava/lang/Throwable;
+
+    throw p2
+
+    :catch_42
+    move-exception p1
+
+    throw p1
+.end method
+
+.method public final query(Landroid/net/Uri;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
+    .registers 16
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->toString(Ljava/lang/Object;)Ljava/lang/String;
+
+    invoke-static {p2}, Ljava/util/Arrays;->toString([Ljava/lang/Object;)Ljava/lang/String;
+
+    invoke-static {p4}, Ljava/util/Arrays;->toString([Ljava/lang/Object;)Ljava/lang/String;
+
+    invoke-static {p1}, Ll/֡᩺ۙ;->֫(Landroid/net/Uri;)Ll/֨᩺ۙ;
+
+    move-result-object p3
+
+    if-nez p2, :cond_11
+
+    sget-object p2, Ll/֡᩺ۙ;->ۗ:[Ljava/lang/String;
+
+    :cond_11
+    array-length p4, p2
+
+    new-array p4, p4, [Ljava/lang/String;
+
+    array-length p5, p2
+
+    new-array p5, p5, [Ljava/lang/Object;
+
+    array-length v0, p2
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    :goto_1b
+    const/4 v4, 0x1
+
+    if-ge v2, v0, :cond_8e
+
+    aget-object v5, p2, v2
+
+    invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {v5}, Ljava/lang/String;->hashCode()I
+
+    move-result v6
+
+    const-string v7, "_size"
+
+    const-string v8, "_data"
+
+    const-string v9, "_display_name"
+
+    sparse-switch v6, :sswitch_data_a2
+
+    goto :goto_4a
+
+    :sswitch_31
+    invoke-virtual {v5, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_38
+
+    goto :goto_4a
+
+    :cond_38
+    const/4 v4, 0x2
+
+    goto :goto_4b
+
+    :sswitch_3a
+    invoke-virtual {v5, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_4b
+
+    goto :goto_4a
+
+    :sswitch_41
+    invoke-virtual {v5, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_48
+
+    goto :goto_4a
+
+    :cond_48
+    const/4 v4, 0x0
+
+    goto :goto_4b
+
+    :goto_4a
+    const/4 v4, -0x1
+
+    :cond_4b
+    :goto_4b
+    packed-switch v4, :pswitch_data_b0
+
+    goto :goto_8b
+
+    :pswitch_4f
+    aput-object v7, p4, v3
+
+    add-int/lit8 v4, v3, 0x1
+
+    invoke-virtual {p3}, Ll/֨᩺ۙ;->᩷֫()J
+
+    move-result-wide v5
+
+    invoke-static {v5, v6}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v5
+
+    aput-object v5, p5, v3
+
+    goto :goto_8a
+
+    :pswitch_5e
+    invoke-virtual {p1}, Landroid/net/Uri;->getPath()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v4}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v5, "/NOT_DELETE/"
+
+    invoke-virtual {v4, v5}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_8b
+
+    sget-object v4, Ll/֡᩺ۙ;->ᩴ:Ljava/util/Set;
+
+    invoke-interface {v4, p1}, Ljava/util/Collection;->contains(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_8b
+
+    aput-object v8, p4, v3
+
+    add-int/lit8 v4, v3, 0x1
+
+    invoke-virtual {p3}, Ll/֨᩺ۙ;->۬֫()Ljava/lang/String;
+
+    move-result-object v5
+
+    aput-object v5, p5, v3
+
+    goto :goto_8a
+
+    :pswitch_80
+    aput-object v9, p4, v3
+
+    add-int/lit8 v4, v3, 0x1
+
+    invoke-virtual {p3}, Ll/֨᩺ۙ;->getName()Ljava/lang/String;
+
+    move-result-object v5
+
+    aput-object v5, p5, v3
+
+    :goto_8a
+    move v3, v4
+
+    :cond_8b
+    :goto_8b
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_1b
+
+    :cond_8e
+    new-array p1, v3, [Ljava/lang/String;
+
+    invoke-static {p4, v1, p1, v1, v3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    new-array p2, v3, [Ljava/lang/Object;
+
+    invoke-static {p5, v1, p2, v1, v3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    new-instance p3, Landroid/database/MatrixCursor;
+
+    invoke-direct {p3, p1, v4}, Landroid/database/MatrixCursor;-><init>([Ljava/lang/String;I)V
+
+    invoke-virtual {p3, p2}, Landroid/database/MatrixCursor;->addRow([Ljava/lang/Object;)V
+
+    return-object p3
+
+    nop
+
+    :sswitch_data_a2
+    .sparse-switch
+        -0x1d1c5239 -> :sswitch_41
+        0x569a889 -> :sswitch_3a
+        0x57098e0 -> :sswitch_31
+    .end sparse-switch
+
+    :pswitch_data_b0
+    .packed-switch 0x0
+        :pswitch_80
+        :pswitch_5e
+        :pswitch_4f
+    .end packed-switch
+.end method
+
+.method public final update(Landroid/net/Uri;Landroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/String;)I
+    .registers 5
+
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    const-string p2, "No external updates"
+
+    invoke-direct {p1, p2}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method

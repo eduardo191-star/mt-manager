@@ -1,0 +1,16 @@
+.class public final synthetic Ll/ۛ᩸۟;
+.super Ljava/lang/Object;
+.source "16SF"
+
+# interfaces
+.implements Ll/ۢܰۖ;
+
+
+# virtual methods
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 2
+
+    check-cast p1, Ll/ܰۖ۟;
+
+    return-object p1
+.end method

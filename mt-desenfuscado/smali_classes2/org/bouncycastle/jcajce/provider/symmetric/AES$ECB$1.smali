@@ -1,0 +1,27 @@
+.class public Lorg/bouncycastle/jcajce/provider/symmetric/AES$ECB$1;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lorg/bouncycastle/jcajce/provider/symmetric/util/BlockCipherProvider;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public get()Lorg/bouncycastle/crypto/BlockCipher;
+    .registers 2
+
+    invoke-static {}, Lorg/bouncycastle/crypto/engines/AESEngine;->newInstance()Lorg/bouncycastle/crypto/MultiBlockCipher;
+
+    move-result-object v0
+
+    return-object v0
+.end method

@@ -1,0 +1,64 @@
+.class public final Ll/֫۟;
+.super Ll/ܶܺۖ;
+.source "38CF"
+
+# interfaces
+.implements Ll/᩸۠ۖ;
+
+
+# static fields
+.field public static final ۗ:Ll/֫۟;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 2
+
+    new-instance v0, Ll/֫۟;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1}, Ll/ܶܺۖ;-><init>(I)V
+
+    sput-object v0, Ll/֫۟;->ۗ:Ll/֫۟;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 3
+
+    check-cast p1, Landroid/content/res/Resources;
+
+    const-string v0, "resources"
+
+    invoke-static {p1, v0}, Ll/᩵ܺۖ;->ۡ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
+
+    move-result-object p1
+
+    iget p1, p1, Landroid/content/res/Configuration;->uiMode:I
+
+    and-int/lit8 p1, p1, 0x30
+
+    const/16 v0, 0x20
+
+    if-ne p1, v0, :cond_15
+
+    const/4 p1, 0x1
+
+    goto :goto_16
+
+    :cond_15
+    const/4 p1, 0x0
+
+    :goto_16
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p1
+
+    return-object p1
+.end method

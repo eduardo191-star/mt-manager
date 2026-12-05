@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:layout_gravity="bottom"
+              android:orientation="vertical"
+              android:background="#cc000000"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content"
+              android:layoutDirection="ltr" xmlns:android="http://schemas.android.com/apk/res/android">
+  <LinearLayout android:gravity="center"
+                android:orientation="horizontal"
+                android:paddingTop="4.0dp"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+    <ImageButton android:id="@id/id_0x7f0a01d4"
+                 style="@style/style_0x7f13014f" />
+    <ImageButton android:id="@id/id_0x7f0a01d8"
+                 style="@style/style_0x7f130150" />
+    <ImageButton android:id="@id/id_0x7f0a01dc"
+                 style="@style/style_0x7f13014a" />
+    <ImageButton android:id="@id/id_0x7f0a01d7"
+                 style="@style/style_0x7f13014a" />
+    <ImageButton android:id="@id/id_0x7f0a01d0"
+                 style="@style/style_0x7f13014e" />
+    <ImageButton android:id="@id/id_0x7f0a01cf"
+                 style="@style/style_0x7f13014d" />
+    <ImageButton android:id="@id/id_0x7f0a01c3"
+                 style="@style/style_0x7f13014b" />
+    <ImageButton android:id="@id/id_0x7f0a01cb"
+                 style="@style/style_0x7f13014c" />
+    <ImageButton android:id="@id/id_0x7f0a01e4"
+                 style="@style/style_0x7f130151" />
+  </LinearLayout>
+  <LinearLayout android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4.0dp">
+    <TextView android:textSize="14.0sp"
+              android:textStyle="bold"
+              android:textColor="#ffbebebe"
+              android:id="@id/id_0x7f0a01d3"
+              android:paddingLeft="4.0dp"
+              android:paddingRight="4.0dp"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:includeFontPadding="false" />
+    <View android:id="@id/id_0x7f0a01d6"
+          android:layout_width="0.0dp"
+          android:layout_height="26.0dp"
+          android:layout_weight="1.0" />
+    <TextView android:textSize="14.0sp"
+              android:textStyle="bold"
+              android:textColor="#ffbebebe"
+              android:id="@id/id_0x7f0a01bf"
+              android:paddingLeft="4.0dp"
+              android:paddingRight="4.0dp"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:includeFontPadding="false" />
+  </LinearLayout>
+</LinearLayout>

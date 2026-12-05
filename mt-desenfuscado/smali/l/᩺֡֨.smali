@@ -1,0 +1,23 @@
+.class public final Ll/᩺֡֨;
+.super Ljava/lang/Object;
+.source "G8N2"
+
+
+# instance fields
+.field public final ֨:[B
+
+.field public final ֫:[B
+
+
+# direct methods
+.method public constructor <init>([B[B)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩺֡֨;->֫:[B
+
+    iput-object p2, p0, Ll/᩺֡֨;->֨:[B
+
+    return-void
+.end method

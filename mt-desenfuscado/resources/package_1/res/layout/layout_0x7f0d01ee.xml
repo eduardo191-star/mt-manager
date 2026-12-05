@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<TextView android:textAppearance="@android:style/TextAppearance.Material.Widget.DropDownItem"
+          android:ellipsize="marquee"
+          android:gravity="center_vertical"
+          android:id="@android:id/text1"
+          android:layout_width="fill_parent"
+          android:layout_height="?attr/attr_0x7f0401b2"
+          android:singleLine="true"
+          android:paddingStart="8.0dp"
+          android:paddingEnd="8.0dp" xmlns:android="http://schemas.android.com/apk/res/android" />

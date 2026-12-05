@@ -1,0 +1,2176 @@
+.class public final Ll/᩷֫۬;
+.super Ljava/lang/Object;
+.source "L2RA"
+
+
+# static fields
+.field public static ֨:Z
+
+.field public static ֫:[C
+
+
+# direct methods
+.method public static ֨(Ljava/lang/String;)Ljava/lang/String;
+    .registers 7
+
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    mul-int/lit8 v2, v0, 0x3
+
+    div-int/lit8 v2, v2, 0x2
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(I)V
+
+    const/4 v2, 0x0
+
+    :goto_e
+    if-ge v2, v0, :cond_56
+
+    invoke-virtual {p0, v2}, Ljava/lang/String;->charAt(I)C
+
+    move-result v3
+
+    const/16 v4, 0x20
+
+    const/16 v5, 0x7f
+
+    if-lt v3, v4, :cond_2f
+
+    if-ge v3, v5, :cond_2f
+
+    const/16 v4, 0x27
+
+    const/16 v5, 0x5c
+
+    if-eq v3, v4, :cond_28
+
+    const/16 v4, 0x22
+
+    if-eq v3, v4, :cond_28
+
+    if-ne v3, v5, :cond_2b
+
+    :cond_28
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    :cond_2b
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    goto :goto_53
+
+    :cond_2f
+    if-gt v3, v5, :cond_50
+
+    const/16 v4, 0x9
+
+    if-eq v3, v4, :cond_4a
+
+    const/16 v4, 0xa
+
+    if-eq v3, v4, :cond_44
+
+    const/16 v4, 0xd
+
+    if-eq v3, v4, :cond_3e
+
+    goto :goto_50
+
+    :cond_3e
+    const-string v3, "\\r"
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto :goto_53
+
+    :cond_44
+    const-string v3, "\\n"
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto :goto_53
+
+    :cond_4a
+    const-string v3, "\\t"
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto :goto_53
+
+    :cond_50
+    :goto_50
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    :goto_53
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_e
+
+    :cond_56
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֨(Landroid/graphics/Bitmap;)V
+    .registers 35
+
+    invoke-virtual/range {p0 .. p0}, Landroid/graphics/Bitmap;->getWidth()I
+
+    move-result v8
+
+    invoke-virtual/range {p0 .. p0}, Landroid/graphics/Bitmap;->getHeight()I
+
+    move-result v9
+
+    mul-int v10, v8, v9
+
+    new-array v11, v10, [I
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v2, 0x0
+
+    move-object/from16 v0, p0
+
+    move-object v1, v11
+
+    move v3, v8
+
+    move v6, v8
+
+    move v7, v9
+
+    invoke-virtual/range {v0 .. v7}, Landroid/graphics/Bitmap;->getPixels([IIIIIII)V
+
+    add-int/lit8 v0, v8, -0x1
+
+    add-int/lit8 v1, v9, -0x1
+
+    new-array v2, v10, [I
+
+    new-array v3, v10, [I
+
+    new-array v4, v10, [I
+
+    invoke-static {v8, v9}, Ljava/lang/Math;->max(II)I
+
+    move-result v5
+
+    new-array v5, v5, [I
+
+    const v6, 0x110400
+
+    new-array v7, v6, [I
+
+    const/4 v10, 0x0
+
+    const/4 v12, 0x0
+
+    :goto_2f
+    if-ge v12, v6, :cond_38
+
+    div-int/lit16 v13, v12, 0x1104
+
+    aput v13, v7, v12
+
+    add-int/lit8 v12, v12, 0x1
+
+    goto :goto_2f
+
+    :cond_38
+    const/4 v6, 0x2
+
+    new-array v6, v6, [I
+
+    const/4 v12, 0x1
+
+    const/4 v13, 0x3
+
+    aput v13, v6, v12
+
+    const/16 v12, 0x83
+
+    aput v12, v6, v10
+
+    sget-object v13, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+
+    invoke-static {v13, v6}, Ljava/lang/reflect/Array;->newInstance(Ljava/lang/Class;[I)Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, [[I
+
+    const/4 v13, 0x0
+
+    const/4 v14, 0x0
+
+    const/4 v15, 0x0
+
+    :goto_4e
+    const/16 v16, -0x41
+
+    const/16 v17, 0x2
+
+    const/16 v18, 0x41
+
+    if-ge v13, v9, :cond_152
+
+    const/16 v16, -0x41
+
+    const/16 v19, 0x0
+
+    const/16 v20, 0x1
+
+    const/16 v21, 0x0
+
+    const/16 v22, 0x0
+
+    const/16 v23, 0x0
+
+    const/16 v24, 0x0
+
+    const/16 v25, 0x0
+
+    const/16 v26, 0x0
+
+    const/16 v27, 0x0
+
+    const/16 v28, 0x0
+
+    move/from16 v18, v9
+
+    move/from16 v29, v12
+
+    const/16 v9, 0x41
+
+    const/16 v12, -0x41
+
+    :goto_74
+    const v16, 0xff00
+
+    const/high16 v30, 0xff0000
+
+    if-gt v12, v9, :cond_c6
+
+    invoke-static {v12, v10}, Ljava/lang/Math;->max(II)I
+
+    move-result v9
+
+    invoke-static {v0, v9}, Ljava/lang/Math;->min(II)I
+
+    move-result v9
+
+    add-int/2addr v9, v14
+
+    aget v9, v11, v9
+
+    add-int/lit8 v31, v12, 0x41
+
+    aget-object v31, v6, v31
+
+    and-int v30, v9, v30
+
+    shr-int/lit8 v30, v30, 0x10
+
+    aput v30, v31, v10
+
+    and-int v16, v9, v16
+
+    shr-int/lit8 v16, v16, 0x8
+
+    aput v16, v31, v20
+
+    and-int/lit16 v9, v9, 0xff
+
+    aput v9, v31, v17
+
+    invoke-static {v12}, Ljava/lang/Math;->abs(I)I
+
+    move-result v9
+
+    rsub-int/lit8 v9, v9, 0x42
+
+    aget v16, v31, v10
+
+    mul-int v30, v16, v9
+
+    add-int v19, v30, v19
+
+    aget v30, v31, v20
+
+    mul-int v32, v30, v9
+
+    add-int v21, v32, v21
+
+    aget v31, v31, v17
+
+    mul-int v9, v9, v31
+
+    add-int v22, v9, v22
+
+    if-lez v12, :cond_bb
+
+    add-int v26, v26, v16
+
+    add-int v27, v27, v30
+
+    add-int v28, v28, v31
+
+    goto :goto_c1
+
+    :cond_bb
+    add-int v23, v23, v16
+
+    add-int v24, v24, v30
+
+    add-int v25, v25, v31
+
+    :goto_c1
+    add-int/lit8 v12, v12, 0x1
+
+    const/16 v9, 0x41
+
+    goto :goto_74
+
+    :cond_c6
+    const/16 v9, 0x41
+
+    const/4 v10, 0x0
+
+    move/from16 v12, v29
+
+    :goto_cb
+    if-ge v10, v8, :cond_146
+
+    aget v29, v7, v19
+
+    aput v29, v2, v14
+
+    aget v29, v7, v21
+
+    aput v29, v3, v14
+
+    aget v29, v7, v22
+
+    aput v29, v4, v14
+
+    sub-int v19, v19, v23
+
+    sub-int v21, v21, v24
+
+    sub-int v22, v22, v25
+
+    const/16 v29, 0x0
+
+    add-int/lit8 v31, v9, 0x42
+
+    rem-int v31, v31, v12
+
+    aget-object v12, v6, v31
+
+    aget v31, v12, v29
+
+    sub-int v23, v23, v31
+
+    aget v31, v12, v20
+
+    sub-int v24, v24, v31
+
+    aget v31, v12, v17
+
+    sub-int v25, v25, v31
+
+    if-nez v13, :cond_100
+
+    move-object/from16 v31, v7
+
+    add-int/lit8 v7, v10, 0x42
+
+    invoke-static {v7, v0}, Ljava/lang/Math;->min(II)I
+
+    move-result v7
+
+    aput v7, v5, v10
+
+    goto :goto_102
+
+    :cond_100
+    move-object/from16 v31, v7
+
+    :goto_102
+    aget v7, v5, v10
+
+    add-int/2addr v7, v15
+
+    aget v7, v11, v7
+
+    and-int v32, v7, v30
+
+    shr-int/lit8 v32, v32, 0x10
+
+    aput v32, v12, v29
+
+    and-int v33, v7, v16
+
+    shr-int/lit8 v33, v33, 0x8
+
+    aput v33, v12, v20
+
+    and-int/lit16 v7, v7, 0xff
+
+    aput v7, v12, v17
+
+    add-int v26, v26, v32
+
+    add-int v27, v27, v33
+
+    add-int v28, v28, v7
+
+    add-int v19, v19, v26
+
+    add-int v21, v21, v27
+
+    add-int v22, v22, v28
+
+    add-int/lit8 v9, v9, 0x1
+
+    rem-int/lit16 v9, v9, 0x83
+
+    rem-int/lit16 v7, v9, 0x83
+
+    aget-object v7, v6, v7
+
+    aget v12, v7, v29
+
+    add-int v23, v23, v12
+
+    aget v29, v7, v20
+
+    add-int v24, v24, v29
+
+    aget v7, v7, v17
+
+    add-int v25, v25, v7
+
+    sub-int v26, v26, v12
+
+    sub-int v27, v27, v29
+
+    sub-int v28, v28, v7
+
+    add-int/lit8 v14, v14, 0x1
+
+    add-int/lit8 v10, v10, 0x1
+
+    const/16 v12, 0x83
+
+    move-object/from16 v7, v31
+
+    goto :goto_cb
+
+    :cond_146
+    move-object/from16 v31, v7
+
+    add-int/2addr v15, v8
+
+    add-int/lit8 v13, v13, 0x1
+
+    const/4 v10, 0x0
+
+    const/16 v12, 0x83
+
+    move/from16 v9, v18
+
+    goto/16 :goto_4e
+
+    :cond_152
+    move-object/from16 v31, v7
+
+    move/from16 v18, v9
+
+    const/4 v7, 0x0
+
+    :goto_157
+    if-ge v7, v8, :cond_264
+
+    mul-int v9, v16, v8
+
+    const/16 v10, -0x41
+
+    const/4 v12, 0x0
+
+    const/4 v13, 0x0
+
+    const/4 v14, 0x0
+
+    const/4 v15, 0x0
+
+    const/16 v19, 0x0
+
+    const/16 v20, 0x0
+
+    const/16 v21, 0x0
+
+    const/16 v22, 0x0
+
+    const/16 v23, 0x0
+
+    :goto_16b
+    const/16 v0, 0x41
+
+    if-gt v10, v0, :cond_1c6
+
+    const/4 v0, 0x0
+
+    invoke-static {v0, v9}, Ljava/lang/Math;->max(II)I
+
+    move-result v25
+
+    add-int v25, v25, v7
+
+    add-int/lit8 v26, v10, 0x41
+
+    aget-object v26, v6, v26
+
+    aget v27, v2, v25
+
+    aput v27, v26, v0
+
+    aget v0, v3, v25
+
+    const/16 v24, 0x1
+
+    aput v0, v26, v24
+
+    aget v0, v4, v25
+
+    aput v0, v26, v17
+
+    invoke-static {v10}, Ljava/lang/Math;->abs(I)I
+
+    move-result v0
+
+    rsub-int/lit8 v0, v0, 0x42
+
+    aget v27, v2, v25
+
+    mul-int v27, v27, v0
+
+    add-int v12, v27, v12
+
+    aget v27, v3, v25
+
+    mul-int v27, v27, v0
+
+    add-int v13, v27, v13
+
+    aget v25, v4, v25
+
+    mul-int v25, v25, v0
+
+    add-int v14, v25, v14
+
+    if-lez v10, :cond_1b1
+
+    const/4 v0, 0x0
+
+    aget v0, v26, v0
+
+    add-int v21, v21, v0
+
+    const/4 v0, 0x1
+
+    aget v24, v26, v0
+
+    add-int v22, v22, v24
+
+    aget v24, v26, v17
+
+    add-int v23, v23, v24
+
+    goto :goto_1c0
+
+    :cond_1b1
+    const/4 v0, 0x1
+
+    const/16 v24, 0x0
+
+    aget v24, v26, v24
+
+    add-int v15, v15, v24
+
+    aget v25, v26, v0
+
+    add-int v19, v19, v25
+
+    aget v0, v26, v17
+
+    add-int v20, v20, v0
+
+    :goto_1c0
+    if-ge v10, v1, :cond_1c3
+
+    add-int/2addr v9, v8
+
+    :cond_1c3
+    add-int/lit8 v10, v10, 0x1
+
+    goto :goto_16b
+
+    :cond_1c6
+    const/4 v0, 0x0
+
+    const/16 v9, 0x41
+
+    move/from16 v10, v18
+
+    move/from16 v18, v7
+
+    :goto_1cd
+    if-ge v0, v10, :cond_258
+
+    const/high16 v25, -0x1000000
+
+    aget v26, v11, v18
+
+    and-int v25, v26, v25
+
+    aget v26, v31, v12
+
+    shl-int/lit8 v26, v26, 0x10
+
+    or-int v25, v25, v26
+
+    aget v26, v31, v13
+
+    shl-int/lit8 v26, v26, 0x8
+
+    or-int v25, v25, v26
+
+    aget v26, v31, v14
+
+    or-int v25, v25, v26
+
+    aput v25, v11, v18
+
+    sub-int/2addr v12, v15
+
+    sub-int v13, v13, v19
+
+    sub-int v14, v14, v20
+
+    move/from16 v25, v10
+
+    add-int/lit8 v10, v9, 0x42
+
+    rem-int/lit16 v10, v10, 0x83
+
+    aget-object v10, v6, v10
+
+    const/16 v26, 0x0
+
+    aget v26, v10, v26
+
+    sub-int v15, v15, v26
+
+    const/16 v24, 0x1
+
+    aget v26, v10, v24
+
+    sub-int v19, v19, v26
+
+    aget v26, v10, v17
+
+    sub-int v20, v20, v26
+
+    if-nez v7, :cond_213
+
+    move-object/from16 v26, v11
+
+    add-int/lit8 v11, v0, 0x42
+
+    invoke-static {v11, v1}, Ljava/lang/Math;->min(II)I
+
+    move-result v11
+
+    mul-int v11, v11, v8
+
+    aput v11, v5, v0
+
+    goto :goto_215
+
+    :cond_213
+    move-object/from16 v26, v11
+
+    :goto_215
+    aget v11, v5, v0
+
+    add-int/2addr v11, v7
+
+    aget v27, v2, v11
+
+    const/16 v28, 0x0
+
+    aput v27, v10, v28
+
+    aget v28, v3, v11
+
+    const/16 v24, 0x1
+
+    aput v28, v10, v24
+
+    aget v11, v4, v11
+
+    aput v11, v10, v17
+
+    add-int v21, v21, v27
+
+    add-int v22, v22, v28
+
+    add-int v23, v23, v11
+
+    add-int v12, v12, v21
+
+    add-int v13, v13, v22
+
+    add-int v14, v14, v23
+
+    add-int/lit8 v9, v9, 0x1
+
+    rem-int/lit16 v9, v9, 0x83
+
+    aget-object v10, v6, v9
+
+    const/4 v11, 0x0
+
+    aget v11, v10, v11
+
+    add-int/2addr v15, v11
+
+    const/16 v24, 0x1
+
+    aget v27, v10, v24
+
+    add-int v19, v19, v27
+
+    aget v10, v10, v17
+
+    add-int v20, v20, v10
+
+    sub-int v21, v21, v11
+
+    sub-int v22, v22, v27
+
+    sub-int v23, v23, v10
+
+    add-int v18, v18, v8
+
+    add-int/lit8 v0, v0, 0x1
+
+    move/from16 v10, v25
+
+    move-object/from16 v11, v26
+
+    goto/16 :goto_1cd
+
+    :cond_258
+    move/from16 v25, v10
+
+    move-object/from16 v26, v11
+
+    const/16 v24, 0x1
+
+    add-int/lit8 v7, v7, 0x1
+
+    move/from16 v18, v25
+
+    goto/16 :goto_157
+
+    :cond_264
+    move-object/from16 v26, v11
+
+    move/from16 v25, v18
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v2, 0x0
+
+    move-object/from16 v0, p0
+
+    move-object/from16 v1, v26
+
+    move v3, v8
+
+    move v6, v8
+
+    move/from16 v7, v25
+
+    invoke-virtual/range {v0 .. v7}, Landroid/graphics/Bitmap;->setPixels([IIIIIII)V
+
+    return-void
+.end method
+
+.method public static ֨(I)Z
+    .registers 3
+
+    const/16 v0, 0x41
+
+    if-gt v0, p0, :cond_8
+
+    const/16 v0, 0x5a
+
+    if-le p0, v0, :cond_5a
+
+    :cond_8
+    const/16 v0, 0x61
+
+    if-gt v0, p0, :cond_10
+
+    const/16 v0, 0x7a
+
+    if-le p0, v0, :cond_5a
+
+    :cond_10
+    const/16 v0, 0x30
+
+    if-gt v0, p0, :cond_18
+
+    const/16 v0, 0x39
+
+    if-le p0, v0, :cond_5a
+
+    :cond_18
+    const/16 v0, 0x24
+
+    if-eq p0, v0, :cond_5a
+
+    const/16 v0, 0x2d
+
+    if-eq p0, v0, :cond_5a
+
+    const/16 v0, 0x5f
+
+    if-eq p0, v0, :cond_5a
+
+    const/16 v0, 0xa1
+
+    if-gt v0, p0, :cond_2c
+
+    const/16 v0, 0x1fff
+
+    if-le p0, v0, :cond_5a
+
+    :cond_2c
+    const/16 v0, 0x2010
+
+    if-gt v0, p0, :cond_34
+
+    const/16 v0, 0x2027
+
+    if-le p0, v0, :cond_5a
+
+    :cond_34
+    const/16 v0, 0x2030
+
+    if-gt v0, p0, :cond_3d
+
+    const v0, 0xd7ff
+
+    if-le p0, v0, :cond_5a
+
+    :cond_3d
+    const v0, 0xe000
+
+    const v1, 0xfeff
+
+    if-gt v0, p0, :cond_47
+
+    if-lt p0, v1, :cond_5a
+
+    :cond_47
+    if-ge v1, p0, :cond_4e
+
+    const v0, 0xffef
+
+    if-le p0, v0, :cond_5a
+
+    :cond_4e
+    const/high16 v0, 0x10000
+
+    if-gt v0, p0, :cond_58
+
+    const v0, 0x10ffff
+
+    if-gt p0, v0, :cond_58
+
+    goto :goto_5a
+
+    :cond_58
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_5a
+    :goto_5a
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public static ֫(C)I
+    .registers 4
+
+    const/16 v0, 0x10
+
+    invoke-static {p0, v0}, Ljava/lang/Character;->digit(CI)I
+
+    move-result v0
+
+    if-ltz v0, :cond_d
+
+    const/16 v1, 0xf
+
+    if-gt v0, v1, :cond_d
+
+    return v0
+
+    :cond_d
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "illegal not hex character: "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public static ֫(Ljava/lang/Class;)Ljava/lang/Class;
+    .registers 2
+
+    sget-object v0, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+
+    if-ne p0, v0, :cond_7
+
+    const-class p0, Ljava/lang/Integer;
+
+    return-object p0
+
+    :cond_7
+    sget-object v0, Ljava/lang/Float;->TYPE:Ljava/lang/Class;
+
+    if-ne p0, v0, :cond_e
+
+    const-class p0, Ljava/lang/Float;
+
+    return-object p0
+
+    :cond_e
+    sget-object v0, Ljava/lang/Byte;->TYPE:Ljava/lang/Class;
+
+    if-ne p0, v0, :cond_15
+
+    const-class p0, Ljava/lang/Byte;
+
+    return-object p0
+
+    :cond_15
+    sget-object v0, Ljava/lang/Double;->TYPE:Ljava/lang/Class;
+
+    if-ne p0, v0, :cond_1c
+
+    const-class p0, Ljava/lang/Double;
+
+    return-object p0
+
+    :cond_1c
+    sget-object v0, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
+
+    if-ne p0, v0, :cond_23
+
+    const-class p0, Ljava/lang/Long;
+
+    return-object p0
+
+    :cond_23
+    sget-object v0, Ljava/lang/Character;->TYPE:Ljava/lang/Class;
+
+    if-ne p0, v0, :cond_2a
+
+    const-class p0, Ljava/lang/Character;
+
+    return-object p0
+
+    :cond_2a
+    sget-object v0, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
+
+    if-ne p0, v0, :cond_31
+
+    const-class p0, Ljava/lang/Boolean;
+
+    return-object p0
+
+    :cond_31
+    sget-object v0, Ljava/lang/Short;->TYPE:Ljava/lang/Class;
+
+    if-ne p0, v0, :cond_38
+
+    const-class p0, Ljava/lang/Short;
+
+    return-object p0
+
+    :cond_38
+    sget-object v0, Ljava/lang/Void;->TYPE:Ljava/lang/Class;
+
+    if-ne p0, v0, :cond_3e
+
+    const-class p0, Ljava/lang/Void;
+
+    :cond_3e
+    return-object p0
+.end method
+
+.method public static ֫(I)Ljava/lang/String;
+    .registers 3
+
+    const/high16 v0, -0x80000000
+
+    if-ne p0, v0, :cond_7
+
+    const-string p0, "not-attempted"
+
+    return-object p0
+
+    :cond_7
+    if-nez p0, :cond_c
+
+    const-string p0, "enabled"
+
+    return-object p0
+
+    :cond_c
+    const/4 v0, 0x1
+
+    if-ne p0, v0, :cond_12
+
+    const-string p0, "disabled-by-user"
+
+    return-object p0
+
+    :cond_12
+    const/4 v0, -0x1
+
+    if-ne p0, v0, :cond_18
+
+    const-string p0, "unsupported-kernel"
+
+    return-object p0
+
+    :cond_18
+    const/4 v0, -0x2
+
+    if-ne p0, v0, :cond_1e
+
+    const-string p0, "unsupported-tsync"
+
+    return-object p0
+
+    :cond_1e
+    const v0, -0x30d40
+
+    if-gt p0, v0, :cond_37
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "fatal-tsync-thread-"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    neg-int p0, p0
+
+    const v1, 0x30d40
+
+    sub-int/2addr p0, v1
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_37
+    const/16 v0, -0x3e8
+
+    if-gt p0, v0, :cond_4d
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "fatal-errno-"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    neg-int p0, p0
+
+    add-int/lit16 p0, p0, -0x3e8
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_4d
+    const-string v0, "unknown-"
+
+    invoke-static {p0, v0}, Ll/ܳܿ۟;->֫(ILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(II[B)Ljava/lang/String;
+    .registers 14
+
+    sget-object v0, Ll/᩷֫۬;->֫:[C
+
+    if-eqz v0, :cond_7
+
+    array-length v0, v0
+
+    if-ge v0, p1, :cond_b
+
+    :cond_7
+    new-array v0, p1, [C
+
+    sput-object v0, Ll/᩷֫۬;->֫:[C
+
+    :cond_b
+    sget-object v0, Ll/᩷֫۬;->֫:[C
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    :goto_f
+    if-lez p1, :cond_96
+
+    aget-byte v3, p2, p0
+
+    and-int/lit16 v4, v3, 0xff
+
+    shr-int/lit8 v5, v4, 0x4
+
+    const/4 v6, 0x0
+
+    const/16 v7, 0x80
+
+    packed-switch v5, :pswitch_data_9c
+
+    :pswitch_1d
+    invoke-static {v4, p0}, Ll/᩷֫۬;->֫(II)V
+
+    throw v6
+
+    :pswitch_21
+    add-int/lit8 p1, p1, -0x3
+
+    if-ltz p1, :cond_57
+
+    add-int/lit8 v4, p0, 0x1
+
+    aget-byte v5, p2, v4
+
+    and-int/lit16 v8, v5, 0xff
+
+    and-int/lit16 v9, v5, 0xc0
+
+    if-ne v9, v7, :cond_53
+
+    add-int/lit8 v4, p0, 0x2
+
+    aget-byte v8, p2, v4
+
+    and-int/lit16 v10, v8, 0xff
+
+    if-ne v9, v7, :cond_4f
+
+    and-int/lit8 v3, v3, 0xf
+
+    shl-int/lit8 v3, v3, 0xc
+
+    and-int/lit8 v5, v5, 0x3f
+
+    shl-int/lit8 v5, v5, 0x6
+
+    or-int/2addr v3, v5
+
+    and-int/lit8 v5, v8, 0x3f
+
+    or-int/2addr v3, v5
+
+    const/16 v5, 0x800
+
+    if-lt v3, v5, :cond_4b
+
+    int-to-char v3, v3
+
+    add-int/lit8 p0, p0, 0x3
+
+    goto :goto_8c
+
+    :cond_4b
+    invoke-static {v10, v4}, Ll/᩷֫۬;->֫(II)V
+
+    throw v6
+
+    :cond_4f
+    invoke-static {v10, v4}, Ll/᩷֫۬;->֫(II)V
+
+    throw v6
+
+    :cond_53
+    invoke-static {v8, v4}, Ll/᩷֫۬;->֫(II)V
+
+    throw v6
+
+    :cond_57
+    invoke-static {v4, p0}, Ll/᩷֫۬;->֫(II)V
+
+    throw v6
+
+    :pswitch_5b
+    add-int/lit8 p1, p1, -0x2
+
+    if-ltz p1, :cond_81
+
+    add-int/lit8 v4, p0, 0x1
+
+    aget-byte v5, p2, v4
+
+    and-int/lit16 v8, v5, 0xff
+
+    and-int/lit16 v9, v5, 0xc0
+
+    if-ne v9, v7, :cond_7d
+
+    and-int/lit8 v3, v3, 0x1f
+
+    shl-int/lit8 v3, v3, 0x6
+
+    and-int/lit8 v5, v5, 0x3f
+
+    or-int/2addr v3, v5
+
+    if-eqz v3, :cond_79
+
+    if-lt v3, v7, :cond_75
+
+    goto :goto_79
+
+    :cond_75
+    invoke-static {v8, v4}, Ll/᩷֫۬;->֫(II)V
+
+    throw v6
+
+    :cond_79
+    :goto_79
+    int-to-char v3, v3
+
+    add-int/lit8 p0, p0, 0x2
+
+    goto :goto_8c
+
+    :cond_7d
+    invoke-static {v8, v4}, Ll/᩷֫۬;->֫(II)V
+
+    throw v6
+
+    :cond_81
+    invoke-static {v4, p0}, Ll/᩷֫۬;->֫(II)V
+
+    throw v6
+
+    :pswitch_85
+    add-int/lit8 p1, p1, -0x1
+
+    if-eqz v4, :cond_92
+
+    int-to-char v3, v4
+
+    add-int/lit8 p0, p0, 0x1
+
+    :goto_8c
+    aput-char v3, v0, v2
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto/16 :goto_f
+
+    :cond_92
+    invoke-static {v4, p0}, Ll/᩷֫۬;->֫(II)V
+
+    throw v6
+
+    :cond_96
+    new-instance p0, Ljava/lang/String;
+
+    invoke-direct {p0, v0, v1, v2}, Ljava/lang/String;-><init>([CII)V
+
+    return-object p0
+
+    :pswitch_data_9c
+    .packed-switch 0x0
+        :pswitch_85
+        :pswitch_85
+        :pswitch_85
+        :pswitch_85
+        :pswitch_85
+        :pswitch_85
+        :pswitch_85
+        :pswitch_85
+        :pswitch_1d
+        :pswitch_1d
+        :pswitch_1d
+        :pswitch_1d
+        :pswitch_5b
+        :pswitch_5b
+        :pswitch_21
+    .end packed-switch
+.end method
+
+.method public static ֫(Ljava/lang/String;)Ljava/lang/String;
+    .registers 9
+
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(I)V
+
+    const/4 v2, 0x0
+
+    :goto_a
+    if-ge v2, v0, :cond_d5
+
+    invoke-virtual {p0, v2}, Ljava/lang/String;->charAt(I)C
+
+    move-result v3
+
+    const/16 v4, 0x5c
+
+    if-ne v3, v4, :cond_ce
+
+    add-int/lit8 v5, v0, -0x1
+
+    const-string v6, "escape Sequence error: "
+
+    if-ge v2, v5, :cond_bc
+
+    add-int/lit8 v3, v2, 0x1
+
+    invoke-virtual {p0, v3}, Ljava/lang/String;->charAt(I)C
+
+    move-result v5
+
+    const/16 v7, 0x22
+
+    if-eq v5, v7, :cond_b7
+
+    const/16 v7, 0x27
+
+    if-eq v5, v7, :cond_b3
+
+    if-eq v5, v4, :cond_af
+
+    const/16 v4, 0x62
+
+    const/16 v7, 0x8
+
+    if-eq v5, v4, :cond_ab
+
+    const/16 v4, 0x6e
+
+    if-eq v5, v4, :cond_a5
+
+    const/16 v4, 0x72
+
+    if-eq v5, v4, :cond_9f
+
+    const/16 v4, 0x74
+
+    if-eq v5, v4, :cond_99
+
+    const/16 v3, 0x75
+
+    if-ne v5, v3, :cond_8a
+
+    add-int/lit8 v3, v2, 0x2
+
+    add-int/lit8 v4, v0, -0x4
+
+    if-gt v3, v4, :cond_79
+
+    add-int/lit8 v4, v2, 0x3
+
+    invoke-virtual {p0, v3}, Ljava/lang/String;->charAt(I)C
+
+    move-result v3
+
+    invoke-static {v3}, Ll/᩷֫۬;->֫(C)I
+
+    move-result v3
+
+    shl-int/lit8 v3, v3, 0xc
+
+    add-int/lit8 v5, v2, 0x4
+
+    invoke-virtual {p0, v4}, Ljava/lang/String;->charAt(I)C
+
+    move-result v4
+
+    invoke-static {v4}, Ll/᩷֫۬;->֫(C)I
+
+    move-result v4
+
+    shl-int/2addr v4, v7
+
+    or-int/2addr v3, v4
+
+    add-int/lit8 v2, v2, 0x5
+
+    invoke-virtual {p0, v5}, Ljava/lang/String;->charAt(I)C
+
+    move-result v4
+
+    invoke-static {v4}, Ll/᩷֫۬;->֫(C)I
+
+    move-result v4
+
+    shl-int/lit8 v4, v4, 0x4
+
+    or-int/2addr v3, v4
+
+    invoke-virtual {p0, v2}, Ljava/lang/String;->charAt(I)C
+
+    move-result v4
+
+    invoke-static {v4}, Ll/᩷֫۬;->֫(C)I
+
+    move-result v4
+
+    or-int/2addr v3, v4
+
+    int-to-char v3, v3
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    goto :goto_d1
+
+    :cond_79
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v3, "unicode error: "
+
+    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {v2, p0, v1}, Lorg/bouncycastle/asn1/bc/ExternalValue$$ExternalSyntheticOutline0;->m(ILjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_8a
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {v2, p0, v1}, Lorg/bouncycastle/asn1/bc/ExternalValue$$ExternalSyntheticOutline0;->m(ILjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_99
+    const/16 v2, 0x9
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    goto :goto_ba
+
+    :cond_9f
+    const/16 v2, 0xd
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    goto :goto_ba
+
+    :cond_a5
+    const/16 v2, 0xa
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    goto :goto_ba
+
+    :cond_ab
+    invoke-virtual {v1, v7}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    goto :goto_ba
+
+    :cond_af
+    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    goto :goto_ba
+
+    :cond_b3
+    invoke-virtual {v1, v7}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    goto :goto_ba
+
+    :cond_b7
+    invoke-virtual {v1, v7}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    :goto_ba
+    move v2, v3
+
+    goto :goto_d1
+
+    :cond_bc
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_ce
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    :goto_d1
+    add-int/lit8 v2, v2, 0x1
+
+    goto/16 :goto_a
+
+    :cond_d5
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(II)V
+    .registers 9
+
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "bad utf-8 byte "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {p0}, Ll/᩹ۤۖ;->֫(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, " at offset "
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const/16 p0, 0x8
+
+    new-array v2, p0, [C
+
+    const/4 v3, 0x0
+
+    :goto_1a
+    if-ge v3, p0, :cond_2d
+
+    rsub-int/lit8 v4, v3, 0x7
+
+    and-int/lit8 v5, p1, 0xf
+
+    const/16 v6, 0x10
+
+    invoke-static {v5, v6}, Ljava/lang/Character;->forDigit(II)C
+
+    move-result v5
+
+    aput-char v5, v2, v4
+
+    shr-int/lit8 p1, p1, 0x4
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_1a
+
+    :cond_2d
+    new-instance p0, Ljava/lang/String;
+
+    invoke-direct {p0, v2}, Ljava/lang/String;-><init>([C)V
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public static ֫(Landroid/graphics/Bitmap;)V
+    .registers 2
+
+    sget-boolean v0, Ll/᩷֫۬;->֨:Z
+
+    if-eqz v0, :cond_8
+
+    invoke-static {p0}, Ll/᩷֫۬;->ۡ(Landroid/graphics/Bitmap;)V
+
+    return-void
+
+    :cond_8
+    :try_start_8
+    invoke-static {p0}, Ll/᩷֫۬;->֨(Landroid/graphics/Bitmap;)V
+    :try_end_b
+    .catch Ljava/lang/Exception; {:try_start_8 .. :try_end_b} :catch_c
+
+    return-void
+
+    :catch_c
+    const/4 v0, 0x1
+
+    sput-boolean v0, Ll/᩷֫۬;->֨:Z
+
+    invoke-static {p0}, Ll/᩷֫۬;->ۡ(Landroid/graphics/Bitmap;)V
+
+    return-void
+.end method
+
+.method public static ۡ(Landroid/graphics/Bitmap;)V
+    .registers 16
+
+    invoke-virtual {p0}, Landroid/graphics/Bitmap;->getWidth()I
+
+    move-result v8
+
+    invoke-virtual {p0}, Landroid/graphics/Bitmap;->getHeight()I
+
+    move-result v9
+
+    const/16 v0, 0x83
+
+    new-array v10, v0, [F
+
+    const/16 v1, -0x41
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    :goto_10
+    const/16 v4, 0x41
+
+    if-gt v1, v4, :cond_3d
+
+    const-wide v4, 0x401921fb54442d18L    # 6.283185307179586
+
+    invoke-static {v4, v5}, Ljava/lang/Math;->sqrt(D)D
+
+    move-result-wide v4
+
+    const/high16 v6, 0x42020000    # 32.5f
+
+    float-to-double v6, v6
+
+    mul-double v4, v4, v6
+
+    const-wide/high16 v6, 0x3ff0000000000000L    # 1.0
+
+    div-double/2addr v6, v4
+
+    mul-int v4, v1, v1
+
+    neg-int v4, v4
+
+    int-to-float v4, v4
+
+    const v5, 0x45040800    # 2112.5f
+
+    div-float/2addr v4, v5
+
+    float-to-double v4, v4
+
+    invoke-static {v4, v5}, Ljava/lang/Math;->exp(D)D
+
+    move-result-wide v4
+
+    mul-double v4, v4, v6
+
+    double-to-float v4, v4
+
+    aput v4, v10, v2
+
+    add-float/2addr v3, v4
+
+    add-int/lit8 v2, v2, 0x1
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_10
+
+    :cond_3d
+    const/4 v1, 0x0
+
+    :goto_3e
+    if-ge v1, v0, :cond_48
+
+    aget v2, v10, v1
+
+    div-float/2addr v2, v3
+
+    aput v2, v10, v1
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_3e
+
+    :cond_48
+    mul-int v0, v8, v9
+
+    new-array v11, v0, [I
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v2, 0x0
+
+    move-object v0, p0
+
+    move-object v1, v11
+
+    move v3, v8
+
+    move v6, v8
+
+    move v7, v9
+
+    invoke-virtual/range {v0 .. v7}, Landroid/graphics/Bitmap;->getPixels([IIIIIII)V
+
+    const/4 v0, 0x0
+
+    :goto_58
+    if-ge v0, v9, :cond_ab
+
+    const/4 v1, 0x0
+
+    :goto_5b
+    if-ge v1, v8, :cond_a8
+
+    add-int/lit8 v2, v1, -0x41
+
+    add-int/lit8 v3, v1, 0x41
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x0
+
+    :goto_65
+    if-gt v2, v3, :cond_99
+
+    if-lt v2, v8, :cond_6c
+
+    add-int/lit8 v12, v8, -0x1
+
+    goto :goto_71
+
+    :cond_6c
+    if-gez v2, :cond_70
+
+    const/4 v12, 0x0
+
+    goto :goto_71
+
+    :cond_70
+    move v12, v2
+
+    :goto_71
+    mul-int v13, v0, v8
+
+    add-int/2addr v13, v12
+
+    aget v12, v11, v13
+
+    aget v13, v10, v7
+
+    invoke-static {v12}, Landroid/graphics/Color;->red(I)I
+
+    move-result v14
+
+    int-to-float v14, v14
+
+    mul-float v13, v13, v14
+
+    add-float/2addr v4, v13
+
+    aget v13, v10, v7
+
+    invoke-static {v12}, Landroid/graphics/Color;->green(I)I
+
+    move-result v14
+
+    int-to-float v14, v14
+
+    mul-float v13, v13, v14
+
+    add-float/2addr v5, v13
+
+    aget v13, v10, v7
+
+    invoke-static {v12}, Landroid/graphics/Color;->blue(I)I
+
+    move-result v12
+
+    int-to-float v12, v12
+
+    mul-float v13, v13, v12
+
+    add-float/2addr v6, v13
+
+    add-int/lit8 v7, v7, 0x1
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_65
+
+    :cond_99
+    mul-int v2, v0, v8
+
+    add-int/2addr v2, v1
+
+    float-to-int v3, v4
+
+    float-to-int v4, v5
+
+    float-to-int v5, v6
+
+    invoke-static {v3, v4, v5}, Landroid/graphics/Color;->rgb(III)I
+
+    move-result v3
+
+    aput v3, v11, v2
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_5b
+
+    :cond_a8
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_58
+
+    :cond_ab
+    const/4 v0, 0x0
+
+    :goto_ac
+    if-ge v0, v8, :cond_ff
+
+    const/4 v1, 0x0
+
+    :goto_af
+    if-ge v1, v9, :cond_fc
+
+    add-int/lit8 v2, v1, -0x41
+
+    add-int/lit8 v3, v1, 0x41
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x0
+
+    :goto_b9
+    if-gt v2, v3, :cond_ed
+
+    if-lt v2, v9, :cond_c0
+
+    add-int/lit8 v12, v9, -0x1
+
+    goto :goto_c5
+
+    :cond_c0
+    if-gez v2, :cond_c4
+
+    const/4 v12, 0x0
+
+    goto :goto_c5
+
+    :cond_c4
+    move v12, v2
+
+    :goto_c5
+    mul-int v12, v12, v8
+
+    add-int/2addr v12, v0
+
+    aget v12, v11, v12
+
+    aget v13, v10, v7
+
+    invoke-static {v12}, Landroid/graphics/Color;->red(I)I
+
+    move-result v14
+
+    int-to-float v14, v14
+
+    mul-float v13, v13, v14
+
+    add-float/2addr v4, v13
+
+    aget v13, v10, v7
+
+    invoke-static {v12}, Landroid/graphics/Color;->green(I)I
+
+    move-result v14
+
+    int-to-float v14, v14
+
+    mul-float v13, v13, v14
+
+    add-float/2addr v5, v13
+
+    aget v13, v10, v7
+
+    invoke-static {v12}, Landroid/graphics/Color;->blue(I)I
+
+    move-result v12
+
+    int-to-float v12, v12
+
+    mul-float v13, v13, v12
+
+    add-float/2addr v6, v13
+
+    add-int/lit8 v7, v7, 0x1
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_b9
+
+    :cond_ed
+    mul-int v2, v1, v8
+
+    add-int/2addr v2, v0
+
+    float-to-int v3, v4
+
+    float-to-int v4, v5
+
+    float-to-int v5, v6
+
+    invoke-static {v3, v4, v5}, Landroid/graphics/Color;->rgb(III)I
+
+    move-result v3
+
+    aput v3, v11, v2
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_af
+
+    :cond_fc
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_ac
+
+    :cond_ff
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v2, 0x0
+
+    move-object v0, p0
+
+    move-object v1, v11
+
+    move v3, v8
+
+    move v6, v8
+
+    move v7, v9
+
+    invoke-virtual/range {v0 .. v7}, Landroid/graphics/Bitmap;->setPixels([IIIIIII)V
+
+    return-void
+.end method
+
+.method public static ۡ(Ljava/lang/String;)[B
+    .registers 10
+
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    mul-int/lit8 v1, v0, 0x3
+
+    new-array v1, v1, [B
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    :goto_b
+    if-ge v3, v0, :cond_55
+
+    invoke-virtual {p0, v3}, Ljava/lang/String;->charAt(I)C
+
+    move-result v5
+
+    const/16 v6, 0x80
+
+    if-eqz v5, :cond_1d
+
+    if-ge v5, v6, :cond_1d
+
+    int-to-byte v5, v5
+
+    aput-byte v5, v1, v4
+
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_52
+
+    :cond_1d
+    const/16 v7, 0x800
+
+    if-ge v5, v7, :cond_35
+
+    shr-int/lit8 v7, v5, 0x6
+
+    and-int/lit8 v7, v7, 0x1f
+
+    or-int/lit16 v7, v7, 0xc0
+
+    int-to-byte v7, v7
+
+    aput-byte v7, v1, v4
+
+    add-int/lit8 v7, v4, 0x1
+
+    and-int/lit8 v5, v5, 0x3f
+
+    or-int/2addr v5, v6
+
+    int-to-byte v5, v5
+
+    aput-byte v5, v1, v7
+
+    add-int/lit8 v4, v4, 0x2
+
+    goto :goto_52
+
+    :cond_35
+    shr-int/lit8 v7, v5, 0xc
+
+    and-int/lit8 v7, v7, 0xf
+
+    or-int/lit16 v7, v7, 0xe0
+
+    int-to-byte v7, v7
+
+    aput-byte v7, v1, v4
+
+    add-int/lit8 v7, v4, 0x1
+
+    shr-int/lit8 v8, v5, 0x6
+
+    and-int/lit8 v8, v8, 0x3f
+
+    or-int/2addr v8, v6
+
+    int-to-byte v8, v8
+
+    aput-byte v8, v1, v7
+
+    add-int/lit8 v7, v4, 0x2
+
+    and-int/lit8 v5, v5, 0x3f
+
+    or-int/2addr v5, v6
+
+    int-to-byte v5, v5
+
+    aput-byte v5, v1, v7
+
+    add-int/lit8 v4, v4, 0x3
+
+    :goto_52
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_b
+
+    :cond_55
+    new-array p0, v4, [B
+
+    invoke-static {v1, v2, p0, v2, v4}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    return-object p0
+.end method

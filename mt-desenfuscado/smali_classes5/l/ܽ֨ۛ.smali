@@ -1,0 +1,54 @@
+.class public final synthetic Ll/ܽ֨ۛ;
+.super Ljava/lang/Object;
+.source "M43N"
+
+# interfaces
+.implements Ljava/util/function/BiPredicate;
+
+
+# virtual methods
+.method public synthetic and(Ljava/util/function/BiPredicate;)Ljava/util/function/BiPredicate;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۖۨ᩸;->$default$and(Ljava/util/function/BiPredicate;Ljava/util/function/BiPredicate;)Ljava/util/function/BiPredicate;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public synthetic negate()Ljava/util/function/BiPredicate;
+    .registers 2
+
+    invoke-static {p0}, Ll/ۖۨ᩸;->$default$negate(Ljava/util/function/BiPredicate;)Ljava/util/function/BiPredicate;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public synthetic or(Ljava/util/function/BiPredicate;)Ljava/util/function/BiPredicate;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۖۨ᩸;->$default$or(Ljava/util/function/BiPredicate;Ljava/util/function/BiPredicate;)Ljava/util/function/BiPredicate;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final test(Ljava/lang/Object;Ljava/lang/Object;)Z
+    .registers 3
+
+    check-cast p1, Ll/ۤۡۛ;
+
+    check-cast p2, Ll/۟ܽۜ;
+
+    iget-object p1, p1, Ll/ۤۡۛ;->۟:Ll/᩹ۧۛ;
+
+    invoke-virtual {p2, p1}, Ll/۟ܽۜ;->֨(Ll/᩹ۧۛ;)Z
+
+    move-result p1
+
+    return p1
+.end method

@@ -1,0 +1,27 @@
+.class public Ll/ܺ֫;
+.super Ll/۠֫;
+.source "U6BF"
+
+
+# virtual methods
+.method public final ֨()Ll/ܿܰ֫;
+    .registers 3
+
+    iget-object v0, p0, Ll/ۘ֫;->ܿ:Landroid/media/session/MediaSession;
+
+    invoke-virtual {v0}, Landroid/media/session/MediaSession;->getCurrentControllerInfo()Landroid/media/session/MediaSessionManager$RemoteUserInfo;
+
+    move-result-object v0
+
+    new-instance v1, Ll/ܿܰ֫;
+
+    invoke-direct {v1, v0}, Ll/ܿܰ֫;-><init>(Landroid/media/session/MediaSessionManager$RemoteUserInfo;)V
+
+    return-object v1
+.end method
+
+.method public final ֫(Ll/ܿܰ֫;)V
+    .registers 2
+
+    return-void
+.end method

@@ -1,0 +1,54 @@
+.class public Lcom/google/android/material/shape/ShapeableDelegateV14;
+.super Lcom/google/android/material/shape/ShapeableDelegate;
+.source "ShapeableDelegateV14.java"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Lcom/google/android/material/shape/ShapeableDelegate;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public invalidateClippingMethod(Landroid/view/View;)V
+    .registers 3
+
+    iget-object v0, p0, Lcom/google/android/material/shape/ShapeableDelegate;->shapeAppearanceModel:Lcom/google/android/material/shape/ShapeAppearanceModel;
+
+    if-eqz v0, :cond_16
+
+    iget-object v0, p0, Lcom/google/android/material/shape/ShapeableDelegate;->maskBounds:Landroid/graphics/RectF;
+
+    invoke-virtual {v0}, Landroid/graphics/RectF;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_d
+
+    goto :goto_16
+
+    :cond_d
+    invoke-virtual {p0}, Lcom/google/android/material/shape/ShapeableDelegateV14;->shouldUseCompatClipping()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_16
+
+    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
+
+    :cond_16
+    :goto_16
+    return-void
+.end method
+
+.method public shouldUseCompatClipping()Z
+    .registers 2
+
+    const/4 v0, 0x1
+
+    return v0
+.end method

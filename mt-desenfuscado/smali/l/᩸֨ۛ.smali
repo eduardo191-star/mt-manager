@@ -1,0 +1,66 @@
+.class public abstract Ll/᩸֨ۛ;
+.super Ljava/lang/Object;
+.source "M43N"
+
+# interfaces
+.implements Ll/ۤ᩶ۜ;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/᩹ۡۛ;
+
+
+# direct methods
+.method public constructor <init>(Ll/᩹ۡۛ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩸֨ۛ;->᩹:Ll/᩹ۡۛ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract ֨(Ll/᩷᩶ۜ;Ll/۠᩶ۜ;Ll/۟ܽۜ;Z)Ll/᩹ۧۛ;
+.end method
+
+.method public final ֫(Ll/᩷᩶ۜ;)V
+    .registers 5
+
+    iget-object v0, p1, Ll/᩷᩶ۜ;->ᩳ:Ljava/util/ArrayDeque;
+
+    new-instance v1, Ll/ۛۡۛ;
+
+    iget-object v2, p0, Ll/᩸֨ۛ;->᩹:Ll/᩹ۡۛ;
+
+    invoke-direct {v1, v2, p1}, Ll/ۛۡۛ;-><init>(Ll/᩹ۡۛ;Ll/᩷᩶ۜ;)V
+
+    invoke-virtual {v0, v1}, Ljava/util/ArrayDeque;->addFirst(Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public final ֫(Ll/᩷᩶ۜ;Ll/۠᩶ۜ;Ll/۟ܽۜ;Z)V
+    .registers 6
+
+    invoke-virtual {p1}, Ll/᩷᩶ۜ;->۠֫()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_7
+
+    return-void
+
+    :cond_7
+    iget-object v0, p1, Ll/᩷᩶ۜ;->ᩳ:Ljava/util/ArrayDeque;
+
+    invoke-virtual {p0, p1, p2, p3, p4}, Ll/᩸֨ۛ;->֨(Ll/᩷᩶ۜ;Ll/۠᩶ۜ;Ll/۟ܽۜ;Z)Ll/᩹ۧۛ;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayDeque;->addAll(Ljava/util/Collection;)Z
+
+    return-void
+.end method

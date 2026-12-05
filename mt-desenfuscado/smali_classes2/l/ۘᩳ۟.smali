@@ -1,0 +1,99 @@
+.class public Ll/ۘᩳ۟;
+.super Ljava/lang/Object;
+.source "T7I6"
+
+
+# static fields
+.field public static ֨:Z
+
+.field public static final ֫:Ll/ۘᩳ۟;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Ll/ۘᩳ۟;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Ll/ۘᩳ۟;->֫:Ll/ۘᩳ۟;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public ֨()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, ""
+
+    return-object v0
+.end method
+
+.method public ֫()I
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public ֫(ILbin/mt/plugin/api/util/ResultCallback;)V
+    .registers 3
+
+    if-eqz p2, :cond_7
+
+    const-string p1, "Unsupported operation"
+
+    invoke-interface {p2, p1}, Lbin/mt/plugin/api/util/ResultCallback;->onFailure(Ljava/lang/String;)V
+
+    :cond_7
+    return-void
+.end method
+
+.method public ֫(Lbin/mt/plugin/api/util/ResultCallback;)V
+    .registers 3
+
+    if-eqz p1, :cond_7
+
+    const-string v0, "Unsupported operation"
+
+    invoke-interface {p1, v0}, Lbin/mt/plugin/api/util/ResultCallback;->onFailure(Ljava/lang/String;)V
+
+    :cond_7
+    return-void
+.end method
+
+.method public ۙ()Z
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public ۟()I
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public ۡ()Ljava/lang/String;
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public ᩵()Z
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method

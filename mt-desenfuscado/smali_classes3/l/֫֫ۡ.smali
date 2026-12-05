@@ -1,0 +1,46 @@
+.class public final Ll/֫֫ۡ;
+.super Ljava/lang/Object;
+.source "56JH"
+
+# interfaces
+.implements Lorg/chromium/support_lib_boundary/WebStorageBoundaryInterface;
+
+
+# instance fields
+.field public final ֫:Lorg/chromium/support_lib_boundary/WebStorageBoundaryInterface;
+
+
+# direct methods
+.method public constructor <init>(Lorg/chromium/support_lib_boundary/WebStorageBoundaryInterface;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/֫֫ۡ;->֫:Lorg/chromium/support_lib_boundary/WebStorageBoundaryInterface;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final deleteBrowsingData(Ljava/util/concurrent/Executor;Ljava/lang/Runnable;)V
+    .registers 4
+
+    iget-object v0, p0, Ll/֫֫ۡ;->֫:Lorg/chromium/support_lib_boundary/WebStorageBoundaryInterface;
+
+    invoke-interface {v0, p1, p2}, Lorg/chromium/support_lib_boundary/WebStorageBoundaryInterface;->deleteBrowsingData(Ljava/util/concurrent/Executor;Ljava/lang/Runnable;)V
+
+    return-void
+.end method
+
+.method public final deleteBrowsingDataForSite(Ljava/lang/String;Ljava/util/concurrent/Executor;Ljava/lang/Runnable;)Ljava/lang/String;
+    .registers 5
+
+    iget-object v0, p0, Ll/֫֫ۡ;->֫:Lorg/chromium/support_lib_boundary/WebStorageBoundaryInterface;
+
+    invoke-interface {v0, p1, p2, p3}, Lorg/chromium/support_lib_boundary/WebStorageBoundaryInterface;->deleteBrowsingDataForSite(Ljava/lang/String;Ljava/util/concurrent/Executor;Ljava/lang/Runnable;)Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+.end method

@@ -1,0 +1,19 @@
+.class public final Ll/ۤۚۡ;
+.super Ll/֨᩺ۡ;
+.source "Z6QT"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    sget-object v0, Ll/֫ۜۡ;->֨:Ll/᩶᩺ۡ;
+
+    new-instance v0, Ll/ۡۖۡ;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    invoke-direct {p0, v0}, Ll/֨᩺ۡ;-><init>(Ll/ۤۖۡ;)V
+
+    return-void
+.end method

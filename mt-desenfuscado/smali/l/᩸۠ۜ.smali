@@ -1,0 +1,138 @@
+.class public Ll/᩸۠ۜ;
+.super Ll/᩷ᩴۛ;
+.source "T57T"
+
+
+# virtual methods
+.method public final ֫(Ll/ܰۗۛ;Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 5
+
+    check-cast p2, Ljava/lang/Void;
+
+    invoke-super {p0, p1, p2}, Ll/᩷ᩴۛ;->֫(Ll/ܰۗۛ;Ljava/lang/Object;)Ll/ܰۗۛ;
+
+    move-result-object p2
+
+    iget-object p1, p1, Ll/ܰۗۛ;->ܺ:Ll/֡ۗۛ;
+
+    sget-object v0, Ll/֡ۗۛ;->ᩴ:Ll/֡ۗۛ;
+
+    if-ne p1, v0, :cond_19
+
+    iput-object v0, p2, Ll/ܰۗۛ;->ܺ:Ll/֡ۗۛ;
+
+    iget-object p1, p2, Ll/ܰۗۛ;->ۤ:Ll/᩹ۧۛ;
+
+    new-instance v0, Ll/ۛۙۛ;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1}, Ll/ۛۙۛ;-><init>(I)V
+
+    invoke-static {p1, v0}, Ll/֫ܳ᩻;->forEach(Ljava/lang/Iterable;Ljava/util/function/Consumer;)V
+
+    :cond_19
+    return-object p2
+.end method
+
+.method public final bridge synthetic ֫(Ll/ᩴۗۛ;Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 3
+
+    check-cast p2, Ljava/lang/Void;
+
+    invoke-virtual {p0, p1, p2}, Ll/᩸۠ۜ;->֫(Ll/ᩴۗۛ;Ljava/lang/Void;)Ll/ᩴۗۛ;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(Ll/ܰۗۛ;Ljava/lang/Object;)Ll/ܰۗۛ;
+    .registers 5
+
+    check-cast p2, Ljava/lang/Void;
+
+    invoke-super {p0, p1, p2}, Ll/᩷ᩴۛ;->֫(Ll/ܰۗۛ;Ljava/lang/Object;)Ll/ܰۗۛ;
+
+    move-result-object p2
+
+    iget-object p1, p1, Ll/ܰۗۛ;->ܺ:Ll/֡ۗۛ;
+
+    sget-object v0, Ll/֡ۗۛ;->ᩴ:Ll/֡ۗۛ;
+
+    if-ne p1, v0, :cond_19
+
+    iput-object v0, p2, Ll/ܰۗۛ;->ܺ:Ll/֡ۗۛ;
+
+    iget-object p1, p2, Ll/ܰۗۛ;->ۤ:Ll/᩹ۧۛ;
+
+    new-instance v0, Ll/ۛۙۛ;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1}, Ll/ۛۙۛ;-><init>(I)V
+
+    invoke-static {p1, v0}, Ll/֫ܳ᩻;->forEach(Ljava/lang/Iterable;Ljava/util/function/Consumer;)V
+
+    :cond_19
+    return-object p2
+.end method
+
+.method public final bridge synthetic ֫(Ll/ᩴۗۛ;Ljava/lang/Object;)Ll/ᩴۗۛ;
+    .registers 3
+
+    check-cast p2, Ljava/lang/Void;
+
+    invoke-virtual {p0, p1, p2}, Ll/᩸۠ۜ;->֫(Ll/ᩴۗۛ;Ljava/lang/Void;)Ll/ᩴۗۛ;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(Ll/ᩴۗۛ;Ljava/lang/Void;)Ll/ᩴۗۛ;
+    .registers 4
+
+    invoke-super {p0, p1, p2}, Ll/᩷ᩴۛ;->֫(Ll/ᩴۗۛ;Ljava/lang/Object;)Ll/ᩴۗۛ;
+
+    move-result-object p2
+
+    iget-object v0, p1, Ll/ᩴۗۛ;->ۧ:Ll/᩹ۧۛ;
+
+    invoke-virtual {v0}, Ll/᩹ۧۛ;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_28
+
+    iget-object p1, p1, Ll/ᩴۗۛ;->ۧ:Ll/᩹ۧۛ;
+
+    iget-object p1, p1, Ll/᩹ۧۛ;->᩹:Ljava/lang/Object;
+
+    check-cast p1, Ll/֨ۗۛ;
+
+    sget-object v0, Ll/ۗᩴۛ;->᩻֨:Ll/ۗᩴۛ;
+
+    invoke-virtual {p1, v0}, Ll/ܽᩴۛ;->֫(Ll/ۗᩴۛ;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_28
+
+    iget-object p1, p2, Ll/ᩴۗۛ;->ۧ:Ll/᩹ۧۛ;
+
+    iget-object v0, p1, Ll/᩹ۧۛ;->᩹:Ljava/lang/Object;
+
+    check-cast v0, Ll/᩸ᩴۛ;
+
+    iget-object v0, v0, Ll/᩸ᩴۛ;->ۘ:Ll/֨ۗۛ;
+
+    iput-object v0, p2, Ll/ᩴۗۛ;->᩷:Ll/֨ۗۛ;
+
+    iget-object p1, p1, Ll/᩹ۧۛ;->ۗ:Ll/᩹ۧۛ;
+
+    iput-object p1, p2, Ll/ᩴۗۛ;->ۧ:Ll/᩹ۧۛ;
+
+    :cond_28
+    return-object p2
+.end method

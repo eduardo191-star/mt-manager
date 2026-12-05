@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="horizontal"
+              android:paddingLeft="?attr/attr_0x7f04018a"
+              android:paddingRight="?attr/attr_0x7f04018a"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <l.᩻ۤ۟ android:id="@id/id_0x7f0a0183"
+         android:layout_width="0.0dp"
+         android:layout_height="wrap_content"
+         android:layout_weight="2.0"
+         android:inputType="numberSigned" />
+  <Spinner android:id="@id/spinner"
+           android:layout_width="0.0dp"
+           android:layout_height="fill_parent"
+           android:layout_weight="1.0" />
+</LinearLayout>

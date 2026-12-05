@@ -1,0 +1,129 @@
+.class public final Ll/۠۠֫;
+.super Ljava/lang/Object;
+.source "08RN"
+
+# interfaces
+.implements Ll/ۨܺ֫;
+
+
+# instance fields
+.field public ۗ:Z
+
+.field public ᩴ:Ll/ۡܺ֫;
+
+.field public final synthetic ᩶:Ll/ᩳ۠֫;
+
+.field public final ᩹:Ll/ܶܺ֫;
+
+
+# direct methods
+.method public constructor <init>(Ll/ᩳ۠֫;Ll/ܶܺ֫;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/۠۠֫;->᩶:Ll/ᩳ۠֫;
+
+    iput-object p2, p0, Ll/۠۠֫;->᩹:Ll/ܶܺ֫;
+
+    return-void
+.end method
+
+.method public static synthetic ֫(Ll/۠۠֫;)V
+    .registers 3
+
+    iget-boolean v0, p0, Ll/۠۠֫;->ۗ:Z
+
+    if-eqz v0, :cond_5
+
+    return-void
+
+    :cond_5
+    iget-object v0, p0, Ll/۠۠֫;->ᩴ:Ll/ۡܺ֫;
+
+    if-eqz v0, :cond_e
+
+    iget-object v1, p0, Ll/۠۠֫;->᩹:Ll/ܶܺ֫;
+
+    invoke-interface {v0, v1}, Ll/ۡܺ֫;->֨(Ll/ܶܺ֫;)V
+
+    :cond_e
+    iget-object v0, p0, Ll/۠۠֫;->᩶:Ll/ᩳ۠֫;
+
+    invoke-static {v0}, Ll/ᩳ۠֫;->᩵(Ll/ᩳ۠֫;)Ljava/util/Set;
+
+    move-result-object v0
+
+    invoke-interface {v0, p0}, Ljava/util/Set;->remove(Ljava/lang/Object;)Z
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/۠۠֫;->ۗ:Z
+
+    return-void
+.end method
+
+.method public static ֫(Ll/۠۠֫;Ll/᩵᩻֫;)V
+    .registers 5
+
+    iget-object v0, p0, Ll/۠۠֫;->᩶:Ll/ᩳ۠֫;
+
+    invoke-static {v0}, Ll/ᩳ۠֫;->ܶ(Ll/ᩳ۠֫;)I
+
+    move-result v1
+
+    if-eqz v1, :cond_23
+
+    iget-boolean v1, p0, Ll/۠۠֫;->ۗ:Z
+
+    if-eqz v1, :cond_d
+
+    goto :goto_23
+
+    :cond_d
+    invoke-static {v0}, Ll/ᩳ۠֫;->ۙ(Ll/ᩳ۠֫;)Landroid/os/Looper;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iget-object v2, p0, Ll/۠۠֫;->᩹:Ll/ܶܺ֫;
+
+    invoke-static {v0, v1, v2, p1}, Ll/ᩳ۠֫;->֫(Ll/ᩳ۠֫;Landroid/os/Looper;Ll/ܶܺ֫;Ll/᩵᩻֫;)Ll/ۡܺ֫;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/۠۠֫;->ᩴ:Ll/ۡܺ֫;
+
+    invoke-static {v0}, Ll/ᩳ۠֫;->᩵(Ll/ᩳ۠֫;)Ljava/util/Set;
+
+    move-result-object p1
+
+    invoke-interface {p1, p0}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
+
+    :cond_23
+    :goto_23
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫()V
+    .registers 3
+
+    iget-object v0, p0, Ll/۠۠֫;->᩶:Ll/ᩳ۠֫;
+
+    invoke-static {v0}, Ll/ᩳ۠֫;->۟(Ll/ᩳ۠֫;)Landroid/os/Handler;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance v1, Ll/ۧ۠֫;
+
+    invoke-direct {v1, p0}, Ll/ۧ۠֫;-><init>(Ll/۠۠֫;)V
+
+    invoke-static {v0, v1}, Ll/ᩳ᩺֫;->֫(Landroid/os/Handler;Ljava/lang/Runnable;)V
+
+    return-void
+.end method

@@ -1,0 +1,432 @@
+.class public final Ll/ۛ۟֨;
+.super Ll/ۗ۟֨;
+.source "18UV"
+
+# interfaces
+.implements Ljava/lang/Comparable;
+
+
+# instance fields
+.field public final ۘ:Z
+
+.field public final ۠:Z
+
+.field public final ۤ:I
+
+.field public final ۧ:Z
+
+.field public final ܳ:I
+
+.field public final ܺ:I
+
+.field public final ܽ:Z
+
+.field public final ᩳ:I
+
+.field public final ᩷:I
+
+
+# direct methods
+.method public constructor <init>(ILl/۬᩸֫;ILl/ۖ۟֨;ILjava/lang/String;Ljava/lang/String;)V
+    .registers 13
+
+    invoke-direct {p0, p1, p2, p3}, Ll/ۗ۟֨;-><init>(ILl/۬᩸֫;I)V
+
+    const/4 p1, 0x0
+
+    invoke-static {p5, p1}, Ll/᩹ܽ֫;->֫(IZ)Z
+
+    move-result p2
+
+    iput-boolean p2, p0, Ll/ۛ۟֨;->۠:Z
+
+    iget-object p2, p0, Ll/ۗ۟֨;->᩹:Ll/᩵᩻֫;
+
+    iget p2, p2, Ll/᩵᩻֫;->۟֫:I
+
+    iget p3, p4, Ll/᩸᩸֫;->ۙ:I
+
+    iget-object v0, p4, Ll/᩸᩸֫;->᩹:Ll/۫ܶ֡;
+
+    not-int p3, p3
+
+    and-int/2addr p2, p3
+
+    and-int/lit8 p3, p2, 0x1
+
+    if-eqz p3, :cond_1a
+
+    const/4 p3, 0x1
+
+    goto :goto_1b
+
+    :cond_1a
+    const/4 p3, 0x0
+
+    :goto_1b
+    iput-boolean p3, p0, Ll/ۛ۟֨;->ۧ:Z
+
+    and-int/lit8 p2, p2, 0x2
+
+    if-eqz p2, :cond_23
+
+    const/4 p2, 0x1
+
+    goto :goto_24
+
+    :cond_23
+    const/4 p2, 0x0
+
+    :goto_24
+    iput-boolean p2, p0, Ll/ۛ۟֨;->ۘ:Z
+
+    if-eqz p7, :cond_2d
+
+    invoke-static {p7}, Ll/۫ܶ֡;->of(Ljava/lang/Object;)Ll/۫ܶ֡;
+
+    move-result-object p2
+
+    goto :goto_3b
+
+    :cond_2d
+    invoke-virtual {v0}, Ljava/util/AbstractCollection;->isEmpty()Z
+
+    move-result p2
+
+    if-eqz p2, :cond_3a
+
+    const-string p2, ""
+
+    invoke-static {p2}, Ll/۫ܶ֡;->of(Ljava/lang/Object;)Ll/۫ܶ֡;
+
+    move-result-object p2
+
+    goto :goto_3b
+
+    :cond_3a
+    move-object p2, v0
+
+    :goto_3b
+    const/4 p3, 0x0
+
+    :goto_3c
+    invoke-virtual {p2}, Ljava/util/AbstractCollection;->size()I
+
+    move-result v1
+
+    const v2, 0x7fffffff
+
+    if-ge p3, v1, :cond_59
+
+    iget-object v1, p0, Ll/ۗ۟֨;->᩹:Ll/᩵᩻֫;
+
+    invoke-interface {p2, p3}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ljava/lang/String;
+
+    iget-boolean v4, p4, Ll/᩸᩸֫;->ۧ:Z
+
+    invoke-static {v1, v3, v4}, Ll/ۧ۟֨;->֫(Ll/᩵᩻֫;Ljava/lang/String;Z)I
+
+    move-result v1
+
+    if-lez v1, :cond_56
+
+    goto :goto_5d
+
+    :cond_56
+    add-int/lit8 p3, p3, 0x1
+
+    goto :goto_3c
+
+    :cond_59
+    const p3, 0x7fffffff
+
+    const/4 v1, 0x0
+
+    :goto_5d
+    iput p3, p0, Ll/ۛ۟֨;->ܺ:I
+
+    iput v1, p0, Ll/ۛ۟֨;->ۤ:I
+
+    const/16 p2, 0x440
+
+    if-eqz p7, :cond_68
+
+    const/16 p3, 0x440
+
+    goto :goto_6a
+
+    :cond_68
+    iget p3, p4, Ll/᩸᩸֫;->ۗ:I
+
+    :goto_6a
+    iget-object p7, p0, Ll/ۗ۟֨;->᩹:Ll/᩵᩻֫;
+
+    iget p7, p7, Ll/᩵᩻֫;->ܳ:I
+
+    sget v3, Ll/ۧ۟֨;->ۢ:I
+
+    if-eqz p7, :cond_75
+
+    if-ne p7, p3, :cond_75
+
+    goto :goto_7a
+
+    :cond_75
+    and-int/2addr p3, p7
+
+    invoke-static {p3}, Ljava/lang/Integer;->bitCount(I)I
+
+    move-result v2
+
+    :goto_7a
+    iput v2, p0, Ll/ۛ۟֨;->᩷:I
+
+    iget-object p3, p0, Ll/ۗ۟֨;->᩹:Ll/᩵᩻֫;
+
+    iget p3, p3, Ll/᩵᩻֫;->ܳ:I
+
+    and-int/2addr p2, p3
+
+    if-eqz p2, :cond_85
+
+    const/4 p2, 0x1
+
+    goto :goto_86
+
+    :cond_85
+    const/4 p2, 0x0
+
+    :goto_86
+    iput-boolean p2, p0, Ll/ۛ۟֨;->ܽ:Z
+
+    invoke-static {p6}, Ll/ۧ۟֨;->֫(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    if-nez p2, :cond_90
+
+    const/4 p2, 0x1
+
+    goto :goto_91
+
+    :cond_90
+    const/4 p2, 0x0
+
+    :goto_91
+    iget-object p3, p0, Ll/ۗ۟֨;->᩹:Ll/᩵᩻֫;
+
+    invoke-static {p3, p6, p2}, Ll/ۧ۟֨;->֫(Ll/᩵᩻֫;Ljava/lang/String;Z)I
+
+    move-result p2
+
+    iput p2, p0, Ll/ۛ۟֨;->ᩳ:I
+
+    if-gtz v1, :cond_b0
+
+    invoke-virtual {v0}, Ljava/util/AbstractCollection;->isEmpty()Z
+
+    move-result p3
+
+    if-eqz p3, :cond_a3
+
+    if-gtz v2, :cond_b0
+
+    :cond_a3
+    iget-boolean p3, p0, Ll/ۛ۟֨;->ۧ:Z
+
+    if-nez p3, :cond_b0
+
+    iget-boolean p3, p0, Ll/ۛ۟֨;->ۘ:Z
+
+    if-eqz p3, :cond_ae
+
+    if-lez p2, :cond_ae
+
+    goto :goto_b0
+
+    :cond_ae
+    const/4 p2, 0x0
+
+    goto :goto_b1
+
+    :cond_b0
+    :goto_b0
+    const/4 p2, 0x1
+
+    :goto_b1
+    iget-boolean p3, p4, Ll/ۖ۟֨;->ۨ֫:Z
+
+    invoke-static {p5, p3}, Ll/᩹ܽ֫;->֫(IZ)Z
+
+    move-result p3
+
+    if-eqz p3, :cond_bc
+
+    if-eqz p2, :cond_bc
+
+    const/4 p1, 0x1
+
+    :cond_bc
+    iput p1, p0, Ll/ۛ۟֨;->ܳ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic compareTo(Ljava/lang/Object;)I
+    .registers 2
+
+    check-cast p1, Ll/ۛ۟֨;
+
+    invoke-virtual {p0, p1}, Ll/ۛ۟֨;->֫(Ll/ۛ۟֨;)I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final ֫()I
+    .registers 2
+
+    iget v0, p0, Ll/ۛ۟֨;->ܳ:I
+
+    return v0
+.end method
+
+.method public final ֫(Ll/ۛ۟֨;)I
+    .registers 7
+
+    invoke-static {}, Ll/ۢ᩵֡;->ۙ()Ll/ۢ᩵֡;
+
+    move-result-object v0
+
+    iget-boolean v1, p0, Ll/ۛ۟֨;->۠:Z
+
+    iget-boolean v2, p1, Ll/ۛ۟֨;->۠:Z
+
+    invoke-virtual {v0, v1, v2}, Ll/ۢ᩵֡;->֫(ZZ)Ll/ۢ᩵֡;
+
+    move-result-object v0
+
+    iget v1, p0, Ll/ۛ۟֨;->ܺ:I
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    iget v2, p1, Ll/ۛ۟֨;->ܺ:I
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    invoke-static {}, Ll/ۧ۫֡;->֨()Ll/ۧ۫֡;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ll/ۧ۫֡;->֫()Ll/ۧ۫֡;
+
+    move-result-object v3
+
+    invoke-virtual {v0, v1, v2, v3}, Ll/ۢ᩵֡;->֫(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Comparator;)Ll/ۢ᩵֡;
+
+    move-result-object v0
+
+    iget v1, p1, Ll/ۛ۟֨;->ۤ:I
+
+    iget v2, p0, Ll/ۛ۟֨;->ۤ:I
+
+    invoke-virtual {v0, v2, v1}, Ll/ۢ᩵֡;->֫(II)Ll/ۢ᩵֡;
+
+    move-result-object v0
+
+    iget v1, p1, Ll/ۛ۟֨;->᩷:I
+
+    iget v3, p0, Ll/ۛ۟֨;->᩷:I
+
+    invoke-virtual {v0, v3, v1}, Ll/ۢ᩵֡;->֫(II)Ll/ۢ᩵֡;
+
+    move-result-object v0
+
+    iget-boolean v1, p0, Ll/ۛ۟֨;->ۧ:Z
+
+    iget-boolean v4, p1, Ll/ۛ۟֨;->ۧ:Z
+
+    invoke-virtual {v0, v1, v4}, Ll/ۢ᩵֡;->֫(ZZ)Ll/ۢ᩵֡;
+
+    move-result-object v0
+
+    iget-boolean v1, p0, Ll/ۛ۟֨;->ۘ:Z
+
+    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v1
+
+    iget-boolean v4, p1, Ll/ۛ۟֨;->ۘ:Z
+
+    invoke-static {v4}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v4
+
+    if-nez v2, :cond_4f
+
+    invoke-static {}, Ll/ۧ۫֡;->֨()Ll/ۧ۫֡;
+
+    move-result-object v2
+
+    goto :goto_57
+
+    :cond_4f
+    invoke-static {}, Ll/ۧ۫֡;->֨()Ll/ۧ۫֡;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ll/ۧ۫֡;->֫()Ll/ۧ۫֡;
+
+    move-result-object v2
+
+    :goto_57
+    invoke-virtual {v0, v1, v4, v2}, Ll/ۢ᩵֡;->֫(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Comparator;)Ll/ۢ᩵֡;
+
+    move-result-object v0
+
+    iget v1, p0, Ll/ۛ۟֨;->ᩳ:I
+
+    iget v2, p1, Ll/ۛ۟֨;->ᩳ:I
+
+    invoke-virtual {v0, v1, v2}, Ll/ۢ᩵֡;->֫(II)Ll/ۢ᩵֡;
+
+    move-result-object v0
+
+    if-nez v3, :cond_6d
+
+    iget-boolean v1, p0, Ll/ۛ۟֨;->ܽ:Z
+
+    iget-boolean p1, p1, Ll/ۛ۟֨;->ܽ:Z
+
+    invoke-virtual {v0, v1, p1}, Ll/ۢ᩵֡;->֨(ZZ)Ll/ۢ᩵֡;
+
+    move-result-object v0
+
+    :cond_6d
+    invoke-virtual {v0}, Ll/ۢ᩵֡;->֫()I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final bridge synthetic ֫(Ll/ۗ۟֨;)Z
+    .registers 2
+
+    check-cast p1, Ll/ۛ۟֨;
+
+    const/4 p1, 0x0
+
+    return p1
+.end method

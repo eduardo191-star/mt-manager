@@ -1,0 +1,110 @@
+.class public final Ll/ۢ֨ۚ;
+.super Ll/᩺ܳ᩺;
+.source "04XX"
+
+# interfaces
+.implements Ll/ۧ۫ۚ;
+
+
+# static fields
+.field public static final ܽ:Ll/ᩳ᩷᩺;
+
+
+# instance fields
+.field public final ᩴ:J
+
+.field public final ᩶:I
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    sget-object v0, Ll/ᩳ᩷᩺;->ᩴ֫:Ll/ᩳ᩷᩺;
+
+    sput-object v0, Ll/ۢ֨ۚ;->ܽ:Ll/ᩳ᩷᩺;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/۟ᩳ᩺;IJ)V
+    .registers 5
+
+    invoke-direct {p0, p1}, Ll/᩺ܳ᩺;-><init>(Ll/۟ᩳ᩺;)V
+
+    invoke-static {p2}, Ll/ۚᩴ᩸;->֨(I)V
+
+    iput p2, p0, Ll/ۢ֨ۚ;->᩶:I
+
+    iput-wide p3, p0, Ll/ۢ֨ۚ;->ᩴ:J
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫()I
+    .registers 2
+
+    iget v0, p0, Ll/ۢ֨ۚ;->᩶:I
+
+    return v0
+.end method
+
+.method public final ۘ()Ll/ᩳ᩷᩺;
+    .registers 2
+
+    sget-object v0, Ll/ۢ֨ۚ;->ܽ:Ll/ᩳ᩷᩺;
+
+    return-object v0
+.end method
+
+.method public final ۚ()Ljava/lang/String;
+    .registers 4
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {p0}, Ll/᩺ܳ᩺;->ۡ()Ll/۟ᩳ᩺;
+
+    move-result-object v1
+
+    iget-object v1, v1, Ll/۟ᩳ᩺;->ܽ:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, " v"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ll/ۢ֨ۚ;->֫()I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ", "
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ll/ۢ֨ۚ;->᩹()J
+
+    move-result-wide v1
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ᩹()J
+    .registers 3
+
+    iget-wide v0, p0, Ll/ۢ֨ۚ;->ᩴ:J
+
+    return-wide v0
+.end method

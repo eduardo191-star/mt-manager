@@ -1,0 +1,27 @@
+.class public interface abstract Ll/۠᩷ۖ;
+.super Ljava/lang/Object;
+.source "1AY0"
+
+# interfaces
+.implements Ll/ܿۘۖ;
+
+
+# static fields
+.field public static final ᩺:Ll/ۘ᩷ۖ;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    sget-object v0, Ll/ۘ᩷ۖ;->᩹:Ll/ۘ᩷ۖ;
+
+    sput-object v0, Ll/۠᩷ۖ;->᩺:Ll/ۘ᩷ۖ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract ֫(Ljava/lang/Throwable;)V
+.end method

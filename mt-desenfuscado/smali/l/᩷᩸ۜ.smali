@@ -1,0 +1,144 @@
+.class public final Ll/᩷᩸ۜ;
+.super Ljava/lang/Object;
+.source "L5HA"
+
+
+# static fields
+.field public static final ֫:Ljava/util/List;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 3
+
+    const-string v0, "drawable"
+
+    const-string v1, "mipmap"
+
+    const-string v2, "raw"
+
+    filled-new-array {v2, v0, v1}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v0
+
+    sput-object v0, Ll/᩷᩸ۜ;->֫:Ljava/util/List;
+
+    return-void
+.end method
+
+.method public static ֫(Landroid/widget/ImageView;Landroid/util/AttributeSet;I)Ll/ܺ᩸ۜ;
+    .registers 4
+
+    if-eqz p1, :cond_20
+
+    invoke-virtual {p0}, Landroid/view/View;->isInEditMode()Z
+
+    move-result v0
+
+    if-nez v0, :cond_20
+
+    new-instance v0, Ll/ܺ᩸ۜ;
+
+    invoke-direct {v0, p0, p1, p2}, Ll/ܺ᩸ۜ;-><init>(Landroid/widget/ImageView;Landroid/util/AttributeSet;I)V
+
+    iget p1, v0, Ll/ۤ᩸ۜ;->֨:I
+
+    if-ltz p1, :cond_1f
+
+    invoke-virtual {p0}, Landroid/widget/ImageView;->getDrawable()Landroid/graphics/drawable/Drawable;
+
+    move-result-object p2
+
+    invoke-static {p2, p1}, Ll/᩷᩸ۜ;->֫(Landroid/graphics/drawable/Drawable;I)V
+
+    invoke-virtual {p0}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
+
+    move-result-object p0
+
+    invoke-static {p0, p1}, Ll/᩷᩸ۜ;->֫(Landroid/graphics/drawable/Drawable;I)V
+
+    :cond_1f
+    return-object v0
+
+    :cond_20
+    new-instance p0, Ll/ܺ᩸ۜ;
+
+    invoke-direct {p0}, Ll/ܺ᩸ۜ;-><init>()V
+
+    return-object p0
+.end method
+
+.method public static ֫(Landroid/graphics/drawable/Drawable;I)V
+    .registers 3
+
+    instance-of v0, p0, Ll/֡᩸ۜ;
+
+    if-eqz v0, :cond_b
+
+    check-cast p0, Ll/֡᩸ۜ;
+
+    iget-object p0, p0, Ll/֡᩸ۜ;->۠:Lpl/droidsonroids/gif/GifInfoHandle;
+
+    invoke-virtual {p0, p1}, Lpl/droidsonroids/gif/GifInfoHandle;->֫(I)V
+
+    :cond_b
+    return-void
+.end method
+
+.method public static ֫(Landroid/widget/ImageView;ZI)Z
+    .registers 6
+
+    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_23
+
+    :try_start_6
+    invoke-virtual {v0, p2}, Landroid/content/res/Resources;->getResourceTypeName(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    sget-object v2, Ll/᩷᩸ۜ;->֫:Ljava/util/List;
+
+    invoke-interface {v2, v1}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_13
+
+    goto :goto_23
+
+    :cond_13
+    new-instance v1, Ll/֡᩸ۜ;
+
+    invoke-direct {v1, p2, v0}, Ll/֡᩸ۜ;-><init>(ILandroid/content/res/Resources;)V
+
+    if-eqz p1, :cond_1e
+
+    invoke-virtual {p0, v1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    goto :goto_21
+
+    :cond_1e
+    invoke-virtual {p0, v1}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+    :try_end_21
+    .catch Ljava/io/IOException; {:try_start_6 .. :try_end_21} :catch_23
+    .catch Landroid/content/res/Resources$NotFoundException; {:try_start_6 .. :try_end_21} :catch_23
+
+    :goto_21
+    const/4 p0, 0x1
+
+    return p0
+
+    :catch_23
+    :cond_23
+    :goto_23
+    const/4 p0, 0x0
+
+    return p0
+.end method

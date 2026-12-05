@@ -1,0 +1,1830 @@
+.class public final Ll/ۖ֡ۡ;
+.super Ljava/lang/Object;
+.source "17JK"
+
+# interfaces
+.implements Ll/᩵֡ۡ;
+
+
+# instance fields
+.field public final ۗ:Ll/֨ۘ᩻;
+
+.field public ۘ:J
+
+.field public final ۠:Z
+
+.field public final ۤ:J
+
+.field public final ۧ:Ljava/util/Map;
+
+.field public ܺ:Ljava/io/IOException;
+
+.field public final ܽ:Ljava/lang/String;
+
+.field public final ᩴ:Ll/᩸֡ۡ;
+
+.field public ᩶:I
+
+.field public ᩷:J
+
+.field public ᩹:Z
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;ZJ[JLl/᩸֡ۡ;)V
+    .registers 12
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const-wide/16 v0, 0x0
+
+    iput-wide v0, p0, Ll/ۖ֡ۡ;->ۘ:J
+
+    iput-wide v0, p0, Ll/ۖ֡ۡ;->᩷:J
+
+    const/4 v2, 0x0
+
+    iput-boolean v2, p0, Ll/ۖ֡ۡ;->᩹:Z
+
+    new-instance v3, Ll/֨ۘ᩻;
+
+    invoke-direct {v3}, Ll/֨ۘ᩻;-><init>()V
+
+    iput-object v3, p0, Ll/ۖ֡ۡ;->ۗ:Ll/֨ۘ᩻;
+
+    iput v2, p0, Ll/ۖ֡ۡ;->᩶:I
+
+    if-eqz p1, :cond_6f
+
+    if-nez p2, :cond_2a
+
+    cmp-long v4, p3, v0
+
+    if-lez v4, :cond_1e
+
+    goto :goto_2a
+
+    :cond_1e
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string p2, "splitSize must be positive: "
+
+    invoke-static {p3, p4, p2}, Ll/ۢ᩸᩻;->֫(JLjava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_2a
+    :goto_2a
+    if-eqz p6, :cond_67
+
+    iput-object p1, p0, Ll/ۖ֡ۡ;->ܽ:Ljava/lang/String;
+
+    iput-boolean p2, p0, Ll/ۖ֡ۡ;->۠:Z
+
+    if-eqz p2, :cond_34
+
+    const-wide/16 p3, -0x1
+
+    :cond_34
+    iput-wide p3, p0, Ll/ۖ֡ۡ;->ۤ:J
+
+    iput-object p6, p0, Ll/ۖ֡ۡ;->ᩴ:Ll/᩸֡ۡ;
+
+    if-eqz p5, :cond_5c
+
+    array-length p1, p5
+
+    move-wide p2, v0
+
+    :goto_3c
+    if-ge v2, p1, :cond_59
+
+    aget-wide v3, p5, v2
+
+    cmp-long p4, v3, v0
+
+    if-ltz p4, :cond_4d
+
+    add-long/2addr p2, v3
+
+    iget-object p4, p0, Ll/ۖ֡ۡ;->ۗ:Ll/֨ۘ᩻;
+
+    invoke-virtual {p4, p2, p3}, Ll/֨ۘ᩻;->add(J)Z
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_3c
+
+    :cond_4d
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string p2, "Negative length: "
+
+    invoke-static {v3, v4, p2}, Ll/ۢ᩸᩻;->֫(JLjava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_59
+    iput-wide p2, p0, Ll/ۖ֡ۡ;->᩷:J
+
+    goto :goto_5f
+
+    :cond_5c
+    invoke-virtual {v3, v0, v1}, Ll/֨ۘ᩻;->add(J)Z
+
+    :goto_5f
+    new-instance p1, Ll/᩻֡ۡ;
+
+    invoke-direct {p1, p0}, Ll/᩻֡ۡ;-><init>(Ll/ۖ֡ۡ;)V
+
+    iput-object p1, p0, Ll/ۖ֡ۡ;->ۧ:Ljava/util/Map;
+
+    return-void
+
+    :cond_67
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string p2, "factory cannot be null"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_6f
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string p2, "name cannot be null"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method private ֨(J)I
+    .registers 11
+
+    iget v0, p0, Ll/ۖ֡ۡ;->᩶:I
+
+    iget-object v1, p0, Ll/ۖ֡ۡ;->ۗ:Ll/֨ۘ᩻;
+
+    invoke-virtual {v1}, Ll/֨ۘ᩻;->size()I
+
+    move-result v2
+
+    if-ltz v0, :cond_34
+
+    if-ge v0, v2, :cond_34
+
+    invoke-virtual {p0, v0}, Ll/ۖ֡ۡ;->֨(I)J
+
+    move-result-wide v3
+
+    invoke-virtual {p0, v0}, Ll/ۖ֡ۡ;->֫(I)J
+
+    move-result-wide v5
+
+    cmp-long v7, v3, p1
+
+    if-gtz v7, :cond_1d
+
+    cmp-long v3, p1, v5
+
+    if-gez v3, :cond_1d
+
+    return v0
+
+    :cond_1d
+    add-int/lit8 v0, v0, 0x1
+
+    if-ge v0, v2, :cond_34
+
+    invoke-virtual {p0, v0}, Ll/ۖ֡ۡ;->֨(I)J
+
+    move-result-wide v3
+
+    invoke-virtual {p0, v0}, Ll/ۖ֡ۡ;->֫(I)J
+
+    move-result-wide v5
+
+    cmp-long v7, v3, p1
+
+    if-gtz v7, :cond_34
+
+    cmp-long v3, p1, v5
+
+    if-gez v3, :cond_34
+
+    iput v0, p0, Ll/ۖ֡ۡ;->᩶:I
+
+    return v0
+
+    :cond_34
+    const/4 v0, 0x0
+
+    :goto_35
+    if-ge v0, v2, :cond_45
+
+    invoke-virtual {v1, v0}, Ll/֨ۘ᩻;->getLong(I)J
+
+    move-result-wide v3
+
+    cmp-long v5, p1, v3
+
+    if-gez v5, :cond_42
+
+    iput v0, p0, Ll/ۖ֡ۡ;->᩶:I
+
+    return v0
+
+    :cond_42
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_35
+
+    :cond_45
+    add-int/lit8 v2, v2, -0x1
+
+    iput v2, p0, Ll/ۖ֡ۡ;->᩶:I
+
+    return v2
+.end method
+
+.method public static ֫(Ljava/lang/String;JLl/᩸֡ۡ;)Ll/ۖ֡ۡ;
+    .registers 12
+
+    new-instance v7, Ll/ۖ֡ۡ;
+
+    const/4 v2, 0x0
+
+    const/4 v5, 0x0
+
+    move-object v0, v7
+
+    move-object v1, p0
+
+    move-wide v3, p1
+
+    move-object v6, p3
+
+    invoke-direct/range {v0 .. v6}, Ll/ۖ֡ۡ;-><init>(Ljava/lang/String;ZJ[JLl/᩸֡ۡ;)V
+
+    return-object v7
+.end method
+
+.method public static ֫(Ljava/lang/String;[JLl/᩸֡ۡ;)Ll/ۖ֡ۡ;
+    .registers 11
+
+    new-instance v7, Ll/ۖ֡ۡ;
+
+    const/4 v2, 0x1
+
+    const-wide/16 v3, -0x1
+
+    move-object v0, v7
+
+    move-object v1, p0
+
+    move-object v5, p1
+
+    move-object v6, p2
+
+    invoke-direct/range {v0 .. v6}, Ll/ۖ֡ۡ;-><init>(Ljava/lang/String;ZJ[JLl/᩸֡ۡ;)V
+
+    return-object v7
+.end method
+
+.method public static bridge synthetic ֫(Ll/ۖ֡ۡ;Ljava/io/IOException;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ۖ֡ۡ;->ܺ:Ljava/io/IOException;
+
+    return-void
+.end method
+
+.method private ۡ(I)Ll/᩵֡ۡ;
+    .registers 5
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    iget-object v1, p0, Ll/ۖ֡ۡ;->ۧ:Ljava/util/Map;
+
+    move-object v2, v1
+
+    check-cast v2, Ljava/util/LinkedHashMap;
+
+    invoke-virtual {v2, v0}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/᩵֡ۡ;
+
+    if-nez v0, :cond_43
+
+    iget-boolean v0, p0, Ll/ۖ֡ۡ;->᩹:Z
+
+    if-nez v0, :cond_3b
+
+    iget-object v0, p0, Ll/ۖ֡ۡ;->ᩴ:Ll/᩸֡ۡ;
+
+    invoke-interface {v0, p1}, Ll/᩸֡ۡ;->֨(I)Ll/᩵֡ۡ;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_2f
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p1
+
+    check-cast v1, Ljava/util/HashMap;
+
+    invoke-virtual {v1, p1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    iget-object p1, p0, Ll/ۖ֡ۡ;->ܺ:Ljava/io/IOException;
+
+    if-nez p1, :cond_2b
+
+    return-object v0
+
+    :cond_2b
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Ll/ۖ֡ۡ;->ܺ:Ljava/io/IOException;
+
+    throw p1
+
+    :cond_2f
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Failed to create fragment at index: "
+
+    invoke-static {p1, v1}, Ll/ܳܿ۟;->֫(ILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_3b
+    new-instance p1, Ljava/io/IOException;
+
+    const-string v0, "Closed"
+
+    invoke-direct {p1, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_43
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 5
+
+    iget-boolean v0, p0, Ll/ۖ֡ۡ;->᩹:Z
+
+    if-eqz v0, :cond_5
+
+    goto :goto_33
+
+    :cond_5
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ۖ֡ۡ;->᩹:Z
+
+    iget-object v0, p0, Ll/ۖ֡ۡ;->ۧ:Ljava/util/Map;
+
+    check-cast v0, Ljava/util/LinkedHashMap;
+
+    invoke-virtual {v0}, Ljava/util/LinkedHashMap;->values()Ljava/util/Collection;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    :goto_15
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_2e
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ll/᩵֡ۡ;
+
+    :try_start_21
+    invoke-interface {v3}, Ljava/io/Closeable;->close()V
+    :try_end_24
+    .catch Ljava/io/IOException; {:try_start_21 .. :try_end_24} :catch_25
+
+    goto :goto_15
+
+    :catch_25
+    move-exception v3
+
+    if-nez v2, :cond_2a
+
+    move-object v2, v3
+
+    goto :goto_15
+
+    :cond_2a
+    invoke-virtual {v2, v3}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    goto :goto_15
+
+    :cond_2e
+    invoke-virtual {v0}, Ljava/util/LinkedHashMap;->clear()V
+
+    if-nez v2, :cond_34
+
+    :goto_33
+    return-void
+
+    :cond_34
+    throw v2
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۖ֡ۡ;->ܽ:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final isClosed()Z
+    .registers 2
+
+    iget-boolean v0, p0, Ll/ۖ֡ۡ;->᩹:Z
+
+    return v0
+.end method
+
+.method public final length()J
+    .registers 3
+
+    iget-boolean v0, p0, Ll/ۖ֡ۡ;->᩹:Z
+
+    if-nez v0, :cond_7
+
+    iget-wide v0, p0, Ll/ۖ֡ۡ;->᩷:J
+
+    return-wide v0
+
+    :cond_7
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Closed"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final position()J
+    .registers 3
+
+    iget-boolean v0, p0, Ll/ۖ֡ۡ;->᩹:Z
+
+    if-nez v0, :cond_7
+
+    iget-wide v0, p0, Ll/ۖ֡ۡ;->ۘ:J
+
+    return-wide v0
+
+    :cond_7
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Closed"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final read([BII)I
+    .registers 14
+
+    iget-boolean v0, p0, Ll/ۖ֡ۡ;->᩹:Z
+
+    if-nez v0, :cond_a9
+
+    if-eqz p1, :cond_a1
+
+    if-ltz p2, :cond_9b
+
+    if-ltz p3, :cond_9b
+
+    add-int v0, p2, p3
+
+    array-length v1, p1
+
+    if-gt v0, v1, :cond_9b
+
+    const/4 v0, 0x0
+
+    if-nez p3, :cond_13
+
+    return v0
+
+    :cond_13
+    iget-wide v1, p0, Ll/ۖ֡ۡ;->ۘ:J
+
+    iget-wide v3, p0, Ll/ۖ֡ۡ;->᩷:J
+
+    cmp-long v5, v1, v3
+
+    if-nez v5, :cond_1c
+
+    goto :goto_7a
+
+    :cond_1c
+    if-gtz v5, :cond_7c
+
+    sub-long/2addr v3, v1
+
+    int-to-long v1, p3
+
+    invoke-static {v1, v2, v3, v4}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v1
+
+    long-to-int p3, v1
+
+    iget-wide v1, p0, Ll/ۖ֡ۡ;->ۘ:J
+
+    invoke-direct {p0, v1, v2}, Ll/ۖ֡ۡ;->֨(J)I
+
+    move-result v1
+
+    iget-object v2, p0, Ll/ۖ֡ۡ;->ۗ:Ll/֨ۘ᩻;
+
+    invoke-virtual {v2}, Ll/֨ۘ᩻;->size()I
+
+    move-result v2
+
+    :cond_31
+    :goto_31
+    if-ge v0, p3, :cond_77
+
+    invoke-virtual {p0, v1}, Ll/ۖ֡ۡ;->֨(I)J
+
+    move-result-wide v3
+
+    invoke-virtual {p0, v1}, Ll/ۖ֡ۡ;->֫(I)J
+
+    move-result-wide v5
+
+    iget-wide v7, p0, Ll/ۖ֡ۡ;->ۘ:J
+
+    sub-long/2addr v5, v7
+
+    const-wide/16 v7, 0x0
+
+    cmp-long v9, v5, v7
+
+    if-nez v9, :cond_4c
+
+    add-int/lit8 v1, v1, 0x1
+
+    if-lt v1, v2, :cond_49
+
+    goto :goto_77
+
+    :cond_49
+    iput v1, p0, Ll/ۖ֡ۡ;->᩶:I
+
+    goto :goto_31
+
+    :cond_4c
+    sub-int v7, p3, v0
+
+    int-to-long v7, v7
+
+    invoke-static {v7, v8, v5, v6}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v5
+
+    long-to-int v6, v5
+
+    invoke-direct {p0, v1}, Ll/ۖ֡ۡ;->ۡ(I)Ll/᩵֡ۡ;
+
+    move-result-object v5
+
+    iget-wide v7, p0, Ll/ۖ֡ۡ;->ۘ:J
+
+    sub-long/2addr v7, v3
+
+    invoke-interface {v5, v7, v8}, Ll/᩵֡ۡ;->seek(J)V
+
+    invoke-interface {v5, p1, p2, v6}, Ll/᩵֡ۡ;->read([BII)I
+
+    move-result v3
+
+    if-gtz v3, :cond_65
+
+    goto :goto_77
+
+    :cond_65
+    add-int/2addr v0, v3
+
+    add-int/2addr p2, v3
+
+    iget-wide v4, p0, Ll/ۖ֡ۡ;->ۘ:J
+
+    int-to-long v7, v3
+
+    add-long/2addr v4, v7
+
+    iput-wide v4, p0, Ll/ۖ֡ۡ;->ۘ:J
+
+    if-ne v3, v6, :cond_31
+
+    add-int/lit8 v1, v1, 0x1
+
+    if-lt v1, v2, :cond_74
+
+    goto :goto_77
+
+    :cond_74
+    iput v1, p0, Ll/ۖ֡ۡ;->᩶:I
+
+    goto :goto_31
+
+    :cond_77
+    :goto_77
+    if-lez v0, :cond_7a
+
+    return v0
+
+    :cond_7a
+    :goto_7a
+    const/4 p1, -0x1
+
+    return p1
+
+    :cond_7c
+    new-instance p1, Ljava/io/IOException;
+
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    const-string p3, "Invalid position: "
+
+    invoke-direct {p2, p3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-wide v0, p0, Ll/ۖ֡ۡ;->ۘ:J
+
+    invoke-virtual {p2, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string p3, " (exceeds length "
+
+    invoke-virtual {p2, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v0, p0, Ll/ۖ֡ۡ;->᩷:J
+
+    const-string p3, ")"
+
+    invoke-static {p2, v0, v1, p3}, Ll/ۤܰ۟;->֫(Ljava/lang/StringBuilder;JLjava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_9b
+    new-instance p1, Ljava/lang/IndexOutOfBoundsException;
+
+    invoke-direct {p1}, Ljava/lang/IndexOutOfBoundsException;-><init>()V
+
+    throw p1
+
+    :cond_a1
+    new-instance p1, Ljava/lang/NullPointerException;
+
+    const-string p2, "data is null"
+
+    invoke-direct {p1, p2}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_a9
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "Closed"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final seek(J)V
+    .registers 6
+
+    iget-boolean v0, p0, Ll/ۖ֡ۡ;->᩹:Z
+
+    if-nez v0, :cond_36
+
+    const-wide/16 v0, 0x0
+
+    cmp-long v2, p1, v0
+
+    if-ltz v2, :cond_2a
+
+    iget-wide v0, p0, Ll/ۖ֡ۡ;->᩷:J
+
+    cmp-long v2, p1, v0
+
+    if-gtz v2, :cond_13
+
+    iput-wide p1, p0, Ll/ۖ֡ۡ;->ۘ:J
+
+    return-void
+
+    :cond_13
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Cannot seek beyond total length: "
+
+    const-string v2, " > "
+
+    invoke-static {v1, v2, p1, p2}, Ll/ۤܿ֨;->֫(Ljava/lang/String;Ljava/lang/String;J)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    iget-wide v1, p0, Ll/ۖ֡ۡ;->᩷:J
+
+    invoke-virtual {p1, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_2a
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Negative position: "
+
+    invoke-static {p1, p2, v1}, Ll/ۢ᩸᩻;->֫(JLjava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_36
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "Closed"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final setLength(J)V
+    .registers 21
+
+    move-object/from16 v0, p0
+
+    move-wide/from16 v1, p1
+
+    iget-boolean v3, v0, Ll/ۖ֡ۡ;->᩹:Z
+
+    if-nez v3, :cond_109
+
+    iget-boolean v3, v0, Ll/ۖ֡ۡ;->۠:Z
+
+    if-nez v3, :cond_101
+
+    const-wide/16 v3, 0x0
+
+    cmp-long v5, v1, v3
+
+    if-ltz v5, :cond_f5
+
+    iget-wide v5, v0, Ll/ۖ֡ۡ;->᩷:J
+
+    cmp-long v7, v1, v5
+
+    if-nez v7, :cond_1a
+
+    goto/16 :goto_f4
+
+    :cond_1a
+    iget-object v8, v0, Ll/ۖ֡ۡ;->ۗ:Ll/֨ۘ᩻;
+
+    if-gez v7, :cond_8f
+
+    const/4 v5, 0x0
+
+    :goto_1f
+    invoke-virtual {v8}, Ll/֨ۘ᩻;->size()I
+
+    move-result v6
+
+    const/4 v7, -0x1
+
+    if-ge v5, v6, :cond_32
+
+    invoke-virtual {v8, v5}, Ll/֨ۘ᩻;->getLong(I)J
+
+    move-result-wide v9
+
+    cmp-long v6, v1, v9
+
+    if-gtz v6, :cond_2f
+
+    goto :goto_33
+
+    :cond_2f
+    add-int/lit8 v5, v5, 0x1
+
+    goto :goto_1f
+
+    :cond_32
+    const/4 v5, -0x1
+
+    :goto_33
+    if-eq v5, v7, :cond_83
+
+    invoke-virtual {v0, v5}, Ll/ۖ֡ۡ;->֨(I)J
+
+    move-result-wide v6
+
+    sub-long v6, v1, v6
+
+    invoke-direct {v0, v5}, Ll/ۖ֡ۡ;->ۡ(I)Ll/᩵֡ۡ;
+
+    move-result-object v9
+
+    invoke-interface {v9, v6, v7}, Ll/᩵֡ۡ;->setLength(J)V
+
+    invoke-virtual {v8, v5, v1, v2}, Ll/֨ۘ᩻;->set(IJ)J
+
+    invoke-virtual {v8}, Ll/֨ۘ᩻;->size()I
+
+    move-result v6
+
+    :goto_49
+    add-int/lit8 v6, v6, -0x1
+
+    if-le v6, v5, :cond_7c
+
+    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v7
+
+    iget-object v9, v0, Ll/ۖ֡ۡ;->ۧ:Ljava/util/Map;
+
+    move-object v10, v9
+
+    check-cast v10, Ljava/util/LinkedHashMap;
+
+    invoke-virtual {v10, v7}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v10
+
+    check-cast v10, Ll/᩵֡ۡ;
+
+    if-eqz v10, :cond_6a
+
+    invoke-interface {v10, v3, v4}, Ll/᩵֡ۡ;->setLength(J)V
+
+    check-cast v9, Ljava/util/HashMap;
+
+    invoke-virtual {v9, v7}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-interface {v10}, Ljava/io/Closeable;->close()V
+
+    goto :goto_78
+
+    :cond_6a
+    :try_start_6a
+    iget-object v7, v0, Ll/ۖ֡ۡ;->ᩴ:Ll/᩸֡ۡ;
+
+    invoke-interface {v7, v6}, Ll/᩸֡ۡ;->֨(I)Ll/᩵֡ۡ;
+
+    move-result-object v7
+
+    if-eqz v7, :cond_78
+
+    invoke-interface {v7, v3, v4}, Ll/᩵֡ۡ;->setLength(J)V
+
+    invoke-interface {v7}, Ljava/io/Closeable;->close()V
+    :try_end_78
+    .catch Ljava/io/IOException; {:try_start_6a .. :try_end_78} :catch_78
+
+    :catch_78
+    :cond_78
+    :goto_78
+    invoke-virtual {v8, v6}, Ll/֨ۘ᩻;->ۡ(I)J
+
+    goto :goto_49
+
+    :cond_7c
+    iget v3, v0, Ll/ۖ֡ۡ;->᩶:I
+
+    if-le v3, v5, :cond_ea
+
+    iput v5, v0, Ll/ۖ֡ۡ;->᩶:I
+
+    goto :goto_ea
+
+    :cond_83
+    new-instance v3, Ljava/lang/IllegalStateException;
+
+    const-string v4, "Cannot find fragment for new length: "
+
+    invoke-static {v1, v2, v4}, Ll/ۢ᩸᩻;->֫(JLjava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v3, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v3
+
+    :cond_8f
+    sub-long v5, v1, v5
+
+    invoke-virtual {v8}, Ll/֨ۘ᩻;->size()I
+
+    move-result v7
+
+    add-int/lit8 v7, v7, -0x1
+
+    invoke-virtual {v0, v7}, Ll/ۖ֡ۡ;->֨(I)J
+
+    move-result-wide v9
+
+    invoke-virtual {v0, v7}, Ll/ۖ֡ۡ;->֫(I)J
+
+    move-result-wide v11
+
+    sub-long v9, v11, v9
+
+    iget-wide v13, v0, Ll/ۖ֡ۡ;->ۤ:J
+
+    sub-long v15, v13, v9
+
+    cmp-long v17, v5, v15
+
+    if-gtz v17, :cond_b5
+
+    invoke-direct {v0, v7}, Ll/ۖ֡ۡ;->ۡ(I)Ll/᩵֡ۡ;
+
+    move-result-object v3
+
+    add-long/2addr v9, v5
+
+    invoke-interface {v3, v9, v10}, Ll/᩵֡ۡ;->setLength(J)V
+
+    invoke-virtual {v8, v7, v1, v2}, Ll/֨ۘ᩻;->set(IJ)J
+
+    goto :goto_ea
+
+    :cond_b5
+    cmp-long v9, v15, v3
+
+    if-lez v9, :cond_c5
+
+    invoke-direct {v0, v7}, Ll/ۖ֡ۡ;->ۡ(I)Ll/᩵֡ۡ;
+
+    move-result-object v9
+
+    invoke-interface {v9, v13, v14}, Ll/᩵֡ۡ;->setLength(J)V
+
+    add-long/2addr v11, v15
+
+    invoke-virtual {v8, v7, v11, v12}, Ll/֨ۘ᩻;->set(IJ)J
+
+    sub-long/2addr v5, v15
+
+    :cond_c5
+    :goto_c5
+    cmp-long v7, v5, v3
+
+    if-lez v7, :cond_ea
+
+    invoke-virtual {v8}, Ll/֨ۘ᩻;->size()I
+
+    move-result v7
+
+    add-int/lit8 v7, v7, -0x1
+
+    invoke-virtual {v8, v7}, Ll/֨ۘ᩻;->getLong(I)J
+
+    move-result-wide v9
+
+    invoke-static {v5, v6, v13, v14}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v11
+
+    add-long/2addr v9, v11
+
+    invoke-virtual {v8, v9, v10}, Ll/֨ۘ᩻;->add(J)Z
+
+    invoke-virtual {v8}, Ll/֨ۘ᩻;->size()I
+
+    move-result v7
+
+    add-int/lit8 v7, v7, -0x1
+
+    invoke-direct {v0, v7}, Ll/ۖ֡ۡ;->ۡ(I)Ll/᩵֡ۡ;
+
+    move-result-object v7
+
+    invoke-interface {v7, v11, v12}, Ll/᩵֡ۡ;->setLength(J)V
+
+    sub-long/2addr v5, v11
+
+    goto :goto_c5
+
+    :cond_ea
+    :goto_ea
+    iput-wide v1, v0, Ll/ۖ֡ۡ;->᩷:J
+
+    iget-wide v3, v0, Ll/ۖ֡ۡ;->ۘ:J
+
+    cmp-long v5, v3, v1
+
+    if-lez v5, :cond_f4
+
+    iput-wide v1, v0, Ll/ۖ֡ۡ;->ۘ:J
+
+    :cond_f4
+    :goto_f4
+    return-void
+
+    :cond_f5
+    new-instance v3, Ljava/io/IOException;
+
+    const-string v4, "Negative length: "
+
+    invoke-static {v1, v2, v4}, Ll/ۢ᩸᩻;->֫(JLjava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v3, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v3
+
+    :cond_101
+    new-instance v1, Ljava/io/IOException;
+
+    const-string v2, "Read only"
+
+    invoke-direct {v1, v2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_109
+    new-instance v1, Ljava/io/IOException;
+
+    const-string v2, "Closed"
+
+    invoke-direct {v1, v2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+.end method
+
+.method public final write([BII)V
+    .registers 13
+
+    iget-boolean v0, p0, Ll/ۖ֡ۡ;->᩹:Z
+
+    if-nez v0, :cond_c7
+
+    iget-boolean v0, p0, Ll/ۖ֡ۡ;->۠:Z
+
+    if-nez v0, :cond_bf
+
+    if-eqz p1, :cond_b7
+
+    if-ltz p2, :cond_b1
+
+    if-ltz p3, :cond_b1
+
+    add-int v0, p2, p3
+
+    array-length v1, p1
+
+    if-gt v0, v1, :cond_b1
+
+    if-nez p3, :cond_17
+
+    goto/16 :goto_b0
+
+    :cond_17
+    iget-wide v0, p0, Ll/ۖ֡ۡ;->ۘ:J
+
+    invoke-direct {p0, v0, v1}, Ll/ۖ֡ۡ;->֨(J)I
+
+    move-result v0
+
+    :goto_1d
+    invoke-virtual {p0, v0}, Ll/ۖ֡ۡ;->֨(I)J
+
+    move-result-wide v1
+
+    invoke-virtual {p0, v0}, Ll/ۖ֡ۡ;->֫(I)J
+
+    move-result-wide v3
+
+    iget-wide v5, p0, Ll/ۖ֡ۡ;->ۘ:J
+
+    sub-long/2addr v5, v1
+
+    sub-long/2addr v3, v1
+
+    iget-object v1, p0, Ll/ۖ֡ۡ;->ۗ:Ll/֨ۘ᩻;
+
+    invoke-virtual {v1}, Ll/֨ۘ᩻;->size()I
+
+    move-result v2
+
+    add-int/lit8 v2, v2, -0x1
+
+    if-ne v0, v2, :cond_3a
+
+    iget-wide v7, p0, Ll/ۖ֡ۡ;->ۤ:J
+
+    cmp-long v2, v3, v7
+
+    if-gez v2, :cond_3a
+
+    move-wide v3, v7
+
+    :cond_3a
+    int-to-long v7, p3
+
+    sub-long/2addr v3, v5
+
+    invoke-static {v7, v8, v3, v4}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v2
+
+    long-to-int v3, v2
+
+    if-gtz v3, :cond_60
+
+    add-int/lit8 v0, v0, 0x1
+
+    invoke-virtual {v1}, Ll/֨ۘ᩻;->size()I
+
+    move-result v2
+
+    if-ne v0, v2, :cond_5d
+
+    iget-wide v2, p0, Ll/ۖ֡ۡ;->ۘ:J
+
+    iget-wide v4, p0, Ll/ۖ֡ۡ;->᩷:J
+
+    cmp-long v6, v2, v4
+
+    if-nez v6, :cond_57
+
+    invoke-virtual {v1, v2, v3}, Ll/֨ۘ᩻;->add(J)Z
+
+    goto :goto_5d
+
+    :cond_57
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    invoke-direct {p1}, Ljava/lang/IllegalStateException;-><init>()V
+
+    throw p1
+
+    :cond_5d
+    :goto_5d
+    iput v0, p0, Ll/ۖ֡ۡ;->᩶:I
+
+    goto :goto_1d
+
+    :cond_60
+    invoke-direct {p0, v0}, Ll/ۖ֡ۡ;->ۡ(I)Ll/᩵֡ۡ;
+
+    move-result-object v2
+
+    invoke-interface {v2, v5, v6}, Ll/᩵֡ۡ;->seek(J)V
+
+    invoke-interface {v2, p1, p2, v3}, Ll/᩵֡ۡ;->write([BII)V
+
+    iget-wide v4, p0, Ll/ۖ֡ۡ;->ۘ:J
+
+    int-to-long v6, v3
+
+    add-long/2addr v4, v6
+
+    iput-wide v4, p0, Ll/ۖ֡ۡ;->ۘ:J
+
+    add-int/2addr p2, v3
+
+    sub-int/2addr p3, v3
+
+    iget-wide v2, p0, Ll/ۖ֡ۡ;->᩷:J
+
+    cmp-long v6, v4, v2
+
+    if-lez v6, :cond_90
+
+    iput-wide v4, p0, Ll/ۖ֡ۡ;->᩷:J
+
+    invoke-virtual {v1}, Ll/֨ۘ᩻;->size()I
+
+    move-result v2
+
+    add-int/lit8 v2, v2, -0x1
+
+    if-ne v0, v2, :cond_88
+
+    iget-wide v2, p0, Ll/ۖ֡ۡ;->ۘ:J
+
+    invoke-virtual {v1, v0, v2, v3}, Ll/֨ۘ᩻;->set(IJ)J
+
+    goto :goto_90
+
+    :cond_88
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string p2, "???"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_90
+    :goto_90
+    if-lez p3, :cond_b0
+
+    add-int/lit8 v0, v0, 0x1
+
+    invoke-virtual {v1}, Ll/֨ۘ᩻;->size()I
+
+    move-result v2
+
+    if-ne v0, v2, :cond_ac
+
+    iget-wide v2, p0, Ll/ۖ֡ۡ;->ۘ:J
+
+    iget-wide v4, p0, Ll/ۖ֡ۡ;->᩷:J
+
+    cmp-long v6, v2, v4
+
+    if-nez v6, :cond_a6
+
+    invoke-virtual {v1, v2, v3}, Ll/֨ۘ᩻;->add(J)Z
+
+    goto :goto_ac
+
+    :cond_a6
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    invoke-direct {p1}, Ljava/lang/IllegalStateException;-><init>()V
+
+    throw p1
+
+    :cond_ac
+    :goto_ac
+    iput v0, p0, Ll/ۖ֡ۡ;->᩶:I
+
+    goto/16 :goto_1d
+
+    :cond_b0
+    :goto_b0
+    return-void
+
+    :cond_b1
+    new-instance p1, Ljava/lang/IndexOutOfBoundsException;
+
+    invoke-direct {p1}, Ljava/lang/IndexOutOfBoundsException;-><init>()V
+
+    throw p1
+
+    :cond_b7
+    new-instance p1, Ljava/lang/NullPointerException;
+
+    const-string p2, "data is null"
+
+    invoke-direct {p1, p2}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_bf
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "Read only"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_c7
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "Closed"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֨(I)J
+    .registers 6
+
+    iget-object v0, p0, Ll/ۖ֡ۡ;->ۗ:Ll/֨ۘ᩻;
+
+    if-ltz p1, :cond_16
+
+    invoke-virtual {v0}, Ll/֨ۘ᩻;->size()I
+
+    move-result v1
+
+    if-ge p1, v1, :cond_16
+
+    if-nez p1, :cond_f
+
+    const-wide/16 v0, 0x0
+
+    return-wide v0
+
+    :cond_f
+    add-int/lit8 p1, p1, -0x1
+
+    invoke-virtual {v0, p1}, Ll/֨ۘ᩻;->getLong(I)J
+
+    move-result-wide v0
+
+    return-wide v0
+
+    :cond_16
+    new-instance v1, Ljava/lang/IndexOutOfBoundsException;
+
+    const-string v2, "Fragment index out of bounds: index = "
+
+    const-string v3, ", size = "
+
+    invoke-static {p1, v2, v3}, Ll/᩸ۢ۬;->֫(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    invoke-virtual {v0}, Ll/֨ۘ᩻;->size()I
+
+    move-result v0
+
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v1, p1}, Ljava/lang/IndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+.end method
+
+.method public final ֨(JJ)Ll/᩵֡ۡ;
+    .registers 12
+
+    new-instance v6, Ll/֨֡ۡ;
+
+    invoke-virtual {p0}, Ll/ۖ֡ۡ;->ۢ()Ll/᩵֡ۡ;
+
+    move-result-object v1
+
+    move-object v0, v6
+
+    move-wide v2, p1
+
+    move-wide v4, p3
+
+    invoke-direct/range {v0 .. v5}, Ll/֨֡ۡ;-><init>(Ll/᩵֡ۡ;JJ)V
+
+    return-object v6
+.end method
+
+.method public final ֫(I)J
+    .registers 6
+
+    iget-object v0, p0, Ll/ۖ֡ۡ;->ۗ:Ll/֨ۘ᩻;
+
+    if-ltz p1, :cond_f
+
+    invoke-virtual {v0}, Ll/֨ۘ᩻;->size()I
+
+    move-result v1
+
+    if-ge p1, v1, :cond_f
+
+    invoke-virtual {v0, p1}, Ll/֨ۘ᩻;->getLong(I)J
+
+    move-result-wide v0
+
+    return-wide v0
+
+    :cond_f
+    new-instance v1, Ljava/lang/IndexOutOfBoundsException;
+
+    const-string v2, "Fragment index out of bounds: index = "
+
+    const-string v3, ", size = "
+
+    invoke-static {p1, v2, v3}, Ll/᩸ۢ۬;->֫(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    invoke-virtual {v0}, Ll/֨ۘ᩻;->size()I
+
+    move-result v0
+
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v1, p1}, Ljava/lang/IndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+.end method
+
+.method public final ֫()V
+    .registers 7
+
+    iget-boolean v0, p0, Ll/ۖ֡ۡ;->᩹:Z
+
+    if-nez v0, :cond_7e
+
+    iget-wide v0, p0, Ll/ۖ֡ۡ;->ۘ:J
+
+    iget-wide v2, p0, Ll/ۖ֡ۡ;->᩷:J
+
+    cmp-long v4, v0, v2
+
+    if-nez v4, :cond_5e
+
+    iget-object v0, p0, Ll/ۖ֡ۡ;->ۗ:Ll/֨ۘ᩻;
+
+    invoke-virtual {v0}, Ll/֨ۘ᩻;->size()I
+
+    move-result v1
+
+    add-int/lit8 v2, v1, -0x1
+
+    if-ltz v2, :cond_45
+
+    invoke-virtual {v0}, Ll/֨ۘ᩻;->size()I
+
+    move-result v3
+
+    if-ge v2, v3, :cond_45
+
+    if-nez v2, :cond_24
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Ll/֨ۘ᩻;->getLong(I)J
+
+    move-result-wide v1
+
+    goto :goto_30
+
+    :cond_24
+    invoke-virtual {v0, v2}, Ll/֨ۘ᩻;->getLong(I)J
+
+    move-result-wide v2
+
+    add-int/lit8 v1, v1, -0x2
+
+    invoke-virtual {v0, v1}, Ll/֨ۘ᩻;->getLong(I)J
+
+    move-result-wide v4
+
+    sub-long v1, v2, v4
+
+    :goto_30
+    const-wide/16 v3, 0x0
+
+    cmp-long v5, v1, v3
+
+    if-nez v5, :cond_37
+
+    return-void
+
+    :cond_37
+    iget-wide v1, p0, Ll/ۖ֡ۡ;->ۘ:J
+
+    invoke-virtual {v0, v1, v2}, Ll/֨ۘ᩻;->add(J)Z
+
+    invoke-virtual {v0}, Ll/֨ۘ᩻;->size()I
+
+    move-result v0
+
+    add-int/lit8 v0, v0, -0x1
+
+    iput v0, p0, Ll/ۖ֡ۡ;->᩶:I
+
+    return-void
+
+    :cond_45
+    new-instance v1, Ljava/lang/IndexOutOfBoundsException;
+
+    const-string v3, "Fragment index out of bounds: index = "
+
+    const-string v4, ", size = "
+
+    invoke-static {v2, v3, v4}, Ll/᩸ۢ۬;->֫(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    invoke-virtual {v0}, Ll/֨ۘ᩻;->size()I
+
+    move-result v0
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {v1, v0}, Ljava/lang/IndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_5e
+    new-instance v0, Ljava/io/IOException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "Can only break at the end: pos="
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-wide v2, p0, Ll/ۖ֡ۡ;->ۘ:J
+
+    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v2, ", totalLength="
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v2, p0, Ll/ۖ֡ۡ;->᩷:J
+
+    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_7e
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Closed"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final ֫(ILl/᩵֡ۡ;)V
+    .registers 6
+
+    iget-object v0, p0, Ll/ۖ֡ۡ;->ۗ:Ll/֨ۘ᩻;
+
+    if-ltz p1, :cond_30
+
+    invoke-virtual {v0}, Ll/֨ۘ᩻;->size()I
+
+    move-result v1
+
+    if-ge p1, v1, :cond_30
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p1
+
+    iget-object v0, p0, Ll/ۖ֡ۡ;->ۧ:Ljava/util/Map;
+
+    check-cast v0, Ljava/util/HashMap;
+
+    invoke-virtual {v0, p1}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_2a
+
+    invoke-interface {p2}, Ll/᩵֡ۡ;->isClosed()Z
+
+    move-result v1
+
+    if-nez v1, :cond_22
+
+    invoke-virtual {v0, p1, p2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+
+    :cond_22
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string p2, "Data is closed"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_2a
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    invoke-direct {p1}, Ljava/lang/IllegalStateException;-><init>()V
+
+    throw p1
+
+    :cond_30
+    new-instance p2, Ljava/lang/IndexOutOfBoundsException;
+
+    const-string v1, "index = "
+
+    const-string v2, ", size = "
+
+    invoke-static {p1, v1, v2}, Ll/᩸ۢ۬;->֫(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    invoke-virtual {v0}, Ll/֨ۘ᩻;->size()I
+
+    move-result v0
+
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p2, p1}, Ljava/lang/IndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
+
+    throw p2
+.end method
+
+.method public final synthetic ֫ۡ()Ljava/nio/channels/FileChannel;
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final ۡ(JJ)Ll/᩵֡ۡ;
+    .registers 12
+
+    new-instance v6, Ll/֨֡ۡ;
+
+    move-object v0, v6
+
+    move-object v1, p0
+
+    move-wide v2, p1
+
+    move-wide v4, p3
+
+    invoke-direct/range {v0 .. v5}, Ll/֨֡ۡ;-><init>(Ll/᩵֡ۡ;JJ)V
+
+    return-object v6
+.end method
+
+.method public final ۢ()Ll/᩵֡ۡ;
+    .registers 9
+
+    iget-boolean v0, p0, Ll/ۖ֡ۡ;->۠:Z
+
+    if-eqz v0, :cond_25
+
+    new-instance v0, Ll/ۖ֡ۡ;
+
+    const/4 v6, 0x0
+
+    iget-object v7, p0, Ll/ۖ֡ۡ;->ᩴ:Ll/᩸֡ۡ;
+
+    iget-object v2, p0, Ll/ۖ֡ۡ;->ܽ:Ljava/lang/String;
+
+    const/4 v3, 0x1
+
+    const-wide/16 v4, -0x1
+
+    move-object v1, v0
+
+    invoke-direct/range {v1 .. v7}, Ll/ۖ֡ۡ;-><init>(Ljava/lang/String;ZJ[JLl/᩸֡ۡ;)V
+
+    iget-object v1, v0, Ll/ۖ֡ۡ;->ۗ:Ll/֨ۘ᩻;
+
+    invoke-virtual {v1}, Ll/֨ۘ᩻;->clear()V
+
+    iget-object v2, p0, Ll/ۖ֡ۡ;->ۗ:Ll/֨ۘ᩻;
+
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    move-result v3
+
+    invoke-interface {v1, v3, v2}, Ll/ᩴۘ᩻;->֫(ILl/ᩴۘ᩻;)Z
+
+    iget-wide v1, p0, Ll/ۖ֡ۡ;->᩷:J
+
+    iput-wide v1, v0, Ll/ۖ֡ۡ;->᩷:J
+
+    return-object v0
+
+    :cond_25
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Unsupported"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final ۬()V
+    .registers 3
+
+    iget-boolean v0, p0, Ll/ۖ֡ۡ;->᩹:Z
+
+    if-nez v0, :cond_21
+
+    iget-object v0, p0, Ll/ۖ֡ۡ;->ۧ:Ljava/util/Map;
+
+    check-cast v0, Ljava/util/LinkedHashMap;
+
+    invoke-virtual {v0}, Ljava/util/LinkedHashMap;->values()Ljava/util/Collection;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :goto_10
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_20
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/᩵֡ۡ;
+
+    invoke-interface {v1}, Ll/᩵֡ۡ;->۬()V
+
+    goto :goto_10
+
+    :cond_20
+    return-void
+
+    :cond_21
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Closed"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final synthetic ܿۡ()Z
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method

@@ -1,0 +1,38 @@
+.class public final synthetic Ll/ۢ֨ۜ;
+.super Ljava/lang/Object;
+.source "K3OA"
+
+# interfaces
+.implements Ljava/util/function/Supplier;
+
+
+# instance fields
+.field public final synthetic ᩹:I
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Ll/ۢ֨ۜ;->᩹:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final get()Ljava/lang/Object;
+    .registers 3
+
+    iget v0, p0, Ll/ۢ֨ۜ;->᩹:I
+
+    const-string v1, "wr.pool:size="
+
+    invoke-static {v0, v1}, Ll/ܳܿ۟;->֫(ILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

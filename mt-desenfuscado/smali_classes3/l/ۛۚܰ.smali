@@ -1,0 +1,82 @@
+.class public final Ll/ۛۚܰ;
+.super Ljava/lang/Object;
+.source "M1ME"
+
+# interfaces
+.implements Ll/ۚۚܰ;
+
+
+# instance fields
+.field public final ֫:I
+
+
+# direct methods
+.method public constructor <init>(I)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Ll/ۛۚܰ;->֫:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 4
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_4
+
+    return v0
+
+    :cond_4
+    if-eqz p1, :cond_f
+
+    const-class v1, Ll/ۛۚܰ;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object p1
+
+    if-ne v1, p1, :cond_f
+
+    return v0
+
+    :cond_f
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final hashCode()I
+    .registers 2
+
+    const-class v0, Ll/ۛۚܰ;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final ֨()I
+    .registers 2
+
+    iget v0, p0, Ll/ۛۚܰ;->֫:I
+
+    return v0
+.end method
+
+.method public final ֫()I
+    .registers 2
+
+    iget v0, p0, Ll/ۛۚܰ;->֫:I
+
+    add-int/lit8 v0, v0, 0x1
+
+    return v0
+.end method

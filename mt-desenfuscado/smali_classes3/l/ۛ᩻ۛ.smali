@@ -1,0 +1,36 @@
+.class public final synthetic Ll/ۛ᩻ۛ;
+.super Ljava/lang/Object;
+.source "24FJ"
+
+# interfaces
+.implements Ljava/util/function/ToIntFunction;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/᩶᩻ۛ;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/᩶᩻ۛ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۛ᩻ۛ;->᩹:Ll/᩶᩻ۛ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final applyAsInt(Ljava/lang/Object;)I
+    .registers 2
+
+    check-cast p1, Ll/ᩴ᩻ۛ;
+
+    iget-object p1, p0, Ll/ۛ᩻ۛ;->᩹:Ll/᩶᩻ۛ;
+
+    iget-char p1, p1, Ll/᩶᩻ۛ;->֨:C
+
+    return p1
+.end method

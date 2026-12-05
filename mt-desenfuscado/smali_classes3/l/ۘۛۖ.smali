@@ -1,0 +1,148 @@
+.class public final Ll/ۘۛۖ;
+.super Ll/᩺ۛۖ;
+.source "A9XQ"
+
+
+# instance fields
+.field public ᩸֫:[Ll/ܺۗۖ;
+
+.field public final ᩻֫:B
+
+
+# direct methods
+.method public constructor <init>(Ll/ܿۖۖ;B)V
+    .registers 3
+
+    invoke-direct {p0, p1}, Ll/᩺ۛۖ;-><init>(Ll/ܿۖۖ;)V
+
+    iput-byte p2, p0, Ll/ۘۛۖ;->᩻֫:B
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨(I[B)I
+    .registers 10
+
+    invoke-static {p1, p2}, Ll/᩶᩹ۖ;->֫(I[B)I
+
+    move-result v0
+
+    const/16 v1, 0x9
+
+    if-ne v0, v1, :cond_55
+
+    add-int/lit8 v0, p1, 0x2
+
+    invoke-static {v0, p2}, Ll/᩶᩹ۖ;->֫(I[B)I
+
+    move-result v0
+
+    invoke-virtual {p0}, Ll/᩸ۛۖ;->᩵֫()I
+
+    move-result v1
+
+    add-int/2addr v1, v0
+
+    add-int/lit8 v0, p1, 0x4
+
+    invoke-static {v0, p2}, Ll/᩶᩹ۖ;->֨(I[B)I
+
+    move-result v0
+
+    add-int/lit8 v2, p1, 0x8
+
+    new-instance v3, Ljava/util/ArrayList;
+
+    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
+
+    :cond_20
+    iget-byte v4, p0, Ll/ۘۛۖ;->᩻֫:B
+
+    const/4 v5, 0x3
+
+    if-ne v4, v5, :cond_30
+
+    new-instance v4, Ll/۫ۚۖ;
+
+    invoke-virtual {p0}, Ll/᩸ۛۖ;->ۡ֫()Ll/ܿۖۖ;
+
+    move-result-object v5
+
+    const/4 v6, 0x1
+
+    invoke-direct {v4, v5, v6}, Ll/۫ۚۖ;-><init>(Ll/ܿۖۖ;Z)V
+
+    goto :goto_31
+
+    :cond_30
+    const/4 v4, 0x0
+
+    :goto_31
+    if-nez v4, :cond_34
+
+    goto :goto_45
+
+    :cond_34
+    invoke-virtual {v4, v2, v0, p2}, Ll/۫ۚۖ;->֫(II[B)I
+
+    invoke-virtual {v3, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    invoke-virtual {v4}, Ll/۫ۚۖ;->᩵()I
+
+    move-result v4
+
+    if-lez v4, :cond_45
+
+    add-int/2addr v2, v4
+
+    add-int v4, v1, v0
+
+    if-lt v2, v4, :cond_20
+
+    :cond_45
+    :goto_45
+    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
+
+    move-result p2
+
+    new-array p2, p2, [Ll/ܺۗۖ;
+
+    invoke-virtual {v3, p2}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, [Ll/ܺۗۖ;
+
+    iput-object p2, p0, Ll/ۘۛۖ;->᩸֫:[Ll/ܺۗۖ;
+
+    sub-int/2addr v2, p1
+
+    return v2
+
+    :cond_55
+    new-instance p1, Ll/ۧ᩺ۖ;
+
+    const-string p2, "Expected structureSize = 9"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ۟(I[B)I
+    .registers 3
+
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final ᩸֫()[Ll/ܺۗۖ;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۘۛۖ;->᩸֫:[Ll/ܺۗۖ;
+
+    return-object v0
+.end method

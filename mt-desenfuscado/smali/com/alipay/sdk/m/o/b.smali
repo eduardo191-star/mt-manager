@@ -1,0 +1,2030 @@
+.class public final Lcom/alipay/sdk/m/o/b;
+.super Ljava/lang/Object;
+.source "N673"
+
+
+# static fields
+.field public static final A0:Ljava/lang/String; = "start_trans"
+
+.field public static final B0:Ljava/lang/String; = "up_before_pay"
+
+.field public static final C0:Ljava/lang/String; = "lck_k"
+
+.field public static final D0:Ljava/lang/String; = "use_sc_lck_a"
+
+.field public static final E0:Ljava/lang/String; = "utdid_factor"
+
+.field public static final F0:Ljava/lang/String; = "cfg_max_time"
+
+.field public static final G0:Ljava/lang/String; = "get_oa_id"
+
+.field public static final H0:Ljava/lang/String; = "notifyFailApp"
+
+.field public static final I0:Ljava/lang/String; = "startactivity_in_ui_thread"
+
+.field public static final J0:Ljava/lang/String; = "optimize_trans_activity_degrade"
+
+.field public static final K0:Ljava/lang/String; = "register_app_degrade_2"
+
+.field public static final L0:Ljava/lang/String; = "sdk_pre_heat"
+
+.field public static final M:Ljava/lang/String; = "DynCon"
+
+.field public static final M0:Ljava/lang/String; = "external_sdk_data_degrade"
+
+.field public static final N:I = 0x2710
+
+.field public static final N0:Ljava/lang/String; = "local_web_pay"
+
+.field public static final O:Ljava/lang/String; = "https://h5.m.taobao.com/mlapp/olist.html"
+
+.field public static final O0:Ljava/lang/String; = "degrade_web_ua_version"
+
+.field public static final P:I = 0xa
+
+.field public static final P0:Ljava/lang/String; = "intercept_batch"
+
+.field public static final Q:Z = true
+
+.field public static final Q0:Ljava/lang/String; = "debug_upgrade_warn"
+
+.field public static final R:Z = false
+
+.field public static final R0:Ljava/lang/String; = "fetch_config_when_register_app"
+
+.field public static final S:Z = true
+
+.field public static final S0:Ljava/lang/String; = "gray_log_print_performance"
+
+.field public static final T:Z = true
+
+.field public static final T0:Ljava/lang/String; = "enable_china_mobile_bridge_mode"
+
+.field public static final U:Z = false
+
+.field public static final U0:Ljava/lang/String; = "bind_with_startActivity"
+
+.field public static final V:Z = true
+
+.field public static final V0:Ljava/lang/String; = "enableStartActivityFallback"
+
+.field public static final W:Z = false
+
+.field public static final W0:Ljava/lang/String; = "enableBindExFallback"
+
+.field public static final X:Z = false
+
+.field public static final X0:Ljava/lang/String; = "degrade_exit_local_web_pay_on_back"
+
+.field public static final Y:Z = false
+
+.field public static Y0:Lcom/alipay/sdk/m/o/b; = null
+
+.field public static final Z:Z = true
+
+.field public static final a0:Ljava/lang/String; = ""
+
+.field public static final b0:Z = false
+
+.field public static final c0:Z = false
+
+.field public static final d0:I = 0x3e8
+
+.field public static final e0:Z = true
+
+.field public static final f0:Ljava/lang/String; = ""
+
+.field public static final g0:Z = false
+
+.field public static final h0:Z = false
+
+.field public static final i0:I = 0x3e8
+
+.field public static final j0:I = 0x4e20
+
+.field public static final k0:Z = false
+
+.field public static final l0:Z = false
+
+.field public static final m0:Ljava/lang/String; = "alipay_cashier_dynamic_config"
+
+.field public static final n0:Ljava/lang/String; = "timeout"
+
+.field public static final o0:Ljava/lang/String; = "h5_port_degrade"
+
+.field public static final p0:Ljava/lang/String; = "st_sdk_config"
+
+.field public static final q0:Ljava/lang/String; = "tbreturl"
+
+.field public static final r0:Ljava/lang/String; = "launchAppSwitch"
+
+.field public static final s0:Ljava/lang/String; = "configQueryInterval"
+
+.field public static final t0:Ljava/lang/String; = "deg_log_mcgw"
+
+.field public static final u0:Ljava/lang/String; = "deg_start_srv_first"
+
+.field public static final v0:Ljava/lang/String; = "prev_jump_dual"
+
+.field public static final w0:Ljava/lang/String; = "bind_use_imp"
+
+.field public static final x0:Ljava/lang/String; = "bind_use_allow_activity_starts"
+
+.field public static final y0:Ljava/lang/String; = "retry_bnd_once"
+
+.field public static final z0:Ljava/lang/String; = "skip_trans"
+
+
+# instance fields
+.field public A:Ljava/lang/Boolean;
+
+.field public B:Ljava/lang/Boolean;
+
+.field public C:Ljava/lang/Boolean;
+
+.field public D:Lcom/alipay/sdk/m/o/a;
+
+.field public E:Ljava/lang/Boolean;
+
+.field public F:Ljava/lang/Boolean;
+
+.field public G:Ljava/lang/Boolean;
+
+.field public H:Z
+
+.field public I:Lorg/json/JSONObject;
+
+.field public J:Z
+
+.field public K:Ljava/util/List;
+
+.field public L:I
+
+.field public a:I
+
+.field public b:Z
+
+.field public c:Ljava/lang/String;
+
+.field public d:I
+
+.field public e:Z
+
+.field public f:Z
+
+.field public g:Z
+
+.field public h:Z
+
+.field public i:Z
+
+.field public j:Z
+
+.field public k:Z
+
+.field public l:Z
+
+.field public m:Z
+
+.field public n:Z
+
+.field public o:Z
+
+.field public p:Z
+
+.field public q:Ljava/lang/String;
+
+.field public r:Ljava/lang/String;
+
+.field public s:Z
+
+.field public t:Z
+
+.field public u:Z
+
+.field public v:I
+
+.field public w:Z
+
+.field public x:Ljava/lang/Boolean;
+
+.field public y:Ljava/lang/Boolean;
+
+.field public z:Ljava/lang/Boolean;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 5
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/16 v0, 0x2710
+
+    iput v0, p0, Lcom/alipay/sdk/m/o/b;->a:I
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->b:Z
+
+    const-string v1, "https://h5.m.taobao.com/mlapp/olist.html"
+
+    iput-object v1, p0, Lcom/alipay/sdk/m/o/b;->c:Ljava/lang/String;
+
+    const/16 v1, 0xa
+
+    iput v1, p0, Lcom/alipay/sdk/m/o/b;->d:I
+
+    const/4 v1, 0x1
+
+    iput-boolean v1, p0, Lcom/alipay/sdk/m/o/b;->e:Z
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->f:Z
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->g:Z
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->h:Z
+
+    iput-boolean v1, p0, Lcom/alipay/sdk/m/o/b;->i:Z
+
+    iput-boolean v1, p0, Lcom/alipay/sdk/m/o/b;->j:Z
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->k:Z
+
+    iput-boolean v1, p0, Lcom/alipay/sdk/m/o/b;->l:Z
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->m:Z
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->n:Z
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->o:Z
+
+    iput-boolean v1, p0, Lcom/alipay/sdk/m/o/b;->p:Z
+
+    const-string v2, ""
+
+    iput-object v2, p0, Lcom/alipay/sdk/m/o/b;->q:Ljava/lang/String;
+
+    iput-object v2, p0, Lcom/alipay/sdk/m/o/b;->r:Ljava/lang/String;
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->s:Z
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->t:Z
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->u:Z
+
+    const/16 v2, 0x3e8
+
+    iput v2, p0, Lcom/alipay/sdk/m/o/b;->v:I
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->w:Z
+
+    const/4 v2, 0x0
+
+    iput-object v2, p0, Lcom/alipay/sdk/m/o/b;->x:Ljava/lang/Boolean;
+
+    iput-object v2, p0, Lcom/alipay/sdk/m/o/b;->y:Ljava/lang/Boolean;
+
+    iput-object v2, p0, Lcom/alipay/sdk/m/o/b;->z:Ljava/lang/Boolean;
+
+    iput-object v2, p0, Lcom/alipay/sdk/m/o/b;->A:Ljava/lang/Boolean;
+
+    iput-object v2, p0, Lcom/alipay/sdk/m/o/b;->B:Ljava/lang/Boolean;
+
+    iput-object v2, p0, Lcom/alipay/sdk/m/o/b;->C:Ljava/lang/Boolean;
+
+    new-instance v3, Lcom/alipay/sdk/m/o/a;
+
+    invoke-direct {v3}, Lcom/alipay/sdk/m/o/a;-><init>()V
+
+    iput-object v3, p0, Lcom/alipay/sdk/m/o/b;->D:Lcom/alipay/sdk/m/o/a;
+
+    sget-object v3, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    iput-object v3, p0, Lcom/alipay/sdk/m/o/b;->E:Ljava/lang/Boolean;
+
+    iput-object v3, p0, Lcom/alipay/sdk/m/o/b;->F:Ljava/lang/Boolean;
+
+    iput-object v3, p0, Lcom/alipay/sdk/m/o/b;->G:Ljava/lang/Boolean;
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->H:Z
+
+    iput-boolean v1, p0, Lcom/alipay/sdk/m/o/b;->J:Z
+
+    iput-object v2, p0, Lcom/alipay/sdk/m/o/b;->K:Ljava/util/List;
+
+    const/4 v0, -0x1
+
+    iput v0, p0, Lcom/alipay/sdk/m/o/b;->L:I
+
+    return-void
+.end method
+
+.method public static synthetic a(Lcom/alipay/sdk/m/o/b;Lcom/alipay/sdk/m/w/a;)V
+    .registers 2
+
+    invoke-virtual {p0, p1}, Lcom/alipay/sdk/m/o/b;->j(Lcom/alipay/sdk/m/w/a;)V
+
+    return-void
+.end method
+
+.method public static synthetic a(Lcom/alipay/sdk/m/o/b;Lcom/alipay/sdk/m/w/a;Ljava/lang/String;)V
+    .registers 3
+
+    invoke-virtual {p0, p1, p2}, Lcom/alipay/sdk/m/o/b;->a(Lcom/alipay/sdk/m/w/a;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public static i()Lcom/alipay/sdk/m/o/b;
+    .registers 1
+
+    sget-object v0, Lcom/alipay/sdk/m/o/b;->Y0:Lcom/alipay/sdk/m/o/b;
+
+    if-nez v0, :cond_e
+
+    new-instance v0, Lcom/alipay/sdk/m/o/b;
+
+    invoke-direct {v0}, Lcom/alipay/sdk/m/o/b;-><init>()V
+
+    sput-object v0, Lcom/alipay/sdk/m/o/b;->Y0:Lcom/alipay/sdk/m/o/b;
+
+    invoke-virtual {v0}, Lcom/alipay/sdk/m/o/b;->u()V
+
+    :cond_e
+    sget-object v0, Lcom/alipay/sdk/m/o/b;->Y0:Lcom/alipay/sdk/m/o/b;
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public A()Z
+    .registers 2
+
+    iget-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->b:Z
+
+    return v0
+.end method
+
+.method public B()Z
+    .registers 2
+
+    iget-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->f:Z
+
+    return v0
+.end method
+
+.method public C()Z
+    .registers 2
+
+    iget-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->o:Z
+
+    return v0
+.end method
+
+.method public final D()Lorg/json/JSONObject;
+    .registers 4
+
+    new-instance v0, Lorg/json/JSONObject;
+
+    invoke-direct {v0}, Lorg/json/JSONObject;-><init>()V
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->l()I
+
+    move-result v1
+
+    const-string v2, "timeout"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;I)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->A()Z
+
+    move-result v1
+
+    const-string v2, "h5_port_degrade"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->s()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "tbreturl"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->e()I
+
+    move-result v1
+
+    const-string v2, "configQueryInterval"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;I)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->m()Ljava/util/List;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lcom/alipay/sdk/m/o/b$b;->a(Ljava/util/List;)Lorg/json/JSONArray;
+
+    move-result-object v1
+
+    const-string v2, "launchAppSwitch"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->j()Z
+
+    move-result v1
+
+    const-string v2, "intercept_batch"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->g()Z
+
+    move-result v1
+
+    const-string v2, "deg_log_mcgw"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->h()Z
+
+    move-result v1
+
+    const-string v2, "deg_start_srv_first"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->o()Z
+
+    move-result v1
+
+    const-string v2, "prev_jump_dual"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->c()Z
+
+    move-result v1
+
+    const-string v2, "bind_use_imp"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->b()Z
+
+    move-result v1
+
+    const-string v2, "bind_use_allow_activity_starts"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->p()Z
+
+    move-result v1
+
+    const-string v2, "retry_bnd_once"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->r()Z
+
+    move-result v1
+
+    const-string v2, "skip_trans"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->C()Z
+
+    move-result v1
+
+    const-string v2, "start_trans"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->t()Z
+
+    move-result v1
+
+    const-string v2, "up_before_pay"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->q()Z
+
+    move-result v1
+
+    const-string v2, "use_sc_lck_a"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->k()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "lck_k"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->d()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "bind_with_startActivity"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->f()I
+
+    move-result v1
+
+    const-string v2, "cfg_max_time"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;I)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->z()Z
+
+    move-result v1
+
+    const-string v2, "get_oa_id"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->x()Z
+
+    move-result v1
+
+    const-string v2, "notifyFailApp"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->y()Z
+
+    move-result v1
+
+    const-string v2, "enableStartActivityFallback"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->w()Z
+
+    move-result v1
+
+    const-string v2, "enableBindExFallback"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->B()Z
+
+    move-result v1
+
+    const-string v2, "startactivity_in_ui_thread"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->a()Lorg/json/JSONObject;
+
+    move-result-object v1
+
+    const-string v2, "ap_args"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+
+    iget-object v1, p0, Lcom/alipay/sdk/m/o/b;->x:Ljava/lang/Boolean;
+
+    const-string v2, "optimize_trans_activity_degrade"
+
+    invoke-static {v0, v2, v1}, Lcom/alipay/sdk/m/y/f;->a(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Boolean;)V
+
+    iget-object v1, p0, Lcom/alipay/sdk/m/o/b;->y:Ljava/lang/Boolean;
+
+    const-string v2, "register_app_degrade_2"
+
+    invoke-static {v0, v2, v1}, Lcom/alipay/sdk/m/y/f;->a(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Boolean;)V
+
+    iget-object v1, p0, Lcom/alipay/sdk/m/o/b;->A:Ljava/lang/Boolean;
+
+    const-string v2, "sdk_pre_heat"
+
+    invoke-static {v0, v2, v1}, Lcom/alipay/sdk/m/y/f;->a(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Boolean;)V
+
+    iget-object v1, p0, Lcom/alipay/sdk/m/o/b;->B:Ljava/lang/Boolean;
+
+    const-string v2, "external_sdk_data_degrade"
+
+    invoke-static {v0, v2, v1}, Lcom/alipay/sdk/m/y/f;->a(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Boolean;)V
+
+    iget-object v1, p0, Lcom/alipay/sdk/m/o/b;->C:Ljava/lang/Boolean;
+
+    const-string v2, "local_web_pay"
+
+    invoke-static {v0, v2, v1}, Lcom/alipay/sdk/m/y/f;->a(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Boolean;)V
+
+    iget-object v1, p0, Lcom/alipay/sdk/m/o/b;->z:Ljava/lang/Boolean;
+
+    const-string v2, "degrade_web_ua_version"
+
+    invoke-static {v0, v2, v1}, Lcom/alipay/sdk/m/y/f;->a(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Boolean;)V
+
+    iget-object v1, p0, Lcom/alipay/sdk/m/o/b;->D:Lcom/alipay/sdk/m/o/a;
+
+    invoke-virtual {v1}, Lcom/alipay/sdk/m/o/a;->a()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "debug_upgrade_warn"
+
+    invoke-static {v0, v2, v1}, Lcom/alipay/sdk/m/y/f;->a(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v1, p0, Lcom/alipay/sdk/m/o/b;->E:Ljava/lang/Boolean;
+
+    const-string v2, "fetch_config_when_register_app"
+
+    invoke-static {v0, v2, v1}, Lcom/alipay/sdk/m/y/f;->a(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Boolean;)V
+
+    iget-object v1, p0, Lcom/alipay/sdk/m/o/b;->F:Ljava/lang/Boolean;
+
+    const-string v2, "gray_log_print_performance"
+
+    invoke-static {v0, v2, v1}, Lcom/alipay/sdk/m/y/f;->a(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Boolean;)V
+
+    iget-object v1, p0, Lcom/alipay/sdk/m/o/b;->G:Ljava/lang/Boolean;
+
+    const-string v2, "enable_china_mobile_bridge_mode"
+
+    invoke-static {v0, v2, v1}, Lcom/alipay/sdk/m/y/f;->a(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Boolean;)V
+
+    iget-boolean v1, p0, Lcom/alipay/sdk/m/o/b;->H:Z
+
+    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v1
+
+    const-string v2, "degrade_exit_local_web_pay_on_back"
+
+    invoke-static {v0, v2, v1}, Lcom/alipay/sdk/m/y/f;->a(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Boolean;)V
+
+    return-object v0
+.end method
+
+.method public a()Lorg/json/JSONObject;
+    .registers 2
+
+    iget-object v0, p0, Lcom/alipay/sdk/m/o/b;->I:Lorg/json/JSONObject;
+
+    return-object v0
+.end method
+
+.method public a(Lcom/alipay/sdk/m/w/a;Landroid/content/Context;ZI)V
+    .registers 13
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "oncfg|"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v1, "|"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "biz"
+
+    invoke-static {p1, v1, v0}, Lcom/alipay/sdk/m/m/a;->a(Lcom/alipay/sdk/m/w/a;Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v0, Lcom/alipay/sdk/m/o/b$a;
+
+    move-object v2, v0
+
+    move-object v3, p0
+
+    move-object v4, p1
+
+    move-object v5, p2
+
+    move v6, p3
+
+    move v7, p4
+
+    invoke-direct/range {v2 .. v7}, Lcom/alipay/sdk/m/o/b$a;-><init>(Lcom/alipay/sdk/m/o/b;Lcom/alipay/sdk/m/w/a;Landroid/content/Context;ZI)V
+
+    if-eqz p3, :cond_4f
+
+    invoke-static {}, Lcom/alipay/sdk/m/y/q;->h()Z
+
+    move-result p2
+
+    if-nez p2, :cond_4f
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->f()I
+
+    move-result p2
+
+    int-to-long p3, p2
+
+    const-string v2, "AlipayDCPBlok"
+
+    invoke-static {p3, p4, v0, v2}, Lcom/alipay/sdk/m/y/q;->a(JLjava/lang/Runnable;Ljava/lang/String;)Z
+
+    move-result p3
+
+    if-nez p3, :cond_4e
+
+    new-instance p3, Ljava/lang/StringBuilder;
+
+    const-string p4, ""
+
+    invoke-direct {p3, p4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p3, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    const-string p3, "LogAppFetchConfigTimeout"
+
+    invoke-static {p1, v1, p3, p2}, Lcom/alipay/sdk/m/m/a;->b(Lcom/alipay/sdk/m/w/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_4e
+    return-void
+
+    :cond_4f
+    new-instance p1, Ljava/lang/Thread;
+
+    invoke-direct {p1, v0}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
+
+    const-string p2, "AlipayDCP"
+
+    invoke-virtual {p1, p2}, Ljava/lang/Thread;->setName(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ljava/lang/Thread;->start()V
+
+    return-void
+.end method
+
+.method public final a(Lcom/alipay/sdk/m/w/a;Ljava/lang/String;)V
+    .registers 4
+
+    invoke-static {p2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_7
+
+    return-void
+
+    :cond_7
+    :try_start_7
+    new-instance v0, Lorg/json/JSONObject;
+
+    invoke-direct {v0, p2}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
+
+    const-string p2, "st_sdk_config"
+
+    invoke-virtual {v0, p2}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
+
+    move-result-object p2
+
+    invoke-static {p1, v0}, Lcom/alipay/sdk/m/y/a;->a(Lcom/alipay/sdk/m/w/a;Lorg/json/JSONObject;)Lorg/json/JSONObject;
+
+    move-result-object v0
+
+    invoke-static {p1, p2, v0}, Lcom/alipay/sdk/m/y/a;->a(Lcom/alipay/sdk/m/w/a;Lorg/json/JSONObject;Lorg/json/JSONObject;)V
+
+    if-eqz p2, :cond_1f
+
+    invoke-virtual {p0, p2}, Lcom/alipay/sdk/m/o/b;->a(Lorg/json/JSONObject;)V
+
+    return-void
+
+    :cond_1f
+    const-string p1, "DynCon"
+
+    const-string p2, "empty config"
+
+    invoke-static {p1, p2}, Lcom/alipay/sdk/m/y/g;->e(Ljava/lang/String;Ljava/lang/String;)V
+    :try_end_26
+    .catchall {:try_start_7 .. :try_end_26} :catchall_27
+
+    return-void
+
+    :catchall_27
+    move-exception p1
+
+    invoke-static {p1}, Lcom/alipay/sdk/m/y/g;->a(Ljava/lang/Throwable;)V
+
+    return-void
+.end method
+
+.method public final a(Lcom/alipay/sdk/m/w/a;Ljava/lang/String;Ljava/lang/String;)V
+    .registers 5
+
+    if-nez p1, :cond_3
+
+    return-void
+
+    :cond_3
+    const-string v0, "|"
+
+    invoke-static {p2, v0, p3}, Ll/ۖ᩶᩺;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    const-string p3, "biz"
+
+    const-string v0, "getConfig"
+
+    invoke-static {p1, p3, v0, p2}, Lcom/alipay/sdk/m/m/a;->a(Lcom/alipay/sdk/m/w/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final a(Ljava/lang/String;)V
+    .registers 3
+
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_7
+
+    return-void
+
+    :cond_7
+    :try_start_7
+    new-instance v0, Lorg/json/JSONObject;
+
+    invoke-direct {v0, p1}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, v0}, Lcom/alipay/sdk/m/o/b;->a(Lorg/json/JSONObject;)V
+    :try_end_f
+    .catchall {:try_start_7 .. :try_end_f} :catchall_10
+
+    return-void
+
+    :catchall_10
+    move-exception p1
+
+    invoke-static {p1}, Lcom/alipay/sdk/m/y/g;->a(Ljava/lang/Throwable;)V
+
+    return-void
+.end method
+
+.method public final a(Lorg/json/JSONObject;)V
+    .registers 6
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "readFromJson:"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "mspl"
+
+    invoke-static {v1, v0}, Lcom/alipay/sdk/m/y/g;->d(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v0, "timeout"
+
+    const/16 v1, 0x2710
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optInt(Ljava/lang/String;I)I
+
+    move-result v0
+
+    iput v0, p0, Lcom/alipay/sdk/m/o/b;->a:I
+
+    const-string v0, "h5_port_degrade"
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->b:Z
+
+    const-string v0, "tbreturl"
+
+    const-string v2, "https://h5.m.taobao.com/mlapp/olist.html"
+
+    invoke-virtual {p1, v0, v2}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/alipay/sdk/m/o/b;->c:Ljava/lang/String;
+
+    const-string v0, "configQueryInterval"
+
+    const/16 v2, 0xa
+
+    invoke-virtual {p1, v0, v2}, Lorg/json/JSONObject;->optInt(Ljava/lang/String;I)I
+
+    move-result v0
+
+    iput v0, p0, Lcom/alipay/sdk/m/o/b;->d:I
+
+    const-string v0, "launchAppSwitch"
+
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/alipay/sdk/m/o/b$b;->a(Lorg/json/JSONArray;)Ljava/util/List;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/alipay/sdk/m/o/b;->K:Ljava/util/List;
+
+    const-string v0, "intercept_batch"
+
+    const/4 v2, 0x1
+
+    invoke-virtual {p1, v0, v2}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->e:Z
+
+    const-string v0, "deg_log_mcgw"
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->h:Z
+
+    const-string v0, "deg_start_srv_first"
+
+    invoke-virtual {p1, v0, v2}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->i:Z
+
+    const-string v0, "prev_jump_dual"
+
+    invoke-virtual {p1, v0, v2}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->j:Z
+
+    const-string v0, "bind_use_imp"
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->k:Z
+
+    const-string v0, "bind_use_allow_activity_starts"
+
+    invoke-virtual {p1, v0, v2}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->l:Z
+
+    const-string v0, "retry_bnd_once"
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->m:Z
+
+    const-string v0, "skip_trans"
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->n:Z
+
+    const-string v0, "start_trans"
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->o:Z
+
+    const-string v0, "up_before_pay"
+
+    invoke-virtual {p1, v0, v2}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->p:Z
+
+    const-string v0, "lck_k"
+
+    const-string v3, ""
+
+    invoke-virtual {p1, v0, v3}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/alipay/sdk/m/o/b;->q:Ljava/lang/String;
+
+    const-string v0, "use_sc_lck_a"
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->u:Z
+
+    const-string v0, "notifyFailApp"
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->w:Z
+
+    const-string v0, "bind_with_startActivity"
+
+    invoke-virtual {p1, v0, v3}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/alipay/sdk/m/o/b;->r:Ljava/lang/String;
+
+    const-string v0, "cfg_max_time"
+
+    const/16 v3, 0x3e8
+
+    invoke-virtual {p1, v0, v3}, Lorg/json/JSONObject;->optInt(Ljava/lang/String;I)I
+
+    move-result v0
+
+    iput v0, p0, Lcom/alipay/sdk/m/o/b;->v:I
+
+    const-string v0, "get_oa_id"
+
+    invoke-virtual {p1, v0, v2}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->J:Z
+
+    const-string v0, "enableStartActivityFallback"
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->s:Z
+
+    const-string v0, "enableBindExFallback"
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->t:Z
+
+    const-string v0, "startactivity_in_ui_thread"
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->f:Z
+
+    const-string v0, "ap_args"
+
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/alipay/sdk/m/o/b;->I:Lorg/json/JSONObject;
+
+    const-string v0, "optimize_trans_activity_degrade"
+
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    move-result v2
+
+    const/4 v3, 0x0
+
+    if-eqz v2, :cond_103
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/alipay/sdk/m/o/b;->x:Ljava/lang/Boolean;
+
+    goto :goto_105
+
+    :cond_103
+    iput-object v3, p0, Lcom/alipay/sdk/m/o/b;->x:Ljava/lang/Boolean;
+
+    :goto_105
+    const-string v0, "register_app_degrade_2"
+
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_118
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/alipay/sdk/m/o/b;->y:Ljava/lang/Boolean;
+
+    goto :goto_11a
+
+    :cond_118
+    iput-object v3, p0, Lcom/alipay/sdk/m/o/b;->y:Ljava/lang/Boolean;
+
+    :goto_11a
+    const-string v0, "sdk_pre_heat"
+
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_12d
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/alipay/sdk/m/o/b;->A:Ljava/lang/Boolean;
+
+    goto :goto_12f
+
+    :cond_12d
+    iput-object v3, p0, Lcom/alipay/sdk/m/o/b;->A:Ljava/lang/Boolean;
+
+    :goto_12f
+    const-string v0, "external_sdk_data_degrade"
+
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_142
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/alipay/sdk/m/o/b;->B:Ljava/lang/Boolean;
+
+    goto :goto_144
+
+    :cond_142
+    iput-object v3, p0, Lcom/alipay/sdk/m/o/b;->B:Ljava/lang/Boolean;
+
+    :goto_144
+    const-string v0, "local_web_pay"
+
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_157
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/alipay/sdk/m/o/b;->C:Ljava/lang/Boolean;
+
+    goto :goto_159
+
+    :cond_157
+    iput-object v3, p0, Lcom/alipay/sdk/m/o/b;->C:Ljava/lang/Boolean;
+
+    :goto_159
+    const-string v0, "degrade_web_ua_version"
+
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_16c
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/alipay/sdk/m/o/b;->z:Ljava/lang/Boolean;
+
+    goto :goto_16e
+
+    :cond_16c
+    iput-object v3, p0, Lcom/alipay/sdk/m/o/b;->z:Ljava/lang/Boolean;
+
+    :goto_16e
+    iget-object v0, p0, Lcom/alipay/sdk/m/o/b;->D:Lcom/alipay/sdk/m/o/a;
+
+    const-string v2, "debug_upgrade_warn"
+
+    invoke-virtual {p1, v2, v3}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Lcom/alipay/sdk/m/o/a;->a(Ljava/lang/String;)V
+
+    const-string v0, "fetch_config_when_register_app"
+
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_18c
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/alipay/sdk/m/o/b;->E:Ljava/lang/Boolean;
+
+    goto :goto_18e
+
+    :cond_18c
+    iput-object v3, p0, Lcom/alipay/sdk/m/o/b;->E:Ljava/lang/Boolean;
+
+    :goto_18e
+    const-string v0, "gray_log_print_performance"
+
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1a1
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/alipay/sdk/m/o/b;->F:Ljava/lang/Boolean;
+
+    goto :goto_1a3
+
+    :cond_1a1
+    iput-object v3, p0, Lcom/alipay/sdk/m/o/b;->F:Ljava/lang/Boolean;
+
+    :goto_1a3
+    const-string v0, "enable_china_mobile_bridge_mode"
+
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1b6
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/alipay/sdk/m/o/b;->G:Ljava/lang/Boolean;
+
+    goto :goto_1b8
+
+    :cond_1b6
+    iput-object v3, p0, Lcom/alipay/sdk/m/o/b;->G:Ljava/lang/Boolean;
+
+    :goto_1b8
+    const-string v0, "degrade_exit_local_web_pay_on_back"
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result p1
+
+    iput-boolean p1, p0, Lcom/alipay/sdk/m/o/b;->H:Z
+
+    return-void
+.end method
+
+.method public a(Z)V
+    .registers 2
+
+    iput-boolean p1, p0, Lcom/alipay/sdk/m/o/b;->g:Z
+
+    return-void
+.end method
+
+.method public a(Landroid/content/Context;I)Z
+    .registers 6
+
+    iget v0, p0, Lcom/alipay/sdk/m/o/b;->L:I
+
+    const/4 v1, -0x1
+
+    if-ne v0, v1, :cond_1a
+
+    invoke-static {}, Lcom/alipay/sdk/m/y/q;->a()I
+
+    move-result v0
+
+    iput v0, p0, Lcom/alipay/sdk/m/o/b;->L:I
+
+    invoke-static {}, Lcom/alipay/sdk/m/w/a;->f()Lcom/alipay/sdk/m/w/a;
+
+    move-result-object v0
+
+    iget v1, p0, Lcom/alipay/sdk/m/o/b;->L:I
+
+    invoke-static {v1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "utdid_factor"
+
+    invoke-static {v0, p1, v2, v1}, Lcom/alipay/sdk/m/y/m;->b(Lcom/alipay/sdk/m/w/a;Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_1a
+    iget p1, p0, Lcom/alipay/sdk/m/o/b;->L:I
+
+    if-ge p1, p2, :cond_20
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_20
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public a(Lcom/alipay/sdk/m/w/a;)Z
+    .registers 4
+
+    iget-object v0, p0, Lcom/alipay/sdk/m/o/b;->B:Ljava/lang/Boolean;
+
+    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "external_sdk_data_degrade"
+
+    invoke-virtual {p0, p1, v1, v0}, Lcom/alipay/sdk/m/o/b;->a(Lcom/alipay/sdk/m/w/a;Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object p1, p0, Lcom/alipay/sdk/m/o/b;->B:Ljava/lang/Boolean;
+
+    if-eqz p1, :cond_17
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_17
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_17
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public b()Z
+    .registers 2
+
+    iget-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->l:Z
+
+    return v0
+.end method
+
+.method public b(Lcom/alipay/sdk/m/w/a;)Z
+    .registers 4
+
+    iget-object v0, p0, Lcom/alipay/sdk/m/o/b;->x:Ljava/lang/Boolean;
+
+    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "optimize_trans_activity_degrade"
+
+    invoke-virtual {p0, p1, v1, v0}, Lcom/alipay/sdk/m/o/b;->a(Lcom/alipay/sdk/m/w/a;Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object p1, p0, Lcom/alipay/sdk/m/o/b;->x:Ljava/lang/Boolean;
+
+    if-eqz p1, :cond_17
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_17
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_17
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public c()Z
+    .registers 2
+
+    iget-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->k:Z
+
+    return v0
+.end method
+
+.method public c(Lcom/alipay/sdk/m/w/a;)Z
+    .registers 4
+
+    iget-object v0, p0, Lcom/alipay/sdk/m/o/b;->y:Ljava/lang/Boolean;
+
+    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "register_app_degrade_2"
+
+    invoke-virtual {p0, p1, v1, v0}, Lcom/alipay/sdk/m/o/b;->a(Lcom/alipay/sdk/m/w/a;Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object p1, p0, Lcom/alipay/sdk/m/o/b;->y:Ljava/lang/Boolean;
+
+    if-eqz p1, :cond_17
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_17
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_17
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public d()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Lcom/alipay/sdk/m/o/b;->r:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public d(Lcom/alipay/sdk/m/w/a;)Z
+    .registers 4
+
+    iget-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->H:Z
+
+    invoke-static {v0}, Ljava/lang/String;->valueOf(Z)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "degrade_exit_local_web_pay_on_back"
+
+    invoke-virtual {p0, p1, v1, v0}, Lcom/alipay/sdk/m/o/b;->a(Lcom/alipay/sdk/m/w/a;Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-boolean p1, p0, Lcom/alipay/sdk/m/o/b;->H:Z
+
+    xor-int/lit8 p1, p1, 0x1
+
+    return p1
+.end method
+
+.method public e()I
+    .registers 2
+
+    iget v0, p0, Lcom/alipay/sdk/m/o/b;->d:I
+
+    return v0
+.end method
+
+.method public e(Lcom/alipay/sdk/m/w/a;)Z
+    .registers 4
+
+    iget-object v0, p0, Lcom/alipay/sdk/m/o/b;->E:Ljava/lang/Boolean;
+
+    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "fetch_config_when_register_app"
+
+    invoke-virtual {p0, p1, v1, v0}, Lcom/alipay/sdk/m/o/b;->a(Lcom/alipay/sdk/m/w/a;Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object p1, p0, Lcom/alipay/sdk/m/o/b;->E:Ljava/lang/Boolean;
+
+    if-eqz p1, :cond_17
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_17
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_17
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final f()I
+    .registers 2
+
+    iget v0, p0, Lcom/alipay/sdk/m/o/b;->v:I
+
+    return v0
+.end method
+
+.method public f(Lcom/alipay/sdk/m/w/a;)Z
+    .registers 4
+
+    iget-object v0, p0, Lcom/alipay/sdk/m/o/b;->G:Ljava/lang/Boolean;
+
+    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "enable_china_mobile_bridge_mode"
+
+    invoke-virtual {p0, p1, v1, v0}, Lcom/alipay/sdk/m/o/b;->a(Lcom/alipay/sdk/m/w/a;Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object p1, p0, Lcom/alipay/sdk/m/o/b;->G:Ljava/lang/Boolean;
+
+    if-eqz p1, :cond_17
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_17
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_17
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public g()Z
+    .registers 2
+
+    iget-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->h:Z
+
+    return v0
+.end method
+
+.method public g(Lcom/alipay/sdk/m/w/a;)Z
+    .registers 4
+
+    iget-object v0, p0, Lcom/alipay/sdk/m/o/b;->F:Ljava/lang/Boolean;
+
+    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "gray_log_print_performance"
+
+    invoke-virtual {p0, p1, v1, v0}, Lcom/alipay/sdk/m/o/b;->a(Lcom/alipay/sdk/m/w/a;Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object p1, p0, Lcom/alipay/sdk/m/o/b;->F:Ljava/lang/Boolean;
+
+    if-eqz p1, :cond_17
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_17
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_17
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public h()Z
+    .registers 2
+
+    iget-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->i:Z
+
+    return v0
+.end method
+
+.method public h(Lcom/alipay/sdk/m/w/a;)Z
+    .registers 4
+
+    iget-object v0, p0, Lcom/alipay/sdk/m/o/b;->C:Ljava/lang/Boolean;
+
+    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "local_web_pay"
+
+    invoke-virtual {p0, p1, v1, v0}, Lcom/alipay/sdk/m/o/b;->a(Lcom/alipay/sdk/m/w/a;Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object p1, p0, Lcom/alipay/sdk/m/o/b;->C:Ljava/lang/Boolean;
+
+    if-eqz p1, :cond_17
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_17
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_17
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public i(Lcom/alipay/sdk/m/w/a;)Z
+    .registers 4
+
+    iget-object v0, p0, Lcom/alipay/sdk/m/o/b;->A:Ljava/lang/Boolean;
+
+    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "sdk_pre_heat"
+
+    invoke-virtual {p0, p1, v1, v0}, Lcom/alipay/sdk/m/o/b;->a(Lcom/alipay/sdk/m/w/a;Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object p1, p0, Lcom/alipay/sdk/m/o/b;->A:Ljava/lang/Boolean;
+
+    if-eqz p1, :cond_17
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_17
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_17
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final j(Lcom/alipay/sdk/m/w/a;)V
+    .registers 5
+
+    :try_start_0
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/o/b;->D()Lorg/json/JSONObject;
+
+    move-result-object v0
+
+    invoke-static {}, Lcom/alipay/sdk/m/w/b;->c()Lcom/alipay/sdk/m/w/b;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lcom/alipay/sdk/m/w/b;->b()Landroid/content/Context;
+
+    move-result-object v1
+
+    const-string v2, "alipay_cashier_dynamic_config"
+
+    invoke-virtual {v0}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {p1, v1, v2, v0}, Lcom/alipay/sdk/m/y/m;->b(Lcom/alipay/sdk/m/w/a;Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    :try_end_15
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_15} :catch_16
+
+    return-void
+
+    :catch_16
+    move-exception p1
+
+    invoke-static {p1}, Lcom/alipay/sdk/m/y/g;->a(Ljava/lang/Throwable;)V
+
+    return-void
+.end method
+
+.method public j()Z
+    .registers 2
+
+    iget-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->e:Z
+
+    return v0
+.end method
+
+.method public k()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Lcom/alipay/sdk/m/o/b;->q:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public l()I
+    .registers 4
+
+    iget v0, p0, Lcom/alipay/sdk/m/o/b;->a:I
+
+    const/16 v1, 0x3e8
+
+    const-string v2, "DynCon"
+
+    if-lt v0, v1, :cond_23
+
+    const/16 v1, 0x4e20
+
+    if-le v0, v1, :cond_d
+
+    goto :goto_23
+
+    :cond_d
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "time = "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v1, p0, Lcom/alipay/sdk/m/o/b;->a:I
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v2, v0}, Lcom/alipay/sdk/m/y/g;->b(Ljava/lang/String;Ljava/lang/String;)V
+
+    iget v0, p0, Lcom/alipay/sdk/m/o/b;->a:I
+
+    return v0
+
+    :cond_23
+    :goto_23
+    const-string v0, "time(def) = 10000"
+
+    invoke-static {v2, v0}, Lcom/alipay/sdk/m/y/g;->b(Ljava/lang/String;Ljava/lang/String;)V
+
+    const/16 v0, 0x2710
+
+    return v0
+.end method
+
+.method public m()Ljava/util/List;
+    .registers 2
+
+    iget-object v0, p0, Lcom/alipay/sdk/m/o/b;->K:Ljava/util/List;
+
+    return-object v0
+.end method
+
+.method public n()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Lcom/alipay/sdk/m/o/b;->D:Lcom/alipay/sdk/m/o/a;
+
+    invoke-virtual {v0}, Lcom/alipay/sdk/m/o/a;->b()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public o()Z
+    .registers 2
+
+    iget-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->j:Z
+
+    return v0
+.end method
+
+.method public p()Z
+    .registers 2
+
+    iget-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->m:Z
+
+    return v0
+.end method
+
+.method public q()Z
+    .registers 2
+
+    iget-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->u:Z
+
+    return v0
+.end method
+
+.method public r()Z
+    .registers 2
+
+    iget-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->n:Z
+
+    return v0
+.end method
+
+.method public s()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Lcom/alipay/sdk/m/o/b;->c:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public t()Z
+    .registers 2
+
+    iget-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->p:Z
+
+    return v0
+.end method
+
+.method public u()V
+    .registers 6
+
+    invoke-static {}, Lcom/alipay/sdk/m/w/b;->c()Lcom/alipay/sdk/m/w/b;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/alipay/sdk/m/w/b;->b()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-static {}, Lcom/alipay/sdk/m/w/a;->f()Lcom/alipay/sdk/m/w/a;
+
+    move-result-object v1
+
+    const-string v2, "alipay_cashier_dynamic_config"
+
+    const/4 v3, 0x0
+
+    invoke-static {v1, v0, v2, v3}, Lcom/alipay/sdk/m/y/m;->a(Lcom/alipay/sdk/m/w/a;Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {}, Lcom/alipay/sdk/m/w/a;->f()Lcom/alipay/sdk/m/w/a;
+
+    move-result-object v2
+
+    const-string v3, "utdid_factor"
+
+    const-string v4, "-1"
+
+    invoke-static {v2, v0, v3, v4}, Lcom/alipay/sdk/m/y/m;->a(Lcom/alipay/sdk/m/w/a;Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    :try_start_1f
+    invoke-static {v0}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result v0
+
+    iput v0, p0, Lcom/alipay/sdk/m/o/b;->L:I
+    :try_end_25
+    .catch Ljava/lang/Exception; {:try_start_1f .. :try_end_25} :catch_25
+
+    :catch_25
+    invoke-virtual {p0, v1}, Lcom/alipay/sdk/m/o/b;->a(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public v()Z
+    .registers 2
+
+    iget-object v0, p0, Lcom/alipay/sdk/m/o/b;->z:Ljava/lang/Boolean;
+
+    if-eqz v0, :cond_c
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_c
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_c
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public w()Z
+    .registers 2
+
+    iget-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->t:Z
+
+    return v0
+.end method
+
+.method public x()Z
+    .registers 2
+
+    iget-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->w:Z
+
+    return v0
+.end method
+
+.method public y()Z
+    .registers 2
+
+    iget-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->s:Z
+
+    return v0
+.end method
+
+.method public z()Z
+    .registers 2
+
+    iget-boolean v0, p0, Lcom/alipay/sdk/m/o/b;->J:Z
+
+    return v0
+.end method

@@ -1,0 +1,63 @@
+.class public Lcom/google/android/material/datepicker/MaterialCalendar$6;
+.super Ll/۟ܺ;
+.source "MaterialCalendar.java"
+
+
+# instance fields
+.field public final synthetic this$0:Lcom/google/android/material/datepicker/MaterialCalendar;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/material/datepicker/MaterialCalendar;)V
+    .registers 2
+
+    iput-object p1, p0, Lcom/google/android/material/datepicker/MaterialCalendar$6;->this$0:Lcom/google/android/material/datepicker/MaterialCalendar;
+
+    invoke-direct {p0}, Ll/۟ܺ;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onInitializeAccessibilityNodeInfo(Landroid/view/View;Ll/ۙܳ;)V
+    .registers 4
+
+    invoke-super {p0, p1, p2}, Ll/۟ܺ;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Ll/ۙܳ;)V
+
+    iget-object p1, p0, Lcom/google/android/material/datepicker/MaterialCalendar$6;->this$0:Lcom/google/android/material/datepicker/MaterialCalendar;
+
+    invoke-static {p1}, Lcom/google/android/material/datepicker/MaterialCalendar;->access$500(Lcom/google/android/material/datepicker/MaterialCalendar;)Landroid/view/View;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
+
+    move-result p1
+
+    if-nez p1, :cond_18
+
+    iget-object p1, p0, Lcom/google/android/material/datepicker/MaterialCalendar$6;->this$0:Lcom/google/android/material/datepicker/MaterialCalendar;
+
+    sget v0, Ll/ۜܳ۬;->ܶ۟:I
+
+    invoke-virtual {p1, v0}, Ll/ۨܶ֫;->getString(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    goto :goto_20
+
+    :cond_18
+    iget-object p1, p0, Lcom/google/android/material/datepicker/MaterialCalendar$6;->this$0:Lcom/google/android/material/datepicker/MaterialCalendar;
+
+    sget v0, Ll/ۜܳ۬;->ۙ۟:I
+
+    invoke-virtual {p1, v0}, Ll/ۨܶ֫;->getString(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    :goto_20
+    invoke-virtual {p2, p1}, Ll/ۙܳ;->۟(Ljava/lang/CharSequence;)V
+
+    return-void
+.end method

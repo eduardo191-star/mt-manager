@@ -1,0 +1,217 @@
+.class public final Ll/ۚۛۛ;
+.super Ljava/lang/Object;
+.source "640U"
+
+# interfaces
+.implements Ljava/util/Iterator;
+
+
+# instance fields
+.field public ۗ:Z
+
+.field public ᩴ:Ll/ۜۛۛ;
+
+.field public final synthetic ᩶:Ll/ۜۛۛ;
+
+.field public ᩹:Ljava/util/Iterator;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۜۛۛ;Ll/ۜۛۛ;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۚۛۛ;->᩶:Ll/ۜۛۛ;
+
+    iput-object p2, p0, Ll/ۚۛۛ;->ᩴ:Ll/ۜۛۛ;
+
+    iget-object p1, p2, Ll/ۜۛۛ;->᩹:Ljava/util/ArrayList;
+
+    invoke-virtual {p1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ۚۛۛ;->᩹:Ljava/util/Iterator;
+
+    const/4 p1, 0x0
+
+    iput-boolean p1, p0, Ll/ۚۛۛ;->ۗ:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final hasNext()Z
+    .registers 3
+
+    iget-boolean v0, p0, Ll/ۚۛۛ;->ۗ:Z
+
+    iget-object v1, p0, Ll/ۚۛۛ;->ᩴ:Ll/ۜۛۛ;
+
+    if-eqz v0, :cond_d
+
+    iget-object v0, v1, Ll/ۜۛۛ;->ۗ:Ljava/util/Iterator;
+
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    return v0
+
+    :cond_d
+    iget-object v0, p0, Ll/ۚۛۛ;->᩹:Ljava/util/Iterator;
+
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-nez v0, :cond_20
+
+    iget-object v0, v1, Ll/ۜۛۛ;->ۗ:Ljava/util/Iterator;
+
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1e
+
+    goto :goto_20
+
+    :cond_1e
+    const/4 v0, 0x0
+
+    return v0
+
+    :cond_20
+    :goto_20
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final bridge synthetic next()Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/ۚۛۛ;->next()Ll/ᩴۛۛ;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final next()Ll/ᩴۛۛ;
+    .registers 12
+
+    iget-boolean v0, p0, Ll/ۚۛۛ;->ۗ:Z
+
+    if-nez v0, :cond_16
+
+    iget-object v0, p0, Ll/ۚۛۛ;->᩹:Ljava/util/Iterator;
+
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_13
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ᩴۛۛ;
+
+    return-object v0
+
+    :cond_13
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ۚۛۛ;->ۗ:Z
+
+    :cond_16
+    iget-object v0, p0, Ll/ۚۛۛ;->ᩴ:Ll/ۜۛۛ;
+
+    iget-object v1, v0, Ll/ۜۛۛ;->ۗ:Ljava/util/Iterator;
+
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_54
+
+    new-instance v1, Ll/ᩴۛۛ;
+
+    iget-object v2, v0, Ll/ۜۛۛ;->ۗ:Ljava/util/Iterator;
+
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    move-object v3, v2
+
+    check-cast v3, Ll/᩷ۘۛ;
+
+    iget-object v2, p0, Ll/ۚۛۛ;->᩶:Ll/ۜۛۛ;
+
+    iget-object v4, v2, Ll/ۜۛۛ;->ᩴ:Ll/ۧۛۛ;
+
+    iget-object v8, v2, Ll/ۜۛۛ;->ᩴ:Ll/ۧۛۛ;
+
+    iget-object v5, v4, Ll/ۧۛۛ;->֫֫:Ll/ᩳۧۛ;
+
+    iget-object v6, v4, Ll/ۧۛۛ;->֡֫:Ll/ۖۗۜ;
+
+    invoke-static {v4}, Ll/ۧۛۛ;->۟(Ll/ۧۛۛ;)Ll/᩸ۛۜ;
+
+    move-result-object v7
+
+    sget-object v2, Ll/᩸ۗۜ;->۫֫:Ll/᩸ۗۜ;
+
+    iget-object v4, v8, Ll/ۧۛۛ;->֡֫:Ll/ۖۗۜ;
+
+    invoke-virtual {v2, v4}, Ll/᩸ۗۜ;->֫(Ll/ۖۗۜ;)Z
+
+    move-result v9
+
+    invoke-static {v8}, Ll/ۧۛۛ;->ۢ(Ll/ۧۛۛ;)Z
+
+    move-result v10
+
+    move-object v2, v1
+
+    move-object v4, v5
+
+    move-object v5, v6
+
+    move-object v6, v7
+
+    move v7, v9
+
+    move v9, v10
+
+    invoke-direct/range {v2 .. v9}, Ll/ᩴۛۛ;-><init>(Ll/᩷ۘۛ;Ll/ᩳۧۛ;Ll/ۖۗۜ;Ll/᩸ۛۜ;ZLl/ۤۘۛ;Z)V
+
+    iget-object v0, v0, Ll/ۜۛۛ;->᩹:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    return-object v1
+
+    :cond_54
+    new-instance v0, Ljava/util/NoSuchElementException;
+
+    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
+
+    throw v0
+.end method
+
+.method public final remove()V
+    .registers 2
+
+    new-instance v0, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {v0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    throw v0
+.end method
