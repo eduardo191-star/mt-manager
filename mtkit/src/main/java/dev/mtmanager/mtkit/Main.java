@@ -73,6 +73,10 @@ public final class Main {
                 requireOperand(operands, "apk");
                 SignCommand.run(new File(operands.get(0)), options);
                 break;
+            case "patch":
+                requireOperand(operands, "apk");
+                PatchCommand.run(new File(operands.get(0)), options);
+                break;
             case "help":
             case "--help":
             case "-h":
@@ -132,6 +136,18 @@ public final class Main {
         out.println("            --ks-key-alias <a> --ks-key-pass <p>]");
         out.println("      Sign an APK with v1+v2+v3 signatures; without --ks the embedded");
         out.println("      debug keystore is used.");
+        out.println("  mtkit patch <apk> [-o <out.apk>] [--no-align] [--no-sign]");
+        out.println("          [--extract-native-libs true|false]");
+        out.println("          [--neutralize <lib.so>:<symbol>[,...]]");
+        out.println("          [--patch <lib.so>:<HEX_OFFSET>:<HEXBYTES>[,...]]");
+        out.println("          [--ks <keystore> --ks-pass <p> --ks-key-alias <a>");
+        out.println("           --ks-key-pass <p>]");
+        out.println("      Patch the native libraries (.so) of an APK so a repacked build");
+        out.println("      works: libs are stored uncompressed and 16 KiB aligned with");
+        out.println("      android:extractNativeLibs=\"false\" (unless --no-align), and");
+        out.println("      optional ELF level patches are applied (neutralize = function");
+        out.println("      replaced by an immediate return). Signs with the embedded debug");
+        out.println("      key unless --no-sign / --ks is given.");
     }
 
     private static class CommandException extends RuntimeException {

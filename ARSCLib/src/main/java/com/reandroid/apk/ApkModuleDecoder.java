@@ -99,7 +99,7 @@ public abstract class ApkModuleDecoder extends ApkModuleCoder{
         }
         File outputDir = new File(mainDirectory, MtProtect.DECRYPTED_ASSETS_DIRECTORY);
         logMessage("Decrypting MT protected assets ...");
-        return MtProtect.decryptDirectory(assetsDir, outputDir, getApkLogger());
+        return MtProtect.decryptDirectoryWithManifest(assetsDir, outputDir, getApkLogger());
     }
     public void decodeDexProfile(File mainDirectory) throws IOException {
         DexProfileDecoder decoder = getDexProfileDecoder();

@@ -93,6 +93,16 @@ Es decir: los dex internos de MT (su editor/compilador embebido, el
   métodos `native`.
 * No se detectó cifrado del dex principal ni packer tipo "app wrapper": el
   código Dalvik real está en claro.
+* `libmtprotect.so` no exporta ninguna función `Java_*`: registra sus
+  natives dinámicamente desde `JNI_OnLoad` (0x263ae8 en arm64, ~166 KB de
+  código, cadenas ofuscadas). No se han localizado comprobaciones de
+  repackeo a nivel nativo; la autocomprobación de firma que hace la propia
+  MT es código Java (`PackageManager.getPackageInfo` con `GET_SIGNATURES`
+  en `l/᩷ܳܰ.smali`).
+* Los hashes hexadecimales hardcodeados en los smali ofuscados (p. ej.
+  `38ad0b3d…02351` en `Ll/ᩴܿ۟;` de classes5) **no** son comprobaciones de
+  firma: son `dictionarySha256` de diccionarios zstd en los `format.json`
+  que genera MT.
 
 ## 5. Herramienta unificada: `mtkit.jar`
 
@@ -107,6 +117,9 @@ java -jar mtkit.jar decrypt  MT2.26.11.apk -o MT2.26.11-decrypted.apk
 java -jar mtkit.jar decode   MT2.26.11.apk -o decodificado [--no-dex] [--sanitize-names]
 java -jar mtkit.jar build    decodificado -o reconstruido.apk [--sign]
 java -jar mtkit.jar sign     reconstruido.apk [-o firmado.apk] [--ks ...]
+java -jar mtkit.jar patch    reconstruido.apk [-o final.apk] [--no-align] [--no-sign]
+                             [--neutralize lib.so:símbolo,...]
+                             [--patch lib.so:OFFSET_HEX:BYTES_HEX,...]
 ```
 
 Modificaciones realizadas al código de las librerías:
@@ -126,7 +139,17 @@ Modificaciones realizadas al código de las librerías:
   sanitizado.
 * **mtkit**: `SmaliDexDecoder`/`SmaliDexEncoder` implementan las interfaces
   `DexDecoder`/`DexEncoder` de ARSCLib usando baksmali/smali; `Signer` firma
-  v1+v2+v3 con `apksig` y un keystore de debug embebido.
+  v1+v2+v3 con `apksig` (8.7.3, que ya no depende de `sun.security` y por
+  tanto firma v1 también en JDK 17/21, preservando la alineación de páginas
+  de las librerías) y un keystore de debug embebido.
+* **Parche de las .so** (`mtkit patch`, clases `SoPatcher`, `ZipRewriter`,
+  `PatchCommand`): guarda cada `lib/**/*.so` sin comprimir y alineado a
+  16 KiB con `android:extractNativeLibs="false"`, copia el resto de
+  entradas byte a byte y permite parches ELF in-place (neutralizar una
+  función con un `ret` de la arquitectura, o escribir bytes en un offset).
+  `MtProtect` ganó además `encrypt()`/`decryptDirectoryWithManifest()`
+  (manifiesto `mt_protect.json` con la clave XOR y el indicador xz de cada
+  asset) para poder re-cifrar assets parcheados.
 
 ## 6. Resultados
 
@@ -136,12 +159,13 @@ Modificaciones realizadas al código de las librerías:
   que esta copia no es para instalar.
 * `MT2.26.11-rebuilt.apk`: APK reconstruido desde el árbol decodificado
   (recursos re-codificados con ARSCLib, 5 dex re-ensamblados desde smali con
-  `dex\n035`) y firmado (v1+v2+v3) → app válida instalable. Los assets
-  cifrados se conservan en su forma original porque el propio MT los
-  descifra al vuelo; en el árbol decodificado las copias descifradas quedan
-  en `mt_decrypted_assets/`.
+  `dex\n035`), con el **parche de las .so** aplicado: las 39 librerías
+  nativas van sin comprimir y alineadas a 16 KiB y el manifiesto declara
+  `android:extractNativeLibs="false"`. Firmado (v1+v2+v3) y verificado con
+  apksig → app válida instalable. Los assets cifrados se conservan en su
+  forma original porque el propio MT los descifra al vuelo; en el árbol
+  decodificado las copias descifradas quedan en `mt_decrypted_assets/`.
 
-Nota sobre la firma: el firmador v1 de `apksig` usa internals de
-`sun.security.pkcs` que siguen presentes hasta JDK 17; con JDK 21+ mtkit
-reintenta automáticamente firmando solo con v2+v3 (instalable en Android 7+).
-Para v1+v2+v3 completa, usar JDK 17 o anterior.
+Nota sobre la firma: mtkit usa `apksig` 8.7.3, que implementa v1 (JAR) con
+su propio PKCS#7, de modo que firma v1+v2+v3 en cualquier JDK moderno y
+preserva la alineación de páginas de las librerías al reescribir el ZIP.

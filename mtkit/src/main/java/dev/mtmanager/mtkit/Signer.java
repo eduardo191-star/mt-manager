@@ -81,6 +81,11 @@ public final class Signer {
                 .setMinSdkVersion(21)
                 .setV1SigningEnabled(v1)
                 .setV2SigningEnabled(true)
+                // keep uncompressed native libraries page aligned while the
+                // ZIP is rewritten during signing (16 KiB, safe for every
+                // Android page size)
+                .setAlignmentPreserved(true)
+                .setLibraryPageAlignmentBytes(16384)
                 .build();
     }
 

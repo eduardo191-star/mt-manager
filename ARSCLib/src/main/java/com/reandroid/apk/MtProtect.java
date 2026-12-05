@@ -20,6 +20,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
+import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.List;
 
 /**
  * Decrypts the internal protected assets used by MT Manager (bin.mt.plus).
@@ -190,6 +193,55 @@ public final class MtProtect {
      * @return the amount of decrypted files.
      */
     public static int decryptDirectory(File dir, File outputDir, APKLogger logger) throws IOException {
+        return decryptDirectoryWithManifest(dir, outputDir, logger, false);
+    }
+
+    /**
+     * Walks a directory and decrypts every MT Manager protected file,
+     * writing a key manifest ({@code mt_protect.json}) next to the decrypted
+     * content. The manifest records the per file XOR key and whether the
+     * decrypted payload is xz compressed, which is what {@code mtkit build}
+     * needs to re-encrypt patched content into a working APK
+     * (MT Manager decrypts the assets again at runtime through its native
+     * libraries).
+     *
+     * @return the amount of decrypted files.
+     */
+    public static int decryptDirectoryWithManifest(File dir, File outputDir, APKLogger logger)
+            throws IOException {
+        return decryptDirectoryWithManifest(dir, outputDir, logger, true);
+    }
+
+    private static int decryptDirectoryWithManifest(File dir, File outputDir, APKLogger logger,
+                                                    boolean writeManifest) throws IOException {
+        List<KeyInfo> keys = new ArrayList<>();
+        int count = decryptDirectory(dir, outputDir, logger, keys);
+        if (writeManifest && !keys.isEmpty()) {
+            File manifest = new File(outputDir, KEY_MANIFEST_FILE);
+            StringBuilder json = new StringBuilder();
+            json.append("{\"version\":1,\"assets\":[");
+            for (int i = 0; i < keys.size(); i++) {
+                KeyInfo keyInfo = keys.get(i);
+                if (i > 0) {
+                    json.append(',');
+                }
+                json.append("{\"name\":\"").append(jsonEscape(keyInfo.name));
+                json.append("\",\"key\":").append(keyInfo.key);
+                json.append(",\"xz\":").append(keyInfo.xz);
+                json.append('}');
+            }
+            json.append("]}");
+            writeFile(manifest, json.toString().getBytes(StandardCharsets.UTF_8));
+            if (logger != null) {
+                logger.logMessage("MT: wrote key manifest: " + KEY_MANIFEST_FILE
+                        + " (" + keys.size() + " entries)");
+            }
+        }
+        return count;
+    }
+
+    private static int decryptDirectory(File dir, File outputDir, APKLogger logger,
+                                        List<KeyInfo> keys) throws IOException {
         int count = 0;
         File[] files = dir.listFiles();
         if (files == null) {
@@ -198,7 +250,7 @@ public final class MtProtect {
         for (File file : files) {
             if (file.isDirectory()) {
                 File subOutput = outputDir == null ? null : new File(outputDir, file.getName());
-                count += decryptDirectory(file, subOutput, logger);
+                count += decryptDirectory(file, subOutput, logger, keys);
                 continue;
             }
             if (!file.isFile()) {
@@ -225,6 +277,9 @@ public final class MtProtect {
             }
             writeFile(target, decrypted);
             count++;
+            if (keys != null) {
+                keys.add(new KeyInfo(file.getName(), key, isXz(decrypted)));
+            }
             if (logger != null) {
                 logger.logMessage("MT: decrypted '" + file.getName()
                         + "' (key=0x" + Integer.toHexString(key)
@@ -233,6 +288,58 @@ public final class MtProtect {
             }
         }
         return count;
+    }
+
+    /**
+     * Re-encrypts plain content into the MT protected format:
+     * {@code MAGIC + XOR(content, key)}. The inverse of {@link #decrypt}.
+     */
+    public static byte[] encrypt(byte[] plain, int key) {
+        byte[] result = new byte[MAGIC.length + plain.length];
+        System.arraycopy(MAGIC, 0, result, 0, MAGIC.length);
+        for (int i = 0; i < plain.length; i++) {
+            result[MAGIC.length + i] = (byte) (plain[i] ^ key);
+        }
+        return result;
+    }
+
+    /**
+     * Tests if the decrypted payload is an xz compressed stream.
+     */
+    public static boolean isXz(byte[] data) {
+        return data != null && data.length >= 6
+                && data[0] == (byte) 0xFD && data[1] == '7'
+                && data[2] == 'z' && data[3] == 'X' && data[4] == 'Z' && data[5] == 0x00;
+    }
+
+    /**
+     * Name of the key manifest written next to the decrypted assets
+     * (see {@link #decryptDirectoryWithManifest}).
+     */
+    public static final String KEY_MANIFEST_FILE = "mt_protect.json";
+
+    private static final class KeyInfo {
+        final String name;
+        final int key;
+        final boolean xz;
+
+        KeyInfo(String name, int key, boolean xz) {
+            this.name = name;
+            this.key = key;
+            this.xz = xz;
+        }
+    }
+
+    private static String jsonEscape(String text) {
+        StringBuilder builder = new StringBuilder();
+        for (int i = 0; i < text.length(); i++) {
+            char ch = text.charAt(i);
+            if (ch == '"' || ch == '\\') {
+                builder.append('\\');
+            }
+            builder.append(ch);
+        }
+        return builder.toString();
     }
 
     static byte[] readFile(File file) throws IOException {

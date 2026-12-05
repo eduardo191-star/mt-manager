@@ -13,6 +13,7 @@ java {
 
 repositories {
     mavenCentral()
+    google() // apksig is published on Google's Maven repository
 }
 
 /*
@@ -29,7 +30,7 @@ dependencies {
     implementation files('../smali/baksmali/build/libs/baksmali-3.0.10.jar')
     implementation files('../smali/smali/build/libs/smali-3.0.10.jar')
 
-    implementation 'com.android.tools.build:apksig:2.3.0'
+    implementation 'com.android.tools.build:apksig:8.7.3'
     implementation 'com.google.guava:guava:31.1-android'
     implementation 'org.jcommander:jcommander:1.85'
     implementation 'org.antlr:antlr-runtime:3.5.2'

@@ -52,9 +52,61 @@ java -jar mtkit/build/libs/mtkit.jar decode   MT2.26.11.apk -o decodificado
 java -jar mtkit/build/libs/mtkit.jar build    decodificado -o reconstruido.apk --sign
 #    reensambla el smali (dex 035) y re-codifica los recursos, y firma v1+v2+v3
 #    con el keystore de debug embebido (o --ks archivo --ks-pass ... --ks-key-alias ...)
-#    Nota: para la firma v1 usar JDK 17 o anterior; en JDK 21+ se firma
-#    automáticamente solo con v2+v3
 
 java -jar mtkit/build/libs/mtkit.jar sign     reconstruido.apk -o firmado.apk
 #    firma un APK suelto
+
+java -jar mtkit/build/libs/mtkit.jar patch   reconstruido.apk -o parcheado.apk
+#    parchea las librerías nativas (.so) del APK para que una compilación
+#    modificada funcione (ver "Parche de las .so" abajo)
 ```
+
+## Parche de las .so
+
+Al reconstruir el APK hay que parchear el empaquetado de las librerías
+nativas; si no, la app reconstruida no funcionará:
+
+1. **Almacenamiento y alineación**: `mtkit patch` guarda cada `lib/**/*.so`
+   sin comprimir (STORED) y alineado a 16 KiB, y cambia el manifiesto a
+   `android:extractNativeLibs="false"`. Es el empaquetado que Android
+   espera para cargar las `.so` directamente desde el APK (y el mismo que
+   usa `zipalign -p 16384`).
+2. **Parches ELF opcionales**: el comando acepta parches a nivel ELF sobre
+   cada librería:
+   - `--neutralize libobjetivo.so:símbolo` sustituye el cuerpo de la
+     función por un `ret` inmediato de la arquitectura (arm64: `C0 03 5F D6`,
+     arm: `BX LR`, x86/x86_64: `C3`);
+   - `--patch libobjetivo.so:OFFSET_HEX:BYTES_HEX` escribe bytes en un
+     offset del archivo.
+
+   Varios valores se separan con comas; el nombre de la librería se
+   compara por sufijo, así que se puede usar `libmtprotect.so` y se aplica
+   a las cuatro ABIs.
+3. **Todo lo demás se copia byte a byte**: las entradas no tocadas
+   conservan sus bytes comprimidos originales, de modo que el resultado
+   solo difiere del APK de entrada en el manifiesto, las `.so` y la firma.
+   El APK parcheado se firma (v1+v2+v3) con el keystore embebido y se
+   verifica con apksig.
+
+Notas de la capa nativa (ver sección 4 de ANALISIS.md):
+
+- `libmtprotect.so` no exporta JNI: registra sus natives en `JNI_OnLoad` y
+  descifra `assets/8` en tiempo de ejecución. **No debe neutralizarse**
+  entera: sin ella, los assets protegidos dejan de descifrarse.
+- Los hashes hexadecimales de 32/64 caracteres que aparecen en los smali
+  ofuscados son checksums de diccionarios zstd (`dictionarySha256`), no
+  comprobaciones de firma.
+- La descodificación escribe `mt_decrypted_assets/mt_protect.json` con la
+  clave XOR y el formato (xz) de cada asset protegido; con
+  `MtProtect.encrypt(contenido, clave)` se puede re-cifrar un asset
+  parcheado y reconstruir un APK que MT siga descifrando en runtime.
+
+Ejemplo: reconstruir y parchear de principio a fin:
+
+```bash
+java -jar mtkit/build/libs/mtkit.jar decode MT2.26.11.apk -o decodificado
+# ... editar smali/recursos ...
+java -jar mtkit/build/libs/mtkit.jar build  decodificado -o reconstruido.apk --sign
+java -jar mtkit/build/libs/mtkit.jar patch  reconstruido.apk -o final.apk
+```
+
