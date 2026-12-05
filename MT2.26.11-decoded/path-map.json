@@ -1,0 +1,8338 @@
+[
+  {
+    "name": "assets/web-manager/assets/index-J-svdfU-.js",
+    "alias": "assets/web-manager/assets/alias_93c2da37.js"
+  },
+  {
+    "name": "res/ܶ֨ۖ",
+    "alias": "res/font/MT_Protector.ttf"
+  },
+  {
+    "name": "֡֨ܳ.xml",
+    "alias": "res/drawable/drawable_0x7f080169.xml"
+  },
+  {
+    "name": "֡֨᩷",
+    "alias": "res/layout/layout_0x7f0d01cf.xml"
+  },
+  {
+    "name": "֡֫۟",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080060.png"
+  },
+  {
+    "name": "֡֫ۢ.xml",
+    "alias": "res/drawable/drawable_0x7f08025a.xml"
+  },
+  {
+    "name": "֡֫᩷.xml",
+    "alias": "res/drawable/drawable_0x7f0801c1.xml"
+  },
+  {
+    "name": "֡ۗܶ.xml",
+    "alias": "res/drawable/drawable_0x7f080211.xml"
+  },
+  {
+    "name": "֡ۘᩴ.xml",
+    "alias": "res/drawable/drawable_0x7f0801d7.xml"
+  },
+  {
+    "name": "֡ۘ᩻",
+    "alias": "res/layout/layout_0x7f0d00eb.xml"
+  },
+  {
+    "name": "֡ۙܽ",
+    "alias": "res/drawable-mdpi/drawable_0x7f080054.png"
+  },
+  {
+    "name": "֡ۙ᩺",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800c0.png"
+  },
+  {
+    "name": "֡ۚܰ.xml",
+    "alias": "res/drawable/drawable_0x7f080090.xml"
+  },
+  {
+    "name": "֡ۛۨ",
+    "alias": "res/layout/layout_0x7f0d01c8.xml"
+  },
+  {
+    "name": "֡ۛ᩶.xml",
+    "alias": "res/drawable/drawable_0x7f080197.xml"
+  },
+  {
+    "name": "֡۟ۖ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f080119.png"
+  },
+  {
+    "name": "֡ۢܶ",
+    "alias": "res/layout/layout_0x7f0d009f.xml"
+  },
+  {
+    "name": "֡ۢܺ",
+    "alias": "res/layout/layout_0x7f0d01ed.xml"
+  },
+  {
+    "name": "֡ۢᩳ",
+    "alias": "res/layout/layout_0x7f0d0118.xml"
+  },
+  {
+    "name": "֡ۢᩴ.xml",
+    "alias": "res/interpolator/interpolator_0x7f0c000f.xml"
+  },
+  {
+    "name": "֡ۢ᩵",
+    "alias": "res/drawable-xhdpi/drawable_0x7f08004d.png"
+  },
+  {
+    "name": "֡ۤ֨",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800bd.png"
+  },
+  {
+    "name": "֡ۤۙ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800c0.png"
+  },
+  {
+    "name": "֡ۤۡ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f08006a.png"
+  },
+  {
+    "name": "֡ۤۨ.xml",
+    "alias": "res/drawable-night/drawable_0x7f0802c1.xml"
+  },
+  {
+    "name": "֡ۤ۬.xml",
+    "alias": "res/color/color_0x7f0600f8.xml"
+  },
+  {
+    "name": "֡ۤ᩶",
+    "alias": "res/drawable-hdpi/drawable_0x7f080116.png"
+  },
+  {
+    "name": "֡ۧܿ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800cf.png"
+  },
+  {
+    "name": "֡ۧ᩶",
+    "alias": "res/layout/layout_0x7f0d0186.xml"
+  },
+  {
+    "name": "֡ۨۙ",
+    "alias": "res/layout/layout_0x7f0d00b8.xml"
+  },
+  {
+    "name": "֡ۨۛ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800b1.png"
+  },
+  {
+    "name": "֡ۨۨ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800bc.png"
+  },
+  {
+    "name": "֡ۨܺ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800c2.png"
+  },
+  {
+    "name": "֡۫ۘ",
+    "alias": "res/layout/layout_0x7f0d0184.xml"
+  },
+  {
+    "name": "֡۬ܳ",
+    "alias": "res/layout/layout_0x7f0d00dc.xml"
+  },
+  {
+    "name": "֡۬᩶.xml",
+    "alias": "res/color/color_0x7f060014.xml"
+  },
+  {
+    "name": "֡ܰۤ",
+    "alias": "res/menu/menu_0x7f0f0002.xml"
+  },
+  {
+    "name": "֡ܳۚ.xml",
+    "alias": "res/drawable/drawable_0x7f08003b.xml"
+  },
+  {
+    "name": "֡ܳۡ",
+    "alias": "res/drawable-ldpi/drawable_0x7f080116.png"
+  },
+  {
+    "name": "֡ܳۢ.xml",
+    "alias": "res/drawable/drawable_0x7f080091.xml"
+  },
+  {
+    "name": "֡ܳ۬",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080114.png"
+  },
+  {
+    "name": "֡ܳܳ",
+    "alias": "res/drawable-night-xxxhdpi/drawable_0x7f0802fd.png"
+  },
+  {
+    "name": "֡ܶܿ.xml",
+    "alias": "res/drawable/drawable_0x7f080150.xml"
+  },
+  {
+    "name": "֡ܺۗ.xml",
+    "alias": "res/drawable/drawable_0x7f08011a.xml"
+  },
+  {
+    "name": "֡ܺۘ.xml",
+    "alias": "res/animator/animator_0x7f02002a.xml"
+  },
+  {
+    "name": "֡ܽۘ.xml",
+    "alias": "res/drawable/drawable_0x7f080144.xml"
+  },
+  {
+    "name": "֡ܽۛ.xml",
+    "alias": "res/drawable/drawable_0x7f0801a4.xml"
+  },
+  {
+    "name": "֡ܿۗ",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800ba.png"
+  },
+  {
+    "name": "֡ܿۢ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080034.png"
+  },
+  {
+    "name": "֡ܿۢ.xml",
+    "alias": "res/interpolator/interpolator_0x7f0c000b.xml"
+  },
+  {
+    "name": "֡ܿܿ.xml",
+    "alias": "res/drawable/drawable_0x7f08020b.xml"
+  },
+  {
+    "name": "֡ᩳ֡.xml",
+    "alias": "res/drawable/drawable_0x7f080185.xml"
+  },
+  {
+    "name": "֡ᩳܰ.xml",
+    "alias": "res/anim/anim_0x7f01003b.xml"
+  },
+  {
+    "name": "֡ᩳܺ.xml",
+    "alias": "res/animator/animator_0x7f020009.xml"
+  },
+  {
+    "name": "֡᩵᩷.xml",
+    "alias": "res/drawable/drawable_0x7f080093.xml"
+  },
+  {
+    "name": "֡᩶۠",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f08006e.png"
+  },
+  {
+    "name": "֡᩷ܳ",
+    "alias": "res/mipmap-hdpi/mipmap_0x7f100003.png"
+  },
+  {
+    "name": "֡᩹᩵.xml",
+    "alias": "res/drawable/drawable_0x7f0802cc.xml"
+  },
+  {
+    "name": "֡᩹᩻",
+    "alias": "res/drawable-xhdpi/drawable_0x7f08005f.png"
+  },
+  {
+    "name": "֡᩺֡",
+    "alias": "res/layout/layout_0x7f0d0164.xml"
+  },
+  {
+    "name": "֡᩺ܳ.xml",
+    "alias": "res/drawable/drawable_0x7f0802e4.xml"
+  },
+  {
+    "name": "֡᩺ᩴ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800cd.png"
+  },
+  {
+    "name": "֡᩻ܳ.xml",
+    "alias": "res/drawable/drawable_0x7f080032.xml"
+  },
+  {
+    "name": "֡᩻᩹.xml",
+    "alias": "res/drawable/drawable_0x7f08019a.xml"
+  },
+  {
+    "name": "֡᩻᩺",
+    "alias": "res/layout/layout_0x7f0d0001.xml"
+  },
+  {
+    "name": "֨֡ۘ.xml",
+    "alias": "res/drawable/drawable_0x7f080299.xml"
+  },
+  {
+    "name": "֨֡ܰ.xml",
+    "alias": "res/drawable/drawable_0x7f080044.xml"
+  },
+  {
+    "name": "֨֡᩵.xml",
+    "alias": "res/drawable/drawable_0x7f080178.xml"
+  },
+  {
+    "name": "֨֡᩺",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800cc.png"
+  },
+  {
+    "name": "֨֡᩺.xml",
+    "alias": "res/anim/anim_0x7f010011.xml"
+  },
+  {
+    "name": "֨֨֫",
+    "alias": "res/drawable-hdpi/drawable_0x7f080055.png"
+  },
+  {
+    "name": "֨֨֫.xml",
+    "alias": "res/drawable/drawable_0x7f08014b.xml"
+  },
+  {
+    "name": "֨֨ۖ.xml",
+    "alias": "res/color-v31/color_0x7f060105.xml"
+  },
+  {
+    "name": "֨֨۠.xml",
+    "alias": "res/drawable/drawable_0x7f0801f9.xml"
+  },
+  {
+    "name": "֨֨ۧ.xml",
+    "alias": "res/color/color_0x7f06027a.xml"
+  },
+  {
+    "name": "֨֫ۘ.xml",
+    "alias": "res/color/color_0x7f060335.xml"
+  },
+  {
+    "name": "֨֫ۧ.xml",
+    "alias": "res/drawable/drawable_0x7f08027b.xml"
+  },
+  {
+    "name": "֨֫۬",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800b8.png"
+  },
+  {
+    "name": "֨ۖۜ.xml",
+    "alias": "res/anim/anim_0x7f010004.xml"
+  },
+  {
+    "name": "֨ۖܿ.xml",
+    "alias": "res/drawable/drawable_0x7f08017a.xml"
+  },
+  {
+    "name": "֨ۗᩳ.xml",
+    "alias": "res/drawable/drawable_0x7f080200.xml"
+  },
+  {
+    "name": "֨ۘ۬.xml",
+    "alias": "res/drawable-v23/drawable_0x7f08003a.xml"
+  },
+  {
+    "name": "֨ۘܺ",
+    "alias": "res/layout/layout_0x7f0d0111.xml"
+  },
+  {
+    "name": "֨ۘᩴ.xml",
+    "alias": "res/color/color_0x7f060065.xml"
+  },
+  {
+    "name": "֨ۘ᩵.xml",
+    "alias": "res/anim/anim_0x7f010008.xml"
+  },
+  {
+    "name": "֨ۚ᩻.xml",
+    "alias": "res/color/color_0x7f060272.xml"
+  },
+  {
+    "name": "֨ۛܺ",
+    "alias": "res/drawable-hdpi/drawable_0x7f0802ab.png"
+  },
+  {
+    "name": "֨ۜۚ",
+    "alias": "res/layout/layout_0x7f0d0091.xml"
+  },
+  {
+    "name": "֨۟ۡ.xml",
+    "alias": "res/drawable/drawable_0x7f08019f.xml"
+  },
+  {
+    "name": "֨۟ۤ.xml",
+    "alias": "res/drawable/drawable_0x7f08011f.xml"
+  },
+  {
+    "name": "֨۟᩻.xml",
+    "alias": "res/drawable/drawable_0x7f08001f.xml"
+  },
+  {
+    "name": "֨۠ܶ.xml",
+    "alias": "res/color/color_0x7f0601b5.xml"
+  },
+  {
+    "name": "֨ۢ۟",
+    "alias": "res/layout/layout_0x7f0d0130.xml"
+  },
+  {
+    "name": "֨ۢۡ.xml",
+    "alias": "res/drawable/drawable_0x7f0802dd.xml"
+  },
+  {
+    "name": "֨ۤ֫.xml",
+    "alias": "res/anim/anim_0x7f010032.xml"
+  },
+  {
+    "name": "֨ۧ֨",
+    "alias": "res/menu/menu_0x7f0f000f.xml"
+  },
+  {
+    "name": "֨ۧܳ.xml",
+    "alias": "res/color/color_0x7f06000b.xml"
+  },
+  {
+    "name": "֨ۧ᩺.xml",
+    "alias": "res/drawable/drawable_0x7f08027d.xml"
+  },
+  {
+    "name": "֨۫ۛ",
+    "alias": "res/drawable-night-xxxhdpi/drawable_0x7f0802ff.png"
+  },
+  {
+    "name": "֨۬ۙ.xml",
+    "alias": "res/drawable/drawable_0x7f0802bb.xml"
+  },
+  {
+    "name": "֨ܰۡ.xml",
+    "alias": "res/drawable/drawable_0x7f08029e.xml"
+  },
+  {
+    "name": "֨ܳ֨",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0802b9.png"
+  },
+  {
+    "name": "֨ܶۚ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f08006f.png"
+  },
+  {
+    "name": "֨ܶ۬",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800b7.png"
+  },
+  {
+    "name": "֨ܽ᩹.xml",
+    "alias": "res/drawable/drawable_0x7f0802d5.xml"
+  },
+  {
+    "name": "֨ܿܿ.xml",
+    "alias": "res/drawable/drawable_0x7f08023e.xml"
+  },
+  {
+    "name": "֨ᩳۜ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800ca.xml"
+  },
+  {
+    "name": "֨ᩳܰ.xml",
+    "alias": "res/color/color_0x7f06032c.xml"
+  },
+  {
+    "name": "֨ᩳܺ",
+    "alias": "res/layout/layout_0x7f0d01ce.xml"
+  },
+  {
+    "name": "֨ᩳܿ.xml",
+    "alias": "res/drawable/drawable_0x7f08028e.xml"
+  },
+  {
+    "name": "֨ᩳᩳ.xml",
+    "alias": "res/animator/animator_0x7f02001f.xml"
+  },
+  {
+    "name": "֨ᩴ֡.xml",
+    "alias": "res/drawable/drawable_0x7f080097.xml"
+  },
+  {
+    "name": "֨ᩴ᩷.xml",
+    "alias": "res/drawable/drawable_0x7f080202.xml"
+  },
+  {
+    "name": "֨᩵ܿ",
+    "alias": "res/layout/layout_0x7f0d00d7.xml"
+  },
+  {
+    "name": "֨᩶᩵",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0802d2.png"
+  },
+  {
+    "name": "֨᩷֫.xml",
+    "alias": "res/drawable/drawable_0x7f0802ec.xml"
+  },
+  {
+    "name": "֨᩷۬.xml",
+    "alias": "res/drawable/drawable_0x7f0801af.xml"
+  },
+  {
+    "name": "֨᩷ܳ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800b4.png"
+  },
+  {
+    "name": "֨᩺ۗ",
+    "alias": "res/layout/layout_0x7f0d0148.xml"
+  },
+  {
+    "name": "֨᩻֡",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800af.png"
+  },
+  {
+    "name": "֨᩻ۨ.xml",
+    "alias": "res/drawable/drawable_0x7f0802e0.xml"
+  },
+  {
+    "name": "֨᩻ܳ.xml",
+    "alias": "res/drawable/drawable_0x7f080189.xml"
+  },
+  {
+    "name": "֨᩻ܶ.xml",
+    "alias": "res/drawable/drawable_0x7f0802be.xml"
+  },
+  {
+    "name": "֫֡ܶ",
+    "alias": "res/layout/layout_0x7f0d01e7.xml"
+  },
+  {
+    "name": "֫֨ۧ",
+    "alias": "res/drawable-hdpi/drawable_0x7f08006a.png"
+  },
+  {
+    "name": "֫֨ۨ.xml",
+    "alias": "res/drawable/drawable_0x7f0801ff.xml"
+  },
+  {
+    "name": "֫֫ۘ",
+    "alias": "res/layout/layout_0x7f0d0102.xml"
+  },
+  {
+    "name": "֫ۖ֨",
+    "alias": "res/layout/layout_0x7f0d00e3.xml"
+  },
+  {
+    "name": "֫ۙۜ",
+    "alias": "res/layout/layout_0x7f0d003c.xml"
+  },
+  {
+    "name": "֫ۚܺ",
+    "alias": "res/layout/layout_0x7f0d00da.xml"
+  },
+  {
+    "name": "֫ۛܺ",
+    "alias": "res/layout/layout_0x7f0d001d.xml"
+  },
+  {
+    "name": "֫ۜۨ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800b0.png"
+  },
+  {
+    "name": "֫ۜܰ.xml",
+    "alias": "res/anim/anim_0x7f010013.xml"
+  },
+  {
+    "name": "֫ۡۙ",
+    "alias": "res/layout/layout_0x7f0d012c.xml"
+  },
+  {
+    "name": "֫ۢۚ",
+    "alias": "res/layout/layout_0x7f0d013a.xml"
+  },
+  {
+    "name": "֫ۢۨ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800c7.png"
+  },
+  {
+    "name": "֫ۢܰ",
+    "alias": "res/layout/layout_0x7f0d007e.xml"
+  },
+  {
+    "name": "֫ۤۨ.xml",
+    "alias": "res/color/color_0x7f0602d3.xml"
+  },
+  {
+    "name": "֫ۤܶ.xml",
+    "alias": "res/color/color_0x7f06033f.xml"
+  },
+  {
+    "name": "֫ۧۘ.xml",
+    "alias": "res/drawable/drawable_0x7f080087.xml"
+  },
+  {
+    "name": "֫ۧ᩹",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800b1.png"
+  },
+  {
+    "name": "֫ۨۡ.xml",
+    "alias": "res/drawable/drawable_0x7f0801cc.xml"
+  },
+  {
+    "name": "֫۫᩶.xml",
+    "alias": "res/color/color_0x7f060013.xml"
+  },
+  {
+    "name": "֫۫᩺",
+    "alias": "res/layout/layout_0x7f0d01a9.xml"
+  },
+  {
+    "name": "֫۬᩷.xml",
+    "alias": "res/animator/animator_0x7f02000c.xml"
+  },
+  {
+    "name": "֫ܰᩳ.xml",
+    "alias": "res/color/color_0x7f06030c.xml"
+  },
+  {
+    "name": "֫ܳۡ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800cb.png"
+  },
+  {
+    "name": "֫ܳܶ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800b8.png"
+  },
+  {
+    "name": "֫ܳ᩶",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800a2.png"
+  },
+  {
+    "name": "֫ܳ᩻",
+    "alias": "res/layout/layout_0x7f0d0061.xml"
+  },
+  {
+    "name": "֫ܶۖ.xml",
+    "alias": "res/drawable/drawable_0x7f080038.xml"
+  },
+  {
+    "name": "֫ܶ۬.xml",
+    "alias": "res/animator/animator_0x7f020031.xml"
+  },
+  {
+    "name": "֫ܿ۬",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800c3.png"
+  },
+  {
+    "name": "֫ᩳۖ.xml",
+    "alias": "res/drawable/drawable_0x7f080111.xml"
+  },
+  {
+    "name": "֫ᩴ֨.xml",
+    "alias": "res/drawable/drawable_0x7f08018d.xml"
+  },
+  {
+    "name": "֫ᩴ᩺.xml",
+    "alias": "res/anim/anim_0x7f01001c.xml"
+  },
+  {
+    "name": "֫᩵ܳ",
+    "alias": "res/layout-v26/layout_0x7f0d0195.xml"
+  },
+  {
+    "name": "֫᩵ܺ.xml",
+    "alias": "res/color/color_0x7f06034d.xml"
+  },
+  {
+    "name": "֫᩶ۧ.xml",
+    "alias": "res/anim/anim_0x7f010009.xml"
+  },
+  {
+    "name": "֫᩷ᩴ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800bc.png"
+  },
+  {
+    "name": "֫᩷᩷.xml",
+    "alias": "res/xml/xml_0x7f150003.xml"
+  },
+  {
+    "name": "֫᩸ܶ.xml",
+    "alias": "res/drawable/drawable_0x7f0802b5.xml"
+  },
+  {
+    "name": "֫᩸᩷.xml",
+    "alias": "res/drawable/drawable_0x7f08018c.xml"
+  },
+  {
+    "name": "֫᩺ܰ.xml",
+    "alias": "res/drawable/drawable_0x7f080015.xml"
+  },
+  {
+    "name": "֫᩺ܶ.xml",
+    "alias": "res/drawable/drawable_0x7f080007.xml"
+  },
+  {
+    "name": "ۖ֡ۖ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800bb.png"
+  },
+  {
+    "name": "ۖ֡᩶.xml",
+    "alias": "res/color/color_0x7f06000a.xml"
+  },
+  {
+    "name": "ۖ֡᩻.xml",
+    "alias": "res/drawable/drawable_0x7f080037.xml"
+  },
+  {
+    "name": "ۖ֨ۚ.xml",
+    "alias": "res/xml/xml_0x7f150000.xml"
+  },
+  {
+    "name": "ۖ֨۠.xml",
+    "alias": "res/drawable/drawable_0x7f0801d9.xml"
+  },
+  {
+    "name": "ۖ֫ۙ.xml",
+    "alias": "res/drawable/drawable_0x7f080232.xml"
+  },
+  {
+    "name": "ۖ֫ۜ.xml",
+    "alias": "res/drawable/drawable_0x7f08002b.xml"
+  },
+  {
+    "name": "ۖ֫۟.xml",
+    "alias": "res/anim/anim_0x7f01001b.xml"
+  },
+  {
+    "name": "ۖ֫۠.xml",
+    "alias": "res/anim/anim_0x7f01000b.xml"
+  },
+  {
+    "name": "ۖ֫᩵.xml",
+    "alias": "res/drawable/drawable_0x7f080012.xml"
+  },
+  {
+    "name": "ۖ֫᩻.xml",
+    "alias": "res/interpolator/interpolator_0x7f0c000e.xml"
+  },
+  {
+    "name": "ۖۖۤ",
+    "alias": "res/layout/layout_0x7f0d0079.xml"
+  },
+  {
+    "name": "ۖۗۗ.xml",
+    "alias": "res/drawable/drawable_0x7f08009c.xml"
+  },
+  {
+    "name": "ۖۗ᩵.xml",
+    "alias": "res/drawable/drawable_0x7f080231.xml"
+  },
+  {
+    "name": "ۖۘܶ.xml",
+    "alias": "res/color/color_0x7f060330.xml"
+  },
+  {
+    "name": "ۖۘ᩵",
+    "alias": "res/layout/layout_0x7f0d0199.xml"
+  },
+  {
+    "name": "ۖۙۨ.xml",
+    "alias": "res/animator/animator_0x7f020011.xml"
+  },
+  {
+    "name": "ۖۙܰ",
+    "alias": "res/layout/layout_0x7f0d01c6.xml"
+  },
+  {
+    "name": "ۖۚ۫.xml",
+    "alias": "res/drawable/drawable_0x7f080126.xml"
+  },
+  {
+    "name": "ۖۚ۬",
+    "alias": "res/layout/layout_0x7f0d0009.xml"
+  },
+  {
+    "name": "ۖۚܺ",
+    "alias": "res/layout/layout_0x7f0d008c.xml"
+  },
+  {
+    "name": "ۖۛܳ",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800b6.png"
+  },
+  {
+    "name": "ۖۛ᩵.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800ba.xml"
+  },
+  {
+    "name": "ۖۜۘ",
+    "alias": "res/layout/layout_0x7f0d0040.xml"
+  },
+  {
+    "name": "ۖ۟ۙ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080050.png"
+  },
+  {
+    "name": "ۖ۟ۛ.xml",
+    "alias": "res/color-v31/color_0x7f0600e9.xml"
+  },
+  {
+    "name": "ۖ۟۠",
+    "alias": "res/layout/layout_0x7f0d018c.xml"
+  },
+  {
+    "name": "ۖۡ֫.xml",
+    "alias": "res/drawable/drawable_0x7f080180.xml"
+  },
+  {
+    "name": "ۖۡ۫",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f080116.png"
+  },
+  {
+    "name": "ۖۢ᩹",
+    "alias": "res/layout/layout_0x7f0d00a7.xml"
+  },
+  {
+    "name": "ۖۤ֨",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f080033.png"
+  },
+  {
+    "name": "ۖۧۛ.xml",
+    "alias": "res/drawable/drawable_0x7f08020a.xml"
+  },
+  {
+    "name": "ۖۨۚ.xml",
+    "alias": "res/drawable-v23/drawable_0x7f0800a5.xml"
+  },
+  {
+    "name": "ۖۨ᩶",
+    "alias": "res/layout/layout_0x7f0d01e0.xml"
+  },
+  {
+    "name": "ۖۨ᩻.xml",
+    "alias": "res/color/color_0x7f060016.xml"
+  },
+  {
+    "name": "ۖ۫ܺ",
+    "alias": "res/layout/layout_0x7f0d0166.xml"
+  },
+  {
+    "name": "ۖ۬ۚ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0801ac.png"
+  },
+  {
+    "name": "ۖܰ֫",
+    "alias": "res/layout/layout_0x7f0d00af.xml"
+  },
+  {
+    "name": "ۖܰ۠.xml",
+    "alias": "res/drawable/drawable_0x7f080085.xml"
+  },
+  {
+    "name": "ۖܰۢ.xml",
+    "alias": "res/interpolator/interpolator_0x7f0c000d.xml"
+  },
+  {
+    "name": "ۖܰ۬.xml",
+    "alias": "res/drawable/drawable_0x7f080094.xml"
+  },
+  {
+    "name": "ۖܳۨ.xml",
+    "alias": "res/drawable/drawable_0x7f08027c.xml"
+  },
+  {
+    "name": "ۖܳܰ.xml",
+    "alias": "res/drawable/drawable_0x7f08019d.xml"
+  },
+  {
+    "name": "ۖܶܽ.xml",
+    "alias": "res/animator/animator_0x7f020013.xml"
+  },
+  {
+    "name": "ۖܺ۟.xml",
+    "alias": "res/drawable/drawable_0x7f0801f6.xml"
+  },
+  {
+    "name": "ۖܽۜ",
+    "alias": "res/drawable-mdpi/drawable_0x7f080073.png"
+  },
+  {
+    "name": "ۖܽ۟.xml",
+    "alias": "res/drawable/drawable_0x7f0802a7.xml"
+  },
+  {
+    "name": "ۖܽۤ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800bf.png"
+  },
+  {
+    "name": "ۖܽᩴ",
+    "alias": "res/layout/layout_0x7f0d0153.xml"
+  },
+  {
+    "name": "ۖܿۗ",
+    "alias": "res/layout/layout_0x7f0d0104.xml"
+  },
+  {
+    "name": "ۖܿۘ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800be.png"
+  },
+  {
+    "name": "ۖܿᩴ",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800ca.png"
+  },
+  {
+    "name": "ۖᩳۨ",
+    "alias": "res/layout/layout_0x7f0d01b1.xml"
+  },
+  {
+    "name": "ۖᩴۡ.xml",
+    "alias": "res/drawable/drawable_0x7f080287.xml"
+  },
+  {
+    "name": "ۖᩴۧ",
+    "alias": "res/layout/layout_0x7f0d012e.xml"
+  },
+  {
+    "name": "ۖᩴܿ.xml",
+    "alias": "res/drawable/drawable_0x7f08023b.xml"
+  },
+  {
+    "name": "ۖᩴᩳ",
+    "alias": "res/layout/layout_0x7f0d010c.xml"
+  },
+  {
+    "name": "ۖᩴ᩷",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800bf.png"
+  },
+  {
+    "name": "ۖ᩵ۘ.xml",
+    "alias": "res/color-v23/color_0x7f060003.xml"
+  },
+  {
+    "name": "ۖ᩵ۙ.xml",
+    "alias": "res/interpolator/interpolator_0x7f0c0002.xml"
+  },
+  {
+    "name": "ۖ᩵ܺ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800b2.png"
+  },
+  {
+    "name": "ۖ᩶ۜ.xml",
+    "alias": "res/drawable/drawable_0x7f08022e.xml"
+  },
+  {
+    "name": "ۖ᩶ܿ.xml",
+    "alias": "res/xml/xml_0x7f150001.xml"
+  },
+  {
+    "name": "ۖ᩷ܰ.xml",
+    "alias": "res/animator/animator_0x7f020008.xml"
+  },
+  {
+    "name": "ۖ᩷ܶ.xml",
+    "alias": "res/drawable/drawable_0x7f0802f9.xml"
+  },
+  {
+    "name": "ۖ᩸ۙ",
+    "alias": "res/layout/layout_0x7f0d009c.xml"
+  },
+  {
+    "name": "ۖ᩸ܳ",
+    "alias": "res/layout/layout_0x7f0d0083.xml"
+  },
+  {
+    "name": "ۖ᩸ᩳ.xml",
+    "alias": "res/color-v31/color_0x7f06010e.xml"
+  },
+  {
+    "name": "ۖ᩸᩹",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800af.png"
+  },
+  {
+    "name": "ۖ᩹ۢ",
+    "alias": "res/layout/layout_0x7f0d0035.xml"
+  },
+  {
+    "name": "ۖ᩺ۙ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f08006e.png"
+  },
+  {
+    "name": "ۖ᩺۟",
+    "alias": "res/layout/layout_0x7f0d0006.xml"
+  },
+  {
+    "name": "ۖ᩺ۡ.xml",
+    "alias": "res/drawable/drawable_0x7f080296.xml"
+  },
+  {
+    "name": "ۖ᩻ۢ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800ca.png"
+  },
+  {
+    "name": "ۖ᩻᩵.xml",
+    "alias": "res/drawable/drawable_0x7f0801e8.xml"
+  },
+  {
+    "name": "ۖ᩻᩺.xml",
+    "alias": "res/drawable/drawable_0x7f08009e.xml"
+  },
+  {
+    "name": "ۗ֡۠.xml",
+    "alias": "res/drawable/drawable_0x7f08019b.xml"
+  },
+  {
+    "name": "ۗ֡ܿ",
+    "alias": "res/layout/layout_0x7f0d0031.xml"
+  },
+  {
+    "name": "ۗ֨۬.xml",
+    "alias": "res/anim/anim_0x7f010007.xml"
+  },
+  {
+    "name": "ۗ֨ܳ",
+    "alias": "res/layout/layout_0x7f0d01e3.xml"
+  },
+  {
+    "name": "ۗ֨ᩳ",
+    "alias": "res/layout-v22/layout_0x7f0d01a9.xml"
+  },
+  {
+    "name": "ۗۖۤ",
+    "alias": "res/layout/layout_0x7f0d002c.xml"
+  },
+  {
+    "name": "ۗۖܺ.xml",
+    "alias": "res/drawable/drawable_0x7f080226.xml"
+  },
+  {
+    "name": "ۗۖܽ.xml",
+    "alias": "res/drawable/drawable_0x7f0802c4.xml"
+  },
+  {
+    "name": "ۗۗۗ.xml",
+    "alias": "res/drawable/drawable_0x7f080053.xml"
+  },
+  {
+    "name": "ۗۗۧ.xml",
+    "alias": "res/color-v31/color_0x7f0600e1.xml"
+  },
+  {
+    "name": "ۗۗܽ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800c7.png"
+  },
+  {
+    "name": "ۗۗܿ",
+    "alias": "res/layout/layout_0x7f0d0033.xml"
+  },
+  {
+    "name": "ۗۘܿ.xml",
+    "alias": "res/color-v31/color_0x7f060120.xml"
+  },
+  {
+    "name": "ۗۙ֨",
+    "alias": "res/layout/layout_0x7f0d0078.xml"
+  },
+  {
+    "name": "ۗۙۖ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f08005d.png"
+  },
+  {
+    "name": "ۗۙۨ",
+    "alias": "res/layout/layout_0x7f0d006f.xml"
+  },
+  {
+    "name": "ۗۙᩳ.xml",
+    "alias": "res/anim/anim_0x7f01001a.xml"
+  },
+  {
+    "name": "ۗۛܿ.xml",
+    "alias": "res/drawable/drawable_0x7f0801fc.xml"
+  },
+  {
+    "name": "ۗۛᩴ.xml",
+    "alias": "res/drawable/drawable_0x7f080049.xml"
+  },
+  {
+    "name": "ۗۛ᩹.xml",
+    "alias": "res/drawable/drawable_0x7f080227.xml"
+  },
+  {
+    "name": "ۗ۟֫",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0801ad.png"
+  },
+  {
+    "name": "ۗ۠ۗ.xml",
+    "alias": "res/color/color_0x7f0602d8.xml"
+  },
+  {
+    "name": "ۗ۠۫.xml",
+    "alias": "res/anim/anim_0x7f010014.xml"
+  },
+  {
+    "name": "ۗۡۡ.xml",
+    "alias": "res/drawable/drawable_0x7f080153.xml"
+  },
+  {
+    "name": "ۗۡ᩻",
+    "alias": "res/layout/layout_0x7f0d005d.xml"
+  },
+  {
+    "name": "ۗۤܿ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800c6.png"
+  },
+  {
+    "name": "ۗۧ۫.xml",
+    "alias": "res/drawable/drawable_0x7f080139.xml"
+  },
+  {
+    "name": "ۗۧܿ",
+    "alias": "res/menu/menu_0x7f0f0004.xml"
+  },
+  {
+    "name": "ۗۨۚ.xml",
+    "alias": "res/drawable/drawable_0x7f080212.xml"
+  },
+  {
+    "name": "ۗۨܶ.xml",
+    "alias": "res/anim/anim_0x7f010033.xml"
+  },
+  {
+    "name": "ۗ۫֫.xml",
+    "alias": "res/color/color_0x7f06033b.xml"
+  },
+  {
+    "name": "ۗ۫ۛ.xml",
+    "alias": "res/drawable/drawable_0x7f080157.xml"
+  },
+  {
+    "name": "ۗ۫ܽ.xml",
+    "alias": "res/anim/anim_0x7f01001d.xml"
+  },
+  {
+    "name": "ۗ۬ۚ.xml",
+    "alias": "res/drawable/drawable_0x7f08001a.xml"
+  },
+  {
+    "name": "ۗ۬ᩴ",
+    "alias": "res/layout/layout_0x7f0d00ca.xml"
+  },
+  {
+    "name": "ۗܰۖ.xml",
+    "alias": "res/color/color_0x7f0600c8.xml"
+  },
+  {
+    "name": "ۗܳܳ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800b7.png"
+  },
+  {
+    "name": "ۗܶۗ.xml",
+    "alias": "res/anim/anim_0x7f01002d.xml"
+  },
+  {
+    "name": "ۗܶۢ.xml",
+    "alias": "res/drawable/drawable_0x7f08016c.xml"
+  },
+  {
+    "name": "ۗܶ᩸.xml",
+    "alias": "res/drawable/drawable_0x7f0802ba.xml"
+  },
+  {
+    "name": "ۗܶ᩹.xml",
+    "alias": "res/color/color_0x7f060012.xml"
+  },
+  {
+    "name": "ۗܺܶ.xml",
+    "alias": "res/color/color_0x7f060001.xml"
+  },
+  {
+    "name": "ۗܺᩳ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800b8.png"
+  },
+  {
+    "name": "ۗܺᩳ.xml",
+    "alias": "res/animator/animator_0x7f02000a.xml"
+  },
+  {
+    "name": "ۗܽۧ.xml",
+    "alias": "res/drawable/drawable_0x7f080196.xml"
+  },
+  {
+    "name": "ۗܿ֨.xml",
+    "alias": "res/drawable/drawable_0x7f08015b.xml"
+  },
+  {
+    "name": "ۗܿ᩶",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800c0.png"
+  },
+  {
+    "name": "ۗᩳܰ",
+    "alias": "res/layout/layout_0x7f0d002e.xml"
+  },
+  {
+    "name": "ۗᩴۛ.xml",
+    "alias": "res/drawable/drawable_0x7f0801a5.xml"
+  },
+  {
+    "name": "ۗ᩵᩵",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f08004e.png"
+  },
+  {
+    "name": "ۗ᩵᩶",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800b7.png"
+  },
+  {
+    "name": "ۗ᩶۬.xml",
+    "alias": "res/drawable/drawable_0x7f0802fa.xml"
+  },
+  {
+    "name": "ۗ᩶᩵",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080028.png"
+  },
+  {
+    "name": "ۗ᩷ۨ.xml",
+    "alias": "res/drawable/drawable_0x7f080201.xml"
+  },
+  {
+    "name": "ۗ᩸֡",
+    "alias": "res/layout/layout_0x7f0d019c.xml"
+  },
+  {
+    "name": "ۗ᩸ۘ",
+    "alias": "res/layout/layout_0x7f0d0138.xml"
+  },
+  {
+    "name": "ۗ᩸۟.xml",
+    "alias": "res/color/color_0x7f06030d.xml"
+  },
+  {
+    "name": "ۗ᩹֫.xml",
+    "alias": "res/color/color_0x7f060333.xml"
+  },
+  {
+    "name": "ۗ᩹ۜ.xml",
+    "alias": "res/color/color_0x7f0600ec.xml"
+  },
+  {
+    "name": "ۗ᩹᩸",
+    "alias": "res/layout/layout_0x7f0d00f9.xml"
+  },
+  {
+    "name": "ۗ᩺֨.xml",
+    "alias": "res/color-v23/color_0x7f060018.xml"
+  },
+  {
+    "name": "ۗ᩺ۚ.xml",
+    "alias": "res/color-v31/color_0x7f0600e6.xml"
+  },
+  {
+    "name": "ۗ᩺ܶ",
+    "alias": "res/drawable-mdpi/drawable_0x7f08004d.png"
+  },
+  {
+    "name": "ۗ᩻ۗ",
+    "alias": "res/layout/layout_0x7f0d0108.xml"
+  },
+  {
+    "name": "ۗ᩻᩻.xml",
+    "alias": "res/drawable/drawable_0x7f08025b.xml"
+  },
+  {
+    "name": "ۘ֡᩺.xml",
+    "alias": "res/color/color_0x7f0600ed.xml"
+  },
+  {
+    "name": "ۘ֨᩹",
+    "alias": "res/layout/layout_0x7f0d0013.xml"
+  },
+  {
+    "name": "ۘۖܶ",
+    "alias": "res/layout/layout_0x7f0d00b9.xml"
+  },
+  {
+    "name": "ۘۖᩳ",
+    "alias": "res/layout/layout_0x7f0d01f4.xml"
+  },
+  {
+    "name": "ۘۗ֨",
+    "alias": "res/layout/layout_0x7f0d01e1.xml"
+  },
+  {
+    "name": "ۘۗ֫",
+    "alias": "res/layout/layout_0x7f0d0024.xml"
+  },
+  {
+    "name": "ۘۗ֫.xml",
+    "alias": "res/animator/animator_0x7f020018.xml"
+  },
+  {
+    "name": "ۘۗۚ",
+    "alias": "res/layout/layout_0x7f0d0126.xml"
+  },
+  {
+    "name": "ۘۘ᩸.xml",
+    "alias": "res/color/color_0x7f0600fb.xml"
+  },
+  {
+    "name": "ۘۙ۠",
+    "alias": "res/layout/layout_0x7f0d0105.xml"
+  },
+  {
+    "name": "ۘۚ᩵",
+    "alias": "res/layout/layout_0x7f0d0088.xml"
+  },
+  {
+    "name": "ۘۛ᩻.xml",
+    "alias": "res/color/color_0x7f060265.xml"
+  },
+  {
+    "name": "ۘۜ֨",
+    "alias": "res/layout/layout_0x7f0d015a.xml"
+  },
+  {
+    "name": "ۘ۠᩸",
+    "alias": "res/layout/layout_0x7f0d0103.xml"
+  },
+  {
+    "name": "ۘۤᩳ",
+    "alias": "res/drawable-hdpi/drawable_0x7f080061.png"
+  },
+  {
+    "name": "ۘۧ֡.xml",
+    "alias": "res/drawable/drawable_0x7f080243.xml"
+  },
+  {
+    "name": "ۘۧ۟.xml",
+    "alias": "res/color/color_0x7f060260.xml"
+  },
+  {
+    "name": "ۘۧۧ.xml",
+    "alias": "res/color/color_0x7f060271.xml"
+  },
+  {
+    "name": "ۘۧ᩸",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800c0.png"
+  },
+  {
+    "name": "ۘ۫ۖ.xml",
+    "alias": "res/color/color_0x7f060261.xml"
+  },
+  {
+    "name": "ۘ۫ۗ.xml",
+    "alias": "res/drawable/drawable_0x7f0801bb.xml"
+  },
+  {
+    "name": "ۘ۫ۚ.xml",
+    "alias": "res/drawable/drawable_0x7f0801e4.xml"
+  },
+  {
+    "name": "ۘ۫᩶.xml",
+    "alias": "res/color/color_0x7f060342.xml"
+  },
+  {
+    "name": "ۘ۬ۛ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f08005f.png"
+  },
+  {
+    "name": "ۘ۬᩹",
+    "alias": "res/mipmap-xxhdpi/mipmap_0x7f100003.png"
+  },
+  {
+    "name": "ۘܰ۬.xml",
+    "alias": "res/color/color_0x7f060084.xml"
+  },
+  {
+    "name": "ۘܰᩴ",
+    "alias": "res/layout/layout_0x7f0d00ad.xml"
+  },
+  {
+    "name": "ۘܳۗ.xml",
+    "alias": "res/drawable/drawable_0x7f0801ec.xml"
+  },
+  {
+    "name": "ۘܳۛ",
+    "alias": "res/layout/layout_0x7f0d0180.xml"
+  },
+  {
+    "name": "ۘܳۢ.xml",
+    "alias": "res/anim/anim_0x7f01001e.xml"
+  },
+  {
+    "name": "ۘܶۢ.xml",
+    "alias": "res/drawable/drawable_0x7f080276.xml"
+  },
+  {
+    "name": "ۘܺ۟",
+    "alias": "res/layout/layout_0x7f0d01e2.xml"
+  },
+  {
+    "name": "ۘܺܰ.xml",
+    "alias": "res/animator/animator_0x7f020020.xml"
+  },
+  {
+    "name": "ۘܽ۠",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800b3.png"
+  },
+  {
+    "name": "ۘܿۛ",
+    "alias": "res/layout/layout_0x7f0d0021.xml"
+  },
+  {
+    "name": "ۘܿ۟",
+    "alias": "res/layout/layout_0x7f0d00d8.xml"
+  },
+  {
+    "name": "ۘܿۡ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800b5.png"
+  },
+  {
+    "name": "ۘܿ۬",
+    "alias": "res/drawable-hdpi/drawable_0x7f08002e.png"
+  },
+  {
+    "name": "ۘܿܺ.xml",
+    "alias": "res/drawable/drawable_0x7f080101.xml"
+  },
+  {
+    "name": "ۘܿ᩻",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f08002d.png"
+  },
+  {
+    "name": "ۘᩳۘ.xml",
+    "alias": "res/color/color_0x7f060064.xml"
+  },
+  {
+    "name": "ۘᩳ۫",
+    "alias": "res/layout/layout_0x7f0d011a.xml"
+  },
+  {
+    "name": "ۘᩴۚ.xml",
+    "alias": "res/anim/anim_0x7f01002e.xml"
+  },
+  {
+    "name": "ۘ᩵ۘ.xml",
+    "alias": "res/color/color_0x7f060270.xml"
+  },
+  {
+    "name": "ۘ᩵ᩴ.xml",
+    "alias": "res/color/color_0x7f060269.xml"
+  },
+  {
+    "name": "ۘ᩵᩶",
+    "alias": "res/drawable-hdpi/drawable_0x7f080059.png"
+  },
+  {
+    "name": "ۘ᩶ۧ",
+    "alias": "res/drawable-hdpi/drawable_0x7f080119.png"
+  },
+  {
+    "name": "ۘ᩸֨.xml",
+    "alias": "res/anim/anim_0x7f010026.xml"
+  },
+  {
+    "name": "ۘ᩸۬",
+    "alias": "res/menu/menu_0x7f0f001c.xml"
+  },
+  {
+    "name": "ۘ᩹֡.xml",
+    "alias": "res/color/color_0x7f06034f.xml"
+  },
+  {
+    "name": "ۘ᩺֨",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800cd.png"
+  },
+  {
+    "name": "ۘ᩺ۤ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f08006c.png"
+  },
+  {
+    "name": "ۘ᩻ܰ.xml",
+    "alias": "res/drawable/drawable_0x7f08029a.xml"
+  },
+  {
+    "name": "ۙ֡ۖ.xml",
+    "alias": "res/drawable/drawable_0x7f080124.xml"
+  },
+  {
+    "name": "ۙ֡ۛ.xml",
+    "alias": "res/drawable/drawable_0x7f08001c.xml"
+  },
+  {
+    "name": "ۙ֡ۤ",
+    "alias": "res/layout/layout_0x7f0d0005.xml"
+  },
+  {
+    "name": "ۙ֡᩸",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800c1.png"
+  },
+  {
+    "name": "ۙ֡᩹",
+    "alias": "res/layout/layout_0x7f0d0160.xml"
+  },
+  {
+    "name": "ۙ֨۟.xml",
+    "alias": "res/color-v31/color_0x7f060123.xml"
+  },
+  {
+    "name": "ۙ֨᩷.xml",
+    "alias": "res/color-v31/color_0x7f060121.xml"
+  },
+  {
+    "name": "ۙ֫ۨ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800b7.png"
+  },
+  {
+    "name": "ۙ֫ܶ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080061.png"
+  },
+  {
+    "name": "ۙ֫᩵",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800b5.png"
+  },
+  {
+    "name": "ۙۖܿ.xml",
+    "alias": "res/color/color_0x7f0602f5.xml"
+  },
+  {
+    "name": "ۙۗۛ",
+    "alias": "res/layout/layout_0x7f0d00ff.xml"
+  },
+  {
+    "name": "ۙۗ᩷",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0802fd.png"
+  },
+  {
+    "name": "ۙۘ۫.xml",
+    "alias": "res/drawable/drawable_0x7f0802f1.xml"
+  },
+  {
+    "name": "ۙۘܿ.xml",
+    "alias": "res/drawable/drawable_0x7f08003e.xml"
+  },
+  {
+    "name": "ۙۙܰ.xml",
+    "alias": "res/drawable/drawable_0x7f0801dc.xml"
+  },
+  {
+    "name": "ۙۚ֡",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800ae.png"
+  },
+  {
+    "name": "ۙۚۜ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f080155.xml"
+  },
+  {
+    "name": "ۙۚۧ.xml",
+    "alias": "res/anim/anim_0x7f01002c.xml"
+  },
+  {
+    "name": "ۙۚᩳ",
+    "alias": "res/layout/layout_0x7f0d012d.xml"
+  },
+  {
+    "name": "ۙۚ᩻.xml",
+    "alias": "res/drawable/drawable_0x7f080295.xml"
+  },
+  {
+    "name": "ۙۛ۟",
+    "alias": "res/layout/layout_0x7f0d001e.xml"
+  },
+  {
+    "name": "ۙۛۢ",
+    "alias": "res/layout/layout_0x7f0d00db.xml"
+  },
+  {
+    "name": "ۙۛܺ",
+    "alias": "res/menu/menu_0x7f0f0007.xml"
+  },
+  {
+    "name": "ۙ۟ۤ.xml",
+    "alias": "res/color/color_0x7f060017.xml"
+  },
+  {
+    "name": "ۙ۟۫",
+    "alias": "res/layout/layout_0x7f0d016b.xml"
+  },
+  {
+    "name": "ۙ۟ܰ.xml",
+    "alias": "res/drawable/drawable_0x7f0802c5.xml"
+  },
+  {
+    "name": "ۙ۟ᩳ.xml",
+    "alias": "res/anim/anim_0x7f01003a.xml"
+  },
+  {
+    "name": "ۙ۠֫.xml",
+    "alias": "res/drawable/drawable_0x7f08004b.xml"
+  },
+  {
+    "name": "ۙ۠ܺ",
+    "alias": "res/layout/layout_0x7f0d016c.xml"
+  },
+  {
+    "name": "ۙ۠᩷.xml",
+    "alias": "res/color/color_0x7f0601bc.xml"
+  },
+  {
+    "name": "ۙۡۛ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080061.png"
+  },
+  {
+    "name": "ۙۡ᩶",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800ca.png"
+  },
+  {
+    "name": "ۙۤ᩻",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800be.png"
+  },
+  {
+    "name": "ۙۧ֡",
+    "alias": "res/layout/layout_0x7f0d018d.xml"
+  },
+  {
+    "name": "ۙۧۜ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800af.png"
+  },
+  {
+    "name": "ۙۨۗ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800c3.png"
+  },
+  {
+    "name": "ۙۨܿ",
+    "alias": "res/drawable-hdpi/drawable_0x7f080074.png"
+  },
+  {
+    "name": "ۙ۫ۜ.xml",
+    "alias": "res/drawable/drawable_0x7f080062.xml"
+  },
+  {
+    "name": "ۙ۫ܰ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800c3.png"
+  },
+  {
+    "name": "ۙ۫᩵.xml",
+    "alias": "res/drawable/drawable_0x7f08023f.xml"
+  },
+  {
+    "name": "ۙܰ᩸",
+    "alias": "res/layout/layout_0x7f0d0165.xml"
+  },
+  {
+    "name": "ۙܳܳ.xml",
+    "alias": "res/color/color_0x7f0600f1.xml"
+  },
+  {
+    "name": "ۙܳܽ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0802b2.png"
+  },
+  {
+    "name": "ۙܳܿ.xml",
+    "alias": "res/color/color_0x7f0600da.xml"
+  },
+  {
+    "name": "ۙܶۛ.xml",
+    "alias": "res/color/color_0x7f0602dd.xml"
+  },
+  {
+    "name": "ۙܶᩳ",
+    "alias": "res/layout/layout_0x7f0d0139.xml"
+  },
+  {
+    "name": "ۙܶ᩷",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800cb.png"
+  },
+  {
+    "name": "ۙܺۖ.xml",
+    "alias": "res/animator/animator_0x7f020003.xml"
+  },
+  {
+    "name": "ۙܺ۬.xml",
+    "alias": "res/animator/animator_0x7f020038.xml"
+  },
+  {
+    "name": "ۙܽۛ.xml",
+    "alias": "res/drawable/drawable_0x7f08001e.xml"
+  },
+  {
+    "name": "ۙᩴۗ.xml",
+    "alias": "res/animator/animator_0x7f020037.xml"
+  },
+  {
+    "name": "ۙᩴᩳ",
+    "alias": "res/layout/layout_0x7f0d00ec.xml"
+  },
+  {
+    "name": "ۙ᩵ۘ.xml",
+    "alias": "res/drawable/drawable_0x7f0801b5.xml"
+  },
+  {
+    "name": "ۙ᩵ۨ.xml",
+    "alias": "res/drawable/drawable_0x7f08000c.xml"
+  },
+  {
+    "name": "ۙ᩵۫.xml",
+    "alias": "res/drawable/drawable_0x7f080134.xml"
+  },
+  {
+    "name": "ۙ᩵ܿ.xml",
+    "alias": "res/color/color_0x7f060011.xml"
+  },
+  {
+    "name": "ۙ᩵ᩳ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0802d4.png"
+  },
+  {
+    "name": "ۙ᩵ᩳ.xml",
+    "alias": "res/drawable/drawable_0x7f08008d.xml"
+  },
+  {
+    "name": "ۙ᩶ۘ",
+    "alias": "res/menu/menu_0x7f0f0018.xml"
+  },
+  {
+    "name": "ۙ᩶ܰ",
+    "alias": "res/layout/layout_0x7f0d0003.xml"
+  },
+  {
+    "name": "ۙ᩷ۖ",
+    "alias": "res/layout/layout_0x7f0d00be.xml"
+  },
+  {
+    "name": "ۙ᩷ۚ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800b4.png"
+  },
+  {
+    "name": "ۙ᩸۬.xml",
+    "alias": "res/anim/anim_0x7f010019.xml"
+  },
+  {
+    "name": "ۙ᩸ᩴ.xml",
+    "alias": "res/drawable/drawable_0x7f08010a.xml"
+  },
+  {
+    "name": "ۙ᩹֡",
+    "alias": "res/layout/layout_0x7f0d014f.xml"
+  },
+  {
+    "name": "ۙ᩹ۙ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080115.png"
+  },
+  {
+    "name": "ۙ᩹۟",
+    "alias": "res/layout/layout_0x7f0d0080.xml"
+  },
+  {
+    "name": "ۙ᩻᩶",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080033.png"
+  },
+  {
+    "name": "ۚ֨֨.xml",
+    "alias": "res/color/color_0x7f0600fc.xml"
+  },
+  {
+    "name": "ۚ֨᩷.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800b9.xml"
+  },
+  {
+    "name": "ۚ֫ۖ.xml",
+    "alias": "res/drawable/drawable_0x7f0802ea.xml"
+  },
+  {
+    "name": "ۚ֫ۙ",
+    "alias": "res/drawable-hdpi/drawable_0x7f08002d.png"
+  },
+  {
+    "name": "ۚ֫ۢ.xml",
+    "alias": "res/drawable/drawable_0x7f0802e1.xml"
+  },
+  {
+    "name": "ۚۖ֡.xml",
+    "alias": "res/drawable/drawable_0x7f080198.xml"
+  },
+  {
+    "name": "ۚۖ֨.xml",
+    "alias": "res/drawable/drawable_0x7f080136.xml"
+  },
+  {
+    "name": "ۚۖ۫",
+    "alias": "res/layout/layout_0x7f0d0173.xml"
+  },
+  {
+    "name": "ۚۗۘ.xml",
+    "alias": "res/drawable/drawable_0x7f080255.xml"
+  },
+  {
+    "name": "ۚۗܶ",
+    "alias": "res/layout/layout_0x7f0d01b6.xml"
+  },
+  {
+    "name": "ۚۗ᩶",
+    "alias": "res/layout/layout_0x7f0d0128.xml"
+  },
+  {
+    "name": "ۚۘۤ.xml",
+    "alias": "res/color/color_0x7f0602f9.xml"
+  },
+  {
+    "name": "ۚۘۧ",
+    "alias": "res/layout/layout_0x7f0d01b4.xml"
+  },
+  {
+    "name": "ۚۙۚ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080039.png"
+  },
+  {
+    "name": "ۚۙۡ.xml",
+    "alias": "res/drawable/drawable_0x7f080262.xml"
+  },
+  {
+    "name": "ۚۚۛ",
+    "alias": "res/layout/layout_0x7f0d00fe.xml"
+  },
+  {
+    "name": "ۚۛ۬.xml",
+    "alias": "res/drawable/drawable_0x7f08000b.xml"
+  },
+  {
+    "name": "ۚۛܽ",
+    "alias": "res/layout/layout_0x7f0d002a.xml"
+  },
+  {
+    "name": "ۚۜ۟.xml",
+    "alias": "res/drawable/drawable_0x7f080082.xml"
+  },
+  {
+    "name": "ۚۜ۫.xml",
+    "alias": "res/drawable/drawable_0x7f080096.xml"
+  },
+  {
+    "name": "ۚۜܶ",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800c3.png"
+  },
+  {
+    "name": "ۚ۟֡",
+    "alias": "res/layout/layout_0x7f0d011f.xml"
+  },
+  {
+    "name": "ۚ۟֫",
+    "alias": "res/drawable-hdpi/drawable_0x7f080054.png"
+  },
+  {
+    "name": "ۚ۟ۗ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080055.png"
+  },
+  {
+    "name": "ۚ۟۫.xml",
+    "alias": "res/drawable/drawable_0x7f0802e9.xml"
+  },
+  {
+    "name": "ۚ۠֫.xml",
+    "alias": "res/anim/anim_0x7f010003.xml"
+  },
+  {
+    "name": "ۚ۠ۨ",
+    "alias": "res/layout/layout_0x7f0d0060.xml"
+  },
+  {
+    "name": "ۚ۠ۨ.xml",
+    "alias": "res/animator/animator_0x7f02002d.xml"
+  },
+  {
+    "name": "ۚ۠ܰ.xml",
+    "alias": "res/drawable/drawable_0x7f080122.xml"
+  },
+  {
+    "name": "ۚۡ۬.xml",
+    "alias": "res/drawable/drawable_0x7f080141.xml"
+  },
+  {
+    "name": "ۚۡ᩶.xml",
+    "alias": "res/color-v31/color_0x7f0600e8.xml"
+  },
+  {
+    "name": "ۚۤ۠.xml",
+    "alias": "res/animator/animator_0x7f020012.xml"
+  },
+  {
+    "name": "ۚۤۧ.xml",
+    "alias": "res/drawable/drawable_0x7f08016b.xml"
+  },
+  {
+    "name": "ۚۤۨ.xml",
+    "alias": "res/drawable/drawable_0x7f0802e3.xml"
+  },
+  {
+    "name": "ۚۤ᩷",
+    "alias": "res/menu/menu_0x7f0f0017.xml"
+  },
+  {
+    "name": "ۚۧܺ",
+    "alias": "res/layout/layout_0x7f0d004a.xml"
+  },
+  {
+    "name": "ۚۨ֫",
+    "alias": "res/layout/layout_0x7f0d0068.xml"
+  },
+  {
+    "name": "ۚۨۧ",
+    "alias": "res/drawable-hdpi/drawable_0x7f08006e.png"
+  },
+  {
+    "name": "ۚۨ᩸.xml",
+    "alias": "res/color/color_0x7f0600c6.xml"
+  },
+  {
+    "name": "ۚ۫ᩳ",
+    "alias": "res/layout-land/layout_0x7f0d017f.xml"
+  },
+  {
+    "name": "ۚ۫᩸.xml",
+    "alias": "res/drawable/drawable_0x7f080129.xml"
+  },
+  {
+    "name": "ۚܰ۟.xml",
+    "alias": "res/drawable/drawable_0x7f0802c9.xml"
+  },
+  {
+    "name": "ۚܳ֫.xml",
+    "alias": "res/drawable/drawable_0x7f0801d4.xml"
+  },
+  {
+    "name": "ۚܶۢ.xml",
+    "alias": "res/drawable/drawable_0x7f0801ef.xml"
+  },
+  {
+    "name": "ۚܶۤ.xml",
+    "alias": "res/drawable-v23/drawable_0x7f0801a7.xml"
+  },
+  {
+    "name": "ۚܺۜ",
+    "alias": "res/layout/layout_0x7f0d01d0.xml"
+  },
+  {
+    "name": "ۚܺۧ",
+    "alias": "res/layout/layout_0x7f0d017a.xml"
+  },
+  {
+    "name": "ۚܺ۬",
+    "alias": "res/layout/layout_0x7f0d01b0.xml"
+  },
+  {
+    "name": "ۚܺ᩺.xml",
+    "alias": "res/drawable/drawable_0x7f08005a.xml"
+  },
+  {
+    "name": "ۚܽۛ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f08004f.png"
+  },
+  {
+    "name": "ۚܽۛ.xml",
+    "alias": "res/drawable/drawable_0x7f0802db.xml"
+  },
+  {
+    "name": "ۚܽۢ.xml",
+    "alias": "res/color/color_0x7f060313.xml"
+  },
+  {
+    "name": "ۚܽܺ.xml",
+    "alias": "res/drawable/drawable_0x7f08021a.xml"
+  },
+  {
+    "name": "ۚܽᩴ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800c1.xml"
+  },
+  {
+    "name": "ۚᩳۧ",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800bc.png"
+  },
+  {
+    "name": "ۚᩴۜ",
+    "alias": "res/drawable-hdpi/drawable_0x7f080073.png"
+  },
+  {
+    "name": "ۚᩴۤ.xml",
+    "alias": "res/drawable/drawable_0x7f08007e.xml"
+  },
+  {
+    "name": "ۚᩴ᩻",
+    "alias": "res/layout/layout_0x7f0d003a.xml"
+  },
+  {
+    "name": "ۚ᩶ۗ.xml",
+    "alias": "res/drawable/drawable_0x7f080046.xml"
+  },
+  {
+    "name": "ۚ᩶ۘ.xml",
+    "alias": "res/drawable/drawable_0x7f0800ff.xml"
+  },
+  {
+    "name": "ۚ᩶ۙ.xml",
+    "alias": "res/drawable/drawable_0x7f08019e.xml"
+  },
+  {
+    "name": "ۚ᩶ܿ.xml",
+    "alias": "res/drawable/drawable_0x7f080113.xml"
+  },
+  {
+    "name": "ۚ᩷ۤ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080073.png"
+  },
+  {
+    "name": "ۚ᩸᩶.xml",
+    "alias": "res/drawable/drawable_0x7f080083.xml"
+  },
+  {
+    "name": "ۚ᩹۟.xml",
+    "alias": "res/drawable/drawable_0x7f080026.xml"
+  },
+  {
+    "name": "ۚ᩹ܺ",
+    "alias": "res/layout/layout_0x7f0d0145.xml"
+  },
+  {
+    "name": "ۚ᩺ۛ.xml",
+    "alias": "res/drawable/drawable_0x7f080192.xml"
+  },
+  {
+    "name": "ۚ᩺۟",
+    "alias": "res/drawable-hdpi/drawable_0x7f080065.png"
+  },
+  {
+    "name": "ۚ᩺ܿ",
+    "alias": "res/layout/layout_0x7f0d0147.xml"
+  },
+  {
+    "name": "ۚ᩺᩷.xml",
+    "alias": "res/drawable/drawable_0x7f08008c.xml"
+  },
+  {
+    "name": "ۚ᩻۟",
+    "alias": "res/menu/menu_0x7f0f001e.xml"
+  },
+  {
+    "name": "ۚ᩻ۡ.xml",
+    "alias": "res/drawable/drawable_0x7f0801d2.xml"
+  },
+  {
+    "name": "ۛ֡֡",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800be.png"
+  },
+  {
+    "name": "ۛ֡ۨ.xml",
+    "alias": "res/drawable/drawable_0x7f08029c.xml"
+  },
+  {
+    "name": "ۛ֡ᩴ",
+    "alias": "res/drawable-hdpi/drawable_0x7f080034.png"
+  },
+  {
+    "name": "ۛۗܿ",
+    "alias": "res/layout/layout_0x7f0d009d.xml"
+  },
+  {
+    "name": "ۛۗ᩵.xml",
+    "alias": "res/drawable/drawable_0x7f0801b8.xml"
+  },
+  {
+    "name": "ۛۘۘ",
+    "alias": "res/layout/layout_0x7f0d0046.xml"
+  },
+  {
+    "name": "ۛۘۧ.xml",
+    "alias": "res/drawable/drawable_0x7f080104.xml"
+  },
+  {
+    "name": "ۛۘܽ.xml",
+    "alias": "res/xml/xml_0x7f150002.xml"
+  },
+  {
+    "name": "ۛۙ֨",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080039.png"
+  },
+  {
+    "name": "ۛۙۗ",
+    "alias": "res/mipmap-xxxhdpi/mipmap_0x7f100004.png"
+  },
+  {
+    "name": "ۛۚ᩸",
+    "alias": "res/layout/layout_0x7f0d00b3.xml"
+  },
+  {
+    "name": "ۛۛ۫.xml",
+    "alias": "res/drawable/drawable_0x7f08000d.xml"
+  },
+  {
+    "name": "ۛۛܺ.xml",
+    "alias": "res/drawable/drawable_0x7f080045.xml"
+  },
+  {
+    "name": "ۛۜ֨.xml",
+    "alias": "res/color-night/color_0x7f060064.xml"
+  },
+  {
+    "name": "ۛ۟ܺ.xml",
+    "alias": "res/color/color_0x7f0600eb.xml"
+  },
+  {
+    "name": "ۛ۟᩻.xml",
+    "alias": "res/drawable-v23/drawable_0x7f0801a8.xml"
+  },
+  {
+    "name": "ۛ۠᩹",
+    "alias": "res/drawable-mdpi/drawable_0x7f080028.png"
+  },
+  {
+    "name": "ۛ۠᩹.xml",
+    "alias": "res/drawable/drawable_0x7f080270.xml"
+  },
+  {
+    "name": "ۛ۠᩺.xml",
+    "alias": "res/drawable/drawable_0x7f080086.xml"
+  },
+  {
+    "name": "ۛۡۤ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800c9.png"
+  },
+  {
+    "name": "ۛۡܺ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800ba.png"
+  },
+  {
+    "name": "ۛۧ᩷",
+    "alias": "res/layout/layout_0x7f0d00c2.xml"
+  },
+  {
+    "name": "ۛۧ᩷.xml",
+    "alias": "res/animator/animator_0x7f02001a.xml"
+  },
+  {
+    "name": "ۛۨۘ",
+    "alias": "res/layout/layout_0x7f0d0071.xml"
+  },
+  {
+    "name": "ۛۨ᩻.xml",
+    "alias": "res/color/color_0x7f0600f4.xml"
+  },
+  {
+    "name": "ۛ۫ۖ.xml",
+    "alias": "res/color/color_0x7f0600c5.xml"
+  },
+  {
+    "name": "ۛ۫ܺ",
+    "alias": "res/layout/layout_0x7f0d0117.xml"
+  },
+  {
+    "name": "ۛ۬۠.xml",
+    "alias": "res/drawable/drawable_0x7f080271.xml"
+  },
+  {
+    "name": "ۛ۬ۨ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800b8.png"
+  },
+  {
+    "name": "ۛ۬᩹.xml",
+    "alias": "res/animator/animator_0x7f020039.xml"
+  },
+  {
+    "name": "ۛܳۗ",
+    "alias": "res/layout/layout_0x7f0d016d.xml"
+  },
+  {
+    "name": "ۛܳۗ.xml",
+    "alias": "res/drawable/drawable_0x7f08017f.xml"
+  },
+  {
+    "name": "ۛܳ۠.xml",
+    "alias": "res/color/color_0x7f06034b.xml"
+  },
+  {
+    "name": "ۛܶܰ",
+    "alias": "res/layout/layout_0x7f0d00a5.xml"
+  },
+  {
+    "name": "ۛܶܰ.xml",
+    "alias": "res/anim/anim_0x7f010000.xml"
+  },
+  {
+    "name": "ۛܶܽ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080115.png"
+  },
+  {
+    "name": "ۛܺۖ.xml",
+    "alias": "res/drawable/drawable_0x7f08025c.xml"
+  },
+  {
+    "name": "ۛܺۤ",
+    "alias": "res/layout/layout_0x7f0d00cb.xml"
+  },
+  {
+    "name": "ۛܺ۫.xml",
+    "alias": "res/interpolator/interpolator_0x7f0c000c.xml"
+  },
+  {
+    "name": "ۛܽ֨",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800b9.png"
+  },
+  {
+    "name": "ۛܽۢ",
+    "alias": "res/layout/layout_0x7f0d0170.xml"
+  },
+  {
+    "name": "ۛܽܰ.xml",
+    "alias": "res/drawable/drawable_0x7f08014e.xml"
+  },
+  {
+    "name": "ۛᩳۖ.xml",
+    "alias": "res/drawable/drawable_0x7f08023d.xml"
+  },
+  {
+    "name": "ۛᩳۢ.xml",
+    "alias": "res/drawable/drawable_0x7f08021f.xml"
+  },
+  {
+    "name": "ۛᩳۨ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800c9.xml"
+  },
+  {
+    "name": "ۛᩴۘ.xml",
+    "alias": "res/color/color_0x7f06030e.xml"
+  },
+  {
+    "name": "ۛᩴۢ.xml",
+    "alias": "res/animator/animator_0x7f020010.xml"
+  },
+  {
+    "name": "ۛᩴܺ.xml",
+    "alias": "res/color/color_0x7f0600f9.xml"
+  },
+  {
+    "name": "ۛᩴᩳ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800cc.png"
+  },
+  {
+    "name": "ۛ᩵᩻",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f080065.png"
+  },
+  {
+    "name": "ۛ᩶֫",
+    "alias": "res/layout/layout_0x7f0d014c.xml"
+  },
+  {
+    "name": "ۛ᩶ۘ",
+    "alias": "res/layout/layout_0x7f0d00d0.xml"
+  },
+  {
+    "name": "ۛ᩶ܰ",
+    "alias": "res/drawable-hdpi/drawable_0x7f080193.png"
+  },
+  {
+    "name": "ۛ᩶ܽ",
+    "alias": "res/layout/layout_0x7f0d01ab.xml"
+  },
+  {
+    "name": "ۛ᩷ۘ",
+    "alias": "res/layout/layout_0x7f0d010f.xml"
+  },
+  {
+    "name": "ۛ᩷ۙ",
+    "alias": "res/layout/layout_0x7f0d006c.xml"
+  },
+  {
+    "name": "ۛ᩷ۛ.xml",
+    "alias": "res/drawable/drawable_0x7f08007f.xml"
+  },
+  {
+    "name": "ۛ᩷ܽ",
+    "alias": "res/layout/layout_0x7f0d0057.xml"
+  },
+  {
+    "name": "ۛ᩷᩻",
+    "alias": "res/layout/layout_0x7f0d0116.xml"
+  },
+  {
+    "name": "ۛ᩸ۢ",
+    "alias": "res/layout/layout_0x7f0d00bd.xml"
+  },
+  {
+    "name": "ۛ᩸ۨ",
+    "alias": "res/mipmap-xxhdpi/mipmap_0x7f100000.png"
+  },
+  {
+    "name": "ۛ᩸ܽ.xml",
+    "alias": "res/drawable/drawable_0x7f08026f.xml"
+  },
+  {
+    "name": "ۛ᩸ܿ",
+    "alias": "res/layout/layout_0x7f0d016e.xml"
+  },
+  {
+    "name": "ۛ᩸᩷.xml",
+    "alias": "res/drawable/drawable_0x7f080203.xml"
+  },
+  {
+    "name": "ۛ᩹֫.xml",
+    "alias": "res/drawable/drawable_0x7f0801d1.xml"
+  },
+  {
+    "name": "ۛ᩹۠",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800cd.png"
+  },
+  {
+    "name": "ۛ᩻᩵",
+    "alias": "res/layout/layout_0x7f0d0172.xml"
+  },
+  {
+    "name": "ۜ֡֡.xml",
+    "alias": "res/color/color_0x7f060266.xml"
+  },
+  {
+    "name": "ۜ֡ۛ",
+    "alias": "res/layout/layout_0x7f0d01dc.xml"
+  },
+  {
+    "name": "ۜ֡ۛ.xml",
+    "alias": "res/drawable/drawable_0x7f08019c.xml"
+  },
+  {
+    "name": "ۜ֡᩵",
+    "alias": "res/layout/layout_0x7f0d0026.xml"
+  },
+  {
+    "name": "ۜ֨ۨ",
+    "alias": "res/layout/layout_0x7f0d0087.xml"
+  },
+  {
+    "name": "ۜۖ֫.xml",
+    "alias": "res/drawable/drawable_0x7f080102.xml"
+  },
+  {
+    "name": "ۜۖܳ",
+    "alias": "res/layout/layout_0x7f0d00e1.xml"
+  },
+  {
+    "name": "ۜۖ᩹.xml",
+    "alias": "res/drawable/drawable_0x7f08016a.xml"
+  },
+  {
+    "name": "ۜۗۗ",
+    "alias": "res/layout/layout_0x7f0d0073.xml"
+  },
+  {
+    "name": "ۜۗ۠",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800c1.png"
+  },
+  {
+    "name": "ۜۗܰ",
+    "alias": "res/drawable-hdpi/drawable_0x7f0802ad.png"
+  },
+  {
+    "name": "ۜۙۨ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f080118.png"
+  },
+  {
+    "name": "ۜۙᩳ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800b9.png"
+  },
+  {
+    "name": "ۜۙᩴ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800ba.png"
+  },
+  {
+    "name": "ۜۙ᩹",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800a0.png"
+  },
+  {
+    "name": "ۜۚۙ.xml",
+    "alias": "res/drawable/drawable_0x7f0801ba.xml"
+  },
+  {
+    "name": "ۜۚܶ.xml",
+    "alias": "res/drawable/drawable_0x7f080222.xml"
+  },
+  {
+    "name": "ۜۚܽ",
+    "alias": "res/menu/menu_0x7f0f0009.xml"
+  },
+  {
+    "name": "ۜۛ۠",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800cc.png"
+  },
+  {
+    "name": "ۜۛᩴ",
+    "alias": "res/layout/layout_0x7f0d0075.xml"
+  },
+  {
+    "name": "ۜۜ֨.xml",
+    "alias": "res/color-night/color_0x7f06005b.xml"
+  },
+  {
+    "name": "ۜۜۜ.xml",
+    "alias": "res/drawable/drawable_0x7f080220.xml"
+  },
+  {
+    "name": "ۜۜܶ.xml",
+    "alias": "res/animator/animator_0x7f020027.xml"
+  },
+  {
+    "name": "ۜۜ᩵.xml",
+    "alias": "res/drawable/drawable_0x7f080041.xml"
+  },
+  {
+    "name": "ۜۜ᩶",
+    "alias": "res/layout/layout_0x7f0d0119.xml"
+  },
+  {
+    "name": "ۜ۠᩺",
+    "alias": "res/drawable-mdpi/drawable_0x7f08002d.png"
+  },
+  {
+    "name": "ۜۡܳ.xml",
+    "alias": "res/drawable/drawable_0x7f080171.xml"
+  },
+  {
+    "name": "ۜۤۜ",
+    "alias": "res/layout/layout_0x7f0d016f.xml"
+  },
+  {
+    "name": "ۜۨܳ.xml",
+    "alias": "res/drawable/drawable_0x7f0802a6.xml"
+  },
+  {
+    "name": "ۜ۫ۢ.xml",
+    "alias": "res/drawable/drawable_0x7f080140.xml"
+  },
+  {
+    "name": "ۜ۫ۧ",
+    "alias": "res/layout/layout_0x7f0d00f7.xml"
+  },
+  {
+    "name": "ۜ۬ܶ.xml",
+    "alias": "res/drawable/drawable_0x7f08009b.xml"
+  },
+  {
+    "name": "ۜ۬ܺ.xml",
+    "alias": "res/color/color_0x7f060276.xml"
+  },
+  {
+    "name": "ۜ۬ܿ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800ce.png"
+  },
+  {
+    "name": "ۜܰۖ.xml",
+    "alias": "res/drawable/drawable_0x7f0802c7.xml"
+  },
+  {
+    "name": "ۜܰۘ",
+    "alias": "res/drawable-mdpi/drawable_0x7f08005e.png"
+  },
+  {
+    "name": "ۜܳ᩺.xml",
+    "alias": "res/drawable/drawable_0x7f0801bf.xml"
+  },
+  {
+    "name": "ۜܶۨ.xml",
+    "alias": "res/color/color_0x7f0600d4.xml"
+  },
+  {
+    "name": "ۜܺۘ",
+    "alias": "res/layout/layout_0x7f0d0127.xml"
+  },
+  {
+    "name": "ۜܺᩴ",
+    "alias": "res/layout/layout_0x7f0d0085.xml"
+  },
+  {
+    "name": "ۜܽۧ.xml",
+    "alias": "res/drawable/drawable_0x7f0801df.xml"
+  },
+  {
+    "name": "ۜܿ֫.xml",
+    "alias": "res/drawable/drawable_0x7f080022.xml"
+  },
+  {
+    "name": "ۜܿۖ",
+    "alias": "res/layout/layout_0x7f0d0072.xml"
+  },
+  {
+    "name": "ۜܿۡ",
+    "alias": "res/drawable-ldpi/drawable_0x7f080117.png"
+  },
+  {
+    "name": "ۜܿᩳ.xml",
+    "alias": "res/drawable/drawable_0x7f080265.xml"
+  },
+  {
+    "name": "ۜᩳᩴ",
+    "alias": "res/layout/layout_0x7f0d0045.xml"
+  },
+  {
+    "name": "ۜᩳ᩶.xml",
+    "alias": "res/drawable/drawable_0x7f080159.xml"
+  },
+  {
+    "name": "ۜᩴ֨",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800b6.png"
+  },
+  {
+    "name": "ۜᩴ֨.xml",
+    "alias": "res/drawable/drawable_0x7f08017d.xml"
+  },
+  {
+    "name": "ۜ᩵۫",
+    "alias": "res/layout/layout_0x7f0d01cc.xml"
+  },
+  {
+    "name": "ۜ᩵᩶",
+    "alias": "res/layout/layout_0x7f0d01c1.xml"
+  },
+  {
+    "name": "ۜ᩵᩶.xml",
+    "alias": "res/color-v31/color_0x7f060109.xml"
+  },
+  {
+    "name": "ۜ᩵᩷",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800b0.png"
+  },
+  {
+    "name": "ۜ᩶ۙ.xml",
+    "alias": "res/color/color_0x7f06033a.xml"
+  },
+  {
+    "name": "ۜ᩶ۛ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0802a8.png"
+  },
+  {
+    "name": "ۜ᩶۬",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0802b2.png"
+  },
+  {
+    "name": "ۜ᩶᩵",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800cf.png"
+  },
+  {
+    "name": "ۜ᩶᩺",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800ae.png"
+  },
+  {
+    "name": "ۜ᩷֫",
+    "alias": "res/drawable-ldrtl-xxxhdpi/drawable_0x7f080065.png"
+  },
+  {
+    "name": "ۜ᩷ۙ.xml",
+    "alias": "res/drawable/drawable_0x7f08026d.xml"
+  },
+  {
+    "name": "ۜ᩷ۨ",
+    "alias": "res/layout/layout_0x7f0d0113.xml"
+  },
+  {
+    "name": "ۜ᩷ᩴ",
+    "alias": "res/layout/layout_0x7f0d0022.xml"
+  },
+  {
+    "name": "ۜ᩸֨.xml",
+    "alias": "res/drawable/drawable_0x7f0800e6.xml"
+  },
+  {
+    "name": "ۜ᩸ۡ.xml",
+    "alias": "res/color/color_0x7f060334.xml"
+  },
+  {
+    "name": "ۜ᩹ۜ",
+    "alias": "res/layout/layout_0x7f0d00c5.xml"
+  },
+  {
+    "name": "ۜ᩹ۡ",
+    "alias": "res/layout/layout_0x7f0d00f4.xml"
+  },
+  {
+    "name": "ۜ᩹ۢ",
+    "alias": "res/layout/layout_0x7f0d0151.xml"
+  },
+  {
+    "name": "ۜ᩹᩷",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800c6.png"
+  },
+  {
+    "name": "ۜ᩺۫",
+    "alias": "res/layout/layout_0x7f0d01eb.xml"
+  },
+  {
+    "name": "ۜ᩻ۙ.xml",
+    "alias": "res/drawable/drawable_0x7f08004c.xml"
+  },
+  {
+    "name": "ۜ᩻ܳ",
+    "alias": "res/drawable-mdpi/drawable_0x7f08006c.png"
+  },
+  {
+    "name": "۟֨֫.xml",
+    "alias": "res/drawable/drawable_0x7f080137.xml"
+  },
+  {
+    "name": "۟֨۫",
+    "alias": "res/layout/layout_0x7f0d0019.xml"
+  },
+  {
+    "name": "۟֫֡.xml",
+    "alias": "res/drawable/drawable_0x7f080244.xml"
+  },
+  {
+    "name": "۟֫ۖ",
+    "alias": "res/layout/layout_0x7f0d0142.xml"
+  },
+  {
+    "name": "۟֫ۘ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080034.png"
+  },
+  {
+    "name": "۟ۖ᩵.xml",
+    "alias": "res/drawable/drawable_0x7f0801d6.xml"
+  },
+  {
+    "name": "۟ۗۖ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f080118.xml"
+  },
+  {
+    "name": "۟ۗܽ",
+    "alias": "res/layout/layout_0x7f0d0082.xml"
+  },
+  {
+    "name": "۟ۗ᩵",
+    "alias": "res/menu/menu_0x7f0f0019.xml"
+  },
+  {
+    "name": "۟ۗ᩸",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080072.png"
+  },
+  {
+    "name": "۟ۘ᩵.xml",
+    "alias": "res/drawable/drawable_0x7f0802d0.xml"
+  },
+  {
+    "name": "۟ۙ۫",
+    "alias": "res/mipmap-xxxhdpi/mipmap_0x7f100000.png"
+  },
+  {
+    "name": "۟ۚۖ.xml",
+    "alias": "res/drawable/drawable_0x7f0801b6.xml"
+  },
+  {
+    "name": "۟ۚܽ",
+    "alias": "res/layout/layout_0x7f0d0123.xml"
+  },
+  {
+    "name": "۟ۚ᩷.xml",
+    "alias": "res/drawable/drawable_0x7f0802ed.xml"
+  },
+  {
+    "name": "۟ۛܺ",
+    "alias": "res/menu/menu_0x7f0f0006.xml"
+  },
+  {
+    "name": "۟ۛ᩵",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800c0.png"
+  },
+  {
+    "name": "۟ۜ۬",
+    "alias": "res/layout/layout_0x7f0d0062.xml"
+  },
+  {
+    "name": "۟ۜܶ.xml",
+    "alias": "res/drawable/drawable_0x7f0801f0.xml"
+  },
+  {
+    "name": "۟۟ܿ.xml",
+    "alias": "res/drawable/drawable_0x7f080132.xml"
+  },
+  {
+    "name": "۟۟᩵.xml",
+    "alias": "res/drawable/drawable_0x7f080131.xml"
+  },
+  {
+    "name": "۟۠ܳ.xml",
+    "alias": "res/drawable/drawable_0x7f080206.xml"
+  },
+  {
+    "name": "۟ۡۡ",
+    "alias": "res/layout/layout_0x7f0d0098.xml"
+  },
+  {
+    "name": "۟ۡܰ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800b9.png"
+  },
+  {
+    "name": "۟ۢۗ.xml",
+    "alias": "res/drawable/drawable_0x7f080106.xml"
+  },
+  {
+    "name": "۟ۢᩴ",
+    "alias": "res/layout/layout_0x7f0d0023.xml"
+  },
+  {
+    "name": "۟ۧۛ.xml",
+    "alias": "res/color/color_0x7f0600d2.xml"
+  },
+  {
+    "name": "۟ۧ᩵",
+    "alias": "res/layout/layout_0x7f0d000f.xml"
+  },
+  {
+    "name": "۟ۨۖ.xml",
+    "alias": "res/drawable/drawable_0x7f08015f.xml"
+  },
+  {
+    "name": "۟ۨ᩵.xml",
+    "alias": "res/color/color_0x7f0600ea.xml"
+  },
+  {
+    "name": "۟۫ۙ.xml",
+    "alias": "res/drawable/drawable_0x7f080175.xml"
+  },
+  {
+    "name": "۟۫ۜ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800bf.xml"
+  },
+  {
+    "name": "۟۫᩺",
+    "alias": "res/layout/layout_0x7f0d00c8.xml"
+  },
+  {
+    "name": "۟۬ۛ.xml",
+    "alias": "res/color/color_0x7f06032f.xml"
+  },
+  {
+    "name": "۟ܰۙ.xml",
+    "alias": "res/drawable/drawable_0x7f08009f.xml"
+  },
+  {
+    "name": "۟ܰ᩹.xml",
+    "alias": "res/color/color_0x7f060275.xml"
+  },
+  {
+    "name": "۟ܳ֡",
+    "alias": "res/layout/layout_0x7f0d01d2.xml"
+  },
+  {
+    "name": "۟ܺ۫",
+    "alias": "res/layout/layout_0x7f0d012b.xml"
+  },
+  {
+    "name": "۟ܽۛ.xml",
+    "alias": "res/drawable/drawable_0x7f080009.xml"
+  },
+  {
+    "name": "۟ܽ۠",
+    "alias": "res/layout/layout_0x7f0d00ed.xml"
+  },
+  {
+    "name": "۟ܽ᩸.xml",
+    "alias": "res/drawable/drawable_0x7f0802f4.xml"
+  },
+  {
+    "name": "۟ܽ᩺",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800ae.png"
+  },
+  {
+    "name": "۟ܿ۠",
+    "alias": "res/layout/layout_0x7f0d0137.xml"
+  },
+  {
+    "name": "۟ܿ᩶",
+    "alias": "res/layout/layout_0x7f0d001a.xml"
+  },
+  {
+    "name": "۟ᩳ֨.xml",
+    "alias": "res/interpolator/interpolator_0x7f0c0004.xml"
+  },
+  {
+    "name": "۟ᩴ᩵.xml",
+    "alias": "res/anim/anim_0x7f010015.xml"
+  },
+  {
+    "name": "۟᩵ۘ.xml",
+    "alias": "res/drawable/drawable_0x7f080210.xml"
+  },
+  {
+    "name": "۟᩸᩻.xml",
+    "alias": "res/drawable-night/drawable_0x7f080102.xml"
+  },
+  {
+    "name": "۟᩺᩻",
+    "alias": "res/layout/layout_0x7f0d0018.xml"
+  },
+  {
+    "name": "۟᩻۫",
+    "alias": "res/layout/layout_0x7f0d01a6.xml"
+  },
+  {
+    "name": "۟᩻ܶ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f080115.xml"
+  },
+  {
+    "name": "۠֡ۨ",
+    "alias": "res/drawable-ldpi/drawable_0x7f080114.png"
+  },
+  {
+    "name": "۠֡ܺ.xml",
+    "alias": "res/drawable/drawable_0x7f0801bc.xml"
+  },
+  {
+    "name": "۠֨ۜ.xml",
+    "alias": "res/drawable/drawable_0x7f0802d9.xml"
+  },
+  {
+    "name": "۠֫۟.xml",
+    "alias": "res/drawable/drawable_0x7f08004a.xml"
+  },
+  {
+    "name": "۠֫ۢ",
+    "alias": "res/layout/layout_0x7f0d0168.xml"
+  },
+  {
+    "name": "۠֫۫",
+    "alias": "res/layout/layout_0x7f0d0107.xml"
+  },
+  {
+    "name": "۠ۖ۫.xml",
+    "alias": "res/drawable/drawable_0x7f080278.xml"
+  },
+  {
+    "name": "۠ۙᩳ.xml",
+    "alias": "res/drawable/drawable_0x7f080056.xml"
+  },
+  {
+    "name": "۠ۛۚ",
+    "alias": "res/layout/layout_0x7f0d00ee.xml"
+  },
+  {
+    "name": "۠ۛ۠.xml",
+    "alias": "res/drawable/drawable_0x7f0802a4.xml"
+  },
+  {
+    "name": "۠ۛ᩸.xml",
+    "alias": "res/drawable/drawable_0x7f0802d7.xml"
+  },
+  {
+    "name": "۠ۜᩴ",
+    "alias": "res/mipmap-hdpi/mipmap_0x7f100002.png"
+  },
+  {
+    "name": "۠ۜ᩸.xml",
+    "alias": "res/drawable/drawable_0x7f08009a.xml"
+  },
+  {
+    "name": "۠۟ۗ.xml",
+    "alias": "res/color/color_0x7f06025e.xml"
+  },
+  {
+    "name": "۠۟ܶ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800c9.png"
+  },
+  {
+    "name": "۠۟᩵.xml",
+    "alias": "res/color/color_0x7f060273.xml"
+  },
+  {
+    "name": "۠۟᩻.xml",
+    "alias": "res/animator/animator_0x7f02001d.xml"
+  },
+  {
+    "name": "۠۠ۘ.xml",
+    "alias": "res/drawable/drawable_0x7f08024d.xml"
+  },
+  {
+    "name": "۠۠ۢ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800b4.png"
+  },
+  {
+    "name": "۠ۡ֨",
+    "alias": "res/layout/layout_0x7f0d01aa.xml"
+  },
+  {
+    "name": "۠ۢۘ",
+    "alias": "res/layout/layout_0x7f0d0094.xml"
+  },
+  {
+    "name": "۠ۢۘ.xml",
+    "alias": "res/drawable/drawable_0x7f0801fb.xml"
+  },
+  {
+    "name": "۠ۢܰ.xml",
+    "alias": "res/drawable/drawable_0x7f080184.xml"
+  },
+  {
+    "name": "۠ۧܿ.xml",
+    "alias": "res/animator/animator_0x7f02000b.xml"
+  },
+  {
+    "name": "۠ۨۙ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f08002e.png"
+  },
+  {
+    "name": "۠ۨۜ.xml",
+    "alias": "res/drawable/drawable_0x7f0801e3.xml"
+  },
+  {
+    "name": "۠ۨۡ.xml",
+    "alias": "res/drawable/drawable_0x7f0801dd.xml"
+  },
+  {
+    "name": "۠ۨܿ",
+    "alias": "res/layout/layout_0x7f0d0155.xml"
+  },
+  {
+    "name": "۠ۨ᩸",
+    "alias": "res/layout/layout_0x7f0d00c6.xml"
+  },
+  {
+    "name": "۠ۨ᩹.xml",
+    "alias": "res/color/color_0x7f060337.xml"
+  },
+  {
+    "name": "۠۫ᩴ",
+    "alias": "res/menu/menu_0x7f0f0013.xml"
+  },
+  {
+    "name": "۠۬ۜ.xml",
+    "alias": "res/drawable/drawable_0x7f08022b.xml"
+  },
+  {
+    "name": "۠ܰܺ.xml",
+    "alias": "res/color/color_0x7f0600cf.xml"
+  },
+  {
+    "name": "۠ܰ᩶",
+    "alias": "res/layout/layout_0x7f0d0027.xml"
+  },
+  {
+    "name": "۠ܶۙ.xml",
+    "alias": "res/anim/anim_0x7f010036.xml"
+  },
+  {
+    "name": "۠ܺ۟",
+    "alias": "res/layout/layout_0x7f0d00a9.xml"
+  },
+  {
+    "name": "۠ܺܿ.xml",
+    "alias": "res/drawable/drawable_0x7f080103.xml"
+  },
+  {
+    "name": "۠ܺ᩸",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080040.png"
+  },
+  {
+    "name": "۠ܺ᩺",
+    "alias": "res/layout/layout_0x7f0d007c.xml"
+  },
+  {
+    "name": "۠ܽܿ.xml",
+    "alias": "res/drawable/drawable_0x7f080285.xml"
+  },
+  {
+    "name": "۠ܿۘ.xml",
+    "alias": "res/drawable/drawable_0x7f0802e2.xml"
+  },
+  {
+    "name": "۠ܿۛ.xml",
+    "alias": "res/animator/animator_0x7f020006.xml"
+  },
+  {
+    "name": "۠ᩴ۬",
+    "alias": "res/layout/layout_0x7f0d0193.xml"
+  },
+  {
+    "name": "۠᩵۫",
+    "alias": "res/drawable-xhdpi/drawable_0x7f08006f.png"
+  },
+  {
+    "name": "۠᩵᩷.xml",
+    "alias": "res/drawable/drawable_0x7f08017b.xml"
+  },
+  {
+    "name": "۠᩶ۛ.xml",
+    "alias": "res/animator/animator_0x7f02002b.xml"
+  },
+  {
+    "name": "۠᩶ܳ.xml",
+    "alias": "res/color/color_0x7f060311.xml"
+  },
+  {
+    "name": "۠᩷֡",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800bb.png"
+  },
+  {
+    "name": "۠᩷۟",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800c2.png"
+  },
+  {
+    "name": "۠᩸֡",
+    "alias": "res/layout/layout_0x7f0d0054.xml"
+  },
+  {
+    "name": "۠᩸֨.xml",
+    "alias": "res/drawable/drawable_0x7f080275.xml"
+  },
+  {
+    "name": "۠᩸ۗ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0802d4.png"
+  },
+  {
+    "name": "۠᩸ᩳ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800af.png"
+  },
+  {
+    "name": "۠᩸᩺",
+    "alias": "res/drawable-mdpi/drawable_0x7f080050.png"
+  },
+  {
+    "name": "۠᩹ۜ",
+    "alias": "res/layout/layout_0x7f0d00a2.xml"
+  },
+  {
+    "name": "۠᩺ۗ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800bd.png"
+  },
+  {
+    "name": "ۡ֨᩻",
+    "alias": "res/layout/layout_0x7f0d01c4.xml"
+  },
+  {
+    "name": "ۡۖۖ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f080035.png"
+  },
+  {
+    "name": "ۡۗܶ",
+    "alias": "res/layout/layout_0x7f0d00c4.xml"
+  },
+  {
+    "name": "ۡۗ᩹",
+    "alias": "res/layout/layout_0x7f0d005f.xml"
+  },
+  {
+    "name": "ۡۘ۠.xml",
+    "alias": "res/drawable/drawable_0x7f0802bc.xml"
+  },
+  {
+    "name": "ۡۘܳ.xml",
+    "alias": "res/drawable/drawable_0x7f08023a.xml"
+  },
+  {
+    "name": "ۡۘܽ",
+    "alias": "res/layout/layout_0x7f0d0135.xml"
+  },
+  {
+    "name": "ۡۙ۠",
+    "alias": "res/layout/layout_0x7f0d0175.xml"
+  },
+  {
+    "name": "ۡۙ᩷.xml",
+    "alias": "res/drawable/drawable_0x7f080205.xml"
+  },
+  {
+    "name": "ۡۚ֡.xml",
+    "alias": "res/drawable/drawable_0x7f080146.xml"
+  },
+  {
+    "name": "ۡۛۖ.xml",
+    "alias": "res/drawable/drawable_0x7f080163.xml"
+  },
+  {
+    "name": "ۡۛ᩹.xml",
+    "alias": "res/drawable/drawable_0x7f080230.xml"
+  },
+  {
+    "name": "ۡۛ᩺",
+    "alias": "res/layout/layout_0x7f0d0074.xml"
+  },
+  {
+    "name": "ۡۜۙ.xml",
+    "alias": "res/drawable/drawable_0x7f0801c0.xml"
+  },
+  {
+    "name": "ۡۜ۫",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800b1.png"
+  },
+  {
+    "name": "ۡ۟ۜ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080033.png"
+  },
+  {
+    "name": "ۡ۟ۡ.xml",
+    "alias": "res/color/color_0x7f06033d.xml"
+  },
+  {
+    "name": "ۡ۟ܰ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f080119.xml"
+  },
+  {
+    "name": "ۡ۠ۢ.xml",
+    "alias": "res/drawable/drawable_0x7f08010f.xml"
+  },
+  {
+    "name": "ۡۡ֫.xml",
+    "alias": "res/drawable/drawable_0x7f0801c5.xml"
+  },
+  {
+    "name": "ۡۡۧ.xml",
+    "alias": "res/drawable/drawable_0x7f08028a.xml"
+  },
+  {
+    "name": "ۡۢۗ",
+    "alias": "res/layout/layout_0x7f0d0034.xml"
+  },
+  {
+    "name": "ۡۢۘ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080065.png"
+  },
+  {
+    "name": "ۡۢۢ",
+    "alias": "res/layout/layout_0x7f0d017d.xml"
+  },
+  {
+    "name": "ۡۢ۫",
+    "alias": "res/drawable-hdpi/drawable_0x7f080040.png"
+  },
+  {
+    "name": "ۡۢᩳ.xml",
+    "alias": "res/drawable/drawable_0x7f080307.xml"
+  },
+  {
+    "name": "ۡۤۘ.xml",
+    "alias": "res/color-v23/color_0x7f060014.xml"
+  },
+  {
+    "name": "ۡۤ᩵",
+    "alias": "res/layout/layout_0x7f0d0101.xml"
+  },
+  {
+    "name": "ۡۧᩳ.xml",
+    "alias": "res/anim/anim_0x7f01000c.xml"
+  },
+  {
+    "name": "ۡۨܰ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800bf.png"
+  },
+  {
+    "name": "ۡۨܰ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800bd.xml"
+  },
+  {
+    "name": "ۡۨ᩷.xml",
+    "alias": "res/drawable/drawable_0x7f080030.xml"
+  },
+  {
+    "name": "ۡ۫᩷",
+    "alias": "res/layout/layout_0x7f0d01ad.xml"
+  },
+  {
+    "name": "ۡܰܳ.xml",
+    "alias": "res/drawable/drawable_0x7f080130.xml"
+  },
+  {
+    "name": "ۡܳۨ.xml",
+    "alias": "res/drawable/drawable_0x7f08006d.xml"
+  },
+  {
+    "name": "ۡܳܺ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800c2.xml"
+  },
+  {
+    "name": "ۡܶۖ",
+    "alias": "res/layout/layout_0x7f0d01c5.xml"
+  },
+  {
+    "name": "ۡܽ֫.xml",
+    "alias": "res/drawable/drawable_0x7f08001d.xml"
+  },
+  {
+    "name": "ۡܽ۟.xml",
+    "alias": "res/drawable/drawable_0x7f0800ab.xml"
+  },
+  {
+    "name": "ۡܿۛ",
+    "alias": "res/drawable-mdpi/drawable_0x7f080055.png"
+  },
+  {
+    "name": "ۡܿۨ.xml",
+    "alias": "res/drawable/drawable_0x7f080283.xml"
+  },
+  {
+    "name": "ۡܿܰ.xml",
+    "alias": "res/drawable/drawable_0x7f080016.xml"
+  },
+  {
+    "name": "ۡܿܶ.xml",
+    "alias": "res/color/color_0x7f0600cd.xml"
+  },
+  {
+    "name": "ۡܿ᩻",
+    "alias": "res/layout/layout_0x7f0d0106.xml"
+  },
+  {
+    "name": "ۡᩳ֨.xml",
+    "alias": "res/interpolator/interpolator_0x7f0c0005.xml"
+  },
+  {
+    "name": "ۡᩴۧ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800be.png"
+  },
+  {
+    "name": "ۡ᩵ۨ",
+    "alias": "res/layout/layout_0x7f0d00e7.xml"
+  },
+  {
+    "name": "ۡ᩵ᩴ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080035.png"
+  },
+  {
+    "name": "ۡ᩶ۡ.xml",
+    "alias": "res/drawable/drawable_0x7f0802cb.xml"
+  },
+  {
+    "name": "ۡ᩶ۤ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800b1.png"
+  },
+  {
+    "name": "ۡ᩶᩹",
+    "alias": "res/menu/menu_0x7f0f0012.xml"
+  },
+  {
+    "name": "ۡ᩷ۛ.xml",
+    "alias": "res/drawable/drawable_0x7f08000e.xml"
+  },
+  {
+    "name": "ۡ᩸ۢ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800b0.xml"
+  },
+  {
+    "name": "ۡ᩸ۤ.xml",
+    "alias": "res/color-night/color_0x7f06031a.xml"
+  },
+  {
+    "name": "ۡ᩹֫",
+    "alias": "res/layout/layout_0x7f0d00cf.xml"
+  },
+  {
+    "name": "ۡ᩺ۧ.xml",
+    "alias": "res/color/color_0x7f060263.xml"
+  },
+  {
+    "name": "ۡ᩻ᩳ",
+    "alias": "res/drawable-hdpi/drawable_0x7f080050.png"
+  },
+  {
+    "name": "ۡ᩻᩶",
+    "alias": "res/drawable-ldpi/drawable_0x7f080115.png"
+  },
+  {
+    "name": "ۢ֡֨",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080050.png"
+  },
+  {
+    "name": "ۢ֡ܶ",
+    "alias": "res/drawable-mdpi/drawable_0x7f080071.png"
+  },
+  {
+    "name": "ۢ֡ܶ.xml",
+    "alias": "res/color/color_0x7f0600c7.xml"
+  },
+  {
+    "name": "ۢ֨ۙ",
+    "alias": "res/layout/layout_0x7f0d00fc.xml"
+  },
+  {
+    "name": "ۢ֫֨",
+    "alias": "res/layout/layout_0x7f0d00e5.xml"
+  },
+  {
+    "name": "ۢۖ۠",
+    "alias": "res/layout/layout_0x7f0d008d.xml"
+  },
+  {
+    "name": "ۢۖܿ.xml",
+    "alias": "res/drawable/drawable_0x7f080105.xml"
+  },
+  {
+    "name": "ۢۖᩳ",
+    "alias": "res/layout-sw600dp/layout_0x7f0d019b.xml"
+  },
+  {
+    "name": "ۢۘۙ.xml",
+    "alias": "res/drawable/drawable_0x7f080010.xml"
+  },
+  {
+    "name": "ۢۘܰ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800b2.xml"
+  },
+  {
+    "name": "ۢۘ᩸.xml",
+    "alias": "res/drawable/drawable_0x7f080162.xml"
+  },
+  {
+    "name": "ۢۙ֡.xml",
+    "alias": "res/color/color_0x7f0602d7.xml"
+  },
+  {
+    "name": "ۢۙ֫",
+    "alias": "res/layout/layout_0x7f0d015d.xml"
+  },
+  {
+    "name": "ۢۚܶ.xml",
+    "alias": "res/color/color_0x7f060007.xml"
+  },
+  {
+    "name": "ۢۛ᩸.xml",
+    "alias": "res/drawable/drawable_0x7f08008a.xml"
+  },
+  {
+    "name": "ۢۛ᩻",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800b3.png"
+  },
+  {
+    "name": "ۢۜۢ",
+    "alias": "res/layout/layout_0x7f0d01ca.xml"
+  },
+  {
+    "name": "ۢۜۢ.xml",
+    "alias": "res/color/color_0x7f0602d4.xml"
+  },
+  {
+    "name": "ۢۜ۫.xml",
+    "alias": "res/drawable/drawable_0x7f0802d6.xml"
+  },
+  {
+    "name": "ۢ۟۠",
+    "alias": "res/layout/layout_0x7f0d00d2.xml"
+  },
+  {
+    "name": "ۢ۟۬",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080118.png"
+  },
+  {
+    "name": "ۢ۠ۡ",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800cf.png"
+  },
+  {
+    "name": "ۢۧ۠",
+    "alias": "res/layout/layout_0x7f0d003b.xml"
+  },
+  {
+    "name": "ۢۧ᩺",
+    "alias": "res/layout/layout_0x7f0d00c1.xml"
+  },
+  {
+    "name": "ۢۨܰ.xml",
+    "alias": "res/drawable/drawable_0x7f08011d.xml"
+  },
+  {
+    "name": "ۢۨᩴ.xml",
+    "alias": "res/drawable/drawable_0x7f0800a9.xml"
+  },
+  {
+    "name": "ۢۨ᩵",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800b7.png"
+  },
+  {
+    "name": "ۢ۫۠.xml",
+    "alias": "res/anim/anim_0x7f010039.xml"
+  },
+  {
+    "name": "ۢ۫ܽ.xml",
+    "alias": "res/drawable/drawable_0x7f080080.xml"
+  },
+  {
+    "name": "ۢܰ֡.xml",
+    "alias": "res/drawable/drawable_0x7f080209.xml"
+  },
+  {
+    "name": "ۢܶۙ",
+    "alias": "res/layout/layout_0x7f0d01bd.xml"
+  },
+  {
+    "name": "ۢܶ᩻",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0802d2.png"
+  },
+  {
+    "name": "ۢܺۗ.xml",
+    "alias": "res/drawable/drawable_0x7f0802de.xml"
+  },
+  {
+    "name": "ۢܺۛ",
+    "alias": "res/layout/layout_0x7f0d011e.xml"
+  },
+  {
+    "name": "ۢܺ᩵.xml",
+    "alias": "res/drawable/drawable_0x7f0800ac.xml"
+  },
+  {
+    "name": "ۢܺ᩹.xml",
+    "alias": "res/drawable/drawable_0x7f080165.xml"
+  },
+  {
+    "name": "ۢܽۤ",
+    "alias": "res/layout/layout_0x7f0d0028.xml"
+  },
+  {
+    "name": "ۢܿ۠.xml",
+    "alias": "res/color/color_0x7f06027d.xml"
+  },
+  {
+    "name": "ۢܿۨ.xml",
+    "alias": "res/drawable/drawable_0x7f0802b4.xml"
+  },
+  {
+    "name": "ۢܿ᩹.xml",
+    "alias": "res/drawable/drawable_0x7f08022a.xml"
+  },
+  {
+    "name": "ۢᩳ۫",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800b9.png"
+  },
+  {
+    "name": "ۢᩴۙ.xml",
+    "alias": "res/animator/animator_0x7f02000d.xml"
+  },
+  {
+    "name": "ۢᩴ᩸.xml",
+    "alias": "res/color/color_0x7f0601ba.xml"
+  },
+  {
+    "name": "ۢ᩷ۗ",
+    "alias": "res/layout/layout_0x7f0d00a1.xml"
+  },
+  {
+    "name": "ۢ᩷ۛ",
+    "alias": "res/layout/layout_0x7f0d0115.xml"
+  },
+  {
+    "name": "ۢ᩷۟",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0802fc.png"
+  },
+  {
+    "name": "ۢ᩸֡",
+    "alias": "res/layout/layout_0x7f0d0136.xml"
+  },
+  {
+    "name": "ۢ᩸֨.xml",
+    "alias": "res/drawable/drawable_0x7f080100.xml"
+  },
+  {
+    "name": "ۢ᩸ۙ.xml",
+    "alias": "res/color/color_0x7f060315.xml"
+  },
+  {
+    "name": "ۢ᩸ܽ",
+    "alias": "res/layout/layout_0x7f0d0081.xml"
+  },
+  {
+    "name": "ۢ᩺ۙ",
+    "alias": "res/layout/layout_0x7f0d0196.xml"
+  },
+  {
+    "name": "ۢ᩺ۤ",
+    "alias": "res/layout/layout_0x7f0d01b8.xml"
+  },
+  {
+    "name": "ۢ᩺ܿ",
+    "alias": "res/drawable-hdpi/drawable_0x7f080115.png"
+  },
+  {
+    "name": "ۢ᩻ۙ.xml",
+    "alias": "res/drawable/drawable_0x7f080207.xml"
+  },
+  {
+    "name": "ۢ᩻ۛ",
+    "alias": "res/layout/layout_0x7f0d01d7.xml"
+  },
+  {
+    "name": "ۢ᩻ܳ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080071.png"
+  },
+  {
+    "name": "ۤ֡ۛ.xml",
+    "alias": "res/drawable/drawable_0x7f080064.xml"
+  },
+  {
+    "name": "ۤ֨֫",
+    "alias": "res/layout/layout_0x7f0d00f2.xml"
+  },
+  {
+    "name": "ۤ֨ۗ.xml",
+    "alias": "res/drawable/drawable_0x7f080003.xml"
+  },
+  {
+    "name": "ۤۖۙ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0802b8.png"
+  },
+  {
+    "name": "ۤۖۙ.xml",
+    "alias": "res/color/color_0x7f0600d5.xml"
+  },
+  {
+    "name": "ۤۖ᩹.xml",
+    "alias": "res/drawable/drawable_0x7f0802c8.xml"
+  },
+  {
+    "name": "ۤۘۨ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800ce.png"
+  },
+  {
+    "name": "ۤۘ᩷.xml",
+    "alias": "res/drawable-night/drawable_0x7f080101.xml"
+  },
+  {
+    "name": "ۤۙۗ.xml",
+    "alias": "res/drawable/drawable_0x7f080088.xml"
+  },
+  {
+    "name": "ۤۙۧ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0802ab.png"
+  },
+  {
+    "name": "ۤۙ᩹.xml",
+    "alias": "res/color/color_0x7f06026c.xml"
+  },
+  {
+    "name": "ۤۜۛ",
+    "alias": "res/layout/layout_0x7f0d001f.xml"
+  },
+  {
+    "name": "ۤۜ᩹.xml",
+    "alias": "res/drawable/drawable_0x7f08014a.xml"
+  },
+  {
+    "name": "ۤ۟ۢ.xml",
+    "alias": "res/drawable/drawable_0x7f080133.xml"
+  },
+  {
+    "name": "ۤ۟᩷.xml",
+    "alias": "res/drawable/drawable_0x7f080306.xml"
+  },
+  {
+    "name": "ۤ۠ܽ.xml",
+    "alias": "res/color/color_0x7f060349.xml"
+  },
+  {
+    "name": "ۤۡۛ",
+    "alias": "res/layout/layout_0x7f0d00bc.xml"
+  },
+  {
+    "name": "ۤۡۤ.xml",
+    "alias": "res/color-v23/color_0x7f060004.xml"
+  },
+  {
+    "name": "ۤۢۧ",
+    "alias": "res/layout/layout_0x7f0d010d.xml"
+  },
+  {
+    "name": "ۤۢ᩹.xml",
+    "alias": "res/drawable/drawable_0x7f0801fa.xml"
+  },
+  {
+    "name": "ۤۤ۟",
+    "alias": "res/layout/layout_0x7f0d01ac.xml"
+  },
+  {
+    "name": "ۤۤܶ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800c8.xml"
+  },
+  {
+    "name": "ۤۤ᩷",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f080115.png"
+  },
+  {
+    "name": "ۤۧۧ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800ae.xml"
+  },
+  {
+    "name": "ۤۧܽ",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800c4.png"
+  },
+  {
+    "name": "ۤۨۜ",
+    "alias": "res/layout/layout_0x7f0d00ef.xml"
+  },
+  {
+    "name": "ۤ۫ۡ",
+    "alias": "res/drawable-hdpi/drawable_0x7f08004f.png"
+  },
+  {
+    "name": "ۤ۬ۜ",
+    "alias": "res/layout/layout_0x7f0d0133.xml"
+  },
+  {
+    "name": "ۤܰ᩸",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800c5.png"
+  },
+  {
+    "name": "ۤܶܽ.xml",
+    "alias": "res/drawable/drawable_0x7f080108.xml"
+  },
+  {
+    "name": "ۤܶܿ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800ce.png"
+  },
+  {
+    "name": "ۤܺ֫.xml",
+    "alias": "res/color/color_0x7f060321.xml"
+  },
+  {
+    "name": "ۤܺ᩶.xml",
+    "alias": "res/color/color_0x7f0600f5.xml"
+  },
+  {
+    "name": "ۤܺ᩻.xml",
+    "alias": "res/drawable/drawable_0x7f0801b2.xml"
+  },
+  {
+    "name": "ۤܽ֨.xml",
+    "alias": "res/drawable/drawable_0x7f080123.xml"
+  },
+  {
+    "name": "ۤܽۖ.xml",
+    "alias": "res/color-v23/color_0x7f060016.xml"
+  },
+  {
+    "name": "ۤܽ۬",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f080036.png"
+  },
+  {
+    "name": "ۤܽܶ.xml",
+    "alias": "res/drawable/drawable_0x7f080147.xml"
+  },
+  {
+    "name": "ۤܽᩳ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800c6.png"
+  },
+  {
+    "name": "ۤܿ۟",
+    "alias": "res/layout/layout_0x7f0d014b.xml"
+  },
+  {
+    "name": "ۤᩳ۬",
+    "alias": "res/layout/layout_0x7f0d0064.xml"
+  },
+  {
+    "name": "ۤᩳ᩶.xml",
+    "alias": "res/drawable/drawable_0x7f080247.xml"
+  },
+  {
+    "name": "ۤᩳ᩺.xml",
+    "alias": "res/anim/anim_0x7f010005.xml"
+  },
+  {
+    "name": "ۤᩴܺ",
+    "alias": "res/drawable-mdpi/drawable_0x7f080036.png"
+  },
+  {
+    "name": "ۤ᩵۟.xml",
+    "alias": "res/drawable/drawable_0x7f0802a1.xml"
+  },
+  {
+    "name": "ۤ᩷ۜ.xml",
+    "alias": "res/drawable/drawable_0x7f0800a6.xml"
+  },
+  {
+    "name": "ۤ᩷᩶.xml",
+    "alias": "res/drawable/drawable_0x7f08025d.xml"
+  },
+  {
+    "name": "ۤ᩷᩷.xml",
+    "alias": "res/drawable/drawable_0x7f080182.xml"
+  },
+  {
+    "name": "ۤ᩸֫.xml",
+    "alias": "res/drawable/drawable_0x7f080260.xml"
+  },
+  {
+    "name": "ۤ᩸ۘ",
+    "alias": "res/layout-zh/layout_0x7f0d00e9.xml"
+  },
+  {
+    "name": "ۤ᩸ᩳ.xml",
+    "alias": "res/animator/animator_0x7f020007.xml"
+  },
+  {
+    "name": "ۤ᩹ܺ.xml",
+    "alias": "res/drawable/drawable_0x7f0801da.xml"
+  },
+  {
+    "name": "ۤ᩹ܽ.xml",
+    "alias": "res/drawable/drawable_0x7f0801b0.xml"
+  },
+  {
+    "name": "ۤ᩹ᩳ.xml",
+    "alias": "res/color-v31/color_0x7f0600e0.xml"
+  },
+  {
+    "name": "ۤ᩹᩵",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800af.png"
+  },
+  {
+    "name": "ۤ᩻۠",
+    "alias": "res/drawable-mdpi/drawable_0x7f080116.png"
+  },
+  {
+    "name": "ۤ᩻᩵.xml",
+    "alias": "res/drawable/drawable_0x7f080156.xml"
+  },
+  {
+    "name": "ۤ᩻᩷",
+    "alias": "res/layout/layout_0x7f0d0042.xml"
+  },
+  {
+    "name": "ۤ᩻᩻.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800cc.xml"
+  },
+  {
+    "name": "ۧ֡ܺ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800af.png"
+  },
+  {
+    "name": "ۧ֡ܿ.xml",
+    "alias": "res/drawable/drawable_0x7f080245.xml"
+  },
+  {
+    "name": "ۧ֨۟",
+    "alias": "res/layout/layout_0x7f0d00d6.xml"
+  },
+  {
+    "name": "ۧ֨ۢ.xml",
+    "alias": "res/drawable/drawable_0x7f08014f.xml"
+  },
+  {
+    "name": "ۧ֨ܶ",
+    "alias": "res/mipmap-xhdpi/mipmap_0x7f100000.png"
+  },
+  {
+    "name": "ۧ֨᩷",
+    "alias": "res/layout/layout_0x7f0d0124.xml"
+  },
+  {
+    "name": "ۧ֫۫",
+    "alias": "res/layout-watch/layout_0x7f0d0008.xml"
+  },
+  {
+    "name": "ۧۖ۬",
+    "alias": "res/drawable-ldrtl-xhdpi/drawable_0x7f080065.png"
+  },
+  {
+    "name": "ۧۖ᩶",
+    "alias": "res/layout/layout_0x7f0d014e.xml"
+  },
+  {
+    "name": "ۧۗ᩷",
+    "alias": "res/layout/layout_0x7f0d0120.xml"
+  },
+  {
+    "name": "ۧۘۙ.xml",
+    "alias": "res/color/color_0x7f0602da.xml"
+  },
+  {
+    "name": "ۧۘ᩵.xml",
+    "alias": "res/drawable/drawable_0x7f0801e2.xml"
+  },
+  {
+    "name": "ۧۘ᩻.xml",
+    "alias": "res/color/color_0x7f06026a.xml"
+  },
+  {
+    "name": "ۧۙ᩷",
+    "alias": "res/layout/layout_0x7f0d0043.xml"
+  },
+  {
+    "name": "ۧۚۧ",
+    "alias": "res/layout/layout_0x7f0d00e0.xml"
+  },
+  {
+    "name": "ۧۛ֫.xml",
+    "alias": "res/drawable/drawable_0x7f08010b.xml"
+  },
+  {
+    "name": "ۧۛᩴ.xml",
+    "alias": "res/drawable/drawable_0x7f08023c.xml"
+  },
+  {
+    "name": "ۧۛ᩺.xml",
+    "alias": "res/drawable/drawable_0x7f08020c.xml"
+  },
+  {
+    "name": "ۧۜۖ",
+    "alias": "res/layout/layout_0x7f0d0032.xml"
+  },
+  {
+    "name": "ۧ۟ۨ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f08002e.png"
+  },
+  {
+    "name": "ۧ۟ᩳ.xml",
+    "alias": "res/drawable/drawable_0x7f0800ad.xml"
+  },
+  {
+    "name": "ۧ۠ۗ.xml",
+    "alias": "res/drawable/drawable_0x7f080170.xml"
+  },
+  {
+    "name": "ۧ۠ܶ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800b0.png"
+  },
+  {
+    "name": "ۧ۠ܿ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080072.png"
+  },
+  {
+    "name": "ۧ۠ᩳ.xml",
+    "alias": "res/color/color_0x7f06005f.xml"
+  },
+  {
+    "name": "ۧ۠᩷",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0802d4.png"
+  },
+  {
+    "name": "ۧۢۗ.xml",
+    "alias": "res/drawable/drawable_0x7f08024f.xml"
+  },
+  {
+    "name": "ۧۢۡ.xml",
+    "alias": "res/drawable/drawable_0x7f080264.xml"
+  },
+  {
+    "name": "ۧۢۨ.xml",
+    "alias": "res/drawable/drawable_0x7f0801f3.xml"
+  },
+  {
+    "name": "ۧۢܳ",
+    "alias": "res/layout/layout_0x7f0d0039.xml"
+  },
+  {
+    "name": "ۧۢ᩺",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800cb.png"
+  },
+  {
+    "name": "ۧۤܶ.xml",
+    "alias": "res/drawable/drawable_0x7f08003c.xml"
+  },
+  {
+    "name": "ۧۤܺ",
+    "alias": "res/layout/layout_0x7f0d017c.xml"
+  },
+  {
+    "name": "ۧۤ᩺.xml",
+    "alias": "res/color/color_0x7f060000.xml"
+  },
+  {
+    "name": "ۧۧ֫",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800c3.png"
+  },
+  {
+    "name": "ۧۨۙ.xml",
+    "alias": "res/color-night/color_0x7f060319.xml"
+  },
+  {
+    "name": "ۧ۫᩹",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800c2.png"
+  },
+  {
+    "name": "ۧ۫᩻.xml",
+    "alias": "res/drawable/drawable_0x7f080063.xml"
+  },
+  {
+    "name": "ۧ۬۠.xml",
+    "alias": "res/drawable/drawable_0x7f0801e7.xml"
+  },
+  {
+    "name": "ۧܰ֫.xml",
+    "alias": "res/drawable/drawable_0x7f080095.xml"
+  },
+  {
+    "name": "ۧܰۛ.xml",
+    "alias": "res/color-v31/color_0x7f060126.xml"
+  },
+  {
+    "name": "ۧܰ۠.xml",
+    "alias": "res/color-v31/color_0x7f06012d.xml"
+  },
+  {
+    "name": "ۧܰۢ.xml",
+    "alias": "res/color/color_0x7f060331.xml"
+  },
+  {
+    "name": "ۧܰۨ",
+    "alias": "res/layout-v23/layout_0x7f0d01e4.xml"
+  },
+  {
+    "name": "ۧܰܳ",
+    "alias": "res/layout/layout_0x7f0d0163.xml"
+  },
+  {
+    "name": "ۧܰᩴ.xml",
+    "alias": "res/drawable/drawable_0x7f080217.xml"
+  },
+  {
+    "name": "ۧܳۧ.xml",
+    "alias": "res/color/color_0x7f06033c.xml"
+  },
+  {
+    "name": "ۧܳܰ.xml",
+    "alias": "res/drawable/drawable_0x7f0802c2.xml"
+  },
+  {
+    "name": "ۧܶۧ.xml",
+    "alias": "res/drawable/drawable_0x7f0802ce.xml"
+  },
+  {
+    "name": "ۧܶܶ.xml",
+    "alias": "res/drawable/drawable_0x7f080239.xml"
+  },
+  {
+    "name": "ۧܶᩴ",
+    "alias": "res/layout/layout_0x7f0d0129.xml"
+  },
+  {
+    "name": "ۧܺᩳ",
+    "alias": "res/layout/layout_0x7f0d00e9.xml"
+  },
+  {
+    "name": "ۧܿ۠.xml",
+    "alias": "res/drawable/drawable_0x7f08012a.xml"
+  },
+  {
+    "name": "ۧܿܶ",
+    "alias": "res/drawable-mdpi/drawable_0x7f080115.png"
+  },
+  {
+    "name": "ۧᩴۗ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080028.png"
+  },
+  {
+    "name": "ۧ᩵ۢ",
+    "alias": "res/layout/layout_0x7f0d00aa.xml"
+  },
+  {
+    "name": "ۧ᩷۫.xml",
+    "alias": "res/drawable/drawable_0x7f0802da.xml"
+  },
+  {
+    "name": "ۧ᩷᩹",
+    "alias": "res/layout/layout_0x7f0d002f.xml"
+  },
+  {
+    "name": "ۧ᩸ۧ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800b0.png"
+  },
+  {
+    "name": "ۧ᩹ۜ",
+    "alias": "res/layout/layout_0x7f0d0162.xml"
+  },
+  {
+    "name": "ۧ᩹᩶.xml",
+    "alias": "res/drawable/drawable_0x7f080174.xml"
+  },
+  {
+    "name": "ۧ᩺ۙ",
+    "alias": "res/layout/layout_0x7f0d01a4.xml"
+  },
+  {
+    "name": "ۧ᩺ۜ",
+    "alias": "res/layout/layout_0x7f0d0044.xml"
+  },
+  {
+    "name": "ۧ᩺۠.xml",
+    "alias": "res/drawable/drawable_0x7f0801db.xml"
+  },
+  {
+    "name": "ۧ᩺ᩳ.xml",
+    "alias": "res/animator/animator_0x7f020004.xml"
+  },
+  {
+    "name": "ۧ᩻֡",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800b3.png"
+  },
+  {
+    "name": "ۧ᩻ۖ.xml",
+    "alias": "res/interpolator/interpolator_0x7f0c0000.xml"
+  },
+  {
+    "name": "ۧ᩻ۗ.xml",
+    "alias": "res/drawable/drawable_0x7f0802a3.xml"
+  },
+  {
+    "name": "ۧ᩻ܿ.xml",
+    "alias": "res/color/color_0x7f0601b6.xml"
+  },
+  {
+    "name": "ۨ֡֡",
+    "alias": "res/layout/layout_0x7f0d013b.xml"
+  },
+  {
+    "name": "ۨ֡۟",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800bf.png"
+  },
+  {
+    "name": "ۨ֡۟.xml",
+    "alias": "res/drawable/drawable_0x7f080078.xml"
+  },
+  {
+    "name": "ۨ֨ܶ",
+    "alias": "res/layout/layout_0x7f0d01bf.xml"
+  },
+  {
+    "name": "ۨ֫ᩳ.xml",
+    "alias": "res/color/color_0x7f06000d.xml"
+  },
+  {
+    "name": "ۨۖۨ.xml",
+    "alias": "res/drawable/drawable_0x7f08022f.xml"
+  },
+  {
+    "name": "ۨۗ֡",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080071.png"
+  },
+  {
+    "name": "ۨۗ᩵.xml",
+    "alias": "res/color/color_0x7f060323.xml"
+  },
+  {
+    "name": "ۨۘ֡.xml",
+    "alias": "res/color/color_0x7f0600d9.xml"
+  },
+  {
+    "name": "ۨۘܶ",
+    "alias": "res/menu/menu_0x7f0f0011.xml"
+  },
+  {
+    "name": "ۨۚ֨.xml",
+    "alias": "res/drawable/drawable_0x7f080268.xml"
+  },
+  {
+    "name": "ۨۛ֨",
+    "alias": "res/layout-sw600dp/layout_0x7f0d0060.xml"
+  },
+  {
+    "name": "ۨۛ֫",
+    "alias": "res/layout/layout_0x7f0d018f.xml"
+  },
+  {
+    "name": "ۨۛ᩺.xml",
+    "alias": "res/drawable/drawable_0x7f080067.xml"
+  },
+  {
+    "name": "ۨۛ᩻",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800bf.png"
+  },
+  {
+    "name": "ۨۡۢ.xml",
+    "alias": "res/drawable/drawable_0x7f0801cf.xml"
+  },
+  {
+    "name": "ۨۡ᩸.xml",
+    "alias": "res/drawable/drawable_0x7f080242.xml"
+  },
+  {
+    "name": "ۨۢ۠.xml",
+    "alias": "res/color/color_0x7f060329.xml"
+  },
+  {
+    "name": "ۨۤۨ.xml",
+    "alias": "res/drawable/drawable_0x7f08002c.xml"
+  },
+  {
+    "name": "ۨۧۙ",
+    "alias": "res/layout/layout_0x7f0d00f6.xml"
+  },
+  {
+    "name": "ۨۧ۟.xml",
+    "alias": "res/drawable/drawable_0x7f0801c4.xml"
+  },
+  {
+    "name": "ۨۧ۠",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800c0.png"
+  },
+  {
+    "name": "ۨۧܺ",
+    "alias": "res/layout/layout_0x7f0d016a.xml"
+  },
+  {
+    "name": "ۨۧ᩵",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800ae.png"
+  },
+  {
+    "name": "ۨۨۡ.xml",
+    "alias": "res/drawable/drawable_0x7f08021c.xml"
+  },
+  {
+    "name": "ۨ۬֡.xml",
+    "alias": "res/drawable/drawable_0x7f080279.xml"
+  },
+  {
+    "name": "ۨ۬ۡ.xml",
+    "alias": "res/drawable/drawable_0x7f080188.xml"
+  },
+  {
+    "name": "ۨܶۚ.xml",
+    "alias": "res/drawable/drawable_0x7f0800a5.xml"
+  },
+  {
+    "name": "ۨܶۛ",
+    "alias": "res/layout/layout_0x7f0d00fb.xml"
+  },
+  {
+    "name": "ۨܶܺ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f08005d.png"
+  },
+  {
+    "name": "ۨܺۤ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800cb.xml"
+  },
+  {
+    "name": "ۨܺܰ.xml",
+    "alias": "res/drawable/drawable_0x7f080125.xml"
+  },
+  {
+    "name": "ۨܺ᩵",
+    "alias": "res/layout/layout_0x7f0d003f.xml"
+  },
+  {
+    "name": "ۨܽۛ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800c5.xml"
+  },
+  {
+    "name": "ۨܿܰ",
+    "alias": "res/drawable-hdpi/drawable_0x7f080051.png"
+  },
+  {
+    "name": "ۨܿܰ.xml",
+    "alias": "res/animator/animator_0x7f02000f.xml"
+  },
+  {
+    "name": "ۨᩳ᩸.xml",
+    "alias": "res/drawable/drawable_0x7f080142.xml"
+  },
+  {
+    "name": "ۨᩴۤ",
+    "alias": "res/layout/layout_0x7f0d0134.xml"
+  },
+  {
+    "name": "ۨᩴܺ.xml",
+    "alias": "res/color/color_0x7f06034c.xml"
+  },
+  {
+    "name": "ۨᩴ᩺",
+    "alias": "res/layout/layout_0x7f0d0008.xml"
+  },
+  {
+    "name": "ۨ᩷ۜ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f08005e.png"
+  },
+  {
+    "name": "ۨ᩷᩷",
+    "alias": "res/layout/layout_0x7f0d015b.xml"
+  },
+  {
+    "name": "ۨ᩸ܺ",
+    "alias": "res/layout/layout_0x7f0d005e.xml"
+  },
+  {
+    "name": "ۨ᩹ܿ.xml",
+    "alias": "res/drawable-watch/drawable_0x7f08003b.xml"
+  },
+  {
+    "name": "ۨ᩺۟",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800b3.png"
+  },
+  {
+    "name": "ۨ᩺۟.xml",
+    "alias": "res/color/color_0x7f060009.xml"
+  },
+  {
+    "name": "ۨ᩺ܳ",
+    "alias": "res/layout/layout_0x7f0d0077.xml"
+  },
+  {
+    "name": "۫֡ۛ",
+    "alias": "res/menu/menu_0x7f0f0000.xml"
+  },
+  {
+    "name": "۫֡ۜ.xml",
+    "alias": "res/color/color_0x7f0600d7.xml"
+  },
+  {
+    "name": "۫֡ܰ",
+    "alias": "res/mipmap-xxxhdpi/mipmap_0x7f100001.png"
+  },
+  {
+    "name": "۫֨ۙ",
+    "alias": "res/layout/layout_0x7f0d00b2.xml"
+  },
+  {
+    "name": "۫֨ۚ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800c6.png"
+  },
+  {
+    "name": "۫֫ۗ",
+    "alias": "res/layout/layout_0x7f0d0125.xml"
+  },
+  {
+    "name": "۫֫ۜ.xml",
+    "alias": "res/drawable/drawable_0x7f0801e1.xml"
+  },
+  {
+    "name": "۫֫۠",
+    "alias": "res/layout/layout_0x7f0d01e4.xml"
+  },
+  {
+    "name": "۫ۖ۬",
+    "alias": "res/layout/layout_0x7f0d01d8.xml"
+  },
+  {
+    "name": "۫ۘۘ",
+    "alias": "res/drawable-mdpi/drawable_0x7f08005d.png"
+  },
+  {
+    "name": "۫ۘۧ.xml",
+    "alias": "res/color/color_0x7f06032e.xml"
+  },
+  {
+    "name": "۫ۘܽ.xml",
+    "alias": "res/anim/anim_0x7f01001f.xml"
+  },
+  {
+    "name": "۫ۛۨ.xml",
+    "alias": "res/drawable/drawable_0x7f080292.xml"
+  },
+  {
+    "name": "۫ۛܳ",
+    "alias": "res/drawable-hdpi/drawable_0x7f080036.png"
+  },
+  {
+    "name": "۫ۜۚ.xml",
+    "alias": "res/anim/anim_0x7f010017.xml"
+  },
+  {
+    "name": "۫ۜۧ",
+    "alias": "res/mipmap-hdpi/mipmap_0x7f100001.png"
+  },
+  {
+    "name": "۫ۜܺ.xml",
+    "alias": "res/color/color_0x7f060067.xml"
+  },
+  {
+    "name": "۫۟֫",
+    "alias": "res/mipmap-xxhdpi/mipmap_0x7f100002.png"
+  },
+  {
+    "name": "۫۟ۖ",
+    "alias": "res/menu/menu_0x7f0f001a.xml"
+  },
+  {
+    "name": "۫۟᩸.xml",
+    "alias": "res/color-v31/color_0x7f060118.xml"
+  },
+  {
+    "name": "۫۟᩹.xml",
+    "alias": "res/color/color_0x7f0602f6.xml"
+  },
+  {
+    "name": "۫۠ۗ.xml",
+    "alias": "res/color-night/color_0x7f060317.xml"
+  },
+  {
+    "name": "۫۠ܺ.xml",
+    "alias": "res/drawable/drawable_0x7f0801eb.xml"
+  },
+  {
+    "name": "۫۠ܿ.xml",
+    "alias": "res/drawable/drawable_0x7f080006.xml"
+  },
+  {
+    "name": "۫ۡۢ.xml",
+    "alias": "res/animator/animator_0x7f020001.xml"
+  },
+  {
+    "name": "۫ۢ᩶.xml",
+    "alias": "res/drawable/drawable_0x7f080280.xml"
+  },
+  {
+    "name": "۫ۤۖ.xml",
+    "alias": "res/animator/animator_0x7f02001e.xml"
+  },
+  {
+    "name": "۫ۤۢ.xml",
+    "alias": "res/drawable/drawable_0x7f080187.xml"
+  },
+  {
+    "name": "۫ۤ᩸",
+    "alias": "res/layout/layout_0x7f0d0041.xml"
+  },
+  {
+    "name": "۫ۨۘ",
+    "alias": "res/layout/layout_0x7f0d01b3.xml"
+  },
+  {
+    "name": "۫ۨ᩺.xml",
+    "alias": "res/drawable/drawable_0x7f0801be.xml"
+  },
+  {
+    "name": "۫۫ۗ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800b2.png"
+  },
+  {
+    "name": "۫۬ۗ.xml",
+    "alias": "res/drawable/drawable_0x7f080048.xml"
+  },
+  {
+    "name": "۫۬ۚ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800bf.png"
+  },
+  {
+    "name": "۫۬۫",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080193.png"
+  },
+  {
+    "name": "۫۬᩻.xml",
+    "alias": "res/animator/animator_0x7f020036.xml"
+  },
+  {
+    "name": "۫ܰ᩶.xml",
+    "alias": "res/color/color_0x7f0600d8.xml"
+  },
+  {
+    "name": "۫ܳۚ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800a1.png"
+  },
+  {
+    "name": "۫ܳۧ.xml",
+    "alias": "res/drawable/drawable_0x7f080017.xml"
+  },
+  {
+    "name": "۫ܳܿ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800ca.png"
+  },
+  {
+    "name": "۫ܳᩳ",
+    "alias": "res/layout/layout_0x7f0d000b.xml"
+  },
+  {
+    "name": "۫ܳ᩸.xml",
+    "alias": "res/drawable/drawable_0x7f08014d.xml"
+  },
+  {
+    "name": "۫ܶۛ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800b3.xml"
+  },
+  {
+    "name": "۫ܶ۠",
+    "alias": "res/drawable-nodpi/drawable_0x7f0801a0.png"
+  },
+  {
+    "name": "۫ܺܳ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800ca.png"
+  },
+  {
+    "name": "۫ܿۗ",
+    "alias": "res/layout/layout_0x7f0d0036.xml"
+  },
+  {
+    "name": "۫ܿᩳ.xml",
+    "alias": "res/drawable/drawable_0x7f0802b6.xml"
+  },
+  {
+    "name": "۫ܿ᩷.xml",
+    "alias": "res/drawable/drawable_0x7f0801b1.xml"
+  },
+  {
+    "name": "۫ᩳۤ",
+    "alias": "res/layout/layout_0x7f0d018b.xml"
+  },
+  {
+    "name": "۫ᩴ֫",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f08002e.png"
+  },
+  {
+    "name": "۫ᩴۘ",
+    "alias": "res/layout/layout_0x7f0d0149.xml"
+  },
+  {
+    "name": "۫ᩴ۠",
+    "alias": "res/layout/layout_0x7f0d01da.xml"
+  },
+  {
+    "name": "۫ᩴۢ",
+    "alias": "res/drawable-ldpi/drawable_0x7f080118.png"
+  },
+  {
+    "name": "۫ᩴۨ.xml",
+    "alias": "res/drawable/drawable_0x7f080166.xml"
+  },
+  {
+    "name": "۫ᩴ᩶",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800c8.png"
+  },
+  {
+    "name": "۫ᩴ᩻.xml",
+    "alias": "res/drawable/drawable_0x7f0801e6.xml"
+  },
+  {
+    "name": "۫᩵ܿ.xml",
+    "alias": "res/drawable/drawable_0x7f080168.xml"
+  },
+  {
+    "name": "۫᩵ᩴ.xml",
+    "alias": "res/color/color_0x7f06032a.xml"
+  },
+  {
+    "name": "۫᩶۫.xml",
+    "alias": "res/drawable/drawable_0x7f080173.xml"
+  },
+  {
+    "name": "۫᩶᩶.xml",
+    "alias": "res/drawable/drawable_0x7f08013a.xml"
+  },
+  {
+    "name": "۫᩷۟",
+    "alias": "res/layout/layout_0x7f0d0065.xml"
+  },
+  {
+    "name": "۫᩸᩺",
+    "alias": "res/menu/menu_0x7f0f000e.xml"
+  },
+  {
+    "name": "۫᩺ۚ",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800c2.png"
+  },
+  {
+    "name": "۫᩺ܶ",
+    "alias": "res/layout/layout_0x7f0d00a3.xml"
+  },
+  {
+    "name": "۫᩻ᩴ.xml",
+    "alias": "res/drawable/drawable_0x7f0801e5.xml"
+  },
+  {
+    "name": "۫᩻᩻",
+    "alias": "res/layout/layout_0x7f0d018e.xml"
+  },
+  {
+    "name": "۬֡۟.xml",
+    "alias": "res/drawable/drawable_0x7f08011c.xml"
+  },
+  {
+    "name": "۬֨ۨ",
+    "alias": "res/menu/menu_0x7f0f0020.xml"
+  },
+  {
+    "name": "۬֨᩶",
+    "alias": "res/layout/layout_0x7f0d00f8.xml"
+  },
+  {
+    "name": "۬֨᩶.xml",
+    "alias": "res/drawable/drawable_0x7f0802e6.xml"
+  },
+  {
+    "name": "۬ۖۚ",
+    "alias": "res/drawable-hdpi/drawable_0x7f080058.png"
+  },
+  {
+    "name": "۬ۖۛ.xml",
+    "alias": "res/animator/animator_0x7f02002f.xml"
+  },
+  {
+    "name": "۬ۖ۠",
+    "alias": "res/drawable-mdpi/drawable_0x7f08002e.png"
+  },
+  {
+    "name": "۬ۗۡ",
+    "alias": "res/layout/layout_0x7f0d01f3.xml"
+  },
+  {
+    "name": "۬ۗܳ.xml",
+    "alias": "res/color/color_0x7f06026e.xml"
+  },
+  {
+    "name": "۬ۗ᩶.xml",
+    "alias": "res/color/color_0x7f06005b.xml"
+  },
+  {
+    "name": "۬ۗ᩷",
+    "alias": "res/layout/layout_0x7f0d004b.xml"
+  },
+  {
+    "name": "۬ۘۜ.xml",
+    "alias": "res/drawable/drawable_0x7f080277.xml"
+  },
+  {
+    "name": "۬ۙۛ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800c9.png"
+  },
+  {
+    "name": "۬ۚۘ.xml",
+    "alias": "res/drawable/drawable_0x7f080004.xml"
+  },
+  {
+    "name": "۬ۚᩳ",
+    "alias": "res/layout/layout_0x7f0d0012.xml"
+  },
+  {
+    "name": "۬ۜ᩵",
+    "alias": "res/layout/layout_0x7f0d00ae.xml"
+  },
+  {
+    "name": "۬ۡۨ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080119.png"
+  },
+  {
+    "name": "۬ۡܰ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800bb.xml"
+  },
+  {
+    "name": "۬ۡܽ.xml",
+    "alias": "res/color/color_0x7f060390.xml"
+  },
+  {
+    "name": "۬ۢۚ",
+    "alias": "res/mipmap-xhdpi/mipmap_0x7f100001.png"
+  },
+  {
+    "name": "۬ۢۢ.xml",
+    "alias": "res/drawable/drawable_0x7f0802bd.xml"
+  },
+  {
+    "name": "۬ۤ᩶",
+    "alias": "res/layout/layout_0x7f0d00e4.xml"
+  },
+  {
+    "name": "۬ۧ۠.xml",
+    "alias": "res/drawable/drawable_0x7f08010d.xml"
+  },
+  {
+    "name": "۬ۨۢ.xml",
+    "alias": "res/drawable/drawable_0x7f080219.xml"
+  },
+  {
+    "name": "۬۫ۙ",
+    "alias": "res/layout/layout_0x7f0d0169.xml"
+  },
+  {
+    "name": "۬۫ۚ.xml",
+    "alias": "res/drawable/drawable_0x7f080274.xml"
+  },
+  {
+    "name": "۬۫ۧ",
+    "alias": "res/layout/layout_0x7f0d01e5.xml"
+  },
+  {
+    "name": "۬۫ܺ.xml",
+    "alias": "res/drawable/drawable_0x7f0802e7.xml"
+  },
+  {
+    "name": "۬۫ᩳ.xml",
+    "alias": "res/drawable-v23/drawable_0x7f0800a4.xml"
+  },
+  {
+    "name": "۬۬᩸.xml",
+    "alias": "res/drawable/drawable_0x7f0802f7.xml"
+  },
+  {
+    "name": "۬ܰ֨",
+    "alias": "res/layout/layout_0x7f0d01a1.xml"
+  },
+  {
+    "name": "۬ܰ֨.xml",
+    "alias": "res/drawable/drawable_0x7f080176.xml"
+  },
+  {
+    "name": "۬ܰ۠.xml",
+    "alias": "res/drawable/drawable_0x7f080240.xml"
+  },
+  {
+    "name": "۬ܰ۫.xml",
+    "alias": "res/drawable/drawable_0x7f0802f3.xml"
+  },
+  {
+    "name": "۬ܰܽ",
+    "alias": "res/layout/layout_0x7f0d0000.xml"
+  },
+  {
+    "name": "۬ܰܿ.xml",
+    "alias": "res/drawable/drawable_0x7f08001b.xml"
+  },
+  {
+    "name": "۬ܰ᩸.xml",
+    "alias": "res/drawable/drawable_0x7f08000a.xml"
+  },
+  {
+    "name": "۬ܶ֡",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f080155.png"
+  },
+  {
+    "name": "۬ܶۙ.xml",
+    "alias": "res/color-night/color_0x7f060062.xml"
+  },
+  {
+    "name": "۬ܶۨ",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800cc.png"
+  },
+  {
+    "name": "۬ܺ֡.xml",
+    "alias": "res/color-v31/color_0x7f060114.xml"
+  },
+  {
+    "name": "۬ܺۘ",
+    "alias": "res/menu/menu_0x7f0f000d.xml"
+  },
+  {
+    "name": "۬ܺۜ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800bd.png"
+  },
+  {
+    "name": "۬ܺܽ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0802ff.png"
+  },
+  {
+    "name": "۬ܺ᩵",
+    "alias": "res/layout/layout_0x7f0d008a.xml"
+  },
+  {
+    "name": "۬ܿۘ.xml",
+    "alias": "res/drawable/drawable_0x7f0801e9.xml"
+  },
+  {
+    "name": "۬ᩳۧ.xml",
+    "alias": "res/drawable/drawable_0x7f080254.xml"
+  },
+  {
+    "name": "۬ᩳܿ.xml",
+    "alias": "res/color/color_0x7f0600ca.xml"
+  },
+  {
+    "name": "۬ᩴۗ",
+    "alias": "res/layout/layout_0x7f0d002b.xml"
+  },
+  {
+    "name": "۬ᩴۜ.xml",
+    "alias": "res/color-v31/color_0x7f06011e.xml"
+  },
+  {
+    "name": "۬ᩴۡ",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800b2.png"
+  },
+  {
+    "name": "۬ᩴۤ.xml",
+    "alias": "res/drawable/drawable_0x7f080237.xml"
+  },
+  {
+    "name": "۬᩶ܶ.xml",
+    "alias": "res/color/color_0x7f060346.xml"
+  },
+  {
+    "name": "۬᩶ᩴ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800bb.png"
+  },
+  {
+    "name": "۬᩷ۗ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080117.png"
+  },
+  {
+    "name": "۬᩷ۚ",
+    "alias": "res/layout-v22/layout_0x7f0d0187.xml"
+  },
+  {
+    "name": "۬᩷۟.xml",
+    "alias": "res/drawable/drawable_0x7f08015d.xml"
+  },
+  {
+    "name": "۬᩷ۢ",
+    "alias": "res/layout/layout_0x7f0d0011.xml"
+  },
+  {
+    "name": "۬᩷۫.xml",
+    "alias": "res/color/color_0x7f060325.xml"
+  },
+  {
+    "name": "۬᩷ܽ",
+    "alias": "res/menu/menu_0x7f0f0003.xml"
+  },
+  {
+    "name": "۬᩸ۤ.xml",
+    "alias": "res/drawable/drawable_0x7f080110.xml"
+  },
+  {
+    "name": "۬᩸ۨ.xml",
+    "alias": "res/drawable/drawable_0x7f080261.xml"
+  },
+  {
+    "name": "۬᩸ᩴ",
+    "alias": "res/layout/layout_0x7f0d019f.xml"
+  },
+  {
+    "name": "۬᩸᩸",
+    "alias": "res/drawable-mdpi/drawable_0x7f080074.png"
+  },
+  {
+    "name": "۬᩹֫",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800c5.png"
+  },
+  {
+    "name": "۬᩹ۗ.xml",
+    "alias": "res/drawable/drawable_0x7f0801d3.xml"
+  },
+  {
+    "name": "۬᩹۬",
+    "alias": "res/layout/layout_0x7f0d01c2.xml"
+  },
+  {
+    "name": "۬᩹ܳ.xml",
+    "alias": "res/animator/animator_0x7f020015.xml"
+  },
+  {
+    "name": "۬᩻۟",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080059.png"
+  },
+  {
+    "name": "۬᩻ܰ",
+    "alias": "res/layout/layout_0x7f0d0015.xml"
+  },
+  {
+    "name": "۬᩻ܽ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800c4.xml"
+  },
+  {
+    "name": "۬᩻᩶.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800cd.xml"
+  },
+  {
+    "name": "۬᩻᩻",
+    "alias": "res/layout/layout_0x7f0d01b2.xml"
+  },
+  {
+    "name": "ܰ֡ۜ",
+    "alias": "res/layout/layout_0x7f0d01d6.xml"
+  },
+  {
+    "name": "ܰ֨ۜ",
+    "alias": "res/layout/layout_0x7f0d00c0.xml"
+  },
+  {
+    "name": "ܰ֨۟",
+    "alias": "res/layout/layout_0x7f0d012a.xml"
+  },
+  {
+    "name": "ܰ֫ۚ",
+    "alias": "res/layout/layout_0x7f0d01a5.xml"
+  },
+  {
+    "name": "ܰ֫۠",
+    "alias": "res/layout/layout_0x7f0d0016.xml"
+  },
+  {
+    "name": "ܰۖ֡",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800c4.png"
+  },
+  {
+    "name": "ܰۖᩴ.xml",
+    "alias": "res/color/color_0x7f0602fa.xml"
+  },
+  {
+    "name": "ܰۘܶ.xml",
+    "alias": "res/animator/animator_0x7f020021.xml"
+  },
+  {
+    "name": "ܰۙ֨.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800b7.xml"
+  },
+  {
+    "name": "ܰۙۜ.xml",
+    "alias": "res/color/color_0x7f06033e.xml"
+  },
+  {
+    "name": "ܰۙܺ.xml",
+    "alias": "res/drawable/drawable_0x7f080135.xml"
+  },
+  {
+    "name": "ܰۙ᩷",
+    "alias": "res/layout/layout_0x7f0d0049.xml"
+  },
+  {
+    "name": "ܰۜ֫.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800b4.xml"
+  },
+  {
+    "name": "ܰ۟᩺",
+    "alias": "res/layout/layout_0x7f0d01bc.xml"
+  },
+  {
+    "name": "ܰ۠ᩳ.xml",
+    "alias": "res/drawable/drawable_0x7f08015e.xml"
+  },
+  {
+    "name": "ܰ۠᩸.xml",
+    "alias": "res/color/color_0x7f0600df.xml"
+  },
+  {
+    "name": "ܰۡۜ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800ba.png"
+  },
+  {
+    "name": "ܰۡ۠.xml",
+    "alias": "res/color/color_0x7f0600fa.xml"
+  },
+  {
+    "name": "ܰۢ֡.xml",
+    "alias": "res/color/color_0x7f060015.xml"
+  },
+  {
+    "name": "ܰۢ֫",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800cb.png"
+  },
+  {
+    "name": "ܰۢۘ.xml",
+    "alias": "res/drawable/drawable_0x7f080194.xml"
+  },
+  {
+    "name": "ܰۢۤ",
+    "alias": "res/layout/layout_0x7f0d01f0.xml"
+  },
+  {
+    "name": "ܰۢۨ.xml",
+    "alias": "res/drawable/drawable_0x7f0801fd.xml"
+  },
+  {
+    "name": "ܰۤۚ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080036.png"
+  },
+  {
+    "name": "ܰۧۜ.xml",
+    "alias": "res/drawable/drawable_0x7f08026a.xml"
+  },
+  {
+    "name": "ܰۧۤ.xml",
+    "alias": "res/drawable/drawable_0x7f080216.xml"
+  },
+  {
+    "name": "ܰۧ᩷.xml",
+    "alias": "res/drawable-v23/drawable_0x7f080289.xml"
+  },
+  {
+    "name": "ܰۨۢ",
+    "alias": "res/mipmap-xxxhdpi/mipmap_0x7f100002.png"
+  },
+  {
+    "name": "ܰܰ֡",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800b3.png"
+  },
+  {
+    "name": "ܰܰ۟",
+    "alias": "res/drawable-ldrtl-hdpi/drawable_0x7f080065.png"
+  },
+  {
+    "name": "ܰܰۧ.xml",
+    "alias": "res/color/color_0x7f06008c.xml"
+  },
+  {
+    "name": "ܰܰܰ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800ae.png"
+  },
+  {
+    "name": "ܰܳۚ",
+    "alias": "res/layout/layout_0x7f0d000d.xml"
+  },
+  {
+    "name": "ܰܶ֡",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080058.png"
+  },
+  {
+    "name": "ܰܶۨ.xml",
+    "alias": "res/color/color_0x7f060264.xml"
+  },
+  {
+    "name": "ܰܶᩳ.xml",
+    "alias": "res/drawable/drawable_0x7f080298.xml"
+  },
+  {
+    "name": "ܰܺ֫.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800b6.xml"
+  },
+  {
+    "name": "ܰܺۡ",
+    "alias": "res/drawable-ldrtl-mdpi/drawable_0x7f080065.png"
+  },
+  {
+    "name": "ܰܽ۟",
+    "alias": "res/menu/menu_0x7f0f0015.xml"
+  },
+  {
+    "name": "ܰܽ᩺.xml",
+    "alias": "res/animator/animator_0x7f020000.xml"
+  },
+  {
+    "name": "ܰܿۘ.xml",
+    "alias": "res/drawable/drawable_0x7f080014.xml"
+  },
+  {
+    "name": "ܰܿۙ",
+    "alias": "res/drawable-hdpi/drawable_0x7f080028.png"
+  },
+  {
+    "name": "ܰܿۨ",
+    "alias": "res/layout/layout_0x7f0d00fa.xml"
+  },
+  {
+    "name": "ܰܿ۫",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800b6.png"
+  },
+  {
+    "name": "ܰᩳ֫",
+    "alias": "res/layout/layout_0x7f0d0069.xml"
+  },
+  {
+    "name": "ܰᩳܰ",
+    "alias": "res/layout/layout_0x7f0d0178.xml"
+  },
+  {
+    "name": "ܰᩳܺ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f08006c.png"
+  },
+  {
+    "name": "ܰᩳ᩻.xml",
+    "alias": "res/mipmap-anydpi-v26/mipmap_0x7f100004.xml"
+  },
+  {
+    "name": "ܰᩴۚ.xml",
+    "alias": "res/drawable/drawable_0x7f080084.xml"
+  },
+  {
+    "name": "ܰᩴۛ.xml",
+    "alias": "res/drawable/drawable_0x7f0801fe.xml"
+  },
+  {
+    "name": "ܰᩴܺ",
+    "alias": "res/layout/layout_0x7f0d00c3.xml"
+  },
+  {
+    "name": "ܰᩴ᩸.xml",
+    "alias": "res/color/color_0x7f060274.xml"
+  },
+  {
+    "name": "ܰ᩵ܰ",
+    "alias": "res/menu/menu_0x7f0f0008.xml"
+  },
+  {
+    "name": "ܰ᩶ۢ",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800cd.png"
+  },
+  {
+    "name": "ܰ᩶᩵.xml",
+    "alias": "res/drawable/drawable_0x7f08003d.xml"
+  },
+  {
+    "name": "ܰ᩷ܶ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f08002d.png"
+  },
+  {
+    "name": "ܰ᩷ܺ.xml",
+    "alias": "res/drawable/drawable_0x7f08005b.xml"
+  },
+  {
+    "name": "ܰ᩸᩺",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800b2.png"
+  },
+  {
+    "name": "ܰ᩹ۚ.xml",
+    "alias": "res/anim/anim_0x7f01003d.xml"
+  },
+  {
+    "name": "ܰ᩺ۘ.xml",
+    "alias": "res/drawable/drawable_0x7f08021d.xml"
+  },
+  {
+    "name": "ܰ᩺ܰ.xml",
+    "alias": "res/color-night/color_0x7f060065.xml"
+  },
+  {
+    "name": "ܰ᩺ܳ.xml",
+    "alias": "res/drawable/drawable_0x7f080246.xml"
+  },
+  {
+    "name": "ܰ᩺ᩴ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f08006c.png"
+  },
+  {
+    "name": "ܰ᩻᩺",
+    "alias": "res/layout/layout_0x7f0d01ee.xml"
+  },
+  {
+    "name": "ܳ֨ܶ",
+    "alias": "res/layout/layout_0x7f0d008b.xml"
+  },
+  {
+    "name": "ܳ֫ۜ",
+    "alias": "res/layout/layout_0x7f0d0174.xml"
+  },
+  {
+    "name": "ܳ֫۟",
+    "alias": "res/layout/layout_0x7f0d008f.xml"
+  },
+  {
+    "name": "ܳ֫ܽ",
+    "alias": "res/layout/layout_0x7f0d01af.xml"
+  },
+  {
+    "name": "ܳ֫ܿ.xml",
+    "alias": "res/color-v31/color_0x7f0600e4.xml"
+  },
+  {
+    "name": "ܳ֫᩺",
+    "alias": "res/layout/layout_0x7f0d005c.xml"
+  },
+  {
+    "name": "ܳۗ֫",
+    "alias": "res/layout/layout_0x7f0d0002.xml"
+  },
+  {
+    "name": "ܳۗۡ.xml",
+    "alias": "res/color/color_0x7f0600f0.xml"
+  },
+  {
+    "name": "ܳۗ᩵.xml",
+    "alias": "res/drawable/drawable_0x7f0801c3.xml"
+  },
+  {
+    "name": "ܳۘ֨",
+    "alias": "res/layout/layout_0x7f0d00b1.xml"
+  },
+  {
+    "name": "ܳۘۗ.xml",
+    "alias": "res/animator/animator_0x7f020034.xml"
+  },
+  {
+    "name": "ܳۘ᩻.xml",
+    "alias": "res/drawable/drawable_0x7f08013d.xml"
+  },
+  {
+    "name": "ܳۙ۟",
+    "alias": "res/layout/layout_0x7f0d01dd.xml"
+  },
+  {
+    "name": "ܳۛۜ.xml",
+    "alias": "res/drawable/drawable_0x7f080269.xml"
+  },
+  {
+    "name": "ܳۜᩳ.xml",
+    "alias": "res/drawable/drawable_0x7f080019.xml"
+  },
+  {
+    "name": "ܳ۟ᩳ",
+    "alias": "res/layout-watch/layout_0x7f0d000a.xml"
+  },
+  {
+    "name": "ܳ۟᩷",
+    "alias": "res/drawable-hdpi/drawable_0x7f0802b0.png"
+  },
+  {
+    "name": "ܳ۟᩹.xml",
+    "alias": "res/drawable/drawable_0x7f08017c.xml"
+  },
+  {
+    "name": "ܳۡۙ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800b5.png"
+  },
+  {
+    "name": "ܳۡۨ.xml",
+    "alias": "res/drawable/drawable_0x7f0802ac.xml"
+  },
+  {
+    "name": "ܳۡ᩹",
+    "alias": "res/menu/menu_0x7f0f0010.xml"
+  },
+  {
+    "name": "ܳۤܽ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800b3.png"
+  },
+  {
+    "name": "ܳۧ֡",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080118.png"
+  },
+  {
+    "name": "ܳۧ᩻",
+    "alias": "res/layout/layout_0x7f0d00f3.xml"
+  },
+  {
+    "name": "ܳۨۙ.xml",
+    "alias": "res/drawable/drawable_0x7f080172.xml"
+  },
+  {
+    "name": "ܳۨۜ",
+    "alias": "res/drawable-mdpi/drawable_0x7f080072.png"
+  },
+  {
+    "name": "ܳۨۧ.xml",
+    "alias": "res/drawable/drawable_0x7f080263.xml"
+  },
+  {
+    "name": "ܳۨ᩶",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800bc.png"
+  },
+  {
+    "name": "ܳ۫֡.xml",
+    "alias": "res/color/color_0x7f0600fe.xml"
+  },
+  {
+    "name": "ܳ۫ۘ",
+    "alias": "res/layout/layout_0x7f0d00b0.xml"
+  },
+  {
+    "name": "ܳ۫۟",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800cf.png"
+  },
+  {
+    "name": "ܳ۫ܳ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800bc.xml"
+  },
+  {
+    "name": "ܳ۫᩻.xml",
+    "alias": "res/drawable/drawable_0x7f080089.xml"
+  },
+  {
+    "name": "ܳ۬֨",
+    "alias": "res/layout/layout_0x7f0d005b.xml"
+  },
+  {
+    "name": "ܳ۬ܶ.xml",
+    "alias": "res/animator/animator_0x7f020030.xml"
+  },
+  {
+    "name": "ܳܰۚ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800c7.png"
+  },
+  {
+    "name": "ܳܰۡ.xml",
+    "alias": "res/drawable/drawable_0x7f08010e.xml"
+  },
+  {
+    "name": "ܳܶ۟.xml",
+    "alias": "res/color/color_0x7f060316.xml"
+  },
+  {
+    "name": "ܳܶܽ",
+    "alias": "res/layout-v23/layout_0x7f0d0122.xml"
+  },
+  {
+    "name": "ܳܶᩳ.xml",
+    "alias": "res/drawable/drawable_0x7f080235.xml"
+  },
+  {
+    "name": "ܳܶ᩻.xml",
+    "alias": "res/drawable/drawable_0x7f080294.xml"
+  },
+  {
+    "name": "ܳܺۡ.xml",
+    "alias": "res/anim/anim_0x7f010010.xml"
+  },
+  {
+    "name": "ܳܺ᩻.xml",
+    "alias": "res/drawable/drawable_0x7f080120.xml"
+  },
+  {
+    "name": "ܳܿۗ.xml",
+    "alias": "res/drawable/drawable_0x7f080214.xml"
+  },
+  {
+    "name": "ܳᩳۡ.xml",
+    "alias": "res/color-v23/color_0x7f060017.xml"
+  },
+  {
+    "name": "ܳᩳ۬.xml",
+    "alias": "res/drawable/drawable_0x7f08027e.xml"
+  },
+  {
+    "name": "ܳᩳܳ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080054.png"
+  },
+  {
+    "name": "ܳ᩵ۡ",
+    "alias": "res/menu/menu_0x7f0f0001.xml"
+  },
+  {
+    "name": "ܳ᩵᩻",
+    "alias": "res/layout/layout_0x7f0d01bb.xml"
+  },
+  {
+    "name": "ܳ᩶ۜ",
+    "alias": "res/layout/layout_0x7f0d00ab.xml"
+  },
+  {
+    "name": "ܳ᩶ۡ",
+    "alias": "res/layout/layout_0x7f0d01f2.xml"
+  },
+  {
+    "name": "ܳ᩶ۡ.xml",
+    "alias": "res/color/color_0x7f0602dc.xml"
+  },
+  {
+    "name": "ܳ᩷ۜ.xml",
+    "alias": "res/drawable/drawable_0x7f080249.xml"
+  },
+  {
+    "name": "ܳ᩸ۖ",
+    "alias": "res/drawable-mdpi/drawable_0x7f08006e.png"
+  },
+  {
+    "name": "ܳ᩸ۢ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080074.png"
+  },
+  {
+    "name": "ܳ᩻֡",
+    "alias": "res/layout/layout_0x7f0d010b.xml"
+  },
+  {
+    "name": "ܳ᩻ۙ.xml",
+    "alias": "res/drawable/drawable_0x7f080293.xml"
+  },
+  {
+    "name": "ܶ֡֫.xml",
+    "alias": "res/drawable/drawable_0x7f08008e.xml"
+  },
+  {
+    "name": "ܶ֡᩺.xml",
+    "alias": "res/drawable/drawable_0x7f080011.xml"
+  },
+  {
+    "name": "ܶ֨֡",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800be.png"
+  },
+  {
+    "name": "ܶ֨֫",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800c6.png"
+  },
+  {
+    "name": "ܶ֫ܰ.xml",
+    "alias": "res/color/color_0x7f060319.xml"
+  },
+  {
+    "name": "ܶ֫᩷",
+    "alias": "res/drawable-mdpi/drawable_0x7f08004f.png"
+  },
+  {
+    "name": "ܶۖۚ",
+    "alias": "res/layout/layout_0x7f0d0056.xml"
+  },
+  {
+    "name": "ܶۖۨ",
+    "alias": "res/layout/layout_0x7f0d00ac.xml"
+  },
+  {
+    "name": "ܶۖ۬",
+    "alias": "res/layout/layout_0x7f0d00c7.xml"
+  },
+  {
+    "name": "ܶۖ᩵",
+    "alias": "res/layout/layout_0x7f0d009e.xml"
+  },
+  {
+    "name": "ܶۖ᩷",
+    "alias": "res/layout/layout_0x7f0d0055.xml"
+  },
+  {
+    "name": "ܶۘ֡.xml",
+    "alias": "res/mipmap-anydpi-v26/mipmap_0x7f100001.xml"
+  },
+  {
+    "name": "ܶۚۢ.xml",
+    "alias": "res/drawable/drawable_0x7f080145.xml"
+  },
+  {
+    "name": "ܶۚᩳ",
+    "alias": "res/layout/layout_0x7f0d001b.xml"
+  },
+  {
+    "name": "ܶۛܿ",
+    "alias": "res/layout/layout_0x7f0d0110.xml"
+  },
+  {
+    "name": "ܶ۟֨",
+    "alias": "res/drawable-hdpi/drawable_0x7f08005f.png"
+  },
+  {
+    "name": "ܶ۠ۖ.xml",
+    "alias": "res/drawable/drawable_0x7f0801d0.xml"
+  },
+  {
+    "name": "ܶ۠ᩳ.xml",
+    "alias": "res/color/color_0x7f060267.xml"
+  },
+  {
+    "name": "ܶ۠᩹",
+    "alias": "res/layout/layout_0x7f0d004c.xml"
+  },
+  {
+    "name": "ܶۡ᩺",
+    "alias": "res/drawable-mdpi/drawable_0x7f080118.png"
+  },
+  {
+    "name": "ܶۢۗ",
+    "alias": "res/layout/layout_0x7f0d0156.xml"
+  },
+  {
+    "name": "ܶۢܿ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800b1.png"
+  },
+  {
+    "name": "ܶۤۧ.xml",
+    "alias": "res/drawable/drawable_0x7f0802f8.xml"
+  },
+  {
+    "name": "ܶۤ᩺.xml",
+    "alias": "res/color/color_0x7f060100.xml"
+  },
+  {
+    "name": "ܶۧۜ.xml",
+    "alias": "res/color/color_0x7f060003.xml"
+  },
+  {
+    "name": "ܶۧ۫.xml",
+    "alias": "res/drawable/drawable_0x7f0801f7.xml"
+  },
+  {
+    "name": "ܶۨ֨.xml",
+    "alias": "res/color/color_0x7f0600d6.xml"
+  },
+  {
+    "name": "ܶۨ۠.xml",
+    "alias": "res/drawable/drawable_0x7f08022c.xml"
+  },
+  {
+    "name": "ܶۨܳ",
+    "alias": "res/layout/layout_0x7f0d0146.xml"
+  },
+  {
+    "name": "ܶ۫֨.xml",
+    "alias": "res/drawable/drawable_0x7f080043.xml"
+  },
+  {
+    "name": "ܶ۬ۜ.xml",
+    "alias": "res/color-night/color_0x7f060063.xml"
+  },
+  {
+    "name": "ܶ۬۟.xml",
+    "alias": "res/drawable/drawable_0x7f080213.xml"
+  },
+  {
+    "name": "ܶ۬ܽ.xml",
+    "alias": "res/drawable/drawable_0x7f0801a8.xml"
+  },
+  {
+    "name": "ܶ۬᩺.xml",
+    "alias": "res/color-v31/color_0x7f06010b.xml"
+  },
+  {
+    "name": "ܶܰܰ",
+    "alias": "res/layout/layout_0x7f0d0183.xml"
+  },
+  {
+    "name": "ܶܰ᩸.xml",
+    "alias": "res/drawable/drawable_0x7f0802b3.xml"
+  },
+  {
+    "name": "ܶܳܽ.xml",
+    "alias": "res/animator/animator_0x7f020024.xml"
+  },
+  {
+    "name": "ܶܶ֡.xml",
+    "alias": "res/color-night/color_0x7f060061.xml"
+  },
+  {
+    "name": "ܶܶۛ.xml",
+    "alias": "res/color/color_0x7f06032d.xml"
+  },
+  {
+    "name": "ܶܺ۟.xml",
+    "alias": "res/drawable/drawable_0x7f08011b.xml"
+  },
+  {
+    "name": "ܶܺ۠.xml",
+    "alias": "res/drawable/drawable_0x7f08003f.xml"
+  },
+  {
+    "name": "ܶܺۨ",
+    "alias": "res/layout/layout_0x7f0d013c.xml"
+  },
+  {
+    "name": "ܶܺ᩹",
+    "alias": "res/drawable-ldrtl-xxhdpi/drawable_0x7f080065.png"
+  },
+  {
+    "name": "ܶܽۜ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800c6.xml"
+  },
+  {
+    "name": "ܶܿ֫.xml",
+    "alias": "res/drawable/drawable_0x7f080284.xml"
+  },
+  {
+    "name": "ܶܿܶ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080055.png"
+  },
+  {
+    "name": "ܶᩴۚ",
+    "alias": "res/layout/layout_0x7f0d000e.xml"
+  },
+  {
+    "name": "ܶᩴ۫.xml",
+    "alias": "res/drawable/drawable_0x7f080127.xml"
+  },
+  {
+    "name": "ܶᩴ᩶",
+    "alias": "res/layout/layout_0x7f0d0029.xml"
+  },
+  {
+    "name": "ܶ᩶۫",
+    "alias": "res/layout/layout_0x7f0d00b4.xml"
+  },
+  {
+    "name": "ܶ᩷ᩳ",
+    "alias": "res/layout-v22/layout_0x7f0d0008.xml"
+  },
+  {
+    "name": "ܶ᩷᩻",
+    "alias": "res/layout/layout_0x7f0d004e.xml"
+  },
+  {
+    "name": "ܶ᩸ۗ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080074.png"
+  },
+  {
+    "name": "ܶ᩸ۚ.xml",
+    "alias": "res/color/color_0x7f0600ee.xml"
+  },
+  {
+    "name": "ܶ᩸᩶",
+    "alias": "res/layout/layout_0x7f0d0052.xml"
+  },
+  {
+    "name": "ܶ᩺ۜ.xml",
+    "alias": "res/drawable/drawable_0x7f080186.xml"
+  },
+  {
+    "name": "ܶ᩺᩺.xml",
+    "alias": "res/drawable/drawable_0x7f0802b1.xml"
+  },
+  {
+    "name": "ܶ᩻ۘ.xml",
+    "alias": "res/drawable/drawable_0x7f080068.xml"
+  },
+  {
+    "name": "ܶ᩻ܰ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800c3.xml"
+  },
+  {
+    "name": "ܶ᩻ܳ.xml",
+    "alias": "res/anim/anim_0x7f010021.xml"
+  },
+  {
+    "name": "ܺ֡֨.xml",
+    "alias": "res/animator/animator_0x7f020019.xml"
+  },
+  {
+    "name": "ܺ֡ۚ.xml",
+    "alias": "res/anim/anim_0x7f010027.xml"
+  },
+  {
+    "name": "ܺ֨ۙ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080058.png"
+  },
+  {
+    "name": "ܺ֨᩷",
+    "alias": "res/layout/layout_0x7f0d0190.xml"
+  },
+  {
+    "name": "ܺ֫ۗ",
+    "alias": "res/layout/layout_0x7f0d0131.xml"
+  },
+  {
+    "name": "ܺ֫ܿ.xml",
+    "alias": "res/drawable/drawable_0x7f08013c.xml"
+  },
+  {
+    "name": "ܺ֫᩻",
+    "alias": "res/layout/layout_0x7f0d0030.xml"
+  },
+  {
+    "name": "ܺۖۧ.xml",
+    "alias": "res/color/color_0x7f06026f.xml"
+  },
+  {
+    "name": "ܺۗ᩵",
+    "alias": "res/layout/layout_0x7f0d01a2.xml"
+  },
+  {
+    "name": "ܺۘ۟.xml",
+    "alias": "res/color/color_0x7f060060.xml"
+  },
+  {
+    "name": "ܺۘܿ.xml",
+    "alias": "res/color/color_0x7f0601b3.xml"
+  },
+  {
+    "name": "ܺۘᩴ",
+    "alias": "res/layout-v22/layout_0x7f0d0177.xml"
+  },
+  {
+    "name": "ܺۙۘ",
+    "alias": "res/layout/layout_0x7f0d00d1.xml"
+  },
+  {
+    "name": "ܺۙܽ.xml",
+    "alias": "res/drawable/drawable_0x7f080027.xml"
+  },
+  {
+    "name": "ܺۙ᩹.xml",
+    "alias": "res/drawable/drawable_0x7f080199.xml"
+  },
+  {
+    "name": "ܺۚܳ",
+    "alias": "res/layout/layout_0x7f0d01e8.xml"
+  },
+  {
+    "name": "ܺۛۢ",
+    "alias": "res/layout/layout_0x7f0d01c0.xml"
+  },
+  {
+    "name": "ܺۛۧ.xml",
+    "alias": "res/drawable/drawable_0x7f080013.xml"
+  },
+  {
+    "name": "ܺۛܿ.xml",
+    "alias": "res/color/color_0x7f060310.xml"
+  },
+  {
+    "name": "ܺ۟᩹.xml",
+    "alias": "res/drawable/drawable_0x7f080290.xml"
+  },
+  {
+    "name": "ܺ۠۠.xml",
+    "alias": "res/drawable/drawable_0x7f0802f0.xml"
+  },
+  {
+    "name": "ܺ۠ܺ.xml",
+    "alias": "res/anim/anim_0x7f010024.xml"
+  },
+  {
+    "name": "ܺۢۡ.xml",
+    "alias": "res/color/color_0x7f0600dd.xml"
+  },
+  {
+    "name": "ܺۤ᩵.xml",
+    "alias": "res/color-v31/color_0x7f06012a.xml"
+  },
+  {
+    "name": "ܺۧۘ",
+    "alias": "res/layout/layout_0x7f0d001c.xml"
+  },
+  {
+    "name": "ܺۧ᩻.xml",
+    "alias": "res/color/color_0x7f06026d.xml"
+  },
+  {
+    "name": "ܺۨܽ",
+    "alias": "res/layout/layout_0x7f0d0181.xml"
+  },
+  {
+    "name": "ܺۨܿ",
+    "alias": "res/layout/layout_0x7f0d013e.xml"
+  },
+  {
+    "name": "ܺۨ᩺.xml",
+    "alias": "res/anim/anim_0x7f01000d.xml"
+  },
+  {
+    "name": "ܺ۬ܳ",
+    "alias": "res/layout/layout_0x7f0d01cb.xml"
+  },
+  {
+    "name": "ܺ۬ܽ.xml",
+    "alias": "res/drawable/drawable_0x7f0802f6.xml"
+  },
+  {
+    "name": "ܺܰۘ.xml",
+    "alias": "res/drawable/drawable_0x7f080272.xml"
+  },
+  {
+    "name": "ܺܰۤ",
+    "alias": "res/layout/layout_0x7f0d0177.xml"
+  },
+  {
+    "name": "ܺܳ᩵.xml",
+    "alias": "res/drawable/drawable_0x7f080300.xml"
+  },
+  {
+    "name": "ܺܶ᩺",
+    "alias": "res/layout/layout_0x7f0d019b.xml"
+  },
+  {
+    "name": "ܺܽ۫.xml",
+    "alias": "res/color/color_0x7f06039e.xml"
+  },
+  {
+    "name": "ܺܽ۬",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080119.png"
+  },
+  {
+    "name": "ܺܽܶ.xml",
+    "alias": "res/drawable/drawable_0x7f080302.xml"
+  },
+  {
+    "name": "ܺܿۖ.xml",
+    "alias": "res/drawable/drawable_0x7f080225.xml"
+  },
+  {
+    "name": "ܺܿ᩺.xml",
+    "alias": "res/drawable/drawable_0x7f08013b.xml"
+  },
+  {
+    "name": "ܺᩳ۟",
+    "alias": "res/layout/layout_0x7f0d0159.xml"
+  },
+  {
+    "name": "ܺᩴ۟.xml",
+    "alias": "res/drawable/drawable_0x7f080149.xml"
+  },
+  {
+    "name": "ܺ᩶ۗ.xml",
+    "alias": "res/drawable/drawable_0x7f0801c7.xml"
+  },
+  {
+    "name": "ܺ᩶ۚ",
+    "alias": "res/layout/layout_0x7f0d01a3.xml"
+  },
+  {
+    "name": "ܺ᩷ۜ.xml",
+    "alias": "res/color/color_0x7f060336.xml"
+  },
+  {
+    "name": "ܺ᩷᩸.xml",
+    "alias": "res/color/color_0x7f060268.xml"
+  },
+  {
+    "name": "ܺ᩷᩺.xml",
+    "alias": "res/color/color_0x7f060339.xml"
+  },
+  {
+    "name": "ܺ᩸ۡ.xml",
+    "alias": "res/color/color_0x7f0600db.xml"
+  },
+  {
+    "name": "ܺ᩸ܶ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800be.xml"
+  },
+  {
+    "name": "ܺ᩸ܿ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f080117.xml"
+  },
+  {
+    "name": "ܺ᩹ۖ",
+    "alias": "res/drawable-night-xxxhdpi/drawable_0x7f0802fe.png"
+  },
+  {
+    "name": "ܺ᩺ۚ.xml",
+    "alias": "res/anim/anim_0x7f01003c.xml"
+  },
+  {
+    "name": "ܺ᩻۟",
+    "alias": "res/layout/layout_0x7f0d017e.xml"
+  },
+  {
+    "name": "ܺ᩻ۤ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f08002d.png"
+  },
+  {
+    "name": "ܽ֨ܶ.xml",
+    "alias": "res/drawable/drawable_0x7f080241.xml"
+  },
+  {
+    "name": "ܽ֫۠.xml",
+    "alias": "res/drawable/drawable_0x7f080229.xml"
+  },
+  {
+    "name": "ܽ֫۫.xml",
+    "alias": "res/color/color_0x7f0602db.xml"
+  },
+  {
+    "name": "ܽ֫ᩳ.xml",
+    "alias": "res/drawable/drawable_0x7f0801ee.xml"
+  },
+  {
+    "name": "ܽ֫᩻.xml",
+    "alias": "res/drawable/drawable_0x7f08020d.xml"
+  },
+  {
+    "name": "ܽۖۢ.xml",
+    "alias": "res/drawable/drawable_0x7f080042.xml"
+  },
+  {
+    "name": "ܽۖܺ",
+    "alias": "res/layout/layout_0x7f0d01d4.xml"
+  },
+  {
+    "name": "ܽۗ᩹.xml",
+    "alias": "res/drawable/drawable_0x7f080252.xml"
+  },
+  {
+    "name": "ܽۘۛ",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800b5.png"
+  },
+  {
+    "name": "ܽۘܿ.xml",
+    "alias": "res/anim/anim_0x7f01000a.xml"
+  },
+  {
+    "name": "ܽۙۚ",
+    "alias": "res/mipmap-xhdpi/mipmap_0x7f100003.png"
+  },
+  {
+    "name": "ܽۙۧ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800b5.xml"
+  },
+  {
+    "name": "ܽۛ֡",
+    "alias": "res/drawable-hdpi/drawable_0x7f080072.png"
+  },
+  {
+    "name": "ܽۛۗ",
+    "alias": "res/layout/layout_0x7f0d0059.xml"
+  },
+  {
+    "name": "ܽۛᩴ",
+    "alias": "res/layout/layout_0x7f0d0014.xml"
+  },
+  {
+    "name": "ܽۛ᩸",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080155.png"
+  },
+  {
+    "name": "ܽۜܽ.xml",
+    "alias": "res/drawable/drawable_0x7f080081.xml"
+  },
+  {
+    "name": "ܽۜ᩷",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800c5.png"
+  },
+  {
+    "name": "ܽ۟ۚ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800cc.png"
+  },
+  {
+    "name": "ܽ۠ۤ",
+    "alias": "res/drawable-night-xxxhdpi/drawable_0x7f0802fc.png"
+  },
+  {
+    "name": "ܽ۠ᩳ.xml",
+    "alias": "res/drawable/drawable_0x7f080195.xml"
+  },
+  {
+    "name": "ܽۡ᩶.xml",
+    "alias": "res/drawable/drawable_0x7f080112.xml"
+  },
+  {
+    "name": "ܽۤۤ.xml",
+    "alias": "res/drawable/drawable_0x7f0802d8.xml"
+  },
+  {
+    "name": "ܽۧ۟.xml",
+    "alias": "res/color/color_0x7f0601bd.xml"
+  },
+  {
+    "name": "ܽۧ۠",
+    "alias": "res/layout/layout_0x7f0d0122.xml"
+  },
+  {
+    "name": "ܽۧܶ.xml",
+    "alias": "res/anim/anim_0x7f01002b.xml"
+  },
+  {
+    "name": "ܽ۬֨.xml",
+    "alias": "res/drawable/drawable_0x7f0802ef.xml"
+  },
+  {
+    "name": "ܽ۬۟",
+    "alias": "res/mipmap-hdpi/mipmap_0x7f100004.png"
+  },
+  {
+    "name": "ܽ۬᩻.xml",
+    "alias": "res/animator/animator_0x7f02001b.xml"
+  },
+  {
+    "name": "ܽܰ֫",
+    "alias": "res/layout/layout_0x7f0d00bb.xml"
+  },
+  {
+    "name": "ܽܰ֫.xml",
+    "alias": "res/anim/anim_0x7f010037.xml"
+  },
+  {
+    "name": "ܽܰܳ",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800c7.png"
+  },
+  {
+    "name": "ܽܰܶ.xml",
+    "alias": "res/color/color_0x7f060338.xml"
+  },
+  {
+    "name": "ܽܳ᩵.xml",
+    "alias": "res/drawable/drawable_0x7f080204.xml"
+  },
+  {
+    "name": "ܽܳ᩻.xml",
+    "alias": "res/anim/anim_0x7f01002a.xml"
+  },
+  {
+    "name": "ܽܶ᩸",
+    "alias": "res/drawable-mdpi/drawable_0x7f0802a8.png"
+  },
+  {
+    "name": "ܽܺۘ",
+    "alias": "res/layout/layout_0x7f0d00a4.xml"
+  },
+  {
+    "name": "ܽܺۤ",
+    "alias": "res/layout/layout_0x7f0d00de.xml"
+  },
+  {
+    "name": "ܽܺܽ.xml",
+    "alias": "res/animator/animator_0x7f020033.xml"
+  },
+  {
+    "name": "ܽᩳ֫.xml",
+    "alias": "res/color/color_0x7f060352.xml"
+  },
+  {
+    "name": "ܽᩳۚ.xml",
+    "alias": "res/drawable/drawable_0x7f08005c.xml"
+  },
+  {
+    "name": "ܽᩳۧ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800b1.png"
+  },
+  {
+    "name": "ܽᩳᩳ",
+    "alias": "res/layout-v23/layout_0x7f0d0123.xml"
+  },
+  {
+    "name": "ܽᩴۨ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800c8.png"
+  },
+  {
+    "name": "ܽᩴܳ",
+    "alias": "res/layout/layout_0x7f0d006b.xml"
+  },
+  {
+    "name": "ܽᩴ᩵.xml",
+    "alias": "res/drawable/drawable_0x7f08014c.xml"
+  },
+  {
+    "name": "ܽ᩶ۖ.xml",
+    "alias": "res/drawable/drawable_0x7f080258.xml"
+  },
+  {
+    "name": "ܽ᩶ۚ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800c4.png"
+  },
+  {
+    "name": "ܽ᩶ۜ",
+    "alias": "res/menu/menu_0x7f0f000a.xml"
+  },
+  {
+    "name": "ܽ᩶ۢ",
+    "alias": "res/layout/layout_0x7f0d00fd.xml"
+  },
+  {
+    "name": "ܽ᩶᩵",
+    "alias": "res/drawable-mdpi/drawable_0x7f080040.png"
+  },
+  {
+    "name": "ܽ᩶᩸.xml",
+    "alias": "res/drawable/drawable_0x7f08008b.xml"
+  },
+  {
+    "name": "ܽ᩹ۙ",
+    "alias": "res/drawable-hdpi/drawable_0x7f080039.png"
+  },
+  {
+    "name": "ܽ᩹ۛ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f08007a.png"
+  },
+  {
+    "name": "ܽ᩺֡",
+    "alias": "res/layout/layout_0x7f0d0063.xml"
+  },
+  {
+    "name": "ܽ᩻ۗ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f08004e.png"
+  },
+  {
+    "name": "ܽ᩻ۤ.xml",
+    "alias": "res/color/color_0x7f06030f.xml"
+  },
+  {
+    "name": "ܿ֡ۢ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080060.png"
+  },
+  {
+    "name": "ܿ֡ܿ",
+    "alias": "res/layout/layout_0x7f0d015e.xml"
+  },
+  {
+    "name": "ܿ֨ۙ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800c8.png"
+  },
+  {
+    "name": "ܿ֨ۚ",
+    "alias": "res/drawable-hdpi/drawable_0x7f080035.png"
+  },
+  {
+    "name": "ܿ֨᩹.xml",
+    "alias": "res/interpolator/interpolator_0x7f0c0008.xml"
+  },
+  {
+    "name": "ܿۖܰ",
+    "alias": "res/menu/menu_0x7f0f0023.xml"
+  },
+  {
+    "name": "ܿۖᩳ",
+    "alias": "res/menu/menu_0x7f0f000c.xml"
+  },
+  {
+    "name": "ܿۖᩴ.xml",
+    "alias": "res/drawable/drawable_0x7f080259.xml"
+  },
+  {
+    "name": "ܿۖ᩸",
+    "alias": "res/layout/layout_0x7f0d01a7.xml"
+  },
+  {
+    "name": "ܿۗ֨",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080070.png"
+  },
+  {
+    "name": "ܿۗ۟.xml",
+    "alias": "res/drawable/drawable_0x7f080052.xml"
+  },
+  {
+    "name": "ܿۗ᩻",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800ce.png"
+  },
+  {
+    "name": "ܿۙܰ.xml",
+    "alias": "res/drawable/drawable_0x7f080253.xml"
+  },
+  {
+    "name": "ܿۚۖ.xml",
+    "alias": "res/drawable/drawable_0x7f080066.xml"
+  },
+  {
+    "name": "ܿۚۗ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800c4.png"
+  },
+  {
+    "name": "ܿۚۡ",
+    "alias": "res/layout/layout_0x7f0d0152.xml"
+  },
+  {
+    "name": "ܿۛ֨",
+    "alias": "res/layout/layout_0x7f0d0187.xml"
+  },
+  {
+    "name": "ܿۛܿ.xml",
+    "alias": "res/animator/animator_0x7f020014.xml"
+  },
+  {
+    "name": "ܿۜ֫",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800b2.png"
+  },
+  {
+    "name": "ܿۜ۠.xml",
+    "alias": "res/color/color_0x7f060008.xml"
+  },
+  {
+    "name": "ܿۜᩳ",
+    "alias": "res/layout/layout_0x7f0d0109.xml"
+  },
+  {
+    "name": "ܿۜ᩵",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800bb.png"
+  },
+  {
+    "name": "ܿ۟֨",
+    "alias": "res/drawable-hdpi/drawable_0x7f0802a9.png"
+  },
+  {
+    "name": "ܿ۟᩶.xml",
+    "alias": "res/drawable/drawable_0x7f0802dc.xml"
+  },
+  {
+    "name": "ܿ۟᩸.xml",
+    "alias": "res/drawable/drawable_0x7f080190.xml"
+  },
+  {
+    "name": "ܿ۠ۚ.xml",
+    "alias": "res/color-v31/color_0x7f0600e3.xml"
+  },
+  {
+    "name": "ܿۡۗ",
+    "alias": "res/layout/layout_0x7f0d0004.xml"
+  },
+  {
+    "name": "ܿۡ᩵.xml",
+    "alias": "res/anim/anim_0x7f010029.xml"
+  },
+  {
+    "name": "ܿۢ۬",
+    "alias": "res/layout/layout_0x7f0d01d3.xml"
+  },
+  {
+    "name": "ܿۤۛ",
+    "alias": "res/layout/layout_0x7f0d01e9.xml"
+  },
+  {
+    "name": "ܿۤۨ",
+    "alias": "res/layout/layout_0x7f0d01ae.xml"
+  },
+  {
+    "name": "ܿۨۢ.xml",
+    "alias": "res/anim/anim_0x7f010001.xml"
+  },
+  {
+    "name": "ܿۨ᩵.xml",
+    "alias": "res/drawable/drawable_0x7f080018.xml"
+  },
+  {
+    "name": "ܿۨ᩹",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0802d3.png"
+  },
+  {
+    "name": "ܿ۫ܿ.xml",
+    "alias": "res/anim/anim_0x7f010038.xml"
+  },
+  {
+    "name": "ܿ۫᩵.xml",
+    "alias": "res/drawable/drawable_0x7f0802a5.xml"
+  },
+  {
+    "name": "ܿ۫᩺.xml",
+    "alias": "res/color-v31/color_0x7f060115.xml"
+  },
+  {
+    "name": "ܿ۬ۙ",
+    "alias": "res/layout/layout_0x7f0d002d.xml"
+  },
+  {
+    "name": "ܿ۬ۜ.xml",
+    "alias": "res/drawable/drawable_0x7f080031.xml"
+  },
+  {
+    "name": "ܿܰۙ",
+    "alias": "res/layout/layout_0x7f0d01a0.xml"
+  },
+  {
+    "name": "ܿܰ۟",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800b0.png"
+  },
+  {
+    "name": "ܿܶۙ.xml",
+    "alias": "res/drawable/drawable_0x7f08012e.xml"
+  },
+  {
+    "name": "ܿܶۜ.xml",
+    "alias": "res/color/color_0x7f060322.xml"
+  },
+  {
+    "name": "ܿܶܳ.xml",
+    "alias": "res/drawable/drawable_0x7f0802f5.xml"
+  },
+  {
+    "name": "ܿܶᩴ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800ba.png"
+  },
+  {
+    "name": "ܿܺ۟",
+    "alias": "res/layout-land/layout_0x7f0d0186.xml"
+  },
+  {
+    "name": "ܿܺܺ.xml",
+    "alias": "res/drawable/drawable_0x7f08027a.xml"
+  },
+  {
+    "name": "ܿܽۖ.xml",
+    "alias": "res/color-v23/color_0x7f060013.xml"
+  },
+  {
+    "name": "ܿܽۜ.xml",
+    "alias": "res/drawable/drawable_0x7f0801c8.xml"
+  },
+  {
+    "name": "ܿܿۖ.xml",
+    "alias": "res/drawable/drawable_0x7f08018a.xml"
+  },
+  {
+    "name": "ܿᩳۨ",
+    "alias": "res/layout/layout_0x7f0d018a.xml"
+  },
+  {
+    "name": "ܿᩳܰ",
+    "alias": "res/layout/layout_0x7f0d0084.xml"
+  },
+  {
+    "name": "ܿ᩶ۧ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800c1.png"
+  },
+  {
+    "name": "ܿ᩶۬.xml",
+    "alias": "res/drawable/drawable_0x7f0801aa.xml"
+  },
+  {
+    "name": "ܿ᩶᩷.xml",
+    "alias": "res/drawable/drawable_0x7f080167.xml"
+  },
+  {
+    "name": "ܿ᩶᩺.xml",
+    "alias": "res/drawable/drawable_0x7f08016d.xml"
+  },
+  {
+    "name": "ܿ᩶᩻.xml",
+    "alias": "res/color/color_0x7f0600f7.xml"
+  },
+  {
+    "name": "ܿ᩷ۜ.xml",
+    "alias": "res/anim/anim_0x7f010006.xml"
+  },
+  {
+    "name": "ܿ᩷ۢ.xml",
+    "alias": "res/drawable/drawable_0x7f0802cd.xml"
+  },
+  {
+    "name": "ܿ᩷ܽ",
+    "alias": "res/menu/menu_0x7f0f0005.xml"
+  },
+  {
+    "name": "ܿ᩸֨.xml",
+    "alias": "res/animator/animator_0x7f020029.xml"
+  },
+  {
+    "name": "ܿ᩸᩵.xml",
+    "alias": "res/color/color_0x7f0600fd.xml"
+  },
+  {
+    "name": "ܿ᩺֡.xml",
+    "alias": "res/drawable/drawable_0x7f08022d.xml"
+  },
+  {
+    "name": "ܿ᩺ۢ",
+    "alias": "res/drawable-hdpi/drawable_0x7f080118.png"
+  },
+  {
+    "name": "ܿ᩻ۛ.xml",
+    "alias": "res/mipmap-anydpi-v26/mipmap_0x7f100003.xml"
+  },
+  {
+    "name": "ܿ᩻ۡ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800c5.png"
+  },
+  {
+    "name": "ܿ᩻ۧ.xml",
+    "alias": "res/color/color_0x7f060061.xml"
+  },
+  {
+    "name": "ᩳ֡֨.xml",
+    "alias": "res/color/color_0x7f060350.xml"
+  },
+  {
+    "name": "ᩳ֡ۖ",
+    "alias": "res/drawable-mdpi/drawable_0x7f080193.png"
+  },
+  {
+    "name": "ᩳ֡ۗ.xml",
+    "alias": "res/drawable/drawable_0x7f080215.xml"
+  },
+  {
+    "name": "ᩳ֡ۘ.xml",
+    "alias": "res/drawable/drawable_0x7f08025e.xml"
+  },
+  {
+    "name": "ᩳ֡ܶ",
+    "alias": "res/drawable-mdpi/drawable_0x7f08006a.png"
+  },
+  {
+    "name": "ᩳ֡ܶ.xml",
+    "alias": "res/drawable/drawable_0x7f0801c6.xml"
+  },
+  {
+    "name": "ᩳ֡᩸",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800c8.png"
+  },
+  {
+    "name": "ᩳ֡᩺",
+    "alias": "res/drawable-mdpi/drawable_0x7f0802aa.png"
+  },
+  {
+    "name": "ᩳ֨ۢ.xml",
+    "alias": "res/drawable/drawable_0x7f0801f8.xml"
+  },
+  {
+    "name": "ᩳ֫۠",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080117.png"
+  },
+  {
+    "name": "ᩳۖ᩶.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800b8.xml"
+  },
+  {
+    "name": "ᩳۖ᩹.xml",
+    "alias": "res/drawable/drawable_0x7f080138.xml"
+  },
+  {
+    "name": "ᩳۗ۟.xml",
+    "alias": "res/anim/anim_0x7f010002.xml"
+  },
+  {
+    "name": "ᩳۘۛ.xml",
+    "alias": "res/drawable/drawable_0x7f08020f.xml"
+  },
+  {
+    "name": "ᩳۚۢ.xml",
+    "alias": "res/color/color_0x7f0600f3.xml"
+  },
+  {
+    "name": "ᩳۚܿ.xml",
+    "alias": "res/anim/anim_0x7f010020.xml"
+  },
+  {
+    "name": "ᩳۚ᩵",
+    "alias": "res/layout/layout_0x7f0d0093.xml"
+  },
+  {
+    "name": "ᩳۛܺ.xml",
+    "alias": "res/anim/anim_0x7f010035.xml"
+  },
+  {
+    "name": "ᩳۜ֫.xml",
+    "alias": "res/interpolator/interpolator_0x7f0c0007.xml"
+  },
+  {
+    "name": "ᩳۜܿ.xml",
+    "alias": "res/drawable/drawable_0x7f08007c.xml"
+  },
+  {
+    "name": "ᩳ۟ۚ",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800bb.png"
+  },
+  {
+    "name": "ᩳ۟ۢ.xml",
+    "alias": "res/color/color_0x7f0600c4.xml"
+  },
+  {
+    "name": "ᩳ۟᩶",
+    "alias": "res/layout/layout_0x7f0d006a.xml"
+  },
+  {
+    "name": "ᩳ۠ܿ",
+    "alias": "res/layout/layout_0x7f0d00ce.xml"
+  },
+  {
+    "name": "ᩳۡۢ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080065.png"
+  },
+  {
+    "name": "ᩳۡ᩹",
+    "alias": "res/drawable-hdpi/drawable_0x7f080117.png"
+  },
+  {
+    "name": "ᩳۢ֨",
+    "alias": "res/layout/layout_0x7f0d01f1.xml"
+  },
+  {
+    "name": "ᩳۢۙ.xml",
+    "alias": "res/drawable/drawable_0x7f080250.xml"
+  },
+  {
+    "name": "ᩳۢۛ",
+    "alias": "res/layout/layout_0x7f0d00d4.xml"
+  },
+  {
+    "name": "ᩳۢܽ.xml",
+    "alias": "res/anim/anim_0x7f01003e.xml"
+  },
+  {
+    "name": "ᩳۤۚ.xml",
+    "alias": "res/drawable/drawable_0x7f0801a9.xml"
+  },
+  {
+    "name": "ᩳۧ᩶",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800b0.png"
+  },
+  {
+    "name": "ᩳۨܽ",
+    "alias": "res/layout/layout_0x7f0d00df.xml"
+  },
+  {
+    "name": "ᩳ۫ۚ",
+    "alias": "res/layout/layout_0x7f0d00b7.xml"
+  },
+  {
+    "name": "ᩳ۫۠.xml",
+    "alias": "res/drawable/drawable_0x7f080238.xml"
+  },
+  {
+    "name": "ᩳ۬ܳ.xml",
+    "alias": "res/color/color_0x7f0601b9.xml"
+  },
+  {
+    "name": "ᩳܳ֡",
+    "alias": "res/layout/layout_0x7f0d01d9.xml"
+  },
+  {
+    "name": "ᩳܳ۠.xml",
+    "alias": "res/drawable/drawable_0x7f08024a.xml"
+  },
+  {
+    "name": "ᩳܳ۫.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f080114.xml"
+  },
+  {
+    "name": "ᩳܳ᩶.xml",
+    "alias": "res/drawable/drawable_0x7f080236.xml"
+  },
+  {
+    "name": "ᩳܶ֡.xml",
+    "alias": "res/drawable/drawable_0x7f08024e.xml"
+  },
+  {
+    "name": "ᩳܶܳ",
+    "alias": "res/layout/layout_0x7f0d0025.xml"
+  },
+  {
+    "name": "ᩳܺۙ.xml",
+    "alias": "res/drawable/drawable_0x7f080047.xml"
+  },
+  {
+    "name": "ᩳܺ۬.xml",
+    "alias": "res/drawable/drawable_0x7f080256.xml"
+  },
+  {
+    "name": "ᩳܺܰ.xml",
+    "alias": "res/color/color_0x7f060002.xml"
+  },
+  {
+    "name": "ᩳܽۘ.xml",
+    "alias": "res/drawable/drawable_0x7f080191.xml"
+  },
+  {
+    "name": "ᩳܿ᩸.xml",
+    "alias": "res/drawable/drawable_0x7f0801de.xml"
+  },
+  {
+    "name": "ᩳᩳۜ.xml",
+    "alias": "res/anim/anim_0x7f010030.xml"
+  },
+  {
+    "name": "ᩳᩴۜ.xml",
+    "alias": "res/color/color_0x7f0600d0.xml"
+  },
+  {
+    "name": "ᩳᩴۤ.xml",
+    "alias": "res/drawable/drawable_0x7f080305.xml"
+  },
+  {
+    "name": "ᩳ᩵ܳ.xml",
+    "alias": "res/drawable/drawable_0x7f080151.xml"
+  },
+  {
+    "name": "ᩳ᩶᩹",
+    "alias": "res/layout/layout_0x7f0d010a.xml"
+  },
+  {
+    "name": "ᩳ᩷᩺",
+    "alias": "res/drawable-mdpi/drawable_0x7f080119.png"
+  },
+  {
+    "name": "ᩳ᩸ۘ.xml",
+    "alias": "res/color-v31/color_0x7f0600e2.xml"
+  },
+  {
+    "name": "ᩳ᩸ۙ",
+    "alias": "res/layout/layout_0x7f0d0140.xml"
+  },
+  {
+    "name": "ᩳ᩸᩷.xml",
+    "alias": "res/drawable/drawable_0x7f0801bd.xml"
+  },
+  {
+    "name": "ᩳ᩹᩶.xml",
+    "alias": "res/drawable-v23/drawable_0x7f0801a6.xml"
+  },
+  {
+    "name": "ᩳ᩺ܽ.xml",
+    "alias": "res/drawable/drawable_0x7f0801d8.xml"
+  },
+  {
+    "name": "ᩴ֨ܽ.xml",
+    "alias": "res/animator/animator_0x7f020005.xml"
+  },
+  {
+    "name": "ᩴ֫֡",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800cd.png"
+  },
+  {
+    "name": "ᩴ֫ۖ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800b8.png"
+  },
+  {
+    "name": "ᩴ֫ܰ.xml",
+    "alias": "res/drawable/drawable_0x7f0802a2.xml"
+  },
+  {
+    "name": "ᩴۖ۠.xml",
+    "alias": "res/color/color_0x7f060332.xml"
+  },
+  {
+    "name": "ᩴۖܿ.xml",
+    "alias": "res/drawable/drawable_0x7f080000.xml"
+  },
+  {
+    "name": "ᩴۘۨ.xml",
+    "alias": "res/color-night/color_0x7f06005e.xml"
+  },
+  {
+    "name": "ᩴۘ᩷.xml",
+    "alias": "res/interpolator/interpolator_0x7f0c0011.xml"
+  },
+  {
+    "name": "ᩴۙۡ",
+    "alias": "res/layout/layout_0x7f0d00ea.xml"
+  },
+  {
+    "name": "ᩴۚ᩹.xml",
+    "alias": "res/color/color_0x7f0600d3.xml"
+  },
+  {
+    "name": "ᩴۚ᩻",
+    "alias": "res/layout-land/layout_0x7f0d01a1.xml"
+  },
+  {
+    "name": "ᩴۚ᩻.xml",
+    "alias": "res/drawable/drawable_0x7f0800a4.xml"
+  },
+  {
+    "name": "ᩴۛۙ",
+    "alias": "res/layout/layout_0x7f0d00cc.xml"
+  },
+  {
+    "name": "ᩴۛܿ.xml",
+    "alias": "res/drawable/drawable_0x7f0802df.xml"
+  },
+  {
+    "name": "ᩴۜۖ.xml",
+    "alias": "res/drawable/drawable_0x7f080221.xml"
+  },
+  {
+    "name": "ᩴۜۚ.xml",
+    "alias": "res/drawable/drawable_0x7f080020.xml"
+  },
+  {
+    "name": "ᩴۜۧ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0802a9.png"
+  },
+  {
+    "name": "ᩴۜܰ",
+    "alias": "res/layout/layout_0x7f0d0179.xml"
+  },
+  {
+    "name": "ᩴۜܰ.xml",
+    "alias": "res/drawable/drawable_0x7f080076.xml"
+  },
+  {
+    "name": "ᩴ۟ۜ",
+    "alias": "res/layout/layout_0x7f0d00dd.xml"
+  },
+  {
+    "name": "ᩴ۟۠.xml",
+    "alias": "res/drawable/drawable_0x7f0801a1.xml"
+  },
+  {
+    "name": "ᩴ۠֨.xml",
+    "alias": "res/drawable/drawable_0x7f08026c.xml"
+  },
+  {
+    "name": "ᩴ۠֫",
+    "alias": "res/layout/layout_0x7f0d01ba.xml"
+  },
+  {
+    "name": "ᩴ۠ۜ.xml",
+    "alias": "res/color/color_0x7f06031a.xml"
+  },
+  {
+    "name": "ᩴ۠ۡ",
+    "alias": "res/layout/layout_0x7f0d01e6.xml"
+  },
+  {
+    "name": "ᩴۡۙ",
+    "alias": "res/layout/layout_0x7f0d00f1.xml"
+  },
+  {
+    "name": "ᩴۡۢ.xml",
+    "alias": "res/color/color_0x7f0602d6.xml"
+  },
+  {
+    "name": "ᩴۡܿ.xml",
+    "alias": "res/animator/animator_0x7f020026.xml"
+  },
+  {
+    "name": "ᩴۤۚ",
+    "alias": "res/layout/layout_0x7f0d00cd.xml"
+  },
+  {
+    "name": "ᩴۧۛ",
+    "alias": "res/drawable-hdpi/drawable_0x7f08004d.png"
+  },
+  {
+    "name": "ᩴۧۛ.xml",
+    "alias": "res/drawable/drawable_0x7f08002f.xml"
+  },
+  {
+    "name": "ᩴۧ᩸.xml",
+    "alias": "res/drawable/drawable_0x7f080233.xml"
+  },
+  {
+    "name": "ᩴ۫᩺",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080040.png"
+  },
+  {
+    "name": "ᩴ۬ۙ",
+    "alias": "res/layout/layout_0x7f0d005a.xml"
+  },
+  {
+    "name": "ᩴ۬۬.xml",
+    "alias": "res/drawable/drawable_0x7f080025.xml"
+  },
+  {
+    "name": "ᩴܰۛ",
+    "alias": "res/layout/layout_0x7f0d0100.xml"
+  },
+  {
+    "name": "ᩴܳۙ.xml",
+    "alias": "res/drawable/drawable_0x7f08026b.xml"
+  },
+  {
+    "name": "ᩴܳ۫.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800b1.xml"
+  },
+  {
+    "name": "ᩴܶܳ.xml",
+    "alias": "res/drawable/drawable_0x7f080289.xml"
+  },
+  {
+    "name": "ᩴܺۨ",
+    "alias": "res/layout/layout_0x7f0d000c.xml"
+  },
+  {
+    "name": "ᩴܺᩴ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800c1.png"
+  },
+  {
+    "name": "ᩴܽۜ.xml",
+    "alias": "res/color/color_0x7f0600f2.xml"
+  },
+  {
+    "name": "ᩴܽۡ.xml",
+    "alias": "res/color/color_0x7f060327.xml"
+  },
+  {
+    "name": "ᩴܽۤ",
+    "alias": "res/layout/layout_0x7f0d004d.xml"
+  },
+  {
+    "name": "ᩴܿܶ.xml",
+    "alias": "res/drawable/drawable_0x7f08024c.xml"
+  },
+  {
+    "name": "ᩴᩳۧ",
+    "alias": "res/layout-v22/layout_0x7f0d0065.xml"
+  },
+  {
+    "name": "ᩴᩴۡ",
+    "alias": "res/layout/layout_0x7f0d019a.xml"
+  },
+  {
+    "name": "ᩴᩴۨ",
+    "alias": "res/layout/layout_0x7f0d0066.xml"
+  },
+  {
+    "name": "ᩴ᩵ۛ",
+    "alias": "res/mipmap-xhdpi/mipmap_0x7f100004.png"
+  },
+  {
+    "name": "ᩴ᩵ᩳ.xml",
+    "alias": "res/anim/anim_0x7f010016.xml"
+  },
+  {
+    "name": "ᩴ᩷ۘ.xml",
+    "alias": "res/color/color_0x7f060324.xml"
+  },
+  {
+    "name": "ᩴ᩷ᩴ.xml",
+    "alias": "res/drawable/drawable_0x7f080005.xml"
+  },
+  {
+    "name": "ᩴ᩷᩶",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800c5.png"
+  },
+  {
+    "name": "ᩴ᩸᩵",
+    "alias": "res/drawable-hdpi/drawable_0x7f0802aa.png"
+  },
+  {
+    "name": "ᩴ᩸᩶.xml",
+    "alias": "res/color/color_0x7f0600cc.xml"
+  },
+  {
+    "name": "ᩴ᩹ۤ.xml",
+    "alias": "res/drawable/drawable_0x7f08017e.xml"
+  },
+  {
+    "name": "ᩴ᩹᩻",
+    "alias": "res/layout/layout_0x7f0d007f.xml"
+  },
+  {
+    "name": "ᩴ᩻۠",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800ce.png"
+  },
+  {
+    "name": "᩵֡ۤ",
+    "alias": "res/layout/layout_0x7f0d01be.xml"
+  },
+  {
+    "name": "᩵֡۫.xml",
+    "alias": "res/drawable/drawable_0x7f0802e8.xml"
+  },
+  {
+    "name": "᩵֨֡",
+    "alias": "res/layout/layout_0x7f0d015f.xml"
+  },
+  {
+    "name": "᩵֨ۙ",
+    "alias": "res/layout/layout_0x7f0d019e.xml"
+  },
+  {
+    "name": "᩵֨ۡ.xml",
+    "alias": "res/mipmap-anydpi-v26/mipmap_0x7f100000.xml"
+  },
+  {
+    "name": "᩵֨ܶ",
+    "alias": "res/drawable-hdpi/drawable_0x7f080070.png"
+  },
+  {
+    "name": "᩵ۖ۬.xml",
+    "alias": "res/color/color_0x7f06000c.xml"
+  },
+  {
+    "name": "᩵ۗ֫.xml",
+    "alias": "res/drawable/drawable_0x7f080158.xml"
+  },
+  {
+    "name": "᩵ۗۛ",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800b4.png"
+  },
+  {
+    "name": "᩵ۗ۠",
+    "alias": "res/layout/layout_0x7f0d01db.xml"
+  },
+  {
+    "name": "᩵ۘ᩹.xml",
+    "alias": "res/color/color_0x7f06005c.xml"
+  },
+  {
+    "name": "᩵ۙۘ.xml",
+    "alias": "res/interpolator/interpolator_0x7f0c000a.xml"
+  },
+  {
+    "name": "᩵ۙܶ",
+    "alias": "res/layout-v22/layout_0x7f0d01d3.xml"
+  },
+  {
+    "name": "᩵ۚۛ.xml",
+    "alias": "res/drawable/drawable_0x7f08012b.xml"
+  },
+  {
+    "name": "᩵ۚۧ.xml",
+    "alias": "res/drawable/drawable_0x7f0801d5.xml"
+  },
+  {
+    "name": "᩵ۚܳ.xml",
+    "alias": "res/drawable/drawable_0x7f08009d.xml"
+  },
+  {
+    "name": "᩵ۛۨ.xml",
+    "alias": "res/color/color_0x7f060262.xml"
+  },
+  {
+    "name": "᩵ۛܿ.xml",
+    "alias": "res/drawable/drawable_0x7f08013e.xml"
+  },
+  {
+    "name": "᩵ۜ᩵.xml",
+    "alias": "res/animator/animator_0x7f020002.xml"
+  },
+  {
+    "name": "᩵۟֡",
+    "alias": "res/layout/layout_0x7f0d0143.xml"
+  },
+  {
+    "name": "᩵۟᩻",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080116.png"
+  },
+  {
+    "name": "᩵ۡ۟.xml",
+    "alias": "res/drawable/drawable_0x7f08016f.xml"
+  },
+  {
+    "name": "᩵ۢۛ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0802cf.png"
+  },
+  {
+    "name": "᩵ۤ᩷.xml",
+    "alias": "res/anim/anim_0x7f010018.xml"
+  },
+  {
+    "name": "᩵ۤ᩻.xml",
+    "alias": "res/color/color_0x7f0601b8.xml"
+  },
+  {
+    "name": "᩵ۧ᩶",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0802d3.png"
+  },
+  {
+    "name": "᩵ۨ᩷",
+    "alias": "res/layout/layout_0x7f0d0095.xml"
+  },
+  {
+    "name": "᩵ۨ᩻.xml",
+    "alias": "res/drawable/drawable_0x7f080029.xml"
+  },
+  {
+    "name": "᩵۫֨.xml",
+    "alias": "res/anim/anim_0x7f010012.xml"
+  },
+  {
+    "name": "᩵۫ۘ.xml",
+    "alias": "res/drawable/drawable_0x7f080257.xml"
+  },
+  {
+    "name": "᩵۬֨.xml",
+    "alias": "res/drawable/drawable_0x7f080021.xml"
+  },
+  {
+    "name": "᩵۬ᩳ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080116.png"
+  },
+  {
+    "name": "᩵ܳܺ.xml",
+    "alias": "res/drawable/drawable_0x7f08016e.xml"
+  },
+  {
+    "name": "᩵ܳ᩷.xml",
+    "alias": "res/interpolator/interpolator_0x7f0c0006.xml"
+  },
+  {
+    "name": "᩵ܶ᩺",
+    "alias": "res/layout/layout_0x7f0d0038.xml"
+  },
+  {
+    "name": "᩵ܺۗ.xml",
+    "alias": "res/color-v31/color_0x7f060106.xml"
+  },
+  {
+    "name": "᩵ܺۧ.xml",
+    "alias": "res/drawable/drawable_0x7f0801ea.xml"
+  },
+  {
+    "name": "᩵ܽܺ.xml",
+    "alias": "res/interpolator/interpolator_0x7f0c0010.xml"
+  },
+  {
+    "name": "᩵ܽᩳ",
+    "alias": "res/layout/layout_0x7f0d0144.xml"
+  },
+  {
+    "name": "᩵ܿ֫",
+    "alias": "res/layout/layout_0x7f0d00e6.xml"
+  },
+  {
+    "name": "᩵ܿۨ",
+    "alias": "res/layout/layout_0x7f0d0194.xml"
+  },
+  {
+    "name": "᩵ᩳܶ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0802d2.png"
+  },
+  {
+    "name": "᩵ᩴ۠.xml",
+    "alias": "res/color/color_0x7f0600dc.xml"
+  },
+  {
+    "name": "᩵ᩴ᩶.xml",
+    "alias": "res/interpolator/interpolator_0x7f0c0003.xml"
+  },
+  {
+    "name": "᩵ᩴ᩺.xml",
+    "alias": "res/drawable/drawable_0x7f08029f.xml"
+  },
+  {
+    "name": "᩵᩵֡",
+    "alias": "res/layout/layout_0x7f0d019d.xml"
+  },
+  {
+    "name": "᩵᩶ܶ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f08006e.png"
+  },
+  {
+    "name": "᩵᩶᩷",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080051.png"
+  },
+  {
+    "name": "᩵᩷ۢ",
+    "alias": "res/layout/layout_0x7f0d00a6.xml"
+  },
+  {
+    "name": "᩵᩸۫",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800c1.png"
+  },
+  {
+    "name": "᩵᩺ۤ",
+    "alias": "res/menu/menu_0x7f0f001b.xml"
+  },
+  {
+    "name": "᩵᩻֡",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080059.png"
+  },
+  {
+    "name": "᩵᩻᩶.xml",
+    "alias": "res/drawable/drawable_0x7f0801c2.xml"
+  },
+  {
+    "name": "᩶֡۟",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800c8.png"
+  },
+  {
+    "name": "᩶֡ܿ.xml",
+    "alias": "res/animator/animator_0x7f02001c.xml"
+  },
+  {
+    "name": "᩶֡᩶.xml",
+    "alias": "res/color/color_0x7f060063.xml"
+  },
+  {
+    "name": "᩶֡᩹",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800bd.png"
+  },
+  {
+    "name": "᩶֨֫.xml",
+    "alias": "res/color/color_0x7f0600cb.xml"
+  },
+  {
+    "name": "᩶֨ۖ",
+    "alias": "res/drawable-mdpi/drawable_0x7f080051.png"
+  },
+  {
+    "name": "᩶֨ۤ",
+    "alias": "res/layout/layout_0x7f0d015c.xml"
+  },
+  {
+    "name": "᩶֫ܿ.xml",
+    "alias": "res/drawable/drawable_0x7f08012d.xml"
+  },
+  {
+    "name": "᩶ۖ֡.xml",
+    "alias": "res/animator/animator_0x7f020016.xml"
+  },
+  {
+    "name": "᩶ۖܿ.xml",
+    "alias": "res/drawable/drawable_0x7f080291.xml"
+  },
+  {
+    "name": "᩶ۘܳ",
+    "alias": "res/layout/layout_0x7f0d0017.xml"
+  },
+  {
+    "name": "᩶ۙۖ.xml",
+    "alias": "res/color-v31/color_0x7f060108.xml"
+  },
+  {
+    "name": "᩶ۙۙ",
+    "alias": "res/layout/layout_0x7f0d0089.xml"
+  },
+  {
+    "name": "᩶ۙ۟",
+    "alias": "res/layout/layout_0x7f0d000a.xml"
+  },
+  {
+    "name": "᩶ۙ۫.xml",
+    "alias": "res/drawable/drawable_0x7f08028c.xml"
+  },
+  {
+    "name": "᩶ۙᩳ.xml",
+    "alias": "res/anim/anim_0x7f010031.xml"
+  },
+  {
+    "name": "᩶ۛ۠",
+    "alias": "res/menu/menu_0x7f0f000b.xml"
+  },
+  {
+    "name": "᩶ۛۨ",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800bd.png"
+  },
+  {
+    "name": "᩶ۛܿ",
+    "alias": "res/layout/layout_0x7f0d0067.xml"
+  },
+  {
+    "name": "᩶ۛᩴ",
+    "alias": "res/layout/layout_0x7f0d00ba.xml"
+  },
+  {
+    "name": "᩶ۛ᩸.xml",
+    "alias": "res/drawable/drawable_0x7f0802a0.xml"
+  },
+  {
+    "name": "᩶ۜ᩶",
+    "alias": "res/drawable-mdpi/drawable_0x7f080065.png"
+  },
+  {
+    "name": "᩶۟ۗ.xml",
+    "alias": "res/drawable/drawable_0x7f0802c3.xml"
+  },
+  {
+    "name": "᩶۟ۛ.xml",
+    "alias": "res/drawable/drawable_0x7f08024b.xml"
+  },
+  {
+    "name": "᩶۠ۡ.xml",
+    "alias": "res/color/color_0x7f0601bb.xml"
+  },
+  {
+    "name": "᩶۠ۤ.xml",
+    "alias": "res/color/color_0x7f060066.xml"
+  },
+  {
+    "name": "᩶ۤ֡.xml",
+    "alias": "res/drawable/drawable_0x7f08013f.xml"
+  },
+  {
+    "name": "᩶ۤۘ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f080116.xml"
+  },
+  {
+    "name": "᩶ۤܽ.xml",
+    "alias": "res/animator/animator_0x7f02002e.xml"
+  },
+  {
+    "name": "᩶ۧ֫.xml",
+    "alias": "res/drawable/drawable_0x7f080303.xml"
+  },
+  {
+    "name": "᩶ۧ᩷",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800c9.png"
+  },
+  {
+    "name": "᩶ۨۨ.xml",
+    "alias": "res/drawable/drawable_0x7f080218.xml"
+  },
+  {
+    "name": "᩶ۨ۬",
+    "alias": "res/layout/layout_0x7f0d0114.xml"
+  },
+  {
+    "name": "᩶۫ۘ.xml",
+    "alias": "res/color/color_0x7f060317.xml"
+  },
+  {
+    "name": "᩶۫ۨ.xml",
+    "alias": "res/drawable/drawable_0x7f080143.xml"
+  },
+  {
+    "name": "᩶ܰۜ",
+    "alias": "res/layout/layout_0x7f0d00a8.xml"
+  },
+  {
+    "name": "᩶ܳۡ.xml",
+    "alias": "res/drawable/drawable_0x7f0802fb.xml"
+  },
+  {
+    "name": "᩶ܳܰ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800b5.png"
+  },
+  {
+    "name": "᩶ܳ᩹.xml",
+    "alias": "res/anim/anim_0x7f01002f.xml"
+  },
+  {
+    "name": "᩶ܳ᩻.xml",
+    "alias": "res/drawable/drawable_0x7f0801ce.xml"
+  },
+  {
+    "name": "᩶ܶۢ.xml",
+    "alias": "res/animator/animator_0x7f020022.xml"
+  },
+  {
+    "name": "᩶ܶܳ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800b8.png"
+  },
+  {
+    "name": "᩶ܶ᩶.xml",
+    "alias": "res/drawable/drawable_0x7f08029d.xml"
+  },
+  {
+    "name": "᩶ܺۨ.xml",
+    "alias": "res/color/color_0x7f06005d.xml"
+  },
+  {
+    "name": "᩶ܿۖ.xml",
+    "alias": "res/drawable/drawable_0x7f0801c9.xml"
+  },
+  {
+    "name": "᩶ᩳۗ.xml",
+    "alias": "res/interpolator/interpolator_0x7f0c0009.xml"
+  },
+  {
+    "name": "᩶ᩳܶ",
+    "alias": "res/mipmap-xhdpi/mipmap_0x7f100002.png"
+  },
+  {
+    "name": "᩶ᩳܶ.xml",
+    "alias": "res/drawable/drawable_0x7f08007b.xml"
+  },
+  {
+    "name": "᩶ᩴۛ",
+    "alias": "res/layout/layout_0x7f0d006d.xml"
+  },
+  {
+    "name": "᩶ᩴۡ.xml",
+    "alias": "res/drawable/drawable_0x7f080248.xml"
+  },
+  {
+    "name": "᩶ᩴۨ",
+    "alias": "res/layout/layout_0x7f0d00e2.xml"
+  },
+  {
+    "name": "᩶᩵ۜ.xml",
+    "alias": "res/drawable/drawable_0x7f080008.xml"
+  },
+  {
+    "name": "᩶᩶ۧ.xml",
+    "alias": "res/drawable/drawable_0x7f08029b.xml"
+  },
+  {
+    "name": "᩶᩶᩵.xml",
+    "alias": "res/color/color_0x7f06005e.xml"
+  },
+  {
+    "name": "᩶᩷ۜ",
+    "alias": "res/drawable-hdpi/drawable_0x7f08004e.png"
+  },
+  {
+    "name": "᩶᩷ܶ",
+    "alias": "res/drawable-mdpi/drawable_0x7f080114.png"
+  },
+  {
+    "name": "᩶᩸ۖ.xml",
+    "alias": "res/drawable/drawable_0x7f080177.xml"
+  },
+  {
+    "name": "᩶᩸۟.xml",
+    "alias": "res/color/color_0x7f060314.xml"
+  },
+  {
+    "name": "᩶᩸ܶ.xml",
+    "alias": "res/drawable/drawable_0x7f0802c0.xml"
+  },
+  {
+    "name": "᩶᩺֡",
+    "alias": "res/layout/layout_0x7f0d0192.xml"
+  },
+  {
+    "name": "᩶᩺ۖ.xml",
+    "alias": "res/anim/anim_0x7f010034.xml"
+  },
+  {
+    "name": "᩶᩺۟.xml",
+    "alias": "res/color/color_0x7f060318.xml"
+  },
+  {
+    "name": "᩶᩺᩻",
+    "alias": "res/layout/layout_0x7f0d01ec.xml"
+  },
+  {
+    "name": "᩶᩻ۙ.xml",
+    "alias": "res/color/color_0x7f06025f.xml"
+  },
+  {
+    "name": "᩶᩻ۢ",
+    "alias": "res/layout/layout_0x7f0d0020.xml"
+  },
+  {
+    "name": "᩷֡֨",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080073.png"
+  },
+  {
+    "name": "᩷֨ۧ.xml",
+    "alias": "res/drawable/drawable_0x7f080282.xml"
+  },
+  {
+    "name": "᩷֨ܶ.xml",
+    "alias": "res/color/color_0x7f060340.xml"
+  },
+  {
+    "name": "᩷֨ܿ.xml",
+    "alias": "res/drawable/drawable_0x7f080183.xml"
+  },
+  {
+    "name": "᩷֨᩷",
+    "alias": "res/layout/layout_0x7f0d013f.xml"
+  },
+  {
+    "name": "᩷֫ۚ.xml",
+    "alias": "res/drawable/drawable_0x7f080099.xml"
+  },
+  {
+    "name": "᩷֫᩻",
+    "alias": "res/layout/layout_0x7f0d003d.xml"
+  },
+  {
+    "name": "᩷ۘ֨.xml",
+    "alias": "res/drawable/drawable_0x7f080288.xml"
+  },
+  {
+    "name": "᩷ۘۡ.xml",
+    "alias": "res/drawable/drawable_0x7f08015a.xml"
+  },
+  {
+    "name": "᩷ۙ֡",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080114.png"
+  },
+  {
+    "name": "᩷ۙ۟.xml",
+    "alias": "res/color/color_0x7f0601b4.xml"
+  },
+  {
+    "name": "᩷ۙܺ",
+    "alias": "res/drawable-mdpi/drawable_0x7f080058.png"
+  },
+  {
+    "name": "᩷ۚ۟",
+    "alias": "res/layout/layout_0x7f0d0191.xml"
+  },
+  {
+    "name": "᩷ۚ۠",
+    "alias": "res/layout/layout_0x7f0d01ef.xml"
+  },
+  {
+    "name": "᩷ۚᩴ.xml",
+    "alias": "res/color/color_0x7f060069.xml"
+  },
+  {
+    "name": "᩷ۛۢ.xml",
+    "alias": "res/drawable/drawable_0x7f080148.xml"
+  },
+  {
+    "name": "᩷ۛ۫",
+    "alias": "res/mipmap-xxxhdpi/mipmap_0x7f100003.png"
+  },
+  {
+    "name": "᩷ۛܳ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0802ab.png"
+  },
+  {
+    "name": "᩷ۛᩴ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f08005e.png"
+  },
+  {
+    "name": "᩷ۜ۟",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f08005e.png"
+  },
+  {
+    "name": "᩷ۜܰ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800cb.png"
+  },
+  {
+    "name": "᩷۟᩵.xml",
+    "alias": "res/color/color_0x7f0601b7.xml"
+  },
+  {
+    "name": "᩷۠ۧ.xml",
+    "alias": "res/drawable/drawable_0x7f080304.xml"
+  },
+  {
+    "name": "᩷۠ܳ",
+    "alias": "res/layout/layout_0x7f0d007d.xml"
+  },
+  {
+    "name": "᩷ۡۗ",
+    "alias": "res/layout/layout_0x7f0d0070.xml"
+  },
+  {
+    "name": "᩷ۡ᩵.xml",
+    "alias": "res/drawable/drawable_0x7f0801f5.xml"
+  },
+  {
+    "name": "᩷ۡ᩷.xml",
+    "alias": "res/drawable/drawable_0x7f0801e0.xml"
+  },
+  {
+    "name": "᩷ۢۘ.xml",
+    "alias": "res/drawable/drawable_0x7f0801b7.xml"
+  },
+  {
+    "name": "᩷ۢۜ.xml",
+    "alias": "res/color/color_0x7f060344.xml"
+  },
+  {
+    "name": "᩷ۢᩴ.xml",
+    "alias": "res/color-v31/color_0x7f060117.xml"
+  },
+  {
+    "name": "᩷ۤ۬",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080036.png"
+  },
+  {
+    "name": "᩷ۤ᩵",
+    "alias": "res/layout-v22/layout_0x7f0d0059.xml"
+  },
+  {
+    "name": "᩷ۧۛ",
+    "alias": "res/layout/layout_0x7f0d0050.xml"
+  },
+  {
+    "name": "᩷ۧܽ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800bd.png"
+  },
+  {
+    "name": "᩷ۨۗ.xml",
+    "alias": "res/drawable/drawable_0x7f080002.xml"
+  },
+  {
+    "name": "᩷ۨۛ.xml",
+    "alias": "res/drawable/drawable_0x7f08012c.xml"
+  },
+  {
+    "name": "᩷ۨ۫",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800c7.png"
+  },
+  {
+    "name": "᩷ۨܰ",
+    "alias": "res/layout/layout_0x7f0d0161.xml"
+  },
+  {
+    "name": "᩷ۨ᩹.xml",
+    "alias": "res/drawable/drawable_0x7f080077.xml"
+  },
+  {
+    "name": "᩷۫ܺ.xml",
+    "alias": "res/color/color_0x7f0600de.xml"
+  },
+  {
+    "name": "᩷۫ᩳ",
+    "alias": "res/drawable-mdpi/drawable_0x7f080059.png"
+  },
+  {
+    "name": "᩷۬ۖ",
+    "alias": "res/drawable-hdpi/drawable_0x7f08006c.png"
+  },
+  {
+    "name": "᩷ܳ᩹.xml",
+    "alias": "res/drawable/drawable_0x7f080121.xml"
+  },
+  {
+    "name": "᩷ܶܿ.xml",
+    "alias": "res/drawable/drawable_0x7f080181.xml"
+  },
+  {
+    "name": "᩷ܽۜ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800b4.png"
+  },
+  {
+    "name": "᩷ᩳۜ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080051.png"
+  },
+  {
+    "name": "᩷ᩳ۬",
+    "alias": "res/drawable-mdpi/drawable_0x7f080061.png"
+  },
+  {
+    "name": "᩷ᩴۘ",
+    "alias": "res/drawable-mdpi/drawable_0x7f080039.png"
+  },
+  {
+    "name": "᩷ᩴ᩻.xml",
+    "alias": "res/animator/animator_0x7f020025.xml"
+  },
+  {
+    "name": "᩷᩵۠.xml",
+    "alias": "res/anim/anim_0x7f010025.xml"
+  },
+  {
+    "name": "᩷᩵ۧ",
+    "alias": "res/layout/layout_0x7f0d00c9.xml"
+  },
+  {
+    "name": "᩷᩵ܳ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f08006a.png"
+  },
+  {
+    "name": "᩷᩶۟",
+    "alias": "res/layout/layout_0x7f0d00bf.xml"
+  },
+  {
+    "name": "᩷᩶۟.xml",
+    "alias": "res/drawable/drawable_0x7f0801ed.xml"
+  },
+  {
+    "name": "᩷᩷ۨ.xml",
+    "alias": "res/color-v31/color_0x7f0600e7.xml"
+  },
+  {
+    "name": "᩷᩷۫",
+    "alias": "res/layout/layout_0x7f0d003e.xml"
+  },
+  {
+    "name": "᩷᩷ܿ.xml",
+    "alias": "res/drawable/drawable_0x7f0802b7.xml"
+  },
+  {
+    "name": "᩷᩷᩸",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800b6.png"
+  },
+  {
+    "name": "᩷᩸۬.xml",
+    "alias": "res/drawable/drawable_0x7f08026e.xml"
+  },
+  {
+    "name": "᩷᩹۟",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080193.png"
+  },
+  {
+    "name": "᩷᩹ᩴ",
+    "alias": "res/layout/layout_0x7f0d01b5.xml"
+  },
+  {
+    "name": "᩷᩺֡.xml",
+    "alias": "res/drawable/drawable_0x7f080301.xml"
+  },
+  {
+    "name": "᩷᩺ܶ",
+    "alias": "res/layout/layout_0x7f0d0188.xml"
+  },
+  {
+    "name": "᩷᩻֨",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800bc.png"
+  },
+  {
+    "name": "᩷᩻۠.xml",
+    "alias": "res/color/color_0x7f060351.xml"
+  },
+  {
+    "name": "᩷᩻ۡ",
+    "alias": "res/menu/menu_0x7f0f0014.xml"
+  },
+  {
+    "name": "᩸֨ܺ",
+    "alias": "res/layout/layout_0x7f0d0058.xml"
+  },
+  {
+    "name": "᩸֫ۜ",
+    "alias": "res/layout/layout_0x7f0d01b7.xml"
+  },
+  {
+    "name": "᩸ۖ֡.xml",
+    "alias": "res/drawable/drawable_0x7f0802eb.xml"
+  },
+  {
+    "name": "᩸ۖ۫",
+    "alias": "res/layout/layout_0x7f0d0053.xml"
+  },
+  {
+    "name": "᩸ۗ۟",
+    "alias": "res/drawable-mdpi/drawable_0x7f080033.png"
+  },
+  {
+    "name": "᩸ۗ᩺",
+    "alias": "res/layout/layout_0x7f0d01f5.xml"
+  },
+  {
+    "name": "᩸ۘ֨.xml",
+    "alias": "res/drawable/drawable_0x7f080297.xml"
+  },
+  {
+    "name": "᩸ۘ֫.xml",
+    "alias": "res/drawable/drawable_0x7f0801ae.xml"
+  },
+  {
+    "name": "᩸ۘۘ",
+    "alias": "res/layout/layout_0x7f0d0132.xml"
+  },
+  {
+    "name": "᩸ۘܳ.xml",
+    "alias": "res/drawable/drawable_0x7f0800a3.xml"
+  },
+  {
+    "name": "᩸ۙۗ.xml",
+    "alias": "res/color-v31/color_0x7f060130.xml"
+  },
+  {
+    "name": "᩸ۙۛ",
+    "alias": "res/drawable-hdpi/drawable_0x7f080060.png"
+  },
+  {
+    "name": "᩸ۚܿ",
+    "alias": "res/layout/layout_0x7f0d007b.xml"
+  },
+  {
+    "name": "᩸ۛ֨.xml",
+    "alias": "res/drawable/drawable_0x7f0802bf.xml"
+  },
+  {
+    "name": "᩸ۛ۟.xml",
+    "alias": "res/drawable/drawable_0x7f080128.xml"
+  },
+  {
+    "name": "᩸۟ۛ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800be.png"
+  },
+  {
+    "name": "᩸۟ۡ.xml",
+    "alias": "res/drawable/drawable_0x7f08018f.xml"
+  },
+  {
+    "name": "᩸۟᩹",
+    "alias": "res/layout/layout_0x7f0d011c.xml"
+  },
+  {
+    "name": "᩸۟᩺.xml",
+    "alias": "res/drawable/drawable_0x7f08010c.xml"
+  },
+  {
+    "name": "᩸۠ۚ.xml",
+    "alias": "res/color-v31/color_0x7f06012f.xml"
+  },
+  {
+    "name": "᩸۠ۛ.xml",
+    "alias": "res/color-night/color_0x7f060060.xml"
+  },
+  {
+    "name": "᩸۠ۨ.xml",
+    "alias": "res/animator/animator_0x7f020032.xml"
+  },
+  {
+    "name": "᩸ۡ۠.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800ce.xml"
+  },
+  {
+    "name": "᩸ۡᩳ",
+    "alias": "res/layout/layout_0x7f0d0086.xml"
+  },
+  {
+    "name": "᩸ۡ᩸",
+    "alias": "res/layout-v26/layout_0x7f0d0017.xml"
+  },
+  {
+    "name": "᩸ۢ֫",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800c9.png"
+  },
+  {
+    "name": "᩸ۢۜ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f080079.png"
+  },
+  {
+    "name": "᩸ۢۜ.xml",
+    "alias": "res/drawable/drawable_0x7f080152.xml"
+  },
+  {
+    "name": "᩸ۢᩴ.xml",
+    "alias": "res/color-v31/color_0x7f06012c.xml"
+  },
+  {
+    "name": "᩸ۤۢ.xml",
+    "alias": "res/drawable/drawable_0x7f0800aa.xml"
+  },
+  {
+    "name": "᩸ۤ᩵",
+    "alias": "res/layout/layout_0x7f0d00d5.xml"
+  },
+  {
+    "name": "᩸ۤ᩶.xml",
+    "alias": "res/drawable/drawable_0x7f080224.xml"
+  },
+  {
+    "name": "᩸ۧ۟.xml",
+    "alias": "res/drawable/drawable_0x7f080023.xml"
+  },
+  {
+    "name": "᩸ۨۡ.xml",
+    "alias": "res/drawable/drawable_0x7f0801f2.xml"
+  },
+  {
+    "name": "᩸۫ۡ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080070.png"
+  },
+  {
+    "name": "᩸۫ܿ",
+    "alias": "res/layout/layout_0x7f0d004f.xml"
+  },
+  {
+    "name": "᩸۫ܿ.xml",
+    "alias": "res/drawable/drawable_0x7f080251.xml"
+  },
+  {
+    "name": "᩸۫᩺.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800af.xml"
+  },
+  {
+    "name": "᩸ܰܰ",
+    "alias": "res/layout/layout_0x7f0d0185.xml"
+  },
+  {
+    "name": "᩸ܰܿ",
+    "alias": "res/layout/layout_0x7f0d00f0.xml"
+  },
+  {
+    "name": "᩸ܰ᩸.xml",
+    "alias": "res/drawable/drawable_0x7f08011e.xml"
+  },
+  {
+    "name": "᩸ܰ᩹.xml",
+    "alias": "res/drawable/drawable_0x7f080075.xml"
+  },
+  {
+    "name": "᩸ܳᩳ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800b6.png"
+  },
+  {
+    "name": "᩸ܳ᩶",
+    "alias": "res/layout/layout_0x7f0d0150.xml"
+  },
+  {
+    "name": "᩸ܳ᩹",
+    "alias": "res/layout/layout_0x7f0d0189.xml"
+  },
+  {
+    "name": "᩸ܶ۠",
+    "alias": "res/layout/layout_0x7f0d009a.xml"
+  },
+  {
+    "name": "᩸ܶ᩺",
+    "alias": "res/layout/layout_0x7f0d0141.xml"
+  },
+  {
+    "name": "᩸ܺۧ.xml",
+    "alias": "res/drawable/drawable_0x7f080234.xml"
+  },
+  {
+    "name": "᩸ܺܰ.xml",
+    "alias": "res/color/color_0x7f060345.xml"
+  },
+  {
+    "name": "᩸ܽܳ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800b6.png"
+  },
+  {
+    "name": "᩸ܽܽ.xml",
+    "alias": "res/animator/animator_0x7f020028.xml"
+  },
+  {
+    "name": "᩸ܽ᩹",
+    "alias": "res/drawable-hdpi/drawable_0x7f080071.png"
+  },
+  {
+    "name": "᩸ܿۗ",
+    "alias": "res/layout/layout_0x7f0d00a0.xml"
+  },
+  {
+    "name": "᩸ܿ᩸",
+    "alias": "res/layout/layout_0x7f0d010e.xml"
+  },
+  {
+    "name": "᩸ܿ᩺",
+    "alias": "res/layout/layout_0x7f0d0010.xml"
+  },
+  {
+    "name": "᩸ᩴۗ",
+    "alias": "res/layout/layout_0x7f0d013d.xml"
+  },
+  {
+    "name": "᩸ᩴۡ",
+    "alias": "res/layout/layout_0x7f0d0158.xml"
+  },
+  {
+    "name": "᩸ᩴۢ.xml",
+    "alias": "res/color/color_0x7f060018.xml"
+  },
+  {
+    "name": "᩸ᩴ᩵.xml",
+    "alias": "res/anim/anim_0x7f010028.xml"
+  },
+  {
+    "name": "᩸᩵֫",
+    "alias": "res/drawable-mdpi/drawable_0x7f080117.png"
+  },
+  {
+    "name": "᩸᩵ۧ.xml",
+    "alias": "res/drawable/drawable_0x7f08021e.xml"
+  },
+  {
+    "name": "᩸᩶᩸.xml",
+    "alias": "res/color/color_0x7f0602d2.xml"
+  },
+  {
+    "name": "᩸᩶᩹.xml",
+    "alias": "res/drawable/drawable_0x7f08027f.xml"
+  },
+  {
+    "name": "᩸᩷ۙ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080155.png"
+  },
+  {
+    "name": "᩸᩷ܰ",
+    "alias": "res/drawable-hdpi/drawable_0x7f08006f.png"
+  },
+  {
+    "name": "᩸᩸᩷",
+    "alias": "res/layout/layout_0x7f0d01de.xml"
+  },
+  {
+    "name": "᩸᩹֡",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f08004d.png"
+  },
+  {
+    "name": "᩸᩹ۛ.xml",
+    "alias": "res/drawable/drawable_0x7f08020e.xml"
+  },
+  {
+    "name": "᩸᩹ܶ.xml",
+    "alias": "res/drawable/drawable_0x7f08002a.xml"
+  },
+  {
+    "name": "᩸᩹ᩴ",
+    "alias": "res/layout/layout_0x7f0d01ea.xml"
+  },
+  {
+    "name": "᩸᩺ۜ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800bc.png"
+  },
+  {
+    "name": "᩸᩺ܳ",
+    "alias": "res/drawable-mdpi/drawable_0x7f08004e.png"
+  },
+  {
+    "name": "᩸᩺᩸",
+    "alias": "res/drawable-hdpi/drawable_0x7f080114.png"
+  },
+  {
+    "name": "᩹֡ۗ",
+    "alias": "res/layout/layout_0x7f0d0097.xml"
+  },
+  {
+    "name": "᩹֡ᩴ.xml",
+    "alias": "res/drawable/drawable_0x7f080179.xml"
+  },
+  {
+    "name": "᩹֫۟.xml",
+    "alias": "res/color/color_0x7f0602d5.xml"
+  },
+  {
+    "name": "᩹֫ۨ.xml",
+    "alias": "res/animator/animator_0x7f020023.xml"
+  },
+  {
+    "name": "᩹֫ܽ.xml",
+    "alias": "res/color-v31/color_0x7f06011d.xml"
+  },
+  {
+    "name": "᩹֫᩷",
+    "alias": "res/layout/layout_0x7f0d0195.xml"
+  },
+  {
+    "name": "᩹֫᩷.xml",
+    "alias": "res/color/color_0x7f0600c9.xml"
+  },
+  {
+    "name": "᩹ۖۜ.xml",
+    "alias": "res/color/color_0x7f06032b.xml"
+  },
+  {
+    "name": "᩹ۖ۫",
+    "alias": "res/layout/layout_0x7f0d0037.xml"
+  },
+  {
+    "name": "᩹ۖᩴ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0802aa.png"
+  },
+  {
+    "name": "᩹ۗܿ",
+    "alias": "res/drawable-mdpi/drawable_0x7f0800c2.png"
+  },
+  {
+    "name": "᩹ۙۤ",
+    "alias": "res/layout/layout_0x7f0d01a8.xml"
+  },
+  {
+    "name": "᩹ۙܶ",
+    "alias": "res/layout/layout_0x7f0d0121.xml"
+  },
+  {
+    "name": "᩹ۛۗ.xml",
+    "alias": "res/color/color_0x7f0600f6.xml"
+  },
+  {
+    "name": "᩹ۛۨ.xml",
+    "alias": "res/drawable/drawable_0x7f0801cd.xml"
+  },
+  {
+    "name": "᩹ۜ֨",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f080117.png"
+  },
+  {
+    "name": "᩹۟ᩳ.xml",
+    "alias": "res/drawable/drawable_0x7f08000f.xml"
+  },
+  {
+    "name": "᩹ۢ֫.xml",
+    "alias": "res/drawable/drawable_0x7f080154.xml"
+  },
+  {
+    "name": "᩹ۢᩴ.xml",
+    "alias": "res/anim/anim_0x7f01000e.xml"
+  },
+  {
+    "name": "᩹ۢ᩵",
+    "alias": "res/drawable-mdpi/drawable_0x7f080034.png"
+  },
+  {
+    "name": "᩹ۤ۟.xml",
+    "alias": "res/drawable/drawable_0x7f080161.xml"
+  },
+  {
+    "name": "᩹ۤ᩵.xml",
+    "alias": "res/drawable/drawable_0x7f080098.xml"
+  },
+  {
+    "name": "᩹ۧ᩺.xml",
+    "alias": "res/color/color_0x7f06034a.xml"
+  },
+  {
+    "name": "᩹ۨܳ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800b9.png"
+  },
+  {
+    "name": "᩹۬֨.xml",
+    "alias": "res/drawable/drawable_0x7f08028f.xml"
+  },
+  {
+    "name": "᩹۬ܶ.xml",
+    "alias": "res/drawable/drawable_0x7f08015c.xml"
+  },
+  {
+    "name": "᩹۬᩶",
+    "alias": "res/layout/layout_0x7f0d01c7.xml"
+  },
+  {
+    "name": "᩹ܳ۬",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f08006a.png"
+  },
+  {
+    "name": "᩹ܶܰ",
+    "alias": "res/layout/layout_0x7f0d0051.xml"
+  },
+  {
+    "name": "᩹ܶܶ.xml",
+    "alias": "res/animator/animator_0x7f020017.xml"
+  },
+  {
+    "name": "᩹ܺۚ.xml",
+    "alias": "res/drawable/drawable_0x7f080160.xml"
+  },
+  {
+    "name": "᩹ܽۗ.xml",
+    "alias": "res/drawable/drawable_0x7f0801ca.xml"
+  },
+  {
+    "name": "᩹ܿۗ",
+    "alias": "res/layout/layout_0x7f0d017b.xml"
+  },
+  {
+    "name": "᩹ܿۙ",
+    "alias": "res/layout/layout_0x7f0d008e.xml"
+  },
+  {
+    "name": "᩹ܿۨ.xml",
+    "alias": "res/drawable/drawable_0x7f080286.xml"
+  },
+  {
+    "name": "᩹ᩳ᩷",
+    "alias": "res/menu/menu_0x7f0f001f.xml"
+  },
+  {
+    "name": "᩹ᩴۛ",
+    "alias": "res/layout/layout_0x7f0d00d9.xml"
+  },
+  {
+    "name": "᩹ᩴ᩺",
+    "alias": "res/drawable-mdpi/drawable_0x7f080070.png"
+  },
+  {
+    "name": "᩹᩶۫",
+    "alias": "res/layout/layout_0x7f0d01b9.xml"
+  },
+  {
+    "name": "᩹᩷ۖ.xml",
+    "alias": "res/color/color_0x7f06039d.xml"
+  },
+  {
+    "name": "᩹᩸۬.xml",
+    "alias": "res/color/color_0x7f060341.xml"
+  },
+  {
+    "name": "᩹᩹ۨ",
+    "alias": "res/drawable-mdpi/drawable_0x7f08005f.png"
+  },
+  {
+    "name": "᩹᩺ۖ",
+    "alias": "res/layout/layout_0x7f0d007a.xml"
+  },
+  {
+    "name": "᩹᩺ܿ.xml",
+    "alias": "res/drawable/drawable_0x7f08028b.xml"
+  },
+  {
+    "name": "᩹᩺᩵.xml",
+    "alias": "res/drawable/drawable_0x7f08025f.xml"
+  },
+  {
+    "name": "᩹᩻ۚ.xml",
+    "alias": "res/drawable/drawable_0x7f080281.xml"
+  },
+  {
+    "name": "᩺֡۠",
+    "alias": "res/layout/layout_0x7f0d00b6.xml"
+  },
+  {
+    "name": "᩺֡ܺ.xml",
+    "alias": "res/drawable/drawable_0x7f08018e.xml"
+  },
+  {
+    "name": "᩺֡᩸",
+    "alias": "res/drawable-hdpi/drawable_0x7f0800b9.png"
+  },
+  {
+    "name": "᩺֨֡.xml",
+    "alias": "res/drawable/drawable_0x7f08006b.xml"
+  },
+  {
+    "name": "᩺֨ۤ",
+    "alias": "res/layout/layout_0x7f0d0092.xml"
+  },
+  {
+    "name": "᩺֨ܺ.xml",
+    "alias": "res/drawable/drawable_0x7f080107.xml"
+  },
+  {
+    "name": "᩺֫ۜ.xml",
+    "alias": "res/drawable/drawable_0x7f080092.xml"
+  },
+  {
+    "name": "᩺֫᩶",
+    "alias": "res/layout/layout_0x7f0d006e.xml"
+  },
+  {
+    "name": "᩺ۖۚ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800cf.png"
+  },
+  {
+    "name": "᩺ۖ۟.xml",
+    "alias": "res/drawable/drawable_0x7f08012f.xml"
+  },
+  {
+    "name": "᩺ۖۧ.xml",
+    "alias": "res/drawable/drawable_0x7f0801cb.xml"
+  },
+  {
+    "name": "᩺ۖ۫",
+    "alias": "res/menu/menu_0x7f0f0016.xml"
+  },
+  {
+    "name": "᩺ۖܽ",
+    "alias": "res/drawable-mdpi/drawable_0x7f080060.png"
+  },
+  {
+    "name": "᩺ۗ֫",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800b2.png"
+  },
+  {
+    "name": "᩺ۗᩴ.xml",
+    "alias": "res/drawable/drawable_0x7f0802d1.xml"
+  },
+  {
+    "name": "᩺ۘܳ",
+    "alias": "res/layout/layout_0x7f0d0090.xml"
+  },
+  {
+    "name": "᩺ۘܶ",
+    "alias": "res/drawable-hdpi/drawable_0x7f0802b2.png"
+  },
+  {
+    "name": "᩺ۘܶ.xml",
+    "alias": "res/drawable/drawable_0x7f0801a2.xml"
+  },
+  {
+    "name": "᩺ۘᩳ",
+    "alias": "res/layout/layout_0x7f0d011b.xml"
+  },
+  {
+    "name": "᩺ۘ᩵.xml",
+    "alias": "res/drawable/drawable_0x7f080223.xml"
+  },
+  {
+    "name": "᩺ۙ۬.xml",
+    "alias": "res/color-v31/color_0x7f0600e5.xml"
+  },
+  {
+    "name": "᩺ۙܰ",
+    "alias": "res/layout/layout_0x7f0d0154.xml"
+  },
+  {
+    "name": "᩺ۙܶ",
+    "alias": "res/layout/layout_0x7f0d012f.xml"
+  },
+  {
+    "name": "᩺ۙܺ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f08004f.png"
+  },
+  {
+    "name": "᩺ۚ۫",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f080034.png"
+  },
+  {
+    "name": "᩺ۛ۬",
+    "alias": "res/drawable-hdpi/drawable_0x7f0802a8.png"
+  },
+  {
+    "name": "᩺ۜۖ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080035.png"
+  },
+  {
+    "name": "᩺ۜۛ.xml",
+    "alias": "res/drawable/drawable_0x7f0801f4.xml"
+  },
+  {
+    "name": "᩺۟ۜ.xml",
+    "alias": "res/animator/animator_0x7f020035.xml"
+  },
+  {
+    "name": "᩺۟ܿ",
+    "alias": "res/menu/menu_0x7f0f0021.xml"
+  },
+  {
+    "name": "᩺۟ᩳ.xml",
+    "alias": "res/drawable/drawable_0x7f080273.xml"
+  },
+  {
+    "name": "᩺۟ᩴ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0802a9.png"
+  },
+  {
+    "name": "᩺ۤۚ.xml",
+    "alias": "res/drawable/drawable_0x7f0801a3.xml"
+  },
+  {
+    "name": "᩺ۤۜ.xml",
+    "alias": "res/anim/anim_0x7f01000f.xml"
+  },
+  {
+    "name": "᩺ۤ۬.xml",
+    "alias": "res/color/color_0x7f060312.xml"
+  },
+  {
+    "name": "᩺ۨۘ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800c4.png"
+  },
+  {
+    "name": "᩺ۨۙ.xml",
+    "alias": "res/color/color_0x7f0602d9.xml"
+  },
+  {
+    "name": "᩺۫ۘ.xml",
+    "alias": "res/drawable/drawable_0x7f08008f.xml"
+  },
+  {
+    "name": "᩺۫۠",
+    "alias": "res/layout/layout_0x7f0d00b5.xml"
+  },
+  {
+    "name": "᩺۬ۗ.xml",
+    "alias": "res/drawable/drawable_0x7f08007d.xml"
+  },
+  {
+    "name": "᩺۬ܰ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f080114.png"
+  },
+  {
+    "name": "᩺۬᩵.xml",
+    "alias": "res/drawable/drawable_0x7f08018b.xml"
+  },
+  {
+    "name": "᩺ܳۚ.xml",
+    "alias": "res/drawable/drawable_0x7f0802c1.xml"
+  },
+  {
+    "name": "᩺ܳܰ",
+    "alias": "res/drawable-ldpi/drawable_0x7f080119.png"
+  },
+  {
+    "name": "᩺ܳᩳ",
+    "alias": "res/layout/layout_0x7f0d0099.xml"
+  },
+  {
+    "name": "᩺ܶܳ.xml",
+    "alias": "res/color/color_0x7f060343.xml"
+  },
+  {
+    "name": "᩺ܽۚ",
+    "alias": "res/layout/layout_0x7f0d0047.xml"
+  },
+  {
+    "name": "᩺ܿۚ.xml",
+    "alias": "res/drawable/drawable_0x7f080069.xml"
+  },
+  {
+    "name": "᩺ᩳ֫.xml",
+    "alias": "res/drawable/drawable_0x7f080109.xml"
+  },
+  {
+    "name": "᩺ᩴ۬",
+    "alias": "res/layout/layout_0x7f0d00d3.xml"
+  },
+  {
+    "name": "᩺ᩴܳ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800ae.png"
+  },
+  {
+    "name": "᩺ᩴ᩶",
+    "alias": "res/layout-v22/layout_0x7f0d018b.xml"
+  },
+  {
+    "name": "᩺᩵ۚ",
+    "alias": "res/drawable-hdpi/drawable_0x7f080033.png"
+  },
+  {
+    "name": "᩺᩵۠",
+    "alias": "res/layout/layout_0x7f0d0171.xml"
+  },
+  {
+    "name": "᩺᩵ۤ.xml",
+    "alias": "res/drawable/drawable_0x7f080024.xml"
+  },
+  {
+    "name": "᩺᩵ܳ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0800b5.png"
+  },
+  {
+    "name": "᩺᩵᩸.xml",
+    "alias": "res/drawable/drawable_0x7f080057.xml"
+  },
+  {
+    "name": "᩺᩶֡.xml",
+    "alias": "res/drawable/drawable_0x7f080266.xml"
+  },
+  {
+    "name": "᩺᩶֫.xml",
+    "alias": "res/color-v23/color_0x7f060015.xml"
+  },
+  {
+    "name": "᩺᩶ۧ",
+    "alias": "res/drawable-mdpi/drawable_0x7f080035.png"
+  },
+  {
+    "name": "᩺᩶۬",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f080193.png"
+  },
+  {
+    "name": "᩺᩷֫",
+    "alias": "res/mipmap-hdpi/mipmap_0x7f100000.png"
+  },
+  {
+    "name": "᩺᩷۫",
+    "alias": "res/layout/layout_0x7f0d014d.xml"
+  },
+  {
+    "name": "᩺᩹ۘ",
+    "alias": "res/drawable-ldpi/drawable_0x7f0800bb.png"
+  },
+  {
+    "name": "᩺᩹۟",
+    "alias": "res/layout/layout_0x7f0d011d.xml"
+  },
+  {
+    "name": "᩺᩺ۜ",
+    "alias": "res/mipmap-xxhdpi/mipmap_0x7f100001.png"
+  },
+  {
+    "name": "᩺᩺ܰ.xml",
+    "alias": "res/color/color_0x7f0600ef.xml"
+  },
+  {
+    "name": "᩺᩺ᩳ.xml",
+    "alias": "res/drawable/drawable_0x7f080164.xml"
+  },
+  {
+    "name": "᩺᩻ۚ",
+    "alias": "res/layout/layout_0x7f0d0197.xml"
+  },
+  {
+    "name": "᩺᩻۟",
+    "alias": "res/layout/layout_0x7f0d0048.xml"
+  },
+  {
+    "name": "᩻֡ۛ",
+    "alias": "res/drawable-hdpi/drawable_0x7f08005e.png"
+  },
+  {
+    "name": "᩻֡ۢ",
+    "alias": "res/menu/menu_0x7f0f0022.xml"
+  },
+  {
+    "name": "᩻֡ܿ.xml",
+    "alias": "res/interpolator/interpolator_0x7f0c0001.xml"
+  },
+  {
+    "name": "᩻֨֡",
+    "alias": "res/layout/layout_0x7f0d0096.xml"
+  },
+  {
+    "name": "᩻֨ۜ",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800b7.png"
+  },
+  {
+    "name": "᩻֨ۧ",
+    "alias": "res/layout/layout_0x7f0d01df.xml"
+  },
+  {
+    "name": "᩻֨᩵",
+    "alias": "res/layout/layout_0x7f0d0076.xml"
+  },
+  {
+    "name": "᩻֫۫.xml",
+    "alias": "res/color/color_0x7f0600ff.xml"
+  },
+  {
+    "name": "᩻ۖ֫",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f080070.png"
+  },
+  {
+    "name": "᩻ۖܰ",
+    "alias": "res/drawable-mdpi/drawable_0x7f08006f.png"
+  },
+  {
+    "name": "᩻ۖܽ.xml",
+    "alias": "res/drawable-anydpi/drawable_0x7f0800c7.xml"
+  },
+  {
+    "name": "᩻ۗܶ.xml",
+    "alias": "res/color-v23/color_0x7f060002.xml"
+  },
+  {
+    "name": "᩻ۘۗ",
+    "alias": "res/layout/layout_0x7f0d01d1.xml"
+  },
+  {
+    "name": "᩻ۘۙ.xml",
+    "alias": "res/drawable/drawable_0x7f0802ee.xml"
+  },
+  {
+    "name": "᩻ۘۡ.xml",
+    "alias": "res/drawable/drawable_0x7f0802e5.xml"
+  },
+  {
+    "name": "᩻ۙۜ",
+    "alias": "res/drawable-xxxhdpi/drawable_0x7f0802fe.png"
+  },
+  {
+    "name": "᩻ۙ᩺.xml",
+    "alias": "res/anim/anim_0x7f010023.xml"
+  },
+  {
+    "name": "᩻ۚۘ",
+    "alias": "res/layout/layout_0x7f0d009b.xml"
+  },
+  {
+    "name": "᩻ۚᩳ",
+    "alias": "res/layout/layout_0x7f0d01c9.xml"
+  },
+  {
+    "name": "᩻ۛ֫",
+    "alias": "res/drawable-xhdpi/drawable_0x7f080054.png"
+  },
+  {
+    "name": "᩻ۛ۬",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f08005f.png"
+  },
+  {
+    "name": "᩻ۜۙ.xml",
+    "alias": "res/drawable/drawable_0x7f08021b.xml"
+  },
+  {
+    "name": "᩻۠ۢ.xml",
+    "alias": "res/color/color_0x7f06034e.xml"
+  },
+  {
+    "name": "᩻۠ۨ.xml",
+    "alias": "res/drawable/drawable_0x7f0802c6.xml"
+  },
+  {
+    "name": "᩻۠ܿ",
+    "alias": "res/layout/layout_0x7f0d0176.xml"
+  },
+  {
+    "name": "᩻۠᩸",
+    "alias": "res/layout/layout_0x7f0d0112.xml"
+  },
+  {
+    "name": "᩻ۢ֨.xml",
+    "alias": "res/drawable/drawable_0x7f0802f2.xml"
+  },
+  {
+    "name": "᩻ۤ֫",
+    "alias": "res/layout/layout_0x7f0d01c3.xml"
+  },
+  {
+    "name": "᩻ۤ᩷",
+    "alias": "res/drawable-xhdpi/drawable_0x7f0800ba.png"
+  },
+  {
+    "name": "᩻ۧ۬.xml",
+    "alias": "res/anim/anim_0x7f010022.xml"
+  },
+  {
+    "name": "᩻ۧܰ.xml",
+    "alias": "res/drawable-v23/drawable_0x7f0801ab.xml"
+  },
+  {
+    "name": "᩻ۧܺ.xml",
+    "alias": "res/animator/animator_0x7f02002c.xml"
+  },
+  {
+    "name": "᩻ۨۗ",
+    "alias": "res/layout/layout_0x7f0d0167.xml"
+  },
+  {
+    "name": "᩻ۨۚ.xml",
+    "alias": "res/drawable/drawable_0x7f0801b9.xml"
+  },
+  {
+    "name": "᩻ۨ۫.xml",
+    "alias": "res/color/color_0x7f0600d1.xml"
+  },
+  {
+    "name": "᩻ۨᩴ",
+    "alias": "res/layout/layout_0x7f0d01d5.xml"
+  },
+  {
+    "name": "᩻ۨ᩶.xml",
+    "alias": "res/drawable/drawable_0x7f080208.xml"
+  },
+  {
+    "name": "᩻۫᩵",
+    "alias": "res/layout/layout_0x7f0d01cd.xml"
+  },
+  {
+    "name": "᩻۫᩶.xml",
+    "alias": "res/color/color_0x7f060062.xml"
+  },
+  {
+    "name": "᩻ܰᩳ.xml",
+    "alias": "res/drawable/drawable_0x7f080267.xml"
+  },
+  {
+    "name": "᩻ܳۚ.xml",
+    "alias": "res/drawable/drawable_0x7f0800a7.xml"
+  },
+  {
+    "name": "᩻ܳۛ.xml",
+    "alias": "res/drawable/drawable_0x7f080228.xml"
+  },
+  {
+    "name": "᩻ܺۜ",
+    "alias": "res/layout/layout_0x7f0d0182.xml"
+  },
+  {
+    "name": "᩻ܺ۠.xml",
+    "alias": "res/drawable/drawable_0x7f080001.xml"
+  },
+  {
+    "name": "᩻ܺܽ",
+    "alias": "res/layout/layout_0x7f0d00e8.xml"
+  },
+  {
+    "name": "᩻ܺܿ.xml",
+    "alias": "res/drawable/drawable_0x7f08028d.xml"
+  },
+  {
+    "name": "᩻ܽۛ",
+    "alias": "res/menu/menu_0x7f0f001d.xml"
+  },
+  {
+    "name": "᩻ܽܳ.xml",
+    "alias": "res/animator/animator_0x7f02000e.xml"
+  },
+  {
+    "name": "᩻᩵ۖ.xml",
+    "alias": "res/color-v31/color_0x7f060112.xml"
+  },
+  {
+    "name": "᩻᩵ۘ",
+    "alias": "res/drawable-xxhdpi/drawable_0x7f0800b4.png"
+  },
+  {
+    "name": "᩻᩶ۜ",
+    "alias": "res/layout/layout_0x7f0d0007.xml"
+  },
+  {
+    "name": "᩻᩶۟.xml",
+    "alias": "res/color/color_0x7f060347.xml"
+  },
+  {
+    "name": "᩻᩶᩸",
+    "alias": "res/layout/layout_0x7f0d0198.xml"
+  },
+  {
+    "name": "᩻᩷۫.xml",
+    "alias": "res/color/color_0x7f0600ce.xml"
+  },
+  {
+    "name": "᩻᩷᩸.xml",
+    "alias": "res/drawable/drawable_0x7f0800a8.xml"
+  },
+  {
+    "name": "᩻᩸ۘ.xml",
+    "alias": "res/drawable/drawable_0x7f0801f1.xml"
+  },
+  {
+    "name": "᩻᩸ۡ.xml",
+    "alias": "res/color/color_0x7f06026b.xml"
+  },
+  {
+    "name": "᩻᩸ۢ",
+    "alias": "res/layout/layout_0x7f0d00f5.xml"
+  },
+  {
+    "name": "᩻᩹ۤ",
+    "alias": "res/drawable-hdpi/drawable_0x7f08005d.png"
+  },
+  {
+    "name": "᩻᩹᩷",
+    "alias": "res/drawable-hdpi/drawable_0x7f080155.png"
+  },
+  {
+    "name": "᩻᩺᩺",
+    "alias": "res/layout/layout_0x7f0d0157.xml"
+  },
+  {
+    "name": "᩻᩻ۚ",
+    "alias": "res/layout/layout_0x7f0d014a.xml"
+  },
+  {
+    "name": "᩻᩻᩵",
+    "alias": "res/mipmap-xxhdpi/mipmap_0x7f100004.png"
+  }
+]

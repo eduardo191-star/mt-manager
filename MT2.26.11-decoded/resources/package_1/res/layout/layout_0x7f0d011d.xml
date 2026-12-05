@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:id="@id/id_0x7f0a011e"
+              android:background="?attr/attr_0x7f040413"
+              android:padding="8.0dp"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content"
+              android:paddingStart="8.0dp"
+              android:paddingEnd="8.0dp" xmlns:android="http://schemas.android.com/apk/res/android">
+  <l.᩸᩶۫ android:layout_gravity="center_vertical"
+         android:id="@id/icon"
+         android:layout_width="32.0dp"
+         android:layout_height="40.0dp" />
+  <LinearLayout android:layout_gravity="center_vertical"
+                android:orientation="vertical"
+                android:paddingLeft="10.0dp"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="10.0dp">
+    <TextView android:textSize="15.0sp"
+              android:ellipsize="end"
+              android:id="@id/id_0x7f0a0418"
+              android:paddingTop="1.0dp"
+              android:paddingBottom="1.0dp"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content"
+              android:text="name"
+              android:maxLines="2" />
+    <TextView android:textSize="10.0sp"
+              android:textColor="?android:attr/textColorSecondary"
+              android:ellipsize="end"
+              android:id="@id/id_0x7f0a03f4"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content"
+              android:text="msg"
+              android:singleLine="true" />
+    <ProgressBar android:id="@id/id_0x7f0a04a4"
+                 android:layout_width="fill_parent"
+                 android:layout_height="wrap_content"
+                 style="?android:attr/progressBarStyleHorizontal" />
+  </LinearLayout>
+</LinearLayout>

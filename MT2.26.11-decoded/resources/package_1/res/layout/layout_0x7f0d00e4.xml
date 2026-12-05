@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:paddingLeft="?attr/attr_0x7f04018a"
+              android:paddingRight="?attr/attr_0x7f04018a"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <TextView android:ellipsize="end"
+            android:gravity="start"
+            android:id="@id/title"
+            android:paddingTop="@dimen/dimen_0x7f070025"
+            android:paddingBottom="15.0dp"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/string_0x7f1200bf"
+            android:singleLine="true"
+            android:textAlignment="viewStart"
+            style="?android:attr/windowTitleStyle" />
+  <LinearLayout android:orientation="horizontal"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+    <TextView android:gravity="center_vertical"
+              android:layout_width="wrap_content"
+              android:layout_height="fill_parent"
+              android:text="@string/string_0x7f1200be"
+              style="@style/style_0x7f130025" />
+    <Space android:layout_width="0.0dp"
+           android:layout_height="1.0dp"
+           android:layout_weight="1.0" />
+    <TextView android:id="@id/id_0x7f0a02b6"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content" />
+  </LinearLayout>
+  <LinearLayout android:orientation="horizontal"
+                android:paddingTop="15.0dp"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+    <TextView android:gravity="center_vertical"
+              android:layout_width="wrap_content"
+              android:layout_height="fill_parent"
+              android:text="@string/string_0x7f120097"
+              style="@style/style_0x7f130025" />
+    <Space android:layout_width="0.0dp"
+           android:layout_height="1.0dp"
+           android:layout_weight="1.0" />
+    <TextView android:id="@id/id_0x7f0a02b5"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content" />
+  </LinearLayout>
+  <LinearLayout android:orientation="horizontal"
+                android:paddingTop="5.0dp"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+    <TextView android:gravity="center_vertical"
+              android:layout_width="wrap_content"
+              android:layout_height="fill_parent"
+              android:text="@string/string_0x7f1200ab"
+              style="@style/style_0x7f130025" />
+    <Space android:layout_width="0.0dp"
+           android:layout_height="1.0dp"
+           android:layout_weight="1.0" />
+    <TextView android:id="@id/id_0x7f0a02b7"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content" />
+  </LinearLayout>
+  <LinearLayout android:orientation="horizontal"
+                android:paddingTop="15.0dp"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+    <TextView android:gravity="center_vertical"
+              android:layout_width="wrap_content"
+              android:layout_height="fill_parent"
+              android:text="@string/string_0x7f1200cd"
+              style="@style/style_0x7f130025" />
+    <Space android:layout_width="0.0dp"
+           android:layout_height="1.0dp"
+           android:layout_weight="1.0" />
+    <TextView android:id="@id/id_0x7f0a02b8"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content" />
+  </LinearLayout>
+  <LinearLayout android:orientation="horizontal"
+                android:paddingTop="5.0dp"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+    <TextView android:gravity="center_vertical"
+              android:layout_width="wrap_content"
+              android:layout_height="fill_parent"
+              android:text="@string/string_0x7f1200ce"
+              style="@style/style_0x7f130025" />
+    <Space android:layout_width="0.0dp"
+           android:layout_height="1.0dp"
+           android:layout_weight="1.0" />
+    <TextView android:id="@id/id_0x7f0a02b9"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content" />
+  </LinearLayout>
+</LinearLayout>

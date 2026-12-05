@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<ScrollView android:layout_width="fill_parent"
+            android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <LinearLayout android:orientation="vertical"
+                android:paddingLeft="?attr/attr_0x7f04018a"
+                android:paddingRight="?attr/attr_0x7f04018a"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+    <TextView android:ellipsize="end"
+              android:gravity="start"
+              android:id="@id/title"
+              android:paddingTop="@dimen/dimen_0x7f070025"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content"
+              android:text="@string/string_0x7f12010b"
+              android:singleLine="true"
+              android:textAlignment="viewStart"
+              style="?android:attr/windowTitleStyle" />
+    <l.֫ܳۡ android:id="@id/id_0x7f0a05f1"
+           android:paddingTop="5.0dp"
+           android:layout_width="fill_parent"
+           android:layout_height="wrap_content">
+      <l.֨ܳۡ android:layout_width="fill_parent"
+             android:layout_height="wrap_content">
+        <TextView android:ellipsize="end"
+                  android:gravity="center|end"
+                  android:layout_width="wrap_content"
+                  android:layout_height="fill_parent"
+                  android:text="@string/string_0x7f120c5e"
+                  android:singleLine="true"
+                  style="@style/style_0x7f130025" />
+        <Spinner android:id="@id/spinner1"
+                 android:layout_width="fill_parent"
+                 android:layout_height="wrap_content"
+                 android:spinnerMode="dropdown" />
+      </l.֨ܳۡ>
+      <l.֨ܳۡ android:id="@id/id_0x7f0a05f2"
+             android:visibility="gone"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content">
+        <TextView android:gravity="center|end"
+                  android:layout_width="wrap_content"
+                  android:layout_height="fill_parent"
+                  android:text="@string/string_0x7f120c1b"
+                  android:singleLine="true"
+                  style="@style/style_0x7f130025" />
+        <l.᩻ۤ۟ android:id="@id/id_0x7f0a0186"
+               android:layout_width="fill_parent"
+               android:layout_height="wrap_content"
+               android:maxLines="5"
+               android:inputType="textMultiLine"
+               app:attr_0x7f04044d="true" />
+      </l.֨ܳۡ>
+      <l.֨ܳۡ android:id="@id/id_0x7f0a05f3"
+             android:visibility="gone"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content">
+        <TextView android:gravity="center|end"
+                  android:layout_width="wrap_content"
+                  android:layout_height="fill_parent"
+                  android:text="@string/string_0x7f120c60"
+                  android:singleLine="true"
+                  style="@style/style_0x7f130025" />
+        <FrameLayout android:layout_width="fill_parent"
+                     android:layout_height="wrap_content">
+          <l.᩻ۤ۟ android:id="@id/editText2"
+                 android:layout_width="fill_parent"
+                 android:layout_height="wrap_content"
+                 android:maxLines="5"
+                 android:inputType="textMultiLine"
+                 app:attr_0x7f04044d="true" />
+        </FrameLayout>
+      </l.֨ܳۡ>
+      <Button android:id="@id/id_0x7f0a00ac"
+              android:visibility="gone"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content"
+              android:text="@string/string_0x7f120c5a" />
+    </l.֫ܳۡ>
+    <CheckBox android:id="@id/id_0x7f0a00e1"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content"
+              android:checked="true"
+              android:text="@string/string_0x7f120b6a" />
+  </LinearLayout>
+</ScrollView>

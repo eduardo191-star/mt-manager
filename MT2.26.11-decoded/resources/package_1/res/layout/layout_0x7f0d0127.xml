@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="horizontal"
+              android:background="?android:attr/selectableItemBackground"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content"
+              android:minWidth="@dimen/dimen_0x7f0700a0"
+              android:minHeight="@dimen/dimen_0x7f0700a1"
+              android:layoutDirection="locale" xmlns:android="http://schemas.android.com/apk/res/android">
+  <ImageView android:id="@id/id_0x7f0a01c6"
+             android:layout_width="@dimen/dimen_0x7f0700a2"
+             android:layout_height="@dimen/dimen_0x7f0700a2"
+             android:layout_marginLeft="8.0dp"
+             android:layout_marginTop="12.0dp"
+             android:layout_marginRight="8.0dp" />
+  <LinearLayout android:gravity="center|start"
+                android:orientation="vertical"
+                android:paddingRight="4.0dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="2.0dp"
+                android:layout_marginRight="2.0dp"
+                android:minHeight="@dimen/dimen_0x7f0700a1"
+                android:layoutDirection="locale"
+                android:paddingEnd="4.0dp">
+    <TextView android:textSize="@dimen/dimen_0x7f0700a3"
+              android:textColor="@color/color_0x7f060099"
+              android:id="@id/id_0x7f0a01c8"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:textDirection="locale" />
+    <TextView android:textSize="@dimen/dimen_0x7f0700a5"
+              android:textColor="@color/color_0x7f06009a"
+              android:id="@id/id_0x7f0a01de"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:textDirection="locale" />
+  </LinearLayout>
+</LinearLayout>

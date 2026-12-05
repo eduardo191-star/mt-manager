@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<TextView android:textSize="9.0sp"
+          android:paddingLeft="?attr/attr_0x7f04018a"
+          android:paddingRight="?attr/attr_0x7f04018a"
+          android:layout_width="fill_parent"
+          android:layout_height="wrap_content"
+          android:lines="1" xmlns:android="http://schemas.android.com/apk/res/android" />

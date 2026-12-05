@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<resources>
+  <style name="style_0x7f130094" parent="@android:style/Theme.DeviceDefault.DayNight">
+    <item name="android:windowLayoutInDisplayCutoutMode">always</item>
+    <item name="android:enforceStatusBarContrast">false</item>
+    <item name="android:enforceNavigationBarContrast">false</item>
+    <item name="attr_0x7f040280">?android:attr/isLightTheme</item>
+  </style>
+</resources>

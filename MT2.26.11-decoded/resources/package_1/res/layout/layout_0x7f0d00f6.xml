@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:paddingLeft="?attr/attr_0x7f04018a"
+              android:paddingTop="@dimen/dimen_0x7f070025"
+              android:paddingRight="6.0dp"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <TextView android:ellipsize="end"
+            android:id="@id/title"
+            android:paddingBottom="15.0dp"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/string_0x7f120ade"
+            android:singleLine="true"
+            style="?android:attr/windowTitleStyle" />
+  <LinearLayout android:orientation="horizontal"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+    <l.᩻ۤ۟ android:textSize="16.0sp"
+           android:id="@id/id_0x7f0a0186"
+           android:layout_width="fill_parent"
+           android:layout_height="wrap_content"
+           android:hint="@string/string_0x7f120c7c"
+           android:singleLine="true"
+           android:maxLength="9"
+           android:layout_weight="1.0"
+           android:inputType="number">
+      <requestFocus />
+    </l.᩻ۤ۟>
+    <TextView android:textSize="16.0sp"
+              android:textColor="?android:attr/textColorPrimary"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="≤"
+              android:paddingStart="6.0dp"
+              android:paddingEnd="6.0dp" />
+    <TextView android:textSize="16.0sp"
+              android:textColor="?android:attr/textColorPrimary"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="@string/string_0x7f12097d" />
+    <TextView android:textSize="16.0sp"
+              android:textColor="?android:attr/textColorPrimary"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="&lt;"
+              android:paddingStart="6.0dp"
+              android:paddingEnd="6.0dp" />
+    <l.᩻ۤ۟ android:textSize="16.0sp"
+           android:id="@id/editText2"
+           android:layout_width="fill_parent"
+           android:layout_height="wrap_content"
+           android:hint="@string/string_0x7f120c7c"
+           android:singleLine="true"
+           android:maxLength="9"
+           android:layout_weight="1.0"
+           android:inputType="number" />
+    <Spinner android:id="@id/spinner"
+             android:layout_width="wrap_content"
+             android:layout_height="fill_parent"
+             android:layout_marginLeft="6.0dp" />
+  </LinearLayout>
+</LinearLayout>

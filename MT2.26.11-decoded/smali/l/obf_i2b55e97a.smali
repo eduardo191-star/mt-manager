@@ -1,0 +1,226 @@
+.class public final synthetic Ll/᩷֫᩸;
+.super Ljava/lang/Object;
+.source "N673"
+
+# interfaces
+.implements Ll/ۡ֫᩸;
+
+
+# instance fields
+.field public final synthetic a:Ljava/nio/file/attribute/PosixFileAttributes;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/nio/file/attribute/PosixFileAttributes;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩷֫᩸;->a:Ljava/nio/file/attribute/PosixFileAttributes;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic creationTime()Ll/֨֫᩸;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩷֫᩸;->a:Ljava/nio/file/attribute/PosixFileAttributes;
+
+    invoke-interface {v0}, Ljava/nio/file/attribute/BasicFileAttributes;->creationTime()Ljava/nio/file/attribute/FileTime;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/۫ᩳ᩻;->m(Ljava/nio/file/attribute/FileTime;)Ll/֨֫᩸;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final synthetic equals(Ljava/lang/Object;)Z
+    .registers 4
+
+    iget-object v0, p0, Ll/᩷֫᩸;->a:Ljava/nio/file/attribute/PosixFileAttributes;
+
+    instance-of v1, p1, Ll/᩷֫᩸;
+
+    if-eqz v1, :cond_a
+
+    check-cast p1, Ll/᩷֫᩸;
+
+    iget-object p1, p1, Ll/᩷֫᩸;->a:Ljava/nio/file/attribute/PosixFileAttributes;
+
+    :cond_a
+    invoke-virtual {v0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final synthetic fileKey()Ljava/lang/Object;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩷֫᩸;->a:Ljava/nio/file/attribute/PosixFileAttributes;
+
+    invoke-interface {v0}, Ljava/nio/file/attribute/BasicFileAttributes;->fileKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final synthetic group()Ll/ܺ֫᩸;
+    .registers 2
+
+    .line 0
+    iget-object v0, p0, Ll/᩷֫᩸;->a:Ljava/nio/file/attribute/PosixFileAttributes;
+
+    invoke-interface {v0}, Ljava/nio/file/attribute/PosixFileAttributes;->group()Ljava/nio/file/attribute/GroupPrincipal;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/ܺ֫᩸;->a(Ljava/nio/file/attribute/GroupPrincipal;)Ll/ܺ֫᩸;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final synthetic hashCode()I
+    .registers 2
+
+    iget-object v0, p0, Ll/᩷֫᩸;->a:Ljava/nio/file/attribute/PosixFileAttributes;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final synthetic isDirectory()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/᩷֫᩸;->a:Ljava/nio/file/attribute/PosixFileAttributes;
+
+    invoke-interface {v0}, Ljava/nio/file/attribute/BasicFileAttributes;->isDirectory()Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final synthetic isOther()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/᩷֫᩸;->a:Ljava/nio/file/attribute/PosixFileAttributes;
+
+    invoke-interface {v0}, Ljava/nio/file/attribute/BasicFileAttributes;->isOther()Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final synthetic isRegularFile()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/᩷֫᩸;->a:Ljava/nio/file/attribute/PosixFileAttributes;
+
+    invoke-interface {v0}, Ljava/nio/file/attribute/BasicFileAttributes;->isRegularFile()Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final synthetic isSymbolicLink()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/᩷֫᩸;->a:Ljava/nio/file/attribute/PosixFileAttributes;
+
+    invoke-interface {v0}, Ljava/nio/file/attribute/BasicFileAttributes;->isSymbolicLink()Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final synthetic lastAccessTime()Ll/֨֫᩸;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩷֫᩸;->a:Ljava/nio/file/attribute/PosixFileAttributes;
+
+    invoke-interface {v0}, Ljava/nio/file/attribute/BasicFileAttributes;->lastAccessTime()Ljava/nio/file/attribute/FileTime;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/۫ᩳ᩻;->m(Ljava/nio/file/attribute/FileTime;)Ll/֨֫᩸;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final synthetic lastModifiedTime()Ll/֨֫᩸;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩷֫᩸;->a:Ljava/nio/file/attribute/PosixFileAttributes;
+
+    invoke-interface {v0}, Ljava/nio/file/attribute/BasicFileAttributes;->lastModifiedTime()Ljava/nio/file/attribute/FileTime;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/۫ᩳ᩻;->m(Ljava/nio/file/attribute/FileTime;)Ll/֨֫᩸;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final synthetic owner()Ll/ܿ֫᩸;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩷֫᩸;->a:Ljava/nio/file/attribute/PosixFileAttributes;
+
+    invoke-interface {v0}, Ljava/nio/file/attribute/PosixFileAttributes;->owner()Ljava/nio/file/attribute/UserPrincipal;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/֫֨᩸;->a(Ljava/nio/file/attribute/UserPrincipal;)Ll/ܿ֫᩸;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final synthetic permissions()Ljava/util/Set;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩷֫᩸;->a:Ljava/nio/file/attribute/PosixFileAttributes;
+
+    invoke-interface {v0}, Ljava/nio/file/attribute/PosixFileAttributes;->permissions()Ljava/util/Set;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/۫ᩳ᩻;->v(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final synthetic size()J
+    .registers 3
+
+    iget-object v0, p0, Ll/᩷֫᩸;->a:Ljava/nio/file/attribute/PosixFileAttributes;
+
+    invoke-interface {v0}, Ljava/nio/file/attribute/BasicFileAttributes;->size()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method

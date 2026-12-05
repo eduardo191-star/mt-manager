@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:layout_width="fill_parent"
+              android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <l.ܰ᩻ android:id="@id/id_0x7f0a068a"
+        android:background="?attr/attr_0x7f04011a"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+    <l.ᩳᩴۢ android:theme="@style/style_0x7f13018a"
+           android:id="@id/searchView"
+           android:visibility="gone"
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:layout_centerHorizontal="true" />
+  </l.ܰ᩻>
+  <com.google.android.material.tabs.TabLayout android:id="@id/tabLayout"
+                        android:background="?attr/attr_0x7f04011a"
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        app:attr_0x7f0404a8="?attr/attr_0x7f040513"
+                        app:attr_0x7f0404ab="?attr/attr_0x7f04047a" />
+  <l.ܳᩴۢ android:id="@id/id_0x7f0a06d6"
+         android:layout_width="fill_parent"
+         android:layout_height="fill_parent" />
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<com.google.android.material.tabs.TabLayout android:padding="0.0dp"
+                      android:layout_width="fill_parent"
+                      android:layout_height="28.0dp"
+                      app:attr_0x7f04049a="id_0x7f0a0099"
+                      app:attr_0x7f04049e="0.0dp"
+                      app:attr_0x7f04049f="id_0x7f0a0084"
+                      app:attr_0x7f0404a1="2.0dp"
+                      app:attr_0x7f0404a8="?attr/attr_0x7f0400f3"
+                      app:attr_0x7f0404aa="@style/style_0x7f13020a" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

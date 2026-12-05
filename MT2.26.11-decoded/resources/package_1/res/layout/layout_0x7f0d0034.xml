@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<l.ۘۗۢ android:id="@id/id_0x7f0a017b"
+       android:layout_width="fill_parent"
+       android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android">
+  <include android:layout_width="fill_parent"
+           android:layout_height="fill_parent"
+           layout="@layout/layout_0x7f0d0035" />
+  <include android:layout_gravity="start"
+           android:layout_width="fill_parent"
+           android:layout_height="fill_parent"
+           layout="@layout/layout_0x7f0d0037" />
+  <include android:layout_gravity="end"
+           android:layout_width="fill_parent"
+           android:layout_height="fill_parent"
+           layout="@layout/layout_0x7f0d0038" />
+</l.ۘۗۢ>

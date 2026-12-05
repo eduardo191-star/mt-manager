@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<l.᩷۬ android:orientation="vertical"
+      android:fitsSystemWindows="true"
+      android:layout_width="fill_parent"
+      android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android">
+  <TextView android:ellipsize="end"
+            android:layout_gravity="start"
+            android:id="@id/title"
+            android:paddingLeft="?attr/attr_0x7f04018a"
+            android:paddingTop="@dimen/dimen_0x7f070025"
+            android:paddingRight="?attr/attr_0x7f04018a"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:textAlignment="viewStart"
+            style="?android:attr/windowTitleStyle" />
+  <include android:layout_width="fill_parent"
+           android:layout_height="wrap_content"
+           android:layout_weight="1.0"
+           layout="@layout/layout_0x7f0d0014" />
+</l.᩷۬>

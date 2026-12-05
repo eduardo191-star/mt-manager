@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<ImageView android:id="@id/id_0x7f0a0055"
+           android:paddingLeft="12.0dp"
+           android:focusable="true"
+           android:clickable="true"
+           android:layout_width="wrap_content"
+           android:layout_height="fill_parent"
+           android:layout_marginRight="16.0dp"
+           android:contentDescription="?attr/attr_0x7f040012"
+           android:paddingStart="12.0dp"
+           android:layout_marginEnd="16.0dp"
+           app:attr_0x7f040458="?attr/attr_0x7f040013"
+           style="?attr/attr_0x7f040011" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

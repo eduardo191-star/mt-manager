@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<FrameLayout android:layout_width="fill_parent"
+             android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <LinearLayout android:gravity="center_vertical"
+                android:id="@id/id_0x7f0a0116"
+                android:paddingRight="2.0dp"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:paddingEnd="2.0dp">
+    <l.᩹᩶ۢ android:layout_gravity="center_vertical"
+           android:id="@id/id_0x7f0a00e1"
+           android:visibility="gone"
+           android:layout_width="wrap_content"
+           android:layout_height="fill_parent" />
+    <ImageView android:id="@id/icon"
+               android:layout_width="25.0dp"
+               android:layout_height="25.0dp"
+               android:layout_marginLeft="3.0dp"
+               android:layout_marginTop="4.0dp"
+               android:layout_marginBottom="4.0dp"
+               android:scaleType="fitXY"
+               android:contentDescription="@null"
+               android:layout_marginStart="3.0dp" />
+    <TextView android:textSize="12.5sp"
+              android:ellipsize="end"
+              android:id="@id/textView"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content"
+              android:layout_marginLeft="5.0dp"
+              android:maxLines="10"
+              android:layout_marginStart="5.0dp" />
+  </LinearLayout>
+</FrameLayout>

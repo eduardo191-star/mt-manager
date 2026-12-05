@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:paddingLeft="?attr/attr_0x7f04018a"
+              android:paddingRight="?attr/attr_0x7f04018a"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <TextView android:ellipsize="end"
+            android:gravity="start"
+            android:id="@id/title"
+            android:paddingTop="@dimen/dimen_0x7f070025"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/string_0x7f1207bd"
+            android:singleLine="true"
+            android:textAlignment="viewStart"
+            style="?android:attr/windowTitleStyle" />
+  <TableLayout android:layout_width="fill_parent"
+               android:layout_height="fill_parent"
+               android:stretchColumns="1">
+    <TableRow android:layout_width="fill_parent"
+              android:layout_height="wrap_content">
+      <TextView android:paddingRight="5.0dp"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/string_0x7f120464"
+                android:paddingEnd="5.0dp"
+                style="@style/style_0x7f130025" />
+      <l.᩻ۤ۟ android:id="@id/id_0x7f0a0186"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content"
+             android:digits="0123456789ABCDEFabcdef"
+             android:inputType="textMultiLine"
+             app:attr_0x7f04044d="true" />
+    </TableRow>
+    <TableRow android:layout_width="fill_parent"
+              android:layout_height="wrap_content">
+      <TextView android:id="@id/textView"
+                android:paddingRight="5.0dp"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/string_0x7f120462"
+                android:paddingEnd="5.0dp"
+                style="@style/style_0x7f130025" />
+      <l.᩻ۤ۟ android:id="@id/editText2"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content"
+             android:digits="0123456789ABCDEFabcdef"
+             android:inputType="textMultiLine"
+             app:attr_0x7f04044d="true" />
+    </TableRow>
+  </TableLayout>
+  <CheckBox android:id="@id/id_0x7f0a00e2"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="@string/string_0x7f120463" />
+  <CheckBox android:id="@id/checkBox2"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="@string/string_0x7f12046f" />
+</LinearLayout>

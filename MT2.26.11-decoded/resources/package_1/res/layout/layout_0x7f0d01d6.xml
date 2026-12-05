@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<CheckBox android:textAppearance="@style/style_0x7f130231"
+          android:textColor="?attr/attr_0x7f0400f3"
+          android:background="?attr/attr_0x7f040151"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="@string/string_0x7f120107"
+          android:textAllCaps="true"
+          style="?attr/attr_0x7f040099" xmlns:android="http://schemas.android.com/apk/res/android" />

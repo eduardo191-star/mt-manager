@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:layout_width="fill_parent"
+              android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <l.ܰ᩻ android:id="@id/id_0x7f0a068a"
+        android:background="?attr/attr_0x7f04011a"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:attr_0x7f040507="@string/string_0x7f120a72" />
+  <CheckBox android:id="@id/checkBox2"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="12.0dp"
+            android:layout_marginTop="12.0dp"
+            android:layout_marginRight="12.0dp"
+            android:text="@string/string_0x7f1203f1" />
+  <CheckBox android:id="@id/id_0x7f0a00e7"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="12.0dp"
+            android:layout_marginRight="12.0dp"
+            android:text="@string/string_0x7f1202f0" />
+  <CheckBox android:id="@id/id_0x7f0a00e8"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="12.0dp"
+            android:layout_marginRight="12.0dp"
+            android:text="@string/string_0x7f1202ff" />
+  <TextView android:textSize="20.0sp"
+            android:textColor="?android:attr/textColorPrimary"
+            android:paddingTop="10.0dp"
+            android:paddingBottom="5.0dp"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="12.0dp"
+            android:layout_marginRight="12.0dp"
+            android:text="@string/string_0x7f120451" />
+  <ScrollView android:layout_width="fill_parent"
+              android:layout_height="fill_parent">
+    <TextView android:paddingLeft="12.0dp"
+              android:paddingRight="12.0dp"
+              android:paddingBottom="12.0dp"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content"
+              android:text="@string/string_0x7f120a77" />
+  </ScrollView>
+</LinearLayout>

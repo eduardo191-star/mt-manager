@@ -1,0 +1,2053 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<resources>
+  <attr name="attr_0x7f040000" formats="reference" />
+  <attr name="attr_0x7f040001" formats="reference" />
+  <attr name="attr_0x7f040002" formats="reference" />
+  <attr name="attr_0x7f040003" formats="dimension">
+    <enum name="id_0x7f0a06eb" value="0" />
+  </attr>
+  <attr name="attr_0x7f040004" formats="reference" />
+  <attr name="attr_0x7f040005" formats="reference" />
+  <attr name="attr_0x7f040006" formats="reference" />
+  <attr name="attr_0x7f040007" formats="reference" />
+  <attr name="attr_0x7f040008" formats="reference" />
+  <attr name="attr_0x7f040009" formats="reference" />
+  <attr name="attr_0x7f04000a" formats="reference" />
+  <attr name="attr_0x7f04000b" formats="reference" />
+  <attr name="attr_0x7f04000c" formats="reference" />
+  <attr name="attr_0x7f04000d" formats="reference" />
+  <attr name="attr_0x7f04000e" formats="reference" />
+  <attr name="attr_0x7f04000f" formats="reference|color" />
+  <attr name="attr_0x7f040010" formats="reference" />
+  <attr name="attr_0x7f040011" formats="reference" />
+  <attr name="attr_0x7f040012" formats="string" />
+  <attr name="attr_0x7f040013" formats="reference" />
+  <attr name="attr_0x7f040014" formats="reference" />
+  <attr name="attr_0x7f040015" formats="reference" />
+  <attr name="attr_0x7f040016" formats="reference" />
+  <attr name="attr_0x7f040017" formats="reference" />
+  <attr name="attr_0x7f040018" formats="reference" />
+  <attr name="attr_0x7f040019" formats="reference" />
+  <attr name="attr_0x7f04001a" formats="reference" />
+  <attr name="attr_0x7f04001b" formats="reference" />
+  <attr name="attr_0x7f04001c" formats="reference" />
+  <attr name="attr_0x7f04001d" formats="reference" />
+  <attr name="attr_0x7f04001e" formats="reference" />
+  <attr name="attr_0x7f04001f" formats="reference" />
+  <attr name="attr_0x7f040020" formats="reference" />
+  <attr name="attr_0x7f040021" formats="string" />
+  <attr name="attr_0x7f040022" formats="float" />
+  <attr name="attr_0x7f040023" formats="string" />
+  <attr name="attr_0x7f040024" formats="dimension" />
+  <attr name="attr_0x7f040025" formats="string" />
+  <attr name="attr_0x7f040026" formats="reference" />
+  <attr name="attr_0x7f040027" formats="string" />
+  <attr name="attr_0x7f040028" formats="color" />
+  <attr name="attr_0x7f040029" formats="dimension" />
+  <attr name="attr_0x7f04002a" formats="bool" />
+  <attr name="attr_0x7f04002b" formats="bool" />
+  <attr name="attr_0x7f04002c" formats="reference" />
+  <attr name="attr_0x7f04002d" formats="bool" />
+  <attr name="attr_0x7f04002e" formats="reference" />
+  <attr name="attr_0x7f04002f" formats="reference" />
+  <attr name="attr_0x7f040030" formats="bool" />
+  <attr name="attr_0x7f040031" formats="bool" />
+  <attr name="attr_0x7f040032" formats="bool" />
+  <attr name="attr_0x7f040033" formats="bool" />
+  <attr name="attr_0x7f040034" formats="float" />
+  <attr name="attr_0x7f040035">
+    <flag name="id_0x7f0a0005" value="0x00010000" />
+    <flag name="id_0x7f0a0003" value="0x00001000" />
+    <flag name="id_0x7f0a0000" value="0x00000002" />
+    <flag name="id_0x7f0a0007" value="0x00000001" />
+    <flag name="id_0x7f0a000b" value="0x00000004" />
+    <flag name="id_0x7f0a0004" value="0x00000008" />
+  </attr>
+  <attr name="attr_0x7f040036" formats="reference" />
+  <attr name="attr_0x7f040037" formats="bool" />
+  <attr name="attr_0x7f040038" formats="bool" />
+  <attr name="attr_0x7f040039" formats="bool" />
+  <attr name="attr_0x7f04003a" formats="reference" />
+  <attr name="attr_0x7f04003b">
+    <enum name="id_0x7f0a0580" value="0" />
+    <enum name="id_0x7f0a01ec" value="1" />
+  </attr>
+  <attr name="attr_0x7f04003c" formats="bool" />
+  <attr name="attr_0x7f04003d" formats="reference" />
+  <attr name="attr_0x7f04003e" formats="bool" />
+  <attr name="attr_0x7f04003f">
+    <enum name="id_0x7f0a05b6" value="0" />
+    <enum name="id_0x7f0a05b4" value="1" />
+    <enum name="id_0x7f0a0212" value="2" />
+  </attr>
+  <attr name="attr_0x7f040040" formats="dimension" />
+  <attr name="attr_0x7f040041" formats="dimension" />
+  <attr name="attr_0x7f040042">
+    <enum name="id_0x7f0a042f" value="0" />
+    <enum name="id_0x7f0a0209" value="1" />
+    <enum name="id_0x7f0a0200" value="2" />
+  </attr>
+  <attr name="attr_0x7f040043" formats="string" />
+  <attr name="attr_0x7f040044" formats="bool" />
+  <attr name="attr_0x7f040045" formats="reference" />
+  <attr name="attr_0x7f040046" formats="bool" />
+  <attr name="attr_0x7f040047" formats="dimension" />
+  <attr name="attr_0x7f040048" formats="dimension" />
+  <attr name="attr_0x7f040049" formats="reference" />
+  <attr name="attr_0x7f04004a" formats="dimension" />
+  <attr name="attr_0x7f04004b">
+    <enum name="id_0x7f0a0428" value="0" />
+    <enum name="id_0x7f0a06ae" value="1" />
+  </attr>
+  <attr name="attr_0x7f04004c">
+    <enum name="id_0x7f0a0428" value="0" />
+    <enum name="id_0x7f0a02cf" value="1" />
+    <enum name="id_0x7f0a02ce" value="2" />
+    <enum name="id_0x7f0a0070" value="3" />
+    <enum name="id_0x7f0a006f" value="4" />
+  </attr>
+  <attr name="attr_0x7f04004d" formats="bool" />
+  <attr name="attr_0x7f04004e" formats="bool" />
+  <attr name="attr_0x7f04004f" formats="reference" />
+  <attr name="attr_0x7f040050" formats="color" />
+  <attr name="attr_0x7f040051" formats="dimension" />
+  <attr name="attr_0x7f040052" formats="dimension" />
+  <attr name="attr_0x7f040053" formats="dimension" />
+  <attr name="attr_0x7f040054" formats="dimension" />
+  <attr name="attr_0x7f040055" formats="float" />
+  <attr name="attr_0x7f040056" formats="reference|color" />
+  <attr name="attr_0x7f040057" formats="reference|color" />
+  <attr name="attr_0x7f040058" formats="color" />
+  <attr name="attr_0x7f040059">
+    <enum name="id_0x7f0a05b1" value="3" />
+    <enum name="id_0x7f0a05b0" value="5" />
+    <enum name="id_0x7f0a05af" value="9" />
+    <enum name="id_0x7f0a0416" value="14" />
+    <enum name="id_0x7f0a0517" value="15" />
+    <enum name="id_0x7f0a005a" value="16" />
+  </attr>
+  <attr name="attr_0x7f04005a">
+    <enum name="id_0x7f0a000c" value="8388661" />
+    <enum name="id_0x7f0a000d" value="8388659" />
+    <enum name="id_0x7f0a0001" value="8388693" />
+    <enum name="id_0x7f0a0002" value="8388691" />
+  </attr>
+  <attr name="attr_0x7f04005b" formats="dimension" />
+  <attr name="attr_0x7f04005c" formats="dimension" />
+  <attr name="attr_0x7f04005d" formats="reference" />
+  <attr name="attr_0x7f04005e" formats="reference" />
+  <attr name="attr_0x7f04005f" formats="reference" />
+  <attr name="attr_0x7f040060" formats="string" />
+  <attr name="attr_0x7f040061" formats="reference" />
+  <attr name="attr_0x7f040062" formats="color" />
+  <attr name="attr_0x7f040063" formats="dimension" />
+  <attr name="attr_0x7f040064" formats="dimension" />
+  <attr name="attr_0x7f040065" formats="dimension" />
+  <attr name="attr_0x7f040066" formats="dimension" />
+  <attr name="attr_0x7f040067" formats="dimension" />
+  <attr name="attr_0x7f040068" formats="reference" />
+  <attr name="attr_0x7f040069" formats="reference" />
+  <attr name="attr_0x7f04006a" formats="dimension" />
+  <attr name="attr_0x7f04006b" formats="dimension" />
+  <attr name="attr_0x7f04006c">
+    <enum name="id_0x7f0a00d6" value="0" />
+    <enum name="id_0x7f0a0099" value="1" />
+  </attr>
+  <attr name="attr_0x7f04006d" formats="dimension" />
+  <attr name="attr_0x7f04006e" formats="bool" />
+  <attr name="attr_0x7f04006f">
+    <enum name="id_0x7f0a02f0" value="0" />
+    <enum name="id_0x7f0a0508" value="1" />
+    <enum name="id_0x7f0a068d" value="2" />
+    <enum name="id_0x7f0a0099" value="3" />
+    <enum name="id_0x7f0a05b3" value="5" />
+    <enum name="id_0x7f0a01a3" value="6" />
+  </attr>
+  <attr name="attr_0x7f040070" formats="dimension" />
+  <attr name="attr_0x7f040071" formats="bool" />
+  <attr name="attr_0x7f040072" formats="bool" />
+  <attr name="attr_0x7f040073" formats="bool" />
+  <attr name="attr_0x7f040074" formats="reference|dimension" />
+  <attr name="attr_0x7f040075" formats="bool" />
+  <attr name="attr_0x7f040076" formats="reference|float" />
+  <attr name="attr_0x7f040077" formats="bool" />
+  <attr name="attr_0x7f040078" formats="dimension" />
+  <attr name="attr_0x7f040079" formats="dimension">
+    <enum name="id_0x7f0a0084" value="-1" />
+  </attr>
+  <attr name="attr_0x7f04007a">
+    <flag name="id_0x7f0a0475" value="0x00000001" />
+    <flag name="id_0x7f0a020d" value="0x00000002" />
+    <flag name="id_0x7f0a0275" value="0x00000004" />
+    <flag name="id_0x7f0a057e" value="0x00000008" />
+    <flag name="id_0x7f0a006b" value="-1" />
+    <flag name="id_0x7f0a0428" value="0" />
+  </attr>
+  <attr name="attr_0x7f04007b" formats="dimension" />
+  <attr name="attr_0x7f04007c" formats="bool" />
+  <attr name="attr_0x7f04007d" formats="dimension" />
+  <attr name="attr_0x7f04007e" formats="reference" />
+  <attr name="attr_0x7f04007f" formats="reference" />
+  <attr name="attr_0x7f040080" formats="color" />
+  <attr name="attr_0x7f040081" formats="color" />
+  <attr name="attr_0x7f040082" formats="dimension" />
+  <attr name="attr_0x7f040083" formats="color" />
+  <attr name="attr_0x7f040084" formats="bool" />
+  <attr name="attr_0x7f040085" formats="color" />
+  <attr name="attr_0x7f040086" formats="reference" />
+  <attr name="attr_0x7f040087" formats="reference" />
+  <attr name="attr_0x7f040088" formats="reference" />
+  <attr name="attr_0x7f040089" formats="reference" />
+  <attr name="attr_0x7f04008a" formats="color" />
+  <attr name="attr_0x7f04008b">
+    <enum name="id_0x7f0a0428" value="0" />
+    <enum name="id_0x7f0a0203" value="1" />
+    <enum name="id_0x7f0a045d" value="2" />
+  </attr>
+  <attr name="attr_0x7f04008c" formats="dimension" />
+  <attr name="attr_0x7f04008d" formats="dimension" />
+  <attr name="attr_0x7f04008e" formats="dimension" />
+  <attr name="attr_0x7f04008f" formats="dimension" />
+  <attr name="attr_0x7f040090" formats="dimension" />
+  <attr name="attr_0x7f040091" formats="color" />
+  <attr name="attr_0x7f040092" formats="color" />
+  <attr name="attr_0x7f040093" formats="dimension" />
+  <attr name="attr_0x7f040094" formats="dimension" />
+  <attr name="attr_0x7f040095" formats="float" />
+  <attr name="attr_0x7f040096" formats="color" />
+  <attr name="attr_0x7f040097" formats="reference" />
+  <attr name="attr_0x7f040098" formats="reference" />
+  <attr name="attr_0x7f040099" formats="reference" />
+  <attr name="attr_0x7f04009a" formats="reference" />
+  <attr name="attr_0x7f04009b" formats="reference" />
+  <attr name="attr_0x7f04009c" formats="reference" />
+  <attr name="attr_0x7f04009d">
+    <flag name="id_0x7f0a00db" value="0x00000010" />
+    <flag name="id_0x7f0a068d" value="0x00000030" />
+    <flag name="id_0x7f0a0099" value="0x00000050" />
+  </attr>
+  <attr name="attr_0x7f04009e" formats="reference" />
+  <attr name="attr_0x7f04009f" formats="dimension" />
+  <attr name="attr_0x7f0400a0" formats="reference|color" />
+  <attr name="attr_0x7f0400a1">
+    <enum name="id_0x7f0a05b1" value="3" />
+    <enum name="id_0x7f0a05b0" value="5" />
+    <enum name="id_0x7f0a05af" value="9" />
+    <enum name="id_0x7f0a0416" value="14" />
+    <enum name="id_0x7f0a0517" value="15" />
+    <enum name="id_0x7f0a005a" value="16" />
+  </attr>
+  <attr name="attr_0x7f0400a2" formats="reference" />
+  <attr name="attr_0x7f0400a3" formats="reference" />
+  <attr name="attr_0x7f0400a4" formats="reference" />
+  <attr name="attr_0x7f0400a5" formats="color" />
+  <attr name="attr_0x7f0400a6">
+    <enum name="id_0x7f0a05b1" value="3" />
+    <enum name="id_0x7f0a05b0" value="5" />
+    <enum name="id_0x7f0a05af" value="9" />
+    <enum name="id_0x7f0a0416" value="14" />
+    <enum name="id_0x7f0a0517" value="15" />
+    <enum name="id_0x7f0a005a" value="16" />
+  </attr>
+  <attr name="attr_0x7f0400a7" formats="color" />
+  <attr name="attr_0x7f0400a8" formats="dimension" />
+  <attr name="attr_0x7f0400a9" formats="dimension" />
+  <attr name="attr_0x7f0400aa" formats="color" />
+  <attr name="attr_0x7f0400ab" formats="dimension" />
+  <attr name="attr_0x7f0400ac" formats="bool" />
+  <attr name="attr_0x7f0400ad" formats="bool" />
+  <attr name="attr_0x7f0400ae" formats="reference" />
+  <attr name="attr_0x7f0400af">
+    <enum name="id_0x7f0a05b3" value="0" />
+    <enum name="id_0x7f0a00d6" value="1" />
+  </attr>
+  <attr name="attr_0x7f0400b0" formats="bool" />
+  <attr name="attr_0x7f0400b1" formats="bool" />
+  <attr name="attr_0x7f0400b2" formats="reference" />
+  <attr name="attr_0x7f0400b3" formats="reference" />
+  <attr name="attr_0x7f0400b4" formats="color" />
+  <attr name="attr_0x7f0400b5">
+    <enum name="id_0x7f0a05b1" value="3" />
+    <enum name="id_0x7f0a05b0" value="5" />
+    <enum name="id_0x7f0a05af" value="9" />
+    <enum name="id_0x7f0a0416" value="14" />
+    <enum name="id_0x7f0a0517" value="15" />
+    <enum name="id_0x7f0a005a" value="16" />
+  </attr>
+  <attr name="attr_0x7f0400b6" formats="reference" />
+  <attr name="attr_0x7f0400b7" formats="bool" />
+  <attr name="attr_0x7f0400b8" formats="reference" />
+  <attr name="attr_0x7f0400b9" formats="reference" />
+  <attr name="attr_0x7f0400ba" formats="reference" />
+  <attr name="attr_0x7f0400bb" formats="bool" />
+  <attr name="attr_0x7f0400bc">
+    <enum name="id_0x7f0a000c" value="8388661" />
+    <enum name="id_0x7f0a000d" value="8388659" />
+    <enum name="id_0x7f0a0001" value="8388693" />
+    <enum name="id_0x7f0a0002" value="8388691" />
+  </attr>
+  <attr name="attr_0x7f0400bd" formats="dimension" />
+  <attr name="attr_0x7f0400be" formats="dimension" />
+  <attr name="attr_0x7f0400bf" formats="color" />
+  <attr name="attr_0x7f0400c0" formats="bool" />
+  <attr name="attr_0x7f0400c1">
+    <enum name="id_0x7f0a06aa" value="0" />
+    <enum name="id_0x7f0a0102" value="1" />
+    <enum name="id_0x7f0a02aa" value="2" />
+  </attr>
+  <attr name="attr_0x7f0400c2" formats="reference" />
+  <attr name="attr_0x7f0400c3" formats="color" />
+  <attr name="attr_0x7f0400c4" formats="dimension" />
+  <attr name="attr_0x7f0400c5" formats="dimension" />
+  <attr name="attr_0x7f0400c6" formats="reference" />
+  <attr name="attr_0x7f0400c7" formats="reference" />
+  <attr name="attr_0x7f0400c8" formats="bool" />
+  <attr name="attr_0x7f0400c9" formats="dimension" />
+  <attr name="attr_0x7f0400ca" formats="color" />
+  <attr name="attr_0x7f0400cb" formats="bool" />
+  <attr name="attr_0x7f0400cc" formats="dimension" />
+  <attr name="attr_0x7f0400cd" formats="dimension" />
+  <attr name="attr_0x7f0400ce" formats="dimension" />
+  <attr name="attr_0x7f0400cf" formats="dimension" />
+  <attr name="attr_0x7f0400d0" formats="dimension" />
+  <attr name="attr_0x7f0400d1" formats="reference" />
+  <attr name="attr_0x7f0400d2" formats="dimension" />
+  <attr name="attr_0x7f0400d3" formats="color" />
+  <attr name="attr_0x7f0400d4" formats="dimension" />
+  <attr name="attr_0x7f0400d5" formats="reference" />
+  <attr name="attr_0x7f0400d6" formats="color" />
+  <attr name="attr_0x7f0400d7" formats="dimension" />
+  <attr name="attr_0x7f0400d8" formats="reference" />
+  <attr name="attr_0x7f0400d9" formats="bool" />
+  <attr name="attr_0x7f0400da">
+    <flag name="id_0x7f0a0689" value="0x00000011" />
+    <flag name="id_0x7f0a0695" value="0x00000001" />
+    <flag name="id_0x7f0a0696" value="0x00000010" />
+    <flag name="id_0x7f0a02ce" value="0x00000100" />
+    <flag name="id_0x7f0a02cf" value="0x00001000" />
+  </attr>
+  <attr name="attr_0x7f0400db" formats="color" />
+  <attr name="attr_0x7f0400dc" formats="color" />
+  <attr name="attr_0x7f0400dd" formats="reference" />
+  <attr name="attr_0x7f0400de" formats="color" />
+  <attr name="attr_0x7f0400df" formats="reference" />
+  <attr name="attr_0x7f0400e0" formats="bool" />
+  <attr name="attr_0x7f0400e1" formats="dimension" />
+  <attr name="attr_0x7f0400e2" formats="dimension" />
+  <attr name="attr_0x7f0400e3" formats="dimension" />
+  <attr name="attr_0x7f0400e4" formats="color" />
+  <attr name="attr_0x7f0400e5" formats="bool" />
+  <attr name="attr_0x7f0400e6" formats="reference" />
+  <attr name="attr_0x7f0400e7" formats="string" />
+  <attr name="attr_0x7f0400e8" formats="reference" />
+  <attr name="attr_0x7f0400e9" formats="dimension" />
+  <attr name="attr_0x7f0400ea">
+    <flag name="id_0x7f0a068d" value="0x00000030" />
+    <flag name="id_0x7f0a0099" value="0x00000050" />
+    <flag name="id_0x7f0a02f0" value="0x00000003" />
+    <flag name="id_0x7f0a0508" value="0x00000005" />
+    <flag name="id_0x7f0a00db" value="0x00000010" />
+    <flag name="id_0x7f0a0202" value="0x00000070" />
+    <flag name="id_0x7f0a00da" value="0x00000001" />
+    <flag name="id_0x7f0a00d6" value="0x00000011" />
+    <flag name="id_0x7f0a05b3" value="0x00800003" />
+    <flag name="id_0x7f0a01a3" value="0x00800005" />
+  </attr>
+  <attr name="attr_0x7f0400eb" formats="reference" />
+  <attr name="attr_0x7f0400ec" formats="reference|color" />
+  <attr name="attr_0x7f0400ed" formats="reference" />
+  <attr name="attr_0x7f0400ee" formats="reference" />
+  <attr name="attr_0x7f0400ef" formats="reference" />
+  <attr name="attr_0x7f0400f0" formats="reference" />
+  <attr name="attr_0x7f0400f1" formats="reference" />
+  <attr name="attr_0x7f0400f2" formats="color" />
+  <attr name="attr_0x7f0400f3" formats="color" />
+  <attr name="attr_0x7f0400f4" formats="color" />
+  <attr name="attr_0x7f0400f5" formats="color" />
+  <attr name="attr_0x7f0400f6" formats="color" />
+  <attr name="attr_0x7f0400f7" formats="color" />
+  <attr name="attr_0x7f0400f8" formats="color" />
+  <attr name="attr_0x7f0400f9" formats="color" />
+  <attr name="attr_0x7f0400fa" formats="color" />
+  <attr name="attr_0x7f0400fb" formats="color" />
+  <attr name="attr_0x7f0400fc" formats="color" />
+  <attr name="attr_0x7f0400fd" formats="color" />
+  <attr name="attr_0x7f0400fe" formats="color" />
+  <attr name="attr_0x7f0400ff" formats="reference|color" />
+  <attr name="attr_0x7f040100" formats="color" />
+  <attr name="attr_0x7f040101" formats="color" />
+  <attr name="attr_0x7f040102" formats="color" />
+  <attr name="attr_0x7f040103" formats="reference|string|integer|bool|color|float|dimension|fraction" />
+  <attr name="attr_0x7f040104" formats="color" />
+  <attr name="attr_0x7f040105" formats="color" />
+  <attr name="attr_0x7f040106" formats="color" />
+  <attr name="attr_0x7f040107" formats="color" />
+  <attr name="attr_0x7f040108" formats="color" />
+  <attr name="attr_0x7f040109" formats="color" />
+  <attr name="attr_0x7f04010a" formats="color" />
+  <attr name="attr_0x7f04010b" formats="color" />
+  <attr name="attr_0x7f04010c" formats="color" />
+  <attr name="attr_0x7f04010d" formats="color" />
+  <attr name="attr_0x7f04010e" formats="color" />
+  <attr name="attr_0x7f04010f" formats="color" />
+  <attr name="attr_0x7f040110" formats="color" />
+  <attr name="attr_0x7f040111" formats="color" />
+  <attr name="attr_0x7f040112" formats="color" />
+  <attr name="attr_0x7f040113" formats="color" />
+  <attr name="attr_0x7f040114" formats="color" />
+  <attr name="attr_0x7f040115" formats="color" />
+  <attr name="attr_0x7f040116" formats="color" />
+  <attr name="attr_0x7f040117" formats="color" />
+  <attr name="attr_0x7f040118" formats="color" />
+  <attr name="attr_0x7f040119" formats="color" />
+  <attr name="attr_0x7f04011a" formats="color" />
+  <attr name="attr_0x7f04011b" formats="color" />
+  <attr name="attr_0x7f04011c" formats="color" />
+  <attr name="attr_0x7f04011d" formats="color" />
+  <attr name="attr_0x7f04011e" formats="color" />
+  <attr name="attr_0x7f04011f" formats="color" />
+  <attr name="attr_0x7f040120" formats="color" />
+  <attr name="attr_0x7f040121" formats="color" />
+  <attr name="attr_0x7f040122" formats="color" />
+  <attr name="attr_0x7f040123" formats="color" />
+  <attr name="attr_0x7f040124" formats="color" />
+  <attr name="attr_0x7f040125" formats="color" />
+  <attr name="attr_0x7f040126" formats="color" />
+  <attr name="attr_0x7f040127" formats="color" />
+  <attr name="attr_0x7f040128" formats="color" />
+  <attr name="attr_0x7f040129" formats="color" />
+  <attr name="attr_0x7f04012a" formats="color" />
+  <attr name="attr_0x7f04012b" formats="color" />
+  <attr name="attr_0x7f04012c" formats="color" />
+  <attr name="attr_0x7f04012d" formats="color" />
+  <attr name="attr_0x7f04012e" formats="color" />
+  <attr name="attr_0x7f04012f" formats="color" />
+  <attr name="attr_0x7f040130" formats="color" />
+  <attr name="attr_0x7f040131" formats="color" />
+  <attr name="attr_0x7f040132" formats="color" />
+  <attr name="attr_0x7f040133" formats="color" />
+  <attr name="attr_0x7f040134" formats="color" />
+  <attr name="attr_0x7f040135" formats="color" />
+  <attr name="attr_0x7f040136" formats="color" />
+  <attr name="attr_0x7f040137" formats="integer" />
+  <attr name="attr_0x7f040138" formats="reference" />
+  <attr name="attr_0x7f040139" formats="bool" />
+  <attr name="attr_0x7f04013a" formats="reference" />
+  <attr name="attr_0x7f04013b" formats="reference" />
+  <attr name="attr_0x7f04013c" formats="reference" />
+  <attr name="attr_0x7f04013d" formats="string" />
+  <attr name="attr_0x7f04013e" formats="string" />
+  <attr name="attr_0x7f04013f" formats="reference" />
+  <attr name="attr_0x7f040140" formats="reference" />
+  <attr name="attr_0x7f040141" formats="string" />
+  <attr name="attr_0x7f040142" formats="dimension" />
+  <attr name="attr_0x7f040143" formats="dimension" />
+  <attr name="attr_0x7f040144" formats="dimension" />
+  <attr name="attr_0x7f040145" formats="dimension" />
+  <attr name="attr_0x7f040146" formats="dimension" />
+  <attr name="attr_0x7f040147" formats="dimension" />
+  <attr name="attr_0x7f040148" formats="dimension" />
+  <attr name="attr_0x7f040149" formats="dimension" />
+  <attr name="attr_0x7f04014a" formats="dimension" />
+  <attr name="attr_0x7f04014b" formats="dimension" />
+  <attr name="attr_0x7f04014c" formats="dimension" />
+  <attr name="attr_0x7f04014d" formats="dimension" />
+  <attr name="attr_0x7f04014e" formats="dimension" />
+  <attr name="attr_0x7f04014f" formats="color" />
+  <attr name="attr_0x7f040150" formats="float" />
+  <attr name="attr_0x7f040151" formats="reference" />
+  <attr name="attr_0x7f040152" formats="reference" />
+  <attr name="attr_0x7f040153" formats="reference" />
+  <attr name="attr_0x7f040154" formats="reference" />
+  <attr name="attr_0x7f040155">
+    <enum name="id_0x7f0a050f" value="0" />
+    <enum name="id_0x7f0a013b" value="1" />
+  </attr>
+  <attr name="attr_0x7f040156">
+    <enum name="id_0x7f0a050f" value="0" />
+    <enum name="id_0x7f0a013b" value="1" />
+  </attr>
+  <attr name="attr_0x7f040157">
+    <enum name="id_0x7f0a050f" value="0" />
+    <enum name="id_0x7f0a013b" value="1" />
+  </attr>
+  <attr name="attr_0x7f040158">
+    <enum name="id_0x7f0a050f" value="0" />
+    <enum name="id_0x7f0a013b" value="1" />
+  </attr>
+  <attr name="attr_0x7f040159">
+    <enum name="id_0x7f0a050f" value="0" />
+    <enum name="id_0x7f0a013b" value="1" />
+  </attr>
+  <attr name="attr_0x7f04015a" formats="dimension" />
+  <attr name="attr_0x7f04015b" formats="dimension|fraction" />
+  <attr name="attr_0x7f04015c" formats="dimension|fraction" />
+  <attr name="attr_0x7f04015d" formats="dimension|fraction" />
+  <attr name="attr_0x7f04015e" formats="dimension|fraction" />
+  <attr name="attr_0x7f04015f" formats="dimension|fraction" />
+  <attr name="attr_0x7f040160" formats="bool" />
+  <attr name="attr_0x7f040161" formats="integer" />
+  <attr name="attr_0x7f040162" formats="reference" />
+  <attr name="attr_0x7f040163" formats="reference" />
+  <attr name="attr_0x7f040164" formats="reference" />
+  <attr name="attr_0x7f040165" formats="reference" />
+  <attr name="attr_0x7f040166" formats="float" />
+  <attr name="attr_0x7f040167" formats="reference" />
+  <attr name="attr_0x7f040168" formats="color" />
+  <attr name="attr_0x7f040169" formats="color" />
+  <attr name="attr_0x7f04016a">
+    <enum name="id_0x7f0a05a9" value="0" />
+    <enum name="id_0x7f0a02f9" value="1" />
+  </attr>
+  <attr name="attr_0x7f04016b" formats="bool" />
+  <attr name="attr_0x7f04016c" formats="color" />
+  <attr name="attr_0x7f04016d" formats="color" />
+  <attr name="attr_0x7f04016e" formats="dimension" />
+  <attr name="attr_0x7f04016f" formats="float" />
+  <attr name="attr_0x7f040170" formats="integer" />
+  <attr name="attr_0x7f040171" formats="reference" />
+  <attr name="attr_0x7f040172" formats="dimension" />
+  <attr name="attr_0x7f040173" formats="string" />
+  <attr name="attr_0x7f040174" formats="float" />
+  <attr name="attr_0x7f040175" formats="reference" />
+  <attr name="attr_0x7f040176" formats="reference" />
+  <attr name="attr_0x7f040177" formats="reference" />
+  <attr name="attr_0x7f040178" formats="reference" />
+  <attr name="attr_0x7f040179" formats="integer" />
+  <attr name="attr_0x7f04017a" formats="bool" />
+  <attr name="attr_0x7f04017b" formats="string" />
+  <attr name="attr_0x7f04017c" formats="bool" />
+  <attr name="attr_0x7f04017d" formats="reference" />
+  <attr name="attr_0x7f04017e" formats="string" />
+  <attr name="attr_0x7f04017f" formats="reference|string|integer|bool|float" />
+  <attr name="attr_0x7f040180" formats="reference" />
+  <attr name="attr_0x7f040181" formats="float" />
+  <attr name="attr_0x7f040182" formats="float" />
+  <attr name="attr_0x7f040183" formats="string" />
+  <attr name="attr_0x7f040184" formats="reference" />
+  <attr name="attr_0x7f040185" formats="dimension" />
+  <attr name="attr_0x7f040186" formats="reference" />
+  <attr name="attr_0x7f040187" formats="reference" />
+  <attr name="attr_0x7f040188" formats="string" />
+  <attr name="attr_0x7f040189" formats="reference" />
+  <attr name="attr_0x7f04018a" formats="dimension" />
+  <attr name="attr_0x7f04018b" formats="reference" />
+  <attr name="attr_0x7f04018c" formats="string" />
+  <attr name="attr_0x7f04018d" formats="bool" />
+  <attr name="attr_0x7f04018e">
+    <flag name="id_0x7f0a0428" value="0" />
+    <flag name="id_0x7f0a06bd" value="0x00000001" />
+    <flag name="id_0x7f0a0570" value="0x00000002" />
+    <flag name="id_0x7f0a027b" value="0x00000004" />
+    <flag name="id_0x7f0a0571" value="0x00000008" />
+    <flag name="id_0x7f0a056f" value="0x00000010" />
+    <flag name="id_0x7f0a0157" value="0x00000020" />
+  </attr>
+  <attr name="attr_0x7f04018f" formats="reference" />
+  <attr name="attr_0x7f040190" formats="reference|color" />
+  <attr name="attr_0x7f040191" formats="reference" />
+  <attr name="attr_0x7f040192" formats="dimension" />
+  <attr name="attr_0x7f040193" formats="dimension" />
+  <attr name="attr_0x7f040194" formats="dimension" />
+  <attr name="attr_0x7f040195" formats="dimension" />
+  <attr name="attr_0x7f040196" formats="reference" />
+  <attr name="attr_0x7f040197" formats="bool" />
+  <attr name="attr_0x7f040198" formats="color" />
+  <attr name="attr_0x7f040199" formats="dimension" />
+  <attr name="attr_0x7f04019a" formats="dimension" />
+  <attr name="attr_0x7f04019b" formats="dimension" />
+  <attr name="attr_0x7f04019c" formats="dimension" />
+  <attr name="attr_0x7f04019d" formats="color" />
+  <attr name="attr_0x7f04019e" formats="dimension" />
+  <attr name="attr_0x7f04019f" formats="float" />
+  <attr name="attr_0x7f0401a0">
+    <enum name="id_0x7f0a0172" value="0" />
+    <enum name="id_0x7f0a016d" value="1" />
+    <enum name="id_0x7f0a016f" value="2" />
+    <enum name="id_0x7f0a0170" value="3" />
+    <enum name="id_0x7f0a0171" value="4" />
+    <enum name="id_0x7f0a016e" value="5" />
+  </attr>
+  <attr name="attr_0x7f0401a1" formats="float" />
+  <attr name="attr_0x7f0401a2" formats="float" />
+  <attr name="attr_0x7f0401a3">
+    <enum name="id_0x7f0a0428" value="0" />
+    <enum name="id_0x7f0a0470" value="1" />
+    <enum name="id_0x7f0a0473" value="2" />
+    <enum name="id_0x7f0a0144" value="3" />
+    <enum name="id_0x7f0a007d" value="4" />
+    <enum name="id_0x7f0a04d4" value="5" />
+  </attr>
+  <attr name="attr_0x7f0401a4" formats="reference" />
+  <attr name="attr_0x7f0401a5" formats="reference" />
+  <attr name="attr_0x7f0401a6" formats="reference" />
+  <attr name="attr_0x7f0401a7" formats="reference" />
+  <attr name="attr_0x7f0401a8" formats="dimension" />
+  <attr name="attr_0x7f0401a9" formats="reference" />
+  <attr name="attr_0x7f0401aa" formats="color" />
+  <attr name="attr_0x7f0401ab">
+    <enum name="id_0x7f0a05b1" value="3" />
+    <enum name="id_0x7f0a05b0" value="5" />
+    <enum name="id_0x7f0a05af" value="9" />
+    <enum name="id_0x7f0a0416" value="14" />
+    <enum name="id_0x7f0a0517" value="15" />
+    <enum name="id_0x7f0a005a" value="16" />
+  </attr>
+  <attr name="attr_0x7f0401ac" formats="reference" />
+  <attr name="attr_0x7f0401ad" formats="reference" />
+  <attr name="attr_0x7f0401ae" formats="dimension" />
+  <attr name="attr_0x7f0401af" formats="reference" />
+  <attr name="attr_0x7f0401b0" formats="color" />
+  <attr name="attr_0x7f0401b1" formats="reference" />
+  <attr name="attr_0x7f0401b2" formats="dimension" />
+  <attr name="attr_0x7f0401b3" formats="reference" />
+  <attr name="attr_0x7f0401b4" formats="integer" />
+  <attr name="attr_0x7f0401b5" formats="reference" />
+  <attr name="attr_0x7f0401b6" formats="reference" />
+  <attr name="attr_0x7f0401b7" formats="reference|color" />
+  <attr name="attr_0x7f0401b8" formats="reference" />
+  <attr name="attr_0x7f0401b9" formats="reference" />
+  <attr name="attr_0x7f0401ba" formats="dimension" />
+  <attr name="attr_0x7f0401bb" formats="color" />
+  <attr name="attr_0x7f0401bc" formats="color" />
+  <attr name="attr_0x7f0401bd" formats="bool" />
+  <attr name="attr_0x7f0401be" formats="bool" />
+  <attr name="attr_0x7f0401bf" formats="bool" />
+  <attr name="attr_0x7f0401c0" formats="bool" />
+  <attr name="attr_0x7f0401c1" formats="bool" />
+  <attr name="attr_0x7f0401c2" formats="bool" />
+  <attr name="attr_0x7f0401c3" formats="string" />
+  <attr name="attr_0x7f0401c4" formats="reference" />
+  <attr name="attr_0x7f0401c5" formats="dimension" />
+  <attr name="attr_0x7f0401c6">
+    <enum name="id_0x7f0a0129" value="-1" />
+    <enum name="id_0x7f0a0428" value="0" />
+    <enum name="id_0x7f0a046e" value="1" />
+    <enum name="id_0x7f0a0106" value="2" />
+    <enum name="id_0x7f0a017e" value="3" />
+  </attr>
+  <attr name="attr_0x7f0401c7">
+    <enum name="id_0x7f0a020e" value="0" />
+    <enum name="id_0x7f0a020c" value="1" />
+    <enum name="id_0x7f0a020a" value="2" />
+    <enum name="id_0x7f0a020b" value="3" />
+    <enum name="id_0x7f0a00d6" value="4" />
+    <enum name="id_0x7f0a00d7" value="5" />
+    <enum name="id_0x7f0a00d9" value="6" />
+  </attr>
+  <attr name="attr_0x7f0401c8" formats="color" />
+  <attr name="attr_0x7f0401c9">
+    <enum name="id_0x7f0a05b1" value="3" />
+    <enum name="id_0x7f0a05b0" value="5" />
+    <enum name="id_0x7f0a05af" value="9" />
+    <enum name="id_0x7f0a0416" value="14" />
+    <enum name="id_0x7f0a0517" value="15" />
+  </attr>
+  <attr name="attr_0x7f0401ca" formats="bool" />
+  <attr name="attr_0x7f0401cb" formats="bool" />
+  <attr name="attr_0x7f0401cc" formats="bool" />
+  <attr name="attr_0x7f0401cd" formats="reference" />
+  <attr name="attr_0x7f0401ce" formats="reference" />
+  <attr name="attr_0x7f0401cf" formats="string" />
+  <attr name="attr_0x7f0401d0" formats="integer" />
+  <attr name="attr_0x7f0401d1" formats="string" />
+  <attr name="attr_0x7f0401d2" formats="bool" />
+  <attr name="attr_0x7f0401d3" formats="reference" />
+  <attr name="attr_0x7f0401d4" formats="reference" />
+  <attr name="attr_0x7f0401d5">
+    <enum name="id_0x7f0a05b1" value="3" />
+    <enum name="id_0x7f0a05b0" value="5" />
+    <enum name="id_0x7f0a05af" value="9" />
+    <enum name="id_0x7f0a0416" value="14" />
+    <enum name="id_0x7f0a0517" value="15" />
+  </attr>
+  <attr name="attr_0x7f0401d6" formats="bool" />
+  <attr name="attr_0x7f0401d7" formats="reference" />
+  <attr name="attr_0x7f0401d8" formats="color" />
+  <attr name="attr_0x7f0401d9" formats="reference" />
+  <attr name="attr_0x7f0401da" formats="bool" />
+  <attr name="attr_0x7f0401db" formats="bool" />
+  <attr name="attr_0x7f0401dc">
+    <flag name="id_0x7f0a068d" value="0x00000030" />
+    <flag name="id_0x7f0a0099" value="0x00000050" />
+    <flag name="id_0x7f0a02f0" value="0x00000003" />
+    <flag name="id_0x7f0a0508" value="0x00000005" />
+    <flag name="id_0x7f0a00db" value="0x00000010" />
+    <flag name="id_0x7f0a0202" value="0x00000070" />
+    <flag name="id_0x7f0a00da" value="0x00000001" />
+    <flag name="id_0x7f0a00d6" value="0x00000011" />
+    <flag name="id_0x7f0a05b3" value="0x00800003" />
+    <flag name="id_0x7f0a01a3" value="0x00800005" />
+  </attr>
+  <attr name="attr_0x7f0401dd" formats="dimension" />
+  <attr name="attr_0x7f0401de" formats="dimension" />
+  <attr name="attr_0x7f0401df" formats="dimension" />
+  <attr name="attr_0x7f0401e0" formats="dimension" />
+  <attr name="attr_0x7f0401e1" formats="dimension" />
+  <attr name="attr_0x7f0401e2" formats="reference" />
+  <attr name="attr_0x7f0401e3" formats="reference|color" />
+  <attr name="attr_0x7f0401e4" formats="reference" />
+  <attr name="attr_0x7f0401e5">
+    <enum name="id_0x7f0a0084" value="0" />
+    <enum name="id_0x7f0a06eb" value="1" />
+    <enum name="id_0x7f0a0344" value="2" />
+  </attr>
+  <attr name="attr_0x7f0401e6" formats="reference" />
+  <attr name="attr_0x7f0401e7" formats="reference" />
+  <attr name="attr_0x7f0401e8" formats="reference" />
+  <attr name="attr_0x7f0401e9" formats="reference" />
+  <attr name="attr_0x7f0401ea" formats="reference" />
+  <attr name="attr_0x7f0401eb" formats="bool" />
+  <attr name="attr_0x7f0401ec">
+    <enum name="id_0x7f0a00d6" value="0" />
+    <enum name="id_0x7f0a01a3" value="1" />
+  </attr>
+  <attr name="attr_0x7f0401ed" formats="dimension" />
+  <attr name="attr_0x7f0401ee">
+    <enum name="id_0x7f0a019b" value="0" />
+    <enum name="id_0x7f0a0124" value="1" />
+  </attr>
+  <attr name="attr_0x7f0401ef">
+    <enum name="id_0x7f0a0516" value="0" />
+    <enum name="id_0x7f0a0580" value="1" />
+  </attr>
+  <attr name="attr_0x7f0401f0" formats="dimension" />
+  <attr name="attr_0x7f0401f1" formats="dimension" />
+  <attr name="attr_0x7f0401f2" formats="dimension" />
+  <attr name="attr_0x7f0401f3" formats="dimension" />
+  <attr name="attr_0x7f0401f4">
+    <enum name="id_0x7f0a0084" value="-1" />
+    <enum name="id_0x7f0a0429" value="0" />
+    <enum name="id_0x7f0a03e4" value="1" />
+  </attr>
+  <attr name="attr_0x7f0401f5" formats="bool" />
+  <attr name="attr_0x7f0401f6" formats="reference" />
+  <attr name="attr_0x7f0401f7" formats="reference" />
+  <attr name="attr_0x7f0401f8" formats="reference" />
+  <attr name="attr_0x7f0401f9" formats="reference" />
+  <attr name="attr_0x7f0401fa" formats="reference" />
+  <attr name="attr_0x7f0401fb" formats="bool" />
+  <attr name="attr_0x7f0401fc" formats="bool" />
+  <attr name="attr_0x7f0401fd" formats="dimension" />
+  <attr name="attr_0x7f0401fe" formats="reference" />
+  <attr name="attr_0x7f0401ff" formats="reference" />
+  <attr name="attr_0x7f040200" formats="reference" />
+  <attr name="attr_0x7f040201" formats="reference" />
+  <attr name="attr_0x7f040202" formats="reference" />
+  <attr name="attr_0x7f040203" formats="reference" />
+  <attr name="attr_0x7f040204" formats="reference" />
+  <attr name="attr_0x7f040205" formats="reference" />
+  <attr name="attr_0x7f040206" formats="reference" />
+  <attr name="attr_0x7f040207" formats="reference" />
+  <attr name="attr_0x7f040208" formats="reference" />
+  <attr name="attr_0x7f040209" formats="reference" />
+  <attr name="attr_0x7f04020a" formats="reference" />
+  <attr name="attr_0x7f04020b" formats="reference" />
+  <attr name="attr_0x7f04020c" formats="reference" />
+  <attr name="attr_0x7f04020d" formats="float" />
+  <attr name="attr_0x7f04020e">
+    <enum name="id_0x7f0a05ab" value="0" />
+    <enum name="id_0x7f0a05ac" value="1" />
+    <enum name="id_0x7f0a0463" value="2" />
+  </attr>
+  <attr name="attr_0x7f04020f" formats="float" />
+  <attr name="attr_0x7f040210">
+    <enum name="id_0x7f0a05ab" value="0" />
+    <enum name="id_0x7f0a05ac" value="1" />
+    <enum name="id_0x7f0a0463" value="2" />
+  </attr>
+  <attr name="attr_0x7f040211">
+    <enum name="id_0x7f0a05b3" value="0" />
+    <enum name="id_0x7f0a01a3" value="1" />
+    <enum name="id_0x7f0a00d6" value="2" />
+  </attr>
+  <attr name="attr_0x7f040212" formats="float" />
+  <attr name="attr_0x7f040213" formats="dimension" />
+  <attr name="attr_0x7f040214">
+    <enum name="id_0x7f0a05ab" value="0" />
+    <enum name="id_0x7f0a05ac" value="1" />
+    <enum name="id_0x7f0a0463" value="2" />
+  </attr>
+  <attr name="attr_0x7f040215" formats="float" />
+  <attr name="attr_0x7f040216">
+    <enum name="id_0x7f0a05ab" value="0" />
+    <enum name="id_0x7f0a05ac" value="1" />
+    <enum name="id_0x7f0a0463" value="2" />
+  </attr>
+  <attr name="attr_0x7f040217" formats="float" />
+  <attr name="attr_0x7f040218">
+    <enum name="id_0x7f0a05ab" value="0" />
+    <enum name="id_0x7f0a05ac" value="1" />
+    <enum name="id_0x7f0a0463" value="2" />
+  </attr>
+  <attr name="attr_0x7f040219" formats="integer" />
+  <attr name="attr_0x7f04021a" formats="dimension" />
+  <attr name="attr_0x7f04021b">
+    <enum name="id_0x7f0a068d" value="0" />
+    <enum name="id_0x7f0a0099" value="1" />
+    <enum name="id_0x7f0a00d6" value="2" />
+    <enum name="id_0x7f0a0094" value="3" />
+  </attr>
+  <attr name="attr_0x7f04021c" formats="float" />
+  <attr name="attr_0x7f04021d" formats="dimension" />
+  <attr name="attr_0x7f04021e">
+    <enum name="id_0x7f0a05ab" value="0" />
+    <enum name="id_0x7f0a05ac" value="1" />
+    <enum name="id_0x7f0a0463" value="2" />
+  </attr>
+  <attr name="attr_0x7f04021f">
+    <enum name="id_0x7f0a0428" value="0" />
+    <enum name="id_0x7f0a00dd" value="1" />
+    <enum name="id_0x7f0a006a" value="2" />
+  </attr>
+  <attr name="attr_0x7f040220" formats="reference" />
+  <attr name="attr_0x7f040221" formats="reference" />
+  <attr name="attr_0x7f040222" formats="string" />
+  <attr name="attr_0x7f040223" formats="string" />
+  <attr name="attr_0x7f040224" formats="reference" />
+  <attr name="attr_0x7f040225">
+    <enum name="id_0x7f0a0098" value="0" />
+    <enum name="id_0x7f0a007e" value="1" />
+  </attr>
+  <attr name="attr_0x7f040226" formats="integer">
+    <enum name="id_0x7f0a022f" value="-1" />
+  </attr>
+  <attr name="attr_0x7f040227" formats="string" />
+  <attr name="attr_0x7f040228" formats="string" />
+  <attr name="attr_0x7f040229" formats="string" />
+  <attr name="attr_0x7f04022a">
+    <enum name="id_0x7f0a0429" value="0" />
+    <enum name="id_0x7f0a02c9" value="1" />
+  </attr>
+  <attr name="attr_0x7f04022b" formats="string" />
+  <attr name="attr_0x7f04022c" formats="integer" />
+  <attr name="attr_0x7f04022d" formats="bool" />
+  <attr name="attr_0x7f04022e" formats="bool" />
+  <attr name="attr_0x7f04022f" formats="bool" />
+  <attr name="attr_0x7f040230" formats="string" />
+  <attr name="attr_0x7f040231" formats="integer" />
+  <attr name="attr_0x7f040232" formats="bool" />
+  <attr name="attr_0x7f040233" formats="reference" />
+  <attr name="attr_0x7f040234" formats="reference" />
+  <attr name="attr_0x7f040235" formats="dimension" />
+  <attr name="attr_0x7f040236" formats="bool" />
+  <attr name="attr_0x7f040237" formats="reference|string" />
+  <attr name="attr_0x7f040238" formats="reference" />
+  <attr name="attr_0x7f040239" formats="dimension" />
+  <attr name="attr_0x7f04023a" formats="dimension" />
+  <attr name="attr_0x7f04023b" formats="color" />
+  <attr name="attr_0x7f04023c" formats="dimension" />
+  <attr name="attr_0x7f04023d" formats="reference" />
+  <attr name="attr_0x7f04023e" formats="dimension" />
+  <attr name="attr_0x7f04023f" formats="string" />
+  <attr name="attr_0x7f040240" formats="bool" />
+  <attr name="attr_0x7f040241" formats="reference" />
+  <attr name="attr_0x7f040242" formats="color" />
+  <attr name="attr_0x7f040243">
+    <enum name="id_0x7f0a0428" value="0" />
+    <enum name="id_0x7f0a045e" value="1" />
+    <enum name="id_0x7f0a02c5" value="2" />
+    <enum name="id_0x7f0a01aa" value="3" />
+  </attr>
+  <attr name="attr_0x7f040244" formats="reference" />
+  <attr name="attr_0x7f040245" formats="bool" />
+  <attr name="attr_0x7f040246" formats="bool" />
+  <attr name="attr_0x7f040247" formats="bool" />
+  <attr name="attr_0x7f040248" formats="bool" />
+  <attr name="attr_0x7f040249" formats="bool" />
+  <attr name="attr_0x7f04024a" formats="bool" />
+  <attr name="attr_0x7f04024b" formats="bool" />
+  <attr name="attr_0x7f04024c" formats="reference" />
+  <attr name="attr_0x7f04024d" formats="color" />
+  <attr name="attr_0x7f04024e" formats="reference" />
+  <attr name="attr_0x7f04024f" formats="reference" />
+  <attr name="attr_0x7f040250" formats="dimension" />
+  <attr name="attr_0x7f040251" formats="dimension" />
+  <attr name="attr_0x7f040252" formats="dimension" />
+  <attr name="attr_0x7f040253" formats="reference" />
+  <attr name="attr_0x7f040254" formats="color" />
+  <attr name="attr_0x7f040255" formats="color" />
+  <attr name="attr_0x7f040256" formats="color" />
+  <attr name="attr_0x7f040257" formats="color" />
+  <attr name="attr_0x7f040258" formats="color" />
+  <attr name="attr_0x7f040259" formats="color" />
+  <attr name="attr_0x7f04025a" formats="color" />
+  <attr name="attr_0x7f04025b" formats="color" />
+  <attr name="attr_0x7f04025c" formats="color" />
+  <attr name="attr_0x7f04025d" formats="color" />
+  <attr name="attr_0x7f04025e" formats="color" />
+  <attr name="attr_0x7f04025f" formats="color" />
+  <attr name="attr_0x7f040260" formats="color" />
+  <attr name="attr_0x7f040261" formats="color" />
+  <attr name="attr_0x7f040262" formats="color" />
+  <attr name="attr_0x7f040263" formats="color" />
+  <attr name="attr_0x7f040264" formats="color" />
+  <attr name="attr_0x7f040265" formats="color" />
+  <attr name="attr_0x7f040266" formats="color" />
+  <attr name="attr_0x7f040267" formats="dimension" />
+  <attr name="attr_0x7f040268">
+    <flag name="id_0x7f0a05b3" value="0x00000001" />
+    <flag name="id_0x7f0a0630" value="0x00000002" />
+    <flag name="id_0x7f0a01a3" value="0x00000003" />
+    <flag name="id_0x7f0a0619" value="0x00000004" />
+    <flag name="id_0x7f0a068d" value="0x00000010" />
+    <flag name="id_0x7f0a0631" value="0x00000020" />
+  </attr>
+  <attr name="attr_0x7f040269" formats="dimension" />
+  <attr name="attr_0x7f04026a" formats="bool" />
+  <attr name="attr_0x7f04026b" formats="dimension" />
+  <attr name="attr_0x7f04026c" formats="bool" />
+  <attr name="attr_0x7f04026d" formats="dimension" />
+  <attr name="attr_0x7f04026e" formats="color" />
+  <attr name="attr_0x7f04026f">
+    <enum name="id_0x7f0a05b1" value="3" />
+    <enum name="id_0x7f0a05b0" value="5" />
+    <enum name="id_0x7f0a05af" value="9" />
+    <enum name="id_0x7f0a0416" value="14" />
+    <enum name="id_0x7f0a0517" value="15" />
+    <enum name="id_0x7f0a005a" value="16" />
+  </attr>
+  <attr name="attr_0x7f040270" formats="bool" />
+  <attr name="attr_0x7f040271" formats="reference" />
+  <attr name="attr_0x7f040272">
+    <enum name="id_0x7f0a0209" value="0" />
+    <enum name="id_0x7f0a0200" value="1" />
+  </attr>
+  <attr name="attr_0x7f040273">
+    <enum name="id_0x7f0a011f" value="0" />
+    <enum name="id_0x7f0a015a" value="1" />
+  </attr>
+  <attr name="attr_0x7f040274" formats="reference" />
+  <attr name="attr_0x7f040275" formats="reference|color" />
+  <attr name="attr_0x7f040276">
+    <enum name="id_0x7f0a0109" value="0" />
+    <enum name="id_0x7f0a0122" value="1" />
+  </attr>
+  <attr name="attr_0x7f040277">
+    <enum name="id_0x7f0a02f3" value="0" />
+    <enum name="id_0x7f0a050b" value="1" />
+    <enum name="id_0x7f0a05b5" value="2" />
+    <enum name="id_0x7f0a01a5" value="3" />
+  </attr>
+  <attr name="attr_0x7f040278" formats="dimension" />
+  <attr name="attr_0x7f040279" formats="dimension" />
+  <attr name="attr_0x7f04027a" formats="dimension" />
+  <attr name="attr_0x7f04027b" formats="string" />
+  <attr name="attr_0x7f04027c" formats="integer" />
+  <attr name="attr_0x7f04027d" formats="string" />
+  <attr name="attr_0x7f04027e" formats="bool" />
+  <attr name="attr_0x7f04027f" formats="reference|color" />
+  <attr name="attr_0x7f040280" formats="bool" />
+  <attr name="attr_0x7f040281" formats="bool" />
+  <attr name="attr_0x7f040282" formats="bool" />
+  <attr name="attr_0x7f040283" formats="bool" />
+  <attr name="attr_0x7f040284" formats="bool" />
+  <attr name="attr_0x7f040285" formats="bool" />
+  <attr name="attr_0x7f040286" formats="reference" />
+  <attr name="attr_0x7f040287" formats="reference" />
+  <attr name="attr_0x7f040288" formats="color" />
+  <attr name="attr_0x7f040289" formats="dimension" />
+  <attr name="attr_0x7f04028a" formats="bool" />
+  <attr name="attr_0x7f04028b" formats="dimension" />
+  <attr name="attr_0x7f04028c" formats="dimension" />
+  <attr name="attr_0x7f04028d" formats="color" />
+  <attr name="attr_0x7f04028e" formats="integer" min="1" />
+  <attr name="attr_0x7f04028f" formats="dimension" />
+  <attr name="attr_0x7f040290" formats="dimension" />
+  <attr name="attr_0x7f040291" formats="dimension" />
+  <attr name="attr_0x7f040292" formats="dimension" />
+  <attr name="attr_0x7f040293" formats="color" />
+  <attr name="attr_0x7f040294" formats="reference" />
+  <attr name="attr_0x7f040295" formats="reference" />
+  <attr name="attr_0x7f040296" formats="color" />
+  <attr name="attr_0x7f040297" formats="dimension" />
+  <attr name="attr_0x7f040298" formats="dimension" />
+  <attr name="attr_0x7f040299" formats="dimension" />
+  <attr name="attr_0x7f04029a" formats="dimension" />
+  <attr name="attr_0x7f04029b" formats="dimension" />
+  <attr name="attr_0x7f04029c" formats="color" />
+  <attr name="attr_0x7f04029d" formats="dimension" />
+  <attr name="attr_0x7f04029e" formats="reference" />
+  <attr name="attr_0x7f04029f" formats="reference" />
+  <attr name="attr_0x7f0402a0" formats="bool" />
+  <attr name="attr_0x7f0402a1" formats="reference" />
+  <attr name="attr_0x7f0402a2" formats="color" />
+  <attr name="attr_0x7f0402a3" formats="dimension" />
+  <attr name="attr_0x7f0402a4" formats="bool" />
+  <attr name="attr_0x7f0402a5" formats="string" />
+  <attr name="attr_0x7f0402a6">
+    <enum name="id_0x7f0a0144" value="0" />
+    <enum name="id_0x7f0a0473" value="1" />
+    <enum name="id_0x7f0a046b" value="2" />
+  </attr>
+  <attr name="attr_0x7f0402a7" formats="reference" />
+  <attr name="attr_0x7f0402a8" formats="reference" />
+  <attr name="attr_0x7f0402a9" formats="float" />
+  <attr name="attr_0x7f0402aa">
+    <enum name="id_0x7f0a0214" value="0" />
+    <enum name="id_0x7f0a06e7" value="1" />
+    <enum name="id_0x7f0a023f" value="2" />
+    <enum name="id_0x7f0a06e1" value="3" />
+  </attr>
+  <attr name="attr_0x7f0402ab" formats="reference" />
+  <attr name="attr_0x7f0402ac">
+    <enum name="id_0x7f0a0084" value="-1" />
+    <enum name="id_0x7f0a0550" value="0" />
+    <enum name="id_0x7f0a02e5" value="1" />
+    <enum name="id_0x7f0a06af" value="2" />
+  </attr>
+  <attr name="attr_0x7f0402ad" formats="dimension" />
+  <attr name="attr_0x7f0402ae" formats="dimension" />
+  <attr name="attr_0x7f0402af" formats="bool" />
+  <attr name="attr_0x7f0402b0" formats="reference" />
+  <attr name="attr_0x7f0402b1" formats="reference" />
+  <attr name="attr_0x7f0402b2">
+    <enum name="id_0x7f0a02a3" value="0" />
+    <enum name="id_0x7f0a0280" value="1" />
+  </attr>
+  <attr name="attr_0x7f0402b3" formats="string" />
+  <attr name="attr_0x7f0402b4" formats="reference" />
+  <attr name="attr_0x7f0402b5">
+    <flag name="id_0x7f0a068d" value="0x00000030" />
+    <flag name="id_0x7f0a0099" value="0x00000050" />
+    <flag name="id_0x7f0a02f0" value="0x00000003" />
+    <flag name="id_0x7f0a0508" value="0x00000005" />
+    <flag name="id_0x7f0a00db" value="0x00000010" />
+    <flag name="id_0x7f0a0202" value="0x00000070" />
+    <flag name="id_0x7f0a00da" value="0x00000001" />
+    <flag name="id_0x7f0a0201" value="0x00000007" />
+    <flag name="id_0x7f0a00d6" value="0x00000011" />
+    <flag name="id_0x7f0a0200" value="0x00000077" />
+    <flag name="id_0x7f0a0108" value="0x00000080" />
+    <flag name="id_0x7f0a0107" value="0x00000008" />
+    <flag name="id_0x7f0a05b3" value="0x00800003" />
+    <flag name="id_0x7f0a01a3" value="0x00800005" />
+  </attr>
+  <attr name="attr_0x7f0402b6" formats="string" />
+  <attr name="attr_0x7f0402b7">
+    <enum name="id_0x7f0a0428" value="0" />
+    <enum name="id_0x7f0a047d" value="1" />
+    <enum name="id_0x7f0a0468" value="2" />
+  </attr>
+  <attr name="attr_0x7f0402b8" formats="float" />
+  <attr name="attr_0x7f0402b9" formats="bool" />
+  <attr name="attr_0x7f0402ba" formats="bool" />
+  <attr name="attr_0x7f0402bb" formats="integer" />
+  <attr name="attr_0x7f0402bc" formats="reference">
+    <enum name="id_0x7f0a0469" value="0" />
+  </attr>
+  <attr name="attr_0x7f0402bd" formats="integer" />
+  <attr name="attr_0x7f0402be" formats="reference">
+    <enum name="id_0x7f0a0469" value="0" />
+  </attr>
+  <attr name="attr_0x7f0402bf" formats="reference">
+    <enum name="id_0x7f0a0469" value="0" />
+  </attr>
+  <attr name="attr_0x7f0402c0" formats="reference" />
+  <attr name="attr_0x7f0402c1" formats="integer" />
+  <attr name="attr_0x7f0402c2" formats="dimension" />
+  <attr name="attr_0x7f0402c3" formats="string" />
+  <attr name="attr_0x7f0402c4" formats="reference">
+    <enum name="id_0x7f0a0469" value="0" />
+  </attr>
+  <attr name="attr_0x7f0402c5" formats="reference">
+    <enum name="id_0x7f0a0469" value="0" />
+  </attr>
+  <attr name="attr_0x7f0402c6" formats="dimension" />
+  <attr name="attr_0x7f0402c7" formats="dimension" />
+  <attr name="attr_0x7f0402c8" formats="float" />
+  <attr name="attr_0x7f0402c9">
+    <enum name="id_0x7f0a05ab" value="0" />
+    <enum name="id_0x7f0a06ea" value="1" />
+    <enum name="id_0x7f0a0477" value="2" />
+  </attr>
+  <attr name="attr_0x7f0402ca" formats="dimension">
+    <enum name="id_0x7f0a06ea" value="-2" />
+  </attr>
+  <attr name="attr_0x7f0402cb" formats="dimension">
+    <enum name="id_0x7f0a06ea" value="-2" />
+  </attr>
+  <attr name="attr_0x7f0402cc" formats="float" />
+  <attr name="attr_0x7f0402cd" formats="float" />
+  <attr name="attr_0x7f0402ce">
+    <enum name="id_0x7f0a05ab" value="0" />
+    <enum name="id_0x7f0a05ac" value="1" />
+    <enum name="id_0x7f0a0463" value="2" />
+  </attr>
+  <attr name="attr_0x7f0402cf" formats="float" />
+  <attr name="attr_0x7f0402d0" formats="integer" />
+  <attr name="attr_0x7f0402d1" formats="reference">
+    <enum name="id_0x7f0a0469" value="0" />
+  </attr>
+  <attr name="attr_0x7f0402d2" formats="reference">
+    <enum name="id_0x7f0a0469" value="0" />
+  </attr>
+  <attr name="attr_0x7f0402d3" formats="integer" />
+  <attr name="attr_0x7f0402d4" formats="reference">
+    <enum name="id_0x7f0a0469" value="0" />
+  </attr>
+  <attr name="attr_0x7f0402d5" formats="reference">
+    <enum name="id_0x7f0a0469" value="0" />
+  </attr>
+  <attr name="attr_0x7f0402d6" formats="reference">
+    <enum name="id_0x7f0a0469" value="0" />
+  </attr>
+  <attr name="attr_0x7f0402d7" formats="reference">
+    <enum name="id_0x7f0a0469" value="0" />
+  </attr>
+  <attr name="attr_0x7f0402d8" formats="string" />
+  <attr name="attr_0x7f0402d9" formats="integer" />
+  <attr name="attr_0x7f0402da" formats="reference">
+    <enum name="id_0x7f0a0469" value="0" />
+  </attr>
+  <attr name="attr_0x7f0402db" formats="reference">
+    <enum name="id_0x7f0a0469" value="0" />
+  </attr>
+  <attr name="attr_0x7f0402dc" formats="float" />
+  <attr name="attr_0x7f0402dd">
+    <enum name="id_0x7f0a05ab" value="0" />
+    <enum name="id_0x7f0a05ac" value="1" />
+    <enum name="id_0x7f0a0463" value="2" />
+  </attr>
+  <attr name="attr_0x7f0402de" formats="float" />
+  <attr name="attr_0x7f0402df">
+    <enum name="id_0x7f0a05ab" value="0" />
+    <enum name="id_0x7f0a06ea" value="1" />
+    <enum name="id_0x7f0a0477" value="2" />
+  </attr>
+  <attr name="attr_0x7f0402e0" formats="dimension">
+    <enum name="id_0x7f0a06ea" value="-2" />
+  </attr>
+  <attr name="attr_0x7f0402e1" formats="dimension">
+    <enum name="id_0x7f0a06ea" value="-2" />
+  </attr>
+  <attr name="attr_0x7f0402e2" formats="float" />
+  <attr name="attr_0x7f0402e3">
+    <flag name="id_0x7f0a0428" value="0x00000000" />
+    <flag name="id_0x7f0a068d" value="0x00000030" />
+    <flag name="id_0x7f0a0099" value="0x00000050" />
+    <flag name="id_0x7f0a02f0" value="0x00000003" />
+    <flag name="id_0x7f0a0508" value="0x00000005" />
+    <flag name="id_0x7f0a05b3" value="0x00800003" />
+    <flag name="id_0x7f0a01a3" value="0x00800005" />
+    <flag name="id_0x7f0a006b" value="0x00000077" />
+  </attr>
+  <attr name="attr_0x7f0402e4" formats="dimension" />
+  <attr name="attr_0x7f0402e5" formats="dimension" />
+  <attr name="attr_0x7f0402e6" formats="dimension" />
+  <attr name="attr_0x7f0402e7" formats="dimension" />
+  <attr name="attr_0x7f0402e8" formats="dimension" />
+  <attr name="attr_0x7f0402e9" formats="dimension" />
+  <attr name="attr_0x7f0402ea" formats="dimension" />
+  <attr name="attr_0x7f0402eb" formats="dimension" />
+  <attr name="attr_0x7f0402ec">
+    <enum name="id_0x7f0a0428" value="0x00000000" />
+    <enum name="id_0x7f0a068d" value="0x00000030" />
+    <enum name="id_0x7f0a0099" value="0x00000050" />
+    <enum name="id_0x7f0a02f0" value="0x00000003" />
+    <enum name="id_0x7f0a0508" value="0x00000005" />
+    <enum name="id_0x7f0a05b3" value="0x00800003" />
+    <enum name="id_0x7f0a01a3" value="0x00800005" />
+  </attr>
+  <attr name="attr_0x7f0402ed" formats="integer" />
+  <attr name="attr_0x7f0402ee">
+    <flag name="id_0x7f0a0428" value="0" />
+    <flag name="id_0x7f0a05b2" value="257" />
+    <flag name="id_0x7f0a0156" value="1" />
+    <flag name="id_0x7f0a008e" value="2" />
+    <flag name="id_0x7f0a00de" value="4" />
+    <flag name="id_0x7f0a0155" value="8" />
+    <flag name="id_0x7f0a04cf" value="16" />
+    <flag name="id_0x7f0a024e" value="32" />
+    <flag name="id_0x7f0a0240" value="64" />
+    <flag name="id_0x7f0a0241" value="128" />
+    <flag name="id_0x7f0a00ce" value="256" />
+    <flag name="id_0x7f0a0145" value="512" />
+    <flag name="id_0x7f0a024d" value="1024" />
+  </attr>
+  <attr name="attr_0x7f0402ef">
+    <enum name="id_0x7f0a0428" value="0" />
+    <enum name="id_0x7f0a0112" value="1" />
+  </attr>
+  <attr name="attr_0x7f0402f0">
+    <flag name="id_0x7f0a0427" value="0x00000000" />
+    <flag name="id_0x7f0a0518" value="0x00000001" />
+    <flag name="id_0x7f0a01b2" value="0x00000002" />
+    <flag name="id_0x7f0a01a7" value="0x00000004" />
+    <flag name="id_0x7f0a01a8" value="0x00000008" />
+    <flag name="id_0x7f0a0588" value="0x00000010" />
+    <flag name="id_0x7f0a0589" value="0x00000020" />
+  </attr>
+  <attr name="attr_0x7f0402f1" formats="reference" />
+  <attr name="attr_0x7f0402f2" formats="bool" />
+  <attr name="attr_0x7f0402f3" formats="color" />
+  <attr name="attr_0x7f0402f4" formats="reference" />
+  <attr name="attr_0x7f0402f5" formats="reference" />
+  <attr name="attr_0x7f0402f6" formats="dimension" />
+  <attr name="attr_0x7f0402f7" formats="dimension" />
+  <attr name="attr_0x7f0402f8" formats="reference" />
+  <attr name="attr_0x7f0402f9" formats="reference" />
+  <attr name="attr_0x7f0402fa" formats="reference" />
+  <attr name="attr_0x7f0402fb" formats="reference" />
+  <attr name="attr_0x7f0402fc" formats="reference" />
+  <attr name="attr_0x7f0402fd" formats="reference" />
+  <attr name="attr_0x7f0402fe" formats="reference" />
+  <attr name="attr_0x7f0402ff" formats="reference" />
+  <attr name="attr_0x7f040300" formats="reference" />
+  <attr name="attr_0x7f040301" formats="dimension" />
+  <attr name="attr_0x7f040302" formats="dimension" />
+  <attr name="attr_0x7f040303" formats="dimension" />
+  <attr name="attr_0x7f040304" formats="dimension" />
+  <attr name="attr_0x7f040305" formats="dimension" />
+  <attr name="attr_0x7f040306" formats="dimension" />
+  <attr name="attr_0x7f040307" formats="dimension" />
+  <attr name="attr_0x7f040308" formats="reference" />
+  <attr name="attr_0x7f040309" formats="bool" />
+  <attr name="attr_0x7f04030a" formats="string" />
+  <attr name="attr_0x7f04030b">
+    <enum name="id_0x7f0a0359" value="0" />
+    <enum name="id_0x7f0a020e" value="1" />
+    <enum name="id_0x7f0a020c" value="2" />
+    <enum name="id_0x7f0a020a" value="3" />
+    <enum name="id_0x7f0a020b" value="4" />
+    <enum name="id_0x7f0a00d6" value="5" />
+    <enum name="id_0x7f0a00d7" value="6" />
+    <enum name="id_0x7f0a00d9" value="7" />
+  </attr>
+  <attr name="attr_0x7f04030c" formats="integer" />
+  <attr name="attr_0x7f04030d" formats="dimension" />
+  <attr name="attr_0x7f04030e" formats="bool" />
+  <attr name="attr_0x7f04030f" formats="bool" />
+  <attr name="attr_0x7f040310" formats="bool" />
+  <attr name="attr_0x7f040311" formats="reference" />
+  <attr name="attr_0x7f040312" formats="integer" />
+  <attr name="attr_0x7f040313" formats="reference" />
+  <attr name="attr_0x7f040314" formats="reference" />
+  <attr name="attr_0x7f040315" formats="reference" />
+  <attr name="attr_0x7f040316" formats="reference" />
+  <attr name="attr_0x7f040317" formats="reference" />
+  <attr name="attr_0x7f040318" formats="reference" />
+  <attr name="attr_0x7f040319" formats="reference" />
+  <attr name="attr_0x7f04031a" formats="reference" />
+  <attr name="attr_0x7f04031b" formats="reference" />
+  <attr name="attr_0x7f04031c" formats="reference" />
+  <attr name="attr_0x7f04031d" formats="reference" />
+  <attr name="attr_0x7f04031e" formats="reference" />
+  <attr name="attr_0x7f04031f" formats="reference" />
+  <attr name="attr_0x7f040320" formats="reference" />
+  <attr name="attr_0x7f040321" formats="reference" />
+  <attr name="attr_0x7f040322" formats="reference" />
+  <attr name="attr_0x7f040323" formats="reference" />
+  <attr name="attr_0x7f040324" formats="reference" />
+  <attr name="attr_0x7f040325" formats="reference" />
+  <attr name="attr_0x7f040326" formats="reference" />
+  <attr name="attr_0x7f040327" formats="reference" />
+  <attr name="attr_0x7f040328" formats="reference" />
+  <attr name="attr_0x7f040329" formats="reference" />
+  <attr name="attr_0x7f04032a" formats="reference" />
+  <attr name="attr_0x7f04032b" formats="reference" />
+  <attr name="attr_0x7f04032c" formats="reference" />
+  <attr name="attr_0x7f04032d" formats="dimension" />
+  <attr name="attr_0x7f04032e" formats="reference" />
+  <attr name="attr_0x7f04032f" formats="reference" />
+  <attr name="attr_0x7f040330" formats="reference|string|integer|bool|color|float|dimension|fraction" />
+  <attr name="attr_0x7f040331" formats="reference|string|integer|bool|color|float|dimension|fraction" />
+  <attr name="attr_0x7f040332" formats="reference" />
+  <attr name="attr_0x7f040333" formats="reference" />
+  <attr name="attr_0x7f040334" formats="reference" />
+  <attr name="attr_0x7f040335" formats="reference" />
+  <attr name="attr_0x7f040336" formats="reference" />
+  <attr name="attr_0x7f040337" formats="reference" />
+  <attr name="attr_0x7f040338" formats="reference" />
+  <attr name="attr_0x7f040339" formats="dimension" />
+  <attr name="attr_0x7f04033a" formats="reference" />
+  <attr name="attr_0x7f04033b" formats="reference|string|integer|bool|color|float|dimension|fraction" />
+  <attr name="attr_0x7f04033c" formats="reference" />
+  <attr name="attr_0x7f04033d" formats="reference" />
+  <attr name="attr_0x7f04033e" formats="reference" />
+  <attr name="attr_0x7f04033f" formats="reference" />
+  <attr name="attr_0x7f040340" formats="float" />
+  <attr name="attr_0x7f040341" formats="dimension" />
+  <attr name="attr_0x7f040342" formats="dimension" />
+  <attr name="attr_0x7f040343" formats="integer" />
+  <attr name="attr_0x7f040344" formats="dimension" />
+  <attr name="attr_0x7f040345" formats="dimension" />
+  <attr name="attr_0x7f040346" formats="integer" />
+  <attr name="attr_0x7f040347" formats="integer" />
+  <attr name="attr_0x7f040348" formats="float" />
+  <attr name="attr_0x7f040349" formats="dimension" />
+  <attr name="attr_0x7f04034a" formats="bool" />
+  <attr name="attr_0x7f04034b" formats="reference" />
+  <attr name="attr_0x7f04034c">
+    <enum name="id_0x7f0a0084" value="0" />
+    <enum name="id_0x7f0a05b3" value="1" />
+  </attr>
+  <attr name="attr_0x7f04034d">
+    <enum name="id_0x7f0a068d" value="49" />
+    <enum name="id_0x7f0a00d6" value="17" />
+    <enum name="id_0x7f0a0099" value="81" />
+  </attr>
+  <attr name="attr_0x7f04034e" formats="integer" />
+  <attr name="attr_0x7f04034f" formats="dimension" />
+  <attr name="attr_0x7f040350" formats="integer" />
+  <attr name="attr_0x7f040351" formats="dimension" />
+  <attr name="attr_0x7f040352" formats="dimension" />
+  <attr name="attr_0x7f040353" formats="dimension" />
+  <attr name="attr_0x7f040354" formats="color" />
+  <attr name="attr_0x7f040355" formats="string" />
+  <attr name="attr_0x7f040356" formats="color" />
+  <attr name="attr_0x7f040357" formats="color" />
+  <attr name="attr_0x7f040358" formats="bool" />
+  <attr name="attr_0x7f040359" formats="bool" />
+  <attr name="attr_0x7f04035a">
+    <enum name="id_0x7f0a0006" value="0" />
+    <enum name="id_0x7f0a000a" value="1" />
+    <enum name="id_0x7f0a0009" value="2" />
+    <enum name="id_0x7f0a0008" value="3" />
+  </attr>
+  <attr name="attr_0x7f04035b" formats="integer" />
+  <attr name="attr_0x7f04035c" formats="integer" />
+  <attr name="attr_0x7f04035d" formats="integer" />
+  <attr name="attr_0x7f04035e" formats="integer" />
+  <attr name="attr_0x7f04035f" formats="integer" />
+  <attr name="attr_0x7f040360" formats="integer" />
+  <attr name="attr_0x7f040361" formats="integer" />
+  <attr name="attr_0x7f040362" formats="integer" />
+  <attr name="attr_0x7f040363" formats="integer" />
+  <attr name="attr_0x7f040364" formats="integer" />
+  <attr name="attr_0x7f040365" formats="integer" />
+  <attr name="attr_0x7f040366" formats="integer" />
+  <attr name="attr_0x7f040367" formats="integer" />
+  <attr name="attr_0x7f040368" formats="integer" />
+  <attr name="attr_0x7f040369" formats="integer" />
+  <attr name="attr_0x7f04036a" formats="integer" />
+  <attr name="attr_0x7f04036b" formats="string" />
+  <attr name="attr_0x7f04036c" formats="string" />
+  <attr name="attr_0x7f04036d" formats="string" />
+  <attr name="attr_0x7f04036e" formats="reference" />
+  <attr name="attr_0x7f04036f" formats="reference" />
+  <attr name="attr_0x7f040370" formats="reference" />
+  <attr name="attr_0x7f040371" formats="string" />
+  <attr name="attr_0x7f040372" formats="reference" />
+  <attr name="attr_0x7f040373" formats="string" />
+  <attr name="attr_0x7f040374" formats="reference" />
+  <attr name="attr_0x7f040375" formats="reference" />
+  <attr name="attr_0x7f040376" formats="reference" />
+  <attr name="attr_0x7f040377" formats="reference|string">
+    <enum name="id_0x7f0a0180" value="0" />
+    <enum name="id_0x7f0a017f" value="1" />
+    <enum name="id_0x7f0a0181" value="2" />
+    <enum name="id_0x7f0a02f9" value="3" />
+    <enum name="id_0x7f0a00a2" value="5" />
+  </attr>
+  <attr name="attr_0x7f040378" formats="string">
+    <enum name="id_0x7f0a02f9" value="0" />
+    <enum name="id_0x7f0a007c" value="1" />
+  </attr>
+  <attr name="attr_0x7f040379" formats="float" />
+  <attr name="attr_0x7f04037a" formats="float" />
+  <attr name="attr_0x7f04037b" formats="float" />
+  <attr name="attr_0x7f04037c" formats="reference|string" />
+  <attr name="attr_0x7f04037d" formats="bool" />
+  <attr name="attr_0x7f04037e" formats="reference" />
+  <attr name="attr_0x7f04037f" formats="bool" />
+  <attr name="attr_0x7f040380" formats="reference" />
+  <attr name="attr_0x7f040381" formats="bool" />
+  <attr name="attr_0x7f040382" formats="string" />
+  <attr name="attr_0x7f040383" formats="reference" />
+  <attr name="attr_0x7f040384" formats="color" />
+  <attr name="attr_0x7f040385">
+    <enum name="id_0x7f0a0429" value="0" />
+    <enum name="id_0x7f0a0302" value="1" />
+    <enum name="id_0x7f0a05f0" value="2" />
+  </attr>
+  <attr name="attr_0x7f040386" formats="reference" />
+  <attr name="attr_0x7f040387" formats="reference" />
+  <attr name="attr_0x7f040388" formats="string" />
+  <attr name="attr_0x7f040389">
+    <flag name="id_0x7f0a0428" value="0" />
+    <flag name="id_0x7f0a0158" value="1" />
+    <flag name="id_0x7f0a0159" value="2" />
+  </attr>
+  <attr name="attr_0x7f04038a" formats="reference" />
+  <attr name="attr_0x7f04038b" formats="bool" />
+  <attr name="attr_0x7f04038c" formats="reference" />
+  <attr name="attr_0x7f04038d" formats="integer" />
+  <attr name="attr_0x7f04038e">
+    <flag name="id_0x7f0a0005" value="0x00010000" />
+    <flag name="id_0x7f0a0003" value="0x00001000" />
+    <flag name="id_0x7f0a0000" value="0x00000002" />
+    <flag name="id_0x7f0a0007" value="0x00000001" />
+    <flag name="id_0x7f0a000b" value="0x00000004" />
+    <flag name="id_0x7f0a0004" value="0x00000008" />
+  </attr>
+  <attr name="attr_0x7f04038f">
+    <enum name="id_0x7f0a0182" value="0" />
+    <enum name="id_0x7f0a02f4" value="1" />
+  </attr>
+  <attr name="attr_0x7f040390" formats="string" />
+  <attr name="attr_0x7f040391" formats="bool" />
+  <attr name="attr_0x7f040392" formats="string" />
+  <attr name="attr_0x7f040393" formats="string" />
+  <attr name="attr_0x7f040394" formats="bool" />
+  <attr name="attr_0x7f040395">
+    <enum name="id_0x7f0a0085" value="0" />
+    <enum name="id_0x7f0a0087" value="1" />
+    <enum name="id_0x7f0a0086" value="2" />
+    <enum name="id_0x7f0a05bc" value="3" />
+    <enum name="id_0x7f0a013f" value="4" />
+    <enum name="id_0x7f0a0140" value="5" />
+  </attr>
+  <attr name="attr_0x7f040396" formats="integer" />
+  <attr name="attr_0x7f040397" formats="bool" />
+  <attr name="attr_0x7f040398" formats="bool" />
+  <attr name="attr_0x7f040399" formats="bool" />
+  <attr name="attr_0x7f04039a" formats="dimension" />
+  <attr name="attr_0x7f04039b" formats="bool" />
+  <attr name="attr_0x7f04039c" formats="dimension" />
+  <attr name="attr_0x7f04039d" formats="bool" />
+  <attr name="attr_0x7f04039e" formats="bool" />
+  <attr name="attr_0x7f04039f" formats="dimension" />
+  <attr name="attr_0x7f0403a0" formats="bool" />
+  <attr name="attr_0x7f0403a1" formats="dimension" />
+  <attr name="attr_0x7f0403a2" formats="bool" />
+  <attr name="attr_0x7f0403a3" formats="reference" />
+  <attr name="attr_0x7f0403a4" formats="reference" />
+  <attr name="attr_0x7f0403a5" formats="dimension" />
+  <attr name="attr_0x7f0403a6" formats="string" />
+  <attr name="attr_0x7f0403a7" formats="reference" />
+  <attr name="attr_0x7f0403a8" formats="bool" />
+  <attr name="attr_0x7f0403a9" formats="color" />
+  <attr name="attr_0x7f0403aa">
+    <enum name="id_0x7f0a05b1" value="3" />
+    <enum name="id_0x7f0a05b0" value="5" />
+    <enum name="id_0x7f0a05af" value="9" />
+    <enum name="id_0x7f0a0416" value="14" />
+    <enum name="id_0x7f0a0517" value="15" />
+  </attr>
+  <attr name="attr_0x7f0403ab">
+    <enum name="id_0x7f0a0428" value="0" />
+    <enum name="id_0x7f0a05b6" value="1" />
+    <enum name="id_0x7f0a05b4" value="2" />
+    <enum name="id_0x7f0a0212" value="3" />
+  </attr>
+  <attr name="attr_0x7f0403ac" formats="float" />
+  <attr name="attr_0x7f0403ad" formats="reference" />
+  <attr name="attr_0x7f0403ae" formats="float" />
+  <attr name="attr_0x7f0403af" formats="float" />
+  <attr name="attr_0x7f0403b0" formats="float" />
+  <attr name="attr_0x7f0403b1" formats="float" />
+  <attr name="attr_0x7f0403b2" formats="float" />
+  <attr name="attr_0x7f0403b3" formats="bool" />
+  <attr name="attr_0x7f0403b4" formats="reference">
+    <enum name="id_0x7f0a0469" value="0" />
+  </attr>
+  <attr name="attr_0x7f0403b5" formats="string" />
+  <attr name="attr_0x7f0403b6" formats="string" />
+  <attr name="attr_0x7f0403b7" formats="reference" />
+  <attr name="attr_0x7f0403b8" formats="color" />
+  <attr name="attr_0x7f0403b9">
+    <enum name="id_0x7f0a06e1" value="0" />
+    <enum name="id_0x7f0a02c4" value="4" />
+    <enum name="id_0x7f0a023f" value="8" />
+  </attr>
+  <attr name="attr_0x7f0403ba" formats="reference" />
+  <attr name="attr_0x7f0403bb" formats="color" />
+  <attr name="attr_0x7f0403bc" formats="color" />
+  <attr name="attr_0x7f0403bd" formats="reference" />
+  <attr name="attr_0x7f0403be" formats="reference" />
+  <attr name="attr_0x7f0403bf" formats="reference" />
+  <attr name="attr_0x7f0403c0" formats="reference" />
+  <attr name="attr_0x7f0403c1" formats="reference" />
+  <attr name="attr_0x7f0403c2" formats="string" />
+  <attr name="attr_0x7f0403c3" formats="reference" />
+  <attr name="attr_0x7f0403c4" formats="reference" />
+  <attr name="attr_0x7f0403c5" formats="reference" />
+  <attr name="attr_0x7f0403c6" formats="reference|color" />
+  <attr name="attr_0x7f0403c7" formats="reference" />
+  <attr name="attr_0x7f0403c8" formats="reference" />
+  <attr name="attr_0x7f0403c9" formats="reference" />
+  <attr name="attr_0x7f0403ca" formats="reference" />
+  <attr name="attr_0x7f0403cb" formats="reference" />
+  <attr name="attr_0x7f0403cc" formats="reference" />
+  <attr name="attr_0x7f0403cd" formats="reference" />
+  <attr name="attr_0x7f0403ce" formats="string" />
+  <attr name="attr_0x7f0403cf" formats="reference" />
+  <attr name="attr_0x7f0403d0" formats="color" />
+  <attr name="attr_0x7f0403d1" formats="bool" />
+  <attr name="attr_0x7f0403d2" formats="dimension" />
+  <attr name="attr_0x7f0403d3" formats="reference" />
+  <attr name="attr_0x7f0403d4" formats="string" />
+  <attr name="attr_0x7f0403d5" formats="bool" />
+  <attr name="attr_0x7f0403d6" formats="string" />
+  <attr name="attr_0x7f0403d7" formats="string" />
+  <attr name="attr_0x7f0403d8" formats="string" />
+  <attr name="attr_0x7f0403d9" formats="string" />
+  <attr name="attr_0x7f0403da" formats="dimension" />
+  <attr name="attr_0x7f0403db" formats="reference" />
+  <attr name="attr_0x7f0403dc" formats="bool" />
+  <attr name="attr_0x7f0403dd" formats="integer" />
+  <attr name="attr_0x7f0403de" formats="integer" />
+  <attr name="attr_0x7f0403df" formats="dimension" />
+  <attr name="attr_0x7f0403e0" formats="color" />
+  <attr name="attr_0x7f0403e1" formats="color" />
+  <attr name="attr_0x7f0403e2" formats="dimension" />
+  <attr name="attr_0x7f0403e3" formats="dimension" />
+  <attr name="attr_0x7f0403e4">
+    <enum name="id_0x7f0a06e1" value="0" />
+    <enum name="id_0x7f0a02c4" value="1" />
+  </attr>
+  <attr name="attr_0x7f0403e5" formats="dimension" />
+  <attr name="attr_0x7f0403e6" formats="color" />
+  <attr name="attr_0x7f0403e7" formats="reference" />
+  <attr name="attr_0x7f0403e8" formats="string" />
+  <attr name="attr_0x7f0403e9" formats="reference" />
+  <attr name="attr_0x7f0403ea" formats="reference" />
+  <attr name="attr_0x7f0403eb" formats="color" />
+  <attr name="attr_0x7f0403ec" formats="reference" />
+  <attr name="attr_0x7f0403ed" formats="reference" />
+  <attr name="attr_0x7f0403ee" formats="reference" />
+  <attr name="attr_0x7f0403ef" formats="string" />
+  <attr name="attr_0x7f0403f0" formats="reference" />
+  <attr name="attr_0x7f0403f1" formats="dimension" />
+  <attr name="attr_0x7f0403f2" formats="dimension" />
+  <attr name="attr_0x7f0403f3" formats="dimension" />
+  <attr name="attr_0x7f0403f4" formats="dimension" />
+  <attr name="attr_0x7f0403f5" formats="bool" />
+  <attr name="attr_0x7f0403f6" formats="reference" />
+  <attr name="attr_0x7f0403f7" formats="reference" />
+  <attr name="attr_0x7f0403f8" formats="reference" />
+  <attr name="attr_0x7f0403f9">
+    <flag name="id_0x7f0a0428" value="0" />
+    <flag name="id_0x7f0a0431" value="1" />
+    <flag name="id_0x7f0a006b" value="2" />
+  </attr>
+  <attr name="attr_0x7f0403fa">
+    <enum name="id_0x7f0a0209" value="0" />
+    <enum name="id_0x7f0a0211" value="1" />
+    <enum name="id_0x7f0a0210" value="2" />
+    <enum name="id_0x7f0a0200" value="3" />
+    <enum name="id_0x7f0a06ec" value="4" />
+  </attr>
+  <attr name="attr_0x7f0403fb" formats="bool" />
+  <attr name="attr_0x7f0403fc" formats="reference" />
+  <attr name="attr_0x7f0403fd" formats="color" />
+  <attr name="attr_0x7f0403fe" formats="dimension" />
+  <attr name="attr_0x7f0403ff" formats="float" />
+  <attr name="attr_0x7f040400" formats="float" />
+  <attr name="attr_0x7f040401" formats="integer" />
+  <attr name="attr_0x7f040402" formats="reference|color" />
+  <attr name="attr_0x7f040403" formats="dimension" />
+  <attr name="attr_0x7f040404" formats="color" />
+  <attr name="attr_0x7f040405" formats="dimension" />
+  <attr name="attr_0x7f040406" formats="dimension" />
+  <attr name="attr_0x7f040407" formats="reference" />
+  <attr name="attr_0x7f040408" formats="dimension" />
+  <attr name="attr_0x7f040409" formats="reference" />
+  <attr name="attr_0x7f04040a" formats="reference" />
+  <attr name="attr_0x7f04040b" formats="string" />
+  <attr name="attr_0x7f04040c" formats="reference" />
+  <attr name="attr_0x7f04040d" formats="string" />
+  <attr name="attr_0x7f04040e" formats="string" />
+  <attr name="attr_0x7f04040f" formats="integer" />
+  <attr name="attr_0x7f040410" formats="reference" />
+  <attr name="attr_0x7f040411" formats="reference" />
+  <attr name="attr_0x7f040412" formats="bool" />
+  <attr name="attr_0x7f040413" formats="reference" />
+  <attr name="attr_0x7f040414" formats="reference" />
+  <attr name="attr_0x7f040415" formats="color" />
+  <attr name="attr_0x7f040416" formats="bool" />
+  <attr name="attr_0x7f040417" formats="dimension" />
+  <attr name="attr_0x7f040418" formats="reference" />
+  <attr name="attr_0x7f040419" formats="reference" />
+  <attr name="attr_0x7f04041a" formats="reference" />
+  <attr name="attr_0x7f04041b" formats="reference" />
+  <attr name="attr_0x7f04041c" formats="reference" />
+  <attr name="attr_0x7f04041d" formats="reference" />
+  <attr name="attr_0x7f04041e" formats="reference" />
+  <attr name="attr_0x7f04041f" formats="reference" />
+  <attr name="attr_0x7f040420" formats="reference" />
+  <attr name="attr_0x7f040421" formats="reference" />
+  <attr name="attr_0x7f040422">
+    <enum name="id_0x7f0a050f" value="0" />
+    <enum name="id_0x7f0a013b" value="1" />
+  </attr>
+  <attr name="attr_0x7f040423" formats="bool" />
+  <attr name="attr_0x7f040424" formats="bool" />
+  <attr name="attr_0x7f040425" formats="bool" />
+  <attr name="attr_0x7f040426">
+    <enum name="id_0x7f0a0428" value="0" />
+    <enum name="id_0x7f0a045e" value="1" />
+    <enum name="id_0x7f0a02c5" value="2" />
+  </attr>
+  <attr name="attr_0x7f040427">
+    <flag name="id_0x7f0a0423" value="0" />
+    <flag name="id_0x7f0a02a1" value="1" />
+    <flag name="id_0x7f0a006c" value="2" />
+    <flag name="id_0x7f0a06e5" value="4" />
+    <flag name="id_0x7f0a010b" value="8" />
+  </attr>
+  <attr name="attr_0x7f040428" formats="integer" />
+  <attr name="attr_0x7f040429">
+    <flag name="id_0x7f0a0428" value="0" />
+    <flag name="id_0x7f0a0097" value="1" />
+    <flag name="id_0x7f0a03df" value="2" />
+    <flag name="id_0x7f0a01a3" value="4" />
+  </attr>
+  <attr name="attr_0x7f04042a" formats="bool" />
+  <attr name="attr_0x7f04042b" formats="reference" />
+  <attr name="attr_0x7f04042c" formats="bool" />
+  <attr name="attr_0x7f04042d" formats="bool" />
+  <attr name="attr_0x7f04042e" formats="bool" />
+  <attr name="attr_0x7f04042f" formats="bool" />
+  <attr name="attr_0x7f040430">
+    <enum name="id_0x7f0a0423" value="0" />
+    <enum name="id_0x7f0a06e4" value="1" />
+    <enum name="id_0x7f0a006c" value="2" />
+  </attr>
+  <attr name="attr_0x7f040431" formats="bool" />
+  <attr name="attr_0x7f040432" formats="bool" />
+  <attr name="attr_0x7f040433" formats="bool" />
+  <attr name="attr_0x7f040434" formats="bool" />
+  <attr name="attr_0x7f040435" formats="bool" />
+  <attr name="attr_0x7f040436" formats="bool" />
+  <attr name="attr_0x7f040437" formats="integer" />
+  <attr name="attr_0x7f040438" formats="bool" />
+  <attr name="attr_0x7f040439" formats="reference" />
+  <attr name="attr_0x7f04043a" formats="reference" />
+  <attr name="attr_0x7f04043b" formats="reference" />
+  <attr name="attr_0x7f04043c" formats="color" />
+  <attr name="attr_0x7f04043d" formats="float" />
+  <attr name="attr_0x7f04043e" formats="reference" />
+  <attr name="attr_0x7f04043f" formats="reference" />
+  <attr name="attr_0x7f040440" formats="reference" />
+  <attr name="attr_0x7f040441" formats="color" />
+  <attr name="attr_0x7f040442" formats="color" />
+  <attr name="attr_0x7f040443" formats="reference" />
+  <attr name="attr_0x7f040444" formats="reference" />
+  <attr name="attr_0x7f040445" formats="bool" />
+  <attr name="attr_0x7f040446" formats="bool" />
+  <attr name="attr_0x7f040447" formats="bool" />
+  <attr name="attr_0x7f040448" formats="float" />
+  <attr name="attr_0x7f040449" formats="reference" />
+  <attr name="attr_0x7f04044a" formats="reference" />
+  <attr name="attr_0x7f04044b" formats="reference" />
+  <attr name="attr_0x7f04044c" formats="reference" />
+  <attr name="attr_0x7f04044d" formats="bool" />
+  <attr name="attr_0x7f04044e" formats="integer" />
+  <attr name="attr_0x7f04044f" formats="bool" />
+  <attr name="attr_0x7f040450" formats="reference" />
+  <attr name="attr_0x7f040451" formats="reference" />
+  <attr name="attr_0x7f040452" formats="dimension" />
+  <attr name="attr_0x7f040453">
+    <enum name="id_0x7f0a030b" value="0" />
+    <enum name="id_0x7f0a0326" value="1" />
+    <enum name="id_0x7f0a0511" value="2" />
+  </attr>
+  <attr name="attr_0x7f040454" formats="dimension" />
+  <attr name="attr_0x7f040455" formats="dimension" />
+  <attr name="attr_0x7f040456" formats="float" />
+  <attr name="attr_0x7f040457" formats="bool" />
+  <attr name="attr_0x7f040458" formats="reference" />
+  <attr name="attr_0x7f040459" formats="bool" />
+  <attr name="attr_0x7f04045a" formats="float" />
+  <attr name="attr_0x7f04045b" formats="bool" />
+  <attr name="attr_0x7f04045c" formats="string" />
+  <attr name="attr_0x7f04045d" formats="reference" />
+  <attr name="attr_0x7f04045e" formats="dimension" />
+  <attr name="attr_0x7f04045f">
+    <enum name="id_0x7f0a020e" value="0" />
+    <enum name="id_0x7f0a020c" value="1" />
+    <enum name="id_0x7f0a020a" value="2" />
+    <enum name="id_0x7f0a020b" value="3" />
+    <enum name="id_0x7f0a00d6" value="4" />
+    <enum name="id_0x7f0a00d7" value="5" />
+    <enum name="id_0x7f0a00d9" value="6" />
+  </attr>
+  <attr name="attr_0x7f040460" formats="color" />
+  <attr name="attr_0x7f040461">
+    <enum name="id_0x7f0a05b1" value="3" />
+    <enum name="id_0x7f0a05b0" value="5" />
+    <enum name="id_0x7f0a05af" value="9" />
+    <enum name="id_0x7f0a0416" value="14" />
+    <enum name="id_0x7f0a0517" value="15" />
+  </attr>
+  <attr name="attr_0x7f040462" formats="bool" />
+  <attr name="attr_0x7f040463" formats="bool" />
+  <attr name="attr_0x7f040464" formats="bool" />
+  <attr name="attr_0x7f040465" formats="bool" />
+  <attr name="attr_0x7f040466" formats="bool" />
+  <attr name="attr_0x7f040467" formats="bool" />
+  <attr name="attr_0x7f040468" formats="bool" />
+  <attr name="attr_0x7f040469" formats="bool" />
+  <attr name="attr_0x7f04046a" formats="bool" />
+  <attr name="attr_0x7f04046b" formats="reference|color" />
+  <attr name="attr_0x7f04046c" formats="color" />
+  <attr name="attr_0x7f04046d" formats="color" />
+  <attr name="attr_0x7f04046e" formats="float" />
+  <attr name="attr_0x7f04046f" formats="color" />
+  <attr name="attr_0x7f040470" formats="dimension" />
+  <attr name="attr_0x7f040471" formats="reference" />
+  <attr name="attr_0x7f040472" formats="reference|color" />
+  <attr name="attr_0x7f040473" formats="dimension" />
+  <attr name="attr_0x7f040474" formats="dimension" />
+  <attr name="attr_0x7f040475" formats="reference" />
+  <attr name="attr_0x7f040476" formats="reference" />
+  <attr name="attr_0x7f040477" formats="string" />
+  <attr name="attr_0x7f040478" formats="bool" />
+  <attr name="attr_0x7f040479" formats="reference" />
+  <attr name="attr_0x7f04047a" formats="color" />
+  <attr name="attr_0x7f04047b" formats="reference" />
+  <attr name="attr_0x7f04047c" formats="reference" />
+  <attr name="attr_0x7f04047d" formats="reference" />
+  <attr name="attr_0x7f04047e" formats="string" />
+  <attr name="attr_0x7f04047f" formats="reference" />
+  <attr name="attr_0x7f040480" formats="color" />
+  <attr name="attr_0x7f040481" formats="reference" />
+  <attr name="attr_0x7f040482" formats="string" />
+  <attr name="attr_0x7f040483" formats="string" />
+  <attr name="attr_0x7f040484" formats="string" />
+  <attr name="attr_0x7f040485">
+    <enum name="id_0x7f0a0428" value="0" />
+    <enum name="id_0x7f0a05c4" value="1" />
+    <enum name="id_0x7f0a066a" value="2" />
+    <enum name="id_0x7f0a059f" value="3" />
+    <enum name="id_0x7f0a06cb" value="4" />
+  </attr>
+  <attr name="attr_0x7f040486" formats="color" />
+  <attr name="attr_0x7f040487" formats="dimension" />
+  <attr name="attr_0x7f040488" formats="dimension" />
+  <attr name="attr_0x7f040489" formats="reference" />
+  <attr name="attr_0x7f04048a" formats="reference" />
+  <attr name="attr_0x7f04048b" formats="reference" />
+  <attr name="attr_0x7f04048c" formats="reference" />
+  <attr name="attr_0x7f04048d" formats="string" />
+  <attr name="attr_0x7f04048e" formats="string" />
+  <attr name="attr_0x7f04048f" formats="string" />
+  <attr name="attr_0x7f040490" formats="reference" />
+  <attr name="attr_0x7f040491" formats="dimension" />
+  <attr name="attr_0x7f040492">
+    <enum name="id_0x7f0a0200" value="0" />
+    <enum name="id_0x7f0a00d6" value="1" />
+    <enum name="id_0x7f0a05b3" value="2" />
+  </attr>
+  <attr name="attr_0x7f040493" formats="color" />
+  <attr name="attr_0x7f040494">
+    <enum name="id_0x7f0a05b1" value="3" />
+    <enum name="id_0x7f0a05b0" value="5" />
+    <enum name="id_0x7f0a05af" value="9" />
+    <enum name="id_0x7f0a0416" value="14" />
+    <enum name="id_0x7f0a0517" value="15" />
+    <enum name="id_0x7f0a005a" value="16" />
+  </attr>
+  <attr name="attr_0x7f040495" formats="reference" />
+  <attr name="attr_0x7f040496" formats="integer" />
+  <attr name="attr_0x7f040497">
+    <enum name="id_0x7f0a02f9" value="0" />
+    <enum name="id_0x7f0a0199" value="1" />
+    <enum name="id_0x7f0a01ec" value="2" />
+  </attr>
+  <attr name="attr_0x7f040498" formats="color" />
+  <attr name="attr_0x7f040499" formats="bool" />
+  <attr name="attr_0x7f04049a">
+    <enum name="id_0x7f0a0099" value="0" />
+    <enum name="id_0x7f0a00d6" value="1" />
+    <enum name="id_0x7f0a068d" value="2" />
+    <enum name="id_0x7f0a05bd" value="3" />
+  </attr>
+  <attr name="attr_0x7f04049b" formats="dimension" />
+  <attr name="attr_0x7f04049c" formats="bool" />
+  <attr name="attr_0x7f04049d" formats="dimension" />
+  <attr name="attr_0x7f04049e" formats="dimension" />
+  <attr name="attr_0x7f04049f">
+    <enum name="id_0x7f0a051d" value="0" />
+    <enum name="id_0x7f0a020f" value="1" />
+    <enum name="id_0x7f0a0084" value="2" />
+  </attr>
+  <attr name="attr_0x7f0404a0" formats="dimension" />
+  <attr name="attr_0x7f0404a1" formats="dimension" />
+  <attr name="attr_0x7f0404a2" formats="dimension" />
+  <attr name="attr_0x7f0404a3" formats="dimension" />
+  <attr name="attr_0x7f0404a4" formats="dimension" />
+  <attr name="attr_0x7f0404a5" formats="color" />
+  <attr name="attr_0x7f0404a6" formats="reference" />
+  <attr name="attr_0x7f0404a7" formats="reference" />
+  <attr name="attr_0x7f0404a8" formats="color" />
+  <attr name="attr_0x7f0404a9" formats="reference" />
+  <attr name="attr_0x7f0404aa" formats="reference" />
+  <attr name="attr_0x7f0404ab" formats="color" />
+  <attr name="attr_0x7f0404ac" formats="bool" />
+  <attr name="attr_0x7f0404ad" formats="reference" />
+  <attr name="attr_0x7f0404ae" formats="color" />
+  <attr name="attr_0x7f0404af" formats="float" />
+  <attr name="attr_0x7f0404b0">
+    <enum name="id_0x7f0a02ef" value="0" />
+    <enum name="id_0x7f0a048f" value="1" />
+    <enum name="id_0x7f0a05b9" value="2" />
+    <enum name="id_0x7f0a05b8" value="3" />
+  </attr>
+  <attr name="attr_0x7f0404b1" formats="reference|bool" />
+  <attr name="attr_0x7f0404b2" formats="reference" />
+  <attr name="attr_0x7f0404b3" formats="reference" />
+  <attr name="attr_0x7f0404b4" formats="reference" />
+  <attr name="attr_0x7f0404b5" formats="reference" />
+  <attr name="attr_0x7f0404b6" formats="reference" />
+  <attr name="attr_0x7f0404b7" formats="reference" />
+  <attr name="attr_0x7f0404b8" formats="reference" />
+  <attr name="attr_0x7f0404b9" formats="reference" />
+  <attr name="attr_0x7f0404ba" formats="reference" />
+  <attr name="attr_0x7f0404bb" formats="reference" />
+  <attr name="attr_0x7f0404bc" formats="reference" />
+  <attr name="attr_0x7f0404bd" formats="reference" />
+  <attr name="attr_0x7f0404be" formats="reference" />
+  <attr name="attr_0x7f0404bf" formats="reference" />
+  <attr name="attr_0x7f0404c0" formats="reference" />
+  <attr name="attr_0x7f0404c1" formats="reference" />
+  <attr name="attr_0x7f0404c2" formats="reference" />
+  <attr name="attr_0x7f0404c3" formats="reference" />
+  <attr name="attr_0x7f0404c4" formats="reference" />
+  <attr name="attr_0x7f0404c5" formats="reference" />
+  <attr name="attr_0x7f0404c6" formats="reference" />
+  <attr name="attr_0x7f0404c7" formats="reference" />
+  <attr name="attr_0x7f0404c8" formats="reference" />
+  <attr name="attr_0x7f0404c9" formats="bool" />
+  <attr name="attr_0x7f0404ca" formats="reference" />
+  <attr name="attr_0x7f0404cb" formats="reference" />
+  <attr name="attr_0x7f0404cc" formats="reference" />
+  <attr name="attr_0x7f0404cd" formats="reference" />
+  <attr name="attr_0x7f0404ce" formats="reference" />
+  <attr name="attr_0x7f0404cf" formats="reference" />
+  <attr name="attr_0x7f0404d0" formats="reference" />
+  <attr name="attr_0x7f0404d1" formats="reference" />
+  <attr name="attr_0x7f0404d2" formats="reference" />
+  <attr name="attr_0x7f0404d3" formats="reference" />
+  <attr name="attr_0x7f0404d4" formats="reference" />
+  <attr name="attr_0x7f0404d5" formats="reference" />
+  <attr name="attr_0x7f0404d6" formats="reference" />
+  <attr name="attr_0x7f0404d7" formats="reference|color" />
+  <attr name="attr_0x7f0404d8" formats="reference|color" />
+  <attr name="attr_0x7f0404d9" formats="dimension" />
+  <attr name="attr_0x7f0404da" formats="reference" />
+  <attr name="attr_0x7f0404db" formats="reference" />
+  <attr name="attr_0x7f0404dc" formats="reference" />
+  <attr name="attr_0x7f0404dd" formats="bool" />
+  <attr name="attr_0x7f0404de" formats="reference" />
+  <attr name="attr_0x7f0404df" formats="reference" />
+  <attr name="attr_0x7f0404e0" formats="reference" />
+  <attr name="attr_0x7f0404e1" formats="reference" />
+  <attr name="attr_0x7f0404e2" formats="string" />
+  <attr name="attr_0x7f0404e3" formats="dimension" />
+  <attr name="attr_0x7f0404e4" formats="reference" />
+  <attr name="attr_0x7f0404e5" formats="string" />
+  <attr name="attr_0x7f0404e6" formats="bool" />
+  <attr name="attr_0x7f0404e7" formats="bool" />
+  <attr name="attr_0x7f0404e8" formats="bool" />
+  <attr name="attr_0x7f0404e9" formats="dimension" />
+  <attr name="attr_0x7f0404ea" formats="color" />
+  <attr name="attr_0x7f0404eb" formats="dimension" />
+  <attr name="attr_0x7f0404ec" formats="dimension" />
+  <attr name="attr_0x7f0404ed" formats="reference" />
+  <attr name="attr_0x7f0404ee" formats="dimension" />
+  <attr name="attr_0x7f0404ef" formats="color" />
+  <attr name="attr_0x7f0404f0">
+    <enum name="id_0x7f0a05b1" value="3" />
+    <enum name="id_0x7f0a05b0" value="5" />
+    <enum name="id_0x7f0a05af" value="9" />
+    <enum name="id_0x7f0a0416" value="14" />
+    <enum name="id_0x7f0a0517" value="15" />
+    <enum name="id_0x7f0a005a" value="16" />
+  </attr>
+  <attr name="attr_0x7f0404f1" formats="dimension" />
+  <attr name="attr_0x7f0404f2" formats="color" />
+  <attr name="attr_0x7f0404f3" formats="dimension" />
+  <attr name="attr_0x7f0404f4" formats="dimension" />
+  <attr name="attr_0x7f0404f5" formats="color" />
+  <attr name="attr_0x7f0404f6">
+    <enum name="id_0x7f0a05b1" value="3" />
+    <enum name="id_0x7f0a05b0" value="5" />
+    <enum name="id_0x7f0a05af" value="9" />
+    <enum name="id_0x7f0a0416" value="14" />
+    <enum name="id_0x7f0a0517" value="15" />
+    <enum name="id_0x7f0a005a" value="16" />
+  </attr>
+  <attr name="attr_0x7f0404f7" formats="dimension" />
+  <attr name="attr_0x7f0404f8" formats="dimension" />
+  <attr name="attr_0x7f0404f9" formats="color" />
+  <attr name="attr_0x7f0404fa" formats="color" />
+  <attr name="attr_0x7f0404fb" formats="color" />
+  <attr name="attr_0x7f0404fc" formats="reference" />
+  <attr name="attr_0x7f0404fd" formats="color" />
+  <attr name="attr_0x7f0404fe">
+    <enum name="id_0x7f0a05b1" value="3" />
+    <enum name="id_0x7f0a05b0" value="5" />
+    <enum name="id_0x7f0a05af" value="9" />
+    <enum name="id_0x7f0a0416" value="14" />
+    <enum name="id_0x7f0a0517" value="15" />
+    <enum name="id_0x7f0a005a" value="16" />
+  </attr>
+  <attr name="attr_0x7f0404ff" formats="dimension" />
+  <attr name="attr_0x7f040500" formats="dimension" />
+  <attr name="attr_0x7f040501" formats="bool" />
+  <attr name="attr_0x7f040502" formats="integer" />
+  <attr name="attr_0x7f040503" formats="bool" />
+  <attr name="attr_0x7f040504" formats="color" />
+  <attr name="attr_0x7f040505">
+    <enum name="id_0x7f0a05b1" value="3" />
+    <enum name="id_0x7f0a05b0" value="5" />
+    <enum name="id_0x7f0a05af" value="9" />
+    <enum name="id_0x7f0a0416" value="14" />
+    <enum name="id_0x7f0a0517" value="15" />
+    <enum name="id_0x7f0a005a" value="16" />
+  </attr>
+  <attr name="attr_0x7f040506" formats="bool" />
+  <attr name="attr_0x7f040507" formats="string" />
+  <attr name="attr_0x7f040508" formats="bool" />
+  <attr name="attr_0x7f040509">
+    <enum name="id_0x7f0a0516" value="0" />
+    <enum name="id_0x7f0a01ec" value="1" />
+  </attr>
+  <attr name="attr_0x7f04050a" formats="bool" />
+  <attr name="attr_0x7f04050b" formats="dimension" />
+  <attr name="attr_0x7f04050c" formats="dimension" />
+  <attr name="attr_0x7f04050d" formats="dimension" />
+  <attr name="attr_0x7f04050e" formats="dimension" />
+  <attr name="attr_0x7f04050f" formats="dimension" />
+  <attr name="attr_0x7f040510" formats="dimension" />
+  <attr name="attr_0x7f040511" formats="reference" />
+  <attr name="attr_0x7f040512" formats="reference" />
+  <attr name="attr_0x7f040513" formats="color" />
+  <attr name="attr_0x7f040514">
+    <enum name="id_0x7f0a05b3" value="0" />
+    <enum name="id_0x7f0a03df" value="1" />
+    <enum name="id_0x7f0a01a3" value="2" />
+    <enum name="id_0x7f0a033a" value="3" />
+  </attr>
+  <attr name="attr_0x7f040515" formats="reference" />
+  <attr name="attr_0x7f040516" formats="bool" />
+  <attr name="attr_0x7f040517" formats="reference" />
+  <attr name="attr_0x7f040518" formats="reference" />
+  <attr name="attr_0x7f040519" formats="reference" />
+  <attr name="attr_0x7f04051a" formats="reference" />
+  <attr name="attr_0x7f04051b" formats="reference|color" />
+  <attr name="attr_0x7f04051c" formats="reference" />
+  <attr name="attr_0x7f04051d" formats="reference" />
+  <attr name="attr_0x7f04051e" formats="string" />
+  <attr name="attr_0x7f04051f" formats="bool" />
+  <attr name="attr_0x7f040520" formats="reference" />
+  <attr name="attr_0x7f040521">
+    <enum name="id_0x7f0a068d" value="0" />
+    <enum name="id_0x7f0a02f0" value="1" />
+    <enum name="id_0x7f0a0508" value="2" />
+    <enum name="id_0x7f0a0099" value="3" />
+    <enum name="id_0x7f0a03df" value="4" />
+    <enum name="id_0x7f0a05b3" value="5" />
+    <enum name="id_0x7f0a01a3" value="6" />
+  </attr>
+  <attr name="attr_0x7f040522" formats="reference" />
+  <attr name="attr_0x7f040523" formats="dimension" />
+  <attr name="attr_0x7f040524" formats="reference" />
+  <attr name="attr_0x7f040525" formats="color" />
+  <attr name="attr_0x7f040526" formats="color" />
+  <attr name="attr_0x7f040527" formats="color" />
+  <attr name="attr_0x7f040528" formats="dimension" />
+  <attr name="attr_0x7f040529" formats="reference" />
+  <attr name="attr_0x7f04052a" formats="color" />
+  <attr name="attr_0x7f04052b">
+    <enum name="id_0x7f0a05b1" value="3" />
+    <enum name="id_0x7f0a05b0" value="5" />
+    <enum name="id_0x7f0a05af" value="9" />
+    <enum name="id_0x7f0a0416" value="14" />
+    <enum name="id_0x7f0a0517" value="15" />
+    <enum name="id_0x7f0a005a" value="16" />
+  </attr>
+  <attr name="attr_0x7f04052c" formats="dimension" />
+  <attr name="attr_0x7f04052d" formats="dimension" />
+  <attr name="attr_0x7f04052e" formats="dimension" />
+  <attr name="attr_0x7f04052f" formats="dimension" />
+  <attr name="attr_0x7f040530" formats="color" />
+  <attr name="attr_0x7f040531">
+    <enum name="id_0x7f0a05b1" value="3" />
+    <enum name="id_0x7f0a05b0" value="5" />
+    <enum name="id_0x7f0a05af" value="9" />
+    <enum name="id_0x7f0a0416" value="14" />
+    <enum name="id_0x7f0a0517" value="15" />
+    <enum name="id_0x7f0a005a" value="16" />
+  </attr>
+  <attr name="attr_0x7f040532" formats="bool" />
+  <attr name="attr_0x7f040533" formats="string">
+    <enum name="id_0x7f0a05b2" value="0" />
+    <enum name="id_0x7f0a000f" value="1" />
+    <enum name="id_0x7f0a013f" value="2" />
+    <enum name="id_0x7f0a02f9" value="3" />
+  </attr>
+  <attr name="attr_0x7f040534">
+    <flag name="id_0x7f0a0428" value="0" />
+    <flag name="id_0x7f0a0096" value="1" />
+  </attr>
+  <attr name="attr_0x7f040535" formats="float" />
+  <attr name="attr_0x7f040536" formats="reference" />
+  <attr name="attr_0x7f040537" formats="reference" />
+  <attr name="attr_0x7f040538" formats="reference" />
+  <attr name="attr_0x7f040539" formats="float" />
+  <attr name="attr_0x7f04053a" formats="integer" />
+  <attr name="attr_0x7f04053b" formats="color" />
+  <attr name="attr_0x7f04053c" formats="bool" />
+  <attr name="attr_0x7f04053d" formats="bool" />
+  <attr name="attr_0x7f04053e" formats="bool" />
+  <attr name="attr_0x7f04053f" formats="bool" />
+  <attr name="attr_0x7f040540" formats="bool" />
+  <attr name="attr_0x7f040541" formats="bool" />
+  <attr name="attr_0x7f040542" formats="bool" />
+  <attr name="attr_0x7f040543" formats="dimension" />
+  <attr name="attr_0x7f040544" formats="dimension" />
+  <attr name="attr_0x7f040545" formats="reference" />
+  <attr name="attr_0x7f040546" formats="dimension" />
+  <attr name="attr_0x7f040547" formats="dimension" />
+  <attr name="attr_0x7f040548" formats="string" />
+  <attr name="attr_0x7f040549">
+    <enum name="id_0x7f0a06ac" value="0" />
+    <enum name="id_0x7f0a00a3" value="1" />
+    <enum name="id_0x7f0a0428" value="2" />
+  </attr>
+  <attr name="attr_0x7f04054a">
+    <enum name="id_0x7f0a0429" value="0" />
+    <enum name="id_0x7f0a02a2" value="1" />
+  </attr>
+  <attr name="attr_0x7f04054b" formats="reference" />
+  <attr name="attr_0x7f04054c" formats="reference" />
+  <attr name="attr_0x7f04054d" formats="float" />
+  <attr name="attr_0x7f04054e" formats="integer" />
+  <attr name="attr_0x7f04054f" formats="float|dimension" />
+  <attr name="attr_0x7f040550" formats="float" />
+  <attr name="attr_0x7f040551">
+    <enum name="id_0x7f0a057a" value="0" />
+    <enum name="id_0x7f0a05ae" value="1" />
+    <enum name="id_0x7f0a06a3" value="2" />
+    <enum name="id_0x7f0a0515" value="3" />
+    <enum name="id_0x7f0a0507" value="4" />
+    <enum name="id_0x7f0a0121" value="5" />
+    <enum name="id_0x7f0a00a2" value="6" />
+  </attr>
+  <attr name="attr_0x7f040552">
+    <enum name="id_0x7f0a048e" value="0" />
+    <enum name="id_0x7f0a0470" value="1" />
+  </attr>
+  <attr name="attr_0x7f040553" formats="reference" />
+  <attr name="attr_0x7f040554" formats="bool" />
+  <attr name="attr_0x7f040555" formats="bool" />
+  <attr name="attr_0x7f040556" formats="bool" />
+  <attr name="attr_0x7f040557" formats="dimension|fraction" />
+  <attr name="attr_0x7f040558" formats="dimension|fraction" />
+  <attr name="attr_0x7f040559" formats="dimension|fraction" />
+  <attr name="attr_0x7f04055a" formats="dimension|fraction" />
+  <attr name="attr_0x7f04055b" formats="dimension|fraction" />
+  <attr name="attr_0x7f04055c" formats="dimension|fraction" />
+  <attr name="attr_0x7f04055d" formats="bool" />
+  <attr name="attr_0x7f04055e" formats="reference" />
+  <attr name="attr_0x7f04055f" formats="integer" />
+  <attr name="attr_0x7f040560" formats="color" />
+  <attr name="attr_0x7f040561" formats="color" />
+  <attr name="attr_0x7f040562" formats="reference" />
+  <attr name="attr_0x7f040563" formats="reference" />
+  <attr name="attr_0x7f040564" formats="reference" />
+</resources>

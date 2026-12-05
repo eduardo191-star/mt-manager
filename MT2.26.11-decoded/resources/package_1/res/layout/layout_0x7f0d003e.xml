@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:id="@id/id_0x7f0a0329"
+              android:layout_width="fill_parent"
+              android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android">
+  <include layout="@layout/layout_0x7f0d0040" />
+  <FrameLayout android:layout_width="fill_parent"
+               android:layout_height="fill_parent">
+    <ScrollView android:id="@id/id_0x7f0a0116"
+                android:visibility="gone"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent">
+      <include layout="@layout/layout_0x7f0d003f" />
+    </ScrollView>
+    <TextView android:textSize="20.0sp"
+              android:textColor="?android:attr/textColorSecondary"
+              android:gravity="center"
+              android:id="@id/id_0x7f0a019e"
+              android:visibility="gone"
+              android:layout_width="fill_parent"
+              android:layout_height="fill_parent"
+              android:text="@string/string_0x7f120570" />
+    <FrameLayout android:id="@id/id_0x7f0a0306"
+                 android:focusable="true"
+                 android:focusableInTouchMode="true"
+                 android:visibility="visible"
+                 android:clickable="true"
+                 android:layout_width="fill_parent"
+                 android:layout_height="fill_parent">
+      <ProgressBar android:layout_gravity="center"
+                   android:layout_width="60.0dp"
+                   android:layout_height="60.0dp" />
+    </FrameLayout>
+  </FrameLayout>
+</LinearLayout>

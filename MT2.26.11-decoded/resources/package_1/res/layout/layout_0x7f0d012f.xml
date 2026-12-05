@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<CheckBox android:textSize="14.0sp"
+          android:id="@id/id_0x7f0a028f"
+          android:layout_width="fill_parent"
+          android:layout_height="wrap_content"
+          android:minHeight="48.0dp"
+          android:text="@string/string_0x7f120489" xmlns:android="http://schemas.android.com/apk/res/android" />

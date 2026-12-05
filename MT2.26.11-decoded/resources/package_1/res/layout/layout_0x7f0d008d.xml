@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:paddingLeft="?attr/attr_0x7f04018a"
+              android:paddingRight="?attr/attr_0x7f04018a"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <TextView android:ellipsize="end"
+            android:gravity="start"
+            android:id="@id/title"
+            android:paddingTop="@dimen/dimen_0x7f070025"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/string_0x7f120387"
+            android:singleLine="true"
+            android:textAlignment="viewStart"
+            style="?android:attr/windowTitleStyle" />
+  <ScrollView android:layout_width="fill_parent"
+              android:layout_height="wrap_content"
+              android:layout_marginTop="8.0dp"
+              android:fillViewport="true">
+    <LinearLayout android:orientation="vertical"
+                  android:layout_width="fill_parent"
+                  android:layout_height="wrap_content">
+      <TextView android:textSize="16.0sp"
+                android:textColor="?android:attr/textColorPrimary"
+                android:id="@id/id_0x7f0a03d9"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/string_0x7f1201ac" />
+      <TextView android:textSize="17.0sp"
+                android:textColor="?android:attr/textColorPrimary"
+                android:id="@id/id_0x7f0a0277"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12.0dp"
+                android:text="@string/string_0x7f1201ae"
+                style="?android:attr/windowTitleStyle" />
+      <TextView android:textSize="16.0sp"
+                android:textColor="?android:attr/textColorSecondary"
+                android:id="@id/id_0x7f0a0278"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4.0dp"
+                android:text="@string/string_0x7f1201ad"
+                android:textIsSelectable="true" />
+    </LinearLayout>
+  </ScrollView>
+</LinearLayout>

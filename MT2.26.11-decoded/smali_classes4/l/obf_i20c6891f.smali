@@ -1,0 +1,408 @@
+.class public final Ll/ۨ֡ۢ;
+.super Ll/ۤ۠۬;
+.source "V6PG"
+
+
+# instance fields
+.field public final ֨:I
+
+.field public final ֫:Z
+
+.field public final ۙ:Z
+
+.field public final ۟:Z
+
+.field public final ۡ:Z
+
+.field public final ܶ:I
+
+.field public final ᩵:I
+
+
+# direct methods
+.method public constructor <init>(IIIZZZZ)V
+    .registers 8
+
+    .line 243
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Ll/ۨ֡ۢ;->᩵:I
+
+    iput p2, p0, Ll/ۨ֡ۢ;->֨:I
+
+    iput p3, p0, Ll/ۨ֡ۢ;->ܶ:I
+
+    iput-boolean p4, p0, Ll/ۨ֡ۢ;->֫:Z
+
+    iput-boolean p5, p0, Ll/ۨ֡ۢ;->ۙ:Z
+
+    iput-boolean p6, p0, Ll/ۨ֡ۢ;->ۡ:Z
+
+    iput-boolean p7, p0, Ll/ۨ֡ۢ;->۟:Z
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֨(Ll/ۨ֡ۢ;)I
+    .registers 1
+
+    .line 0
+    iget p0, p0, Ll/ۨ֡ۢ;->֨:I
+
+    return p0
+.end method
+
+.method public static bridge synthetic ֫(Ll/ۨ֡ۢ;)Z
+    .registers 1
+
+    .line 0
+    iget-boolean p0, p0, Ll/ۨ֡ۢ;->֫:Z
+
+    return p0
+.end method
+
+.method public static bridge synthetic ۙ(Ll/ۨ֡ۢ;)Z
+    .registers 1
+
+    .line 0
+    iget-boolean p0, p0, Ll/ۨ֡ۢ;->ۙ:Z
+
+    return p0
+.end method
+
+.method public static bridge synthetic ۟(Ll/ۨ֡ۢ;)Z
+    .registers 1
+
+    .line 0
+    iget-boolean p0, p0, Ll/ۨ֡ۢ;->۟:Z
+
+    return p0
+.end method
+
+.method public static bridge synthetic ۡ(Ll/ۨ֡ۢ;)Z
+    .registers 1
+
+    .line 0
+    iget-boolean p0, p0, Ll/ۨ֡ۢ;->ۡ:Z
+
+    return p0
+.end method
+
+.method public static bridge synthetic ܶ(Ll/ۨ֡ۢ;)I
+    .registers 1
+
+    .line 0
+    iget p0, p0, Ll/ۨ֡ۢ;->ܶ:I
+
+    return p0
+.end method
+
+.method public static bridge synthetic ᩵(Ll/ۨ֡ۢ;)I
+    .registers 1
+
+    .line 0
+    iget p0, p0, Ll/ۨ֡ۢ;->᩵:I
+
+    return p0
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 4
+
+    .line 243
+    instance-of v0, p1, Ll/ۨ֡ۢ;
+
+    if-eqz v0, :cond_32
+
+    check-cast p1, Ll/ۨ֡ۢ;
+
+    iget-boolean v0, p0, Ll/ۨ֡ۢ;->֫:Z
+
+    iget-boolean v1, p1, Ll/ۨ֡ۢ;->֫:Z
+
+    if-ne v0, v1, :cond_32
+
+    iget-boolean v0, p0, Ll/ۨ֡ۢ;->ۙ:Z
+
+    iget-boolean v1, p1, Ll/ۨ֡ۢ;->ۙ:Z
+
+    if-ne v0, v1, :cond_32
+
+    iget-boolean v0, p0, Ll/ۨ֡ۢ;->ۡ:Z
+
+    iget-boolean v1, p1, Ll/ۨ֡ۢ;->ۡ:Z
+
+    if-ne v0, v1, :cond_32
+
+    iget-boolean v0, p0, Ll/ۨ֡ۢ;->۟:Z
+
+    iget-boolean v1, p1, Ll/ۨ֡ۢ;->۟:Z
+
+    if-ne v0, v1, :cond_32
+
+    iget v0, p0, Ll/ۨ֡ۢ;->᩵:I
+
+    iget v1, p1, Ll/ۨ֡ۢ;->᩵:I
+
+    if-ne v0, v1, :cond_32
+
+    iget v0, p0, Ll/ۨ֡ۢ;->֨:I
+
+    iget v1, p1, Ll/ۨ֡ۢ;->֨:I
+
+    if-ne v0, v1, :cond_32
+
+    iget v0, p0, Ll/ۨ֡ۢ;->ܶ:I
+
+    iget p1, p1, Ll/ۨ֡ۢ;->ܶ:I
+
+    if-ne v0, p1, :cond_32
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_32
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final hashCode()I
+    .registers 4
+
+    .line 0
+    iget-boolean v0, p0, Ll/ۨ֡ۢ;->֫:Z
+
+    const/16 v1, 0x4d5
+
+    if-eqz v0, :cond_9
+
+    const/16 v0, 0x4cf
+
+    goto :goto_b
+
+    :cond_9
+    const/16 v0, 0x4d5
+
+    :goto_b
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-boolean v2, p0, Ll/ۨ֡ۢ;->ۙ:Z
+
+    if-eqz v2, :cond_14
+
+    const/16 v2, 0x4cf
+
+    goto :goto_16
+
+    :cond_14
+    const/16 v2, 0x4d5
+
+    :goto_16
+    add-int/2addr v0, v2
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-boolean v2, p0, Ll/ۨ֡ۢ;->ۡ:Z
+
+    if-eqz v2, :cond_20
+
+    const/16 v2, 0x4cf
+
+    goto :goto_22
+
+    :cond_20
+    const/16 v2, 0x4d5
+
+    :goto_22
+    add-int/2addr v0, v2
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-boolean v2, p0, Ll/ۨ֡ۢ;->۟:Z
+
+    if-eqz v2, :cond_2b
+
+    const/16 v1, 0x4cf
+
+    :cond_2b
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    .line 243
+    iget v1, p0, Ll/ۨ֡ۢ;->᩵:I
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget v1, p0, Ll/ۨ֡ۢ;->֨:I
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget v1, p0, Ll/ۨ֡ۢ;->ܶ:I
+
+    add-int/2addr v0, v1
+
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 10
+
+    .line 243
+    iget v0, p0, Ll/ۨ֡ۢ;->᩵:I
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    iget v1, p0, Ll/ۨ֡ۢ;->֨:I
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    iget v2, p0, Ll/ۨ֡ۢ;->ܶ:I
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    iget-boolean v3, p0, Ll/ۨ֡ۢ;->֫:Z
+
+    invoke-static {v3}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v3
+
+    iget-boolean v4, p0, Ll/ۨ֡ۢ;->ۙ:Z
+
+    invoke-static {v4}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v4
+
+    iget-boolean v5, p0, Ll/ۨ֡ۢ;->ۡ:Z
+
+    invoke-static {v5}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v5
+
+    iget-boolean v6, p0, Ll/ۨ֡ۢ;->۟:Z
+
+    invoke-static {v6}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v6
+
+    const/4 v7, 0x7
+
+    new-array v7, v7, [Ljava/lang/Object;
+
+    const/4 v8, 0x0
+
+    aput-object v0, v7, v8
+
+    const/4 v0, 0x1
+
+    aput-object v1, v7, v0
+
+    const/4 v1, 0x2
+
+    aput-object v2, v7, v1
+
+    const/4 v1, 0x3
+
+    aput-object v3, v7, v1
+
+    const/4 v1, 0x4
+
+    aput-object v4, v7, v1
+
+    const/4 v1, 0x5
+
+    aput-object v5, v7, v1
+
+    const/4 v1, 0x6
+
+    aput-object v6, v7, v1
+
+    const-string v1, "start;end;type;breakBefore;protectedText;groupBefore;protectedGap"
+
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    if-nez v2, :cond_4d
+
+    new-array v1, v8, [Ljava/lang/String;
+
+    goto :goto_53
+
+    :cond_4d
+    const-string v2, ";"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v1
+
+    :goto_53
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v3, "["
+
+    .line 0
+    const-class v4, Ll/ۨ֡ۢ;
+
+    invoke-static {v4, v2, v3}, Lorg/bouncycastle/asn1/bc/ExternalValue$$ExternalSyntheticOutline0;->m(Ljava/lang/Class;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+
+    .line 243
+    :goto_5f
+    array-length v3, v1
+
+    if-ge v8, v3, :cond_7d
+
+    aget-object v3, v1, v8
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v3, "="
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    aget-object v3, v7, v8
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    array-length v3, v1
+
+    sub-int/2addr v3, v0
+
+    if-eq v8, v3, :cond_7a
+
+    const-string v3, ", "
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :cond_7a
+    add-int/lit8 v8, v8, 0x1
+
+    goto :goto_5f
+
+    :cond_7d
+    const-string v0, "]"
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

@@ -1,0 +1,136 @@
+.class public final Ll/ܺ᩺᩸;
+.super Ll/ܳܰ᩸;
+.source "N673"
+
+
+# instance fields
+.field public c:[I
+
+.field public d:I
+
+
+# virtual methods
+.method public final accept(I)V
+    .registers 5
+
+    .line 475
+    iget-object v0, p0, Ll/ܺ᩺᩸;->c:[I
+
+    iget v1, p0, Ll/ܺ᩺᩸;->d:I
+
+    add-int/lit8 v2, v1, 0x1
+
+    iput v2, p0, Ll/ܺ᩺᩸;->d:I
+
+    aput p1, v0, v1
+
+    return-void
+.end method
+
+.method public final c(J)V
+    .registers 6
+
+    const-wide/32 v0, 0x7ffffff7
+
+    cmp-long v2, p1, v0
+
+    if-gez v2, :cond_d
+
+    long-to-int p2, p1
+
+    .line 454
+    new-array p1, p2, [I
+
+    iput-object p1, p0, Ll/ܺ᩺᩸;->c:[I
+
+    return-void
+
+    .line 453
+    :cond_d
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string p2, "Stream size exceeds max array size"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final end()V
+    .registers 5
+
+    .line 459
+    iget-object v0, p0, Ll/ܺ᩺᩸;->c:[I
+
+    iget v1, p0, Ll/ܺ᩺᩸;->d:I
+
+    const/4 v2, 0x0
+
+    invoke-static {v0, v2, v1}, Ljava/util/Arrays;->sort([III)V
+
+    .line 460
+    iget v0, p0, Ll/ܺ᩺᩸;->d:I
+
+    int-to-long v0, v0
+
+    iget-object v3, p0, Ll/ܿۖ᩸;->a:Ll/᩵ۚ᩸;
+
+    invoke-interface {v3, v0, v1}, Ll/᩵ۚ᩸;->c(J)V
+
+    .line 461
+    iget-boolean v0, p0, Ll/ܳܰ᩸;->b:Z
+
+    if-nez v0, :cond_22
+
+    .line 462
+    :goto_14
+    iget v0, p0, Ll/ܺ᩺᩸;->d:I
+
+    if-ge v2, v0, :cond_36
+
+    .line 463
+    iget-object v0, p0, Ll/ܺ᩺᩸;->c:[I
+
+    aget v0, v0, v2
+
+    invoke-interface {v3, v0}, Ll/᩵ۚ᩸;->accept(I)V
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_14
+
+    .line 466
+    :cond_22
+    :goto_22
+    iget v0, p0, Ll/ܺ᩺᩸;->d:I
+
+    if-ge v2, v0, :cond_36
+
+    invoke-interface {v3}, Ll/᩵ۚ᩸;->f()Z
+
+    move-result v0
+
+    if-nez v0, :cond_36
+
+    .line 467
+    iget-object v0, p0, Ll/ܺ᩺᩸;->c:[I
+
+    aget v0, v0, v2
+
+    invoke-interface {v3, v0}, Ll/᩵ۚ᩸;->accept(I)V
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_22
+
+    .line 469
+    :cond_36
+    invoke-interface {v3}, Ll/᩵ۚ᩸;->end()V
+
+    const/4 v0, 0x0
+
+    .line 470
+    iput-object v0, p0, Ll/ܺ᩺᩸;->c:[I
+
+    return-void
+.end method

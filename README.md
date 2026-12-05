@@ -8,6 +8,9 @@ Contenido del repositorio:
 - `ARSCLib/` — recursos y librería ARSC del proyecto.
 - `mtkit/` — herramienta unificada (ARSCLib + smali + apksig) que genera `MTKit.jar`:
   analiza, decodifica, reconstruye y firma APKs (ver `ANALISIS.md`).
+- `MT2.26.11-decoded/` — salida decodificada del APK, subida como contenido directo
+  (no comprimida): `AndroidManifest.xml`, `resources/`, `root/`, `signatures/`,
+  `smali/`…`smali_classes5/`, `path-map.json` y `analysis-report.txt`.
 
 ## MTKit (analizar / decodificar / reconstruir / firmar)
 

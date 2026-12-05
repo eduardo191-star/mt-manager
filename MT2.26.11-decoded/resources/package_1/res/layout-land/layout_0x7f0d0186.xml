@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<merge android:id="@id/id_0x7f0a0354"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <l.ۢۖ android:orientation="vertical"
+        android:id="@id/id_0x7f0a0346"
+        android:layout_width="0.0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20.0dp"
+        app:attr_0x7f04013d="material_clock_display,material_clock_period_toggle"
+        app:attr_0x7f04021d="@dimen/dimen_0x7f070264"
+        app:attr_0x7f0402be="id_0x7f0a0469"
+        app:attr_0x7f0402d7="id_0x7f0a0469"
+        app:attr_0x7f0402db="id_0x7f0a0469" />
+  <include android:id="@id/material_clock_display"
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           layout="@layout/layout_0x7f0d017c" />
+  <include android:id="@id/material_clock_period_toggle"
+           android:layout_width="0.0dp"
+           android:layout_height="wrap_content"
+           layout="@layout/layout_0x7f0d017f" />
+  <com.google.android.material.timepicker.ClockFaceView android:id="@id/id_0x7f0a0347"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/dimen_0x7f070058"
+                        app:attr_0x7f0402d6="@id/id_0x7f0a0346"
+                        app:attr_0x7f0402db="id_0x7f0a0469" />
+</merge>

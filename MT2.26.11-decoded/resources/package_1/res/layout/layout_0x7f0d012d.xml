@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<ImageButton android:id="@id/id_0x7f0a045f"
+             android:background="?attr/attr_0x7f040001"
+             android:paddingTop="@dimen/dimen_0x7f0700c0"
+             android:paddingBottom="@dimen/dimen_0x7f0700c0"
+             android:layout_width="@dimen/dimen_0x7f0700c1"
+             android:layout_height="@dimen/dimen_0x7f0700ba"
+             android:scaleType="centerInside"
+             android:paddingStart="@dimen/dimen_0x7f0700bf"
+             android:paddingEnd="@dimen/dimen_0x7f0700bf"
+             app:attr_0x7f040504="?attr/attr_0x7f040101" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

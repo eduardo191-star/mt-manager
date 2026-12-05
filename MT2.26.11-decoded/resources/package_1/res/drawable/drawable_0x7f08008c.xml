@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+  <item android:state_checked="true">
+    <shape android:shape="rectangle">
+      <corners android:topRightRadius="13.0dp"
+               android:bottomRightRadius="13.0dp" />
+      <solid android:color="?attr/attr_0x7f0400f3" />
+    </shape>
+  </item>
+  <item android:drawable="@drawable/drawable_0x7f08008d" />
+</selector>

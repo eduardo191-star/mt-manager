@@ -1,0 +1,35 @@
+.class public final Ll/ܶۘܰ;
+.super Ll/۫ۘܰ;
+.source "U7V0"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    .line 43
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final update([B)V
+    .registers 3
+
+    .line 139
+    iget-object v0, p0, Ll/۫ۘܰ;->֨:Ljava/security/Signature;
+
+    invoke-virtual {v0, p1}, Ljava/security/Signature;->update([B)V
+
+    return-void
+.end method
+
+.method public final ֫()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "ecdsa-sha2-nistp384"
+
+    return-object v0
+.end method

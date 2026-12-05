@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:paddingLeft="?attr/attr_0x7f04018a"
+              android:paddingTop="@dimen/dimen_0x7f070025"
+              android:paddingRight="?attr/attr_0x7f04018a"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <TextView android:ellipsize="end"
+            android:id="@id/title"
+            android:paddingBottom="15.0dp"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/string_0x7f120ad9"
+            android:singleLine="true"
+            style="?android:attr/windowTitleStyle" />
+  <l.֡ۧۢ android:id="@id/id_0x7f0a0186"
+         android:layout_width="fill_parent"
+         android:layout_height="wrap_content"
+         app:attr_0x7f0403ef="select_keyword" />
+  <l.ۘ᩹ۢ android:layout_width="fill_parent"
+         android:layout_height="fill_parent">
+    <RadioButton android:id="@id/id_0x7f0a04c4"
+                 android:paddingRight="2.0dp"
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:text="@string/string_0x7f120ada" />
+    <RadioButton android:id="@id/id_0x7f0a04c5"
+                 android:paddingRight="2.0dp"
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:text="@string/string_0x7f120adc" />
+    <RadioButton android:id="@id/id_0x7f0a04c6"
+                 android:paddingRight="2.0dp"
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:text="@string/string_0x7f120add" />
+    <RadioButton android:id="@id/radioButton3"
+                 android:paddingRight="2.0dp"
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:text="@string/string_0x7f120adb" />
+  </l.ۘ᩹ۢ>
+  <CheckBox android:id="@id/id_0x7f0a00e2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/string_0x7f1205a5" />
+</LinearLayout>

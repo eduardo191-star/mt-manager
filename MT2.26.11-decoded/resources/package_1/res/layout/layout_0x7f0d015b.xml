@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="horizontal"
+              android:paddingLeft="?attr/attr_0x7f04018a"
+              android:paddingTop="2.0dp"
+              android:paddingRight="?attr/attr_0x7f04018a"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <l.᩷᩸᩵ android:layout_width="0.0dp"
+         android:layout_height="wrap_content"
+         android:layout_weight="1.0" />
+  <ImageView android:id="@id/drag"
+             android:paddingLeft="2.0dp"
+             android:paddingRight="2.0dp"
+             android:layout_width="wrap_content"
+             android:layout_height="fill_parent"
+             app:attr_0x7f040458="@drawable/drawable_0x7f08020a" />
+</LinearLayout>

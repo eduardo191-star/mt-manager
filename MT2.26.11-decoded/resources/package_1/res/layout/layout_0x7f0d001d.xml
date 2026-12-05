@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<FrameLayout android:id="@id/id_0x7f0a0184"
+             android:background="#40000000"
+             android:layout_width="fill_parent"
+             android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android">
+  <LinearLayout android:orientation="vertical"
+                android:id="@id/linearLayout"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+    <View android:id="@id/id_0x7f0a06cf"
+          android:background="@color/color_0x7f060055"
+          android:layout_width="fill_parent"
+          android:layout_height="0.0px" />
+    <LinearLayout android:orientation="vertical"
+                  android:background="?android:attr/colorBackground"
+                  android:paddingLeft="20.0dp"
+                  android:paddingTop="12.0dp"
+                  android:paddingRight="20.0dp"
+                  android:paddingBottom="4.0dp"
+                  android:layout_width="fill_parent"
+                  android:layout_height="wrap_content">
+      <LinearLayout android:orientation="horizontal"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content">
+        <TextView android:ellipsize="end"
+                  android:gravity="start"
+                  android:id="@id/id_0x7f0a007f"
+                  android:layout_width="0.0dp"
+                  android:layout_height="wrap_content"
+                  android:text="@string/string_0x7f120a72"
+                  android:singleLine="true"
+                  android:layout_weight="1.0"
+                  android:textAlignment="viewStart"
+                  style="?android:attr/windowTitleStyle" />
+        <FrameLayout android:id="@id/id_0x7f0a055a"
+                     android:background="?android:attr/selectableItemBackground"
+                     android:paddingLeft="6.0dp"
+                     android:paddingRight="6.0dp"
+                     android:layout_width="wrap_content"
+                     android:layout_height="fill_parent">
+          <ImageView android:layout_gravity="center"
+                     android:id="@id/id_0x7f0a0298"
+                     android:layout_width="wrap_content"
+                     android:layout_height="wrap_content" />
+        </FrameLayout>
+        <Space android:layout_width="5.0dp"
+               android:layout_height="1.0px" />
+        <FrameLayout android:id="@id/id_0x7f0a05bc"
+                     android:background="?android:attr/selectableItemBackground"
+                     android:paddingLeft="6.0dp"
+                     android:paddingRight="6.0dp"
+                     android:layout_width="wrap_content"
+                     android:layout_height="fill_parent">
+          <ImageView android:layout_gravity="center"
+                     android:id="@id/id_0x7f0a0297"
+                     android:layout_width="wrap_content"
+                     android:layout_height="wrap_content" />
+        </FrameLayout>
+      </LinearLayout>
+      <l.ۨ֡۟ android:gravity="center|start|top"
+             android:id="@id/id_0x7f0a0186"
+             android:paddingTop="@dimen/dimen_0x7f070025"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content"
+             android:maxLines="1"
+             android:singleLine="true"
+             android:inputType="text"
+             android:imeOptions="actionSearch" />
+      <l.᩻۬ android:gravity="bottom"
+            android:orientation="horizontal"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+        <Button android:textColor="?attr/attr_0x7f0400f3"
+                android:id="@android:id/button3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/string_0x7f120ac7"
+                style="?attr/attr_0x7f040098" />
+        <Space android:id="@id/id_0x7f0a0592"
+               android:visibility="invisible"
+               android:layout_width="0.0dp"
+               android:layout_height="0.0dp"
+               android:layout_weight="1.0" />
+        <Button android:textColor="?attr/attr_0x7f0400f3"
+                android:id="@android:id/button2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/string_0x7f12018c"
+                style="?attr/attr_0x7f040098" />
+        <Button android:textColor="?attr/attr_0x7f0400f3"
+                android:id="@android:id/button1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/string_0x7f12098c"
+                style="?attr/attr_0x7f04009a" />
+      </l.᩻۬>
+    </LinearLayout>
+    <View android:id="@id/shadow_right_top"
+          android:background="@drawable/drawable_0x7f0802c2"
+          android:visibility="visible"
+          android:layout_width="fill_parent"
+          android:layout_height="3.0dp"
+          android:alpha="?attr/attr_0x7f04043d" />
+  </LinearLayout>
+</FrameLayout>

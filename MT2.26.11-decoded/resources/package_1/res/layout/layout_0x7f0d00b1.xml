@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:paddingLeft="?attr/attr_0x7f04018a"
+              android:paddingRight="?attr/attr_0x7f04018a"
+              android:paddingBottom="10.0dp"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <TextView android:ellipsize="end"
+            android:gravity="start"
+            android:id="@id/title"
+            android:paddingTop="@dimen/dimen_0x7f070025"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/string_0x7f1203c7"
+            android:singleLine="true"
+            android:textAlignment="viewStart"
+            style="?android:attr/windowTitleStyle" />
+  <TextView android:textSize="12.0sp"
+            android:textColor="?android:attr/textColorSecondary"
+            android:ellipsize="start"
+            android:gravity="center"
+            android:id="@id/textView2"
+            android:paddingTop="@dimen/dimen_0x7f070025"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="/sdcard/android"
+            android:lines="2" />
+  <TextView android:gravity="end"
+            android:id="@id/textView1"
+            android:padding="5.0dp"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/string_0x7f120205"
+            android:singleLine="true" />
+  <Button android:layout_gravity="center_horizontal"
+          android:id="@id/id_0x7f0a00ac"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="@string/string_0x7f120ba0"
+          style="@style/style_0x7f13000d" />
+</LinearLayout>

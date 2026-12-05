@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<l.۠ۗۢ android:id="@id/id_0x7f0a0173"
+       android:layout_width="wrap_content"
+       android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android">
+  <LinearLayout android:orientation="vertical"
+                android:id="@id/id_0x7f0a0174"
+                android:background="?android:attr/colorBackground"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent">
+    <LinearLayout android:orientation="vertical"
+                  android:id="@id/id_0x7f0a017d"
+                  android:background="?attr/attr_0x7f04011c"
+                  android:layout_width="fill_parent"
+                  android:layout_height="wrap_content">
+      <l.ܰ᩻ android:id="@id/id_0x7f0a017c"
+            android:background="#00000000"
+            android:saveEnabled="false"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="fill_parent"
+                 android:layout_height="fill_parent">
+      <l.ۢۧ֨ android:id="@id/id_0x7f0a0176"
+             android:saveEnabled="false"
+             android:layout_width="fill_parent"
+             android:layout_height="fill_parent"
+             android:splitMotionEvents="false" />
+      <View android:id="@id/id_0x7f0a0565"
+            android:background="@drawable/drawable_0x7f0802c2"
+            android:layout_width="fill_parent"
+            android:layout_height="5.0dp"
+            android:alpha="?attr/attr_0x7f04043d" />
+    </FrameLayout>
+  </LinearLayout>
+</l.۠ۗۢ>
