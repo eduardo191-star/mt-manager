@@ -1,0 +1,47 @@
+.class public Lorg/bouncycastle/crypto/digests/Kangaroo$KangarooParameters$Builder;
+.super Ljava/lang/Object;
+
+
+# instance fields
+.field public thePersonal:[B
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public build()Lorg/bouncycastle/crypto/digests/Kangaroo$KangarooParameters;
+    .registers 3
+
+    new-instance v0, Lorg/bouncycastle/crypto/digests/Kangaroo$KangarooParameters;
+
+    invoke-direct {v0}, Lorg/bouncycastle/crypto/digests/Kangaroo$KangarooParameters;-><init>()V
+
+    iget-object v1, p0, Lorg/bouncycastle/crypto/digests/Kangaroo$KangarooParameters$Builder;->thePersonal:[B
+
+    if-eqz v1, :cond_c
+
+    invoke-static {v0, v1}, Lorg/bouncycastle/crypto/digests/Kangaroo$KangarooParameters;->access$002(Lorg/bouncycastle/crypto/digests/Kangaroo$KangarooParameters;[B)[B
+
+    :cond_c
+    return-object v0
+.end method
+
+.method public setPersonalisation([B)Lorg/bouncycastle/crypto/digests/Kangaroo$KangarooParameters$Builder;
+    .registers 2
+
+    invoke-static {p1}, Lorg/bouncycastle/util/Arrays;->clone([B)[B
+
+    move-result-object p1
+
+    iput-object p1, p0, Lorg/bouncycastle/crypto/digests/Kangaroo$KangarooParameters$Builder;->thePersonal:[B
+
+    return-object p0
+.end method

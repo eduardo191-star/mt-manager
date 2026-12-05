@@ -1,0 +1,18 @@
+.class public final synthetic Ll/ۧۖۖ;
+.super Ljava/lang/Object;
+.source "MA0A"
+
+# interfaces
+.implements Ljava/util/concurrent/Callable;
+
+
+# virtual methods
+.method public final call()Ljava/lang/Object;
+    .registers 2
+
+    invoke-static {}, Ll/ۘۖۖ;->֡()Ll/ۘۖۖ;
+
+    move-result-object v0
+
+    return-object v0
+.end method

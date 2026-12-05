@@ -1,0 +1,305 @@
+.class public final Ll/ۧۢۙ;
+.super Ljava/lang/Object;
+.source "T6ZS"
+
+
+# instance fields
+.field public ֨:I
+
+.field public final ֫:I
+
+.field public final ۙ:I
+
+.field public final ۟:I
+
+.field public ۡ:Z
+
+.field public ۢ:I
+
+.field public final synthetic ۨ:Ll/ۘۢۙ;
+
+.field public final ۫:I
+
+.field public final ܶ:I
+
+.field public ܿ:I
+
+.field public final ᩵:[I
+
+
+# direct methods
+.method public constructor <init>(Ll/ۘۢۙ;IIII)V
+    .registers 7
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۧۢۙ;->ۨ:Ll/ۘۢۙ;
+
+    const/4 v0, -0x1
+
+    iput v0, p0, Ll/ۧۢۙ;->֨:I
+
+    iput p2, p0, Ll/ۧۢۙ;->ۙ:I
+
+    iput p3, p0, Ll/ۧۢۙ;->֫:I
+
+    iput p4, p0, Ll/ۧۢۙ;->۫:I
+
+    iput p5, p0, Ll/ۧۢۙ;->۟:I
+
+    invoke-static {p1}, Ll/ۘۢۙ;->ܿ(Ll/ۘۢۙ;)I
+
+    move-result p1
+
+    iput p1, p0, Ll/ۧۢۙ;->ܶ:I
+
+    sub-int/2addr p1, p2
+
+    new-array p1, p1, [I
+
+    iput-object p1, p0, Ll/ۧۢۙ;->᩵:[I
+
+    iput p2, p0, Ll/ۧۢۙ;->ۢ:I
+
+    iput p2, p0, Ll/ۧۢۙ;->ܿ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫()Z
+    .registers 11
+
+    iget-boolean v0, p0, Ll/ۧۢۙ;->ۡ:Z
+
+    const/4 v1, 0x1
+
+    if-eqz v0, :cond_6
+
+    return v1
+
+    :cond_6
+    iget-object v0, p0, Ll/ۧۢۙ;->ۨ:Ll/ۘۢۙ;
+
+    invoke-static {v0}, Ll/ۘۢۙ;->۟(Ll/ۘۢۙ;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_c6
+
+    invoke-static {v0}, Ll/ۘۢۙ;->ܶ(Ll/ۘۢۙ;)Ll/ۧۢۙ;
+
+    move-result-object v2
+
+    if-ne v2, p0, :cond_c6
+
+    iget v2, p0, Ll/ۧۢۙ;->ܿ:I
+
+    const/4 v3, 0x0
+
+    iget v4, p0, Ll/ۧۢۙ;->ܶ:I
+
+    if-ge v2, v4, :cond_9c
+
+    add-int/lit8 v1, v2, 0x1
+
+    iput v1, p0, Ll/ۧۢۙ;->ܿ:I
+
+    invoke-static {v0}, Ll/ۘۢۙ;->᩵(Ll/ۘۢۙ;)[I
+
+    move-result-object v1
+
+    aget v1, v1, v2
+
+    iget-object v4, p0, Ll/ۧۢۙ;->᩵:[I
+
+    iget v5, p0, Ll/ۧۢۙ;->ۙ:I
+
+    if-ge v1, v5, :cond_2c
+
+    goto :goto_2f
+
+    :cond_2c
+    sub-int/2addr v1, v5
+
+    aget v1, v4, v1
+
+    :goto_2f
+    iget v6, p0, Ll/ۧۢۙ;->֫:I
+
+    invoke-static {v0}, Ll/ۘۢۙ;->۫(Ll/ۘۢۙ;)[I
+
+    move-result-object v7
+
+    if-ge v2, v6, :cond_40
+
+    aget v7, v7, v2
+
+    iget v8, p0, Ll/ۧۢۙ;->۫:I
+
+    invoke-static {v7, v8}, Ljava/lang/Math;->max(II)I
+
+    move-result v7
+
+    goto :goto_42
+
+    :cond_40
+    aget v7, v7, v2
+
+    :goto_42
+    if-ge v2, v6, :cond_51
+
+    invoke-static {v0}, Ll/ۘۢۙ;->ۡ(Ll/ۘۢۙ;)[I
+
+    move-result-object v6
+
+    aget v6, v6, v2
+
+    iget v8, p0, Ll/ۧۢۙ;->۟:I
+
+    invoke-static {v6, v8}, Ljava/lang/Math;->min(II)I
+
+    move-result v6
+
+    goto :goto_57
+
+    :cond_51
+    invoke-static {v0}, Ll/ۘۢۙ;->ۡ(Ll/ۘۢۙ;)[I
+
+    move-result-object v6
+
+    aget v6, v6, v2
+
+    :goto_57
+    if-ge v7, v6, :cond_98
+
+    invoke-static {v0}, Ll/ۘۢۙ;->֨(Ll/ۘۢۙ;)I
+
+    move-result v8
+
+    invoke-static {v0}, Ll/ۘۢۙ;->֫(Ll/ۘۢۙ;)I
+
+    move-result v9
+
+    if-eq v8, v9, :cond_98
+
+    invoke-static {v0}, Ll/ۘۢۙ;->֨(Ll/ۘۢۙ;)I
+
+    move-result v8
+
+    if-le v6, v8, :cond_98
+
+    invoke-static {v0}, Ll/ۘۢۙ;->֫(Ll/ۘۢۙ;)I
+
+    move-result v8
+
+    if-lt v7, v8, :cond_70
+
+    goto :goto_98
+
+    :cond_70
+    iget v8, p0, Ll/ۧۢۙ;->ۢ:I
+
+    add-int/lit8 v9, v8, 0x1
+
+    iput v9, p0, Ll/ۧۢۙ;->ۢ:I
+
+    invoke-static {v0}, Ll/ۘۢۙ;->۫(Ll/ۘۢۙ;)[I
+
+    move-result-object v9
+
+    aput v7, v9, v8
+
+    invoke-static {v0}, Ll/ۘۢۙ;->ۡ(Ll/ۘۢۙ;)[I
+
+    move-result-object v7
+
+    aput v6, v7, v8
+
+    invoke-static {v0}, Ll/ۘۢۙ;->᩵(Ll/ۘۢۙ;)[I
+
+    move-result-object v6
+
+    aput v1, v6, v8
+
+    invoke-static {v0}, Ll/ۘۢۙ;->ۙ(Ll/ۘۢۙ;)[Ll/۬ۨۙ;
+
+    move-result-object v1
+
+    invoke-static {v0}, Ll/ۘۢۙ;->ۙ(Ll/ۘۢۙ;)[Ll/۬ۨۙ;
+
+    move-result-object v0
+
+    aget-object v0, v0, v2
+
+    aput-object v0, v1, v8
+
+    sub-int/2addr v2, v5
+
+    aput v8, v4, v2
+
+    return v3
+
+    :cond_98
+    :goto_98
+    sub-int/2addr v2, v5
+
+    aput v1, v4, v2
+
+    return v3
+
+    :cond_9c
+    iget v2, p0, Ll/ۧۢۙ;->֨:I
+
+    if-gez v2, :cond_a4
+
+    iget v2, p0, Ll/ۧۢۙ;->ۢ:I
+
+    iput v2, p0, Ll/ۧۢۙ;->֨:I
+
+    :cond_a4
+    iget v2, p0, Ll/ۧۢۙ;->֨:I
+
+    if-ge v2, v4, :cond_b8
+
+    invoke-static {v0}, Ll/ۘۢۙ;->ۙ(Ll/ۘۢۙ;)[Ll/۬ۨۙ;
+
+    move-result-object v2
+
+    iget v5, p0, Ll/ۧۢۙ;->֨:I
+
+    add-int/lit8 v6, v5, 0x1
+
+    iput v6, p0, Ll/ۧۢۙ;->֨:I
+
+    const/4 v7, 0x0
+
+    aput-object v7, v2, v5
+
+    if-ge v6, v4, :cond_b8
+
+    return v3
+
+    :cond_b8
+    iget v2, p0, Ll/ۧۢۙ;->ۢ:I
+
+    invoke-static {v0, v2}, Ll/ۘۢۙ;->֫(Ll/ۘۢۙ;I)V
+
+    invoke-static {v0}, Ll/ۘۢۙ;->ۨ(Ll/ۘۢۙ;)V
+
+    iput-boolean v1, p0, Ll/ۧۢۙ;->ۡ:Z
+
+    invoke-static {v0}, Ll/ۘۢۙ;->ۢ(Ll/ۘۢۙ;)V
+
+    return v1
+
+    :cond_c6
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    const-string v1, "Syntax context clip is not active"
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method

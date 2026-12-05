@@ -1,0 +1,44 @@
+.class public Lorg/bouncycastle/pqc/crypto/rainbow/RainbowKeyParameters;
+.super Lorg/bouncycastle/crypto/params/AsymmetricKeyParameter;
+
+
+# instance fields
+.field public final docLength:I
+
+.field public final params:Lorg/bouncycastle/pqc/crypto/rainbow/RainbowParameters;
+
+
+# direct methods
+.method public constructor <init>(ZLorg/bouncycastle/pqc/crypto/rainbow/RainbowParameters;)V
+    .registers 3
+
+    invoke-direct {p0, p1}, Lorg/bouncycastle/crypto/params/AsymmetricKeyParameter;-><init>(Z)V
+
+    iput-object p2, p0, Lorg/bouncycastle/pqc/crypto/rainbow/RainbowKeyParameters;->params:Lorg/bouncycastle/pqc/crypto/rainbow/RainbowParameters;
+
+    invoke-virtual {p2}, Lorg/bouncycastle/pqc/crypto/rainbow/RainbowParameters;->getM()I
+
+    move-result p1
+
+    iput p1, p0, Lorg/bouncycastle/pqc/crypto/rainbow/RainbowKeyParameters;->docLength:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getDocLength()I
+    .registers 2
+
+    iget v0, p0, Lorg/bouncycastle/pqc/crypto/rainbow/RainbowKeyParameters;->docLength:I
+
+    return v0
+.end method
+
+.method public getParameters()Lorg/bouncycastle/pqc/crypto/rainbow/RainbowParameters;
+    .registers 2
+
+    iget-object v0, p0, Lorg/bouncycastle/pqc/crypto/rainbow/RainbowKeyParameters;->params:Lorg/bouncycastle/pqc/crypto/rainbow/RainbowParameters;
+
+    return-object v0
+.end method

@@ -1,0 +1,112 @@
+.class public final synthetic Ll/۟ۨۜ;
+.super Ljava/lang/Object;
+.source "37E8"
+
+# interfaces
+.implements Ljava/util/function/Function;
+
+
+# instance fields
+.field public final synthetic ᩹:I
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .registers 2
+
+    iput p1, p0, Ll/۟ۨۜ;->᩹:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public synthetic andThen(Ljava/util/function/Function;)Ljava/util/function/Function;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۜۨ᩸;->$default$andThen(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/function/Function;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 4
+
+    iget v0, p0, Ll/۟ۨۜ;->᩹:I
+
+    packed-switch v0, :pswitch_data_32
+
+    check-cast p1, Ll/ۚ᩵ۖ;
+
+    invoke-static {p1}, Ll/۫ܶۖ;->֫(Ll/ۚ᩵ۖ;)Ll/ۖ۬᩸;
+
+    move-result-object p1
+
+    return-object p1
+
+    :pswitch_c
+    check-cast p1, Lcom/google/android/material/color/utilities/DynamicScheme;
+
+    invoke-static {p1}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->$r8$lambda$DwU9BENCiZB8PlYhnEYDmpZAhgQ(Lcom/google/android/material/color/utilities/DynamicScheme;)Ljava/lang/Double;
+
+    move-result-object p1
+
+    return-object p1
+
+    :pswitch_13
+    check-cast p1, Lcom/google/android/material/color/utilities/DynamicScheme;
+
+    invoke-static {p1}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->$r8$lambda$N0MqKgI37q-hoL-3eM5Ia-8Wdtw(Lcom/google/android/material/color/utilities/DynamicScheme;)Ljava/lang/Double;
+
+    move-result-object p1
+
+    return-object p1
+
+    :pswitch_1a
+    check-cast p1, Lcom/google/android/material/color/utilities/DynamicScheme;
+
+    invoke-static {p1}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->$r8$lambda$Zly7fa0uOal4E3fLslmkRD_9L5E(Lcom/google/android/material/color/utilities/DynamicScheme;)Ljava/lang/Double;
+
+    move-result-object p1
+
+    return-object p1
+
+    :pswitch_21
+    check-cast p1, Ljava/lang/Integer;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "#"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+
+    :pswitch_data_32
+    .packed-switch 0x0
+        :pswitch_21
+        :pswitch_1a
+        :pswitch_13
+        :pswitch_c
+    .end packed-switch
+.end method
+
+.method public synthetic compose(Ljava/util/function/Function;)Ljava/util/function/Function;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۜۨ᩸;->$default$compose(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/function/Function;
+
+    move-result-object p1
+
+    return-object p1
+.end method

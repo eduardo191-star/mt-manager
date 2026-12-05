@@ -1,0 +1,47 @@
+.class public final Ll/۠᩺ܿ;
+.super Ljava/lang/Object;
+.source "079R"
+
+
+# instance fields
+.field public final ֨:[B
+
+.field public final ֫:I
+
+.field public final ۡ:[B
+
+
+# direct methods
+.method public constructor <init>(I[B[B)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Ll/۠᩺ܿ;->֫:I
+
+    iput-object p2, p0, Ll/۠᩺ܿ;->֨:[B
+
+    iput-object p3, p0, Ll/۠᩺ܿ;->ۡ:[B
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫()J
+    .registers 5
+
+    iget v0, p0, Ll/۠᩺ܿ;->֫:I
+
+    int-to-long v0, v0
+
+    iget-object v2, p0, Ll/۠᩺ܿ;->֨:[B
+
+    array-length v2, v2
+
+    int-to-long v2, v2
+
+    add-long/2addr v0, v2
+
+    return-wide v0
+.end method

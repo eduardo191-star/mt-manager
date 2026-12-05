@@ -1,0 +1,186 @@
+.class public final Ll/ۘܺ۟;
+.super Ljava/lang/Object;
+.source "B6QQ"
+
+# interfaces
+.implements Ljava/lang/AutoCloseable;
+
+
+# instance fields
+.field public final ۗ:Ll/᩵ᩴ۟;
+
+.field public final ᩴ:Ljava/lang/CharSequence;
+
+.field public ᩹:Z
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/CharSequence;Ll/᩵ᩴ۟;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۘܺ۟;->ᩴ:Ljava/lang/CharSequence;
+
+    iput-object p2, p0, Ll/ۘܺ۟;->ۗ:Ll/᩵ᩴ۟;
+
+    return-void
+.end method
+
+.method public static ֨(Ll/ۘܺ۟;)V
+    .registers 2
+
+    iget-boolean p0, p0, Ll/ۘܺ۟;->᩹:Z
+
+    if-nez p0, :cond_5
+
+    return-void
+
+    :cond_5
+    new-instance p0, Ljava/lang/IllegalStateException;
+
+    const-string v0, "Diff reader is closed"
+
+    invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public static bridge synthetic ֫(Ll/ۘܺ۟;)Ljava/lang/CharSequence;
+    .registers 1
+
+    iget-object p0, p0, Ll/ۘܺ۟;->ᩴ:Ljava/lang/CharSequence;
+
+    return-object p0
+.end method
+
+.method public static ֫(Ljava/lang/CharSequence;)Ll/ۘܺ۟;
+    .registers 3
+
+    instance-of v0, p0, Ll/ܺۗ۟;
+
+    if-eqz v0, :cond_10
+
+    check-cast p0, Ll/ܺۗ۟;
+
+    invoke-interface {p0}, Ll/ܺۗ۟;->ۛ()Ll/᩵ᩴ۟;
+
+    move-result-object p0
+
+    new-instance v0, Ll/ۘܺ۟;
+
+    invoke-direct {v0, p0, p0}, Ll/ۘܺ۟;-><init>(Ljava/lang/CharSequence;Ll/᩵ᩴ۟;)V
+
+    return-object v0
+
+    :cond_10
+    new-instance v0, Ll/ۘܺ۟;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p0, v1}, Ll/ۘܺ۟;-><init>(Ljava/lang/CharSequence;Ll/᩵ᩴ۟;)V
+
+    return-object v0
+.end method
+
+.method public static ֫(III)V
+    .registers 3
+
+    if-ltz p0, :cond_7
+
+    if-lt p1, p0, :cond_7
+
+    if-gt p1, p2, :cond_7
+
+    return-void
+
+    :cond_7
+    new-instance p0, Ljava/lang/IndexOutOfBoundsException;
+
+    const-string p1, "Invalid diff text range"
+
+    invoke-direct {p0, p1}, Ljava/lang/IndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 2
+
+    iget-boolean v0, p0, Ll/ۘܺ۟;->᩹:Z
+
+    if-eqz v0, :cond_5
+
+    goto :goto_f
+
+    :cond_5
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ۘܺ۟;->᩹:Z
+
+    iget-object v0, p0, Ll/ۘܺ۟;->ۗ:Ll/᩵ᩴ۟;
+
+    if-eqz v0, :cond_f
+
+    invoke-virtual {v0}, Ll/᩵ᩴ۟;->close()V
+
+    :cond_f
+    :goto_f
+    return-void
+.end method
+
+.method public final length()I
+    .registers 3
+
+    iget-boolean v0, p0, Ll/ۘܺ۟;->᩹:Z
+
+    if-nez v0, :cond_b
+
+    iget-object v0, p0, Ll/ۘܺ۟;->ᩴ:Ljava/lang/CharSequence;
+
+    invoke-interface {v0}, Ljava/lang/CharSequence;->length()I
+
+    move-result v0
+
+    return v0
+
+    :cond_b
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    const-string v1, "Diff reader is closed"
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final range(II)Ljava/lang/CharSequence;
+    .registers 4
+
+    invoke-virtual {p0}, Ll/ۘܺ۟;->length()I
+
+    move-result v0
+
+    if-ltz p1, :cond_10
+
+    if-lt p2, p1, :cond_10
+
+    if-gt p2, v0, :cond_10
+
+    new-instance v0, Ll/ۧܺ۟;
+
+    invoke-direct {v0, p0, p1, p2}, Ll/ۧܺ۟;-><init>(Ll/ۘܺ۟;II)V
+
+    return-object v0
+
+    :cond_10
+    new-instance p1, Ljava/lang/IndexOutOfBoundsException;
+
+    const-string p2, "Invalid diff text range"
+
+    invoke-direct {p1, p2}, Ljava/lang/IndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method

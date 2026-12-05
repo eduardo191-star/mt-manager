@@ -1,0 +1,18 @@
+.class public final synthetic Ll/ܶ᩺ۛ;
+.super Ljava/lang/Object;
+.source "H7RN"
+
+# interfaces
+.implements Ljava/util/function/Supplier;
+
+
+# virtual methods
+.method public final get()Ljava/lang/Object;
+    .registers 2
+
+    invoke-static {}, Ll/ܽۚۛ;->ۢ()Ljava/util/EnumSet;
+
+    move-result-object v0
+
+    return-object v0
+.end method

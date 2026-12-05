@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+  <View android:id="@id/id_0x7f0a01be"
+        android:background="@color/color_0x7f060094"
+        android:layout_width="0.0dp"
+        android:layout_height="0.0dp" />
+  <FrameLayout android:layout_gravity="bottom"
+               android:id="@id/id_0x7f0a01b7"
+               android:background="@color/color_0x7f060096"
+               android:layout_width="fill_parent"
+               android:layout_height="@dimen/dimen_0x7f0700ac"
+               android:layout_marginTop="@dimen/dimen_0x7f0700ad"
+               android:layoutDirection="ltr">
+    <LinearLayout android:layout_gravity="center|start"
+                  android:id="@id/id_0x7f0a01e2"
+                  android:paddingLeft="@dimen/dimen_0x7f0700ae"
+                  android:paddingRight="@dimen/dimen_0x7f0700ae"
+                  android:layout_width="wrap_content"
+                  android:layout_height="wrap_content"
+                  android:layoutDirection="ltr"
+                  android:paddingStart="@dimen/dimen_0x7f0700ae"
+                  android:paddingEnd="@dimen/dimen_0x7f0700ae">
+      <TextView android:id="@id/id_0x7f0a01d3"
+                style="@style/style_0x7f130168" />
+      <TextView style="@style/style_0x7f130169" />
+      <TextView android:id="@id/id_0x7f0a01bf"
+                style="@style/style_0x7f130167" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="center|end"
+                  android:id="@id/id_0x7f0a01b6"
+                  android:layout_width="wrap_content"
+                  android:layout_height="wrap_content"
+                  android:layoutDirection="ltr">
+      <ImageButton android:id="@id/id_0x7f0a01e4"
+                   style="@style/style_0x7f13015e" />
+      <ImageButton android:id="@id/id_0x7f0a01dc"
+                   style="@style/style_0x7f13015d" />
+      <ImageButton android:id="@id/id_0x7f0a01d7"
+                   style="@style/style_0x7f13015b" />
+      <ImageButton android:id="@id/id_0x7f0a01df"
+                   style="@style/style_0x7f130156" />
+      <ImageButton android:id="@id/id_0x7f0a01da"
+                   style="@style/style_0x7f13015c" />
+      <ImageButton android:id="@id/id_0x7f0a01c5"
+                   style="@style/style_0x7f130157" />
+      <ImageButton android:id="@id/id_0x7f0a01cd"
+                   style="@style/style_0x7f130159" />
+    </LinearLayout>
+    <HorizontalScrollView android:layout_gravity="center|end"
+                          android:id="@id/id_0x7f0a01c2"
+                          android:visibility="invisible"
+                          android:layout_width="wrap_content"
+                          android:layout_height="wrap_content">
+      <LinearLayout android:id="@id/id_0x7f0a01c1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layoutDirection="ltr">
+        <ImageButton android:id="@id/id_0x7f0a01cc"
+                     style="@style/style_0x7f130158" />
+      </LinearLayout>
+    </HorizontalScrollView>
+  </FrameLayout>
+  <View android:layout_gravity="bottom"
+        android:id="@id/id_0x7f0a01d6"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dimen_0x7f0700b4"
+        android:layout_marginBottom="@dimen/dimen_0x7f0700b5" />
+  <LinearLayout android:gravity="center_vertical"
+                android:layout_gravity="bottom|center|end"
+                android:orientation="horizontal"
+                android:id="@id/id_0x7f0a01c9"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dimen_0x7f0700b0"
+                android:layoutDirection="ltr">
+    <ImageButton android:id="@id/id_0x7f0a01ca"
+                 style="@style/style_0x7f130157" />
+  </LinearLayout>
+  <LinearLayout android:gravity="center"
+                android:layout_gravity="center"
+                android:id="@id/id_0x7f0a01b9"
+                android:background="@android:color/transparent"
+                android:padding="@dimen/dimen_0x7f0700af"
+                android:clipToPadding="false"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layoutDirection="ltr">
+    <ImageButton android:id="@id/id_0x7f0a01d4"
+                 style="@style/style_0x7f130163" />
+    <include layout="@layout/layout_0x7f0d0123" />
+    <ImageButton android:id="@id/id_0x7f0a01d1"
+                 style="@style/style_0x7f130162" />
+    <include layout="@layout/layout_0x7f0d0122" />
+    <ImageButton android:id="@id/id_0x7f0a01cb"
+                 style="@style/style_0x7f130161" />
+  </LinearLayout>
+</merge>

@@ -32,6 +32,7 @@ import com.reandroid.dex.sections.SectionType;
 import com.reandroid.dex.smali.SmaliFormat;
 import com.reandroid.dex.smali.SmaliWriter;
 import com.reandroid.utils.HexUtil;
+import com.reandroid.utils.InvisibleCharCodec;
 
 import java.io.IOException;
 import java.io.OutputStream;
@@ -108,6 +109,28 @@ public class StringData extends DataItem
     }
     public void setString(String value) {
         updateString(StringKey.create(value));
+    }
+
+    /**
+     * true when the string carries invisible (zero width) characters,
+     * see {@link InvisibleCharCodec}.
+     */
+    public boolean hasInvisibleChars() {
+        return InvisibleCharCodec.hasInvisible(getString());
+    }
+
+    /**
+     * Decodes / strips invisible character protection, returns null when
+     * there is nothing to change.
+     */
+    public InvisibleCharCodec.Result decodeInvisibleChars() {
+        String text = getString();
+        InvisibleCharCodec.Result result = InvisibleCharCodec.bestEffort(text);
+        if (result == null || result.decoded.equals(text)) {
+            return null;
+        }
+        setString(result.decoded);
+        return result;
     }
     private StringKey writeKey(StringKey stringKey) {
         StringKey oldKey = getKey();

@@ -1,0 +1,227 @@
+.class public final Ll/ܰ᩶ۢ;
+.super Ll/ۚܶ;
+.source "H7TS"
+
+
+# instance fields
+.field public ۗ:F
+
+.field public ᩴ:Landroid/graphics/Rect;
+
+.field public ᩹:I
+
+
+# direct methods
+.method public constructor <init>(Landroid/graphics/drawable/Drawable;I)V
+    .registers 3
+
+    invoke-direct {p0, p1}, Ll/ۚܶ;-><init>(Landroid/graphics/drawable/Drawable;)V
+
+    const/high16 p1, 0x3f800000    # 1.0f
+
+    iput p1, p0, Ll/ܰ᩶ۢ;->ۗ:F
+
+    new-instance p1, Landroid/graphics/Rect;
+
+    invoke-direct {p1}, Landroid/graphics/Rect;-><init>()V
+
+    iput-object p1, p0, Ll/ܰ᩶ۢ;->ᩴ:Landroid/graphics/Rect;
+
+    iput p2, p0, Ll/ܰ᩶ۢ;->᩹:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final draw(Landroid/graphics/Canvas;)V
+    .registers 9
+
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->getBounds()Landroid/graphics/Rect;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/graphics/Rect;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_b
+
+    return-void
+
+    :cond_b
+    invoke-virtual {v0}, Landroid/graphics/Rect;->width()I
+
+    move-result v1
+
+    invoke-virtual {v0}, Landroid/graphics/Rect;->height()I
+
+    move-result v2
+
+    iget v3, p0, Ll/ܰ᩶ۢ;->᩹:I
+
+    if-eqz v3, :cond_5e
+
+    const/4 v4, 0x1
+
+    if-eq v3, v4, :cond_4d
+
+    const/4 v4, 0x2
+
+    if-eq v3, v4, :cond_3e
+
+    const/4 v1, 0x3
+
+    if-eq v3, v1, :cond_29
+
+    iget v1, v0, Landroid/graphics/Rect;->left:I
+
+    iget v2, v0, Landroid/graphics/Rect;->top:I
+
+    iget v3, v0, Landroid/graphics/Rect;->right:I
+
+    iget v0, v0, Landroid/graphics/Rect;->bottom:I
+
+    goto :goto_6f
+
+    :cond_29
+    int-to-float v1, v2
+
+    iget v2, p0, Ll/ܰ᩶ۢ;->ۗ:F
+
+    mul-float v1, v1, v2
+
+    float-to-int v1, v1
+
+    iget v2, v0, Landroid/graphics/Rect;->left:I
+
+    iget v3, v0, Landroid/graphics/Rect;->bottom:I
+
+    sub-int v1, v3, v1
+
+    iget v0, v0, Landroid/graphics/Rect;->right:I
+
+    move v5, v3
+
+    move v3, v0
+
+    move v0, v5
+
+    move v6, v2
+
+    move v2, v1
+
+    move v1, v6
+
+    goto :goto_6f
+
+    :cond_3e
+    int-to-float v1, v1
+
+    iget v2, p0, Ll/ܰ᩶ۢ;->ۗ:F
+
+    mul-float v1, v1, v2
+
+    float-to-int v1, v1
+
+    iget v3, v0, Landroid/graphics/Rect;->right:I
+
+    sub-int v1, v3, v1
+
+    iget v2, v0, Landroid/graphics/Rect;->top:I
+
+    iget v0, v0, Landroid/graphics/Rect;->bottom:I
+
+    goto :goto_6f
+
+    :cond_4d
+    int-to-float v1, v2
+
+    iget v2, p0, Ll/ܰ᩶ۢ;->ۗ:F
+
+    mul-float v1, v1, v2
+
+    float-to-int v1, v1
+
+    iget v2, v0, Landroid/graphics/Rect;->left:I
+
+    iget v3, v0, Landroid/graphics/Rect;->top:I
+
+    iget v0, v0, Landroid/graphics/Rect;->right:I
+
+    add-int/2addr v1, v3
+
+    move v5, v3
+
+    move v3, v0
+
+    move v0, v1
+
+    goto :goto_6d
+
+    :cond_5e
+    int-to-float v1, v1
+
+    iget v2, p0, Ll/ܰ᩶ۢ;->ۗ:F
+
+    mul-float v1, v1, v2
+
+    float-to-int v1, v1
+
+    iget v2, v0, Landroid/graphics/Rect;->left:I
+
+    iget v3, v0, Landroid/graphics/Rect;->top:I
+
+    add-int/2addr v1, v2
+
+    iget v0, v0, Landroid/graphics/Rect;->bottom:I
+
+    move v5, v3
+
+    move v3, v1
+
+    :goto_6d
+    move v1, v2
+
+    move v2, v5
+
+    :goto_6f
+    iget-object v4, p0, Ll/ܰ᩶ۢ;->ᩴ:Landroid/graphics/Rect;
+
+    invoke-virtual {v4, v1, v2, v3, v0}, Landroid/graphics/Rect;->set(IIII)V
+
+    invoke-virtual {p0}, Ll/ۚܶ;->getDrawable()Landroid/graphics/drawable/Drawable;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v0, v4}, Landroid/graphics/drawable/Drawable;->setBounds(Landroid/graphics/Rect;)V
+
+    invoke-super {p0, p1}, Ll/ۚܶ;->draw(Landroid/graphics/Canvas;)V
+
+    return-void
+.end method
+
+.method public final ֫(F)V
+    .registers 3
+
+    const/4 v0, 0x0
+
+    invoke-static {v0, p1}, Ljava/lang/Math;->max(FF)F
+
+    move-result p1
+
+    iget v0, p0, Ll/ܰ᩶ۢ;->ۗ:F
+
+    cmpl-float v0, v0, p1
+
+    if-eqz v0, :cond_10
+
+    iput p1, p0, Ll/ܰ᩶ۢ;->ۗ:F
+
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+
+    :cond_10
+    return-void
+.end method

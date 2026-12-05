@@ -1,0 +1,834 @@
+.class public final Ll/ۜ᩻᩵;
+.super Ljava/lang/Object;
+.source "37C1"
+
+
+# static fields
+.field public static final ֨:Ljava/util/regex/Pattern;
+
+.field public static final ֫:[Ljava/lang/String;
+
+.field public static final ۟:Ljava/lang/Object;
+
+.field public static final ۡ:Ljava/util/Set;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 6
+
+    new-instance v0, Ljava/lang/Object;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Ll/ۜ᩻᩵;->۟:Ljava/lang/Object;
+
+    const-string v0, "-lnt:numbers,table"
+
+    const-string v1, "-lvt"
+
+    filled-new-array {v0, v1}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ۜ᩻᩵;->֫:[Ljava/lang/String;
+
+    const-string v0, "^\\s*//\\s*(\\d+)#(?:.*)?$"
+
+    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ۜ᩻᩵;->֨:Ljava/util/regex/Pattern;
+
+    const/16 v0, 0x9
+
+    new-array v1, v0, [Ljava/lang/Object;
+
+    const/4 v2, 0x0
+
+    const-string v3, "var"
+
+    aput-object v3, v1, v2
+
+    const-string v3, "type"
+
+    const/4 v4, 0x1
+
+    aput-object v3, v1, v4
+
+    const-string v3, "endvar"
+
+    const/4 v4, 0x2
+
+    aput-object v3, v1, v4
+
+    const-string v3, "endtype"
+
+    const/4 v4, 0x3
+
+    aput-object v3, v1, v4
+
+    const-string v3, "try"
+
+    const/4 v4, 0x4
+
+    aput-object v3, v1, v4
+
+    const-string v3, "endtry"
+
+    const/4 v4, 0x5
+
+    aput-object v3, v1, v4
+
+    const-string v3, "catch"
+
+    const/4 v4, 0x6
+
+    aput-object v3, v1, v4
+
+    const-string v3, "locals_map"
+
+    const/4 v4, 0x7
+
+    aput-object v3, v1, v4
+
+    const-string v3, "stack_map"
+
+    const/16 v4, 0x8
+
+    aput-object v3, v1, v4
+
+    new-instance v3, Ljava/util/HashSet;
+
+    invoke-direct {v3, v0}, Ljava/util/HashSet;-><init>(I)V
+
+    :goto_50
+    if-ge v2, v0, :cond_6c
+
+    aget-object v4, v1, v2
+
+    invoke-static {v4}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v3, v4}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_60
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_50
+
+    :cond_60
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    const-string v1, "duplicate element: "
+
+    invoke-static {v1, v4}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_6c
+    invoke-static {v3}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ۜ᩻᩵;->ۡ:Ljava/util/Set;
+
+    return-void
+.end method
+
+.method public static ֨(Ljava/lang/String;)Ljava/lang/String;
+    .registers 14
+
+    const-string v0, "\r\n"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_9
+
+    goto :goto_b
+
+    :cond_9
+    const-string v0, "\n"
+
+    :goto_b
+    const-string v1, "\\R"
+
+    const/4 v2, -0x1
+
+    invoke-virtual {p0, v1, v2}, Ljava/lang/String;->split(Ljava/lang/String;I)[Ljava/lang/String;
+
+    move-result-object v1
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result p0
+
+    add-int/lit8 p0, p0, 0x40
+
+    invoke-direct {v2, p0}, Ljava/lang/StringBuilder;-><init>(I)V
+
+    const/4 p0, 0x0
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    move-object v5, v3
+
+    :goto_21
+    array-length v6, v1
+
+    if-ge v4, v6, :cond_da
+
+    aget-object v6, v1, v4
+
+    sget-object v7, Ll/ۜ᩻᩵;->֨:Ljava/util/regex/Pattern;
+
+    invoke-virtual {v7, v6}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
+    move-result-object v7
+
+    invoke-virtual {v7}, Ljava/util/regex/Matcher;->matches()Z
+
+    move-result v8
+
+    const/4 v9, 0x1
+
+    if-eqz v8, :cond_39
+
+    invoke-virtual {v7, v9}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    move-result-object v5
+
+    goto/16 :goto_d6
+
+    :cond_39
+    if-eqz v5, :cond_cc
+
+    invoke-virtual {v6}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v7
+
+    invoke-virtual {v7}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v8
+
+    if-nez v8, :cond_c2
+
+    const-string v8, "//"
+
+    invoke-virtual {v7, v8}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v8
+
+    if-nez v8, :cond_c2
+
+    const-string v8, ";"
+
+    invoke-virtual {v7, v8}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v8
+
+    if-nez v8, :cond_57
+
+    goto/16 :goto_c2
+
+    :cond_57
+    const-string v8, "line "
+
+    invoke-virtual {v7, v8}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v8
+
+    if-nez v8, :cond_c2
+
+    const-string v8, "LineTable"
+
+    invoke-virtual {v7, v8}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v8
+
+    if-nez v8, :cond_c2
+
+    const-string v8, "SourceFile"
+
+    invoke-virtual {v7, v8}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_70
+
+    goto :goto_c2
+
+    :cond_70
+    const/16 v8, 0x3a
+
+    invoke-virtual {v7, v8}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v8
+
+    if-lez v8, :cond_a5
+
+    invoke-virtual {v7, p0, v8}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v10
+
+    invoke-virtual {v10}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v10
+
+    invoke-virtual {v10}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v11
+
+    if-nez v11, :cond_a5
+
+    const/4 v11, 0x0
+
+    :goto_87
+    invoke-virtual {v10}, Ljava/lang/String;->length()I
+
+    move-result v12
+
+    if-ge v11, v12, :cond_9b
+
+    invoke-virtual {v10, v11}, Ljava/lang/String;->charAt(I)C
+
+    move-result v12
+
+    invoke-static {v12}, Ljava/lang/Character;->isLetterOrDigit(I)Z
+
+    move-result v12
+
+    if-nez v12, :cond_98
+
+    goto :goto_a5
+
+    :cond_98
+    add-int/lit8 v11, v11, 0x1
+
+    goto :goto_87
+
+    :cond_9b
+    add-int/lit8 v8, v8, 0x1
+
+    invoke-virtual {v7, v8}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v7
+
+    invoke-virtual {v7}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v7
+
+    :cond_a5
+    :goto_a5
+    const/16 v8, 0x20
+
+    invoke-virtual {v7, v8}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v8
+
+    if-gez v8, :cond_b3
+
+    const/16 v8, 0x3b
+
+    invoke-virtual {v7, v8}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v8
+
+    :cond_b3
+    if-gez v8, :cond_b6
+
+    goto :goto_c2
+
+    :cond_b6
+    invoke-virtual {v7, p0, v8}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v7
+
+    sget-object v8, Ll/ۜ᩻᩵;->ۡ:Ljava/util/Set;
+
+    invoke-interface {v8, v7}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v7
+
+    xor-int/2addr v7, v9
+
+    goto :goto_c3
+
+    :cond_c2
+    :goto_c2
+    const/4 v7, 0x0
+
+    :goto_c3
+    if-eqz v7, :cond_cc
+
+    const-string v7, "  // line "
+
+    invoke-static {v6, v7, v5}, Ll/ۖ᩶᩺;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v6
+
+    move-object v5, v3
+
+    :cond_cc
+    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    array-length v6, v1
+
+    sub-int/2addr v6, v9
+
+    if-ge v4, v6, :cond_d6
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :cond_d6
+    :goto_d6
+    add-int/lit8 v4, v4, 0x1
+
+    goto/16 :goto_21
+
+    :cond_da
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫([B)Ljava/lang/String;
+    .registers 8
+
+    const-string v1, "Jdis disassembly produced "
+
+    array-length v0, p0
+
+    if-eqz v0, :cond_8b
+
+    sget-object v0, Ll/ۜ᩻᩵;->۟:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    const/4 v2, 0x0
+
+    :try_start_9
+    new-instance v3, Ll/ᩳᩳۚ;
+
+    invoke-direct {v3}, Ll/ᩳᩳۚ;-><init>()V
+
+    new-instance v4, Ll/ۡܳۚ;
+
+    invoke-direct {v4}, Ll/ۡܳۚ;-><init>()V
+
+    new-instance v5, Ll/֨ۨۜ;
+
+    new-instance v6, Ll/᩺ᩳۚ;
+
+    invoke-direct {v6, p0}, Ll/᩺ᩳۚ;-><init>([B)V
+
+    sget-object p0, Ll/ۜ᩻᩵;->֫:[Ljava/lang/String;
+
+    invoke-direct {v5, v3, v4, v6, p0}, Ll/֨ۨۜ;-><init>(Ll/ᩳᩳۚ;Ll/ۡܳۚ;Ll/᩺ᩳۚ;[Ljava/lang/String;)V
+
+    invoke-virtual {v5}, Ll/֨ۨۜ;->֨()I
+
+    move-result p0
+
+    if-nez p0, :cond_72
+
+    invoke-virtual {v3}, Ll/ᩳᩳۚ;->ۡ()Ljava/util/ArrayList;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
+
+    move-result p0
+
+    const/4 v5, 0x1
+
+    if-ne p0, v5, :cond_58
+
+    invoke-virtual {v3}, Ll/ᩳᩳۚ;->ۡ()Ljava/util/ArrayList;
+
+    move-result-object p0
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ll/᩷ᩳۚ;
+
+    invoke-virtual {p0}, Ll/᩷ᩳۚ;->֫()Ljava/lang/String;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_4d
+
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_4d
+
+    invoke-static {p0}, Ll/ۜ᩻᩵;->֨(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+    :try_end_4b
+    .catch Ll/ۛ᩻᩵; {:try_start_9 .. :try_end_4b} :catch_87
+    .catch Ljava/lang/RuntimeException; {:try_start_9 .. :try_end_4b} :catch_7f
+    .catchall {:try_start_9 .. :try_end_4b} :catchall_7d
+
+    :try_start_4b
+    monitor-exit v0
+    :try_end_4c
+    .catchall {:try_start_4b .. :try_end_4c} :catchall_7d
+
+    return-object p0
+
+    :cond_4d
+    :try_start_4d
+    const-string p0, "Jdis disassembly succeeded but produced no jasm text."
+
+    invoke-virtual {v4}, Ll/ۡܳۚ;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {p0, v1, v2}, Ll/ۜ᩻᩵;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/RuntimeException;)Ll/ۛ᩻᩵;
+
+    move-result-object p0
+
+    throw p0
+
+    :cond_58
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p0, " jasm outputs, but this API only supports a single output."
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v4}, Ll/ۡܳۚ;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {p0, v1, v2}, Ll/ۜ᩻᩵;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/RuntimeException;)Ll/ۛ᩻᩵;
+
+    move-result-object p0
+
+    throw p0
+
+    :cond_72
+    const-string p0, "Jdis disassembly failed."
+
+    invoke-virtual {v4}, Ll/ۡܳۚ;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {p0, v1, v2}, Ll/ۜ᩻᩵;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/RuntimeException;)Ll/ۛ᩻᩵;
+
+    move-result-object p0
+
+    throw p0
+    :try_end_7d
+    .catch Ll/ۛ᩻᩵; {:try_start_4d .. :try_end_7d} :catch_87
+    .catch Ljava/lang/RuntimeException; {:try_start_4d .. :try_end_7d} :catch_7f
+    .catchall {:try_start_4d .. :try_end_7d} :catchall_7d
+
+    :catchall_7d
+    move-exception p0
+
+    goto :goto_89
+
+    :catch_7f
+    move-exception p0
+
+    :try_start_80
+    const-string v1, "Unexpected exception while running Jdis."
+
+    invoke-static {v1, v2, p0}, Ll/ۜ᩻᩵;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/RuntimeException;)Ll/ۛ᩻᩵;
+
+    move-result-object p0
+
+    throw p0
+
+    :catch_87
+    move-exception p0
+
+    throw p0
+
+    :goto_89
+    monitor-exit v0
+    :try_end_8a
+    .catchall {:try_start_80 .. :try_end_8a} :catchall_7d
+
+    throw p0
+
+    :cond_8b
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "classBytes must not be empty."
+
+    invoke-direct {p0, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public static ֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/RuntimeException;)Ll/ۛ᩻᩵;
+    .registers 4
+
+    if-eqz p1, :cond_c
+
+    invoke-virtual {p1}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_12
+
+    :cond_c
+    if-eqz p2, :cond_12
+
+    invoke-static {p2}, Ll/ܳᩴ᩻;->֫(Ljava/lang/Throwable;)Ljava/lang/String;
+
+    move-result-object p1
+
+    :cond_12
+    if-eqz p1, :cond_1b
+
+    invoke-virtual {p1}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    :cond_1b
+    new-instance p1, Ll/ۛ᩻᩵;
+
+    invoke-direct {p1, p0}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
+
+    return-object p1
+.end method
+
+.method public static ֫(Ljava/lang/String;)[B
+    .registers 9
+
+    const-string v1, "Jasm assembly produced "
+
+    if-eqz p0, :cond_99
+
+    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_91
+
+    sget-object v0, Ll/ۜ᩻᩵;->۟:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    const/4 v2, 0x0
+
+    :try_start_12
+    new-instance v3, Ll/ܽᩳۚ;
+
+    invoke-direct {v3}, Ll/ܽᩳۚ;-><init>()V
+
+    new-instance v4, Ll/ۡܳۚ;
+
+    invoke-direct {v4}, Ll/ۡܳۚ;-><init>()V
+
+    new-instance v5, Ll/ܶ۟ۜ;
+
+    new-instance v6, Ll/᩹ᩳۚ;
+
+    sget-object v7, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    invoke-virtual {p0, v7}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+
+    move-result-object p0
+
+    invoke-direct {v6, p0}, Ll/᩺ᩳۚ;-><init>([B)V
+
+    invoke-direct {v5, v3, v4, v6}, Ll/ܶ۟ۜ;-><init>(Ll/ܽᩳۚ;Ll/ۡܳۚ;Ll/᩹ᩳۚ;)V
+
+    invoke-virtual {v5}, Ll/ܶ۟ۜ;->֨()I
+
+    move-result p0
+
+    if-nez p0, :cond_78
+
+    invoke-virtual {v3}, Ll/ܽᩳۚ;->ۡ()Ljava/util/ArrayList;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
+
+    move-result p0
+
+    const/4 v5, 0x1
+
+    if-ne p0, v5, :cond_5e
+
+    invoke-virtual {v3}, Ll/ܽᩳۚ;->ۡ()Ljava/util/ArrayList;
+
+    move-result-object p0
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ll/᩶ᩳۚ;
+
+    invoke-virtual {p0}, Ll/᩶ᩳۚ;->֫()[B
+
+    move-result-object p0
+
+    if-eqz p0, :cond_53
+
+    array-length v1, p0
+    :try_end_4f
+    .catch Ll/ۛ᩻᩵; {:try_start_12 .. :try_end_4f} :catch_8d
+    .catch Ljava/lang/RuntimeException; {:try_start_12 .. :try_end_4f} :catch_85
+    .catchall {:try_start_12 .. :try_end_4f} :catchall_83
+
+    if-eqz v1, :cond_53
+
+    :try_start_51
+    monitor-exit v0
+    :try_end_52
+    .catchall {:try_start_51 .. :try_end_52} :catchall_83
+
+    return-object p0
+
+    :cond_53
+    :try_start_53
+    const-string p0, "Jasm assembly succeeded but produced no class data."
+
+    invoke-virtual {v4}, Ll/ۡܳۚ;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {p0, v1, v2}, Ll/ۜ᩻᩵;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/RuntimeException;)Ll/ۛ᩻᩵;
+
+    move-result-object p0
+
+    throw p0
+
+    :cond_5e
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p0, " class outputs, but this API only supports a single output."
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v4}, Ll/ۡܳۚ;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {p0, v1, v2}, Ll/ۜ᩻᩵;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/RuntimeException;)Ll/ۛ᩻᩵;
+
+    move-result-object p0
+
+    throw p0
+
+    :cond_78
+    const-string p0, "Jasm assembly failed."
+
+    invoke-virtual {v4}, Ll/ۡܳۚ;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {p0, v1, v2}, Ll/ۜ᩻᩵;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/RuntimeException;)Ll/ۛ᩻᩵;
+
+    move-result-object p0
+
+    throw p0
+    :try_end_83
+    .catch Ll/ۛ᩻᩵; {:try_start_53 .. :try_end_83} :catch_8d
+    .catch Ljava/lang/RuntimeException; {:try_start_53 .. :try_end_83} :catch_85
+    .catchall {:try_start_53 .. :try_end_83} :catchall_83
+
+    :catchall_83
+    move-exception p0
+
+    goto :goto_8f
+
+    :catch_85
+    move-exception p0
+
+    :try_start_86
+    const-string v1, "Unexpected exception while running Jasm."
+
+    invoke-static {v1, v2, p0}, Ll/ۜ᩻᩵;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/RuntimeException;)Ll/ۛ᩻᩵;
+
+    move-result-object p0
+
+    throw p0
+
+    :catch_8d
+    move-exception p0
+
+    throw p0
+
+    :goto_8f
+    monitor-exit v0
+    :try_end_90
+    .catchall {:try_start_86 .. :try_end_90} :catchall_83
+
+    throw p0
+
+    :cond_91
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "jasmSource must not be blank."
+
+    invoke-direct {p0, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_99
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "jasmSource must not be null."
+
+    invoke-direct {p0, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method

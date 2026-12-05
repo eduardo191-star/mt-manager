@@ -1,0 +1,29 @@
+.class public final Ll/ᩴۧۜ;
+.super Ll/ܳۘۜ;
+.source "X43L"
+
+
+# virtual methods
+.method public final ֫(Ll/ܳᩴۜ;Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 3
+
+    check-cast p2, Ljava/lang/Void;
+
+    invoke-static {p1}, Ll/ۢ۠ۜ;->ۧ(Ll/۟ܽۜ;)Ll/۟ܽۜ;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(Ll/ܳᩴۜ;Ljava/lang/Object;)Ll/۟ܽۜ;
+    .registers 3
+
+    check-cast p2, Ljava/lang/Void;
+
+    invoke-static {p1}, Ll/ۢ۠ۜ;->ۧ(Ll/۟ܽۜ;)Ll/۟ܽۜ;
+
+    move-result-object p1
+
+    return-object p1
+.end method

@@ -1,0 +1,96 @@
+.class public final synthetic Ll/᩸᩸᩻;
+.super Ljava/lang/Object;
+.source "SATH"
+
+# interfaces
+.implements Ll/᩺᩸᩻;
+
+
+# instance fields
+.field public final synthetic ۗ:Ll/᩺᩸᩻;
+
+.field public final synthetic ᩹:Ll/᩺᩸᩻;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/᩺᩸᩻;Ll/᩺᩸᩻;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩸᩸᩻;->᩹:Ll/᩺᩸᩻;
+
+    iput-object p2, p0, Ll/᩸᩸᩻;->ۗ:Ll/᩺᩸᩻;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic accept(I)V
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۖ᩸᩻;->֫(Ll/᩺᩸᩻;I)V
+
+    return-void
+.end method
+
+.method public final bridge synthetic accept(Ljava/lang/Object;)V
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۖ᩸᩻;->֫(Ll/᩺᩸᩻;Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public final andThen(Ljava/util/function/Consumer;)Ljava/util/function/Consumer;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/᩺ۨ᩸;->$default$andThen(Ljava/util/function/Consumer;Ljava/util/function/Consumer;)Ljava/util/function/Consumer;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final synthetic andThen(Ljava/util/function/IntConsumer;)Ljava/util/function/IntConsumer;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۖ᩸᩻;->֫(Ll/᩺᩸᩻;Ljava/util/function/IntConsumer;)Ll/᩺᩸᩻;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final synthetic ֨(Ljava/lang/Character;)V
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۖ᩸᩻;->֫(Ll/᩺᩸᩻;Ljava/lang/Character;)V
+
+    return-void
+.end method
+
+.method public final ۡ(Ll/᩺᩸᩻;)Ll/᩸᩸᩻;
+    .registers 3
+
+    new-instance v0, Ll/᩸᩸᩻;
+
+    invoke-direct {v0, p0, p1}, Ll/᩸᩸᩻;-><init>(Ll/᩺᩸᩻;Ll/᩺᩸᩻;)V
+
+    return-object v0
+.end method
+
+.method public final ۡ(C)V
+    .registers 3
+
+    iget-object v0, p0, Ll/᩸᩸᩻;->᩹:Ll/᩺᩸᩻;
+
+    invoke-interface {v0, p1}, Ll/᩺᩸᩻;->ۡ(C)V
+
+    iget-object v0, p0, Ll/᩸᩸᩻;->ۗ:Ll/᩺᩸᩻;
+
+    invoke-interface {v0, p1}, Ll/᩺᩸᩻;->ۡ(C)V
+
+    return-void
+.end method

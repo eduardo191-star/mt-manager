@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<l.۬᩹ android:layout_width="fill_parent"
+      android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <TextView android:textSize="14.0sp"
+            android:id="@id/id_0x7f0a0076"
+            android:background="?attr/attr_0x7f040413"
+            android:padding="4.0dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8.0dp"
+            app:attr_0x7f0402ba="true"
+            app:attr_0x7f0402be="id_0x7f0a0469"
+            app:attr_0x7f0402c5="@id/id_0x7f0a0077"
+            app:attr_0x7f0402cd="0.0"
+            app:attr_0x7f0402d7="id_0x7f0a0469"
+            app:attr_0x7f0402db="id_0x7f0a0469"
+            app:attr_0x7f0402dc="0.0" />
+  <ImageView android:id="@id/id_0x7f0a0077"
+             android:background="?attr/attr_0x7f040414"
+             android:padding="3.0dp"
+             android:layout_width="24.0dp"
+             android:layout_height="24.0dp"
+             android:contentDescription="@string/string_0x7f120b08"
+             app:attr_0x7f0402be="id_0x7f0a0469"
+             app:attr_0x7f0402c4="id_0x7f0a0469"
+             app:attr_0x7f0402db="id_0x7f0a0469"
+             app:attr_0x7f040458="@drawable/drawable_0x7f08020c"
+             app:attr_0x7f040504="?attr/attr_0x7f0400f3" />
+</l.۬᩹>

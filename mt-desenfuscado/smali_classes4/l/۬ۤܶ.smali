@@ -1,0 +1,50 @@
+.class public final Ll/۬ۤܶ;
+.super Ljava/lang/Object;
+.source "X8F2"
+
+# interfaces
+.implements Ll/ۧܺܶ;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/֡ۤܶ;
+
+
+# direct methods
+.method public constructor <init>(Ll/֡ۤܶ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/۬ۤܶ;->᩹:Ll/֡ۤܶ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(JJ)V
+    .registers 6
+
+    iget-object v0, p0, Ll/۬ۤܶ;->᩹:Ll/֡ۤܶ;
+
+    iget-object v0, v0, Ll/֡ۤܶ;->᩵:Ll/ۘۘۙ;
+
+    invoke-virtual {v0, p1, p2, p3, p4}, Ll/ۘۘۙ;->֨(JJ)V
+
+    return-void
+.end method
+
+.method public final ܶ()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/۬ۤܶ;->᩹:Ll/֡ۤܶ;
+
+    iget-object v0, v0, Ll/֡ۤܶ;->᩵:Ll/ۘۘۙ;
+
+    invoke-virtual {v0}, Ll/ۡ᩷ۙ;->ܶ()Z
+
+    move-result v0
+
+    return v0
+.end method

@@ -1,0 +1,815 @@
+.class public final Ll/ۨ۟۟;
+.super Ljava/lang/Object;
+.source "21VN"
+
+
+# instance fields
+.field public final ֨:J
+
+.field public final ֫:J
+
+.field public final ۙ:Ll/ܳ۬ۡ;
+
+.field public final ۟:J
+
+.field public final ۡ:J
+
+.field public final ܶ:Z
+
+.field public final ᩵:Z
+
+
+# direct methods
+.method public constructor <init>(Ll/ܳ۬ۡ;)V
+    .registers 23
+
+    move-object/from16 v0, p0
+
+    invoke-direct/range {p0 .. p0}, Ljava/lang/Object;-><init>()V
+
+    move-object/from16 v1, p1
+
+    iput-object v1, v0, Ll/ۨ۟۟;->ۙ:Ll/ܳ۬ۡ;
+
+    invoke-virtual/range {p1 .. p1}, Ll/ܳ۬ۡ;->length()J
+
+    move-result-wide v1
+
+    const-wide/16 v3, 0x16
+
+    sub-long v5, v1, v3
+
+    const-wide/32 v7, 0x10015
+
+    sub-long v7, v1, v7
+
+    const-wide/16 v9, 0x0
+
+    invoke-static {v9, v10, v7, v8}, Ljava/lang/Math;->max(JJ)J
+
+    move-result-wide v7
+
+    :goto_1c
+    cmp-long v11, v5, v7
+
+    if-ltz v11, :cond_17c
+
+    invoke-virtual {v0, v5, v6}, Ll/ۨ۟۟;->֫(J)V
+
+    invoke-virtual/range {p0 .. p0}, Ll/ۨ۟۟;->ۨ()I
+
+    move-result v11
+
+    const v12, 0x6054b50
+
+    if-ne v11, v12, :cond_173
+
+    const-wide/16 v11, 0xc
+
+    add-long/2addr v11, v5
+
+    invoke-virtual {v0, v11, v12}, Ll/ۨ۟۟;->֫(J)V
+
+    invoke-virtual/range {p0 .. p0}, Ll/ۨ۟۟;->ۨ()I
+
+    move-result v13
+
+    int-to-long v13, v13
+
+    const-wide v15, 0xffffffffL
+
+    and-long/2addr v13, v15
+
+    invoke-virtual/range {p0 .. p0}, Ll/ۨ۟۟;->ۨ()I
+
+    move-result v9
+
+    int-to-long v9, v9
+
+    and-long/2addr v9, v15
+
+    iget-object v15, v0, Ll/ۨ۟۟;->ۙ:Ll/ܳ۬ۡ;
+
+    invoke-virtual {v15}, Ll/ܳ۬ۡ;->read()I
+
+    move-result v16
+
+    invoke-virtual {v15}, Ll/ܳ۬ۡ;->read()I
+
+    move-result v15
+
+    or-int v17, v16, v15
+
+    if-ltz v17, :cond_16d
+
+    shl-int/lit8 v15, v15, 0x8
+
+    or-int v15, v15, v16
+
+    move-wide/from16 v17, v7
+
+    int-to-long v7, v15
+
+    sub-long v15, v1, v5
+
+    sub-long/2addr v15, v3
+
+    const/16 v19, 0x0
+
+    cmp-long v20, v7, v15
+
+    if-nez v20, :cond_63
+
+    const/4 v7, 0x1
+
+    goto :goto_64
+
+    :cond_63
+    const/4 v7, 0x0
+
+    :goto_64
+    const-wide v15, 0xffffffffL
+
+    cmp-long v8, v9, v15
+
+    if-eqz v8, :cond_74
+
+    cmp-long v8, v13, v15
+
+    if-nez v8, :cond_72
+
+    goto :goto_74
+
+    :cond_72
+    const/4 v8, 0x0
+
+    goto :goto_75
+
+    :cond_74
+    :goto_74
+    const/4 v8, 0x1
+
+    :goto_75
+    cmp-long v15, v9, v5
+
+    if-gtz v15, :cond_81
+
+    sub-long v9, v5, v9
+
+    cmp-long v15, v13, v9
+
+    if-gtz v15, :cond_81
+
+    const/4 v9, 0x1
+
+    goto :goto_82
+
+    :cond_81
+    const/4 v9, 0x0
+
+    :goto_82
+    if-eqz v7, :cond_16a
+
+    if-nez v8, :cond_88
+
+    if-eqz v9, :cond_16a
+
+    :cond_88
+    iput-wide v5, v0, Ll/ۨ۟۟;->۟:J
+
+    invoke-virtual {v0, v11, v12}, Ll/ۨ۟۟;->֫(J)V
+
+    invoke-virtual/range {p0 .. p0}, Ll/ۨ۟۟;->ۨ()I
+
+    move-result v1
+
+    int-to-long v1, v1
+
+    const-wide v3, 0xffffffffL
+
+    and-long/2addr v1, v3
+
+    invoke-virtual/range {p0 .. p0}, Ll/ۨ۟۟;->ۨ()I
+
+    move-result v7
+
+    int-to-long v7, v7
+
+    and-long/2addr v7, v3
+
+    cmp-long v9, v7, v3
+
+    if-eqz v9, :cond_a6
+
+    cmp-long v9, v1, v3
+
+    if-nez v9, :cond_ea
+
+    :cond_a6
+    const-wide/16 v3, 0x14
+
+    sub-long v3, v5, v3
+
+    const-wide/16 v9, 0x0
+
+    cmp-long v11, v3, v9
+
+    if-ltz v11, :cond_ea
+
+    invoke-virtual {v0, v3, v4}, Ll/ۨ۟۟;->֫(J)V
+
+    invoke-virtual/range {p0 .. p0}, Ll/ۨ۟۟;->ۨ()I
+
+    move-result v3
+
+    const v4, 0x7064b50
+
+    if-ne v3, v4, :cond_ea
+
+    const/4 v3, 0x4
+
+    invoke-virtual {v0, v3}, Ll/ۨ۟۟;->֨(I)V
+
+    invoke-virtual/range {p0 .. p0}, Ll/ۨ۟۟;->ۢ()J
+
+    move-result-wide v3
+
+    invoke-virtual {v0, v3, v4}, Ll/ۨ۟۟;->֫(J)V
+
+    invoke-virtual/range {p0 .. p0}, Ll/ۨ۟۟;->ۨ()I
+
+    move-result v3
+
+    const v4, 0x6064b50
+
+    if-ne v3, v4, :cond_ea
+
+    invoke-virtual/range {p0 .. p0}, Ll/ۨ۟۟;->ۢ()J
+
+    const/16 v3, 0xc
+
+    invoke-virtual {v0, v3}, Ll/ۨ۟۟;->֨(I)V
+
+    invoke-virtual/range {p0 .. p0}, Ll/ۨ۟۟;->ۢ()J
+
+    const/16 v3, 0x8
+
+    invoke-virtual {v0, v3}, Ll/ۨ۟۟;->֨(I)V
+
+    invoke-virtual/range {p0 .. p0}, Ll/ۨ۟۟;->ۢ()J
+
+    move-result-wide v3
+
+    invoke-virtual/range {p0 .. p0}, Ll/ۨ۟۟;->ۢ()J
+
+    move-result-wide v9
+
+    const/4 v11, 0x1
+
+    goto :goto_ef
+
+    :cond_ea
+    const/4 v11, 0x0
+
+    const-wide/16 v3, 0x0
+
+    const-wide/16 v9, 0x0
+
+    :goto_ef
+    if-nez v11, :cond_f2
+
+    goto :goto_f4
+
+    :cond_f2
+    move-wide v1, v3
+
+    move-wide v7, v9
+
+    :goto_f4
+    const-wide/16 v3, 0x0
+
+    cmp-long v9, v7, v3
+
+    if-ltz v9, :cond_162
+
+    cmp-long v9, v1, v3
+
+    if-ltz v9, :cond_162
+
+    cmp-long v3, v7, v5
+
+    if-gtz v3, :cond_162
+
+    sub-long/2addr v5, v7
+
+    cmp-long v3, v1, v5
+
+    if-gtz v3, :cond_162
+
+    iput-boolean v11, v0, Ll/ۨ۟۟;->ܶ:Z
+
+    iput-wide v1, v0, Ll/ۨ۟۟;->֨:J
+
+    iput-wide v7, v0, Ll/ۨ۟۟;->֫:J
+
+    const-wide/16 v1, 0x20
+
+    cmp-long v3, v7, v1
+
+    if-ltz v3, :cond_15b
+
+    const-wide/16 v1, 0x10
+
+    sub-long v1, v7, v1
+
+    :try_start_117
+    invoke-virtual {v0, v1, v2}, Ll/ۨ۟۟;->֫(J)V
+
+    invoke-virtual/range {p0 .. p0}, Ll/ۨ۟۟;->ۢ()J
+
+    move-result-wide v1
+
+    const-wide v3, 0x20676953204b5041L
+
+    cmp-long v5, v1, v3
+
+    if-nez v5, :cond_15b
+
+    invoke-virtual/range {p0 .. p0}, Ll/ۨ۟۟;->ۢ()J
+
+    move-result-wide v1
+
+    const-wide v3, 0x3234206b636f6c42L    # 7.465385175170059E-67
+
+    cmp-long v5, v1, v3
+
+    if-nez v5, :cond_15b
+
+    const-wide/16 v1, 0x18
+
+    sub-long v1, v7, v1
+
+    invoke-virtual {v0, v1, v2}, Ll/ۨ۟۟;->֫(J)V
+
+    invoke-virtual/range {p0 .. p0}, Ll/ۨ۟۟;->ۢ()J
+
+    move-result-wide v1
+
+    sub-long v3, v7, v1
+
+    const-wide/16 v5, 0x8
+
+    sub-long/2addr v3, v5
+
+    const-wide/16 v9, 0x0
+
+    cmp-long v5, v3, v9
+
+    if-ltz v5, :cond_15b
+
+    invoke-virtual {v0, v3, v4}, Ll/ۨ۟۟;->֫(J)V
+
+    invoke-virtual/range {p0 .. p0}, Ll/ۨ۟۟;->ۢ()J
+
+    move-result-wide v5
+    :try_end_151
+    .catch Ljava/lang/Exception; {:try_start_117 .. :try_end_151} :catch_159
+
+    cmp-long v9, v5, v1
+
+    if-nez v9, :cond_15b
+
+    const/16 v19, 0x1
+
+    move-wide v7, v3
+
+    goto :goto_15b
+
+    :catch_159
+    const/4 v1, 0x0
+
+    goto :goto_15d
+
+    :cond_15b
+    :goto_15b
+    move/from16 v1, v19
+
+    :goto_15d
+    iput-wide v7, v0, Ll/ۨ۟۟;->ۡ:J
+
+    iput-boolean v1, v0, Ll/ۨ۟۟;->᩵:Z
+
+    return-void
+
+    :cond_162
+    new-instance v1, Ljava/io/IOException;
+
+    const-string v2, "Central Directory exceeds EOCD"
+
+    invoke-direct {v1, v2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_16a
+    const-wide/16 v9, 0x0
+
+    goto :goto_175
+
+    :cond_16d
+    new-instance v1, Ljava/io/EOFException;
+
+    invoke-direct {v1}, Ljava/io/EOFException;-><init>()V
+
+    throw v1
+
+    :cond_173
+    move-wide/from16 v17, v7
+
+    :goto_175
+    const-wide/16 v7, 0x1
+
+    sub-long/2addr v5, v7
+
+    move-wide/from16 v7, v17
+
+    goto/16 :goto_1c
+
+    :cond_17c
+    new-instance v1, Ljava/io/IOException;
+
+    const-string v2, "Archive is not a ZIP archive"
+
+    invoke-direct {v1, v2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+.end method
+
+
+# virtual methods
+.method public final ֨()J
+    .registers 3
+
+    iget-wide v0, p0, Ll/ۨ۟۟;->֨:J
+
+    return-wide v0
+.end method
+
+.method public final ֨(I)V
+    .registers 7
+
+    if-ltz p1, :cond_1c
+
+    iget-object v0, p0, Ll/ۨ۟۟;->ۙ:Ll/ܳ۬ۡ;
+
+    invoke-virtual {v0}, Ll/ܳ۬ۡ;->getFilePointer()J
+
+    move-result-wide v1
+
+    int-to-long v3, p1
+
+    add-long/2addr v1, v3
+
+    invoke-virtual {v0}, Ll/ܳ۬ۡ;->length()J
+
+    move-result-wide v3
+
+    cmp-long p1, v1, v3
+
+    if-gtz p1, :cond_16
+
+    invoke-virtual {v0, v1, v2}, Ll/ܳ۬ۡ;->seek(J)V
+
+    return-void
+
+    :cond_16
+    new-instance p1, Ljava/io/EOFException;
+
+    invoke-direct {p1}, Ljava/io/EOFException;-><init>()V
+
+    throw p1
+
+    :cond_1c
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Skip "
+
+    invoke-static {p1, v1}, Ll/ܳܿ۟;->֫(ILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final ֫()J
+    .registers 3
+
+    iget-wide v0, p0, Ll/ۨ۟۟;->֫:J
+
+    return-wide v0
+.end method
+
+.method public final ֫(J)V
+    .registers 4
+
+    iget-object v0, p0, Ll/ۨ۟۟;->ۙ:Ll/ܳ۬ۡ;
+
+    invoke-virtual {v0, p1, p2}, Ll/ܳ۬ۡ;->seek(J)V
+
+    return-void
+.end method
+
+.method public final ֫(I)[B
+    .registers 9
+
+    if-ltz p1, :cond_1f
+
+    int-to-long v0, p1
+
+    iget-object v2, p0, Ll/ۨ۟۟;->ۙ:Ll/ܳ۬ۡ;
+
+    invoke-virtual {v2}, Ll/ܳ۬ۡ;->length()J
+
+    move-result-wide v3
+
+    invoke-virtual {v2}, Ll/ܳ۬ۡ;->getFilePointer()J
+
+    move-result-wide v5
+
+    sub-long/2addr v3, v5
+
+    cmp-long v5, v0, v3
+
+    if-gtz v5, :cond_19
+
+    new-array v0, p1, [B
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v2, v0, v1, p1}, Ll/ܳ۬ۡ;->readFully([BII)V
+
+    return-object v0
+
+    :cond_19
+    new-instance p1, Ljava/io/EOFException;
+
+    invoke-direct {p1}, Ljava/io/EOFException;-><init>()V
+
+    throw p1
+
+    :cond_1f
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Read "
+
+    invoke-static {p1, v1}, Ll/ܳܿ۟;->֫(ILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final ۙ()Ll/֡֡ۡ;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۨ۟۟;->ۙ:Ll/ܳ۬ۡ;
+
+    return-object v0
+.end method
+
+.method public final ۟()J
+    .registers 3
+
+    iget-wide v0, p0, Ll/ۨ۟۟;->۟:J
+
+    return-wide v0
+.end method
+
+.method public final ۡ()J
+    .registers 3
+
+    iget-wide v0, p0, Ll/ۨ۟۟;->ۡ:J
+
+    return-wide v0
+.end method
+
+.method public final ۢ()J
+    .registers 22
+
+    move-object/from16 v0, p0
+
+    iget-object v1, v0, Ll/ۨ۟۟;->ۙ:Ll/ܳ۬ۡ;
+
+    invoke-virtual {v1}, Ll/ܳ۬ۡ;->read()I
+
+    move-result v2
+
+    int-to-long v2, v2
+
+    invoke-virtual {v1}, Ll/ܳ۬ۡ;->read()I
+
+    move-result v4
+
+    int-to-long v4, v4
+
+    invoke-virtual {v1}, Ll/ܳ۬ۡ;->read()I
+
+    move-result v6
+
+    int-to-long v6, v6
+
+    invoke-virtual {v1}, Ll/ܳ۬ۡ;->read()I
+
+    move-result v8
+
+    int-to-long v8, v8
+
+    invoke-virtual {v1}, Ll/ܳ۬ۡ;->read()I
+
+    move-result v10
+
+    int-to-long v10, v10
+
+    invoke-virtual {v1}, Ll/ܳ۬ۡ;->read()I
+
+    move-result v12
+
+    int-to-long v12, v12
+
+    invoke-virtual {v1}, Ll/ܳ۬ۡ;->read()I
+
+    move-result v14
+
+    int-to-long v14, v14
+
+    invoke-virtual {v1}, Ll/ܳ۬ۡ;->read()I
+
+    move-result v1
+
+    int-to-long v0, v1
+
+    or-long v16, v2, v4
+
+    or-long v16, v16, v6
+
+    or-long v16, v16, v8
+
+    or-long v16, v16, v10
+
+    or-long v16, v16, v12
+
+    or-long v16, v16, v14
+
+    or-long v16, v16, v0
+
+    const-wide/16 v18, 0x0
+
+    cmp-long v20, v16, v18
+
+    if-ltz v20, :cond_63
+
+    const/16 v16, 0x8
+
+    shl-long v4, v4, v16
+
+    or-long/2addr v2, v4
+
+    const/16 v4, 0x10
+
+    shl-long v4, v6, v4
+
+    or-long/2addr v2, v4
+
+    const/16 v4, 0x18
+
+    shl-long v4, v8, v4
+
+    or-long/2addr v2, v4
+
+    const/16 v4, 0x20
+
+    shl-long v4, v10, v4
+
+    or-long/2addr v2, v4
+
+    const/16 v4, 0x28
+
+    shl-long v4, v12, v4
+
+    or-long/2addr v2, v4
+
+    const/16 v4, 0x30
+
+    shl-long v4, v14, v4
+
+    or-long/2addr v2, v4
+
+    const/16 v4, 0x38
+
+    shl-long/2addr v0, v4
+
+    or-long/2addr v0, v2
+
+    return-wide v0
+
+    :cond_63
+    new-instance v0, Ljava/io/EOFException;
+
+    invoke-direct {v0}, Ljava/io/EOFException;-><init>()V
+
+    throw v0
+.end method
+
+.method public final ۨ()I
+    .registers 6
+
+    iget-object v0, p0, Ll/ۨ۟۟;->ۙ:Ll/ܳ۬ۡ;
+
+    invoke-virtual {v0}, Ll/ܳ۬ۡ;->read()I
+
+    move-result v1
+
+    invoke-virtual {v0}, Ll/ܳ۬ۡ;->read()I
+
+    move-result v2
+
+    invoke-virtual {v0}, Ll/ܳ۬ۡ;->read()I
+
+    move-result v3
+
+    invoke-virtual {v0}, Ll/ܳ۬ۡ;->read()I
+
+    move-result v0
+
+    or-int v4, v1, v2
+
+    or-int/2addr v4, v3
+
+    or-int/2addr v4, v0
+
+    if-ltz v4, :cond_22
+
+    shl-int/lit8 v2, v2, 0x8
+
+    or-int/2addr v1, v2
+
+    shl-int/lit8 v2, v3, 0x10
+
+    or-int/2addr v1, v2
+
+    shl-int/lit8 v0, v0, 0x18
+
+    or-int/2addr v0, v1
+
+    return v0
+
+    :cond_22
+    new-instance v0, Ljava/io/EOFException;
+
+    invoke-direct {v0}, Ljava/io/EOFException;-><init>()V
+
+    throw v0
+.end method
+
+.method public final ۫()J
+    .registers 3
+
+    iget-object v0, p0, Ll/ۨ۟۟;->ۙ:Ll/ܳ۬ۡ;
+
+    invoke-virtual {v0}, Ll/ܳ۬ۡ;->getFilePointer()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final ܶ()Z
+    .registers 2
+
+    iget-boolean v0, p0, Ll/ۨ۟۟;->ܶ:Z
+
+    return v0
+.end method
+
+.method public final ܿ()J
+    .registers 3
+
+    iget-object v0, p0, Ll/ۨ۟۟;->ۙ:Ll/ܳ۬ۡ;
+
+    invoke-virtual {v0}, Ll/ܳ۬ۡ;->length()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final ᩵()Z
+    .registers 2
+
+    iget-boolean v0, p0, Ll/ۨ۟۟;->᩵:Z
+
+    return v0
+.end method

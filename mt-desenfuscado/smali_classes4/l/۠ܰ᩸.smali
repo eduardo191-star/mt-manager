@@ -1,0 +1,17 @@
+.class public final Ll/۠ܰ᩸;
+.super Ll/ۚۖ᩸;
+.source "N673"
+
+
+# virtual methods
+.method public final accept(J)V
+    .registers 4
+
+    iget-object v0, p0, Ll/ۚۖ᩸;->a:Ll/᩵ۚ᩸;
+
+    long-to-double p1, p1
+
+    invoke-interface {v0, p1, p2}, Ll/᩵ۚ᩸;->accept(D)V
+
+    return-void
+.end method

@@ -1,0 +1,53 @@
+.class public Lcom/amazonaws/util/StringUtils;
+.super Ljava/lang/Object;
+.source "StringUtils.java"
+
+
+# static fields
+.field public static final ֫:Ljava/nio/charset/Charset;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    const-string v0, "UTF-8"
+
+    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/amazonaws/util/StringUtils;->֫:Ljava/nio/charset/Charset;
+
+    return-void
+.end method
+
+.method public static ֫(Ljava/lang/String;)Ljava/lang/String;
+    .registers 2
+
+    if-nez p0, :cond_4
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_4
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_d
+
+    const-string p0, ""
+
+    return-object p0
+
+    :cond_d
+    sget-object v0, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

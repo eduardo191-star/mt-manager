@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:paddingLeft="?attr/attr_0x7f04018a"
+              android:paddingTop="6.0dp"
+              android:paddingRight="?attr/attr_0x7f04018a"
+              android:layout_width="fill_parent"
+              android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android">
+  <RadioGroup android:id="@id/id_0x7f0a04cd"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content">
+    <RadioButton android:id="@id/id_0x7f0a04c5"
+                 android:layout_width="fill_parent"
+                 android:layout_height="wrap_content"
+                 android:text="@string/string_0x7f12035d" />
+    <RadioButton android:id="@id/id_0x7f0a04c6"
+                 android:layout_width="fill_parent"
+                 android:layout_height="wrap_content"
+                 android:layout_marginTop="2.0dp"
+                 android:text="@string/string_0x7f12035a" />
+  </RadioGroup>
+  <CheckBox android:id="@id/id_0x7f0a00e2"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2.0dp"
+            android:text="@string/string_0x7f12035c" />
+  <CheckBox android:id="@id/checkBox2"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2.0dp"
+            android:text="@string/string_0x7f12035b" />
+</LinearLayout>

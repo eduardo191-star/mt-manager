@@ -1,0 +1,15 @@
+.class public final Ll/᩻ۘ;
+.super Ljava/lang/Object;
+.source "0AMD"
+
+
+# direct methods
+.method public static ֫(Landroid/os/Handler;)Ljava/util/concurrent/Executor;
+    .registers 2
+
+    new-instance v0, Ll/ܰۘ;
+
+    invoke-direct {v0, p0}, Ll/ܰۘ;-><init>(Landroid/os/Handler;)V
+
+    return-object v0
+.end method

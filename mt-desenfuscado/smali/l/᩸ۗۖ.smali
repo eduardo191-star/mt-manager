@@ -1,0 +1,15 @@
+.class public final Ll/᩸ۗۖ;
+.super Ll/ܰۗۖ;
+.source "G9ZB"
+
+
+# direct methods
+.method public constructor <init>([B)V
+    .registers 3
+
+    const/16 v0, 0x8
+
+    invoke-direct {p0, v0, p1}, Ll/ܰۗۖ;-><init>(I[B)V
+
+    return-void
+.end method

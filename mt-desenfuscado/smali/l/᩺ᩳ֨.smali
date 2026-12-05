@@ -1,0 +1,44 @@
+.class public final Ll/᩺ᩳ֨;
+.super Ll/ۗᩳ֨;
+.source "F1OQ"
+
+
+# instance fields
+.field public final synthetic ֫:Ll/ᩳᩳ֨;
+
+
+# direct methods
+.method public constructor <init>(Ll/ᩳᩳ֨;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/᩺ᩳ֨;->֫:Ll/ᩳᩳ֨;
+
+    invoke-direct {p0}, Ll/ۗᩳ֨;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onPageSelected(I)V
+    .registers 3
+
+    iget-object p1, p0, Ll/᩺ᩳ֨;->֫:Ll/ᩳᩳ֨;
+
+    invoke-virtual {p1}, Landroid/view/View;->clearFocus()V
+
+    invoke-virtual {p1}, Landroid/view/View;->hasFocus()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_11
+
+    iget-object p1, p1, Ll/ᩳᩳ֨;->ᩳ:Ll/ۢۧ֨;
+
+    const/4 v0, 0x2
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->requestFocus(I)Z
+
+    :cond_11
+    return-void
+.end method

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <item android:icon="@drawable/drawable_0x7f0801d4"
+        android:id="@id/more"
+        android:title="@string/string_0x7f120768"
+        app:attr_0x7f040427="id_0x7f0a006c">
+    <menu>
+      <item android:id="@id/id_0x7f0a038c"
+            android:title="@string/string_0x7f12047a" />
+      <item android:id="@id/id_0x7f0a03a6"
+            android:title="@string/plugin_id" />
+      <item android:id="@id/id_0x7f0a03d4"
+            android:title="@string/string_0x7f120c77" />
+    </menu>
+  </item>
+</menu>

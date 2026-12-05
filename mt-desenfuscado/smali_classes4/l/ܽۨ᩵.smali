@@ -1,0 +1,595 @@
+.class public final Ll/ܽۨ᩵;
+.super Ljava/lang/Object;
+.source "56K2"
+
+# interfaces
+.implements Ljava/lang/AutoCloseable;
+
+
+# static fields
+.field public static final ۧ:[Ljava/lang/String;
+
+
+# instance fields
+.field public volatile ۗ:Z
+
+.field public final ܽ:Ljava/lang/String;
+
+.field public final ᩴ:Z
+
+.field public final ᩶:Ll/۠۫᩵;
+
+.field public final ᩹:Landroid/content/res/AssetManager;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 4
+
+    const-string v0, "index.html"
+
+    const-string v1, "index.htm"
+
+    const-string v2, "index.md"
+
+    const-string v3, "index.markdown"
+
+    filled-new-array {v2, v3, v0, v1}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ܽۨ᩵;->ۧ:[Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/۠۫᩵;Landroid/content/res/AssetManager;Ljava/lang/String;Z)V
+    .registers 5
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܽۨ᩵;->᩶:Ll/۠۫᩵;
+
+    iput-object p2, p0, Ll/ܽۨ᩵;->᩹:Landroid/content/res/AssetManager;
+
+    if-nez p3, :cond_b
+
+    const/4 p1, 0x0
+
+    goto :goto_11
+
+    :cond_b
+    const-string p1, "/"
+
+    invoke-virtual {p1, p3}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    :goto_11
+    iput-object p1, p0, Ll/ܽۨ᩵;->ܽ:Ljava/lang/String;
+
+    iput-boolean p4, p0, Ll/ܽۨ᩵;->ᩴ:Z
+
+    return-void
+.end method
+
+.method public static ֨(ILjava/lang/String;)Landroid/webkit/WebResourceResponse;
+    .registers 10
+
+    new-instance v7, Landroid/webkit/WebResourceResponse;
+
+    const/16 v0, 0xc8
+
+    if-ne p0, v0, :cond_9
+
+    const-string v0, "OK"
+
+    goto :goto_b
+
+    :cond_9
+    const-string v0, "Not Found"
+
+    :goto_b
+    move-object v4, v0
+
+    invoke-static {}, Ll/۠۫᩵;->֨()Ljava/util/HashMap;
+
+    move-result-object v5
+
+    new-instance v6, Ljava/io/ByteArrayInputStream;
+
+    sget-object v0, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+
+    move-result-object p1
+
+    invoke-direct {v6, p1}, Ljava/io/ByteArrayInputStream;-><init>([B)V
+
+    const-string v1, "text/html"
+
+    const-string v2, "UTF-8"
+
+    move-object v0, v7
+
+    move v3, p0
+
+    invoke-direct/range {v0 .. v6}, Landroid/webkit/WebResourceResponse;-><init>(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;Ljava/util/Map;Ljava/io/InputStream;)V
+
+    return-object v7
+.end method
+
+.method public static ֫(I)Landroid/webkit/WebResourceResponse;
+    .registers 3
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "<!doctype html><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width\"><p>"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {p0}, Ll/ۗ֨ۨ;->֨(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Landroid/text/Html;->escapeHtml(Ljava/lang/CharSequence;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, "</p>"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    const/16 v0, 0x194
+
+    invoke-static {v0, p0}, Ll/ܽۨ᩵;->֨(ILjava/lang/String;)Landroid/webkit/WebResourceResponse;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(Ljava/lang/String;)Z
+    .registers 3
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_4
+
+    return v0
+
+    :cond_4
+    sget-object v1, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string v1, ".md"
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_1c
+
+    const-string v1, ".markdown"
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_1b
+
+    goto :goto_1c
+
+    :cond_1b
+    return v0
+
+    :cond_1c
+    :goto_1c
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 2
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ܽۨ᩵;->ۗ:Z
+
+    return-void
+.end method
+
+.method public final ֫(Landroid/net/Uri;)Landroid/webkit/WebResourceResponse;
+    .registers 15
+
+    const-string v0, "<!doctype html><meta charset=\"utf-8\"><script>try{var key=\'mt-markdown-position:\'+location.pathname+location.search;if(sessionStorage.getItem(\'mt-markdown-link\')===key){var next=document.createElement(\'a\');next.href="
+
+    const v1, 0x7f1208d0
+
+    :try_start_5
+    iget-boolean v2, p0, Ll/ܽۨ᩵;->ۗ:Z
+    :try_end_7
+    .catch Ll/֨ۢ᩵; {:try_start_5 .. :try_end_7} :catch_142
+    .catch Ljava/io/IOException; {:try_start_5 .. :try_end_7} :catch_13d
+    .catch Ljava/lang/RuntimeException; {:try_start_5 .. :try_end_7} :catch_13d
+
+    const-string v3, "Not Found"
+
+    const/16 v4, 0x194
+
+    if-eqz v2, :cond_12
+
+    :try_start_d
+    invoke-static {v4, v3}, Ll/۠۫᩵;->֨(ILjava/lang/String;)Landroid/webkit/WebResourceResponse;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_12
+    iget-object v2, p0, Ll/ܽۨ᩵;->᩶:Ll/۠۫᩵;
+
+    invoke-virtual {p1}, Landroid/net/Uri;->getPath()Ljava/lang/String;
+
+    move-result-object v5
+
+    sget-object v6, Ll/ܽۨ᩵;->ۧ:[Ljava/lang/String;
+
+    invoke-virtual {v2, v5, v6}, Ll/۠۫᩵;->֨(Ljava/lang/String;[Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    if-nez v2, :cond_28
+
+    const p1, 0x7f12059f
+
+    invoke-static {p1}, Ll/ܽۨ᩵;->֫(I)Landroid/webkit/WebResourceResponse;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_28
+    invoke-virtual {p1}, Landroid/net/Uri;->getPath()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v2, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    const/16 v6, 0xc8
+
+    if-nez v5, :cond_77
+
+    invoke-virtual {p1}, Landroid/net/Uri;->buildUpon()Landroid/net/Uri$Builder;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v2}, Landroid/net/Uri$Builder;->path(Ljava/lang/String;)Landroid/net/Uri$Builder;
+
+    move-result-object p1
+
+    const/4 v2, 0x0
+
+    invoke-virtual {p1, v2}, Landroid/net/Uri$Builder;->query(Ljava/lang/String;)Landroid/net/Uri$Builder;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v2}, Landroid/net/Uri$Builder;->fragment(Ljava/lang/String;)Landroid/net/Uri$Builder;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Landroid/net/Uri$Builder;->build()Landroid/net/Uri;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Landroid/net/Uri;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p1}, Lorg/json/JSONObject;->quote(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v2, "<"
+
+    const-string v3, "\\u003c"
+
+    invoke-virtual {p1, v2, v3}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+
+    move-result-object p1
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, "+location.search;sessionStorage.setItem(\'mt-markdown-link\',\'mt-markdown-position:\'+next.pathname+next.search);}}catch(e){}location.replace("
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, "+location.search+location.hash)</script>"
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {v6, p1}, Ll/ܽۨ᩵;->֨(ILjava/lang/String;)Landroid/webkit/WebResourceResponse;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_77
+    iget-object v0, p0, Ll/ܽۨ᩵;->᩶:Ll/۠۫᩵;
+
+    invoke-virtual {v0, v2}, Ll/۠۫᩵;->֫(Ljava/lang/String;)Landroid/webkit/WebResourceResponse;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/webkit/WebResourceResponse;->getStatusCode()I
+
+    move-result v5
+
+    if-eq v5, v6, :cond_95
+
+    invoke-virtual {v0}, Landroid/webkit/WebResourceResponse;->getData()Ljava/io/InputStream;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_90
+
+    invoke-virtual {v0}, Landroid/webkit/WebResourceResponse;->getData()Ljava/io/InputStream;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/io/InputStream;->close()V
+
+    :cond_90
+    invoke-static {v1}, Ll/ܽۨ᩵;->֫(I)Landroid/webkit/WebResourceResponse;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_95
+    iget-object v5, p0, Ll/ܽۨ᩵;->ܽ:Ljava/lang/String;
+
+    invoke-virtual {v2, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_13c
+
+    invoke-static {v2}, Ll/ܽۨ᩵;->֫(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_a5
+
+    goto/16 :goto_13c
+
+    :cond_a5
+    new-instance v7, Ll/ܳۨ᩵;
+
+    invoke-direct {v7}, Ll/ܳۨ᩵;-><init>()V
+
+    new-instance v2, Ljava/io/BufferedInputStream;
+
+    invoke-virtual {v0}, Landroid/webkit/WebResourceResponse;->getData()Ljava/io/InputStream;
+
+    move-result-object v0
+
+    invoke-direct {v2, v0}, Ljava/io/BufferedInputStream;-><init>(Ljava/io/InputStream;)V
+    :try_end_b3
+    .catch Ll/֨ۢ᩵; {:try_start_d .. :try_end_b3} :catch_142
+    .catch Ljava/io/IOException; {:try_start_d .. :try_end_b3} :catch_13d
+    .catch Ljava/lang/RuntimeException; {:try_start_d .. :try_end_b3} :catch_13d
+
+    const/16 v0, 0x2000
+
+    :try_start_b5
+    new-array v5, v0, [B
+
+    invoke-virtual {v2, v0}, Ljava/io/BufferedInputStream;->mark(I)V
+
+    const/4 v8, 0x0
+
+    invoke-static {v2, v5, v8, v0}, Ll/֫ۖ᩺;->֫(Ljava/io/InputStream;[BII)I
+
+    move-result v0
+
+    invoke-virtual {v2}, Ljava/io/BufferedInputStream;->reset()V
+
+    if-nez v0, :cond_c7
+
+    sget v0, Ll/ۤܿۡ;->᩸:I
+
+    goto :goto_cb
+
+    :cond_c7
+    invoke-static {v0, v5}, Ll/ۤܿۡ;->֨(I[B)I
+
+    move-result v0
+
+    :goto_cb
+    new-instance v5, Ljava/io/InputStreamReader;
+
+    invoke-static {v0}, Ll/ۤܿۡ;->֫(I)Ljava/nio/charset/Charset;
+
+    move-result-object v0
+
+    invoke-direct {v5, v2, v0}, Ljava/io/InputStreamReader;-><init>(Ljava/io/InputStream;Ljava/nio/charset/Charset;)V
+
+    const/16 v0, 0x1000
+
+    new-array v0, v0, [C
+
+    const/4 v9, 0x1
+
+    :goto_d9
+    invoke-virtual {v5, v0}, Ljava/io/Reader;->read([C)I
+
+    move-result v10
+
+    const/4 v11, -0x1
+
+    if-eq v10, v11, :cond_105
+
+    iget-boolean v12, p0, Ll/ܽۨ᩵;->ۗ:Z
+
+    if-nez v12, :cond_fd
+
+    if-eqz v9, :cond_f1
+
+    if-lez v10, :cond_f1
+
+    aget-char v9, v0, v8
+
+    const v12, 0xfeff
+
+    if-ne v9, v12, :cond_f1
+
+    const/4 v9, 0x1
+
+    goto :goto_f2
+
+    :cond_f1
+    const/4 v9, 0x0
+
+    :goto_f2
+    new-instance v12, Ljava/lang/String;
+
+    sub-int/2addr v10, v9
+
+    invoke-direct {v12, v0, v9, v10}, Ljava/lang/String;-><init>([CII)V
+
+    invoke-virtual {v7, v11, v12}, Ll/ܳۨ᩵;->֫(ILjava/lang/CharSequence;)V
+
+    const/4 v9, 0x0
+
+    goto :goto_d9
+
+    :cond_fd
+    new-instance p1, Ljava/io/IOException;
+
+    const-string v0, "Markdown preview closed"
+
+    invoke-direct {p1, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+    :try_end_105
+    .catchall {:try_start_b5 .. :try_end_105} :catchall_132
+
+    :cond_105
+    :try_start_105
+    invoke-virtual {v2}, Ljava/io/BufferedInputStream;->close()V
+
+    new-instance v0, Ljava/io/StringWriter;
+
+    invoke-direct {v0}, Ljava/io/StringWriter;-><init>()V
+
+    invoke-virtual {p1}, Landroid/net/Uri;->getLastPathSegment()Ljava/lang/String;
+
+    move-result-object v8
+
+    iget-boolean v9, p0, Ll/ܽۨ᩵;->ᩴ:Z
+
+    iget-object v10, p0, Ll/ܽۨ᩵;->᩹:Landroid/content/res/AssetManager;
+
+    const p1, 0x7f1205a4
+
+    invoke-static {p1}, Ll/ۗ֨ۨ;->֨(I)Ljava/lang/String;
+
+    move-result-object v12
+
+    move-object v11, v0
+
+    invoke-static/range {v7 .. v12}, Ll/ۡۢ᩵;->֫(Ll/ܳۨ᩵;Ljava/lang/String;ZLandroid/content/res/AssetManager;Ljava/io/Writer;Ljava/lang/String;)V
+
+    iget-boolean p1, p0, Ll/ܽۨ᩵;->ۗ:Z
+
+    if-eqz p1, :cond_129
+
+    invoke-static {v4, v3}, Ll/۠۫᩵;->֨(ILjava/lang/String;)Landroid/webkit/WebResourceResponse;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_129
+    invoke-virtual {v0}, Ljava/io/StringWriter;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {v6, p1}, Ll/ܽۨ᩵;->֨(ILjava/lang/String;)Landroid/webkit/WebResourceResponse;
+
+    move-result-object p1
+    :try_end_131
+    .catch Ll/֨ۢ᩵; {:try_start_105 .. :try_end_131} :catch_142
+    .catch Ljava/io/IOException; {:try_start_105 .. :try_end_131} :catch_13d
+    .catch Ljava/lang/RuntimeException; {:try_start_105 .. :try_end_131} :catch_13d
+
+    return-object p1
+
+    :catchall_132
+    move-exception p1
+
+    :try_start_133
+    invoke-virtual {v2}, Ljava/io/BufferedInputStream;->close()V
+    :try_end_136
+    .catchall {:try_start_133 .. :try_end_136} :catchall_137
+
+    goto :goto_13b
+
+    :catchall_137
+    move-exception v0
+
+    :try_start_138
+    invoke-virtual {p1, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_13b
+    throw p1
+    :try_end_13c
+    .catch Ll/֨ۢ᩵; {:try_start_138 .. :try_end_13c} :catch_142
+    .catch Ljava/io/IOException; {:try_start_138 .. :try_end_13c} :catch_13d
+    .catch Ljava/lang/RuntimeException; {:try_start_138 .. :try_end_13c} :catch_13d
+
+    :cond_13c
+    :goto_13c
+    return-object v0
+
+    :catch_13d
+    invoke-static {v1}, Ll/ܽۨ᩵;->֫(I)Landroid/webkit/WebResourceResponse;
+
+    move-result-object p1
+
+    return-object p1
+
+    :catch_142
+    const p1, 0x7f1205a3
+
+    invoke-static {p1}, Ll/ܽۨ᩵;->֫(I)Landroid/webkit/WebResourceResponse;
+
+    move-result-object p1
+
+    return-object p1
+.end method

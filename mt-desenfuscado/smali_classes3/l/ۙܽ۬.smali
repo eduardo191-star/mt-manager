@@ -1,0 +1,121 @@
+.class public final Ll/ۙܽ۬;
+.super Ll/᩺ܽ۬;
+.source "DBDG"
+
+
+# static fields
+.field public static final ۗ:Ll/ۙܽ۬;
+
+.field public static final ᩴ:Ll/ۙܽ۬;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 2
+
+    new-instance v0, Ll/ۙܽ۬;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Ll/᩺ܽ۬;-><init>(I)V
+
+    sput-object v0, Ll/ۙܽ۬;->ۗ:Ll/ۙܽ۬;
+
+    new-instance v0, Ll/ۙܽ۬;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1}, Ll/᩺ܽ۬;-><init>(I)V
+
+    sput-object v0, Ll/ۙܽ۬;->ᩴ:Ll/ۙܽ۬;
+
+    return-void
+.end method
+
+.method public static ֫(I)Ll/ۙܽ۬;
+    .registers 3
+
+    if-nez p0, :cond_5
+
+    sget-object p0, Ll/ۙܽ۬;->ۗ:Ll/ۙܽ۬;
+
+    return-object p0
+
+    :cond_5
+    const/4 v0, 0x1
+
+    if-ne p0, v0, :cond_b
+
+    sget-object p0, Ll/ۙܽ۬;->ᩴ:Ll/ۙܽ۬;
+
+    return-object p0
+
+    :cond_b
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    const-string v1, "bogus value: "
+
+    invoke-static {p0, v1}, Ll/ܳܿ۟;->֫(ILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+
+# virtual methods
+.method public final getType()Ll/֫ۧ۬;
+    .registers 2
+
+    sget-object v0, Ll/֫ۧ۬;->۠:Ll/֫ۧ۬;
+
+    return-object v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/᩺ܽ۬;->᩻()I
+
+    move-result v0
+
+    if-nez v0, :cond_9
+
+    const-string v0, "boolean{false}"
+
+    return-object v0
+
+    :cond_9
+    const-string v0, "boolean{true}"
+
+    return-object v0
+.end method
+
+.method public final ֫()Ljava/lang/String;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/᩺ܽ۬;->᩻()I
+
+    move-result v0
+
+    if-nez v0, :cond_9
+
+    const-string v0, "false"
+
+    return-object v0
+
+    :cond_9
+    const-string v0, "true"
+
+    return-object v0
+.end method
+
+.method public final ܶ()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "boolean"
+
+    return-object v0
+.end method

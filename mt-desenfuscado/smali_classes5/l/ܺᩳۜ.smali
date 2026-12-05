@@ -1,0 +1,147 @@
+.class public final Ll/ܺᩳۜ;
+.super Ljava/lang/Object;
+.source "542M"
+
+# interfaces
+.implements Ljava/util/function/Predicate;
+
+
+# instance fields
+.field public final synthetic ۗ:Ll/֨ܳۜ;
+
+.field public ᩹:Ll/۟ܽۜ;
+
+
+# direct methods
+.method public constructor <init>(Ll/֨ܳۜ;Ll/۟ܽۜ;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܺᩳۜ;->ۗ:Ll/֨ܳۜ;
+
+    iput-object p2, p0, Ll/ܺᩳۜ;->᩹:Ll/۟ܽۜ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public synthetic and(Ljava/util/function/Predicate;)Ljava/util/function/Predicate;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۧۨ᩸;->$default$and(Ljava/util/function/Predicate;Ljava/util/function/Predicate;)Ljava/util/function/Predicate;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public synthetic negate()Ljava/util/function/Predicate;
+    .registers 2
+
+    invoke-static {p0}, Ll/ۧۨ᩸;->$default$negate(Ljava/util/function/Predicate;)Ljava/util/function/Predicate;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public synthetic or(Ljava/util/function/Predicate;)Ljava/util/function/Predicate;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۧۨ᩸;->$default$or(Ljava/util/function/Predicate;Ljava/util/function/Predicate;)Ljava/util/function/Predicate;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final bridge synthetic test(Ljava/lang/Object;)Z
+    .registers 2
+
+    check-cast p1, Ll/ۨᩴۜ;
+
+    invoke-virtual {p0, p1}, Ll/ܺᩳۜ;->֫(Ll/ۨᩴۜ;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final ֫(Ll/ۨᩴۜ;)Z
+    .registers 8
+
+    iget-object v0, p1, Ll/ۨᩴۜ;->᩶:Ll/ܳۛۜ;
+
+    sget-object v1, Ll/ܳۛۜ;->֨֫:Ll/ܳۛۜ;
+
+    if-ne v0, v1, :cond_40
+
+    invoke-virtual {p1}, Ll/ۨᩴۜ;->ۧ()J
+
+    move-result-wide v0
+
+    const-wide/16 v2, 0x1000
+
+    and-long/2addr v0, v2
+
+    const-wide/16 v2, 0x0
+
+    cmp-long v4, v0, v2
+
+    if-nez v4, :cond_40
+
+    invoke-virtual {p1}, Ll/ۨᩴۜ;->ۧ()J
+
+    move-result-wide v0
+
+    const-wide v4, 0x40000000000L
+
+    and-long/2addr v0, v4
+
+    iget-object v4, p0, Ll/ܺᩳۜ;->᩹:Ll/۟ܽۜ;
+
+    cmp-long v5, v0, v2
+
+    if-eqz v5, :cond_2a
+
+    iget-object v0, p1, Ll/ۨᩴۜ;->ۘ:Ll/ۨᩴۜ;
+
+    iget-object v1, v4, Ll/۟ܽۜ;->ۗ:Ll/۟ᩴۜ;
+
+    if-ne v0, v1, :cond_2a
+
+    goto :goto_40
+
+    :cond_2a
+    iget-object v0, v4, Ll/۟ܽۜ;->ۗ:Ll/۟ᩴۜ;
+
+    iget-object v1, p0, Ll/ܺᩳۜ;->ۗ:Ll/֨ܳۜ;
+
+    invoke-static {v1}, Ll/֨ܳۜ;->۫(Ll/֨ܳۜ;)Ll/ۢ۠ۜ;
+
+    move-result-object v1
+
+    invoke-virtual {p1, v0, v1}, Ll/ۨᩴۜ;->֫(Ll/ۨᩴۜ;Ll/ۢ۠ۜ;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_40
+
+    invoke-virtual {p1}, Ll/ۨᩴۜ;->ܿ֫()Z
+
+    move-result p1
+
+    if-nez p1, :cond_40
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_40
+    :goto_40
+    const/4 p1, 0x0
+
+    return p1
+.end method

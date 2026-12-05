@@ -1,0 +1,78 @@
+.class public final Ll/֡ۙ᩻;
+.super Ljava/lang/Object;
+.source "H8X1"
+
+# interfaces
+.implements Ll/۬ۙ᩻;
+
+
+# instance fields
+.field public final ֫:Ljava/util/HashMap;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/util/HashMap;
+
+    const/4 v1, 0x3
+
+    invoke-direct {v0, v1}, Ljava/util/HashMap;-><init>(I)V
+
+    iput-object v0, p0, Ll/֡ۙ᩻;->֫:Ljava/util/HashMap;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨(Ll/ۨۙ᩻;)Ljava/lang/Object;
+    .registers 4
+
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    iget-object v1, p0, Ll/֡ۙ᩻;->֫:Ljava/util/HashMap;
+
+    invoke-virtual {v1, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_b
+
+    return-object p1
+
+    :cond_b
+    return-object v0
+.end method
+
+.method public final ֫(Ll/ۨۙ᩻;)Ljava/lang/Object;
+    .registers 3
+
+    iget-object v0, p0, Ll/֡ۙ᩻;->֫:Ljava/util/HashMap;
+
+    invoke-virtual {v0, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(Ll/ۨۙ᩻;Ljava/lang/Object;)V
+    .registers 4
+
+    iget-object v0, p0, Ll/֡ۙ᩻;->֫:Ljava/util/HashMap;
+
+    if-nez p2, :cond_8
+
+    invoke-virtual {v0, p1}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+
+    :cond_8
+    invoke-virtual {v0, p1, p2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method

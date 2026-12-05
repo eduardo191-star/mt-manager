@@ -1,0 +1,119 @@
+.class public final Ll/۠ᩳ֨;
+.super Ll/ۢۧ֨;
+.source "F1OQ"
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/ᩳᩳ֨;
+
+
+# direct methods
+.method public constructor <init>(Ll/ᩳᩳ֨;Landroid/content/Context;)V
+    .registers 3
+
+    iput-object p1, p0, Ll/۠ᩳ֨;->᩹:Ll/ᩳᩳ֨;
+
+    invoke-direct {p0, p2}, Ll/ۢۧ֨;-><init>(Landroid/content/Context;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getAccessibilityClassName()Ljava/lang/CharSequence;
+    .registers 2
+
+    iget-object v0, p0, Ll/۠ᩳ֨;->᩹:Ll/ᩳᩳ֨;
+
+    iget-object v0, v0, Ll/ᩳᩳ֨;->᩹:Ll/ۧᩳ֨;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-super {p0}, Ll/ۢۧ֨;->getAccessibilityClassName()Ljava/lang/CharSequence;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final onInitializeAccessibilityEvent(Landroid/view/accessibility/AccessibilityEvent;)V
+    .registers 4
+
+    invoke-super {p0, p1}, Landroid/view/ViewGroup;->onInitializeAccessibilityEvent(Landroid/view/accessibility/AccessibilityEvent;)V
+
+    iget-object v0, p0, Ll/۠ᩳ֨;->᩹:Ll/ᩳᩳ֨;
+
+    iget v1, v0, Ll/ᩳᩳ֨;->ۗ:I
+
+    invoke-virtual {p1, v1}, Landroid/view/accessibility/AccessibilityRecord;->setFromIndex(I)V
+
+    iget v1, v0, Ll/ᩳᩳ֨;->ۗ:I
+
+    invoke-virtual {p1, v1}, Landroid/view/accessibility/AccessibilityRecord;->setToIndex(I)V
+
+    iget-object v0, v0, Ll/ᩳᩳ֨;->᩹:Ll/ۧᩳ֨;
+
+    iget-object v0, v0, Ll/ۧᩳ֨;->ۡ:Ll/ᩳᩳ֨;
+
+    invoke-virtual {p1, v0}, Landroid/view/accessibility/AccessibilityRecord;->setSource(Landroid/view/View;)V
+
+    const-string v0, "androidx.viewpager.widget.ViewPager"
+
+    invoke-virtual {p1, v0}, Landroid/view/accessibility/AccessibilityRecord;->setClassName(Ljava/lang/CharSequence;)V
+
+    return-void
+.end method
+
+.method public final onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ᩳ֨;->᩹:Ll/ᩳᩳ֨;
+
+    invoke-virtual {v0}, Ll/ᩳᩳ֨;->᩵()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_10
+
+    invoke-super {p0, p1}, Ll/ۢۧ֨;->onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_10
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_10
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final onTouchEvent(Landroid/view/MotionEvent;)Z
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ᩳ֨;->᩹:Ll/ᩳᩳ֨;
+
+    invoke-virtual {v0}, Ll/ᩳᩳ֨;->᩵()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_10
+
+    invoke-super {p0, p1}, Ll/ۢۧ֨;->onTouchEvent(Landroid/view/MotionEvent;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_10
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_10
+    const/4 p1, 0x0
+
+    return p1
+.end method

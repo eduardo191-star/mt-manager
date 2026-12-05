@@ -1,0 +1,40 @@
+.class public final synthetic Ll/ۜۙ۫;
+.super Ljava/lang/Object;
+.source "D8GL"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/ᩳܶ۫;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/ᩳܶ۫;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۜۙ۫;->᩹:Ll/ᩳܶ۫;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .registers 3
+
+    sget v0, Ll/ᩳܶ۫;->ܶۙ:I
+
+    new-instance v0, Ll/ۨ᩵۫;
+
+    iget-object v1, p0, Ll/ۜۙ۫;->᩹:Ll/ᩳܶ۫;
+
+    invoke-direct {v0, v1}, Ll/ۨ᩵۫;-><init>(Ll/ᩳܶ۫;)V
+
+    invoke-static {v0}, Ll/ۗ֨ۨ;->֫(Ljava/lang/Runnable;)V
+
+    return-void
+.end method

@@ -1,0 +1,399 @@
+.class public final Ll/ۖ᩶ۖ;
+.super Ljava/lang/Object;
+.source "G9VY"
+
+
+# direct methods
+.method public static ֨(I[B)S
+    .registers 3
+
+    aget-byte v0, p1, p0
+
+    and-int/lit16 v0, v0, 0xff
+
+    add-int/lit8 p0, p0, 0x1
+
+    aget-byte p0, p1, p0
+
+    and-int/lit16 p0, p0, 0xff
+
+    shl-int/lit8 p0, p0, 0x8
+
+    or-int/2addr p0, v0
+
+    int-to-short p0, p0
+
+    return p0
+.end method
+
+.method public static ֨(II[B)V
+    .registers 6
+
+    add-int/lit8 v0, p1, 0x1
+
+    and-int/lit16 v1, p0, 0xff
+
+    int-to-byte v1, v1
+
+    aput-byte v1, p2, p1
+
+    add-int/lit8 v1, p1, 0x2
+
+    shr-int/lit8 v2, p0, 0x8
+
+    and-int/lit16 v2, v2, 0xff
+
+    int-to-byte v2, v2
+
+    aput-byte v2, p2, v0
+
+    add-int/lit8 p1, p1, 0x3
+
+    shr-int/lit8 v0, p0, 0x10
+
+    and-int/lit16 v0, v0, 0xff
+
+    int-to-byte v0, v0
+
+    aput-byte v0, p2, v1
+
+    shr-int/lit8 p0, p0, 0x18
+
+    and-int/lit16 p0, p0, 0xff
+
+    int-to-byte p0, p0
+
+    aput-byte p0, p2, p1
+
+    return-void
+.end method
+
+.method public static ֫(I[B)S
+    .registers 3
+
+    aget-byte v0, p1, p0
+
+    and-int/lit16 v0, v0, 0xff
+
+    shl-int/lit8 v0, v0, 0x8
+
+    add-int/lit8 p0, p0, 0x1
+
+    aget-byte p0, p1, p0
+
+    and-int/lit16 p0, p0, 0xff
+
+    or-int/2addr p0, v0
+
+    int-to-short p0, p0
+
+    return p0
+.end method
+
+.method public static ֫(II[B)V
+    .registers 6
+
+    add-int/lit8 v0, p1, 0x1
+
+    shr-int/lit8 v1, p0, 0x18
+
+    and-int/lit16 v1, v1, 0xff
+
+    int-to-byte v1, v1
+
+    aput-byte v1, p2, p1
+
+    add-int/lit8 v1, p1, 0x2
+
+    shr-int/lit8 v2, p0, 0x10
+
+    and-int/lit16 v2, v2, 0xff
+
+    int-to-byte v2, v2
+
+    aput-byte v2, p2, v0
+
+    add-int/lit8 p1, p1, 0x3
+
+    shr-int/lit8 v0, p0, 0x8
+
+    and-int/lit16 v0, v0, 0xff
+
+    int-to-byte v0, v0
+
+    aput-byte v0, p2, v1
+
+    and-int/lit16 p0, p0, 0xff
+
+    int-to-byte p0, p0
+
+    aput-byte p0, p2, p1
+
+    return-void
+.end method
+
+.method public static ۙ(I[B)Ljava/lang/String;
+    .registers 13
+
+    new-array v0, p0, [C
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    :goto_5
+    if-ge v2, p0, :cond_8e
+
+    add-int/lit8 v4, v2, 0x1
+
+    aget-byte v5, p1, v2
+
+    and-int/lit16 v6, v5, 0xff
+
+    if-eqz v6, :cond_8e
+
+    const/16 v7, 0x80
+
+    if-ge v6, v7, :cond_18
+
+    int-to-char v2, v6
+
+    aput-char v2, v0, v3
+
+    move v2, v4
+
+    goto :goto_77
+
+    :cond_18
+    and-int/lit16 v6, v5, 0xe0
+
+    const-string v8, "Invalid UTF-8 sequence"
+
+    const/16 v9, 0xc0
+
+    if-ne v6, v9, :cond_43
+
+    sub-int v6, p0, v4
+
+    const/4 v10, 0x2
+
+    if-ge v6, v10, :cond_26
+
+    goto :goto_8e
+
+    :cond_26
+    and-int/lit8 v5, v5, 0x1f
+
+    shl-int/lit8 v5, v5, 0x6
+
+    int-to-char v5, v5
+
+    aput-char v5, v0, v3
+
+    add-int/lit8 v2, v2, 0x2
+
+    aget-byte v4, p1, v4
+
+    and-int/lit8 v6, v4, 0x3f
+
+    or-int/2addr v5, v6
+
+    int-to-char v5, v5
+
+    aput-char v5, v0, v3
+
+    and-int/2addr v4, v9
+
+    if-ne v4, v7, :cond_3d
+
+    if-lt v5, v7, :cond_3d
+
+    goto :goto_77
+
+    :cond_3d
+    new-instance p0, Ljava/io/IOException;
+
+    invoke-direct {p0, v8}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_43
+    and-int/lit16 v6, v5, 0xf0
+
+    const/16 v10, 0xe0
+
+    if-ne v6, v10, :cond_86
+
+    sub-int v6, p0, v4
+
+    const/4 v10, 0x3
+
+    if-ge v6, v10, :cond_4f
+
+    goto :goto_8e
+
+    :cond_4f
+    and-int/lit8 v5, v5, 0xf
+
+    shl-int/lit8 v5, v5, 0xc
+
+    int-to-char v5, v5
+
+    aput-char v5, v0, v3
+
+    add-int/lit8 v6, v2, 0x2
+
+    aget-byte v4, p1, v4
+
+    and-int/lit16 v10, v4, 0xc0
+
+    if-ne v10, v7, :cond_80
+
+    and-int/lit8 v4, v4, 0x3f
+
+    shl-int/lit8 v4, v4, 0x6
+
+    or-int/2addr v4, v5
+
+    int-to-char v4, v4
+
+    aput-char v4, v0, v3
+
+    add-int/lit8 v2, v2, 0x3
+
+    aget-byte v5, p1, v6
+
+    and-int/lit8 v6, v5, 0x3f
+
+    or-int/2addr v4, v6
+
+    int-to-char v4, v4
+
+    aput-char v4, v0, v3
+
+    and-int/2addr v5, v9
+
+    if-ne v5, v7, :cond_7a
+
+    const/16 v5, 0x800
+
+    if-lt v4, v5, :cond_7a
+
+    :goto_77
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_5
+
+    :cond_7a
+    new-instance p0, Ljava/io/IOException;
+
+    invoke-direct {p0, v8}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_80
+    new-instance p0, Ljava/io/IOException;
+
+    invoke-direct {p0, v8}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_86
+    new-instance p0, Ljava/io/IOException;
+
+    const-string p1, "Unsupported UTF-8 sequence"
+
+    invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_8e
+    :goto_8e
+    new-instance p0, Ljava/lang/String;
+
+    invoke-direct {p0, v0, v1, v3}, Ljava/lang/String;-><init>([CII)V
+
+    return-object p0
+.end method
+
+.method public static ۟(I[B)I
+    .registers 4
+
+    aget-byte v0, p1, p0
+
+    and-int/lit16 v0, v0, 0xff
+
+    add-int/lit8 v1, p0, 0x1
+
+    aget-byte v1, p1, v1
+
+    and-int/lit16 v1, v1, 0xff
+
+    shl-int/lit8 v1, v1, 0x8
+
+    or-int/2addr v0, v1
+
+    add-int/lit8 v1, p0, 0x2
+
+    aget-byte v1, p1, v1
+
+    and-int/lit16 v1, v1, 0xff
+
+    shl-int/lit8 v1, v1, 0x10
+
+    or-int/2addr v0, v1
+
+    add-int/lit8 p0, p0, 0x3
+
+    aget-byte p0, p1, p0
+
+    and-int/lit16 p0, p0, 0xff
+
+    shl-int/lit8 p0, p0, 0x18
+
+    or-int/2addr p0, v0
+
+    return p0
+.end method
+
+.method public static ۡ(I[B)I
+    .registers 4
+
+    aget-byte v0, p1, p0
+
+    and-int/lit16 v0, v0, 0xff
+
+    shl-int/lit8 v0, v0, 0x18
+
+    add-int/lit8 v1, p0, 0x1
+
+    aget-byte v1, p1, v1
+
+    and-int/lit16 v1, v1, 0xff
+
+    shl-int/lit8 v1, v1, 0x10
+
+    or-int/2addr v0, v1
+
+    add-int/lit8 v1, p0, 0x2
+
+    aget-byte v1, p1, v1
+
+    and-int/lit16 v1, v1, 0xff
+
+    shl-int/lit8 v1, v1, 0x8
+
+    or-int/2addr v0, v1
+
+    add-int/lit8 p0, p0, 0x3
+
+    aget-byte p0, p1, p0
+
+    and-int/lit16 p0, p0, 0xff
+
+    or-int/2addr p0, v0
+
+    return p0
+.end method

@@ -1,0 +1,146 @@
+.class public final Ll/ܽܽ۬;
+.super Ll/ۤܽ۬;
+.source "2BAP"
+
+
+# instance fields
+.field public final ᩹:Ll/ᩳܽ۬;
+
+
+# direct methods
+.method public constructor <init>(Ll/ᩳܽ۬;)V
+    .registers 2
+
+    invoke-direct {p0}, Ll/ۤܽ۬;-><init>()V
+
+    iput-object p1, p0, Ll/ܽܽ۬;->᩹:Ll/ᩳܽ۬;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 3
+
+    instance-of v0, p1, Ll/ܽܽ۬;
+
+    if-nez v0, :cond_6
+
+    const/4 p1, 0x0
+
+    return p1
+
+    :cond_6
+    check-cast p1, Ll/ܽܽ۬;
+
+    iget-object v0, p0, Ll/ܽܽ۬;->᩹:Ll/ᩳܽ۬;
+
+    iget-object p1, p1, Ll/ܽܽ۬;->᩹:Ll/ᩳܽ۬;
+
+    invoke-virtual {v0, p1}, Ll/ᩳܽ۬;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final getType()Ll/֫ۧ۬;
+    .registers 2
+
+    sget-object v0, Ll/֫ۧ۬;->ۜ֫:Ll/֫ۧ۬;
+
+    return-object v0
+.end method
+
+.method public final hashCode()I
+    .registers 2
+
+    iget-object v0, p0, Ll/ܽܽ۬;->᩹:Ll/ᩳܽ۬;
+
+    invoke-virtual {v0}, Ll/ᩳܽ۬;->hashCode()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 3
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "proto{"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Ll/ܽܽ۬;->᩹:Ll/ᩳܽ۬;
+
+    invoke-virtual {v1}, Ll/ᩳܽ۬;->֫()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const/16 v1, 0x7d
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֨(Ll/ܳ᩶۬;)I
+    .registers 3
+
+    check-cast p1, Ll/ܽܽ۬;
+
+    iget-object v0, p0, Ll/ܽܽ۬;->᩹:Ll/ᩳܽ۬;
+
+    iget-object p1, p1, Ll/ܽܽ۬;->᩹:Ll/ᩳܽ۬;
+
+    invoke-virtual {v0, p1}, Ll/ᩳܽ۬;->֫(Ll/ᩳܽ۬;)I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final ֫()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/ܽܽ۬;->᩹:Ll/ᩳܽ۬;
+
+    invoke-virtual {v0}, Ll/ᩳܽ۬;->֫()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ۟()Z
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ۬()Ll/ᩳܽ۬;
+    .registers 2
+
+    iget-object v0, p0, Ll/ܽܽ۬;->᩹:Ll/ᩳܽ۬;
+
+    return-object v0
+.end method
+
+.method public final ܶ()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "proto"
+
+    return-object v0
+.end method

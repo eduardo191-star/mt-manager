@@ -1,0 +1,203 @@
+.class public Lcom/umeng/commonsdk/internal/utils/c;
+.super Ljava/lang/Object;
+.source "X47Z"
+
+
+# static fields
+.field public static final a:Ljava/lang/String; = "BatteryUtils"
+
+.field public static b:Z
+
+.field public static c:Landroid/content/Context;
+
+
+# instance fields
+.field public d:Landroid/content/BroadcastReceiver;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Lcom/umeng/commonsdk/internal/utils/c$1;
+
+    invoke-direct {v0, p0}, Lcom/umeng/commonsdk/internal/utils/c$1;-><init>(Lcom/umeng/commonsdk/internal/utils/c;)V
+
+    iput-object v0, p0, Lcom/umeng/commonsdk/internal/utils/c;->d:Landroid/content/BroadcastReceiver;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lcom/umeng/commonsdk/internal/utils/c$1;)V
+    .registers 2
+
+    invoke-direct {p0}, Lcom/umeng/commonsdk/internal/utils/c;-><init>()V
+
+    return-void
+.end method
+
+.method public static a(Landroid/content/Context;)Lcom/umeng/commonsdk/internal/utils/c;
+    .registers 2
+
+    sget-object v0, Lcom/umeng/commonsdk/internal/utils/c;->c:Landroid/content/Context;
+
+    if-nez v0, :cond_c
+
+    if-eqz p0, :cond_c
+
+    invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+
+    move-result-object p0
+
+    sput-object p0, Lcom/umeng/commonsdk/internal/utils/c;->c:Landroid/content/Context;
+
+    :cond_c
+    invoke-static {}, Lcom/umeng/commonsdk/internal/utils/c$a;->a()Lcom/umeng/commonsdk/internal/utils/c;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static synthetic d()Landroid/content/Context;
+    .registers 1
+
+    sget-object v0, Lcom/umeng/commonsdk/internal/utils/c;->c:Landroid/content/Context;
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public declared-synchronized a()Z
+    .registers 3
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    sget-boolean v1, Lcom/umeng/commonsdk/internal/utils/c;->b:Z
+    :try_end_4
+    .catchall {:try_start_2 .. :try_end_4} :catchall_6
+
+    monitor-exit v0
+
+    return v1
+
+    :catchall_6
+    move-exception v1
+
+    :try_start_7
+    monitor-exit v0
+    :try_end_8
+    .catchall {:try_start_7 .. :try_end_8} :catchall_6
+
+    throw v1
+.end method
+
+.method public declared-synchronized b()V
+    .registers 5
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    new-instance v1, Landroid/content/IntentFilter;
+
+    invoke-direct {v1}, Landroid/content/IntentFilter;-><init>()V
+
+    const-string v2, "android.intent.action.BATTERY_CHANGED"
+
+    invoke-virtual {v1, v2}, Landroid/content/IntentFilter;->addAction(Ljava/lang/String;)V
+
+    sget-object v2, Lcom/umeng/commonsdk/internal/utils/c;->c:Landroid/content/Context;
+
+    iget-object v3, p0, Lcom/umeng/commonsdk/internal/utils/c;->d:Landroid/content/BroadcastReceiver;
+
+    invoke-virtual {v2, v3, v1}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
+
+    const/4 v1, 0x1
+
+    sput-boolean v1, Lcom/umeng/commonsdk/internal/utils/c;->b:Z
+    :try_end_16
+    .catchall {:try_start_2 .. :try_end_16} :catchall_17
+
+    goto :goto_1d
+
+    :catchall_17
+    move-exception v1
+
+    :try_start_18
+    sget-object v2, Lcom/umeng/commonsdk/internal/utils/c;->c:Landroid/content/Context;
+
+    invoke-static {v2, v1}, Lcom/umeng/commonsdk/internal/crash/UMCrashManager;->reportCrash(Landroid/content/Context;Ljava/lang/Throwable;)V
+    :try_end_1d
+    .catchall {:try_start_18 .. :try_end_1d} :catchall_1f
+
+    :goto_1d
+    monitor-exit v0
+
+    return-void
+
+    :catchall_1f
+    move-exception v1
+
+    :try_start_20
+    monitor-exit v0
+    :try_end_21
+    .catchall {:try_start_20 .. :try_end_21} :catchall_1f
+
+    throw v1
+.end method
+
+.method public declared-synchronized c()V
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    sget-object v1, Lcom/umeng/commonsdk/internal/utils/c;->c:Landroid/content/Context;
+
+    iget-object v2, p0, Lcom/umeng/commonsdk/internal/utils/c;->d:Landroid/content/BroadcastReceiver;
+
+    invoke-virtual {v1, v2}, Landroid/content/Context;->unregisterReceiver(Landroid/content/BroadcastReceiver;)V
+
+    const/4 v1, 0x0
+
+    sput-boolean v1, Lcom/umeng/commonsdk/internal/utils/c;->b:Z
+    :try_end_c
+    .catchall {:try_start_2 .. :try_end_c} :catchall_d
+
+    goto :goto_13
+
+    :catchall_d
+    move-exception v1
+
+    :try_start_e
+    sget-object v2, Lcom/umeng/commonsdk/internal/utils/c;->c:Landroid/content/Context;
+
+    invoke-static {v2, v1}, Lcom/umeng/commonsdk/internal/crash/UMCrashManager;->reportCrash(Landroid/content/Context;Ljava/lang/Throwable;)V
+    :try_end_13
+    .catchall {:try_start_e .. :try_end_13} :catchall_15
+
+    :goto_13
+    monitor-exit v0
+
+    return-void
+
+    :catchall_15
+    move-exception v1
+
+    :try_start_16
+    monitor-exit v0
+    :try_end_17
+    .catchall {:try_start_16 .. :try_end_17} :catchall_15
+
+    throw v1
+.end method

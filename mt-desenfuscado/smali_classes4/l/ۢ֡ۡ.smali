@@ -1,0 +1,256 @@
+.class public final Ll/ۢ֡ۡ;
+.super Ljava/io/InputStream;
+.source "54YN"
+
+# interfaces
+.implements Ll/᩷ᩳ᩻;
+
+
+# instance fields
+.field public ۗ:J
+
+.field public final ᩴ:Ll/֡֡ۡ;
+
+.field public ᩹:J
+
+
+# direct methods
+.method public constructor <init>(JLl/ܳ۬ۡ;)V
+    .registers 6
+
+    invoke-direct {p0}, Ljava/io/InputStream;-><init>()V
+
+    const-wide/16 v0, -0x1
+
+    iput-wide v0, p0, Ll/ۢ֡ۡ;->ۗ:J
+
+    iput-wide p1, p0, Ll/ۢ֡ۡ;->᩹:J
+
+    iput-object p3, p0, Ll/ۢ֡ۡ;->ᩴ:Ll/֡֡ۡ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final available()I
+    .registers 6
+
+    iget-object v0, p0, Ll/ۢ֡ۡ;->ᩴ:Ll/֡֡ۡ;
+
+    invoke-interface {v0}, Ll/֡֡ۡ;->length()J
+
+    move-result-wide v0
+
+    iget-wide v2, p0, Ll/ۢ֡ۡ;->᩹:J
+
+    sub-long/2addr v0, v2
+
+    const-wide/32 v2, 0x7fffffff
+
+    cmp-long v4, v0, v2
+
+    if-lez v4, :cond_14
+
+    const v0, 0x7fffffff
+
+    return v0
+
+    :cond_14
+    long-to-int v1, v0
+
+    return v1
+.end method
+
+.method public final declared-synchronized mark(I)V
+    .registers 5
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Ll/ۢ֡ۡ;->᩹:J
+
+    iput-wide v1, p0, Ll/ۢ֡ۡ;->ۗ:J
+    :try_end_6
+    .catchall {:try_start_2 .. :try_end_6} :catchall_8
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_8
+    move-exception p1
+
+    :try_start_9
+    monitor-exit v0
+    :try_end_a
+    .catchall {:try_start_9 .. :try_end_a} :catchall_8
+
+    throw p1
+.end method
+
+.method public final markSupported()Z
+    .registers 2
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final read()I
+    .registers 6
+
+    iget-wide v0, p0, Ll/ۢ֡ۡ;->᩹:J
+
+    iget-object v2, p0, Ll/ۢ֡ۡ;->ᩴ:Ll/֡֡ۡ;
+
+    invoke-interface {v2, v0, v1}, Ll/֡֡ۡ;->seek(J)V
+
+    iget-wide v0, p0, Ll/ۢ֡ۡ;->᩹:J
+
+    const-wide/16 v3, 0x1
+
+    add-long/2addr v0, v3
+
+    iput-wide v0, p0, Ll/ۢ֡ۡ;->᩹:J
+
+    invoke-interface {v2}, Ll/֡֡ۡ;->read()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final read([B)I
+    .registers 6
+
+    iget-wide v0, p0, Ll/ۢ֡ۡ;->᩹:J
+
+    iget-object v2, p0, Ll/ۢ֡ۡ;->ᩴ:Ll/֡֡ۡ;
+
+    invoke-interface {v2, v0, v1}, Ll/֡֡ۡ;->seek(J)V
+
+    invoke-interface {v2, p1}, Ll/֡֡ۡ;->read([B)I
+
+    move-result p1
+
+    if-lez p1, :cond_13
+
+    iget-wide v0, p0, Ll/ۢ֡ۡ;->᩹:J
+
+    int-to-long v2, p1
+
+    add-long/2addr v0, v2
+
+    iput-wide v0, p0, Ll/ۢ֡ۡ;->᩹:J
+
+    :cond_13
+    return p1
+.end method
+
+.method public final read([BII)I
+    .registers 7
+
+    iget-wide v0, p0, Ll/ۢ֡ۡ;->᩹:J
+
+    iget-object v2, p0, Ll/ۢ֡ۡ;->ᩴ:Ll/֡֡ۡ;
+
+    invoke-interface {v2, v0, v1}, Ll/֡֡ۡ;->seek(J)V
+
+    invoke-interface {v2, p1, p2, p3}, Ll/֡֡ۡ;->read([BII)I
+
+    move-result p1
+
+    if-lez p1, :cond_13
+
+    iget-wide p2, p0, Ll/ۢ֡ۡ;->᩹:J
+
+    int-to-long v0, p1
+
+    add-long/2addr p2, v0
+
+    iput-wide p2, p0, Ll/ۢ֡ۡ;->᩹:J
+
+    :cond_13
+    return p1
+.end method
+
+.method public final declared-synchronized reset()V
+    .registers 7
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Ll/ۢ֡ۡ;->ۗ:J
+
+    const-wide/16 v3, 0x0
+
+    cmp-long v5, v1, v3
+
+    if-ltz v5, :cond_e
+
+    iput-wide v1, p0, Ll/ۢ֡ۡ;->᩹:J
+    :try_end_c
+    .catchall {:try_start_2 .. :try_end_c} :catchall_16
+
+    monitor-exit v0
+
+    return-void
+
+    :cond_e
+    :try_start_e
+    new-instance v1, Ljava/io/IOException;
+
+    const-string v2, "Resetting to invalid mark"
+
+    invoke-direct {v1, v2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :catchall_16
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_18
+    .catchall {:try_start_e .. :try_end_18} :catchall_16
+
+    throw v1
+.end method
+
+.method public final skip(J)J
+    .registers 5
+
+    long-to-int p2, p1
+
+    invoke-virtual {p0}, Ll/ۢ֡ۡ;->available()I
+
+    move-result p1
+
+    invoke-static {p2, p1}, Ljava/lang/Math;->min(II)I
+
+    move-result p1
+
+    iget-wide v0, p0, Ll/ۢ֡ۡ;->᩹:J
+
+    int-to-long p1, p1
+
+    add-long/2addr v0, p1
+
+    iput-wide v0, p0, Ll/ۢ֡ۡ;->᩹:J
+
+    return-wide p1
+.end method
+
+.method public synthetic transferTo(Ljava/io/OutputStream;)J
+    .registers 4
+
+    invoke-static {p0, p1}, Ll/ܺᩳ᩻;->transferTo(Ljava/io/InputStream;Ljava/io/OutputStream;)J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method

@@ -1,0 +1,1464 @@
+.class public final Ll/ᩳ۬ܿ;
+.super Ll/ۧ᩵ܿ;
+.source "M75X"
+
+
+# instance fields
+.field public ֨:Lbin/mt/json/JSONObject;
+
+.field public final ֫:Ll/֫֡ܿ;
+
+.field public final ۙ:Ll/۫᩺ܿ;
+
+.field public ۟:Lbin/mt/json/JSONObject;
+
+.field public final ۡ:Ll/ۢۢܿ;
+
+
+# direct methods
+.method public constructor <init>(Ll/۫᩺ܿ;)V
+    .registers 4
+
+    new-instance v0, Ll/֫֡ܿ;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v1, Ll/ۢۢܿ;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    invoke-direct {p0}, Ll/ۧ᩵ܿ;-><init>()V
+
+    iput-object p1, p0, Ll/ᩳ۬ܿ;->ۙ:Ll/۫᩺ܿ;
+
+    iput-object v0, p0, Ll/ᩳ۬ܿ;->֫:Ll/֫֡ܿ;
+
+    iput-object v1, p0, Ll/ᩳ۬ܿ;->ۡ:Ll/ۢۢܿ;
+
+    return-void
+.end method
+
+.method public static ֨(Ll/᩹ܶܿ;Lbin/mt/json/JSONObject;)I
+    .registers 7
+
+    iget p0, p0, Ll/᩹ܶܿ;->֫:I
+
+    const-string v0, "limit"
+
+    invoke-virtual {p1, v0}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object p1
+
+    const/4 v1, 0x0
+
+    const-string v2, "1.."
+
+    const-string v3, "Invalid limit"
+
+    if-eqz p1, :cond_55
+
+    invoke-virtual {p1}, Lbin/mt/json/JSONValue;->isNumber()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_55
+
+    :try_start_15
+    invoke-static {p1}, Ll/᩺ۙܿ;->֨(Lbin/mt/json/JSONValue;)I
+
+    move-result p1
+    :try_end_19
+    .catch Ljava/lang/RuntimeException; {:try_start_15 .. :try_end_19} :catch_3c
+
+    const/4 v4, 0x1
+
+    if-lt p1, v4, :cond_1f
+
+    if-gt p1, p0, :cond_1f
+
+    return p1
+
+    :cond_1f
+    invoke-static {p1}, Lbin/mt/json/JSON;->value(I)Lbin/mt/json/JSONValue;
+
+    move-result-object p1
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    filled-new-array {p0}, [Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lbin/mt/json/JSON;->array([Ljava/lang/String;)Lbin/mt/json/JSONArray;
+
+    move-result-object p0
+
+    invoke-static {v3, v0, p1, p0, v1}, Ll/ۘ᩵ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Lbin/mt/json/JSONValue;Lbin/mt/json/JSONArray;Lbin/mt/json/JSONObject;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    throw p0
+
+    :catch_3c
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    filled-new-array {p0}, [Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lbin/mt/json/JSON;->array([Ljava/lang/String;)Lbin/mt/json/JSONArray;
+
+    move-result-object p0
+
+    invoke-static {v3, v0, p1, p0, v1}, Ll/ۘ᩵ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Lbin/mt/json/JSONValue;Lbin/mt/json/JSONArray;Lbin/mt/json/JSONObject;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    throw p0
+
+    :cond_55
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    filled-new-array {p0}, [Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lbin/mt/json/JSON;->array([Ljava/lang/String;)Lbin/mt/json/JSONArray;
+
+    move-result-object p0
+
+    invoke-static {v3, v0, p1, p0, v1}, Ll/ۘ᩵ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Lbin/mt/json/JSONValue;Lbin/mt/json/JSONArray;Lbin/mt/json/JSONObject;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    throw p0
+.end method
+
+.method public static ֨(Ll/᩹ܶܿ;Ljava/lang/String;Lbin/mt/json/JSONValue;)Ljava/lang/String;
+    .registers 3
+
+    iget-object p0, p0, Ll/᩹ܶܿ;->֨:Lbin/mt/json/JSONObject;
+
+    invoke-virtual {p0, p1}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_13
+
+    invoke-virtual {p0}, Lbin/mt/json/JSONValue;->isString()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_13
+
+    invoke-virtual {p0}, Lbin/mt/json/JSONValue;->asString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_13
+    invoke-static {p2}, Ll/ᩳ۬ܿ;->֫(Lbin/mt/json/JSONValue;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    throw p0
+.end method
+
+.method public static ֫(Ll/᩹ܶܿ;Ljava/lang/String;Lbin/mt/json/JSONValue;)I
+    .registers 4
+
+    :try_start_0
+    iget-object p0, p0, Ll/᩹ܶܿ;->֨:Lbin/mt/json/JSONObject;
+
+    const/4 v0, -0x1
+
+    invoke-virtual {p0, p1, v0}, Lbin/mt/json/JSONObject;->getInt(Ljava/lang/String;I)I
+
+    move-result p0
+
+    if-ltz p0, :cond_a
+
+    return p0
+
+    :cond_a
+    invoke-static {p2}, Ll/ᩳ۬ܿ;->֫(Lbin/mt/json/JSONValue;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    throw p0
+    :try_end_f
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_f} :catch_f
+
+    :catch_f
+    invoke-static {p2}, Ll/ᩳ۬ܿ;->֫(Lbin/mt/json/JSONValue;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    throw p0
+.end method
+
+.method public static ֫(Lbin/mt/json/JSONObject;Lbin/mt/json/JSONValue;Ljava/lang/String;)J
+    .registers 7
+
+    const-wide/16 v0, -0x1
+
+    :try_start_2
+    invoke-virtual {p0, p2, v0, v1}, Lbin/mt/json/JSONObject;->getLong(Ljava/lang/String;J)J
+
+    move-result-wide v0
+
+    const-wide/16 v2, 0x0
+
+    cmp-long p0, v0, v2
+
+    if-ltz p0, :cond_d
+
+    return-wide v0
+
+    :cond_d
+    invoke-static {p1}, Ll/ᩳ۬ܿ;->֫(Lbin/mt/json/JSONValue;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    throw p0
+    :try_end_12
+    .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_12} :catch_12
+
+    :catch_12
+    invoke-static {p1}, Ll/ᩳ۬ܿ;->֫(Lbin/mt/json/JSONValue;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    throw p0
+.end method
+
+.method public static synthetic ֫(Ll/ᩳ۬ܿ;Ll/֫ۢܿ;ZLbin/mt/json/JSONValue;Ll/ܳۖܿ;Ll/ᩴۨܿ;)Lbin/mt/json/JSONObject;
+    .registers 16
+
+    iget-object v0, p1, Ll/֫ۢܿ;->۫:Ljava/lang/String;
+
+    invoke-virtual {p5, p4, v0}, Ll/ᩴۨܿ;->֨(Ll/ܳۖܿ;Ljava/lang/String;)I
+
+    move-result v6
+
+    if-eqz p2, :cond_11
+
+    invoke-virtual {p3}, Lbin/mt/json/JSONValue;->asString()Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v2, p1, Ll/֫ۢܿ;->ۗ:Ljava/lang/String;
+
+    invoke-static {v1, v6, v2, v0}, Ll/ᩴܶܿ;->֫(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)Ll/᩹ܶܿ;
+
+    :cond_11
+    iget-object v7, p0, Ll/ᩳ۬ܿ;->ۡ:Ll/ۢۢܿ;
+
+    iget-object v8, p1, Ll/֫ۢܿ;->ۨ:Ljava/lang/String;
+
+    new-instance v9, Ll/᩷۬ܿ;
+
+    move-object v1, v9
+
+    move-object v2, p0
+
+    move v3, p2
+
+    move-object v4, p1
+
+    move-object v5, p3
+
+    invoke-direct/range {v1 .. v6}, Ll/᩷۬ܿ;-><init>(Ll/ᩳ۬ܿ;ZLl/֫ۢܿ;Lbin/mt/json/JSONValue;I)V
+
+    invoke-virtual {v7}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {p4, p5, v0, v8, v9}, Ll/ۢۢܿ;->֫(Ll/ܳۖܿ;Ll/ᩴۨܿ;Ljava/lang/String;Ljava/lang/String;Ll/ۨۢܿ;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lbin/mt/json/JSONObject;
+
+    return-object p0
+.end method
+
+.method public static ֫(Ll/ᩳ۬ܿ;ZLl/֫ۢܿ;Lbin/mt/json/JSONValue;ILl/۬ۢܿ;)Lbin/mt/json/JSONObject;
+    .registers 20
+
+    move v0, p1
+
+    move-object/from16 v1, p2
+
+    move-object/from16 v2, p5
+
+    iget-object v4, v1, Ll/֫ۢܿ;->۫:Ljava/lang/String;
+
+    iget-wide v5, v2, Ll/۬ۢܿ;->᩹:J
+
+    iget-wide v7, v2, Ll/۬ۢܿ;->ۗ:J
+
+    if-eqz v0, :cond_26
+
+    invoke-virtual {v4}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v3
+
+    if-nez v3, :cond_14
+
+    goto :goto_26
+
+    :cond_14
+    iget-wide v9, v1, Ll/֫ۢܿ;->ܿ:J
+
+    cmp-long v3, v9, v7
+
+    if-nez v3, :cond_21
+
+    iget-wide v9, v1, Ll/֫ۢܿ;->ܶ:J
+
+    cmp-long v3, v9, v5
+
+    if-nez v3, :cond_21
+
+    goto :goto_26
+
+    :cond_21
+    invoke-static/range {p3 .. p3}, Ll/ᩳ۬ܿ;->֫(Lbin/mt/json/JSONValue;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_26
+    :goto_26
+    move-object v3, p0
+
+    iget-object v3, v3, Ll/ᩳ۬ܿ;->֫:Ll/֫֡ܿ;
+
+    move-object/from16 v9, p3
+
+    invoke-static {v3, v2, v1, p1, v9}, Ll/ܺ۬ܿ;->֫(Ll/֫֡ܿ;Ll/۬ۢܿ;Ll/֫ۢܿ;ZLbin/mt/json/JSONValue;)Ll/ۘ۬ܿ;
+
+    move-result-object v0
+
+    iget-object v9, v0, Ll/ۘ۬ܿ;->᩵:Ll/ܺ᩶ۨ;
+
+    iget-object v10, v0, Ll/ۘ۬ܿ;->ܶ:Ll/۠ܽۨ;
+
+    iget-boolean v2, v10, Ll/۠ܽۨ;->ܿ:Z
+
+    if-eqz v2, :cond_3b
+
+    const/4 v2, 0x0
+
+    :goto_38
+    move-object v11, v2
+
+    goto/16 :goto_f5
+
+    :cond_3b
+    iget-object v3, v1, Ll/֫ۢܿ;->ۗ:Ljava/lang/String;
+
+    invoke-static {}, Lbin/mt/json/JSON;->object()Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v11, "locator"
+
+    iget-object v12, v1, Ll/֫ۢܿ;->֡:Ljava/lang/String;
+
+    invoke-virtual {v2, v11, v12}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v11, "addressKind"
+
+    iget-object v12, v1, Ll/֫ۢܿ;->ۡ:Ljava/lang/String;
+
+    invoke-virtual {v2, v11, v12}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v11, "address"
+
+    iget-wide v12, v1, Ll/֫ۢܿ;->֫:J
+
+    invoke-virtual {v2, v11, v12, v13}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;J)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v11, "instructionMode"
+
+    iget-object v12, v1, Ll/֫ۢܿ;->ۢ:Ljava/lang/String;
+
+    invoke-virtual {v2, v11, v12}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v11, "scanKind"
+
+    iget-object v12, v1, Ll/֫ۢܿ;->ۛ:Ljava/lang/String;
+
+    invoke-virtual {v2, v11, v12}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v11, "referenceKindMask"
+
+    iget v12, v1, Ll/֫ۢܿ;->ۖ:I
+
+    invoke-virtual {v2, v11, v12}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;I)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v11, "resolvedInstructionMode"
+
+    iget-object v12, v0, Ll/ۘ۬ܿ;->ܿ:Ljava/lang/String;
+
+    invoke-virtual {v2, v11, v12}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v11, "targetVirtualAddress"
+
+    iget-wide v12, v9, Ll/ܺ᩶ۨ;->۬:J
+
+    invoke-virtual {v2, v11, v12, v13}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;J)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v11, "arch"
+
+    iget-object v12, v0, Ll/ۘ۬ܿ;->֫:Ljava/lang/String;
+
+    invoke-virtual {v2, v11, v12}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v11, "bits"
+
+    iget v12, v0, Ll/ۘ۬ܿ;->ۡ:I
+
+    invoke-virtual {v2, v11, v12}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;I)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v11, "maxScanBytes"
+
+    iget v12, v1, Ll/֫ۢܿ;->ܰ:I
+
+    invoke-virtual {v2, v11, v12}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;I)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    invoke-virtual {v4}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v11
+
+    const-wide/16 v12, 0x0
+
+    if-eqz v11, :cond_a2
+
+    goto :goto_a3
+
+    :cond_a2
+    move-wide v7, v12
+
+    :goto_a3
+    const-string v11, "entrySize"
+
+    invoke-virtual {v2, v11, v7, v8}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;J)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    invoke-virtual {v4}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v7
+
+    if-eqz v7, :cond_b0
+
+    goto :goto_b1
+
+    :cond_b0
+    move-wide v5, v12
+
+    :goto_b1
+    const-string v7, "entryCrc"
+
+    invoke-virtual {v2, v7, v5, v6}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;J)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v5, "recommendedLimit"
+
+    iget v6, v1, Ll/֫ۢܿ;->۬:I
+
+    invoke-virtual {v2, v5, v6}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;I)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v5, "limitMax"
+
+    const/16 v6, 0xc8
+
+    invoke-virtual {v2, v5, v6}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;I)Lbin/mt/json/JSONObject;
+
+    move-result-object v6
+
+    invoke-static {}, Lbin/mt/json/JSON;->object()Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v5, "phaseIndex"
+
+    iget v7, v10, Ll/۠ܽۨ;->۟:I
+
+    invoke-virtual {v2, v5, v7}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;I)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v5, "rangeIndex"
+
+    iget v7, v10, Ll/۠ܽۨ;->ۙ:I
+
+    invoke-virtual {v2, v5, v7}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;I)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v5, "byteOffsetInRange"
+
+    iget-wide v7, v10, Ll/۠ܽۨ;->ۡ:J
+
+    invoke-virtual {v2, v5, v7, v8}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;J)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v5, "relocationIndex"
+
+    iget v7, v10, Ll/۠ܽۨ;->᩵:I
+
+    invoke-virtual {v2, v5, v7}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;I)Lbin/mt/json/JSONObject;
+
+    move-result-object v7
+
+    const-string v2, "native_xref"
+
+    move/from16 v5, p4
+
+    invoke-static/range {v2 .. v7}, Ll/ᩴܶܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILbin/mt/json/JSONObject;Lbin/mt/json/JSONObject;)Ljava/lang/String;
+
+    move-result-object v2
+
+    goto/16 :goto_38
+
+    :goto_f5
+    iget-object v2, v0, Ll/ۘ۬ܿ;->ܿ:Ljava/lang/String;
+
+    iget-boolean v3, v0, Ll/ۘ۬ܿ;->۫:Z
+
+    iget-object v4, v0, Ll/ۘ۬ܿ;->֫:Ljava/lang/String;
+
+    iget v5, v0, Ll/ۘ۬ܿ;->֨:I
+
+    iget-object v6, v0, Ll/ۘ۬ܿ;->۟:Ljava/lang/String;
+
+    iget-object v7, v0, Ll/ۘ۬ܿ;->ۙ:Ljava/lang/String;
+
+    move-object/from16 v0, p2
+
+    move-object v1, v2
+
+    move v2, v3
+
+    move-object v3, v9
+
+    move-object v8, v10
+
+    move-object v9, v11
+
+    invoke-static/range {v0 .. v9}, Ll/᩵۬ܿ;->֫(Ll/֫ۢܿ;Ljava/lang/String;ZLl/ܺ᩶ۨ;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ll/۠ܽۨ;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static ֫(Lbin/mt/json/JSONValue;)Ll/ۘ᩵ܿ;
+    .registers 5
+
+    invoke-static {}, Lbin/mt/json/JSON;->array()Lbin/mt/json/JSONArray;
+
+    move-result-object v0
+
+    invoke-static {}, Lbin/mt/json/JSON;->object()Lbin/mt/json/JSONObject;
+
+    move-result-object v1
+
+    const-string v2, "<cursor>"
+
+    const-string v3, "nextCursor"
+
+    invoke-virtual {v1, v3, v2}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v1
+
+    const-string v2, "Invalid cursor"
+
+    invoke-static {v2, v3, p0, v0, v1}, Ll/ۘ᩵ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Lbin/mt/json/JSONValue;Lbin/mt/json/JSONArray;Lbin/mt/json/JSONObject;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private ֫(Ll/֫ۢܿ;ZLbin/mt/json/JSONValue;)Ll/۠᩵ܿ;
+    .registers 9
+
+    iget v0, p1, Ll/֫ۢܿ;->᩻:I
+
+    if-ltz v0, :cond_3b
+
+    iget v0, p1, Ll/֫ۢܿ;->᩸:I
+
+    if-ltz v0, :cond_3b
+
+    iget-wide v0, p1, Ll/֫ۢܿ;->᩵:J
+
+    const-wide/16 v2, 0x0
+
+    cmp-long v4, v0, v2
+
+    if-ltz v4, :cond_3b
+
+    iget v0, p1, Ll/֫ۢܿ;->ۚ:I
+
+    if-gez v0, :cond_15
+
+    goto :goto_3b
+
+    :cond_15
+    iget-object v0, p0, Ll/ᩳ۬ܿ;->ۙ:Ll/۫᩺ܿ;
+
+    invoke-virtual {v0}, Ll/۫᩺ܿ;->֨()Ll/ۧܿܿ;
+
+    move-result-object v1
+
+    :try_start_1b
+    iget-object v2, p1, Ll/֫ۢܿ;->ۗ:Ljava/lang/String;
+
+    new-instance v3, Ll/ۤ۬ܿ;
+
+    invoke-direct {v3, p0, p1, p2, p3}, Ll/ۤ۬ܿ;-><init>(Ll/ᩳ۬ܿ;Ll/֫ۢܿ;ZLbin/mt/json/JSONValue;)V
+
+    invoke-virtual {v0, v2, v3}, Ll/۫᩺ܿ;->֫(Ljava/lang/String;Ll/ۙ᩺ܿ;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Lbin/mt/json/JSONObject;
+
+    new-instance p2, Ll/۠᩵ܿ;
+
+    invoke-direct {p2, p1}, Ll/۠᩵ܿ;-><init>(Lbin/mt/json/JSONObject;)V
+    :try_end_2d
+    .catchall {:try_start_1b .. :try_end_2d} :catchall_31
+
+    invoke-interface {v1}, Ljava/lang/AutoCloseable;->close()V
+
+    return-object p2
+
+    :catchall_31
+    move-exception p1
+
+    :try_start_32
+    invoke-interface {v1}, Ljava/lang/AutoCloseable;->close()V
+    :try_end_35
+    .catchall {:try_start_32 .. :try_end_35} :catchall_36
+
+    goto :goto_3a
+
+    :catchall_36
+    move-exception p2
+
+    invoke-virtual {p1, p2}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_3a
+    throw p1
+
+    :cond_3b
+    :goto_3b
+    if-eqz p2, :cond_42
+
+    invoke-static {p3}, Ll/ᩳ۬ܿ;->֫(Lbin/mt/json/JSONValue;)Ll/ۘ᩵ܿ;
+
+    move-result-object p1
+
+    goto :goto_47
+
+    :cond_42
+    const/4 p1, 0x0
+
+    invoke-static {p1}, Ll/ᩳ۬ܿ;->֫(Lbin/mt/json/JSONValue;)Ll/ۘ᩵ܿ;
+
+    move-result-object p1
+
+    :goto_47
+    throw p1
+.end method
+
+.method public static ֫(Ll/֫ۢܿ;Lbin/mt/json/JSONValue;)V
+    .registers 9
+
+    iget-object v0, p0, Ll/֫ۢܿ;->ۡ:Ljava/lang/String;
+
+    iget-object v1, p0, Ll/֫ۢܿ;->ۛ:Ljava/lang/String;
+
+    const-string v2, "virtual"
+
+    invoke-virtual {v2, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_1a
+
+    const-string v2, "file_offset"
+
+    invoke-virtual {v2, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_15
+
+    goto :goto_1a
+
+    :cond_15
+    invoke-static {p1}, Ll/ᩳ۬ܿ;->֫(Lbin/mt/json/JSONValue;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    throw p0
+
+    :cond_1a
+    :goto_1a
+    iget-object v0, p0, Ll/֫ۢܿ;->ۢ:Ljava/lang/String;
+
+    const-string v2, "auto"
+
+    invoke-virtual {v2, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    const-string v4, "thumb"
+
+    const-string v5, "arm"
+
+    if-nez v3, :cond_34
+
+    invoke-virtual {v5, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_34
+
+    invoke-virtual {v4, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_9d
+
+    :cond_34
+    iget-object v0, p0, Ll/֫ۢܿ;->ۜ:Ljava/lang/String;
+
+    invoke-virtual {v2, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_48
+
+    invoke-virtual {v5, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_48
+
+    invoke-virtual {v4, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_9d
+
+    :cond_48
+    iget-wide v2, p0, Ll/֫ۢܿ;->᩹:J
+
+    const-wide/16 v4, 0x0
+
+    cmp-long v0, v2, v4
+
+    if-ltz v0, :cond_9d
+
+    iget v0, p0, Ll/֫ۢܿ;->ۙ:I
+
+    if-lez v0, :cond_9d
+
+    iget-object v0, p0, Ll/֫ۢܿ;->۟:Ljava/lang/String;
+
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_9d
+
+    const-string v0, "code"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_74
+
+    const-string v0, "data"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_74
+
+    const-string v0, "both"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_9d
+
+    :cond_74
+    iget v0, p0, Ll/֫ۢܿ;->ۖ:I
+
+    if-eqz v0, :cond_9d
+
+    iget v2, p0, Ll/֫ۢܿ;->ܰ:I
+
+    const/16 v3, 0x10
+
+    if-lt v2, v3, :cond_9d
+
+    const/high16 v3, 0x400000
+
+    if-gt v2, v3, :cond_9d
+
+    iget v2, p0, Ll/֫ۢܿ;->᩻:I
+
+    if-ltz v2, :cond_9d
+
+    iget v2, p0, Ll/֫ۢܿ;->᩸:I
+
+    if-ltz v2, :cond_9d
+
+    iget-wide v2, p0, Ll/֫ۢܿ;->᩵:J
+
+    cmp-long v6, v2, v4
+
+    if-ltz v6, :cond_9d
+
+    iget p0, p0, Ll/֫ۢܿ;->ۚ:I
+
+    if-ltz p0, :cond_9d
+
+    :try_start_94
+    invoke-static {v0, v1}, Ll/ۨۢ۬;->֫(ILjava/lang/String;)V
+    :try_end_97
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_94 .. :try_end_97} :catch_98
+
+    return-void
+
+    :catch_98
+    invoke-static {p1}, Ll/ᩳ۬ܿ;->֫(Lbin/mt/json/JSONValue;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    throw p0
+
+    :cond_9d
+    invoke-static {p1}, Ll/ᩳ۬ܿ;->֫(Lbin/mt/json/JSONValue;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    throw p0
+.end method
+
+
+# virtual methods
+.method public final ֨()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "Find best-effort direct static references to an ELF address; this is not a complete caller graph or data-flow proof. file_offset is inside the SO entry, not the APK. For functions start with scanKind=both and referenceKinds=[\"call\",\"jump\",\"data\"]; for strings, vtables, JNI tables, or function pointers use scanKind=data, referenceKinds=[\"data\"], instructionMode=auto. Recommended maxScanBytes=1048576 and limit=50. ARM32 code/both scans require an explicit arm or thumb source mode; follow retry actions if needed. Executable ARM32 targets also match Thumb function pointers. Read scanSummary.meaning, completionReason, and warning before interpreting refs, especially empty results. targetMapped=false means no usable loaded file-backed target mapping; loaded data targets can still have references. Continue with mt_apk_continue when pagination.hasMore=true, including empty pages; totalAvailableCount=null means unknown. To change the target or scan settings, start a new call. For instruction refs, inspect sourceSymbol.startVirtualAddress with mt_apk_native_analyze_control_flow when available, otherwise sourceVirtualAddress, and copy resolvedInstructionMode; choose outputMode=summary for triage or full for details. For data refs, sourceSymbol identifies the slot owner, not a caller. Use mt_apk_native_disassemble for exact instruction bytes."
+
+    return-object v0
+.end method
+
+.method public final ֫()Lbin/mt/json/JSONObject;
+    .registers 4
+
+    invoke-static {}, Lbin/mt/json/JSON;->object()Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v1, "readOnlyHint"
+
+    const/4 v2, 0x1
+
+    invoke-virtual {v0, v1, v2}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Z)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/ۘ᩵ܿ;)Lbin/mt/json/JSONObject;
+    .registers 4
+
+    invoke-static {p1}, Ll/ۜۢܿ;->֨(Ll/ۘ᩵ܿ;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_b
+
+    invoke-static {p1}, Ll/ۜۢܿ;->ۡ(Ll/ۘ᩵ܿ;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    goto :goto_d
+
+    :cond_b
+    sget-object v0, Lbin/mt/json/JSON;->NULL:Lbin/mt/json/JSONValue;
+
+    :goto_d
+    iget-object v1, p1, Ll/ۘ᩵ܿ;->ܽ:Lbin/mt/json/JSONArray;
+
+    invoke-static {p1, v0, v1}, Ll/᩵ۨۡ;->֫(Ll/ۘ᩵ܿ;Lbin/mt/json/JSONValue;Lbin/mt/json/JSONArray;)Lbin/mt/json/JSONObject;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(Lbin/mt/json/JSONObject;)Ll/۠᩵ܿ;
+    .registers 5
+
+    iget-object v0, p0, Ll/ᩳ۬ܿ;->ۙ:Ll/۫᩺ܿ;
+
+    :try_start_2
+    invoke-static {p1}, Ll/ۡۢܿ;->ܿ(Lbin/mt/json/JSONObject;)Ll/֫ۢܿ;
+
+    move-result-object v1
+    :try_end_6
+    .catchall {:try_start_2 .. :try_end_6} :catchall_1b
+
+    :try_start_6
+    const-string v2, "nextCursor"
+
+    invoke-virtual {p1, v2}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object p1
+
+    const/4 v2, 0x0
+
+    invoke-direct {p0, v1, v2, p1}, Ll/ᩳ۬ܿ;->֫(Ll/֫ۢܿ;ZLbin/mt/json/JSONValue;)Ll/۠᩵ܿ;
+
+    move-result-object p1
+    :try_end_11
+    .catchall {:try_start_6 .. :try_end_11} :catchall_19
+
+    iget-object v1, v1, Ll/֫ۢܿ;->ۗ:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ll/۫᩺ܿ;->֫(Ljava/lang/String;)V
+
+    sget v0, Ll/ۜܶܿ;->֫:I
+
+    return-object p1
+
+    :catchall_19
+    move-exception p1
+
+    goto :goto_1d
+
+    :catchall_1b
+    move-exception p1
+
+    const/4 v1, 0x0
+
+    :goto_1d
+    if-eqz v1, :cond_24
+
+    iget-object v1, v1, Ll/֫ۢܿ;->ۗ:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ll/۫᩺ܿ;->֫(Ljava/lang/String;)V
+
+    :cond_24
+    sget v0, Ll/ۜܶܿ;->֫:I
+
+    throw p1
+.end method
+
+.method public final ֫(Ll/᩹ܶܿ;Lbin/mt/json/JSONObject;)Ll/۠᩵ܿ;
+    .registers 40
+
+    move-object/from16 v1, p0
+
+    move-object/from16 v0, p1
+
+    move-object/from16 v2, p2
+
+    iget-object v3, v1, Ll/ᩳ۬ܿ;->ۙ:Ll/۫᩺ܿ;
+
+    const-string v4, "address"
+
+    const-string v5, "nextCursor"
+
+    const-string v6, "workspaceId"
+
+    const-string v7, ""
+
+    invoke-virtual {v2, v6, v7}, Lbin/mt/json/JSONObject;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v6
+
+    const-string v8, "editSessionId"
+
+    invoke-virtual {v2, v8, v7}, Lbin/mt/json/JSONObject;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v10
+
+    :try_start_1a
+    invoke-static/range {p1 .. p2}, Ll/ᩳ۬ܿ;->֨(Ll/᩹ܶܿ;Lbin/mt/json/JSONObject;)I
+
+    move-result v21
+
+    iget-object v7, v0, Ll/᩹ܶܿ;->ۡ:Lbin/mt/json/JSONObject;
+
+    iget-object v8, v0, Ll/᩹ܶܿ;->֨:Lbin/mt/json/JSONObject;
+
+    const-string v9, "locator"
+
+    invoke-virtual {v2, v5}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v11
+
+    invoke-static {v0, v9, v11}, Ll/ᩳ۬ܿ;->֨(Ll/᩹ܶܿ;Ljava/lang/String;Lbin/mt/json/JSONValue;)Ljava/lang/String;
+
+    move-result-object v11
+
+    const-string v9, "zip_entry:"
+
+    invoke-virtual {v11, v9}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_127
+
+    invoke-virtual {v11}, Ljava/lang/String;->length()I
+
+    move-result v9
+    :try_end_38
+    .catchall {:try_start_1a .. :try_end_38} :catchall_133
+
+    const/16 v12, 0xa
+
+    if-eq v9, v12, :cond_127
+
+    :try_start_3c
+    new-instance v14, Ll/֫ۢܿ;
+
+    invoke-virtual {v11, v12}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v12
+
+    const-string v9, "addressKind"
+
+    invoke-virtual {v2, v5}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v13
+
+    invoke-static {v0, v9, v13}, Ll/ᩳ۬ܿ;->֨(Ll/᩹ܶܿ;Ljava/lang/String;Lbin/mt/json/JSONValue;)Ljava/lang/String;
+
+    move-result-object v13
+
+    invoke-virtual {v2, v5}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v9
+
+    invoke-static {v8, v9, v4}, Ll/ᩳ۬ܿ;->֫(Lbin/mt/json/JSONObject;Lbin/mt/json/JSONValue;Ljava/lang/String;)J
+
+    move-result-wide v15
+
+    invoke-virtual {v2, v5}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v9
+
+    invoke-static {v8, v9, v4}, Ll/ᩳ۬ܿ;->֫(Lbin/mt/json/JSONObject;Lbin/mt/json/JSONValue;Ljava/lang/String;)J
+
+    move-result-wide v17
+
+    invoke-static/range {v17 .. v18}, Ll/ۡۢܿ;->֫(J)Ljava/lang/String;
+
+    move-result-object v4
+
+    const-string v9, "instructionMode"
+    :try_end_62
+    .catch Ljava/lang/RuntimeException; {:try_start_3c .. :try_end_62} :catch_11d
+    .catchall {:try_start_3c .. :try_end_62} :catchall_133
+
+    move-object/from16 v36, v3
+
+    :try_start_64
+    invoke-virtual {v2, v5}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v3
+
+    invoke-static {v0, v9, v3}, Ll/ᩳ۬ܿ;->֨(Ll/᩹ܶܿ;Ljava/lang/String;Lbin/mt/json/JSONValue;)Ljava/lang/String;
+
+    move-result-object v17
+
+    const-string v3, "scanKind"
+
+    invoke-virtual {v2, v5}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v9
+
+    invoke-static {v0, v3, v9}, Ll/ᩳ۬ܿ;->֨(Ll/᩹ܶܿ;Ljava/lang/String;Lbin/mt/json/JSONValue;)Ljava/lang/String;
+
+    move-result-object v18
+
+    invoke-virtual {v2, v5}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v3
+    :try_end_7a
+    .catch Ljava/lang/RuntimeException; {:try_start_64 .. :try_end_7a} :catch_11a
+    .catchall {:try_start_64 .. :try_end_7a} :catchall_116
+
+    :try_start_7a
+    const-string v9, "referenceKindMask"
+
+    invoke-static {v0, v9, v3}, Ll/ᩳ۬ܿ;->֫(Ll/᩹ܶܿ;Ljava/lang/String;Lbin/mt/json/JSONValue;)I
+
+    move-result v9
+
+    invoke-static {v9}, Ll/ܺܽۨ;->֫(I)Ljava/util/List;
+
+    move-result-object v19
+    :try_end_84
+    .catch Ljava/lang/RuntimeException; {:try_start_7a .. :try_end_84} :catch_10f
+    .catchall {:try_start_7a .. :try_end_84} :catchall_116
+
+    :try_start_84
+    const-string v3, "maxScanBytes"
+
+    invoke-virtual {v2, v5}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v9
+
+    invoke-static {v0, v3, v9}, Ll/ᩳ۬ܿ;->֫(Ll/᩹ܶܿ;Ljava/lang/String;Lbin/mt/json/JSONValue;)I
+
+    move-result v20
+
+    const-string v3, "phaseIndex"
+
+    const/4 v9, -0x1
+
+    invoke-virtual {v7, v3, v9}, Lbin/mt/json/JSONObject;->getInt(Ljava/lang/String;I)I
+
+    move-result v22
+
+    const-string v3, "rangeIndex"
+
+    invoke-virtual {v7, v3, v9}, Lbin/mt/json/JSONObject;->getInt(Ljava/lang/String;I)I
+
+    move-result v23
+
+    const-string v3, "byteOffsetInRange"
+
+    invoke-virtual {v2, v5}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v9
+
+    invoke-static {v7, v9, v3}, Ll/ᩳ۬ܿ;->֫(Lbin/mt/json/JSONObject;Lbin/mt/json/JSONValue;Ljava/lang/String;)J
+
+    move-result-wide v24
+
+    const-string v3, "relocationIndex"
+
+    const/4 v9, -0x1
+
+    invoke-virtual {v7, v3, v9}, Lbin/mt/json/JSONObject;->getInt(Ljava/lang/String;I)I
+
+    move-result v26
+
+    const-string v3, "entrySize"
+
+    invoke-virtual {v2, v5}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v7
+
+    invoke-static {v8, v7, v3}, Ll/ᩳ۬ܿ;->֫(Lbin/mt/json/JSONObject;Lbin/mt/json/JSONValue;Ljava/lang/String;)J
+
+    move-result-wide v27
+
+    const-string v3, "entryCrc"
+
+    invoke-virtual {v2, v5}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v7
+
+    invoke-static {v8, v7, v3}, Ll/ᩳ۬ܿ;->֫(Lbin/mt/json/JSONObject;Lbin/mt/json/JSONValue;Ljava/lang/String;)J
+
+    move-result-wide v29
+
+    const-string v3, "targetVirtualAddress"
+
+    invoke-virtual {v2, v5}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v7
+
+    invoke-static {v8, v7, v3}, Ll/ᩳ۬ܿ;->֫(Lbin/mt/json/JSONObject;Lbin/mt/json/JSONValue;Ljava/lang/String;)J
+
+    move-result-wide v31
+
+    const-string v3, "resolvedInstructionMode"
+
+    invoke-virtual {v2, v5}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v7
+
+    invoke-static {v0, v3, v7}, Ll/ᩳ۬ܿ;->֨(Ll/᩹ܶܿ;Ljava/lang/String;Lbin/mt/json/JSONValue;)Ljava/lang/String;
+
+    move-result-object v33
+
+    const-string v3, "bits"
+
+    invoke-virtual {v2, v5}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v7
+
+    invoke-static {v0, v3, v7}, Ll/ᩳ۬ܿ;->֫(Ll/᩹ܶܿ;Ljava/lang/String;Lbin/mt/json/JSONValue;)I
+
+    move-result v34
+
+    const-string v3, "arch"
+
+    invoke-virtual {v2, v5}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v7
+
+    invoke-static {v0, v3, v7}, Ll/ᩳ۬ܿ;->֨(Ll/᩹ܶܿ;Ljava/lang/String;Lbin/mt/json/JSONValue;)Ljava/lang/String;
+
+    move-result-object v35
+
+    move-object v8, v14
+
+    move-object v9, v6
+
+    move-object v0, v14
+
+    move-wide v14, v15
+
+    move-object/from16 v16, v4
+
+    invoke-direct/range {v8 .. v35}, Ll/֫ۢܿ;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;IIIIJIJJJLjava/lang/String;ILjava/lang/String;)V
+    :try_end_f1
+    .catch Ljava/lang/RuntimeException; {:try_start_84 .. :try_end_f1} :catch_11a
+    .catchall {:try_start_84 .. :try_end_f1} :catchall_116
+
+    :try_start_f1
+    invoke-virtual {v2, v5}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v3
+
+    invoke-static {v0, v3}, Ll/ᩳ۬ܿ;->֫(Ll/֫ۢܿ;Lbin/mt/json/JSONValue;)V
+
+    invoke-virtual {v2, v5}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v2
+
+    const/4 v3, 0x1
+
+    invoke-direct {v1, v0, v3, v2}, Ll/ᩳ۬ܿ;->֫(Ll/֫ۢܿ;ZLbin/mt/json/JSONValue;)Ll/۠᩵ܿ;
+
+    move-result-object v0
+    :try_end_101
+    .catchall {:try_start_f1 .. :try_end_101} :catchall_116
+
+    invoke-virtual {v6}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-nez v2, :cond_10c
+
+    move-object/from16 v4, v36
+
+    invoke-virtual {v4, v6}, Ll/۫᩺ܿ;->֫(Ljava/lang/String;)V
+
+    :cond_10c
+    sget v2, Ll/ۜܶܿ;->֫:I
+
+    return-object v0
+
+    :catch_10f
+    move-object/from16 v4, v36
+
+    :try_start_111
+    invoke-static {v3}, Ll/ᩳ۬ܿ;->֫(Lbin/mt/json/JSONValue;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+    :try_end_116
+    .catch Ljava/lang/RuntimeException; {:try_start_111 .. :try_end_116} :catch_11e
+    .catchall {:try_start_111 .. :try_end_116} :catchall_131
+
+    :catchall_116
+    move-exception v0
+
+    move-object/from16 v4, v36
+
+    goto :goto_135
+
+    :catch_11a
+    move-object/from16 v4, v36
+
+    goto :goto_11e
+
+    :catch_11d
+    move-object v4, v3
+
+    :catch_11e
+    :goto_11e
+    :try_start_11e
+    invoke-virtual {v2, v5}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/ᩳ۬ܿ;->֫(Lbin/mt/json/JSONValue;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_127
+    move-object v4, v3
+
+    invoke-virtual {v2, v5}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/ᩳ۬ܿ;->֫(Lbin/mt/json/JSONValue;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+    :try_end_131
+    .catchall {:try_start_11e .. :try_end_131} :catchall_131
+
+    :catchall_131
+    move-exception v0
+
+    goto :goto_135
+
+    :catchall_133
+    move-exception v0
+
+    move-object v4, v3
+
+    :goto_135
+    invoke-virtual {v6}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-nez v2, :cond_13e
+
+    invoke-virtual {v4, v6}, Ll/۫᩺ܿ;->֫(Ljava/lang/String;)V
+
+    :cond_13e
+    sget v2, Ll/ۜܶܿ;->֫:I
+
+    throw v0
+.end method
+
+.method public final ۙ()Lbin/mt/json/JSONObject;
+    .registers 2
+
+    iget-object v0, p0, Ll/ᩳ۬ܿ;->۟:Lbin/mt/json/JSONObject;
+
+    if-eqz v0, :cond_5
+
+    return-object v0
+
+    :cond_5
+    invoke-static {}, Ll/᩵۬ܿ;->ۨ()Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ᩳ۬ܿ;->۟:Lbin/mt/json/JSONObject;
+
+    return-object v0
+.end method
+
+.method public final ۟()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "mt_apk_native_xref"
+
+    return-object v0
+.end method
+
+.method public final ۡ()Lbin/mt/json/JSONObject;
+    .registers 2
+
+    iget-object v0, p0, Ll/ᩳ۬ܿ;->֨:Lbin/mt/json/JSONObject;
+
+    if-eqz v0, :cond_5
+
+    return-object v0
+
+    :cond_5
+    const-string v0, "{\n  \"workspaceId\": {\n    \"type\": \"string\",\n    \"description\": \"Workspace id returned by mt_apk_workspace_open.\"\n  },\n  \"editSessionId\": {\n    \"type\": \"string\",\n    \"description\": \"Edit session id. Pass the id returned by mt_apk_session_create to scan the edited session view; pass an empty string to scan the base APK.\"\n  },\n  \"locator\": {\n    \"type\": \"string\",\n    \"description\": \"ZIP entry locator string such as zip_entry:lib/arm64-v8a/libexample.so. The zip_entry: prefix is required.\"\n  },\n  \"addressKind\": {\n    \"type\": \"string\",\n    \"enum\": [\"virtual\", \"file_offset\"],\n    \"description\": \"Address kind. Use virtual for ELF virtual addresses or file_offset for ELF file offsets within the SO zip_entry bytes.\"\n  },\n  \"address\": {\n    \"type\": \"string\",\n    \"description\": \"Unsigned target address string. Accepts decimal or 0x/0X hexadecimal in the non-negative signed 64-bit range 0..9223372036854775807. ARM32 odd virtual targets are mapped exactly first; bit0 is cleared only for an executable mapping, while loaded non-executable odd targets stay exact.\"\n  },\n  \"instructionMode\": {\n    \"type\": \"string\",\n    \"enum\": [\"auto\", \"arm\", \"thumb\"],\n    \"description\": \"Instruction mode. Use exactly auto, arm, or thumb. scanKind=data requires auto and ignores instruction decoding; non-ARM code/both requires auto; ARM32 code/both requires explicit thumb or arm. Odd ARM32 target virtual addresses do not choose the source scan mode.\"\n  },\n  \"scanKind\": {\n    \"type\": \"string\",\n    \"enum\": [\"code\", \"data\", \"both\"],\n    \"description\": \"Scan domain. Use code for instruction references, data for relocation slots and aligned data pointers, or both for code first then data. For data use referenceKinds=[\\\"data\\\"]; for both include data in referenceKinds.\"\n  },\n  \"referenceKinds\": {\n    \"type\": \"array\",\n    \"description\": \"Reference kinds to return. Use [\\\"call\\\",\\\"jump\\\",\\\"data\\\"] with scanKind=both for symbol/function targets, [\\\"call\\\",\\\"jump\\\"] with scanKind=code for only call and branch/jump references, and [\\\"data\\\"] with scanKind=data for native strings, vtables, JNI tables, or function pointer arrays. Valid strings are call, jump, data, and unknown; jump covers branch/jump instructions.\",\n    \"items\": {\n      \"type\": \"string\",\n      \"enum\": [\"call\", \"jump\", \"data\", \"unknown\"]\n    }\n  },\n  \"maxScanBytes\": {\n    \"type\": \"integer\",\n    \"description\": \"Maximum code/data-pointer bytes to consume on this xref page. Recommended first call: 1048576. This field is required; valid range is 16..4194304. Relocation scanning uses a separate fixed per-page item budget. Continue keeps the original scan budget.\"\n  },\n  \"limit\": {\n    \"type\": \"integer\",\n    \"description\": \"Maximum refs to return on this page. Recommended first call: 50. This field is required; valid range is 1..200. Use mt_apk_continue for later pages.\"\n  }\n}\n"
+
+    invoke-static {v0}, Ll/ᩳܿ۬;->֫(Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ᩳ۬ܿ;->֨:Lbin/mt/json/JSONObject;
+
+    return-object v0
+.end method
+
+.method public final ᩵()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "Find Native Xrefs"
+
+    return-object v0
+.end method

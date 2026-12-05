@@ -1,0 +1,342 @@
+.class public final Ll/֫ۖ᩸;
+.super Ll/ۖ֡᩸;
+.source "N673"
+
+
+# instance fields
+.field public final j:Ll/᩵֡᩸;
+
+.field public final k:Ljava/util/function/IntFunction;
+
+.field public final l:Z
+
+.field public m:J
+
+.field public n:Z
+
+.field public volatile o:Z
+
+
+# direct methods
+.method public constructor <init>(Ll/֫ۖ᩸;Ll/᩷ܿ᩸;)V
+    .registers 3
+
+    invoke-direct {p0, p1, p2}, Ll/ۖ֡᩸;-><init>(Ll/ۖ֡᩸;Ll/᩷ܿ᩸;)V
+
+    iget-object p2, p1, Ll/֫ۖ᩸;->j:Ll/᩵֡᩸;
+
+    iput-object p2, p0, Ll/֫ۖ᩸;->j:Ll/᩵֡᩸;
+
+    iget-object p2, p1, Ll/֫ۖ᩸;->k:Ljava/util/function/IntFunction;
+
+    iput-object p2, p0, Ll/֫ۖ᩸;->k:Ljava/util/function/IntFunction;
+
+    iget-boolean p1, p1, Ll/֫ۖ᩸;->l:Z
+
+    iput-boolean p1, p0, Ll/֫ۖ᩸;->l:Z
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/᩵֡᩸;Ll/ܳ۬᩸;Ll/᩷ܿ᩸;Ljava/util/function/IntFunction;)V
+    .registers 5
+
+    invoke-direct {p0, p2, p3}, Ll/ۖ֡᩸;-><init>(Ll/ܳ۬᩸;Ll/᩷ܿ᩸;)V
+
+    iput-object p1, p0, Ll/֫ۖ᩸;->j:Ll/᩵֡᩸;
+
+    iput-object p4, p0, Ll/֫ۖ᩸;->k:Ljava/util/function/IntFunction;
+
+    sget-object p1, Ll/ۗ᩻᩸;->ORDERED:Ll/ۗ᩻᩸;
+
+    check-cast p2, Ll/᩵֡᩸;
+
+    iget p2, p2, Ll/᩵֡᩸;->m:I
+
+    invoke-virtual {p1, p2}, Ll/ۗ᩻᩸;->p(I)Z
+
+    move-result p1
+
+    iput-boolean p1, p0, Ll/֫ۖ᩸;->l:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Ljava/lang/Object;
+    .registers 5
+
+    iget-object v0, p0, Ll/ۙܰ᩸;->a:Ll/ܳ۬᩸;
+
+    const-wide/16 v1, -0x1
+
+    iget-object v3, p0, Ll/֫ۖ᩸;->k:Ljava/util/function/IntFunction;
+
+    invoke-virtual {v0, v1, v2, v3}, Ll/ܳ۬᩸;->c0(JLjava/util/function/IntFunction;)Ll/ۛ۬᩸;
+
+    move-result-object v0
+
+    iget-object v1, p0, Ll/֫ۖ᩸;->j:Ll/᩵֡᩸;
+
+    iget-object v2, p0, Ll/ۙܰ᩸;->a:Ll/ܳ۬᩸;
+
+    check-cast v2, Ll/᩵֡᩸;
+
+    iget v2, v2, Ll/᩵֡᩸;->m:I
+
+    invoke-virtual {v1, v2, v0}, Ll/᩵֡᩸;->q0(ILl/᩵ۚ᩸;)Ll/᩵ۚ᩸;
+
+    move-result-object v1
+
+    iget-object v2, p0, Ll/ۙܰ᩸;->a:Ll/ܳ۬᩸;
+
+    invoke-virtual {v2, v1}, Ll/ܳ۬᩸;->g0(Ll/᩵ۚ᩸;)Ll/᩵ۚ᩸;
+
+    move-result-object v1
+
+    iget-object v3, p0, Ll/ۙܰ᩸;->b:Ll/᩷ܿ᩸;
+
+    invoke-virtual {v2, v3, v1}, Ll/ܳ۬᩸;->N(Ll/᩷ܿ᩸;Ll/᩵ۚ᩸;)Z
+
+    move-result v1
+
+    iput-boolean v1, p0, Ll/֫ۖ᩸;->n:Z
+
+    if-eqz v1, :cond_29
+
+    invoke-virtual {p0}, Ll/ۖ֡᩸;->g()V
+
+    :cond_29
+    invoke-interface {v0}, Ll/ۛ۬᩸;->build()Ll/ܶ᩻᩸;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ll/ܶ᩻᩸;->count()J
+
+    move-result-wide v1
+
+    iput-wide v1, p0, Ll/֫ۖ᩸;->m:J
+
+    return-object v0
+.end method
+
+.method public final c(Ll/᩷ܿ᩸;)Ll/ۙܰ᩸;
+    .registers 3
+
+    new-instance v0, Ll/֫ۖ᩸;
+
+    invoke-direct {v0, p0, p1}, Ll/֫ۖ᩸;-><init>(Ll/֫ۖ᩸;Ll/᩷ܿ᩸;)V
+
+    return-object v0
+.end method
+
+.method public final f()V
+    .registers 2
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ۖ֡᩸;->i:Z
+
+    iget-boolean v0, p0, Ll/֫ۖ᩸;->l:Z
+
+    if-eqz v0, :cond_18
+
+    iget-boolean v0, p0, Ll/֫ۖ᩸;->o:Z
+
+    if-eqz v0, :cond_18
+
+    iget-object v0, p0, Ll/֫ۖ᩸;->j:Ll/᩵֡᩸;
+
+    invoke-virtual {v0}, Ll/᩵֡᩸;->m0()Ll/ܳ᩻᩸;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/ܳ۬᩸;->P(Ll/ܳ᩻᩸;)Ll/ᩳ۬᩸;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Ll/ۖ֡᩸;->d(Ljava/lang/Object;)V
+
+    :cond_18
+    return-void
+.end method
+
+.method public final h()Ljava/lang/Object;
+    .registers 2
+
+    iget-object v0, p0, Ll/֫ۖ᩸;->j:Ll/᩵֡᩸;
+
+    invoke-virtual {v0}, Ll/᩵֡᩸;->m0()Ll/ܳ᩻᩸;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/ܳ۬᩸;->P(Ll/ܳ᩻᩸;)Ll/ᩳ۬᩸;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final onCompletion(Ljava/util/concurrent/CountedCompleter;)V
+    .registers 10
+
+    iget-object v0, p0, Ll/ۙܰ᩸;->d:Ll/ۙܰ᩸;
+
+    if-nez v0, :cond_6
+
+    goto/16 :goto_8b
+
+    :cond_6
+    check-cast v0, Ll/֫ۖ᩸;
+
+    iget-boolean v0, v0, Ll/֫ۖ᩸;->n:Z
+
+    iget-object v1, p0, Ll/ۙܰ᩸;->e:Ll/ۙܰ᩸;
+
+    check-cast v1, Ll/֫ۖ᩸;
+
+    iget-boolean v1, v1, Ll/֫ۖ᩸;->n:Z
+
+    or-int/2addr v0, v1
+
+    iput-boolean v0, p0, Ll/֫ۖ᩸;->n:Z
+
+    iget-boolean v0, p0, Ll/֫ۖ᩸;->l:Z
+
+    const-wide/16 v1, 0x0
+
+    if-eqz v0, :cond_2a
+
+    iget-boolean v0, p0, Ll/ۖ֡᩸;->i:Z
+
+    if-eqz v0, :cond_2a
+
+    iput-wide v1, p0, Ll/֫ۖ᩸;->m:J
+
+    iget-object v0, p0, Ll/֫ۖ᩸;->j:Ll/᩵֡᩸;
+
+    invoke-virtual {v0}, Ll/᩵֡᩸;->m0()Ll/ܳ᩻᩸;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/ܳ۬᩸;->P(Ll/ܳ᩻᩸;)Ll/ᩳ۬᩸;
+
+    move-result-object v0
+
+    goto :goto_88
+
+    :cond_2a
+    iget-boolean v0, p0, Ll/֫ۖ᩸;->l:Z
+
+    if-eqz v0, :cond_41
+
+    iget-object v0, p0, Ll/ۙܰ᩸;->d:Ll/ۙܰ᩸;
+
+    check-cast v0, Ll/֫ۖ᩸;
+
+    iget-boolean v3, v0, Ll/֫ۖ᩸;->n:Z
+
+    if-eqz v3, :cond_41
+
+    iget-wide v1, v0, Ll/֫ۖ᩸;->m:J
+
+    iput-wide v1, p0, Ll/֫ۖ᩸;->m:J
+
+    invoke-virtual {v0}, Ll/ۖ֡᩸;->i()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ܶ᩻᩸;
+
+    goto :goto_88
+
+    :cond_41
+    iget-object v0, p0, Ll/ۙܰ᩸;->d:Ll/ۙܰ᩸;
+
+    check-cast v0, Ll/֫ۖ᩸;
+
+    iget-wide v3, v0, Ll/֫ۖ᩸;->m:J
+
+    iget-object v5, p0, Ll/ۙܰ᩸;->e:Ll/ۙܰ᩸;
+
+    check-cast v5, Ll/֫ۖ᩸;
+
+    iget-wide v6, v5, Ll/֫ۖ᩸;->m:J
+
+    add-long/2addr v3, v6
+
+    iput-wide v3, p0, Ll/֫ۖ᩸;->m:J
+
+    iget-wide v3, v0, Ll/֫ۖ᩸;->m:J
+
+    cmp-long v6, v3, v1
+
+    if-nez v6, :cond_5d
+
+    invoke-virtual {v5}, Ll/ۖ֡᩸;->i()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ܶ᩻᩸;
+
+    goto :goto_88
+
+    :cond_5d
+    iget-wide v3, v5, Ll/֫ۖ᩸;->m:J
+
+    cmp-long v5, v3, v1
+
+    if-nez v5, :cond_6a
+
+    invoke-virtual {v0}, Ll/ۖ֡᩸;->i()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ܶ᩻᩸;
+
+    goto :goto_88
+
+    :cond_6a
+    iget-object v0, p0, Ll/֫ۖ᩸;->j:Ll/᩵֡᩸;
+
+    invoke-virtual {v0}, Ll/᩵֡᩸;->m0()Ll/ܳ᩻᩸;
+
+    move-result-object v0
+
+    iget-object v1, p0, Ll/ۙܰ᩸;->d:Ll/ۙܰ᩸;
+
+    check-cast v1, Ll/֫ۖ᩸;
+
+    invoke-virtual {v1}, Ll/ۖ֡᩸;->i()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/ܶ᩻᩸;
+
+    iget-object v2, p0, Ll/ۙܰ᩸;->e:Ll/ۙܰ᩸;
+
+    check-cast v2, Ll/֫ۖ᩸;
+
+    invoke-virtual {v2}, Ll/ۖ֡᩸;->i()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ll/ܶ᩻᩸;
+
+    invoke-static {v0, v1, v2}, Ll/ܳ۬᩸;->L(Ll/ܳ᩻᩸;Ll/ܶ᩻᩸;Ll/ܶ᩻᩸;)Ll/۠᩻᩸;
+
+    move-result-object v0
+
+    :goto_88
+    invoke-virtual {p0, v0}, Ll/ۖ֡᩸;->d(Ljava/lang/Object;)V
+
+    :goto_8b
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/֫ۖ᩸;->o:Z
+
+    invoke-super {p0, p1}, Ll/ۙܰ᩸;->onCompletion(Ljava/util/concurrent/CountedCompleter;)V
+
+    return-void
+.end method

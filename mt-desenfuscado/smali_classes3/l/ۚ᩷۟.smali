@@ -1,0 +1,53 @@
+.class public final Ll/ۚ᩷۟;
+.super Ljava/lang/Object;
+.source "X68P"
+
+# interfaces
+.implements Ll/֫ۢ֫;
+
+
+# instance fields
+.field public final synthetic ᩹:Ljava/lang/ref/WeakReference;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/ref/WeakReference;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۚ᩷۟;->᩹:Ljava/lang/ref/WeakReference;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ll/ۡۢ֫;Ll/ܺۨ֫;)V
+    .registers 4
+
+    sget-object v0, Ll/ܺۨ֫;->ۧ:Ll/ܺۨ֫;
+
+    if-ne p2, v0, :cond_18
+
+    invoke-interface {p1}, Ll/ۡۢ֫;->getLifecycle()Ll/᩷ۨ֫;
+
+    move-result-object p1
+
+    invoke-virtual {p1, p0}, Ll/᩷ۨ֫;->֨(Ll/֨ۢ֫;)V
+
+    iget-object p1, p0, Ll/ۚ᩷۟;->᩹:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ۜᩳ۟;
+
+    if-eqz p1, :cond_18
+
+    invoke-virtual {p1}, Ll/ۜᩳ۟;->ܽۡ()V
+
+    :cond_18
+    return-void
+.end method

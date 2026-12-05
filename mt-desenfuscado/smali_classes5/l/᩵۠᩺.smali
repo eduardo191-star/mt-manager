@@ -1,0 +1,212 @@
+.class public final Ll/᩵۠᩺;
+.super Ll/᩹ܺ᩺;
+.source "M59E"
+
+# interfaces
+.implements Ll/ۘܺ᩺;
+
+
+# static fields
+.field public static final ۟:Ll/ۚܺ᩺;
+
+
+# instance fields
+.field public ۡ:B
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Ll/ۙ۠᩺;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Ll/᩵۠᩺;->۟:Ll/ۚܺ᩺;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/ۢۤ᩺;Ll/ܽܺ᩺;[BI)V
+    .registers 5
+
+    invoke-direct {p0, p1, p2, p3, p4}, Ll/᩹ܺ᩺;-><init>(Ll/ۢۤ᩺;Ll/ܽܺ᩺;[BI)V
+
+    sget-object p1, Ll/ܽܺ᩺;->᩶ۙ:Ll/ܽܺ᩺;
+
+    if-ne p2, p1, :cond_23
+
+    invoke-virtual {p0}, Ll/᩹ܺ᩺;->ۢ()Ll/ۡ᩷᩺;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ۖ᩷᩺;
+
+    invoke-virtual {p1}, Ll/ۖ᩷᩺;->۫()Ljava/lang/String;
+
+    move-result-object p1
+
+    const/4 p2, 0x0
+
+    invoke-virtual {p1, p2}, Ljava/lang/String;->charAt(I)C
+
+    move-result p1
+
+    const/16 p2, 0x4c
+
+    if-ne p1, p2, :cond_1b
+
+    goto :goto_23
+
+    :cond_1b
+    new-instance p1, Ljava/lang/RuntimeException;
+
+    const-string p2, "Only class references can be used with the new-instance opcode"
+
+    invoke-direct {p1, p2}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_23
+    :goto_23
+    add-int/lit8 p4, p4, 0x1
+
+    aget-byte p1, p3, p4
+
+    iput-byte p1, p0, Ll/᩵۠᩺;->ۡ:B
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/ܽܺ᩺;SLl/ۡ᩷᩺;)V
+    .registers 5
+
+    invoke-direct {p0, p1, p3}, Ll/᩹ܺ᩺;-><init>(Ll/ܽܺ᩺;Ll/ۡ᩷᩺;)V
+
+    const/16 v0, 0x100
+
+    if-ge p2, v0, :cond_27
+
+    sget-object v0, Ll/ܽܺ᩺;->᩶ۙ:Ll/ܽܺ᩺;
+
+    if-ne p1, v0, :cond_23
+
+    check-cast p3, Ll/ۖ᩷᩺;
+
+    invoke-virtual {p3}, Ll/ۖ᩷᩺;->۫()Ljava/lang/String;
+
+    move-result-object p1
+
+    const/4 p3, 0x0
+
+    invoke-virtual {p1, p3}, Ljava/lang/String;->charAt(I)C
+
+    move-result p1
+
+    const/16 p3, 0x4c
+
+    if-ne p1, p3, :cond_1b
+
+    goto :goto_23
+
+    :cond_1b
+    new-instance p1, Ljava/lang/RuntimeException;
+
+    const-string p2, "Only class references can be used with the new-instance opcode"
+
+    invoke-direct {p1, p2}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_23
+    :goto_23
+    int-to-byte p1, p2
+
+    iput-byte p1, p0, Ll/᩵۠᩺;->ۡ:B
+
+    return-void
+
+    :cond_27
+    new-instance p1, Ljava/lang/RuntimeException;
+
+    const-string p2, "The register number must be less than v256"
+
+    invoke-direct {p1, p2}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+
+# virtual methods
+.method public final ֨(Ll/ۜ᩷᩺;I)V
+    .registers 5
+
+    sget-object p2, Ll/ܽܺ᩺;->۟֨:Ll/ܽܺ᩺;
+
+    iget-object v0, p0, Ll/ۜܺ᩺;->֫:Ll/ܽܺ᩺;
+
+    if-ne v0, p2, :cond_1c
+
+    invoke-virtual {p0}, Ll/᩹ܺ᩺;->ۢ()Ll/ۡ᩷᩺;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Ll/ۡ᩷᩺;->ۙ()I
+
+    move-result p2
+
+    const v1, 0xffff
+
+    if-gt p2, v1, :cond_14
+
+    goto :goto_1c
+
+    :cond_14
+    new-instance p1, Ljava/lang/RuntimeException;
+
+    const-string p2, "String offset is too large for const-string. Use string-const/jumbo instead."
+
+    invoke-direct {p1, p2}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_1c
+    :goto_1c
+    iget-byte p2, v0, Ll/ܽܺ᩺;->ܽ:B
+
+    invoke-virtual {p1, p2}, Ll/ۜ᩷᩺;->֨(I)V
+
+    iget-byte p2, p0, Ll/᩵۠᩺;->ۡ:B
+
+    invoke-virtual {p1, p2}, Ll/ۜ᩷᩺;->֨(I)V
+
+    invoke-virtual {p0}, Ll/᩹ܺ᩺;->ۢ()Ll/ۡ᩷᩺;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Ll/ۡ᩷᩺;->ۙ()I
+
+    move-result p2
+
+    invoke-virtual {p1, p2}, Ll/ۜ᩷᩺;->۟(I)V
+
+    return-void
+.end method
+
+.method public final ֫()I
+    .registers 2
+
+    iget-byte v0, p0, Ll/᩵۠᩺;->ۡ:B
+
+    and-int/lit16 v0, v0, 0xff
+
+    return v0
+.end method
+
+.method public final ۨ()Ll/ܽۘ᩺;
+    .registers 2
+
+    sget-object v0, Ll/ܽۘ᩺;->ᩳ:Ll/ܽۘ᩺;
+
+    return-object v0
+.end method

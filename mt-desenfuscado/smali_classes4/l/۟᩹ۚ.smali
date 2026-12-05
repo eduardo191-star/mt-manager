@@ -1,0 +1,27 @@
+.class public final Ll/۟᩹ۚ;
+.super Ll/ۜۢ᩺;
+.source "S6B2"
+
+
+# instance fields
+.field public ۡ:Ll/ܺۢ᩺;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ۡ()Ll/ܺۢ᩺;
+    .registers 2
+
+    iget-object v0, p0, Ll/۟᩹ۚ;->ۡ:Ll/ܺۢ᩺;
+
+    return-object v0
+.end method

@@ -1,0 +1,36 @@
+.class public final synthetic Ll/ۘۗ֫;
+.super Ljava/lang/Object;
+.source "48SH"
+
+# interfaces
+.implements Ll/ᩳ֫֡;
+
+
+# instance fields
+.field public final synthetic ᩹:Landroid/content/ContextWrapper;
+
+
+# direct methods
+.method public synthetic constructor <init>(Landroid/content/ContextWrapper;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۘۗ֫;->᩹:Landroid/content/ContextWrapper;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final get()Ljava/lang/Object;
+    .registers 3
+
+    new-instance v0, Ll/ۧ۟֨;
+
+    iget-object v1, p0, Ll/ۘۗ֫;->᩹:Landroid/content/ContextWrapper;
+
+    invoke-direct {v0, v1}, Ll/ۧ۟֨;-><init>(Landroid/content/ContextWrapper;)V
+
+    return-object v0
+.end method

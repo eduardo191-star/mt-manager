@@ -1,0 +1,199 @@
+.class public abstract Ll/֡ᩳۚ;
+.super Ljava/lang/Object;
+.source "842E"
+
+
+# instance fields
+.field public final ֨:Ljava/util/ArrayList;
+
+.field public ֫:Ll/ܶᩳۚ;
+
+.field public ۡ:Ll/۠ᩳۚ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ܺᩳۚ;Ll/ۡܳۚ;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v0, p0, Ll/֡ᩳۚ;->֨:Ljava/util/ArrayList;
+
+    invoke-virtual {p0, p1, p2}, Ll/֡ᩳۚ;->֫(Ll/ܺᩳۚ;Ll/ۡܳۚ;)Ll/ܶᩳۚ;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/֡ᩳۚ;->֫:Ll/ܶᩳۚ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract ֫(Ll/ܺᩳۚ;Ll/ۡܳۚ;)Ll/ܶᩳۚ;
+.end method
+
+.method public final ֫()V
+    .registers 4
+
+    iget-object v0, p0, Ll/֡ᩳۚ;->֨:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :cond_6
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_17
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ll/ᩴᩳۚ;
+
+    instance-of v2, v2, Ll/ۛᩳۚ;
+
+    if-eqz v2, :cond_6
+
+    return-void
+
+    :cond_17
+    new-instance v1, Ll/ۛᩳۚ;
+
+    invoke-direct {v1}, Ll/ۛᩳۚ;-><init>()V
+
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    return-void
+.end method
+
+.method public final varargs ֫(Ll/ۘᩳۚ;I[Ljava/lang/String;)V
+    .registers 8
+
+    array-length v0, p3
+
+    const/4 v1, 0x0
+
+    iget-object v2, p0, Ll/֡ᩳۚ;->֫:Ll/ܶᩳۚ;
+
+    if-lt p2, v0, :cond_1a
+
+    sget-object p2, Ll/ۘᩳۚ;->ᩴ:Ll/ۘᩳۚ;
+
+    if-ne p1, p2, :cond_d
+
+    const-string p1, "-f requires argument <file>"
+
+    goto :goto_f
+
+    :cond_d
+    const-string p1, "-d requires argument <directory>"
+
+    :goto_f
+    new-array p2, v1, [Ljava/lang/Object;
+
+    invoke-virtual {v2, p1, p2}, Ll/ܶᩳۚ;->֫(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    invoke-direct {p1}, Ljava/lang/IllegalArgumentException;-><init>()V
+
+    throw p1
+
+    :cond_1a
+    aget-object p2, p3, p2
+
+    new-instance p3, Ljava/io/File;
+
+    invoke-direct {p3, p2}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+
+    sget-object v0, Ll/ۘᩳۚ;->ۗ:Ll/ۘᩳۚ;
+
+    const/4 v3, 0x1
+
+    if-ne p1, v0, :cond_3c
+
+    invoke-virtual {p3}, Ljava/io/File;->exists()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2d
+
+    goto :goto_3c
+
+    :cond_2d
+    new-array p1, v3, [Ljava/lang/Object;
+
+    aput-object p2, p1, v1
+
+    const-string p2, "The output directory \"{0}\" does not exist"
+
+    invoke-virtual {v2, p2, p1}, Ll/ܶᩳۚ;->֫(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    invoke-direct {p1}, Ljava/lang/IllegalArgumentException;-><init>()V
+
+    throw p1
+
+    :cond_3c
+    :goto_3c
+    iget-object v0, p0, Ll/֡ᩳۚ;->ۡ:Ll/۠ᩳۚ;
+
+    if-nez v0, :cond_47
+
+    new-instance v0, Ll/۠ᩳۚ;
+
+    invoke-direct {v0}, Ll/ܺᩳۚ;-><init>()V
+
+    iput-object v0, p0, Ll/֡ᩳۚ;->ۡ:Ll/۠ᩳۚ;
+
+    :cond_47
+    sget-object v0, Ll/۬ᩳۚ;->֫:[I
+
+    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result p1
+
+    aget p1, v0, p1
+
+    if-eq p1, v3, :cond_5e
+
+    const/4 p2, 0x2
+
+    if-eq p1, p2, :cond_55
+
+    return-void
+
+    :cond_55
+    iget-object p1, p0, Ll/֡ᩳۚ;->ۡ:Ll/۠ᩳۚ;
+
+    invoke-virtual {p1, p3}, Ll/۠ᩳۚ;->֫(Ljava/io/File;)V
+
+    invoke-virtual {v2, p1}, Ll/ܶᩳۚ;->֫(Ll/۠ᩳۚ;)V
+
+    return-void
+
+    :cond_5e
+    iget-object p1, p0, Ll/֡ᩳۚ;->ۡ:Ll/۠ᩳۚ;
+
+    new-instance p3, Ljava/io/File;
+
+    const-string v0, "."
+
+    invoke-direct {p3, v0}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1, p3, p2}, Ll/۠ᩳۚ;->֫(Ljava/io/File;Ljava/lang/String;)V
+
+    invoke-virtual {v2, p1}, Ll/ܶᩳۚ;->֫(Ll/۠ᩳۚ;)V
+
+    return-void
+.end method

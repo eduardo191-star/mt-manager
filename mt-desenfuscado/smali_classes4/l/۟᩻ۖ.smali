@@ -1,0 +1,270 @@
+.class public Ll/۟᩻ۖ;
+.super Ll/᩹ܰۖ;
+.source "7A22"
+
+
+# static fields
+.field public static ܿ:Ll/ۢ֡ۜ;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    const-class v0, Ll/۟᩻ۖ;
+
+    invoke-virtual {v0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/۬֡ۜ;->֫(Ljava/lang/String;)Ll/ۢ֡ۜ;
+
+    move-result-object v0
+
+    sput-object v0, Ll/۟᩻ۖ;->ܿ:Ll/ۢ֡ۜ;
+
+    return-void
+.end method
+
+.method public static ֫(Ljava/lang/String;Ll/ۜ᩸ۖ;Ll/ۚ᩸ۖ;Z)Ll/۟᩻ۖ;
+    .registers 6
+
+    sget-object v0, Ll/ܺܰۖ;->֫:[I
+
+    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    aget v0, v0, v1
+
+    packed-switch v0, :pswitch_data_42
+
+    new-instance v0, Ll/۟᩻ۖ;
+
+    invoke-direct {v0, p0, p1, p2, p3}, Ll/᩹ܰۖ;-><init>(Ljava/lang/String;Ll/ۜ᩸ۖ;Ll/ۚ᩸ۖ;Z)V
+
+    return-object v0
+
+    :pswitch_11
+    new-instance v0, Ll/ۡ᩻ۖ;
+
+    invoke-direct {v0, p0, p1, p2, p3}, Ll/᩹ܰۖ;-><init>(Ljava/lang/String;Ll/ۜ᩸ۖ;Ll/ۚ᩸ۖ;Z)V
+
+    return-object v0
+
+    :pswitch_17
+    new-instance v0, Ll/֨᩻ۖ;
+
+    invoke-direct {v0, p0, p1, p2, p3}, Ll/᩹ܰۖ;-><init>(Ljava/lang/String;Ll/ۜ᩸ۖ;Ll/ۚ᩸ۖ;Z)V
+
+    return-object v0
+
+    :pswitch_1d
+    new-instance v0, Ll/֫᩻ۖ;
+
+    invoke-direct {v0, p0, p1, p2, p3}, Ll/᩹ܰۖ;-><init>(Ljava/lang/String;Ll/ۜ᩸ۖ;Ll/ۚ᩸ۖ;Z)V
+
+    return-object v0
+
+    :pswitch_23
+    new-instance v0, Ll/ܳܰۖ;
+
+    invoke-direct {v0, p0, p1, p2, p3}, Ll/᩹ܰۖ;-><init>(Ljava/lang/String;Ll/ۜ᩸ۖ;Ll/ۚ᩸ۖ;Z)V
+
+    return-object v0
+
+    :pswitch_29
+    new-instance v0, Ll/ۤܰۖ;
+
+    invoke-direct {v0, p0, p1, p2, p3}, Ll/᩹ܰۖ;-><init>(Ljava/lang/String;Ll/ۜ᩸ۖ;Ll/ۚ᩸ۖ;Z)V
+
+    return-object v0
+
+    :pswitch_2f
+    new-instance v0, Ll/ᩳܰۖ;
+
+    invoke-direct {v0, p0, p1, p2, p3}, Ll/᩹ܰۖ;-><init>(Ljava/lang/String;Ll/ۜ᩸ۖ;Ll/ۚ᩸ۖ;Z)V
+
+    return-object v0
+
+    :pswitch_35
+    new-instance v0, Ll/ᩳܰۖ;
+
+    invoke-direct {v0, p0, p1, p2, p3}, Ll/᩹ܰۖ;-><init>(Ljava/lang/String;Ll/ۜ᩸ۖ;Ll/ۚ᩸ۖ;Z)V
+
+    return-object v0
+
+    :pswitch_3b
+    new-instance v0, Ll/᩷ܰۖ;
+
+    invoke-direct {v0, p0, p1, p2, p3}, Ll/᩹ܰۖ;-><init>(Ljava/lang/String;Ll/ۜ᩸ۖ;Ll/ۚ᩸ۖ;Z)V
+
+    return-object v0
+
+    nop
+
+    :pswitch_data_42
+    .packed-switch 0x1
+        :pswitch_3b
+        :pswitch_35
+        :pswitch_2f
+        :pswitch_29
+        :pswitch_23
+        :pswitch_1d
+        :pswitch_17
+        :pswitch_11
+    .end packed-switch
+.end method
+
+
+# virtual methods
+.method public final ֫(Ljava/lang/StringBuilder;)V
+    .registers 2
+
+    return-void
+.end method
+
+.method public ֫(Ll/ܳ᩻ۖ;Ljava/util/HashSet;)V
+    .registers 3
+
+    return-void
+.end method
+
+.method public final ֫(Ll/ܳ᩻ۖ;Ljava/util/HashSet;Ll/֡᩸ۖ;)V
+    .registers 8
+
+    if-eqz p3, :cond_70
+
+    invoke-virtual {p3}, Ll/֡᩸ۖ;->ܺ()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_70
+
+    invoke-virtual {p0}, Ll/᩹ܰۖ;->֨()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p3}, Ll/֡᩸ۖ;->ܰ()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    if-nez v0, :cond_33
+
+    invoke-virtual {p0}, Ll/᩹ܰۖ;->֨()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p3}, Ll/֡᩸ۖ;->ۚ()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_33
+
+    invoke-virtual {p0}, Ll/᩹ܰۖ;->֨()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p3}, Ll/֡᩸ۖ;->۠()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_53
+
+    :cond_33
+    invoke-virtual {p1}, Ll/ܳ᩻ۖ;->᩶()Ll/ۗ᩻ۖ;
+
+    move-result-object v0
+
+    invoke-virtual {p0}, Ll/᩹ܰۖ;->ۡ()Ll/ۚ᩸ۖ;
+
+    move-result-object v2
+
+    sget v3, Ll/᩸᩸ۖ;->֨:I
+
+    invoke-virtual {v0, v2, v1, v3}, Ll/ۗ᩻ۖ;->֫(Ll/ۚ᩸ۖ;ZI)Ljava/util/ArrayList;
+
+    move-result-object v0
+
+    invoke-interface {p2, v0}, Ljava/util/Set;->addAll(Ljava/util/Collection;)Z
+
+    invoke-virtual {p0}, Ll/᩹ܰۖ;->ۡ()Ll/ۚ᩸ۖ;
+
+    move-result-object v0
+
+    invoke-virtual {p1}, Ll/ܳ᩻ۖ;->᩶()Ll/ۗ᩻ۖ;
+
+    move-result-object v2
+
+    invoke-virtual {p3, v0, v3, v2}, Ll/֡᩸ۖ;->֫(Ll/ۚ᩸ۖ;ILl/ۗ᩻ۖ;)Ljava/util/ArrayList;
+
+    move-result-object v0
+
+    invoke-interface {p2, v0}, Ljava/util/Set;->addAll(Ljava/util/Collection;)Z
+
+    :cond_53
+    invoke-virtual {p1}, Ll/ܳ᩻ۖ;->getName()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p0}, Ll/᩹ܰۖ;->֨()Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v2, 0x4
+
+    new-array v2, v2, [Ljava/lang/Object;
+
+    const/4 v3, 0x0
+
+    aput-object p1, v2, v3
+
+    aput-object v0, v2, v1
+
+    const/4 p1, 0x2
+
+    aput-object p3, v2, p1
+
+    const/4 p1, 0x3
+
+    aput-object p2, v2, p1
+
+    sget-object p1, Ll/۟᩻ۖ;->ܿ:Ll/ۢ֡ۜ;
+
+    const-string p2, "{} DNSQuestion({}).addAnswersForServiceInfo(): info: {}\n{}"
+
+    invoke-interface {p1, p2, v2}, Ll/ۢ֡ۜ;->֨(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    :cond_70
+    return-void
+.end method
+
+.method public final ֫(J)Z
+    .registers 3
+
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public ֫(Ll/ܳ᩻ۖ;)Z
+    .registers 2
+
+    const/4 p1, 0x0
+
+    return p1
+.end method

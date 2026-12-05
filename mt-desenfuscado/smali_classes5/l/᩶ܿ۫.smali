@@ -1,0 +1,3387 @@
+.class public final Ll/᩶ܿ۫;
+.super Ll/ܳܿ۫;
+.source "B6LA"
+
+
+# instance fields
+.field public final ֡֫:Ll/ۚܿ۫;
+
+.field public final ֨֫:Landroid/graphics/Paint;
+
+.field public final ֫֫:Landroid/util/SparseArray;
+
+.field public ۖ֫:Landroid/animation/ValueAnimator;
+
+.field public ۗ:I
+
+.field public ۘ:I
+
+.field public ۙ֫:I
+
+.field public final ۟֫:Ll/ܿۨ۫;
+
+.field public ۠:I
+
+.field public ۡ֫:Landroid/os/Bundle;
+
+.field public final ۢ֫:Landroid/graphics/Matrix;
+
+.field public ۤ:Ll/ᩳܿ۫;
+
+.field public final ۧ:Landroid/graphics/Matrix;
+
+.field public ۨ֫:Z
+
+.field public final ۫֫:Landroid/graphics/Paint;
+
+.field public ۬֫:F
+
+.field public ܰ֫:Z
+
+.field public ܳ:J
+
+.field public ܶ֫:D
+
+.field public ܺ:Ll/᩺ܿ۫;
+
+.field public ܽ:Z
+
+.field public final ܿ֫:Landroid/widget/OverScroller;
+
+.field public ᩳ:Z
+
+.field public ᩴ:I
+
+.field public final ᩵֫:Landroid/view/ScaleGestureDetector;
+
+.field public final ᩶:Landroid/view/GestureDetector;
+
+.field public final ᩷:Landroid/os/Handler;
+
+.field public ᩸֫:F
+
+.field public ᩹:Ljava/lang/Object;
+
+.field public final ᩻֫:Landroid/graphics/RectF;
+
+
+# direct methods
+.method public constructor <init>(Ll/ܰᩳܿ;)V
+    .registers 6
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, p1, v0}, Ll/ܳܿ۫;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+
+    new-instance v0, Ll/ܿۨ۫;
+
+    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v1
+
+    iget v1, v1, Landroid/util/DisplayMetrics;->density:F
+
+    invoke-direct {v0, v1}, Ll/ܿۨ۫;-><init>(F)V
+
+    iput-object v0, p0, Ll/᩶ܿ۫;->۟֫:Ll/ܿۨ۫;
+
+    new-instance v0, Landroid/util/SparseArray;
+
+    invoke-direct {v0}, Landroid/util/SparseArray;-><init>()V
+
+    iput-object v0, p0, Ll/᩶ܿ۫;->֫֫:Landroid/util/SparseArray;
+
+    new-instance v0, Landroid/graphics/Paint;
+
+    const/4 v1, 0x3
+
+    invoke-direct {v0, v1}, Landroid/graphics/Paint;-><init>(I)V
+
+    iput-object v0, p0, Ll/᩶ܿ۫;->֨֫:Landroid/graphics/Paint;
+
+    new-instance v0, Landroid/graphics/Paint;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1}, Landroid/graphics/Paint;-><init>(I)V
+
+    iput-object v0, p0, Ll/᩶ܿ۫;->۫֫:Landroid/graphics/Paint;
+
+    new-instance v2, Landroid/graphics/Matrix;
+
+    invoke-direct {v2}, Landroid/graphics/Matrix;-><init>()V
+
+    iput-object v2, p0, Ll/᩶ܿ۫;->ۢ֫:Landroid/graphics/Matrix;
+
+    new-instance v2, Landroid/graphics/Matrix;
+
+    invoke-direct {v2}, Landroid/graphics/Matrix;-><init>()V
+
+    iput-object v2, p0, Ll/᩶ܿ۫;->ۧ:Landroid/graphics/Matrix;
+
+    new-instance v2, Landroid/graphics/RectF;
+
+    invoke-direct {v2}, Landroid/graphics/RectF;-><init>()V
+
+    iput-object v2, p0, Ll/᩶ܿ۫;->᩻֫:Landroid/graphics/RectF;
+
+    new-instance v2, Landroid/os/Handler;
+
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    move-result-object v3
+
+    invoke-direct {v2, v3}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    iput-object v2, p0, Ll/᩶ܿ۫;->᩷:Landroid/os/Handler;
+
+    new-instance v2, Ll/ۚܿ۫;
+
+    invoke-direct {v2, p0}, Ll/ۚܿ۫;-><init>(Ll/᩶ܿ۫;)V
+
+    iput-object v2, p0, Ll/᩶ܿ۫;->֡֫:Ll/ۚܿ۫;
+
+    const/4 v2, -0x1
+
+    iput v2, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    const/high16 v2, -0x1000000
+
+    iput v2, p0, Ll/᩶ܿ۫;->ۗ:I
+
+    const/high16 v2, 0x3f800000    # 1.0f
+
+    iput v2, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    new-instance v2, Landroid/widget/OverScroller;
+
+    invoke-direct {v2, p1}, Landroid/widget/OverScroller;-><init>(Landroid/content/Context;)V
+
+    iput-object v2, p0, Ll/᩶ܿ۫;->ܿ֫:Landroid/widget/OverScroller;
+
+    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v2
+
+    iget v2, v2, Landroid/util/DisplayMetrics;->scaledDensity:F
+
+    const/high16 v3, 0x41800000    # 16.0f
+
+    mul-float v2, v2, v3
+
+    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setTextSize(F)V
+
+    sget-object v2, Landroid/graphics/Paint$Align;->CENTER:Landroid/graphics/Paint$Align;
+
+    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setTextAlign(Landroid/graphics/Paint$Align;)V
+
+    invoke-virtual {p0, v1}, Landroid/view/View;->setFocusable(Z)V
+
+    invoke-virtual {p0, v1}, Landroid/view/View;->setClickable(Z)V
+
+    invoke-virtual {p0, v1}, Landroid/view/View;->setImportantForAccessibility(I)V
+
+    new-instance v0, Landroid/view/ScaleGestureDetector;
+
+    new-instance v1, Ll/ۜܿ۫;
+
+    invoke-direct {v1, p0}, Ll/ۜܿ۫;-><init>(Ll/᩶ܿ۫;)V
+
+    invoke-direct {v0, p1, v1}, Landroid/view/ScaleGestureDetector;-><init>(Landroid/content/Context;Landroid/view/ScaleGestureDetector$OnScaleGestureListener;)V
+
+    iput-object v0, p0, Ll/᩶ܿ۫;->᩵֫:Landroid/view/ScaleGestureDetector;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Landroid/view/ScaleGestureDetector;->setQuickScaleEnabled(Z)V
+
+    new-instance v0, Landroid/view/GestureDetector;
+
+    new-instance v1, Ll/᩹ܿ۫;
+
+    invoke-direct {v1, p0}, Ll/᩹ܿ۫;-><init>(Ll/᩶ܿ۫;)V
+
+    invoke-direct {v0, p1, v1}, Landroid/view/GestureDetector;-><init>(Landroid/content/Context;Landroid/view/GestureDetector$OnGestureListener;)V
+
+    iput-object v0, p0, Ll/᩶ܿ۫;->᩶:Landroid/view/GestureDetector;
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֡(Ll/᩶ܿ۫;)Landroid/animation/ValueAnimator;
+    .registers 1
+
+    iget-object p0, p0, Ll/᩶ܿ۫;->ۖ֫:Landroid/animation/ValueAnimator;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic ֨(Ll/᩶ܿ۫;)Ll/᩷ܿ۫;
+    .registers 1
+
+    iget-object p0, p0, Ll/᩶ܿ۫;->᩹:Ljava/lang/Object;
+
+    return-object p0
+.end method
+
+.method private ֫(F)Ll/ۗܿ۫;
+    .registers 10
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    if-eqz v0, :cond_2f
+
+    iget v1, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    if-gez v1, :cond_9
+
+    goto :goto_2f
+
+    :cond_9
+    iget-wide v1, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    iget v3, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    div-float v3, p1, v3
+
+    float-to-double v3, v3
+
+    add-double/2addr v1, v3
+
+    invoke-virtual {v0, v1, v2}, Ll/᩺ܿ۫;->֫(D)I
+
+    move-result v0
+
+    new-instance v3, Ll/ۗܿ۫;
+
+    iget-object v4, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    invoke-virtual {v4, v0}, Ll/᩺ܿ۫;->᩵(I)D
+
+    move-result-wide v4
+
+    sub-double/2addr v1, v4
+
+    iget-object v4, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    invoke-virtual {v4, v0}, Ll/᩺ܿ۫;->ۡ(I)D
+
+    move-result-wide v4
+
+    const-wide/high16 v6, 0x3ff0000000000000L    # 1.0
+
+    invoke-static {v6, v7, v4, v5}, Ljava/lang/Math;->max(DD)D
+
+    move-result-wide v4
+
+    div-double/2addr v1, v4
+
+    invoke-direct {v3, v0, v1, v2, p1}, Ll/ۗܿ۫;-><init>(IDF)V
+
+    return-object v3
+
+    :cond_2f
+    :goto_2f
+    const/4 p1, 0x0
+
+    return-object p1
+.end method
+
+.method private ֫(FF)V
+    .registers 7
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Ll/᩶ܿ۫;->ܽ:Z
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Ll/᩶ܿ۫;->ۡ֫:Landroid/os/Bundle;
+
+    iget-wide v0, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    iget v2, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    div-float/2addr p2, v2
+
+    float-to-double v2, p2
+
+    sub-double/2addr v0, v2
+
+    iput-wide v0, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    iget p2, p0, Ll/᩶ܿ۫;->۬֫:F
+
+    add-float/2addr p2, p1
+
+    iput p2, p0, Ll/᩶ܿ۫;->۬֫:F
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->۬()V
+
+    return-void
+.end method
+
+.method private ֫(Ll/ۗܿ۫;)V
+    .registers 9
+
+    iget-boolean v0, p0, Ll/᩶ܿ۫;->ܽ:Z
+
+    if-eqz v0, :cond_2b
+
+    iget-object p1, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    iget v0, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    invoke-virtual {p1, v0}, Ll/᩺ܿ۫;->᩵(I)D
+
+    move-result-wide v0
+
+    iget-object p1, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    iget v2, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    invoke-virtual {p1, v2}, Ll/᩺ܿ۫;->ۡ(I)D
+
+    move-result-wide v2
+
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    move-result p1
+
+    int-to-float p1, p1
+
+    iget v4, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    div-float/2addr p1, v4
+
+    float-to-double v4, p1
+
+    sub-double/2addr v2, v4
+
+    const-wide/high16 v4, 0x4000000000000000L    # 2.0
+
+    div-double/2addr v2, v4
+
+    const-wide/16 v4, 0x0
+
+    invoke-static {v4, v5, v2, v3}, Ljava/lang/Math;->min(DD)D
+
+    move-result-wide v2
+
+    add-double/2addr v2, v0
+
+    iput-wide v2, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    goto :goto_49
+
+    :cond_2b
+    if-eqz p1, :cond_49
+
+    iget v0, p1, Ll/ۗܿ۫;->֨:I
+
+    iget-object v1, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    invoke-virtual {v1, v0}, Ll/᩺ܿ۫;->᩵(I)D
+
+    move-result-wide v1
+
+    iget-wide v3, p1, Ll/ۗܿ۫;->֫:D
+
+    iget-object v5, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    invoke-virtual {v5, v0}, Ll/᩺ܿ۫;->ۡ(I)D
+
+    move-result-wide v5
+
+    mul-double v3, v3, v5
+
+    add-double/2addr v3, v1
+
+    iget p1, p1, Ll/ۗܿ۫;->ۡ:F
+
+    iget v0, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    div-float/2addr p1, v0
+
+    float-to-double v0, p1
+
+    sub-double/2addr v3, v0
+
+    iput-wide v3, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    :cond_49
+    :goto_49
+    invoke-direct {p0}, Ll/᩶ܿ۫;->ܿ()V
+
+    return-void
+.end method
+
+.method private ֫(Ll/ᩴܿ۫;)V
+    .registers 6
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->᩹:Ljava/lang/Object;
+
+    iget v1, p1, Ll/ᩴܿ۫;->ۙ:I
+
+    iget-wide v2, p1, Ll/ᩴܿ۫;->ܶ:J
+
+    invoke-interface {v0, v1, v2, v3}, Ll/᩷ܿ۫;->֫(IJ)V
+
+    iget-object p1, p1, Ll/ᩴܿ۫;->᩵:Ll/֫ۨ۫;
+
+    if-eqz p1, :cond_10
+
+    invoke-interface {p1}, Ll/֫ۨ۫;->close()V
+
+    :cond_10
+    return-void
+.end method
+
+.method public static synthetic ֫(Ll/᩶ܿ۫;)V
+    .registers 1
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->۬()V
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֫(Ll/᩶ܿ۫;FF)V
+    .registers 3
+
+    invoke-direct {p0, p1, p2}, Ll/᩶ܿ۫;->֫(FF)V
+
+    return-void
+.end method
+
+.method public static ֫(Ll/᩶ܿ۫;FFF)V
+    .registers 9
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    if-nez v0, :cond_5
+
+    return-void
+
+    :cond_5
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Ll/᩶ܿ۫;->ܽ:Z
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Ll/᩶ܿ۫;->ۡ֫:Landroid/os/Bundle;
+
+    const/high16 v0, 0x40a00000    # 5.0f
+
+    invoke-static {v0, p1}, Ljava/lang/Math;->min(FF)F
+
+    move-result p1
+
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    invoke-static {v0, p1}, Ljava/lang/Math;->max(FF)F
+
+    move-result p1
+
+    iget-wide v0, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    iget v2, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    div-float v3, p3, v2
+
+    float-to-double v3, v3
+
+    add-double/2addr v0, v3
+
+    iget v3, p0, Ll/᩶ܿ۫;->۬֫:F
+
+    sub-float v3, p2, v3
+
+    mul-float v3, v3, p1
+
+    div-float/2addr v3, v2
+
+    sub-float/2addr p2, v3
+
+    iput p2, p0, Ll/᩶ܿ۫;->۬֫:F
+
+    iput p1, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    div-float/2addr p3, p1
+
+    float-to-double p1, p3
+
+    sub-double/2addr v0, p1
+
+    iput-wide v0, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->۬()V
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֫(Ll/᩶ܿ۫;Landroid/animation/ValueAnimator;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/᩶ܿ۫;->ۖ֫:Landroid/animation/ValueAnimator;
+
+    return-void
+.end method
+
+.method public static bridge synthetic ۖ(Ll/᩶ܿ۫;)D
+    .registers 3
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->ۨ()D
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public static bridge synthetic ۙ(Ll/᩶ܿ۫;)Z
+    .registers 1
+
+    iget-boolean p0, p0, Ll/᩶ܿ۫;->ᩳ:Z
+
+    return p0
+.end method
+
+.method public static bridge synthetic ۟(Ll/᩶ܿ۫;)Ll/ᩳܿ۫;
+    .registers 1
+
+    iget-object p0, p0, Ll/᩶ܿ۫;->ۤ:Ll/ᩳܿ۫;
+
+    return-object p0
+.end method
+
+.method private ۟(I)V
+    .registers 11
+
+    if-ltz p1, :cond_32
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    invoke-virtual {v0}, Ll/᩺ܿ۫;->֫()I
+
+    move-result v0
+
+    if-ge p1, v0, :cond_32
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->֫֫:Landroid/util/SparseArray;
+
+    invoke-virtual {v0, p1}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_13
+
+    goto :goto_32
+
+    :cond_13
+    new-instance v1, Ll/ᩴܿ۫;
+
+    iget-object v2, p0, Ll/᩶ܿ۫;->᩹:Ljava/lang/Object;
+
+    invoke-interface {v2, p1}, Ll/᩷ܿ۫;->getItemId(I)J
+
+    move-result-wide v3
+
+    iget-wide v5, p0, Ll/᩶ܿ۫;->ܳ:J
+
+    const-wide/16 v7, 0x1
+
+    add-long v6, v5, v7
+
+    iput-wide v6, p0, Ll/᩶ܿ۫;->ܳ:J
+
+    move-object v2, v1
+
+    move v5, p1
+
+    invoke-direct/range {v2 .. v7}, Ll/ᩴܿ۫;-><init>(JIJ)V
+
+    invoke-virtual {v0, p1, v1}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->᩹:Ljava/lang/Object;
+
+    iget-wide v1, v1, Ll/ᩴܿ۫;->ܶ:J
+
+    invoke-interface {v0, p0, p1, v1, v2}, Ll/᩷ܿ۫;->֫(Ll/ܳܿ۫;IJ)V
+
+    :cond_32
+    :goto_32
+    return-void
+.end method
+
+.method public static bridge synthetic ۡ(Ll/᩶ܿ۫;)Ll/᩺ܿ۫;
+    .registers 1
+
+    iget-object p0, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic ۢ(Ll/᩶ܿ۫;)F
+    .registers 1
+
+    iget p0, p0, Ll/᩶ܿ۫;->۬֫:F
+
+    return p0
+.end method
+
+.method private ۢ()V
+    .registers 3
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ܿ֫:Landroid/widget/OverScroller;
+
+    const/4 v1, 0x1
+
+    invoke-virtual {v0, v1}, Landroid/widget/OverScroller;->forceFinished(Z)V
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ۖ֫:Landroid/animation/ValueAnimator;
+
+    if-eqz v0, :cond_10
+
+    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->cancel()V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Ll/᩶ܿ۫;->ۖ֫:Landroid/animation/ValueAnimator;
+
+    :cond_10
+    return-void
+.end method
+
+.method private ۨ()D
+    .registers 8
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    const-wide/16 v1, 0x0
+
+    if-nez v0, :cond_7
+
+    return-wide v1
+
+    :cond_7
+    const/4 v3, 0x0
+
+    invoke-virtual {v0, v3}, Ll/᩺ܿ۫;->ۡ(I)D
+
+    move-result-wide v3
+
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    iget v5, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    div-float/2addr v0, v5
+
+    float-to-double v5, v0
+
+    sub-double/2addr v3, v5
+
+    const-wide/high16 v5, 0x4000000000000000L    # 2.0
+
+    div-double/2addr v3, v5
+
+    invoke-static {v1, v2, v3, v4}, Ljava/lang/Math;->min(DD)D
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public static bridge synthetic ۨ(Ll/᩶ܿ۫;)Landroid/widget/OverScroller;
+    .registers 1
+
+    iget-object p0, p0, Ll/᩶ܿ۫;->ܿ֫:Landroid/widget/OverScroller;
+
+    return-object p0
+.end method
+
+.method private ۫()D
+    .registers 12
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    const-wide/16 v1, 0x0
+
+    if-nez v0, :cond_7
+
+    return-wide v1
+
+    :cond_7
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    iget v3, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    div-float/2addr v0, v3
+
+    float-to-double v3, v0
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->ۨ()D
+
+    move-result-wide v5
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    invoke-virtual {v0}, Ll/᩺ܿ۫;->֨()D
+
+    move-result-wide v7
+
+    sub-double/2addr v7, v3
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    invoke-virtual {v0}, Ll/᩺ܿ۫;->֫()I
+
+    move-result v9
+
+    add-int/lit8 v9, v9, -0x1
+
+    invoke-virtual {v0, v9}, Ll/᩺ܿ۫;->ۡ(I)D
+
+    move-result-wide v9
+
+    sub-double/2addr v3, v9
+
+    const-wide/high16 v9, 0x4000000000000000L    # 2.0
+
+    div-double/2addr v3, v9
+
+    invoke-static {v1, v2, v3, v4}, Ljava/lang/Math;->max(DD)D
+
+    move-result-wide v0
+
+    add-double/2addr v0, v7
+
+    invoke-static {v5, v6, v0, v1}, Ljava/lang/Math;->max(DD)D
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public static bridge synthetic ۫(Ll/᩶ܿ۫;)D
+    .registers 3
+
+    iget-wide v0, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    return-wide v0
+.end method
+
+.method public static bridge synthetic ۬(Ll/᩶ܿ۫;)F
+    .registers 1
+
+    iget p0, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    return p0
+.end method
+
+.method private ۬()V
+    .registers 13
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->֫֫:Landroid/util/SparseArray;
+
+    iget-object v1, p0, Ll/᩶ܿ۫;->᩹:Ljava/lang/Object;
+
+    if-eqz v1, :cond_d1
+
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+
+    move-result v1
+
+    if-lez v1, :cond_d1
+
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    move-result v1
+
+    if-lez v1, :cond_d1
+
+    iget-boolean v1, p0, Ll/᩶ܿ۫;->ܰ֫:Z
+
+    if-eqz v1, :cond_18
+
+    goto/16 :goto_d1
+
+    :cond_18
+    const/4 v1, 0x1
+
+    iput-boolean v1, p0, Ll/᩶ܿ۫;->ܰ֫:Z
+
+    const/4 v2, 0x0
+
+    :try_start_1c
+    invoke-direct {p0}, Ll/᩶ܿ۫;->ܿ()V
+
+    iget-object v3, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    iget-wide v4, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    invoke-virtual {v3, v4, v5}, Ll/᩺ܿ۫;->֫(D)I
+
+    move-result v3
+
+    iget-object v4, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    iget-wide v5, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    move-result v7
+
+    int-to-float v7, v7
+
+    iget v8, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    div-float/2addr v7, v8
+
+    float-to-double v7, v7
+
+    add-double/2addr v5, v7
+
+    invoke-virtual {v4, v5, v6}, Ll/᩺ܿ۫;->֫(D)I
+
+    move-result v4
+
+    iget-object v5, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    invoke-virtual {v5}, Ll/᩺ܿ۫;->֨()D
+
+    move-result-wide v5
+
+    const-wide v7, 0x3f50624dd2f1a9fcL    # 0.001
+
+    sub-double/2addr v5, v7
+
+    iget-wide v7, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    move-result v9
+
+    int-to-float v9, v9
+
+    iget v10, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    const/high16 v11, 0x40000000    # 2.0f
+
+    mul-float v10, v10, v11
+
+    div-float/2addr v9, v10
+
+    float-to-double v9, v9
+
+    add-double/2addr v7, v9
+
+    invoke-static {v5, v6, v7, v8}, Ljava/lang/Math;->min(DD)D
+
+    move-result-wide v5
+
+    iget-object v7, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    invoke-virtual {v7, v5, v6}, Ll/᩺ܿ۫;->֫(D)I
+
+    move-result v7
+
+    iget-boolean v8, p0, Ll/᩶ܿ۫;->ܽ:Z
+
+    if-nez v8, :cond_8c
+
+    iget-object v8, p0, Ll/᩶ܿ۫;->ۡ֫:Landroid/os/Bundle;
+
+    if-nez v8, :cond_8c
+
+    iget-object v8, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    invoke-virtual {v8, v7}, Ll/᩺ܿ۫;->᩵(I)D
+
+    move-result-wide v8
+
+    iget-object v10, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    invoke-virtual {v10, v7}, Ll/᩺ܿ۫;->ۡ(I)D
+
+    move-result-wide v10
+
+    add-double/2addr v8, v10
+
+    cmpg-double v10, v5, v8
+
+    if-gtz v10, :cond_8c
+
+    iget v5, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    if-eq v7, v5, :cond_8c
+
+    iput v7, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    iget-object v5, p0, Ll/᩶ܿ۫;->᩹:Ljava/lang/Object;
+
+    invoke-interface {v5, v7}, Ll/᩷ܿ۫;->onPageSelected(I)V
+
+    iget-object v5, p0, Ll/᩶ܿ۫;->ۤ:Ll/ᩳܿ۫;
+
+    if-eqz v5, :cond_8c
+
+    iget v6, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    invoke-interface {v5, v6}, Ll/ᩳܿ۫;->֫(I)V
+
+    :cond_8c
+    invoke-virtual {v0}, Landroid/util/SparseArray;->size()I
+
+    move-result v5
+
+    sub-int/2addr v5, v1
+
+    :goto_91
+    if-ltz v5, :cond_ac
+
+    invoke-virtual {v0, v5}, Landroid/util/SparseArray;->valueAt(I)Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, Ll/ᩴܿ۫;
+
+    iget v7, v6, Ll/ᩴܿ۫;->ۙ:I
+
+    add-int/lit8 v8, v3, -0x1
+
+    if-lt v7, v8, :cond_a3
+
+    add-int/lit8 v8, v4, 0x1
+
+    if-le v7, v8, :cond_a9
+
+    :cond_a3
+    invoke-virtual {v0, v5}, Landroid/util/SparseArray;->removeAt(I)V
+
+    invoke-direct {p0, v6}, Ll/᩶ܿ۫;->֫(Ll/ᩴܿ۫;)V
+
+    :cond_a9
+    add-int/lit8 v5, v5, -0x1
+
+    goto :goto_91
+
+    :cond_ac
+    iget v0, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    invoke-direct {p0, v0}, Ll/᩶ܿ۫;->۟(I)V
+
+    move v0, v3
+
+    :goto_b2
+    if-gt v0, v4, :cond_ba
+
+    invoke-direct {p0, v0}, Ll/᩶ܿ۫;->۟(I)V
+
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_b2
+
+    :cond_ba
+    sub-int/2addr v3, v1
+
+    invoke-direct {p0, v3}, Ll/᩶ܿ۫;->۟(I)V
+
+    add-int/2addr v4, v1
+
+    invoke-direct {p0, v4}, Ll/᩶ܿ۫;->۟(I)V
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->᩹:Ljava/lang/Object;
+
+    invoke-interface {v0}, Ll/᩷ܿ۫;->֫()V
+
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    :try_end_ca
+    .catchall {:try_start_1c .. :try_end_ca} :catchall_cd
+
+    iput-boolean v2, p0, Ll/᩶ܿ۫;->ܰ֫:Z
+
+    return-void
+
+    :catchall_cd
+    move-exception v0
+
+    iput-boolean v2, p0, Ll/᩶ܿ۫;->ܰ֫:Z
+
+    throw v0
+
+    :cond_d1
+    :goto_d1
+    return-void
+.end method
+
+.method public static bridge synthetic ܰ(Ll/᩶ܿ۫;)V
+    .registers 2
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Ll/᩶ܿ۫;->ۘ:I
+
+    return-void
+.end method
+
+.method public static bridge synthetic ܶ(Ll/᩶ܿ۫;)Ll/ܿۨ۫;
+    .registers 1
+
+    iget-object p0, p0, Ll/᩶ܿ۫;->۟֫:Ll/ܿۨ۫;
+
+    return-object p0
+.end method
+
+.method private ܶ()V
+    .registers 7
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ۡ֫:Landroid/os/Bundle;
+
+    if-eqz v0, :cond_a9
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    if-eqz v0, :cond_a9
+
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+
+    move-result v0
+
+    if-lez v0, :cond_a9
+
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    move-result v0
+
+    if-lez v0, :cond_a9
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    iget v1, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    invoke-virtual {v0, v1}, Ll/᩺ܿ۫;->۟(I)Z
+
+    move-result v0
+
+    if-nez v0, :cond_20
+
+    goto/16 :goto_a9
+
+    :cond_20
+    iget-object v0, p0, Ll/᩶ܿ۫;->ۡ֫:Landroid/os/Bundle;
+
+    iget-object v1, p0, Ll/᩶ܿ۫;->֫֫:Landroid/util/SparseArray;
+
+    iget v2, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    invoke-virtual {v1, v2}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/ᩴܿ۫;
+
+    const-string v2, "width"
+
+    invoke-virtual {v0, v2}, Landroid/os/BaseBundle;->getInt(Ljava/lang/String;)I
+
+    move-result v2
+
+    iget-object v3, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    iget v4, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    invoke-virtual {v3, v4}, Ll/᩺ܿ۫;->ܶ(I)I
+
+    move-result v3
+
+    if-ne v2, v3, :cond_a6
+
+    const-string v2, "height"
+
+    invoke-virtual {v0, v2}, Landroid/os/BaseBundle;->getInt(Ljava/lang/String;)I
+
+    move-result v2
+
+    iget-object v3, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    iget v4, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    invoke-virtual {v3, v4}, Ll/᩺ܿ۫;->֫(I)I
+
+    move-result v3
+
+    if-ne v2, v3, :cond_a6
+
+    if-eqz v1, :cond_a6
+
+    iget-object v2, v1, Ll/ᩴܿ۫;->᩵:Ll/֫ۨ۫;
+
+    if-eqz v2, :cond_a6
+
+    const-string v2, "orientation"
+
+    invoke-virtual {v0, v2}, Landroid/os/BaseBundle;->getInt(Ljava/lang/String;)I
+
+    move-result v2
+
+    iget-object v1, v1, Ll/ᩴܿ۫;->᩵:Ll/֫ۨ۫;
+
+    invoke-interface {v1}, Ll/֫ۨ۫;->֫()I
+
+    move-result v1
+
+    if-eq v2, v1, :cond_61
+
+    goto :goto_a6
+
+    :cond_61
+    const/4 v1, 0x0
+
+    iput-boolean v1, p0, Ll/᩶ܿ۫;->ܽ:Z
+
+    const-string v1, "zoom"
+
+    invoke-virtual {v0, v1}, Landroid/os/Bundle;->getFloat(Ljava/lang/String;)F
+
+    move-result v1
+
+    iput v1, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+
+    move-result v1
+
+    int-to-float v1, v1
+
+    const/high16 v2, 0x40000000    # 2.0f
+
+    div-float/2addr v1, v2
+
+    const-string v2, "centerX"
+
+    invoke-virtual {v0, v2}, Landroid/os/Bundle;->getFloat(Ljava/lang/String;)F
+
+    move-result v2
+
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+
+    move-result v3
+
+    int-to-float v3, v3
+
+    mul-float v2, v2, v3
+
+    iget v3, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    mul-float v2, v2, v3
+
+    sub-float/2addr v1, v2
+
+    iput v1, p0, Ll/᩶ܿ۫;->۬֫:F
+
+    new-instance v1, Ll/ۗܿ۫;
+
+    iget v2, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    const-string v3, "fraction"
+
+    invoke-virtual {v0, v3}, Landroid/os/BaseBundle;->getDouble(Ljava/lang/String;)D
+
+    move-result-wide v3
+
+    const-string v5, "screenY"
+
+    invoke-virtual {v0, v5}, Landroid/os/Bundle;->getFloat(Ljava/lang/String;)F
+
+    move-result v0
+
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    move-result v5
+
+    int-to-float v5, v5
+
+    mul-float v0, v0, v5
+
+    invoke-direct {v1, v2, v3, v4, v0}, Ll/ۗܿ۫;-><init>(IDF)V
+
+    invoke-direct {p0, v1}, Ll/᩶ܿ۫;->֫(Ll/ۗܿ۫;)V
+
+    return-void
+
+    :cond_a6
+    :goto_a6
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Ll/᩶ܿ۫;->ۡ֫:Landroid/os/Bundle;
+
+    :cond_a9
+    :goto_a9
+    return-void
+.end method
+
+.method public static bridge synthetic ܿ(Ll/᩶ܿ۫;)Landroid/view/ScaleGestureDetector;
+    .registers 1
+
+    iget-object p0, p0, Ll/᩶ܿ۫;->᩵֫:Landroid/view/ScaleGestureDetector;
+
+    return-object p0
+.end method
+
+.method private ܿ()V
+    .registers 7
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->ۨ()D
+
+    move-result-wide v0
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->۫()D
+
+    move-result-wide v2
+
+    iget-wide v4, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    invoke-static {v2, v3, v4, v5}, Ljava/lang/Math;->min(DD)D
+
+    move-result-wide v2
+
+    invoke-static {v0, v1, v2, v3}, Ljava/lang/Math;->max(DD)D
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    const/high16 v1, 0x3f800000    # 1.0f
+
+    iget v2, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    sub-float/2addr v1, v2
+
+    mul-float v1, v1, v0
+
+    const/4 v0, 0x0
+
+    iget v2, p0, Ll/᩶ܿ۫;->۬֫:F
+
+    invoke-static {v0, v2}, Ljava/lang/Math;->min(FF)F
+
+    move-result v0
+
+    invoke-static {v1, v0}, Ljava/lang/Math;->max(FF)F
+
+    move-result v0
+
+    iput v0, p0, Ll/᩶ܿ۫;->۬֫:F
+
+    return-void
+.end method
+
+.method public static bridge synthetic ᩵(Ll/᩶ܿ۫;)Landroid/util/SparseArray;
+    .registers 1
+
+    iget-object p0, p0, Ll/᩶ܿ۫;->֫֫:Landroid/util/SparseArray;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic ᩸(Ll/᩶ܿ۫;)D
+    .registers 3
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->۫()D
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public static bridge synthetic ᩻(Ll/᩶ܿ۫;)V
+    .registers 2
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Ll/᩶ܿ۫;->۠:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final computeScroll()V
+    .registers 5
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ܿ֫:Landroid/widget/OverScroller;
+
+    invoke-virtual {v0}, Landroid/widget/OverScroller;->computeScrollOffset()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2a
+
+    invoke-virtual {v0}, Landroid/widget/OverScroller;->getCurrX()I
+
+    move-result v1
+
+    iget v2, p0, Ll/᩶ܿ۫;->ۘ:I
+
+    sub-int/2addr v1, v2
+
+    int-to-float v1, v1
+
+    iget v2, p0, Ll/᩶ܿ۫;->۠:I
+
+    invoke-virtual {v0}, Landroid/widget/OverScroller;->getCurrY()I
+
+    move-result v3
+
+    sub-int/2addr v2, v3
+
+    int-to-float v2, v2
+
+    invoke-direct {p0, v1, v2}, Ll/᩶ܿ۫;->֫(FF)V
+
+    invoke-virtual {v0}, Landroid/widget/OverScroller;->getCurrX()I
+
+    move-result v1
+
+    iput v1, p0, Ll/᩶ܿ۫;->ۘ:I
+
+    invoke-virtual {v0}, Landroid/widget/OverScroller;->getCurrY()I
+
+    move-result v0
+
+    iput v0, p0, Ll/᩶ܿ۫;->۠:I
+
+    invoke-virtual {p0}, Landroid/view/View;->postInvalidateOnAnimation()V
+
+    :cond_2a
+    return-void
+.end method
+
+.method public final onDetachedFromWindow()V
+    .registers 3
+
+    invoke-virtual {p0}, Ll/᩶ܿ۫;->֫()V
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->᩷:Landroid/os/Handler;
+
+    iget-object v1, p0, Ll/᩶ܿ۫;->֡֫:Ll/ۚܿ۫;
+
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+
+    invoke-super {p0}, Landroid/view/View;->onDetachedFromWindow()V
+
+    return-void
+.end method
+
+.method public final onDraw(Landroid/graphics/Canvas;)V
+    .registers 19
+
+    move-object/from16 v0, p0
+
+    move-object/from16 v1, p1
+
+    iget v2, v0, Ll/᩶ܿ۫;->ۗ:I
+
+    invoke-virtual {v1, v2}, Landroid/graphics/Canvas;->drawColor(I)V
+
+    iget-object v2, v0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    if-nez v2, :cond_f
+
+    goto/16 :goto_183
+
+    :cond_f
+    iget v2, v0, Ll/᩶ܿ۫;->ۗ:I
+
+    const/4 v3, -0x1
+
+    if-ne v2, v3, :cond_18
+
+    const v2, -0xbbbbbc
+
+    goto :goto_1b
+
+    :cond_18
+    const v2, -0x333334
+
+    :goto_1b
+    iget-object v3, v0, Ll/᩶ܿ۫;->۫֫:Landroid/graphics/Paint;
+
+    invoke-virtual {v3, v2}, Landroid/graphics/Paint;->setColor(I)V
+
+    const/4 v2, 0x0
+
+    :goto_21
+    iget-object v4, v0, Ll/᩶ܿ۫;->֫֫:Landroid/util/SparseArray;
+
+    invoke-virtual {v4}, Landroid/util/SparseArray;->size()I
+
+    move-result v5
+
+    if-ge v2, v5, :cond_183
+
+    invoke-virtual {v4, v2}, Landroid/util/SparseArray;->valueAt(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ll/ᩴܿ۫;
+
+    iget-object v5, v0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    iget v6, v4, Ll/ᩴܿ۫;->ۙ:I
+
+    invoke-virtual {v5, v6}, Ll/᩺ܿ۫;->᩵(I)D
+
+    move-result-wide v7
+
+    iget-wide v9, v0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    sub-double/2addr v7, v9
+
+    iget v5, v0, Ll/᩶ܿ۫;->᩸֫:F
+
+    float-to-double v9, v5
+
+    mul-double v7, v7, v9
+
+    double-to-float v5, v7
+
+    iget-object v7, v0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    invoke-virtual {v7, v6}, Ll/᩺ܿ۫;->ۡ(I)D
+
+    move-result-wide v7
+
+    iget v9, v0, Ll/᩶ܿ۫;->᩸֫:F
+
+    float-to-double v9, v9
+
+    mul-double v7, v7, v9
+
+    double-to-float v7, v7
+
+    add-float/2addr v7, v5
+
+    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+
+    move-result v8
+
+    int-to-float v8, v8
+
+    const/4 v9, 0x0
+
+    cmpg-float v8, v5, v8
+
+    if-gez v8, :cond_5d
+
+    cmpl-float v8, v7, v9
+
+    if-lez v8, :cond_5d
+
+    const/4 v8, 0x1
+
+    goto :goto_5e
+
+    :cond_5d
+    const/4 v8, 0x0
+
+    :goto_5e
+    iget-object v10, v4, Ll/ᩴܿ۫;->᩵:Ll/֫ۨ۫;
+
+    const/high16 v11, 0x40000000    # 2.0f
+
+    if-nez v10, :cond_9e
+
+    if-eqz v8, :cond_98
+
+    iget-object v10, v0, Ll/᩶ܿ۫;->᩹:Ljava/lang/Object;
+
+    invoke-interface {v10, v6}, Ll/᩷ܿ۫;->֫(I)Z
+
+    move-result v10
+
+    if-nez v10, :cond_98
+
+    iget-boolean v10, v4, Ll/ᩴܿ۫;->֫:Z
+
+    if-eqz v10, :cond_75
+
+    iget v4, v4, Ll/ᩴܿ۫;->֨:I
+
+    goto :goto_78
+
+    :cond_75
+    const v4, 0x7f12057b
+
+    :goto_78
+    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v10
+
+    invoke-virtual {v10, v4}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+
+    move-result v10
+
+    int-to-float v10, v10
+
+    div-float/2addr v10, v11
+
+    invoke-static {v9, v5}, Ljava/lang/Math;->max(FF)F
+
+    move-result v9
+
+    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+
+    move-result v12
+
+    int-to-float v12, v12
+
+    invoke-static {v12, v7}, Ljava/lang/Math;->min(FF)F
+
+    move-result v12
+
+    add-float/2addr v12, v9
+
+    div-float/2addr v12, v11
+
+    invoke-virtual {v1, v4, v10, v12, v3}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    :cond_98
+    const/high16 v4, 0x40000000    # 2.0f
+
+    move-object/from16 v16, v3
+
+    goto/16 :goto_136
+
+    :cond_9e
+    iget-object v10, v0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    invoke-virtual {v10, v6}, Ll/᩺ܿ۫;->ۙ(I)D
+
+    move-result-wide v12
+
+    double-to-float v10, v12
+
+    iget v12, v0, Ll/᩶ܿ۫;->᩸֫:F
+
+    mul-float v10, v10, v12
+
+    iget v12, v0, Ll/᩶ܿ۫;->۬֫:F
+
+    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+
+    move-result v13
+
+    int-to-float v13, v13
+
+    iget v14, v0, Ll/᩶ܿ۫;->᩸֫:F
+
+    mul-float v13, v13, v14
+
+    iget-object v14, v0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    invoke-virtual {v14, v6}, Ll/᩺ܿ۫;->ܶ(I)I
+
+    move-result v14
+
+    int-to-float v14, v14
+
+    mul-float v14, v14, v10
+
+    sub-float/2addr v13, v14
+
+    div-float/2addr v13, v11
+
+    add-float/2addr v13, v12
+
+    iget-object v11, v0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    invoke-virtual {v11, v6}, Ll/᩺ܿ۫;->֨(I)D
+
+    move-result-wide v14
+
+    double-to-float v11, v14
+
+    iget v14, v0, Ll/᩶ܿ۫;->᩸֫:F
+
+    mul-float v11, v11, v14
+
+    add-float/2addr v11, v5
+
+    iget-object v14, v0, Ll/᩶ܿ۫;->ۢ֫:Landroid/graphics/Matrix;
+
+    invoke-virtual {v14, v13, v11}, Landroid/graphics/Matrix;->setTranslate(FF)V
+
+    invoke-virtual {v14, v10, v10}, Landroid/graphics/Matrix;->preScale(FF)Z
+
+    iget-object v11, v4, Ll/ᩴܿ۫;->۟:Landroid/graphics/Matrix;
+
+    invoke-virtual {v14, v11}, Landroid/graphics/Matrix;->preConcat(Landroid/graphics/Matrix;)Z
+
+    iget-object v11, v0, Ll/᩶ܿ۫;->᩻֫:Landroid/graphics/RectF;
+
+    invoke-virtual {v11}, Landroid/graphics/RectF;->setEmpty()V
+
+    if-eqz v8, :cond_104
+
+    iget-object v13, v0, Ll/᩶ܿ۫;->ۧ:Landroid/graphics/Matrix;
+
+    invoke-virtual {v14, v13}, Landroid/graphics/Matrix;->invert(Landroid/graphics/Matrix;)Z
+
+    move-result v15
+
+    if-eqz v15, :cond_104
+
+    invoke-static {v9, v5}, Ljava/lang/Math;->max(FF)F
+
+    move-result v9
+
+    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+
+    move-result v15
+
+    int-to-float v15, v15
+
+    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+
+    move-result v12
+
+    int-to-float v12, v12
+
+    invoke-static {v12, v7}, Ljava/lang/Math;->min(FF)F
+
+    move-result v12
+
+    move-object/from16 v16, v3
+
+    const/4 v3, 0x0
+
+    invoke-virtual {v11, v3, v9, v15, v12}, Landroid/graphics/RectF;->set(FFFF)V
+
+    invoke-virtual {v13, v11}, Landroid/graphics/Matrix;->mapRect(Landroid/graphics/RectF;)Z
+
+    goto :goto_107
+
+    :cond_104
+    move-object/from16 v16, v3
+
+    const/4 v3, 0x0
+
+    :goto_107
+    iget-object v9, v4, Ll/ᩴܿ۫;->᩵:Ll/֫ۨ۫;
+
+    invoke-interface {v9, v11, v10, v8}, Ll/֫ۨ۫;->֫(Landroid/graphics/RectF;FZ)V
+
+    if-eqz v8, :cond_134
+
+    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
+
+    move-result v9
+
+    invoke-static {v3, v5}, Ljava/lang/Math;->max(FF)F
+
+    move-result v10
+
+    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+
+    move-result v11
+
+    int-to-float v11, v11
+
+    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+
+    move-result v12
+
+    int-to-float v12, v12
+
+    invoke-static {v12, v7}, Ljava/lang/Math;->min(FF)F
+
+    move-result v12
+
+    invoke-virtual {v1, v3, v10, v11, v12}, Landroid/graphics/Canvas;->clipRect(FFFF)Z
+
+    invoke-virtual {v1, v14}, Landroid/graphics/Canvas;->concat(Landroid/graphics/Matrix;)V
+
+    iget-object v3, v4, Ll/ᩴܿ۫;->᩵:Ll/֫ۨ۫;
+
+    iget-object v4, v0, Ll/᩶ܿ۫;->֨֫:Landroid/graphics/Paint;
+
+    invoke-interface {v3, v1, v4}, Ll/֫ۨ۫;->֫(Landroid/graphics/Canvas;Landroid/graphics/Paint;)V
+
+    invoke-virtual {v1, v9}, Landroid/graphics/Canvas;->restoreToCount(I)V
+
+    :cond_134
+    const/high16 v4, 0x40000000    # 2.0f
+
+    :goto_136
+    if-eqz v8, :cond_17d
+
+    iget-object v3, v0, Ll/᩶ܿ۫;->᩹:Ljava/lang/Object;
+
+    invoke-interface {v3, v6}, Ll/᩷ܿ۫;->֫(I)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_17d
+
+    iget v3, v0, Ll/᩶ܿ۫;->ۙ֫:I
+
+    const/4 v6, 0x1
+
+    if-le v3, v6, :cond_146
+
+    goto :goto_17d
+
+    :cond_146
+    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
+
+    move-result v3
+
+    const/4 v6, 0x0
+
+    invoke-static {v6, v5}, Ljava/lang/Math;->max(FF)F
+
+    move-result v8
+
+    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+
+    move-result v9
+
+    int-to-float v9, v9
+
+    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+
+    move-result v10
+
+    int-to-float v10, v10
+
+    invoke-static {v10, v7}, Ljava/lang/Math;->min(FF)F
+
+    move-result v10
+
+    invoke-virtual {v1, v6, v8, v9, v10}, Landroid/graphics/Canvas;->clipRect(FFFF)Z
+
+    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+
+    move-result v8
+
+    int-to-float v8, v8
+
+    div-float/2addr v8, v4
+
+    invoke-static {v6, v5}, Ljava/lang/Math;->max(FF)F
+
+    move-result v5
+
+    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+
+    move-result v6
+
+    int-to-float v6, v6
+
+    invoke-static {v6, v7}, Ljava/lang/Math;->min(FF)F
+
+    move-result v6
+
+    add-float/2addr v6, v5
+
+    div-float/2addr v6, v4
+
+    iget-object v4, v0, Ll/᩶ܿ۫;->۟֫:Ll/ܿۨ۫;
+
+    invoke-virtual {v4, v1, v8, v6}, Ll/ܿۨ۫;->֫(Landroid/graphics/Canvas;FF)V
+
+    invoke-virtual {v1, v3}, Landroid/graphics/Canvas;->restoreToCount(I)V
+
+    :cond_17d
+    :goto_17d
+    add-int/lit8 v2, v2, 0x1
+
+    move-object/from16 v3, v16
+
+    goto/16 :goto_21
+
+    :cond_183
+    :goto_183
+    return-void
+.end method
+
+.method public final onInitializeAccessibilityNodeInfo(Landroid/view/accessibility/AccessibilityNodeInfo;)V
+    .registers 7
+
+    invoke-super {p0, p1}, Landroid/view/View;->onInitializeAccessibilityNodeInfo(Landroid/view/accessibility/AccessibilityNodeInfo;)V
+
+    const/4 v0, 0x1
+
+    invoke-virtual {p1, v0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setScrollable(Z)V
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->᩹:Ljava/lang/Object;
+
+    if-eqz v0, :cond_2a
+
+    iget v1, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    if-ltz v1, :cond_2a
+
+    invoke-interface {v0, v1}, Ll/᩷ܿ۫;->֫(I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2a
+
+    new-instance v0, Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
+
+    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v1
+
+    const v2, 0x7f120858
+
+    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    const/16 v2, 0x10
+
+    invoke-direct {v0, v2, v1}, Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;-><init>(ILjava/lang/CharSequence;)V
+
+    invoke-virtual {p1, v0}, Landroid/view/accessibility/AccessibilityNodeInfo;->addAction(Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;)V
+
+    :cond_2a
+    iget-wide v0, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->ۨ()D
+
+    move-result-wide v2
+
+    cmpl-double v4, v0, v2
+
+    if-lez v4, :cond_39
+
+    const/16 v0, 0x2000
+
+    invoke-virtual {p1, v0}, Landroid/view/accessibility/AccessibilityNodeInfo;->addAction(I)V
+
+    :cond_39
+    iget-wide v0, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->۫()D
+
+    move-result-wide v2
+
+    cmpg-double v4, v0, v2
+
+    if-gez v4, :cond_48
+
+    const/16 v0, 0x1000
+
+    invoke-virtual {p1, v0}, Landroid/view/accessibility/AccessibilityNodeInfo;->addAction(I)V
+
+    :cond_48
+    return-void
+.end method
+
+.method public final onKeyDown(ILandroid/view/KeyEvent;)Z
+    .registers 5
+
+    const/16 v0, 0x14
+
+    const/4 v1, 0x0
+
+    if-eq p1, v0, :cond_1f
+
+    const/16 v0, 0x5d
+
+    if-ne p1, v0, :cond_a
+
+    goto :goto_1f
+
+    :cond_a
+    const/16 v0, 0x13
+
+    if-eq p1, v0, :cond_18
+
+    const/16 v0, 0x5c
+
+    if-ne p1, v0, :cond_13
+
+    goto :goto_18
+
+    :cond_13
+    invoke-super {p0, p1, p2}, Landroid/view/View;->onKeyDown(ILandroid/view/KeyEvent;)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_18
+    :goto_18
+    const/16 p1, 0x2000
+
+    invoke-virtual {p0, p1, v1}, Ll/᩶ܿ۫;->performAccessibilityAction(ILandroid/os/Bundle;)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_1f
+    :goto_1f
+    const/16 p1, 0x1000
+
+    invoke-virtual {p0, p1, v1}, Ll/᩶ܿ۫;->performAccessibilityAction(ILandroid/os/Bundle;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final onSizeChanged(IIII)V
+    .registers 11
+
+    invoke-super {p0, p1, p2, p3, p4}, Landroid/view/View;->onSizeChanged(IIII)V
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    if-nez v0, :cond_8
+
+    return-void
+
+    :cond_8
+    const/4 v0, 0x0
+
+    const/high16 v1, 0x40000000    # 2.0f
+
+    if-lez p3, :cond_16
+
+    if-lez p4, :cond_16
+
+    int-to-float v2, p4
+
+    div-float/2addr v2, v1
+
+    invoke-direct {p0, v2}, Ll/᩶ܿ۫;->֫(F)Ll/ۗܿ۫;
+
+    move-result-object v2
+
+    goto :goto_1f
+
+    :cond_16
+    new-instance v2, Ll/ۗܿ۫;
+
+    iget v3, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    const-wide/16 v4, 0x0
+
+    invoke-direct {v2, v3, v4, v5, v0}, Ll/ۗܿ۫;-><init>(IDF)V
+
+    :goto_1f
+    invoke-virtual {p0}, Ll/᩶ܿ۫;->֫()V
+
+    if-lez p3, :cond_30
+
+    int-to-float p3, p3
+
+    div-float v3, p3, v1
+
+    iget v4, p0, Ll/᩶ܿ۫;->۬֫:F
+
+    sub-float/2addr v3, v4
+
+    iget v4, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    mul-float p3, p3, v4
+
+    div-float/2addr v3, p3
+
+    goto :goto_32
+
+    :cond_30
+    const/high16 v3, 0x3f000000    # 0.5f
+
+    :goto_32
+    iget-object p3, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v4
+
+    iget v4, v4, Landroid/util/DisplayMetrics;->density:F
+
+    invoke-virtual {p3, p1, v4, p2}, Ll/᩺ܿ۫;->֫(IFI)V
+
+    int-to-float p1, p1
+
+    div-float p3, p1, v1
+
+    mul-float v3, v3, p1
+
+    iget p1, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    mul-float v3, v3, p1
+
+    sub-float/2addr p3, v3
+
+    iput p3, p0, Ll/᩶ܿ۫;->۬֫:F
+
+    new-instance p1, Ll/ۗܿ۫;
+
+    iget p3, v2, Ll/ۗܿ۫;->֨:I
+
+    iget-wide v2, v2, Ll/ۗܿ۫;->֫:D
+
+    if-lez p4, :cond_58
+
+    int-to-float p2, p2
+
+    div-float v0, p2, v1
+
+    :cond_58
+    invoke-direct {p1, p3, v2, v3, v0}, Ll/ۗܿ۫;-><init>(IDF)V
+
+    invoke-direct {p0, p1}, Ll/᩶ܿ۫;->֫(Ll/ۗܿ۫;)V
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->ܶ()V
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->۬()V
+
+    return-void
+.end method
+
+.method public final onTouchEvent(Landroid/view/MotionEvent;)Z
+    .registers 9
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->᩹:Ljava/lang/Object;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_6
+
+    return v1
+
+    :cond_6
+    iget v0, p0, Ll/᩶ܿ۫;->ۙ֫:I
+
+    const/4 v2, 0x1
+
+    if-le v0, v2, :cond_d
+
+    const/4 v0, 0x1
+
+    goto :goto_e
+
+    :cond_d
+    const/4 v0, 0x0
+
+    :goto_e
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionMasked()I
+
+    move-result v3
+
+    const/4 v4, 0x3
+
+    if-eq v3, v2, :cond_24
+
+    if-ne v3, v4, :cond_18
+
+    goto :goto_24
+
+    :cond_18
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getPointerCount()I
+
+    move-result v5
+
+    const/4 v6, 0x6
+
+    if-ne v3, v6, :cond_21
+
+    const/4 v6, 0x1
+
+    goto :goto_22
+
+    :cond_21
+    const/4 v6, 0x0
+
+    :goto_22
+    sub-int/2addr v5, v6
+
+    goto :goto_25
+
+    :cond_24
+    :goto_24
+    const/4 v5, 0x0
+
+    :goto_25
+    iput v5, p0, Ll/᩶ܿ۫;->ۙ֫:I
+
+    if-nez v3, :cond_3d
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->ۢ()V
+
+    iput-boolean v2, p0, Ll/᩶ܿ۫;->ۨ֫:Z
+
+    iput-boolean v1, p0, Ll/᩶ܿ۫;->ᩳ:Z
+
+    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v5
+
+    if-eqz v5, :cond_3d
+
+    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v5
+
+    invoke-interface {v5, v2}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
+
+    :cond_3d
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getPointerCount()I
+
+    move-result v5
+
+    if-le v5, v2, :cond_48
+
+    iput-boolean v2, p0, Ll/᩶ܿ۫;->ᩳ:Z
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->ۢ()V
+
+    :cond_48
+    iget-object v5, p0, Ll/᩶ܿ۫;->᩵֫:Landroid/view/ScaleGestureDetector;
+
+    invoke-virtual {v5, p1}, Landroid/view/ScaleGestureDetector;->onTouchEvent(Landroid/view/MotionEvent;)Z
+
+    iget-object v5, p0, Ll/᩶ܿ۫;->᩶:Landroid/view/GestureDetector;
+
+    invoke-virtual {v5, p1}, Landroid/view/GestureDetector;->onTouchEvent(Landroid/view/MotionEvent;)Z
+
+    if-eq v3, v2, :cond_56
+
+    if-ne v3, v4, :cond_6d
+
+    :cond_56
+    iput-boolean v1, p0, Ll/᩶ܿ۫;->ۨ֫:Z
+
+    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_65
+
+    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object p1
+
+    invoke-interface {p1, v1}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
+
+    :cond_65
+    if-ne v3, v4, :cond_6a
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->ۢ()V
+
+    :cond_6a
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    :cond_6d
+    iget p1, p0, Ll/᩶ܿ۫;->ۙ֫:I
+
+    if-le p1, v2, :cond_72
+
+    const/4 v1, 0x1
+
+    :cond_72
+    if-eq v0, v1, :cond_77
+
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    :cond_77
+    return v2
+.end method
+
+.method public final onWindowFocusChanged(Z)V
+    .registers 2
+
+    invoke-super {p0, p1}, Landroid/view/View;->onWindowFocusChanged(Z)V
+
+    if-nez p1, :cond_8
+
+    invoke-virtual {p0}, Ll/᩶ܿ۫;->֫()V
+
+    :cond_8
+    return-void
+.end method
+
+.method public final performAccessibilityAction(ILandroid/os/Bundle;)Z
+    .registers 5
+
+    const/16 v0, 0x1000
+
+    if-eq p1, v0, :cond_e
+
+    const/16 v1, 0x2000
+
+    if-ne p1, v1, :cond_9
+
+    goto :goto_e
+
+    :cond_9
+    invoke-super {p0, p1, p2}, Landroid/view/View;->performAccessibilityAction(ILandroid/os/Bundle;)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_e
+    :goto_e
+    invoke-direct {p0}, Ll/᩶ܿ۫;->ۢ()V
+
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    move-result p2
+
+    int-to-float p2, p2
+
+    const v1, 0x3f4ccccd    # 0.8f
+
+    mul-float p2, p2, v1
+
+    const/4 v1, 0x1
+
+    if-ne p1, v0, :cond_20
+
+    const/4 p1, -0x1
+
+    goto :goto_21
+
+    :cond_20
+    const/4 p1, 0x1
+
+    :goto_21
+    int-to-float p1, p1
+
+    mul-float p2, p2, p1
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1, p2}, Ll/᩶ܿ۫;->֫(FF)V
+
+    return v1
+.end method
+
+.method public final performClick()Z
+    .registers 3
+
+    invoke-super {p0}, Landroid/view/View;->performClick()Z
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ۤ:Ll/ᩳܿ۫;
+
+    if-eqz v0, :cond_22
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->᩹:Ljava/lang/Object;
+
+    if-eqz v0, :cond_1d
+
+    iget v1, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    if-ltz v1, :cond_1d
+
+    invoke-interface {v0, v1}, Ll/᩷ܿ۫;->֫(I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1d
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ۤ:Ll/ᩳܿ۫;
+
+    iget v1, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    invoke-interface {v0, v1}, Ll/ᩳܿ۫;->֨(I)V
+
+    goto :goto_22
+
+    :cond_1d
+    iget-object v0, p0, Ll/᩶ܿ۫;->ۤ:Ll/ᩳܿ۫;
+
+    invoke-interface {v0}, Ll/ᩳܿ۫;->֫()V
+
+    :cond_22
+    :goto_22
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final ֨()I
+    .registers 2
+
+    iget v0, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    return v0
+.end method
+
+.method public final ֨(I)Z
+    .registers 5
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->֫֫:Landroid/util/SparseArray;
+
+    invoke-virtual {v0, p1}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/ᩴܿ۫;
+
+    if-eqz v1, :cond_1d
+
+    iget-object v2, p0, Ll/᩶ܿ۫;->᩹:Ljava/lang/Object;
+
+    if-nez v2, :cond_f
+
+    goto :goto_1d
+
+    :cond_f
+    invoke-direct {p0, v1}, Ll/᩶ܿ۫;->֫(Ll/ᩴܿ۫;)V
+
+    invoke-virtual {v0, p1}, Landroid/util/SparseArray;->remove(I)V
+
+    invoke-direct {p0, p1}, Ll/᩶ܿ۫;->۟(I)V
+
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_1d
+    :goto_1d
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final ֫()V
+    .registers 10
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->ۢ()V
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Ll/᩶ܿ۫;->ۨ֫:Z
+
+    iput v0, p0, Ll/᩶ܿ۫;->ۙ֫:I
+
+    const/4 v7, 0x0
+
+    const/4 v8, 0x0
+
+    const-wide/16 v1, 0x0
+
+    const-wide/16 v3, 0x0
+
+    const/4 v5, 0x3
+
+    const/4 v6, 0x0
+
+    invoke-static/range {v1 .. v8}, Landroid/view/MotionEvent;->obtain(JJIFFI)Landroid/view/MotionEvent;
+
+    move-result-object v1
+
+    iget-object v2, p0, Ll/᩶ܿ۫;->᩶:Landroid/view/GestureDetector;
+
+    invoke-virtual {v2, v1}, Landroid/view/GestureDetector;->onTouchEvent(Landroid/view/MotionEvent;)Z
+
+    iget-object v2, p0, Ll/᩶ܿ۫;->᩵֫:Landroid/view/ScaleGestureDetector;
+
+    invoke-virtual {v2, v1}, Landroid/view/ScaleGestureDetector;->onTouchEvent(Landroid/view/MotionEvent;)Z
+
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->recycle()V
+
+    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_2e
+
+    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v1
+
+    invoke-interface {v1, v0}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
+
+    :cond_2e
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    return-void
+.end method
+
+.method public final ֫(IIJ)V
+    .registers 10
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->֫֫:Landroid/util/SparseArray;
+
+    invoke-virtual {v0, p1}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ᩴܿ۫;
+
+    iget-object v1, p0, Ll/᩶ܿ۫;->᩹:Ljava/lang/Object;
+
+    if-eqz v1, :cond_2f
+
+    if-eqz v0, :cond_2f
+
+    iget-wide v2, v0, Ll/ᩴܿ۫;->ܶ:J
+
+    cmp-long v4, v2, p3
+
+    if-nez v4, :cond_2f
+
+    iget p3, v0, Ll/ᩴܿ۫;->ۙ:I
+
+    invoke-interface {v1, p3}, Ll/᩷ܿ۫;->getItemId(I)J
+
+    move-result-wide p3
+
+    iget-wide v1, v0, Ll/ᩴܿ۫;->ۡ:J
+
+    cmp-long v3, p3, v1
+
+    if-nez v3, :cond_2f
+
+    const/4 p3, 0x1
+
+    iput-boolean p3, v0, Ll/ᩴܿ۫;->֫:Z
+
+    iput p2, v0, Ll/ᩴܿ۫;->֨:I
+
+    iget p2, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    if-ne p1, p2, :cond_2c
+
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Ll/᩶ܿ۫;->ۡ֫:Landroid/os/Bundle;
+
+    :cond_2c
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    :cond_2f
+    return-void
+.end method
+
+.method public final ֫(Ll/ᩳܿ۫;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/᩶ܿ۫;->ۤ:Ll/ᩳܿ۫;
+
+    return-void
+.end method
+
+.method public final ֫(Ll/᩷ܿ۫;I)V
+    .registers 7
+
+    invoke-interface {p1}, Ll/᩷ܿ۫;->getCount()I
+
+    move-result v0
+
+    if-lez v0, :cond_4e
+
+    if-ltz p2, :cond_4e
+
+    invoke-interface {p1}, Ll/᩷ܿ۫;->getCount()I
+
+    move-result v0
+
+    if-ge p2, v0, :cond_4e
+
+    invoke-virtual {p0}, Ll/᩶ܿ۫;->ۙ()V
+
+    iput-object p1, p0, Ll/᩶ܿ۫;->᩹:Ljava/lang/Object;
+
+    new-instance v0, Ll/᩺ܿ۫;
+
+    invoke-interface {p1}, Ll/᩷ܿ۫;->getCount()I
+
+    move-result v1
+
+    invoke-direct {v0, v1}, Ll/᩺ܿ۫;-><init>(I)V
+
+    iput-object v0, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+
+    move-result v1
+
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    move-result v2
+
+    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v3
+
+    iget v3, v3, Landroid/util/DisplayMetrics;->density:F
+
+    invoke-virtual {v0, v1, v3, v2}, Ll/᩺ܿ۫;->֫(IFI)V
+
+    iput p2, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/᩶ܿ۫;->ܽ:Z
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    invoke-virtual {v0, p2}, Ll/᩺ܿ۫;->᩵(I)D
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    iget p2, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    invoke-interface {p1, p2}, Ll/᩷ܿ۫;->onPageSelected(I)V
+
+    iget p1, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    invoke-direct {p0, p1}, Ll/᩶ܿ۫;->۟(I)V
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->۬()V
+
+    return-void
+
+    :cond_4e
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string p2, "Invalid gallery position"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֫(I)Z
+    .registers 8
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    if-eqz v0, :cond_2d
+
+    invoke-virtual {v0, p1}, Ll/᩺ܿ۫;->᩵(I)D
+
+    move-result-wide v0
+
+    iget-wide v2, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    move-result v4
+
+    int-to-float v4, v4
+
+    iget v5, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    div-float/2addr v4, v5
+
+    float-to-double v4, v4
+
+    add-double/2addr v2, v4
+
+    cmpg-double v4, v0, v2
+
+    if-gez v4, :cond_2d
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    invoke-virtual {v0, p1}, Ll/᩺ܿ۫;->᩵(I)D
+
+    move-result-wide v0
+
+    iget-object v2, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    invoke-virtual {v2, p1}, Ll/᩺ܿ۫;->ۡ(I)D
+
+    move-result-wide v2
+
+    add-double/2addr v0, v2
+
+    iget-wide v2, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    cmpl-double p1, v0, v2
+
+    if-lez p1, :cond_2d
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_2d
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final ֫(IJLl/֫ۨ۫;)Z
+    .registers 15
+
+    invoke-interface {p4}, Ll/֫ۨ۫;->getWidth()I
+
+    move-result v0
+
+    if-lez v0, :cond_d4
+
+    invoke-interface {p4}, Ll/֫ۨ۫;->getHeight()I
+
+    move-result v0
+
+    if-lez v0, :cond_d4
+
+    invoke-interface {p4}, Ll/֫ۨ۫;->֫()I
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    if-lt v0, v1, :cond_d4
+
+    invoke-interface {p4}, Ll/֫ۨ۫;->֫()I
+
+    move-result v0
+
+    const/16 v2, 0x8
+
+    if-gt v0, v2, :cond_d4
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->֫֫:Landroid/util/SparseArray;
+
+    invoke-virtual {v0, p1}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ᩴܿ۫;
+
+    iget-object v2, p0, Ll/᩶ܿ۫;->᩹:Ljava/lang/Object;
+
+    const/4 v3, 0x0
+
+    if-eqz v2, :cond_d0
+
+    if-eqz v0, :cond_d0
+
+    iget-wide v4, v0, Ll/ᩴܿ۫;->ܶ:J
+
+    cmp-long v6, v4, p2
+
+    if-nez v6, :cond_d0
+
+    iget p2, v0, Ll/ᩴܿ۫;->ۙ:I
+
+    invoke-interface {v2, p2}, Ll/᩷ܿ۫;->getItemId(I)J
+
+    move-result-wide p2
+
+    iget-wide v4, v0, Ll/ᩴܿ۫;->ۡ:J
+
+    cmp-long v2, p2, v4
+
+    if-nez v2, :cond_d0
+
+    const/4 p2, 0x0
+
+    invoke-direct {p0, p2}, Ll/᩶ܿ۫;->֫(F)Ll/ۗܿ۫;
+
+    move-result-object p2
+
+    iget-wide v4, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->ۨ()D
+
+    move-result-wide v6
+
+    cmpl-double p3, v4, v6
+
+    if-nez p3, :cond_4d
+
+    const/4 p3, 0x1
+
+    goto :goto_4e
+
+    :cond_4d
+    const/4 p3, 0x0
+
+    :goto_4e
+    iget-wide v4, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->۫()D
+
+    move-result-wide v6
+
+    cmpl-double v2, v4, v6
+
+    if-nez v2, :cond_5a
+
+    const/4 v2, 0x1
+
+    goto :goto_5b
+
+    :cond_5a
+    const/4 v2, 0x0
+
+    :goto_5b
+    iget-object v4, v0, Ll/ᩴܿ۫;->᩵:Ll/֫ۨ۫;
+
+    iget-object v5, v0, Ll/ᩴܿ۫;->ܿ:[F
+
+    iput-object p4, v0, Ll/ᩴܿ۫;->᩵:Ll/֫ۨ۫;
+
+    iput-boolean v3, v0, Ll/ᩴܿ۫;->֫:Z
+
+    iget-object v3, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    invoke-interface {p4}, Ll/֫ۨ۫;->getWidth()I
+
+    move-result v6
+
+    invoke-interface {p4}, Ll/֫ۨ۫;->getHeight()I
+
+    move-result v7
+
+    invoke-interface {p4}, Ll/֫ۨ۫;->֫()I
+
+    move-result v8
+
+    invoke-static {v6, v7, v8}, Ll/ۧܺܰ;->ۡ(III)I
+
+    move-result v6
+
+    invoke-interface {p4}, Ll/֫ۨ۫;->getWidth()I
+
+    move-result v7
+
+    invoke-interface {p4}, Ll/֫ۨ۫;->getHeight()I
+
+    move-result v8
+
+    invoke-interface {p4}, Ll/֫ۨ۫;->֫()I
+
+    move-result v9
+
+    invoke-static {v7, v8, v9}, Ll/ۧܺܰ;->֨(III)I
+
+    move-result v7
+
+    invoke-virtual {v3, p1, v6, v7}, Ll/᩺ܿ۫;->֫(III)V
+
+    invoke-interface {p4}, Ll/֫ۨ۫;->getWidth()I
+
+    move-result p1
+
+    invoke-interface {p4}, Ll/֫ۨ۫;->getHeight()I
+
+    move-result v3
+
+    invoke-interface {p4}, Ll/֫ۨ۫;->֫()I
+
+    move-result v6
+
+    invoke-static {p1, v3, v6, v5}, Ll/ۧܺܰ;->֫(III[F)V
+
+    iget-object p1, v0, Ll/ᩴܿ۫;->۟:Landroid/graphics/Matrix;
+
+    invoke-virtual {p1, v5}, Landroid/graphics/Matrix;->setValues([F)V
+
+    if-eqz v4, :cond_a3
+
+    if-eq v4, p4, :cond_a3
+
+    invoke-interface {v4}, Ll/֫ۨ۫;->close()V
+
+    :cond_a3
+    invoke-direct {p0, p2}, Ll/᩶ܿ۫;->֫(Ll/ۗܿ۫;)V
+
+    iget-boolean p1, p0, Ll/᩶ܿ۫;->ܽ:Z
+
+    if-nez p1, :cond_bf
+
+    iget-object p1, p0, Ll/᩶ܿ۫;->ۡ֫:Landroid/os/Bundle;
+
+    if-nez p1, :cond_bf
+
+    if-eqz p3, :cond_b7
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->ۨ()D
+
+    move-result-wide p1
+
+    iput-wide p1, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    goto :goto_bf
+
+    :cond_b7
+    if-eqz v2, :cond_bf
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->۫()D
+
+    move-result-wide p1
+
+    iput-wide p1, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    :cond_bf
+    :goto_bf
+    invoke-direct {p0}, Ll/᩶ܿ۫;->ܶ()V
+
+    iget-object p1, p0, Ll/᩶ܿ۫;->᩷:Landroid/os/Handler;
+
+    iget-object p2, p0, Ll/᩶ܿ۫;->֡֫:Ll/ۚܿ۫;
+
+    invoke-virtual {p1, p2}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+
+    invoke-virtual {p1, p2}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    return v1
+
+    :cond_d0
+    invoke-interface {p4}, Ll/֫ۨ۫;->close()V
+
+    return v3
+
+    :cond_d4
+    invoke-interface {p4}, Ll/֫ۨ۫;->close()V
+
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string p2, "Invalid gallery renderer geometry"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֫(Landroid/os/Bundle;)Z
+    .registers 10
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Ll/᩶ܿ۫;->ۡ֫:Landroid/os/Bundle;
+
+    if-eqz p1, :cond_64
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->᩹:Ljava/lang/Object;
+
+    if-eqz v0, :cond_64
+
+    const-string v0, "continuous"
+
+    invoke-virtual {p1, v0}, Landroid/os/Bundle;->getBoolean(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_12
+
+    goto :goto_64
+
+    :cond_12
+    const-string v0, "fraction"
+
+    const-wide/high16 v1, 0x7ff8000000000000L    # Double.NaN
+
+    invoke-virtual {p1, v0, v1, v2}, Landroid/os/BaseBundle;->getDouble(Ljava/lang/String;D)D
+
+    move-result-wide v0
+
+    const-string v2, "zoom"
+
+    const/high16 v3, 0x7fc00000    # Float.NaN
+
+    invoke-virtual {p1, v2, v3}, Landroid/os/Bundle;->getFloat(Ljava/lang/String;F)F
+
+    move-result v2
+
+    const-string v4, "centerX"
+
+    invoke-virtual {p1, v4, v3}, Landroid/os/Bundle;->getFloat(Ljava/lang/String;F)F
+
+    move-result v4
+
+    const-string v5, "screenY"
+
+    invoke-virtual {p1, v5, v3}, Landroid/os/Bundle;->getFloat(Ljava/lang/String;F)F
+
+    move-result v3
+
+    const-wide/16 v5, 0x0
+
+    cmpl-double v7, v0, v5
+
+    if-ltz v7, :cond_64
+
+    const-wide/high16 v5, 0x3ff0000000000000L    # 1.0
+
+    cmpg-double v7, v0, v5
+
+    if-gtz v7, :cond_64
+
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    cmpl-float v1, v2, v0
+
+    if-ltz v1, :cond_64
+
+    const/high16 v1, 0x40a00000    # 5.0f
+
+    cmpg-float v1, v2, v1
+
+    if-gtz v1, :cond_64
+
+    const/4 v1, 0x0
+
+    cmpl-float v2, v4, v1
+
+    if-ltz v2, :cond_64
+
+    cmpg-float v2, v4, v0
+
+    if-gtz v2, :cond_64
+
+    cmpl-float v1, v3, v1
+
+    if-ltz v1, :cond_64
+
+    cmpg-float v0, v3, v0
+
+    if-lez v0, :cond_58
+
+    goto :goto_64
+
+    :cond_58
+    new-instance v0, Landroid/os/Bundle;
+
+    invoke-direct {v0, p1}, Landroid/os/Bundle;-><init>(Landroid/os/Bundle;)V
+
+    iput-object v0, p0, Ll/᩶ܿ۫;->ۡ֫:Landroid/os/Bundle;
+
+    invoke-direct {p0}, Ll/᩶ܿ۫;->ܶ()V
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_64
+    :goto_64
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final ۙ()V
+    .registers 5
+
+    invoke-virtual {p0}, Ll/᩶ܿ۫;->֫()V
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->᩷:Landroid/os/Handler;
+
+    iget-object v1, p0, Ll/᩶ܿ۫;->֡֫:Ll/ۚܿ۫;
+
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->᩹:Ljava/lang/Object;
+
+    const/4 v1, 0x0
+
+    iget-object v2, p0, Ll/᩶ܿ۫;->֫֫:Landroid/util/SparseArray;
+
+    if-eqz v0, :cond_24
+
+    const/4 v0, 0x0
+
+    :goto_12
+    invoke-virtual {v2}, Landroid/util/SparseArray;->size()I
+
+    move-result v3
+
+    if-ge v0, v3, :cond_24
+
+    invoke-virtual {v2, v0}, Landroid/util/SparseArray;->valueAt(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ll/ᩴܿ۫;
+
+    invoke-direct {p0, v3}, Ll/᩶ܿ۫;->֫(Ll/ᩴܿ۫;)V
+
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_12
+
+    :cond_24
+    invoke-virtual {v2}, Landroid/util/SparseArray;->clear()V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Ll/᩶ܿ۫;->᩹:Ljava/lang/Object;
+
+    iput-object v0, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    const/4 v2, -0x1
+
+    iput v2, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    iput-boolean v1, p0, Ll/᩶ܿ۫;->ܽ:Z
+
+    iput-object v0, p0, Ll/᩶ܿ۫;->ۡ֫:Landroid/os/Bundle;
+
+    const-wide/16 v0, 0x0
+
+    iput-wide v0, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    iput v0, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Ll/᩶ܿ۫;->۬֫:F
+
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    return-void
+.end method
+
+.method public final ۟()Z
+    .registers 2
+
+    iget-boolean v0, p0, Ll/᩶ܿ۫;->ۨ֫:Z
+
+    return v0
+.end method
+
+.method public final ۡ(I)V
+    .registers 2
+
+    iput p1, p0, Ll/᩶ܿ۫;->ۗ:I
+
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    return-void
+.end method
+
+.method public final ۡ()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ܿ֫:Landroid/widget/OverScroller;
+
+    invoke-virtual {v0}, Landroid/widget/OverScroller;->isFinished()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_15
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ۖ֫:Landroid/animation/ValueAnimator;
+
+    if-eqz v0, :cond_13
+
+    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->isRunning()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_13
+
+    goto :goto_15
+
+    :cond_13
+    const/4 v0, 0x0
+
+    return v0
+
+    :cond_15
+    :goto_15
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final ᩵()Landroid/os/Bundle;
+    .registers 11
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ۡ֫:Landroid/os/Bundle;
+
+    if-eqz v0, :cond_c
+
+    new-instance v0, Landroid/os/Bundle;
+
+    iget-object v1, p0, Ll/᩶ܿ۫;->ۡ֫:Landroid/os/Bundle;
+
+    invoke-direct {v0, v1}, Landroid/os/Bundle;-><init>(Landroid/os/Bundle;)V
+
+    return-object v0
+
+    :cond_c
+    iget-object v0, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    if-eqz v0, :cond_e3
+
+    iget v0, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    if-ltz v0, :cond_e3
+
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+
+    move-result v0
+
+    if-eqz v0, :cond_e3
+
+    iget-object v0, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    iget v1, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    invoke-virtual {v0, v1}, Ll/᩺ܿ۫;->۟(I)Z
+
+    move-result v0
+
+    if-nez v0, :cond_26
+
+    goto/16 :goto_e3
+
+    :cond_26
+    new-instance v0, Landroid/os/Bundle;
+
+    invoke-direct {v0}, Landroid/os/Bundle;-><init>()V
+
+    const-string v1, "continuous"
+
+    const/4 v2, 0x1
+
+    invoke-virtual {v0, v1, v2}, Landroid/os/Bundle;->putBoolean(Ljava/lang/String;Z)V
+
+    iget-wide v1, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    move-result v3
+
+    int-to-float v3, v3
+
+    iget v4, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    const/high16 v5, 0x40000000    # 2.0f
+
+    mul-float v4, v4, v5
+
+    div-float/2addr v3, v4
+
+    float-to-double v3, v3
+
+    add-double/2addr v1, v3
+
+    iget-object v3, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    iget v4, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    invoke-virtual {v3, v4}, Ll/᩺ܿ۫;->᩵(I)D
+
+    move-result-wide v3
+
+    iget-object v6, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    iget v7, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    invoke-virtual {v6, v7}, Ll/᩺ܿ۫;->᩵(I)D
+
+    move-result-wide v6
+
+    iget-object v8, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    iget v9, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    invoke-virtual {v8, v9}, Ll/᩺ܿ۫;->ۡ(I)D
+
+    move-result-wide v8
+
+    add-double/2addr v6, v8
+
+    invoke-static {v6, v7, v1, v2}, Ljava/lang/Math;->min(DD)D
+
+    move-result-wide v1
+
+    invoke-static {v3, v4, v1, v2}, Ljava/lang/Math;->max(DD)D
+
+    move-result-wide v1
+
+    iget-object v3, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    iget v4, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    invoke-virtual {v3, v4}, Ll/᩺ܿ۫;->᩵(I)D
+
+    move-result-wide v3
+
+    sub-double v3, v1, v3
+
+    iget-object v6, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    iget v7, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    invoke-virtual {v6, v7}, Ll/᩺ܿ۫;->ۡ(I)D
+
+    move-result-wide v6
+
+    div-double/2addr v3, v6
+
+    const-string v6, "fraction"
+
+    invoke-virtual {v0, v6, v3, v4}, Landroid/os/BaseBundle;->putDouble(Ljava/lang/String;D)V
+
+    iget-wide v3, p0, Ll/᩶ܿ۫;->ܶ֫:D
+
+    sub-double/2addr v1, v3
+
+    iget v3, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    float-to-double v3, v3
+
+    mul-double v1, v1, v3
+
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    move-result v3
+
+    int-to-double v3, v3
+
+    div-double/2addr v1, v3
+
+    double-to-float v1, v1
+
+    const-string v2, "screenY"
+
+    invoke-virtual {v0, v2, v1}, Landroid/os/Bundle;->putFloat(Ljava/lang/String;F)V
+
+    iget-object v1, p0, Ll/᩶ܿ۫;->֫֫:Landroid/util/SparseArray;
+
+    iget v2, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    invoke-virtual {v1, v2}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/ᩴܿ۫;
+
+    if-eqz v1, :cond_a3
+
+    iget-object v1, v1, Ll/ᩴܿ۫;->᩵:Ll/֫ۨ۫;
+
+    if-eqz v1, :cond_a3
+
+    invoke-interface {v1}, Ll/֫ۨ۫;->֫()I
+
+    move-result v1
+
+    goto :goto_a4
+
+    :cond_a3
+    const/4 v1, 0x0
+
+    :goto_a4
+    const-string v2, "orientation"
+
+    invoke-virtual {v0, v2, v1}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
+
+    const-string v1, "zoom"
+
+    iget v2, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    invoke-virtual {v0, v1, v2}, Landroid/os/Bundle;->putFloat(Ljava/lang/String;F)V
+
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+
+    move-result v1
+
+    int-to-float v1, v1
+
+    div-float/2addr v1, v5
+
+    iget v2, p0, Ll/᩶ܿ۫;->۬֫:F
+
+    sub-float/2addr v1, v2
+
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+
+    move-result v2
+
+    int-to-float v2, v2
+
+    iget v3, p0, Ll/᩶ܿ۫;->᩸֫:F
+
+    mul-float v2, v2, v3
+
+    div-float/2addr v1, v2
+
+    const-string v2, "centerX"
+
+    invoke-virtual {v0, v2, v1}, Landroid/os/Bundle;->putFloat(Ljava/lang/String;F)V
+
+    iget-object v1, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    iget v2, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    invoke-virtual {v1, v2}, Ll/᩺ܿ۫;->ܶ(I)I
+
+    move-result v1
+
+    const-string v2, "width"
+
+    invoke-virtual {v0, v2, v1}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
+
+    iget-object v1, p0, Ll/᩶ܿ۫;->ܺ:Ll/᩺ܿ۫;
+
+    iget v2, p0, Ll/᩶ܿ۫;->ᩴ:I
+
+    invoke-virtual {v1, v2}, Ll/᩺ܿ۫;->֫(I)I
+
+    move-result v1
+
+    const-string v2, "height"
+
+    invoke-virtual {v0, v2, v1}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
+
+    return-object v0
+
+    :cond_e3
+    :goto_e3
+    const/4 v0, 0x0
+
+    return-object v0
+.end method

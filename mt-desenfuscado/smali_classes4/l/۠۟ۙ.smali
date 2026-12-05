@@ -1,0 +1,320 @@
+.class public final Ll/۠۟ۙ;
+.super Ll/ۤ۠۬;
+.source "35OM"
+
+
+# instance fields
+.field public final ֨:Z
+
+.field public final ֫:I
+
+.field public final ۙ:Z
+
+.field public final ۟:Ll/ܿܿ۬;
+
+.field public final ۡ:Z
+
+
+# direct methods
+.method public constructor <init>(Ll/ܿܿ۬;ZIZZ)V
+    .registers 6
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/۠۟ۙ;->۟:Ll/ܿܿ۬;
+
+    iput-boolean p2, p0, Ll/۠۟ۙ;->ۡ:Z
+
+    iput p3, p0, Ll/۠۟ۙ;->֫:I
+
+    iput-boolean p4, p0, Ll/۠۟ۙ;->ۙ:Z
+
+    iput-boolean p5, p0, Ll/۠۟ۙ;->֨:Z
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֨(Ll/۠۟ۙ;)Z
+    .registers 1
+
+    iget-boolean p0, p0, Ll/۠۟ۙ;->֨:Z
+
+    return p0
+.end method
+
+.method public static bridge synthetic ֫(Ll/۠۟ۙ;)I
+    .registers 1
+
+    iget p0, p0, Ll/۠۟ۙ;->֫:I
+
+    return p0
+.end method
+
+.method public static bridge synthetic ۙ(Ll/۠۟ۙ;)Z
+    .registers 1
+
+    iget-boolean p0, p0, Ll/۠۟ۙ;->ۙ:Z
+
+    return p0
+.end method
+
+.method public static bridge synthetic ۟(Ll/۠۟ۙ;)Ll/ܿܿ۬;
+    .registers 1
+
+    iget-object p0, p0, Ll/۠۟ۙ;->۟:Ll/ܿܿ۬;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic ۡ(Ll/۠۟ۙ;)Z
+    .registers 1
+
+    iget-boolean p0, p0, Ll/۠۟ۙ;->ۡ:Z
+
+    return p0
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 4
+
+    instance-of v0, p1, Ll/۠۟ۙ;
+
+    if-eqz v0, :cond_2a
+
+    check-cast p1, Ll/۠۟ۙ;
+
+    iget-boolean v0, p0, Ll/۠۟ۙ;->ۡ:Z
+
+    iget-boolean v1, p1, Ll/۠۟ۙ;->ۡ:Z
+
+    if-ne v0, v1, :cond_2a
+
+    iget-boolean v0, p0, Ll/۠۟ۙ;->ۙ:Z
+
+    iget-boolean v1, p1, Ll/۠۟ۙ;->ۙ:Z
+
+    if-ne v0, v1, :cond_2a
+
+    iget-boolean v0, p0, Ll/۠۟ۙ;->֨:Z
+
+    iget-boolean v1, p1, Ll/۠۟ۙ;->֨:Z
+
+    if-ne v0, v1, :cond_2a
+
+    iget v0, p0, Ll/۠۟ۙ;->֫:I
+
+    iget v1, p1, Ll/۠۟ۙ;->֫:I
+
+    if-ne v0, v1, :cond_2a
+
+    iget-object v0, p0, Ll/۠۟ۙ;->۟:Ll/ܿܿ۬;
+
+    iget-object p1, p1, Ll/۠۟ۙ;->۟:Ll/ܿܿ۬;
+
+    invoke-static {v0, p1}, Ll/֡ܿ᩸;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_2a
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_2a
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final hashCode()I
+    .registers 4
+
+    iget-boolean v0, p0, Ll/۠۟ۙ;->ۡ:Z
+
+    const/16 v1, 0x4d5
+
+    if-eqz v0, :cond_9
+
+    const/16 v0, 0x4cf
+
+    goto :goto_b
+
+    :cond_9
+    const/16 v0, 0x4d5
+
+    :goto_b
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-boolean v2, p0, Ll/۠۟ۙ;->ۙ:Z
+
+    if-eqz v2, :cond_14
+
+    const/16 v2, 0x4cf
+
+    goto :goto_16
+
+    :cond_14
+    const/16 v2, 0x4d5
+
+    :goto_16
+    add-int/2addr v0, v2
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-boolean v2, p0, Ll/۠۟ۙ;->֨:Z
+
+    if-eqz v2, :cond_1f
+
+    const/16 v1, 0x4cf
+
+    :cond_1f
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget v1, p0, Ll/۠۟ۙ;->֫:I
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-object v1, p0, Ll/۠۟ۙ;->۟:Ll/ܿܿ۬;
+
+    invoke-static {v1}, Ll/֡ܿ᩸;->hashCode(Ljava/lang/Object;)I
+
+    move-result v1
+
+    add-int/2addr v1, v0
+
+    return v1
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 8
+
+    iget-boolean v0, p0, Ll/۠۟ۙ;->ۡ:Z
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    iget v1, p0, Ll/۠۟ۙ;->֫:I
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    iget-boolean v2, p0, Ll/۠۟ۙ;->ۙ:Z
+
+    invoke-static {v2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v2
+
+    iget-boolean v3, p0, Ll/۠۟ۙ;->֨:Z
+
+    invoke-static {v3}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v3
+
+    const/4 v4, 0x5
+
+    new-array v4, v4, [Ljava/lang/Object;
+
+    const/4 v5, 0x0
+
+    iget-object v6, p0, Ll/۠۟ۙ;->۟:Ll/ܿܿ۬;
+
+    aput-object v6, v4, v5
+
+    const/4 v6, 0x1
+
+    aput-object v0, v4, v6
+
+    const/4 v0, 0x2
+
+    aput-object v1, v4, v0
+
+    const/4 v0, 0x3
+
+    aput-object v2, v4, v0
+
+    const/4 v0, 0x4
+
+    aput-object v3, v4, v0
+
+    const-string v0, "painter;keepWord;arrowWidth;startArrow;endArrow"
+
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
+
+    move-result v1
+
+    if-nez v1, :cond_37
+
+    new-array v0, v5, [Ljava/lang/String;
+
+    goto :goto_3d
+
+    :cond_37
+    const-string v1, ";"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v0
+
+    :goto_3d
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "["
+
+    const-class v3, Ll/۠۟ۙ;
+
+    invoke-static {v3, v1, v2}, Lorg/bouncycastle/asn1/bc/ExternalValue$$ExternalSyntheticOutline0;->m(Ljava/lang/Class;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+
+    :goto_49
+    array-length v2, v0
+
+    if-ge v5, v2, :cond_67
+
+    aget-object v2, v0, v5
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "="
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    aget-object v2, v4, v5
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    array-length v2, v0
+
+    sub-int/2addr v2, v6
+
+    if-eq v5, v2, :cond_64
+
+    const-string v2, ", "
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :cond_64
+    add-int/lit8 v5, v5, 0x1
+
+    goto :goto_49
+
+    :cond_67
+    const-string v0, "]"
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

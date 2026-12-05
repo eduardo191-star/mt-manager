@@ -1,0 +1,108 @@
+.class public final synthetic Ll/ۤۙۙ;
+.super Ljava/lang/Object;
+.source "W18B"
+
+# interfaces
+.implements Ljava/util/function/Predicate;
+
+
+# instance fields
+.field public final synthetic ᩹:I
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .registers 2
+
+    iput p1, p0, Ll/ۤۙۙ;->᩹:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public synthetic and(Ljava/util/function/Predicate;)Ljava/util/function/Predicate;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۧۨ᩸;->$default$and(Ljava/util/function/Predicate;Ljava/util/function/Predicate;)Ljava/util/function/Predicate;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public synthetic negate()Ljava/util/function/Predicate;
+    .registers 2
+
+    iget v0, p0, Ll/ۤۙۙ;->᩹:I
+
+    packed-switch v0, :pswitch_data_10
+
+    invoke-static {p0}, Ll/ۧۨ᩸;->$default$negate(Ljava/util/function/Predicate;)Ljava/util/function/Predicate;
+
+    move-result-object v0
+
+    return-object v0
+
+    :pswitch_a
+    invoke-static {p0}, Ll/ۧۨ᩸;->$default$negate(Ljava/util/function/Predicate;)Ljava/util/function/Predicate;
+
+    move-result-object v0
+
+    return-object v0
+
+    nop
+
+    :pswitch_data_10
+    .packed-switch 0x0
+        :pswitch_a
+    .end packed-switch
+.end method
+
+.method public synthetic or(Ljava/util/function/Predicate;)Ljava/util/function/Predicate;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۧۨ᩸;->$default$or(Ljava/util/function/Predicate;Ljava/util/function/Predicate;)Ljava/util/function/Predicate;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final test(Ljava/lang/Object;)Z
+    .registers 3
+
+    iget v0, p0, Ll/ۤۙۙ;->᩹:I
+
+    packed-switch v0, :pswitch_data_18
+
+    check-cast p1, Ljava/lang/String;
+
+    const-string v0, "java.lang.Throwable"
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    xor-int/lit8 p1, p1, 0x1
+
+    return p1
+
+    :pswitch_10
+    check-cast p1, Ll/ۤ᩷᩺;
+
+    invoke-virtual {p1}, Ll/ۤ᩷᩺;->ۙ()Z
+
+    move-result p1
+
+    return p1
+
+    nop
+
+    :pswitch_data_18
+    .packed-switch 0x0
+        :pswitch_10
+    .end packed-switch
+.end method

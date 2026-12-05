@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<resources>
+  <style name="style_0x7f1303bb" parent="@style/style_0x7f13011b">
+    <item name="attr_0x7f040492">id_0x7f0a00d6</item>
+    <item name="attr_0x7f04049f">id_0x7f0a020f</item>
+  </style>
+  <style name="style_0x7f1304ac" parent="@style/style_0x7f1303ad">
+    <item name="android:textAppearance">?attr/attr_0x7f0404c1</item>
+    <item name="android:textColor">?attr/attr_0x7f040108</item>
+    <item name="android:ellipsize">end</item>
+    <item name="android:layout_gravity">center|start|top</item>
+    <item name="android:layout_width">fill_parent</item>
+    <item name="android:layout_height">wrap_content</item>
+    <item name="android:maxLines">@integer/integer_0x7f0b0034</item>
+  </style>
+  <style name="style_0x7f1304af" parent="@style/style_0x7f130133">
+    <item name="android:layout_gravity">bottom|center|start</item>
+  </style>
+</resources>

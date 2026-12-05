@@ -1,0 +1,114 @@
+.class public final synthetic Ll/ᩳ֨۬;
+.super Ljava/lang/Object;
+.source "X5CP"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnClickListener;
+
+
+# instance fields
+.field public final synthetic ۗ:Ljava/lang/Object;
+
+.field public final synthetic ᩴ:Ljava/lang/Object;
+
+.field public final synthetic ᩹:I
+
+
+# direct methods
+.method public synthetic constructor <init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    .registers 4
+
+    iput p1, p0, Ll/ᩳ֨۬;->᩹:I
+
+    iput-object p2, p0, Ll/ᩳ֨۬;->ۗ:Ljava/lang/Object;
+
+    iput-object p3, p0, Ll/ᩳ֨۬;->ᩴ:Ljava/lang/Object;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/content/DialogInterface;I)V
+    .registers 4
+
+    iget p1, p0, Ll/ᩳ֨۬;->᩹:I
+
+    packed-switch p1, :pswitch_data_44
+
+    iget-object p1, p0, Ll/ᩳ֨۬;->ۗ:Ljava/lang/Object;
+
+    check-cast p1, Ll/ۧۜۨ;
+
+    iget-object p2, p0, Ll/ᩳ֨۬;->ᩴ:Ljava/lang/Object;
+
+    check-cast p2, Ll/ܽۜۢ;
+
+    invoke-static {p1, p2}, Ll/ۧۜۨ;->֫(Ll/ۧۜۨ;Ll/ܽۜۢ;)V
+
+    return-void
+
+    :pswitch_11
+    iget-object p1, p0, Ll/ᩳ֨۬;->ۗ:Ljava/lang/Object;
+
+    check-cast p1, Ll/۠۫ۨ;
+
+    iget-object p2, p0, Ll/ᩳ֨۬;->ᩴ:Ljava/lang/Object;
+
+    check-cast p2, Ljava/lang/Runnable;
+
+    invoke-static {p1, p2}, Ll/۠۫ۨ;->֫(Ll/۠۫ۨ;Ljava/lang/Runnable;)V
+
+    return-void
+
+    :pswitch_1d
+    iget-object p1, p0, Ll/ᩳ֨۬;->ۗ:Ljava/lang/Object;
+
+    check-cast p1, Ll/֫ۛ۫;
+
+    iget-object v0, p0, Ll/ᩳ֨۬;->ᩴ:Ljava/lang/Object;
+
+    check-cast v0, Lbin/mt/plugin/api/ui/dialog/PluginDialog$OnClickListener;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-interface {v0, p1, p2}, Lbin/mt/plugin/api/ui/dialog/PluginDialog$OnClickListener;->onClick(Lbin/mt/plugin/api/ui/dialog/PluginDialog;I)V
+
+    return-void
+
+    :pswitch_2c
+    iget-object p1, p0, Ll/ᩳ֨۬;->ۗ:Ljava/lang/Object;
+
+    check-cast p1, Lbin/mt/plus/Main;
+
+    iget-object p2, p0, Ll/ᩳ֨۬;->ᩴ:Ljava/lang/Object;
+
+    check-cast p2, Ll/֫ۡ۬;
+
+    const-string v0, "android.permission.WRITE_EXTERNAL_STORAGE"
+
+    invoke-static {p1, v0}, Ll/ܽ᩶;->֫(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result p1
+
+    if-nez p1, :cond_40
+
+    invoke-interface {p2}, Ll/֫ۡ۬;->onSuccess()V
+
+    goto :goto_43
+
+    :cond_40
+    invoke-interface {p2}, Ll/֫ۡ۬;->֫()V
+
+    :goto_43
+    return-void
+
+    :pswitch_data_44
+    .packed-switch 0x0
+        :pswitch_2c
+        :pswitch_1d
+        :pswitch_11
+    .end packed-switch
+.end method

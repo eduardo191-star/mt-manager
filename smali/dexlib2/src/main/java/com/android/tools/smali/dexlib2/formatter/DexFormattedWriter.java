@@ -32,6 +32,7 @@ package com.android.tools.smali.dexlib2.formatter;
 
 import com.android.tools.smali.dexlib2.MethodHandleType;
 import com.android.tools.smali.dexlib2.ValueType;
+import com.android.tools.smali.util.MtStringDecoding;
 import com.android.tools.smali.dexlib2.iface.AnnotationElement;
 import com.android.tools.smali.dexlib2.iface.reference.CallSiteReference;
 import com.android.tools.smali.dexlib2.iface.reference.FieldReference;
@@ -270,6 +271,7 @@ public class DexFormattedWriter extends Writer {
         writer.write('"');
 
         String string = charSequence.toString();
+        string = MtStringDecoding.decodeIfEnabled(string);
         for (int i = 0; i < string.length(); i++) {
             char c = string.charAt(i);
 

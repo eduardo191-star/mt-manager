@@ -1,0 +1,58 @@
+.class public final Ll/ۢܺ;
+.super Ljava/lang/Object;
+.source "JB1Y"
+
+# interfaces
+.implements Ll/ۨܺ;
+
+
+# instance fields
+.field public ֨:Landroid/os/Bundle;
+
+.field public ֫:Landroid/content/ClipData;
+
+.field public ۙ:I
+
+.field public ۟:Landroid/net/Uri;
+
+.field public ۡ:I
+
+
+# virtual methods
+.method public final build()Ll/᩻ܺ;
+    .registers 3
+
+    new-instance v0, Ll/᩻ܺ;
+
+    new-instance v1, Ll/ܰܺ;
+
+    invoke-direct {v1, p0}, Ll/ܰܺ;-><init>(Ll/ۢܺ;)V
+
+    invoke-direct {v0, v1}, Ll/᩻ܺ;-><init>(Ll/֡ܺ;)V
+
+    return-object v0
+.end method
+
+.method public final ֫(I)V
+    .registers 2
+
+    iput p1, p0, Ll/ۢܺ;->ۡ:I
+
+    return-void
+.end method
+
+.method public final ֫(Landroid/net/Uri;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ۢܺ;->۟:Landroid/net/Uri;
+
+    return-void
+.end method
+
+.method public final ֫(Landroid/os/Bundle;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ۢܺ;->֨:Landroid/os/Bundle;
+
+    return-void
+.end method

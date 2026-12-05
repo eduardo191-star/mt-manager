@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<l.ۨ᩸ android:layout_width="fill_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginLeft="5.0dp"
+      android:layout_marginTop="5.0dp"
+      android:layout_marginRight="5.0dp"
+      android:foreground="?android:attr/selectableItemBackground"
+      app:attr_0x7f0400a8="4.0dp"
+      app:attr_0x7f0400a9="2.0dp"
+      app:attr_0x7f0400ac="false"
+      app:attr_0x7f0400ad="true" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <LinearLayout android:gravity="center_vertical"
+                android:orientation="vertical"
+                android:paddingTop="8.0dp"
+                android:paddingBottom="8.0dp"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="16.0dp"
+                android:paddingEnd="16.0dp">
+    <TextView android:textSize="18.0sp"
+              android:textStyle="bold"
+              android:id="@id/title"
+              android:paddingBottom="6.0dp"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" />
+    <TextView android:textSize="14.0sp"
+              android:textColor="?android:attr/textColorSecondary"
+              android:id="@id/id_0x7f0a02ab"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" />
+  </LinearLayout>
+</l.ۨ᩸>

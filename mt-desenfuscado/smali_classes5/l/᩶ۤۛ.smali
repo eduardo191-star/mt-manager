@@ -1,0 +1,17 @@
+.class public final synthetic Ll/᩶ۤۛ;
+.super Ljava/lang/Object;
+.source "U8V6"
+
+
+# direct methods
+.method public static ֫(Landroid/content/Context;Ll/ᩴۤۛ;)Ll/ܽۤۛ;
+    .registers 3
+
+    new-instance v0, Ll/ۘۤۛ;
+
+    invoke-direct {v0, p0}, Ll/ۘۤۛ;-><init>(Landroid/content/Context;)V
+
+    iput-object p1, v0, Ll/ۘۤۛ;->۟:Ll/ᩴۤۛ;
+
+    return-object v0
+.end method

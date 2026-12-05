@@ -1,0 +1,61 @@
+.class public final Ll/ۧ᩵᩺;
+.super Ll/ۘ᩵᩺;
+.source "N4FD"
+
+
+# instance fields
+.field public final synthetic ֨:[B
+
+.field public final synthetic ֫:I
+
+.field public final synthetic ۡ:Ll/ܰ᩵᩺;
+
+
+# direct methods
+.method public constructor <init>(Ll/ܰ᩵᩺;I[B)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۧ᩵᩺;->ۡ:Ll/ܰ᩵᩺;
+
+    iput p2, p0, Ll/ۧ᩵᩺;->֫:I
+
+    iput-object p3, p0, Ll/ۧ᩵᩺;->֨:[B
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨()Ll/ܰ᩵᩺;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۧ᩵᩺;->ۡ:Ll/ܰ᩵᩺;
+
+    return-object v0
+.end method
+
+.method public final ֫()J
+    .registers 3
+
+    iget v0, p0, Ll/ۧ᩵᩺;->֫:I
+
+    int-to-long v0, v0
+
+    return-wide v0
+.end method
+
+.method public final ֫(Ll/ۨۨ᩺;)V
+    .registers 5
+
+    const/4 v0, 0x0
+
+    iget v1, p0, Ll/ۧ᩵᩺;->֫:I
+
+    iget-object v2, p0, Ll/ۧ᩵᩺;->֨:[B
+
+    invoke-interface {p1, v0, v1, v2}, Ll/ۨۨ᩺;->۟(II[B)Ll/ۨۨ᩺;
+
+    return-void
+.end method

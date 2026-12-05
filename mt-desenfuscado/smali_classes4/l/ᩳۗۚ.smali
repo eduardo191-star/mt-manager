@@ -1,0 +1,243 @@
+.class public final Ll/ᩳۗۚ;
+.super Ljava/lang/Object;
+.source "O1HV"
+
+# interfaces
+.implements Ljava/lang/Cloneable;
+
+
+# instance fields
+.field public ۗ:Ll/ܶᩴۚ;
+
+.field public ۘ:Z
+
+.field public ۠:Ll/᩷ۗۚ;
+
+.field public ۧ:I
+
+.field public ܽ:I
+
+.field public final ᩴ:Ljava/lang/ThreadLocal;
+
+.field public ᩶:Ll/ܿᩴۚ;
+
+.field public ᩹:Ljava/nio/charset/Charset;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    sget-object v0, Ll/ܿᩴۚ;->ۧ:Ll/ܿᩴۚ;
+
+    iput-object v0, p0, Ll/ᩳۗۚ;->᩶:Ll/ܿᩴۚ;
+
+    sget-object v0, Ll/ۛۗۚ;->֫:Ljava/nio/charset/Charset;
+
+    iput-object v0, p0, Ll/ᩳۗۚ;->᩹:Ljava/nio/charset/Charset;
+
+    new-instance v0, Ljava/lang/ThreadLocal;
+
+    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
+
+    iput-object v0, p0, Ll/ᩳۗۚ;->ᩴ:Ljava/lang/ThreadLocal;
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ᩳۗۚ;->ۘ:Z
+
+    iput v0, p0, Ll/ᩳۗۚ;->ܽ:I
+
+    const/16 v0, 0x1e
+
+    iput v0, p0, Ll/ᩳۗۚ;->ۧ:I
+
+    sget-object v0, Ll/᩷ۗۚ;->ۗ:Ll/᩷ۗۚ;
+
+    iput-object v0, p0, Ll/ᩳۗۚ;->۠:Ll/᩷ۗۚ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic clone()Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/ᩳۗۚ;->clone()Ll/ᩳۗۚ;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final clone()Ll/ᩳۗۚ;
+    .registers 3
+
+    :try_start_0
+    invoke-super {p0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ᩳۗۚ;
+    :try_end_6
+    .catch Ljava/lang/CloneNotSupportedException; {:try_start_0 .. :try_end_6} :catch_22
+
+    iget-object v1, p0, Ll/ᩳۗۚ;->᩹:Ljava/nio/charset/Charset;
+
+    invoke-virtual {v1}, Ljava/nio/charset/Charset;->name()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {v1}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
+
+    move-result-object v1
+
+    iput-object v1, v0, Ll/ᩳۗۚ;->᩹:Ljava/nio/charset/Charset;
+
+    iget-object v1, p0, Ll/ᩳۗۚ;->᩶:Ll/ܿᩴۚ;
+
+    invoke-virtual {v1}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Ll/ܿᩴۚ;->valueOf(Ljava/lang/String;)Ll/ܿᩴۚ;
+
+    move-result-object v1
+
+    iput-object v1, v0, Ll/ᩳۗۚ;->᩶:Ll/ܿᩴۚ;
+
+    return-object v0
+
+    :catch_22
+    move-exception v0
+
+    new-instance v1, Ljava/lang/RuntimeException;
+
+    invoke-direct {v1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw v1
+.end method
+
+.method public final ֨()Ll/ܿᩴۚ;
+    .registers 2
+
+    iget-object v0, p0, Ll/ᩳۗۚ;->᩶:Ll/ܿᩴۚ;
+
+    return-object v0
+.end method
+
+.method public final ֫()Ljava/nio/charset/CharsetEncoder;
+    .registers 2
+
+    iget-object v0, p0, Ll/ᩳۗۚ;->ᩴ:Ljava/lang/ThreadLocal;
+
+    invoke-virtual {v0}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/nio/charset/CharsetEncoder;
+
+    if-eqz v0, :cond_b
+
+    return-object v0
+
+    :cond_b
+    invoke-virtual {p0}, Ll/ᩳۗۚ;->᩵()Ljava/nio/charset/CharsetEncoder;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/ܿᩴۚ;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ᩳۗۚ;->᩶:Ll/ܿᩴۚ;
+
+    return-void
+.end method
+
+.method public final ֫(Ll/᩷ۗۚ;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ᩳۗۚ;->۠:Ll/᩷ۗۚ;
+
+    return-void
+.end method
+
+.method public final ۙ()I
+    .registers 2
+
+    iget v0, p0, Ll/ᩳۗۚ;->ۧ:I
+
+    return v0
+.end method
+
+.method public final ۡ()I
+    .registers 2
+
+    iget v0, p0, Ll/ᩳۗۚ;->ܽ:I
+
+    return v0
+.end method
+
+.method public final ۫()Ll/᩷ۗۚ;
+    .registers 2
+
+    iget-object v0, p0, Ll/ᩳۗۚ;->۠:Ll/᩷ۗۚ;
+
+    return-object v0
+.end method
+
+.method public final ܿ()V
+    .registers 2
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Ll/ᩳۗۚ;->ۘ:Z
+
+    return-void
+.end method
+
+.method public final ܿ()Z
+    .registers 2
+
+    iget-boolean v0, p0, Ll/ᩳۗۚ;->ۘ:Z
+
+    return v0
+.end method
+
+.method public final ᩵()Ljava/nio/charset/CharsetEncoder;
+    .registers 3
+
+    iget-object v0, p0, Ll/ᩳۗۚ;->᩹:Ljava/nio/charset/Charset;
+
+    invoke-virtual {v0}, Ljava/nio/charset/Charset;->newEncoder()Ljava/nio/charset/CharsetEncoder;
+
+    move-result-object v0
+
+    iget-object v1, p0, Ll/ᩳۗۚ;->ᩴ:Ljava/lang/ThreadLocal;
+
+    invoke-virtual {v1, v0}, Ljava/lang/ThreadLocal;->set(Ljava/lang/Object;)V
+
+    invoke-virtual {v0}, Ljava/nio/charset/CharsetEncoder;->charset()Ljava/nio/charset/Charset;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/nio/charset/Charset;->name()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Ll/ܶᩴۚ;->֫(Ljava/lang/String;)Ll/ܶᩴۚ;
+
+    move-result-object v1
+
+    iput-object v1, p0, Ll/ᩳۗۚ;->ۗ:Ll/ܶᩴۚ;
+
+    return-object v0
+.end method

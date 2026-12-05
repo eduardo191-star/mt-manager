@@ -1,0 +1,36 @@
+.class public final synthetic Ll/ᩴ᩷ۙ;
+.super Ljava/lang/Object;
+.source "PAKQ"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnDismissListener;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/֡᩶۫;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/֡᩶۫;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ᩴ᩷ۙ;->᩹:Ll/֡᩶۫;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onDismiss(Landroid/content/DialogInterface;)V
+    .registers 2
+
+    sget p1, Ll/ۡᩳۙ;->᩵֫:I
+
+    iget-object p1, p0, Ll/ᩴ᩷ۙ;->᩹:Ll/֡᩶۫;
+
+    invoke-virtual {p1}, Landroid/app/Activity;->finish()V
+
+    return-void
+.end method

@@ -1,0 +1,106 @@
+.class public Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress$Builder;
+.super Lorg/bouncycastle/pqc/crypto/xmss/XMSSAddress$Builder;
+
+
+# instance fields
+.field public chainAddress:I
+
+.field public hashAddress:I
+
+.field public otsAddress:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, Lorg/bouncycastle/pqc/crypto/xmss/XMSSAddress$Builder;-><init>(I)V
+
+    iput v0, p0, Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress$Builder;->otsAddress:I
+
+    iput v0, p0, Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress$Builder;->chainAddress:I
+
+    iput v0, p0, Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress$Builder;->hashAddress:I
+
+    return-void
+.end method
+
+.method public static synthetic access$000(Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress$Builder;)I
+    .registers 1
+
+    iget p0, p0, Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress$Builder;->otsAddress:I
+
+    return p0
+.end method
+
+.method public static synthetic access$100(Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress$Builder;)I
+    .registers 1
+
+    iget p0, p0, Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress$Builder;->chainAddress:I
+
+    return p0
+.end method
+
+.method public static synthetic access$200(Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress$Builder;)I
+    .registers 1
+
+    iget p0, p0, Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress$Builder;->hashAddress:I
+
+    return p0
+.end method
+
+
+# virtual methods
+.method public build()Lorg/bouncycastle/pqc/crypto/xmss/XMSSAddress;
+    .registers 3
+
+    new-instance v0, Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p0, v1}, Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress;-><init>(Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress$Builder;Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress$1;)V
+
+    return-object v0
+.end method
+
+.method public getThis()Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress$Builder;
+    .registers 1
+
+    return-object p0
+.end method
+
+.method public bridge synthetic getThis()Lorg/bouncycastle/pqc/crypto/xmss/XMSSAddress$Builder;
+    .registers 2
+
+    invoke-virtual {p0}, Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress$Builder;->getThis()Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress$Builder;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public withChainAddress(I)Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress$Builder;
+    .registers 2
+
+    iput p1, p0, Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress$Builder;->chainAddress:I
+
+    return-object p0
+.end method
+
+.method public withHashAddress(I)Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress$Builder;
+    .registers 2
+
+    iput p1, p0, Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress$Builder;->hashAddress:I
+
+    return-object p0
+.end method
+
+.method public withOTSAddress(I)Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress$Builder;
+    .registers 2
+
+    iput p1, p0, Lorg/bouncycastle/pqc/crypto/xmss/OTSHashAddress$Builder;->otsAddress:I
+
+    return-object p0
+.end method

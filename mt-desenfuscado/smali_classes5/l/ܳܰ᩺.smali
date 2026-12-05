@@ -1,0 +1,74 @@
+.class public Ll/ܳܰ᩺;
+.super Ll/ܿ᩻᩺;
+.source "6ASE"
+
+
+# instance fields
+.field public final ۡ:Ll/᩹᩻᩺;
+
+
+# direct methods
+.method public constructor <init>(Ll/֡֡᩺;Ll/᩹᩻᩺;)V
+    .registers 4
+
+    invoke-direct {p0, p1}, Ll/ܿ᩻᩺;-><init>(Ll/֡֡᩺;)V
+
+    if-nez p2, :cond_10
+
+    new-instance p2, Ll/᩹᩻᩺;
+
+    const/4 p1, 0x0
+
+    new-array v0, p1, [I
+
+    invoke-direct {p2, v0}, Ll/᩹᩻᩺;-><init>([I)V
+
+    invoke-virtual {p2, p1}, Ll/᩹᩻᩺;->֫(I)V
+
+    :cond_10
+    iput-object p2, p0, Ll/ܳܰ᩺;->ۡ:Ll/᩹᩻᩺;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public toString()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/ܳܰ᩺;->ۡ:Ll/᩹᩻᩺;
+
+    invoke-virtual {v0}, Ll/᩹᩻᩺;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public ֫()I
+    .registers 2
+
+    const/4 v0, 0x7
+
+    return v0
+.end method
+
+.method public ֫(II)Z
+    .registers 3
+
+    iget-object p2, p0, Ll/ܳܰ᩺;->ۡ:Ll/᩹᩻᩺;
+
+    invoke-virtual {p2, p1}, Ll/᩹᩻᩺;->֨(I)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final ۡ()Ll/᩹᩻᩺;
+    .registers 2
+
+    iget-object v0, p0, Ll/ܳܰ᩺;->ۡ:Ll/᩹᩻᩺;
+
+    return-object v0
+.end method

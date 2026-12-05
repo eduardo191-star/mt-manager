@@ -1,0 +1,25 @@
+.class public final Ll/᩶ۧ᩺;
+.super Ll/ۛۧ᩺;
+.source "2602"
+
+
+# instance fields
+.field public ܽ:Ll/֫ۘ᩺;
+
+
+# virtual methods
+.method public final ۙ()V
+    .registers 1
+
+    return-void
+.end method
+
+.method public final ܶ(Ll/۫ۗۚ;)V
+    .registers 3
+
+    iget-object v0, p0, Ll/᩶ۧ᩺;->ܽ:Ll/֫ۘ᩺;
+
+    invoke-virtual {v0, p1}, Ll/֫ۘ᩺;->֫(Ll/۫ۗۚ;)Z
+
+    return-void
+.end method

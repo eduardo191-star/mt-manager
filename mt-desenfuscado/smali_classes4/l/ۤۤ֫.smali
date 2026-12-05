@@ -1,0 +1,28 @@
+.class public final Ll/ۤۤ֫;
+.super Ljava/lang/Object;
+.source "W7MS"
+
+# interfaces
+.implements Ll/ۚ᩷֫;
+
+
+# virtual methods
+.method public final ֫()Ll/ܺۙ֨;
+    .registers 2
+
+    new-instance v0, Ll/᩺᩷֫;
+
+    invoke-direct {v0}, Ll/᩺᩷֫;-><init>()V
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/ܰ᩷֫;Ll/ۢ᩷֫;)Ll/ܺۙ֨;
+    .registers 4
+
+    new-instance v0, Ll/᩺᩷֫;
+
+    invoke-direct {v0, p1, p2}, Ll/᩺᩷֫;-><init>(Ll/ܰ᩷֫;Ll/ۢ᩷֫;)V
+
+    return-object v0
+.end method

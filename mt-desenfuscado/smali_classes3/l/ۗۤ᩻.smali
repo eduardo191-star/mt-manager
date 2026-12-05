@@ -1,0 +1,266 @@
+.class public final Ll/ۗۤ᩻;
+.super Ljava/lang/Object;
+.source "C1NC"
+
+# interfaces
+.implements Ll/ܰ᩷᩻;
+.implements Ll/ۙܿ᩸;
+
+
+# instance fields
+.field public ۗ:I
+
+.field public final synthetic ᩴ:Ll/ۘۤ᩻;
+
+.field public ᩹:I
+
+
+# direct methods
+.method public constructor <init>(Ll/ۘۤ᩻;I)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۗۤ᩻;->ᩴ:Ll/ۘۤ᩻;
+
+    iput p2, p0, Ll/ۗۤ᩻;->ۗ:I
+
+    const/4 p1, -0x1
+
+    iput p1, p0, Ll/ۗۤ᩻;->᩹:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final add(Ljava/lang/Object;)V
+    .registers 4
+
+    iget v0, p0, Ll/ۗۤ᩻;->ۗ:I
+
+    add-int/lit8 v1, v0, 0x1
+
+    iput v1, p0, Ll/ۗۤ᩻;->ۗ:I
+
+    iget-object v1, p0, Ll/ۗۤ᩻;->ᩴ:Ll/ۘۤ᩻;
+
+    invoke-virtual {v1, v0, p1}, Ll/ۘۤ᩻;->add(ILjava/lang/Object;)V
+
+    const/4 p1, -0x1
+
+    iput p1, p0, Ll/ۗۤ᩻;->᩹:I
+
+    return-void
+.end method
+
+.method public final forEachRemaining(Ljava/util/function/Consumer;)V
+    .registers 6
+
+    iget-object v0, p0, Ll/ۗۤ᩻;->ᩴ:Ll/ۘۤ᩻;
+
+    iget-object v1, v0, Ll/ۘۤ᩻;->᩹:[Ljava/lang/Object;
+
+    :goto_4
+    iget v2, p0, Ll/ۗۤ᩻;->ۗ:I
+
+    iget v3, v0, Ll/ۘۤ᩻;->ۗ:I
+
+    if-ge v2, v3, :cond_16
+
+    add-int/lit8 v3, v2, 0x1
+
+    iput v3, p0, Ll/ۗۤ᩻;->ۗ:I
+
+    iput v2, p0, Ll/ۗۤ᩻;->᩹:I
+
+    aget-object v2, v1, v2
+
+    invoke-interface {p1, v2}, Ljava/util/function/Consumer;->accept(Ljava/lang/Object;)V
+
+    goto :goto_4
+
+    :cond_16
+    return-void
+.end method
+
+.method public final hasNext()Z
+    .registers 3
+
+    iget v0, p0, Ll/ۗۤ᩻;->ۗ:I
+
+    iget-object v1, p0, Ll/ۗۤ᩻;->ᩴ:Ll/ۘۤ᩻;
+
+    iget v1, v1, Ll/ۘۤ᩻;->ۗ:I
+
+    if-ge v0, v1, :cond_a
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_a
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final hasPrevious()Z
+    .registers 2
+
+    iget v0, p0, Ll/ۗۤ᩻;->ۗ:I
+
+    if-lez v0, :cond_6
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_6
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final next()Ljava/lang/Object;
+    .registers 4
+
+    invoke-virtual {p0}, Ll/ۗۤ᩻;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_15
+
+    iget-object v0, p0, Ll/ۗۤ᩻;->ᩴ:Ll/ۘۤ᩻;
+
+    iget-object v0, v0, Ll/ۘۤ᩻;->᩹:[Ljava/lang/Object;
+
+    iget v1, p0, Ll/ۗۤ᩻;->ۗ:I
+
+    add-int/lit8 v2, v1, 0x1
+
+    iput v2, p0, Ll/ۗۤ᩻;->ۗ:I
+
+    iput v1, p0, Ll/ۗۤ᩻;->᩹:I
+
+    aget-object v0, v0, v1
+
+    return-object v0
+
+    :cond_15
+    new-instance v0, Ljava/util/NoSuchElementException;
+
+    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
+
+    throw v0
+.end method
+
+.method public final nextIndex()I
+    .registers 2
+
+    iget v0, p0, Ll/ۗۤ᩻;->ۗ:I
+
+    return v0
+.end method
+
+.method public final previous()Ljava/lang/Object;
+    .registers 3
+
+    invoke-virtual {p0}, Ll/ۗۤ᩻;->hasPrevious()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_15
+
+    iget-object v0, p0, Ll/ۗۤ᩻;->ᩴ:Ll/ۘۤ᩻;
+
+    iget-object v0, v0, Ll/ۘۤ᩻;->᩹:[Ljava/lang/Object;
+
+    iget v1, p0, Ll/ۗۤ᩻;->ۗ:I
+
+    add-int/lit8 v1, v1, -0x1
+
+    iput v1, p0, Ll/ۗۤ᩻;->ۗ:I
+
+    iput v1, p0, Ll/ۗۤ᩻;->᩹:I
+
+    aget-object v0, v0, v1
+
+    return-object v0
+
+    :cond_15
+    new-instance v0, Ljava/util/NoSuchElementException;
+
+    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
+
+    throw v0
+.end method
+
+.method public final previousIndex()I
+    .registers 2
+
+    iget v0, p0, Ll/ۗۤ᩻;->ۗ:I
+
+    add-int/lit8 v0, v0, -0x1
+
+    return v0
+.end method
+
+.method public final remove()V
+    .registers 4
+
+    iget v0, p0, Ll/ۗۤ᩻;->᩹:I
+
+    const/4 v1, -0x1
+
+    if-eq v0, v1, :cond_17
+
+    iget-object v2, p0, Ll/ۗۤ᩻;->ᩴ:Ll/ۘۤ᩻;
+
+    invoke-virtual {v2, v0}, Ll/ۘۤ᩻;->remove(I)Ljava/lang/Object;
+
+    iget v0, p0, Ll/ۗۤ᩻;->᩹:I
+
+    iget v2, p0, Ll/ۗۤ᩻;->ۗ:I
+
+    if-ge v0, v2, :cond_14
+
+    add-int/lit8 v2, v2, -0x1
+
+    iput v2, p0, Ll/ۗۤ᩻;->ۗ:I
+
+    :cond_14
+    iput v1, p0, Ll/ۗۤ᩻;->᩹:I
+
+    return-void
+
+    :cond_17
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    invoke-direct {v0}, Ljava/lang/IllegalStateException;-><init>()V
+
+    throw v0
+.end method
+
+.method public final set(Ljava/lang/Object;)V
+    .registers 4
+
+    iget v0, p0, Ll/ۗۤ᩻;->᩹:I
+
+    const/4 v1, -0x1
+
+    if-eq v0, v1, :cond_b
+
+    iget-object v1, p0, Ll/ۗۤ᩻;->ᩴ:Ll/ۘۤ᩻;
+
+    invoke-virtual {v1, v0, p1}, Ll/ۘۤ᩻;->set(ILjava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+
+    :cond_b
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    invoke-direct {p1}, Ljava/lang/IllegalStateException;-><init>()V
+
+    throw p1
+.end method

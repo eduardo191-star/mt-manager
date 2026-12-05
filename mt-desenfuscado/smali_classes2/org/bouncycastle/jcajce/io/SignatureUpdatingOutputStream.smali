@@ -1,0 +1,100 @@
+.class public Lorg/bouncycastle/jcajce/io/SignatureUpdatingOutputStream;
+.super Ljava/io/OutputStream;
+
+
+# instance fields
+.field public sig:Ljava/security/Signature;
+
+
+# direct methods
+.method public constructor <init>(Ljava/security/Signature;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/io/OutputStream;-><init>()V
+
+    iput-object p1, p0, Lorg/bouncycastle/jcajce/io/SignatureUpdatingOutputStream;->sig:Ljava/security/Signature;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public write(I)V
+    .registers 3
+
+    :try_start_0
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/io/SignatureUpdatingOutputStream;->sig:Ljava/security/Signature;
+
+    int-to-byte p1, p1
+
+    invoke-virtual {v0, p1}, Ljava/security/Signature;->update(B)V
+    :try_end_6
+    .catch Ljava/security/SignatureException; {:try_start_0 .. :try_end_6} :catch_7
+
+    return-void
+
+    :catch_7
+    move-exception p1
+
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0, p1}, Lorg/bouncycastle/util/Exceptions;->ioException(Ljava/lang/String;Ljava/lang/Throwable;)Ljava/io/IOException;
+
+    move-result-object p1
+
+    throw p1
+.end method
+
+.method public write([B)V
+    .registers 3
+
+    :try_start_0
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/io/SignatureUpdatingOutputStream;->sig:Ljava/security/Signature;
+
+    invoke-virtual {v0, p1}, Ljava/security/Signature;->update([B)V
+    :try_end_5
+    .catch Ljava/security/SignatureException; {:try_start_0 .. :try_end_5} :catch_6
+
+    return-void
+
+    :catch_6
+    move-exception p1
+
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0, p1}, Lorg/bouncycastle/util/Exceptions;->ioException(Ljava/lang/String;Ljava/lang/Throwable;)Ljava/io/IOException;
+
+    move-result-object p1
+
+    throw p1
+.end method
+
+.method public write([BII)V
+    .registers 5
+
+    :try_start_0
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/io/SignatureUpdatingOutputStream;->sig:Ljava/security/Signature;
+
+    invoke-virtual {v0, p1, p2, p3}, Ljava/security/Signature;->update([BII)V
+    :try_end_5
+    .catch Ljava/security/SignatureException; {:try_start_0 .. :try_end_5} :catch_6
+
+    return-void
+
+    :catch_6
+    move-exception p1
+
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-static {p2, p1}, Lorg/bouncycastle/util/Exceptions;->ioException(Ljava/lang/String;Ljava/lang/Throwable;)Ljava/io/IOException;
+
+    move-result-object p1
+
+    throw p1
+.end method

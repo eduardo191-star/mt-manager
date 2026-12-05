@@ -1,0 +1,58 @@
+.class public final Ll/ᩳᩳۡ;
+.super Ljava/lang/Object;
+.source "B50D"
+
+# interfaces
+.implements Ll/ۛ֨۬;
+
+
+# instance fields
+.field public ֨:Ljava/lang/String;
+
+.field public ֫:Z
+
+.field public ۡ:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(I)V
+    .registers 2
+
+    invoke-direct {p0}, Ll/ᩳᩳۡ;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getName()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/ᩳᩳۡ;->ۡ:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final isChecked()Z
+    .registers 2
+
+    iget-boolean v0, p0, Ll/ᩳᩳۡ;->֫:Z
+
+    return v0
+.end method
+
+.method public final setChecked(Z)V
+    .registers 2
+
+    iput-boolean p1, p0, Ll/ᩳᩳۡ;->֫:Z
+
+    return-void
+.end method

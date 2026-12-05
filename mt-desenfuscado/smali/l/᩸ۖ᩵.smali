@@ -1,0 +1,13 @@
+.class public final Ll/᩸ۖ᩵;
+.super Ll/ᩴۖ᩵;
+.source "969A"
+
+
+# virtual methods
+.method public final ֫(Ll/᩷᩺᩵;)V
+    .registers 2
+
+    invoke-virtual {p1}, Ll/᩷᩺᩵;->۟֫()V
+
+    return-void
+.end method

@@ -1,0 +1,116 @@
+.class public final Ll/ۨۙ֫;
+.super Ljava/lang/Object;
+.source "7B23"
+
+
+# instance fields
+.field public final ֨:Ll/ۗۙ֫;
+
+.field public final ֫:Landroid/widget/EditText;
+
+
+# direct methods
+.method public constructor <init>(Landroid/widget/EditText;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۨۙ֫;->֫:Landroid/widget/EditText;
+
+    new-instance v0, Ll/ۗۙ֫;
+
+    invoke-direct {v0, p1}, Ll/ۗۙ֫;-><init>(Landroid/widget/EditText;)V
+
+    iput-object v0, p0, Ll/ۨۙ֫;->֨:Ll/ۗۙ֫;
+
+    invoke-virtual {p1, v0}, Landroid/widget/TextView;->addTextChangedListener(Landroid/text/TextWatcher;)V
+
+    invoke-static {}, Ll/ۢۙ֫;->getInstance()Landroid/text/Editable$Factory;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setEditableFactory(Landroid/text/Editable$Factory;)V
+
+    return-void
+.end method
+
+.method public static ֫(Landroid/text/method/KeyListener;)Landroid/text/method/KeyListener;
+    .registers 2
+
+    instance-of v0, p0, Ll/ۖۙ֫;
+
+    if-eqz v0, :cond_5
+
+    return-object p0
+
+    :cond_5
+    if-nez p0, :cond_9
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_9
+    instance-of v0, p0, Landroid/text/method/NumberKeyListener;
+
+    if-eqz v0, :cond_e
+
+    return-object p0
+
+    :cond_e
+    new-instance v0, Ll/ۖۙ֫;
+
+    invoke-direct {v0, p0}, Ll/ۖۙ֫;-><init>(Landroid/text/method/KeyListener;)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final ֫(Landroid/view/inputmethod/InputConnection;Landroid/view/inputmethod/EditorInfo;)Landroid/view/inputmethod/InputConnection;
+    .registers 5
+
+    if-nez p1, :cond_4
+
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :cond_4
+    instance-of v0, p1, Ll/֡ۙ֫;
+
+    if-eqz v0, :cond_9
+
+    return-object p1
+
+    :cond_9
+    new-instance v0, Ll/֡ۙ֫;
+
+    iget-object v1, p0, Ll/ۨۙ֫;->֫:Landroid/widget/EditText;
+
+    invoke-direct {v0, v1, p1, p2}, Ll/֡ۙ֫;-><init>(Landroid/widget/EditText;Landroid/view/inputmethod/InputConnection;Landroid/view/inputmethod/EditorInfo;)V
+
+    return-object v0
+.end method
+
+.method public final ֫(Z)V
+    .registers 3
+
+    iget-object v0, p0, Ll/ۨۙ֫;->֨:Ll/ۗۙ֫;
+
+    invoke-virtual {v0, p1}, Ll/ۗۙ֫;->֫(Z)V
+
+    return-void
+.end method
+
+.method public final ֫()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/ۨۙ֫;->֨:Ll/ۗۙ֫;
+
+    invoke-virtual {v0}, Ll/ۗۙ֫;->֫()Z
+
+    move-result v0
+
+    return v0
+.end method

@@ -1,0 +1,42 @@
+.class public final synthetic Ll/᩷۠֨;
+.super Ljava/lang/Object;
+.source "C5U9"
+
+# interfaces
+.implements Ll/ۨۘ;
+
+
+# instance fields
+.field public final synthetic ֨:Ljava/lang/Runnable;
+
+.field public final synthetic ֫:Ll/᩶ܺ֨;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/᩶ܺ֨;Ljava/lang/Runnable;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩷۠֨;->֫:Ll/᩶ܺ֨;
+
+    iput-object p2, p0, Ll/᩷۠֨;->֨:Ljava/lang/Runnable;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫()V
+    .registers 2
+
+    iget-object v0, p0, Ll/᩷۠֨;->֫:Ll/᩶ܺ֨;
+
+    invoke-virtual {v0}, Ll/᩶ܺ֨;->cancel()V
+
+    iget-object v0, p0, Ll/᩷۠֨;->֨:Ljava/lang/Runnable;
+
+    invoke-interface {v0}, Ljava/lang/Runnable;->run()V
+
+    return-void
+.end method

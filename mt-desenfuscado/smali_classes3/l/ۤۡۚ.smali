@@ -1,0 +1,222 @@
+.class public abstract Ll/ۤۡۚ;
+.super Ljava/lang/Object;
+.source "71RN"
+
+
+# instance fields
+.field public final ᩹:Ll/ۖۨ۬;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ll/ۖۨ۬;
+
+    invoke-direct {v0}, Ll/ۖۨ۬;-><init>()V
+
+    iput-object v0, p0, Ll/ۤۡۚ;->᩹:Ll/ۖۨ۬;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract length()I
+.end method
+
+.method public abstract ֨(I)I
+.end method
+
+.method public abstract ֫(I)B
+.end method
+
+.method public final ֫(Ll/᩷ۡۚ;)V
+    .registers 3
+
+    iget-object v0, p0, Ll/ۤۡۚ;->᩹:Ll/ۖۨ۬;
+
+    invoke-virtual {v0, p1}, Ll/ۖۨ۬;->֫(Ljava/lang/Object;)Z
+
+    return-void
+.end method
+
+.method public final ۟(I)I
+    .registers 7
+
+    invoke-virtual {p0, p1}, Ll/ۤۡۚ;->ۡ(I)J
+
+    move-result-wide v0
+
+    const-wide/16 v2, 0x0
+
+    cmp-long v4, v0, v2
+
+    if-ltz v4, :cond_13
+
+    const-wide/32 v2, 0x7fffffff
+
+    cmp-long v4, v0, v2
+
+    if-gtz v4, :cond_13
+
+    long-to-int p1, v0
+
+    return p1
+
+    :cond_13
+    new-instance v0, Ll/۟ۗۚ;
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p1
+
+    const/4 v1, 0x1
+
+    new-array v1, v1, [Ljava/lang/Object;
+
+    const/4 v2, 0x0
+
+    aput-object p1, v1, v2
+
+    const/4 p1, 0x0
+
+    const-string v2, "Encountered out-of-range ulong at offset 0x%x"
+
+    invoke-direct {v0, p1, v2, v1}, Ll/۟ۗۚ;-><init>(Ljava/lang/Exception;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    throw v0
+.end method
+
+.method public abstract ۡ(I)J
+.end method
+
+.method public final ۨ(I)I
+    .registers 3
+
+    invoke-virtual {p0, p1}, Ll/ۤۡۚ;->ܶ(I)I
+
+    move-result p1
+
+    const v0, 0xffff
+
+    and-int/2addr p1, v0
+
+    return p1
+.end method
+
+.method public final ۫(I)I
+    .registers 2
+
+    invoke-virtual {p0, p1}, Ll/ۤۡۚ;->֫(I)B
+
+    move-result p1
+
+    and-int/lit16 p1, p1, 0xff
+
+    return p1
+.end method
+
+.method public final ۬(I)Ll/᩷ۡۚ;
+    .registers 3
+
+    iget-object v0, p0, Ll/ۤۡۚ;->᩹:Ll/ۖۨ۬;
+
+    invoke-virtual {v0}, Ll/ۖۨ۬;->ۡ()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/᩷ۡۚ;
+
+    if-eqz v0, :cond_11
+
+    invoke-virtual {v0, p1}, Ll/᩷ۡۚ;->۫(I)V
+
+    invoke-virtual {v0}, Ll/᩷ۡۚ;->᩻()V
+
+    return-object v0
+
+    :cond_11
+    new-instance v0, Ll/᩷ۡۚ;
+
+    invoke-direct {v0, p0, p1}, Ll/᩷ۡۚ;-><init>(Ll/ۤۡۚ;I)V
+
+    return-object v0
+.end method
+
+.method public abstract ܶ(I)I
+.end method
+
+.method public ܿ(I)I
+    .registers 5
+
+    invoke-virtual {p0, p1}, Ll/ۤۡۚ;->֨(I)I
+
+    move-result v0
+
+    if-ltz v0, :cond_7
+
+    return v0
+
+    :cond_7
+    new-instance v0, Ll/۟ۗۚ;
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p1
+
+    const/4 v1, 0x1
+
+    new-array v1, v1, [Ljava/lang/Object;
+
+    const/4 v2, 0x0
+
+    aput-object p1, v1, v2
+
+    const/4 p1, 0x0
+
+    const-string v2, "Encountered small uint that is out of range at offset 0x%x"
+
+    invoke-direct {v0, p1, v2, v1}, Ll/۟ۗۚ;-><init>(Ljava/lang/Exception;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    throw v0
+.end method
+
+.method public final ᩵(I)I
+    .registers 5
+
+    invoke-virtual {p0, p1}, Ll/ۤۡۚ;->֨(I)I
+
+    move-result v0
+
+    const/4 v1, -0x1
+
+    if-lt v0, v1, :cond_8
+
+    return v0
+
+    :cond_8
+    new-instance v0, Ll/۟ۗۚ;
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p1
+
+    const/4 v1, 0x1
+
+    new-array v1, v1, [Ljava/lang/Object;
+
+    const/4 v2, 0x0
+
+    aput-object p1, v1, v2
+
+    const/4 p1, 0x0
+
+    const-string v2, "Encountered optional uint that is out of range at offset 0x%x"
+
+    invoke-direct {v0, p1, v2, v1}, Ll/۟ۗۚ;-><init>(Ljava/lang/Exception;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    throw v0
+.end method

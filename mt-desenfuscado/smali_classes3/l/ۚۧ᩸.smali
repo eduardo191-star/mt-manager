@@ -1,0 +1,143 @@
+.class public final Ll/ۚۧ᩸;
+.super Ljava/lang/Object;
+.source "SISW"
+
+# interfaces
+.implements Ll/ۨۗ᩸;
+
+
+# instance fields
+.field public final ᩹:Ljava/util/ArrayList;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v0, p0, Ll/ۚۧ᩸;->᩹:Ljava/util/ArrayList;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .registers 6
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "PHI:"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Ll/ۚۧ᩸;->᩹:Ljava/util/ArrayList;
+
+    invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :cond_d
+    :goto_d
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_2c
+
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ll/ۧۘ᩸;
+
+    invoke-virtual {v3}, Ll/ۧܺ᩸;->֡֫()Ll/ۚ۠᩸;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_d
+
+    const-string v4, " r"
+
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ll/ۚ۠᩸;->֡֫()I
+
+    move-result v3
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    goto :goto_d
+
+    :cond_2c
+    invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :goto_30
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_45
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ll/ۧۘ᩸;
+
+    const-string v3, "\n  "
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    goto :goto_30
+
+    :cond_45
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֫()Ljava/util/List;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۚۧ᩸;->᩹:Ljava/util/ArrayList;
+
+    return-object v0
+.end method
+
+.method public final bridge synthetic ۫()Ll/۫ۗ᩸;
+    .registers 2
+
+    sget-object v0, Ll/ۨܽ᩸;->ۤ:Ll/ۨܽ᩸;
+
+    return-object v0
+.end method
+
+.method public final ᩶()Ljava/lang/String;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/ۚۧ᩸;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final synthetic ᩻()Z
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method

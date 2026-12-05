@@ -1,0 +1,34 @@
+.class public final Ll/۫ۛۢ;
+.super Ll/ۡ۬᩻;
+.source "A924"
+
+
+# virtual methods
+.method public final ֫(Ll/֫۬᩻;IF)I
+    .registers 6
+
+    const-string v0, "dp"
+
+    iget-object v1, p1, Ll/֫۬᩻;->֫:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_10
+
+    int-to-float p1, p2
+
+    invoke-static {p1}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p1
+
+    return p1
+
+    :cond_10
+    invoke-super {p0, p1, p2, p3}, Ll/ۡ۬᩻;->֫(Ll/֫۬᩻;IF)I
+
+    move-result p1
+
+    return p1
+.end method

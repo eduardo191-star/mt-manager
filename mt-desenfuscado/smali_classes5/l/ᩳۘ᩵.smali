@@ -1,0 +1,53 @@
+.class public final synthetic Ll/ᩳۘ᩵;
+.super Ljava/lang/Object;
+.source "98EM"
+
+# interfaces
+.implements Ll/ۡ۠᩵;
+
+
+# instance fields
+.field public final synthetic ۗ:Landroid/view/View$OnLongClickListener;
+
+.field public final synthetic ᩹:Ljava/lang/String;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/lang/String;Landroid/view/View$OnLongClickListener;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ᩳۘ᩵;->᩹:Ljava/lang/String;
+
+    iput-object p2, p0, Ll/ᩳۘ᩵;->ۗ:Landroid/view/View$OnLongClickListener;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Landroid/widget/TextView;)V
+    .registers 3
+
+    sget-object v0, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;
+
+    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
+
+    const/4 v0, 0x5
+
+    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setMaxLines(I)V
+
+    iget-object v0, p0, Ll/ᩳۘ᩵;->᩹:Ljava/lang/String;
+
+    invoke-static {p1, v0}, Ll/᩵ۡ۬;->֫(Landroid/widget/TextView;Ljava/lang/CharSequence;)V
+
+    iget-object v0, p0, Ll/ᩳۘ᩵;->ۗ:Landroid/view/View$OnLongClickListener;
+
+    if-eqz v0, :cond_15
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->setOnLongClickListener(Landroid/view/View$OnLongClickListener;)V
+
+    :cond_15
+    return-void
+.end method

@@ -1,0 +1,188 @@
+.class public final Ll/ۤ᩸ܿ;
+.super Ll/ۧ᩵ܿ;
+.source "Z76Q"
+
+
+# instance fields
+.field public ֨:Lbin/mt/json/JSONObject;
+
+.field public ֫:Lbin/mt/json/JSONObject;
+
+.field public final ۡ:Ll/۫᩺ܿ;
+
+
+# direct methods
+.method public constructor <init>(Ll/۫᩺ܿ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ll/ۧ᩵ܿ;-><init>()V
+
+    iput-object p1, p0, Ll/ۤ᩸ܿ;->ۡ:Ll/۫᩺ܿ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "Patch raw bytes in one zip_entry inside an APK edit session identified by a non-empty editSessionId; the base workspace cannot be modified. Use it as the deliberate raw-byte fallback for equal-length in-place replacement only. For executable ELF instructions, prefer mt_apk_native_patch_instructions so ELF mapping, instruction mode, alignment, assembly, and replacement length are validated; do not hand-encode machine instructions for this tool when the change can be expressed through mt_apk_native_patch_instructions.replacementAssembly. Use this tool for ELF code only when exact raw machine bytes are intentionally required or the semantic instruction tool does not apply. Each patches[] item provides byteOffset, expectedHex, and replacementHex; expectedHex is checked against the entry view at the start of the call before any bytes are written. Runtime accepts 1..200 items, each 1..4096 bytes, total 1..65536 bytes; ranges must not overlap, adjacent ranges are valid, and replacementHex equal to expectedHex is a valid no-op counted in bytesPatched. expectedHex/replacementHex are case-insensitive hex without separators and must have the same byte count. This tool accepts only zip_entry: locators and rejects dex, resources.arsc, AXML, directories, missing, or deleted entries. Text entries may be patched as raw bytes; afterward read_text/edit_text works only if the bytes still decode, and old read_text targetVersion values are stale. For SO/ELF entries, no ELF semantics are checked; verify with mt_apk_read_bytes or native read/disassemble/xref tools after patching."
+
+    return-object v0
+.end method
+
+.method public final ֫()Lbin/mt/json/JSONObject;
+    .registers 4
+
+    invoke-static {}, Lbin/mt/json/JSON;->object()Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v1, "readOnlyHint"
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v1, v2}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Z)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/ۘ᩵ܿ;)Lbin/mt/json/JSONObject;
+    .registers 2
+
+    invoke-static {p1}, Ll/֫۠۬;->֫(Ll/ۘ᩵ܿ;)Lbin/mt/json/JSONObject;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(Lbin/mt/json/JSONObject;)Ll/۠᩵ܿ;
+    .registers 4
+
+    iget-object v0, p0, Ll/ۤ᩸ܿ;->ۡ:Ll/۫᩺ܿ;
+
+    :try_start_2
+    invoke-static {}, Ll/۬ܶܿ;->֫()V
+
+    invoke-static {p1}, Ll/ۛۖܿ;->ۖ(Lbin/mt/json/JSONObject;)Ll/ܺ᩺ܿ;
+
+    move-result-object p1
+
+    invoke-virtual {v0}, Ll/۫᩺ܿ;->֨()Ll/ۧܿܿ;
+
+    move-result-object v1
+    :try_end_d
+    .catchall {:try_start_2 .. :try_end_d} :catchall_2a
+
+    :try_start_d
+    invoke-virtual {v0, p1}, Ll/۫᩺ܿ;->֫(Ll/ܺ᩺ܿ;)Ll/᩶ۚܿ;
+
+    move-result-object p1
+
+    sget v0, Ll/ۜܶܿ;->֫:I
+
+    new-instance v0, Ll/۠᩵ܿ;
+
+    invoke-static {p1}, Ll/֫۠۬;->֫(Ll/᩶ۚܿ;)Lbin/mt/json/JSONObject;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ll/۠᩵ܿ;-><init>(Lbin/mt/json/JSONObject;)V
+    :try_end_1c
+    .catchall {:try_start_d .. :try_end_1c} :catchall_20
+
+    :try_start_1c
+    invoke-interface {v1}, Ljava/lang/AutoCloseable;->close()V
+    :try_end_1f
+    .catchall {:try_start_1c .. :try_end_1f} :catchall_2a
+
+    return-object v0
+
+    :catchall_20
+    move-exception p1
+
+    :try_start_21
+    invoke-interface {v1}, Ljava/lang/AutoCloseable;->close()V
+    :try_end_24
+    .catchall {:try_start_21 .. :try_end_24} :catchall_25
+
+    goto :goto_29
+
+    :catchall_25
+    move-exception v0
+
+    :try_start_26
+    invoke-virtual {p1, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_29
+    throw p1
+    :try_end_2a
+    .catchall {:try_start_26 .. :try_end_2a} :catchall_2a
+
+    :catchall_2a
+    move-exception p1
+
+    sget v0, Ll/ۜܶܿ;->֫:I
+
+    throw p1
+.end method
+
+.method public final ۙ()Lbin/mt/json/JSONObject;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۤ᩸ܿ;->֨:Lbin/mt/json/JSONObject;
+
+    if-eqz v0, :cond_5
+
+    return-object v0
+
+    :cond_5
+    invoke-static {}, Ll/֫۠۬;->֨()Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ۤ᩸ܿ;->֨:Lbin/mt/json/JSONObject;
+
+    return-object v0
+.end method
+
+.method public final ۟()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "mt_apk_patch_bytes"
+
+    return-object v0
+.end method
+
+.method public final ۡ()Lbin/mt/json/JSONObject;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۤ᩸ܿ;->֫:Lbin/mt/json/JSONObject;
+
+    if-eqz v0, :cond_5
+
+    return-object v0
+
+    :cond_5
+    const-string v0, "{\n  \"workspaceId\": {\n    \"type\": \"string\",\n    \"description\": \"Workspace id returned by mt_apk_workspace_open.\"\n  },\n  \"editSessionId\": {\n    \"type\": \"string\",\n    \"description\": \"Non-empty edit session id returned by mt_apk_session_create. The base workspace cannot be modified.\"\n  },\n  \"locator\": {\n    \"type\": \"string\",\n    \"description\": \"ZIP entry locator string such as zip_entry:lib/arm64-v8a/libexample.so. Only zip_entry: is accepted.\"\n  },\n  \"patches\": {\n    \"type\": \"array\",\n    \"description\": \"Atomic byte replacements for this one locator. Runtime requires 1..200 items, no overlapping byte ranges, max 4096 bytes per item and 65536 total bytes.\",\n    \"items\": {\n      \"type\": \"object\",\n      \"additionalProperties\": false,\n      \"properties\": {\n        \"byteOffset\": {\n          \"type\": \"integer\",\n          \"description\": \"0-based byte offset inside the ZIP entry. Runtime accepts 0..2147483647.\"\n        },\n        \"expectedHex\": {\n          \"type\": \"string\",\n          \"description\": \"Current bytes expected at byteOffset, as non-empty even-length hex without spaces. Case-insensitive input.\"\n        },\n        \"replacementHex\": {\n          \"type\": \"string\",\n          \"description\": \"Replacement bytes, as non-empty even-length hex without spaces. It must have the same byte count as expectedHex. For executable ELF instructions, prefer mt_apk_native_patch_instructions instead of hand-encoding machine instructions here.\"\n        }\n      },\n      \"required\": [\n        \"byteOffset\",\n        \"expectedHex\",\n        \"replacementHex\"\n      ]\n    }\n  }\n}\n"
+
+    invoke-static {v0}, Ll/ᩳܿ۬;->֫(Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ۤ᩸ܿ;->֫:Lbin/mt/json/JSONObject;
+
+    return-object v0
+.end method
+
+.method public final ᩵()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "Patch APK Bytes"
+
+    return-object v0
+.end method

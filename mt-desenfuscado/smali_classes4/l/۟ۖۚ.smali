@@ -1,0 +1,52 @@
+.class public final Ll/۟ۖۚ;
+.super Ll/ۤᩳ᩺;
+.source "45P7"
+
+# interfaces
+.implements Ll/֡ۖۚ;
+
+
+# instance fields
+.field public final ۗ:Ll/ܳᩳ᩺;
+
+.field public final ᩴ:I
+
+.field public ᩹:I
+
+
+# direct methods
+.method public constructor <init>(ILl/֡ۖۚ;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, -0x1
+
+    iput v0, p0, Ll/۟ۖۚ;->᩹:I
+
+    iput p1, p0, Ll/۟ۖۚ;->ᩴ:I
+
+    check-cast p2, Ll/ܳᩳ᩺;
+
+    iput-object p2, p0, Ll/۟ۖۚ;->ۗ:Ll/ܳᩳ᩺;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫֨()I
+    .registers 2
+
+    iget v0, p0, Ll/۟ۖۚ;->ᩴ:I
+
+    return v0
+.end method
+
+.method public final ܶ֨()Ll/ۡۨۚ;
+    .registers 2
+
+    iget-object v0, p0, Ll/۟ۖۚ;->ۗ:Ll/ܳᩳ᩺;
+
+    return-object v0
+.end method

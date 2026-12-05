@@ -1,0 +1,484 @@
+.class public Lcom/umeng/commonsdk/config/FieldManager;
+.super Ljava/lang/Object;
+.source "FieldManager.java"
+
+
+# static fields
+.field public static final a:Ljava/lang/String; = "cfgfd"
+
+.field public static b:Lcom/umeng/commonsdk/config/b;
+
+.field public static c:Z
+
+.field public static d:Ljava/lang/Object;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    invoke-static {}, Lcom/umeng/commonsdk/config/b;->b()Lcom/umeng/commonsdk/config/b;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/umeng/commonsdk/config/FieldManager;->b:Lcom/umeng/commonsdk/config/b;
+
+    const/4 v0, 0x0
+
+    sput-boolean v0, Lcom/umeng/commonsdk/config/FieldManager;->c:Z
+
+    new-instance v0, Ljava/lang/Object;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lcom/umeng/commonsdk/config/FieldManager;->d:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lcom/umeng/commonsdk/config/FieldManager$1;)V
+    .registers 2
+
+    invoke-direct {p0}, Lcom/umeng/commonsdk/config/FieldManager;-><init>()V
+
+    return-void
+.end method
+
+.method public static a(Ljava/lang/String;)Landroid/util/Pair;
+    .registers 5
+
+    new-instance v0, Landroid/util/Pair;
+
+    const-wide/16 v1, -0x1
+
+    invoke-static {v1, v2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    invoke-direct {v0, v1, v2}, Landroid/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    if-eqz p0, :cond_34
+
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result v1
+
+    const/4 v2, 0x2
+
+    if-ge v1, v2, :cond_16
+
+    goto :goto_34
+
+    :cond_16
+    const-string v1, "@"
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object p0
+
+    array-length v1, p0
+
+    if-ge v1, v2, :cond_20
+
+    goto :goto_34
+
+    :cond_20
+    const/4 v1, 0x0
+
+    :try_start_21
+    aget-object v1, p0, v1
+
+    invoke-static {v1}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+
+    move-result-wide v1
+
+    const/4 v3, 0x1
+
+    aget-object p0, p0, v3
+
+    new-instance v3, Landroid/util/Pair;
+
+    invoke-static {v1, v2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v1
+
+    invoke-direct {v3, v1, p0}, Landroid/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    :try_end_33
+    .catchall {:try_start_21 .. :try_end_33} :catchall_34
+
+    return-object v3
+
+    :catchall_34
+    :cond_34
+    :goto_34
+    return-object v0
+.end method
+
+.method public static a()Lcom/umeng/commonsdk/config/FieldManager;
+    .registers 1
+
+    invoke-static {}, Lcom/umeng/commonsdk/config/FieldManager$a;->a()Lcom/umeng/commonsdk/config/FieldManager;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static allow(Ljava/lang/String;)Z
+    .registers 3
+
+    sget-object v0, Lcom/umeng/commonsdk/config/FieldManager;->d:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    :try_start_3
+    sget-boolean v1, Lcom/umeng/commonsdk/config/FieldManager;->c:Z
+
+    if-nez v1, :cond_a
+
+    const/4 p0, 0x0
+
+    monitor-exit v0
+
+    return p0
+
+    :cond_a
+    invoke-static {p0}, Lcom/umeng/commonsdk/config/b;->a(Ljava/lang/String;)Z
+
+    move-result p0
+
+    monitor-exit v0
+
+    return p0
+
+    :catchall_10
+    move-exception p0
+
+    monitor-exit v0
+    :try_end_12
+    .catchall {:try_start_3 .. :try_end_12} :catchall_10
+
+    throw p0
+.end method
+
+.method public static b()Z
+    .registers 2
+
+    sget-object v0, Lcom/umeng/commonsdk/config/FieldManager;->d:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    :try_start_3
+    sget-boolean v1, Lcom/umeng/commonsdk/config/FieldManager;->c:Z
+
+    monitor-exit v0
+
+    return v1
+
+    :catchall_7
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_9
+    .catchall {:try_start_3 .. :try_end_9} :catchall_7
+
+    throw v1
+.end method
+
+
+# virtual methods
+.method public a(Landroid/content/Context;)V
+    .registers 12
+
+    const-string v1, "1001@3749699455,2130669566,262139,1983"
+
+    const-class v0, Lcom/umeng/commonsdk/config/d$a;
+
+    invoke-virtual {v0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-class v2, Lcom/umeng/commonsdk/config/d$b;
+
+    invoke-virtual {v2}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v2
+
+    const-class v3, Lcom/umeng/commonsdk/config/d$c;
+
+    invoke-virtual {v3}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v3
+
+    const-class v4, Lcom/umeng/commonsdk/config/d$d;
+
+    invoke-virtual {v4}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v4
+
+    filled-new-array {v0, v2, v3, v4}, [Ljava/lang/String;
+
+    move-result-object v2
+
+    const-string v0, "cfgfd"
+
+    invoke-static {p1, v0, v1}, Lcom/umeng/commonsdk/framework/UMEnvelopeBuild;->imprintProperty(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    sget-object v0, Lcom/umeng/commonsdk/config/FieldManager;->d:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    :try_start_27
+    invoke-static {p1}, Lcom/umeng/commonsdk/config/FieldManager;->a(Ljava/lang/String;)Landroid/util/Pair;
+
+    move-result-object p1
+
+    iget-object v3, p1, Landroid/util/Pair;->first:Ljava/lang/Object;
+
+    check-cast v3, Ljava/lang/Long;
+
+    invoke-virtual {v3}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v3
+
+    const-wide/16 v5, 0x3e8
+
+    cmp-long v7, v3, v5
+
+    if-lez v7, :cond_46
+
+    iget-object p1, p1, Landroid/util/Pair;->second:Ljava/lang/Object;
+
+    check-cast p1, Ljava/lang/String;
+
+    if-eqz p1, :cond_46
+
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result v3
+
+    if-lez v3, :cond_46
+
+    move-object v1, p1
+
+    :cond_46
+    const-string p1, ","
+
+    invoke-virtual {v1, p1}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object p1
+
+    array-length v1, p1
+
+    if-lez v1, :cond_75
+
+    new-instance v3, Ljava/util/ArrayList;
+
+    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
+
+    new-instance v4, Lcom/umeng/commonsdk/config/g;
+
+    invoke-direct {v4}, Lcom/umeng/commonsdk/config/g;-><init>()V
+
+    const/4 v5, 0x0
+
+    :goto_5a
+    if-ge v5, v1, :cond_75
+
+    invoke-virtual {v3, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    invoke-virtual {v3, v5}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, Lcom/umeng/commonsdk/config/e;
+
+    aget-object v7, p1, v5
+
+    sget-object v8, Lcom/umeng/commonsdk/config/FieldManager;->b:Lcom/umeng/commonsdk/config/b;
+
+    aget-object v9, v2, v5
+
+    invoke-static {v9}, Lcom/umeng/commonsdk/config/d;->b(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-interface {v6, v7, v8, v9}, Lcom/umeng/commonsdk/config/e;->a(Ljava/lang/String;Ljava/lang/Object;[Ljava/lang/String;)V
+
+    add-int/lit8 v5, v5, 0x1
+
+    goto :goto_5a
+
+    :cond_75
+    const/4 p1, 0x1
+
+    sput-boolean p1, Lcom/umeng/commonsdk/config/FieldManager;->c:Z
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_7a
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_7c
+    .catchall {:try_start_27 .. :try_end_7c} :catchall_7a
+
+    throw p1
+.end method
+
+.method public a(Landroid/content/Context;Ljava/lang/String;)V
+    .registers 12
+
+    const-string p1, "1001@3749699455,2130669566,262139,1983"
+
+    const-class v0, Lcom/umeng/commonsdk/config/d$a;
+
+    invoke-virtual {v0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-class v1, Lcom/umeng/commonsdk/config/d$b;
+
+    invoke-virtual {v1}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-class v2, Lcom/umeng/commonsdk/config/d$c;
+
+    invoke-virtual {v2}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v2
+
+    const-class v3, Lcom/umeng/commonsdk/config/d$d;
+
+    invoke-virtual {v3}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v3
+
+    filled-new-array {v0, v1, v2, v3}, [Ljava/lang/String;
+
+    move-result-object v1
+
+    sget-object v0, Lcom/umeng/commonsdk/config/FieldManager;->d:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    :try_start_21
+    sget-object v2, Lcom/umeng/commonsdk/config/FieldManager;->b:Lcom/umeng/commonsdk/config/b;
+
+    invoke-virtual {v2}, Lcom/umeng/commonsdk/config/b;->a()V
+
+    if-eqz p2, :cond_47
+
+    invoke-static {p2}, Lcom/umeng/commonsdk/config/FieldManager;->a(Ljava/lang/String;)Landroid/util/Pair;
+
+    move-result-object p2
+
+    iget-object v2, p2, Landroid/util/Pair;->first:Ljava/lang/Object;
+
+    check-cast v2, Ljava/lang/Long;
+
+    invoke-virtual {v2}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v2
+
+    const-wide/16 v4, 0x3e8
+
+    cmp-long v6, v2, v4
+
+    if-lez v6, :cond_47
+
+    iget-object p2, p2, Landroid/util/Pair;->second:Ljava/lang/Object;
+
+    check-cast p2, Ljava/lang/String;
+
+    if-eqz p2, :cond_47
+
+    invoke-virtual {p2}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    if-lez v2, :cond_47
+
+    move-object p1, p2
+
+    :cond_47
+    const-string p2, ","
+
+    invoke-virtual {p1, p2}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object p1
+
+    array-length p2, p1
+
+    if-lez p2, :cond_76
+
+    new-instance v2, Ljava/util/ArrayList;
+
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+
+    new-instance v3, Lcom/umeng/commonsdk/config/g;
+
+    invoke-direct {v3}, Lcom/umeng/commonsdk/config/g;-><init>()V
+
+    const/4 v4, 0x0
+
+    :goto_5b
+    if-ge v4, p2, :cond_76
+
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    invoke-virtual {v2, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Lcom/umeng/commonsdk/config/e;
+
+    aget-object v6, p1, v4
+
+    sget-object v7, Lcom/umeng/commonsdk/config/FieldManager;->b:Lcom/umeng/commonsdk/config/b;
+
+    aget-object v8, v1, v4
+
+    invoke-static {v8}, Lcom/umeng/commonsdk/config/d;->b(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-interface {v5, v6, v7, v8}, Lcom/umeng/commonsdk/config/e;->a(Ljava/lang/String;Ljava/lang/Object;[Ljava/lang/String;)V
+
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_5b
+
+    :cond_76
+    const/4 p1, 0x1
+
+    sput-boolean p1, Lcom/umeng/commonsdk/config/FieldManager;->c:Z
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_7b
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_7d
+    .catchall {:try_start_21 .. :try_end_7d} :catchall_7b
+
+    throw p1
+.end method

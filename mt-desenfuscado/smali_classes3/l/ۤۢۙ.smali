@@ -1,0 +1,89 @@
+.class public final Ll/ۤۢۙ;
+.super Ljava/lang/Object;
+.source "K6VB"
+
+
+# instance fields
+.field public final ֨:I
+
+.field public final ֫:Ll/ۜۢۙ;
+
+.field public final ۙ:I
+
+.field public final ۟:Ll/ܺۗ۟;
+
+.field public final ۡ:Ll/ۖܰۙ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۖܰۙ;Ll/ܺۗ۟;III)V
+    .registers 6
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    iput-object p1, p0, Ll/ۤۢۙ;->ۡ:Ll/ۖܰۙ;
+
+    invoke-static {p2}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    iput-object p2, p0, Ll/ۤۢۙ;->۟:Ll/ܺۗ۟;
+
+    iput p3, p0, Ll/ۤۢۙ;->֨:I
+
+    iput p4, p0, Ll/ۤۢۙ;->ۙ:I
+
+    new-instance p1, Ll/ۜۢۙ;
+
+    invoke-direct {p1, p4, p5}, Ll/ۜۢۙ;-><init>(II)V
+
+    iput-object p1, p0, Ll/ۤۢۙ;->֫:Ll/ۜۢۙ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫()Z
+    .registers 5
+
+    iget-object v0, p0, Ll/ۤۢۙ;->۟:Ll/ܺۗ۟;
+
+    :try_start_2
+    invoke-interface {v0}, Ll/ܺۗ۟;->ۚ֨()I
+
+    move-result v1
+    :try_end_6
+    .catch Ljava/lang/IllegalStateException; {:try_start_2 .. :try_end_6} :catch_1a
+
+    iget v2, p0, Ll/ۤۢۙ;->֨:I
+
+    if-ne v1, v2, :cond_1a
+
+    :try_start_a
+    invoke-interface {v0}, Ljava/lang/CharSequence;->length()I
+
+    move-result v1
+
+    iget v3, p0, Ll/ۤۢۙ;->ۙ:I
+
+    if-ne v1, v3, :cond_1a
+
+    invoke-interface {v0}, Ll/ܺۗ۟;->ۚ֨()I
+
+    move-result v0
+    :try_end_16
+    .catch Ljava/lang/IllegalStateException; {:try_start_a .. :try_end_16} :catch_1a
+
+    if-ne v0, v2, :cond_1a
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :catch_1a
+    :cond_1a
+    const/4 v0, 0x0
+
+    return v0
+.end method

@@ -1,0 +1,33 @@
+.class public Ll/ۨ۬;
+.super Ll/۬۬;
+.source "K51P"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ll/۬۬;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public ֫(Landroid/text/StaticLayout$Builder;Landroid/widget/TextView;)V
+    .registers 5
+
+    const-string v0, "getTextDirectionHeuristic"
+
+    sget-object v1, Landroid/text/TextDirectionHeuristics;->FIRSTSTRONG_LTR:Landroid/text/TextDirectionHeuristic;
+
+    invoke-static {v0, p2, v1}, Ll/֡۬;->֫(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, Landroid/text/TextDirectionHeuristic;
+
+    invoke-virtual {p1, p2}, Landroid/text/StaticLayout$Builder;->setTextDirection(Landroid/text/TextDirectionHeuristic;)Landroid/text/StaticLayout$Builder;
+
+    return-void
+.end method

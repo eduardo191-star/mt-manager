@@ -1,0 +1,363 @@
+.class public final Ll/ۤܿۖ;
+.super Ljava/lang/Object;
+.source "E411"
+
+# interfaces
+.implements Ljava/lang/Comparable;
+
+
+# static fields
+.field public static final ۠:Ll/ۢ֡ۜ;
+
+
+# instance fields
+.field public final ۗ:Ll/ۚۛ᩸;
+
+.field public final ۘ:Ll/᩶ۨۡ;
+
+.field public ۧ:Ll/۠ܿۖ;
+
+.field public final ܽ:Ljava/lang/ClassLoader;
+
+.field public ᩴ:Ll/ܶᩴ᩸;
+
+.field public final ᩶:Ll/ۜ᩹᩸;
+
+.field public ᩹:Ll/ۜܿۖ;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    const-class v0, Ll/ۤܿۖ;
+
+    invoke-static {v0}, Ll/۬֡ۜ;->֫(Ljava/lang/Class;)Ll/ۢ֡ۜ;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ۤܿۖ;->۠:Ll/ۢ֡ۜ;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/ۜ᩹᩸;Ll/ۚۛ᩸;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۤܿۖ;->᩶:Ll/ۜ᩹᩸;
+
+    invoke-interface {p1}, Ll/ۜ᩹᩸;->֫()Ll/᩶ۨۡ;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ۤܿۖ;->ۘ:Ll/᩶ۨۡ;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ۤܿۖ;->ܽ:Ljava/lang/ClassLoader;
+
+    iput-object p2, p0, Ll/ۤܿۖ;->ۗ:Ll/ۚۛ᩸;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final compareTo(Ljava/lang/Object;)I
+    .registers 3
+
+    check-cast p1, Ll/ۤܿۖ;
+
+    iget-object v0, p0, Ll/ۤܿۖ;->ۘ:Ll/᩶ۨۡ;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iget-object p1, p1, Ll/ۤܿۖ;->ۘ:Ll/᩶ۨۡ;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 4
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_4
+
+    return v0
+
+    :cond_4
+    instance-of v1, p1, Ll/ۤܿۖ;
+
+    if-nez v1, :cond_a
+
+    const/4 p1, 0x0
+
+    return p1
+
+    :cond_a
+    iget-object v1, p0, Ll/ۤܿۖ;->ۘ:Ll/᩶ۨۡ;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    check-cast p1, Ll/ۤܿۖ;
+
+    iget-object p1, p1, Ll/ۤܿۖ;->ۘ:Ll/᩶ۨۡ;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    return v0
+.end method
+
+.method public final hashCode()I
+    .registers 2
+
+    iget-object v0, p0, Ll/ۤܿۖ;->ۘ:Ll/᩶ۨۡ;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const v0, 0x5434294
+
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۤܿۖ;->ۘ:Ll/᩶ۨۡ;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const-string v0, "dex-input"
+
+    return-object v0
+.end method
+
+.method public final ֫()Ll/ۜܿۖ;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۤܿۖ;->᩹:Ll/ۜܿۖ;
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/ۜܿۖ;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ۤܿۖ;->᩹:Ll/ۜܿۖ;
+
+    return-void
+.end method
+
+.method public final ֫(Ll/۠ܿۖ;)V
+    .registers 6
+
+    iput-object p1, p0, Ll/ۤܿۖ;->ۧ:Ll/۠ܿۖ;
+
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Thread;->getContextClassLoader()Ljava/lang/ClassLoader;
+
+    move-result-object v1
+
+    iget-object v2, p0, Ll/ۤܿۖ;->ܽ:Ljava/lang/ClassLoader;
+
+    invoke-virtual {v0, v2}, Ljava/lang/Thread;->setContextClassLoader(Ljava/lang/ClassLoader;)V
+
+    :try_start_f
+    iget-object v2, p0, Ll/ۤܿۖ;->᩶:Ll/ۜ᩹᩸;
+
+    invoke-interface {v2, p1}, Ll/ۜ᩹᩸;->֫(Ll/۠ܿۖ;)V
+    :try_end_14
+    .catchall {:try_start_f .. :try_end_14} :catchall_15
+
+    goto :goto_20
+
+    :catchall_15
+    move-exception p1
+
+    :try_start_16
+    sget-object v2, Ll/ۤܿۖ;->۠:Ll/ۢ֡ۜ;
+
+    const-string v3, "Plugin init failed"
+
+    invoke-interface {v2, v3, p1}, Ll/ۢ֡ۜ;->֨(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Ll/ۤܿۖ;->ۧ:Ll/۠ܿۖ;
+    :try_end_20
+    .catchall {:try_start_16 .. :try_end_20} :catchall_24
+
+    :goto_20
+    invoke-virtual {v0, v1}, Ljava/lang/Thread;->setContextClassLoader(Ljava/lang/ClassLoader;)V
+
+    return-void
+
+    :catchall_24
+    move-exception p1
+
+    invoke-virtual {v0, v1}, Ljava/lang/Thread;->setContextClassLoader(Ljava/lang/ClassLoader;)V
+
+    throw p1
+.end method
+
+.method public final ֫(Ll/ܶᩴ᩸;)V
+    .registers 4
+
+    if-nez p1, :cond_3
+
+    return-void
+
+    :cond_3
+    iput-object p1, p0, Ll/ۤܿۖ;->ᩴ:Ll/ܶᩴ᩸;
+
+    :try_start_5
+    iget-object v0, p0, Ll/ۤܿۖ;->ۗ:Ll/ۚۛ᩸;
+
+    invoke-virtual {v0}, Ll/ۚۛ᩸;->ۛ()Ljava/util/HashMap;
+
+    move-result-object v0
+
+    check-cast p1, Ll/۬ᩴ᩸;
+
+    invoke-virtual {p1, v0}, Ll/۬ᩴ᩸;->֫(Ljava/util/Map;)V
+    :try_end_10
+    .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_10} :catch_11
+
+    return-void
+
+    :catch_11
+    move-exception p1
+
+    new-instance v0, Ll/᩷ۨۖ;
+
+    iget-object v1, p0, Ll/ۤܿۖ;->ۘ:Ll/᩶ۨۡ;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const-string v1, "Failed to apply options for plugin: dex-input"
+
+    invoke-direct {v0, v1, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw v0
+.end method
+
+.method public final ۙ()Ll/۠ܿۖ;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۤܿۖ;->ۧ:Ll/۠ܿۖ;
+
+    return-object v0
+.end method
+
+.method public final ۟()Ll/ܶᩴ᩸;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۤܿۖ;->ᩴ:Ll/ܶᩴ᩸;
+
+    return-object v0
+.end method
+
+.method public final ۨ()V
+    .registers 6
+
+    iget-object v0, p0, Ll/ۤܿۖ;->ۧ:Ll/۠ܿۖ;
+
+    if-eqz v0, :cond_2f
+
+    const/4 v0, 0x0
+
+    :try_start_5
+    iget-object v1, p0, Ll/ۤܿۖ;->᩶:Ll/ۜ᩹᩸;
+
+    invoke-static {v1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v2, Ll/ܺܿۖ;
+
+    const/4 v3, 0x0
+
+    invoke-direct {v2, v3, v1}, Ll/ܺܿۖ;-><init>(ILjava/lang/Object;)V
+
+    iget-object v1, p0, Ll/ۤܿۖ;->ܽ:Ljava/lang/ClassLoader;
+
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ljava/lang/Thread;->getContextClassLoader()Ljava/lang/ClassLoader;
+
+    move-result-object v4
+
+    invoke-virtual {v3, v1}, Ljava/lang/Thread;->setContextClassLoader(Ljava/lang/ClassLoader;)V
+    :try_end_1d
+    .catchall {:try_start_5 .. :try_end_1d} :catchall_2b
+
+    :try_start_1d
+    invoke-virtual {v2}, Ll/ܺܿۖ;->run()V
+    :try_end_20
+    .catchall {:try_start_1d .. :try_end_20} :catchall_26
+
+    :try_start_20
+    invoke-virtual {v3, v4}, Ljava/lang/Thread;->setContextClassLoader(Ljava/lang/ClassLoader;)V
+    :try_end_23
+    .catchall {:try_start_20 .. :try_end_23} :catchall_2b
+
+    iput-object v0, p0, Ll/ۤܿۖ;->ۧ:Ll/۠ܿۖ;
+
+    return-void
+
+    :catchall_26
+    move-exception v1
+
+    :try_start_27
+    invoke-virtual {v3, v4}, Ljava/lang/Thread;->setContextClassLoader(Ljava/lang/ClassLoader;)V
+
+    throw v1
+    :try_end_2b
+    .catchall {:try_start_27 .. :try_end_2b} :catchall_2b
+
+    :catchall_2b
+    move-exception v1
+
+    iput-object v0, p0, Ll/ۤܿۖ;->ۧ:Ll/۠ܿۖ;
+
+    throw v1
+
+    :cond_2f
+    return-void
+.end method
+
+.method public final ۫()Ll/᩶ۨۡ;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۤܿۖ;->ۘ:Ll/᩶ۨۡ;
+
+    return-object v0
+.end method
+
+.method public final ܶ()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۤܿۖ;->ۘ:Ll/᩶ۨۡ;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const-string v0, "dex-input"
+
+    return-object v0
+.end method

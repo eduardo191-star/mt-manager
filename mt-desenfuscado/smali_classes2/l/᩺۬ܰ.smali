@@ -1,0 +1,56 @@
+.class public final Ll/᩺۬ܰ;
+.super Ll/ۜۢܰ;
+.source "E9H5"
+
+
+# instance fields
+.field public ۙ:[B
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ll/ۜۢܰ;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨(Ll/ᩳ᩻ܰ;)V
+    .registers 4
+
+    const/4 v0, 0x2
+
+    invoke-virtual {p1, v0}, Ll/ۢܰܰ;->ۙ(I)V
+
+    invoke-virtual {p1}, Ll/ۢܰܰ;->ܶ()I
+
+    move-result v0
+
+    invoke-virtual {p1}, Ll/ۢܰܰ;->۫()I
+
+    move-result v1
+
+    if-lez v0, :cond_18
+
+    invoke-virtual {p1, v0}, Ll/ۢܰܰ;->۟(I)V
+
+    new-array v0, v1, [B
+
+    invoke-virtual {p1, v1, v0}, Ll/ۢܰܰ;->֨(I[B)V
+
+    iput-object v0, p0, Ll/᩺۬ܰ;->ۙ:[B
+
+    :cond_18
+    return-void
+.end method
+
+.method public final ܿ()[B
+    .registers 2
+
+    iget-object v0, p0, Ll/᩺۬ܰ;->ۙ:[B
+
+    return-object v0
+.end method

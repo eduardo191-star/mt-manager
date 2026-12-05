@@ -1,0 +1,72 @@
+.class public final Ll/᩹ۧ᩵;
+.super Ll/ۘ᩸᩵;
+.source "X1Y9"
+
+
+# static fields
+.field public static final ܽ:Ll/᩹ۧ᩵;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 3
+
+    new-instance v0, Ll/᩹ۧ᩵;
+
+    const v1, 0x7f1207af
+
+    const v2, 0x7f080244
+
+    invoke-direct {v0, v1, v2}, Ll/ۘ᩸᩵;-><init>(II)V
+
+    sput-object v0, Ll/᩹ۧ᩵;->ܽ:Ll/᩹ۧ᩵;
+
+    return-void
+.end method
+
+.method public static ܶ()Ll/᩹ۧ᩵;
+    .registers 1
+
+    sget-object v0, Ll/᩹ۧ᩵;->ܽ:Ll/᩹ۧ᩵;
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final ֫(Ll/ۘ᩸᩵;)Ll/ۘ᩸᩵;
+    .registers 3
+
+    sget-object v0, Ll/᩹ۧ᩵;->ܽ:Ll/᩹ۧ᩵;
+
+    if-eq p0, v0, :cond_8
+
+    invoke-super {p0, p1}, Ll/ۘ᩸᩵;->֫(Ll/ۘ᩸᩵;)Ll/ۘ᩸᩵;
+
+    return-object p0
+
+    :cond_8
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    invoke-direct {p1}, Ljava/lang/IllegalStateException;-><init>()V
+
+    throw p1
+.end method
+
+.method public final ۟(Ll/ܶۚ᩵;)Z
+    .registers 2
+
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final ۡ(Ll/ܶۚ᩵;)V
+    .registers 2
+
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {p1}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    throw p1
+.end method

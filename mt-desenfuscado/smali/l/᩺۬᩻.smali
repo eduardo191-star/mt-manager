@@ -1,0 +1,139 @@
+.class public final Ll/᩺۬᩻;
+.super Ll/ܶ۬᩻;
+.source "J8X0"
+
+
+# virtual methods
+.method public final ֫()Ljava/util/Collection;
+    .registers 3
+
+    const-string v0, "http"
+
+    const-string v1, "https"
+
+    filled-new-array {v0, v1}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֫(Ljava/lang/String;)Ll/᩷ۢ᩻;
+    .registers 6
+
+    const-string v0, "Bad response code: "
+
+    :try_start_2
+    new-instance v1, Ljava/net/URL;
+
+    invoke-direct {v1, p1}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1}, Ljava/net/URL;->openConnection()Ljava/net/URLConnection;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/net/HttpURLConnection;
+
+    invoke-virtual {v1}, Ljava/net/URLConnection;->connect()V
+
+    invoke-virtual {v1}, Ljava/net/HttpURLConnection;->getResponseCode()I
+
+    move-result v2
+
+    const/16 v3, 0xc8
+
+    if-lt v2, v3, :cond_42
+
+    const/16 v3, 0x12c
+
+    if-ge v2, v3, :cond_42
+
+    const-string v0, "Content-Type"
+
+    invoke-virtual {v1, v0}, Ljava/net/URLConnection;->getHeaderField(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    if-nez v0, :cond_26
+
+    const/4 v0, 0x0
+
+    goto :goto_34
+
+    :cond_26
+    const/16 v2, 0x3b
+
+    invoke-virtual {v0, v2}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v2
+
+    const/4 v3, -0x1
+
+    if-le v2, v3, :cond_34
+
+    const/4 v3, 0x0
+
+    invoke-virtual {v0, v3, v2}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v0
+
+    :cond_34
+    :goto_34
+    new-instance v2, Ljava/io/BufferedInputStream;
+
+    invoke-virtual {v1}, Ljava/net/URLConnection;->getInputStream()Ljava/io/InputStream;
+
+    move-result-object v1
+
+    invoke-direct {v2, v1}, Ljava/io/BufferedInputStream;-><init>(Ljava/io/InputStream;)V
+
+    invoke-static {v2, v0}, Ll/ᩳۢ᩻;->֫(Ljava/io/InputStream;Ljava/lang/String;)Ll/᩷ۢ᩻;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_42
+    new-instance v1, Ljava/io/IOException;
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ", url: "
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {v1, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+    :try_end_5c
+    .catch Ljava/io/IOException; {:try_start_2 .. :try_end_5c} :catch_5c
+
+    :catch_5c
+    move-exception v0
+
+    new-instance v1, Ljava/lang/IllegalStateException;
+
+    const-string v2, "Exception obtaining network resource: "
+
+    invoke-static {v2, p1}, Ll/ۢۖ۟;->֫(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v1, p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw v1
+.end method

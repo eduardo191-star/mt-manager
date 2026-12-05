@@ -1,0 +1,768 @@
+.class public final Ll/ۚ۫ۖ;
+.super Ljava/lang/Object;
+.source "X4UI"
+
+
+# direct methods
+.method public static ֫(Ll/᩵ۗ᩸;)Ljava/lang/Object;
+    .registers 4
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_4
+
+    return-object v0
+
+    :cond_4
+    invoke-virtual {p0}, Ll/᩵ۗ᩸;->֨()Ljava/lang/Object;
+
+    move-result-object v1
+
+    sget-object v2, Ll/᩺۫ۖ;->֨:[I
+
+    invoke-virtual {p0}, Ll/᩵ۗ᩸;->֫()Ll/۟ۗ᩸;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Enum;->ordinal()I
+
+    move-result p0
+
+    aget p0, v2, p0
+
+    packed-switch p0, :pswitch_data_b6
+
+    return-object v0
+
+    :pswitch_18
+    check-cast v1, Ljava/lang/String;
+
+    invoke-static {v1}, Ll/۫۠᩸;->ۡ(Ljava/lang/String;)Ll/۫۠᩸;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_1f
+    check-cast v1, Ljava/lang/String;
+
+    return-object v1
+
+    :pswitch_22
+    check-cast v1, Ljava/lang/Double;
+
+    invoke-virtual {v1}, Ljava/lang/Double;->doubleValue()D
+
+    move-result-wide v0
+
+    invoke-static {v0, v1}, Ljava/lang/Double;->doubleToLongBits(D)J
+
+    move-result-wide v0
+
+    sget-object p0, Ll/۫۠᩸;->ܶ:Ll/۫۠᩸;
+
+    sget v2, Ll/۬۠᩸;->ܽ:I
+
+    invoke-static {v0, v1, p0}, Ll/᩻۠᩸;->֨(JLl/۫۠᩸;)Ll/᩻۠᩸;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_35
+    check-cast v1, Ljava/lang/Float;
+
+    invoke-virtual {v1}, Ljava/lang/Float;->floatValue()F
+
+    move-result p0
+
+    invoke-static {p0}, Ljava/lang/Float;->floatToIntBits(F)I
+
+    move-result p0
+
+    int-to-long v0, p0
+
+    sget-object p0, Ll/۫۠᩸;->ۢ:Ll/۫۠᩸;
+
+    sget v2, Ll/۬۠᩸;->ܽ:I
+
+    invoke-static {v0, v1, p0}, Ll/᩻۠᩸;->֨(JLl/۫۠᩸;)Ll/᩻۠᩸;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_49
+    check-cast v1, Ljava/lang/Long;
+
+    invoke-virtual {v1}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v0
+
+    sget-object p0, Ll/۫۠᩸;->᩻:Ll/۫۠᩸;
+
+    sget v2, Ll/۬۠᩸;->ܽ:I
+
+    invoke-static {v0, v1, p0}, Ll/᩻۠᩸;->֨(JLl/۫۠᩸;)Ll/᩻۠᩸;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_58
+    check-cast v1, Ljava/lang/Integer;
+
+    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p0
+
+    int-to-long v0, p0
+
+    sget-object p0, Ll/۫۠᩸;->۬:Ll/۫۠᩸;
+
+    sget v2, Ll/۬۠᩸;->ܽ:I
+
+    invoke-static {v0, v1, p0}, Ll/᩻۠᩸;->֨(JLl/۫۠᩸;)Ll/᩻۠᩸;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_68
+    check-cast v1, Ljava/lang/Character;
+
+    invoke-virtual {v1}, Ljava/lang/Character;->charValue()C
+
+    move-result p0
+
+    int-to-long v0, p0
+
+    sget-object p0, Ll/۫۠᩸;->ۙ:Ll/۫۠᩸;
+
+    sget v2, Ll/۬۠᩸;->ܽ:I
+
+    invoke-static {v0, v1, p0}, Ll/᩻۠᩸;->֨(JLl/۫۠᩸;)Ll/᩻۠᩸;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_78
+    check-cast v1, Ljava/lang/Short;
+
+    invoke-virtual {v1}, Ljava/lang/Short;->shortValue()S
+
+    move-result p0
+
+    int-to-long v0, p0
+
+    sget-object p0, Ll/۫۠᩸;->᩶:Ll/۫۠᩸;
+
+    sget v2, Ll/۬۠᩸;->ܽ:I
+
+    invoke-static {v0, v1, p0}, Ll/᩻۠᩸;->֨(JLl/۫۠᩸;)Ll/᩻۠᩸;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_88
+    check-cast v1, Ljava/lang/Byte;
+
+    invoke-virtual {v1}, Ljava/lang/Byte;->byteValue()B
+
+    move-result p0
+
+    int-to-long v0, p0
+
+    sget-object p0, Ll/۫۠᩸;->ۡ:Ll/۫۠᩸;
+
+    sget v2, Ll/۬۠᩸;->ܽ:I
+
+    invoke-static {v0, v1, p0}, Ll/᩻۠᩸;->֨(JLl/۫۠᩸;)Ll/᩻۠᩸;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_98
+    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    invoke-virtual {p0, v1}, Ljava/lang/Boolean;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_a5
+
+    invoke-static {}, Ll/᩻۠᩸;->᩻֫()Ll/᩻۠᩸;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_a5
+    invoke-static {}, Ll/᩻۠᩸;->ܰ֫()Ll/᩻۠᩸;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_aa
+    sget-object p0, Ll/۫۠᩸;->᩹:Ll/۫۠᩸;
+
+    sget v0, Ll/۬۠᩸;->ܽ:I
+
+    const-wide/16 v0, 0x0
+
+    invoke-static {v0, v1, p0}, Ll/᩻۠᩸;->֨(JLl/۫۠᩸;)Ll/᩻۠᩸;
+
+    move-result-object p0
+
+    return-object p0
+
+    nop
+
+    :pswitch_data_b6
+    .packed-switch 0x1
+        :pswitch_aa
+        :pswitch_98
+        :pswitch_88
+        :pswitch_78
+        :pswitch_68
+        :pswitch_58
+        :pswitch_49
+        :pswitch_35
+        :pswitch_22
+        :pswitch_1f
+        :pswitch_18
+    .end packed-switch
+.end method
+
+.method public static ֫(Ll/۫ۤ᩸;)Ll/֡۠᩸;
+    .registers 5
+
+    const-string v0, "java.lang.invoke.MethodHandles.Lookup"
+
+    invoke-static {v0}, Ll/۫۠᩸;->֨(Ljava/lang/String;)Ll/۫۠᩸;
+
+    move-result-object v0
+
+    const-string v1, "java.lang.invoke.MethodHandles"
+
+    invoke-static {v1}, Ll/۫۠᩸;->֨(Ljava/lang/String;)Ll/۫۠᩸;
+
+    move-result-object v1
+
+    invoke-static {p0, v1}, Ll/۠ۧ᩸;->֫(Ll/۫ۤ᩸;Ll/۫۠᩸;)Ll/۠ۧ᩸;
+
+    move-result-object v1
+
+    const-string v2, "lookup"
+
+    sget-object v3, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+
+    invoke-static {p0, v1, v2, v3, v0}, Ll/֨ۘ᩸;->֫(Ll/۫ۤ᩸;Ll/۠ۧ᩸;Ljava/lang/String;Ljava/util/List;Ll/۫۠᩸;)Ll/֨ۘ᩸;
+
+    move-result-object p0
+
+    new-instance v0, Ll/ۗۘ᩸;
+
+    sget-object v1, Ll/᩶ۘ᩸;->ۘ:Ll/᩶ۘ᩸;
+
+    const/4 v2, 0x0
+
+    invoke-direct {v0, p0, v1, v2}, Ll/ۗۘ᩸;-><init>(Ll/֨ۘ᩸;Ll/᩶ۘ᩸;I)V
+
+    invoke-static {v0}, Ll/۬۠᩸;->֨(Ll/ۧܺ᩸;)Ll/֡۠᩸;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(Ll/۫ۤ᩸;Ll/ᩳ᩹᩸;)Ll/ۗۘ᩸;
+    .registers 8
+
+    invoke-interface {p1}, Ll/ᩳ᩹᩸;->ۡ()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/۫۠᩸;->ۡ(Ljava/lang/String;)Ll/۫۠᩸;
+
+    move-result-object v0
+
+    invoke-interface {p1}, Ll/ᩳ᩹᩸;->ۙ()Ljava/util/List;
+
+    move-result-object p1
+
+    new-instance v1, Ll/᩸᩺ۙ;
+
+    const/4 v2, 0x5
+
+    invoke-direct {v1, v2}, Ll/᩸᩺ۙ;-><init>(I)V
+
+    invoke-static {p1, v1}, Ll/ۛۨۖ;->֫(Ljava/util/Collection;Ljava/util/function/Function;)Ljava/util/List;
+
+    move-result-object p1
+
+    new-instance v1, Ljava/util/ArrayList;
+
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
+    move-result v2
+
+    add-int/lit8 v2, v2, 0x1
+
+    invoke-direct {v1, v2}, Ljava/util/ArrayList;-><init>(I)V
+
+    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    invoke-virtual {v1, p1}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    const-string p1, "java.lang.invoke.MethodType"
+
+    invoke-static {p1}, Ll/۫۠᩸;->֨(Ljava/lang/String;)Ll/۫۠᩸;
+
+    move-result-object p1
+
+    invoke-static {p0, p1}, Ll/۠ۧ᩸;->֫(Ll/۫ۤ᩸;Ll/۫۠᩸;)Ll/۠ۧ᩸;
+
+    move-result-object v0
+
+    const-string v2, "methodType"
+
+    invoke-static {p0, v0, v2, v1, p1}, Ll/֨ۘ᩸;->֫(Ll/۫ۤ᩸;Ll/۠ۧ᩸;Ljava/lang/String;Ljava/util/List;Ll/۫۠᩸;)Ll/֨ۘ᩸;
+
+    move-result-object p1
+
+    new-instance v0, Ll/ۗۘ᩸;
+
+    sget-object v2, Ll/᩶ۘ᩸;->ۘ:Ll/᩶ۘ᩸;
+
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
+
+    move-result v3
+
+    invoke-direct {v0, p1, v2, v3}, Ll/ۗۘ᩸;-><init>(Ll/֨ۘ᩸;Ll/᩶ۘ᩸;I)V
+
+    invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :goto_46
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_80
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/۫۠᩸;
+
+    invoke-virtual {v1}, Ll/۫۠᩸;->᩹()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_73
+
+    new-instance v2, Ll/᩸ۘ᩸;
+
+    sget-object v3, Ll/ۜۘ᩸;->۠֫:Ll/ۜۘ᩸;
+
+    invoke-virtual {v1}, Ll/۫۠᩸;->ܰ()Ll/᩺۠᩸;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ll/᩺۠᩸;->֫()Ll/۫۠᩸;
+
+    move-result-object v1
+
+    invoke-static {p0, v1}, Ll/۠ۧ᩸;->֫(Ll/۫ۤ᩸;Ll/۫۠᩸;)Ll/۠ۧ᩸;
+
+    move-result-object v4
+
+    const-string v5, "TYPE"
+
+    invoke-static {p0, v4, v5, v1}, Ll/ܳۧ᩸;->֫(Ll/۫ۤ᩸;Ll/۠ۧ᩸;Ljava/lang/String;Ll/۫۠᩸;)Ll/ܳۧ᩸;
+
+    move-result-object v1
+
+    const/4 v4, 0x0
+
+    invoke-direct {v2, v3, v1, v4}, Ll/᩸ۘ᩸;-><init>(Ll/ۜۘ᩸;Ljava/lang/Object;I)V
+
+    goto :goto_78
+
+    :cond_73
+    new-instance v2, Ll/ܶۘ᩸;
+
+    invoke-direct {v2, v1}, Ll/ܶۘ᩸;-><init>(Ll/۫۠᩸;)V
+
+    :goto_78
+    invoke-static {v2}, Ll/۬۠᩸;->֨(Ll/ۧܺ᩸;)Ll/֡۠᩸;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ll/ۧܺ᩸;->֫(Ll/۬۠᩸;)V
+
+    goto :goto_46
+
+    :cond_80
+    return-object v0
+.end method
+
+.method public static ֫(Ll/۫ۤ᩸;Ll/᩵ۗ᩸;)Ll/۬۠᩸;
+    .registers 11
+
+    invoke-virtual {p1}, Ll/᩵ۗ᩸;->֨()Ljava/lang/Object;
+
+    move-result-object v0
+
+    sget-object v1, Ll/᩺۫ۖ;->֨:[I
+
+    invoke-virtual {p1}, Ll/᩵ۗ᩸;->֫()Ll/۟ۗ᩸;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v2
+
+    aget v1, v1, v2
+
+    packed-switch v1, :pswitch_data_140
+
+    new-instance p0, Ll/᩷ۨۖ;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "Unsupported type for raw invoke-custom: "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ll/᩵ۗ᩸;->֫()Ll/۟ۗ᩸;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :pswitch_2b
+    check-cast v0, Ll/᩷᩹᩸;
+
+    invoke-interface {v0}, Ll/᩷᩹᩸;->getType()Ll/֨ۗ᩸;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ll/֨ۗ᩸;->֫()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_50
+
+    new-instance p0, Ll/ܿۘ᩸;
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string v1, "FIELD:"
+
+    invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-interface {v0}, Ll/᩷᩹᩸;->֨()Ll/۠᩹᩸;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Ll/ܿۘ᩸;-><init>(Ljava/lang/String;)V
+
+    goto/16 :goto_f7
+
+    :cond_50
+    invoke-interface {v0}, Ll/᩷᩹᩸;->ۡ()Ll/ܳ᩹᩸;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Ll/ܳ᩹᩸;->֫()V
+
+    const-string v1, "java.lang.invoke.MethodHandles.Lookup"
+
+    invoke-static {v1}, Ll/۫۠᩸;->֨(Ljava/lang/String;)Ll/۫۠᩸;
+
+    move-result-object v1
+
+    invoke-static {p0, v1}, Ll/۠ۧ᩸;->֫(Ll/۫ۤ᩸;Ll/۫۠᩸;)Ll/۠ۧ᩸;
+
+    move-result-object v1
+
+    invoke-interface {v0}, Ll/᩷᩹᩸;->getType()Ll/֨ۗ᩸;
+
+    move-result-object v0
+
+    sget-object v2, Ll/᩺۫ۖ;->֫:[I
+
+    invoke-virtual {v0}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v3
+
+    aget v2, v2, v3
+
+    const/4 v3, 0x3
+
+    const/4 v4, 0x2
+
+    const/4 v5, 0x1
+
+    const/4 v6, 0x4
+
+    if-eq v2, v5, :cond_96
+
+    if-eq v2, v4, :cond_93
+
+    if-eq v2, v3, :cond_90
+
+    if-eq v2, v6, :cond_90
+
+    const/4 v7, 0x5
+
+    if-eq v2, v7, :cond_90
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v7, "<"
+
+    invoke-direct {v2, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 v0, 0x3e
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    goto :goto_98
+
+    :cond_90
+    const-string v0, "findVirtual"
+
+    goto :goto_98
+
+    :cond_93
+    const-string v0, "findConstructor"
+
+    goto :goto_98
+
+    :cond_96
+    const-string v0, "findStatic"
+
+    :goto_98
+    const-string v2, "java.lang.invoke.MethodType"
+
+    invoke-static {v2}, Ll/۫۠᩸;->֨(Ljava/lang/String;)Ll/۫۠᩸;
+
+    move-result-object v2
+
+    new-array v3, v3, [Ll/۫۠᩸;
+
+    sget-object v7, Ll/۫۠᩸;->᩵:Ll/۫۠᩸;
+
+    const/4 v8, 0x0
+
+    aput-object v7, v3, v8
+
+    sget-object v7, Ll/۫۠᩸;->ܽ:Ll/۫۠᩸;
+
+    aput-object v7, v3, v5
+
+    aput-object v2, v3, v4
+
+    invoke-static {v3}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v2
+
+    const-string v3, "java.lang.invoke.MethodHandle"
+
+    invoke-static {v3}, Ll/۫۠᩸;->֨(Ljava/lang/String;)Ll/۫۠᩸;
+
+    move-result-object v3
+
+    invoke-static {p0, v1, v0, v2, v3}, Ll/֨ۘ᩸;->֫(Ll/۫ۤ᩸;Ll/۠ۧ᩸;Ljava/lang/String;Ljava/util/List;Ll/۫۠᩸;)Ll/֨ۘ᩸;
+
+    move-result-object v0
+
+    new-instance v1, Ll/ۗۘ᩸;
+
+    sget-object v2, Ll/᩶ۘ᩸;->᩶:Ll/᩶ۘ᩸;
+
+    invoke-direct {v1, v0, v2, v6}, Ll/ۗۘ᩸;-><init>(Ll/֨ۘ᩸;Ll/᩶ۘ᩸;I)V
+
+    invoke-static {p0}, Ll/ۚ۫ۖ;->֫(Ll/۫ۤ᩸;)Ll/֡۠᩸;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Ll/ۧܺ᩸;->֫(Ll/۬۠᩸;)V
+
+    new-instance v0, Ll/ܶۘ᩸;
+
+    invoke-interface {p1}, Ll/ܳ᩹᩸;->۟()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v2}, Ll/۫۠᩸;->֨(Ljava/lang/String;)Ll/۫۠᩸;
+
+    move-result-object v2
+
+    invoke-direct {v0, v2}, Ll/ܶۘ᩸;-><init>(Ll/۫۠᩸;)V
+
+    invoke-static {v0}, Ll/۬۠᩸;->֨(Ll/ۧܺ᩸;)Ll/֡۠᩸;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Ll/ۧܺ᩸;->֫(Ll/۬۠᩸;)V
+
+    new-instance v0, Ll/ܿۘ᩸;
+
+    invoke-interface {p1}, Ll/ܳ᩹᩸;->getName()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v0, v2}, Ll/ܿۘ᩸;-><init>(Ljava/lang/String;)V
+
+    invoke-static {v0}, Ll/۬۠᩸;->֨(Ll/ۧܺ᩸;)Ll/֡۠᩸;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Ll/ۧܺ᩸;->֫(Ll/۬۠᩸;)V
+
+    invoke-static {p0, p1}, Ll/ۚ۫ۖ;->֫(Ll/۫ۤ᩸;Ll/ᩳ᩹᩸;)Ll/ۗۘ᩸;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ll/۬۠᩸;->֨(Ll/ۧܺ᩸;)Ll/֡۠᩸;
+
+    move-result-object p0
+
+    invoke-virtual {v1, p0}, Ll/ۧܺ᩸;->֫(Ll/۬۠᩸;)V
+
+    move-object p0, v1
+
+    :goto_f7
+    invoke-static {p0}, Ll/۬۠᩸;->֨(Ll/ۧܺ᩸;)Ll/֡۠᩸;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_fc
+    check-cast v0, Ll/ᩳ᩹᩸;
+
+    invoke-static {p0, v0}, Ll/ۚ۫ۖ;->֫(Ll/۫ۤ᩸;Ll/ᩳ᩹᩸;)Ll/ۗۘ᩸;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ll/۬۠᩸;->֨(Ll/ۧܺ᩸;)Ll/֡۠᩸;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_107
+    new-instance p0, Ll/ܶۘ᩸;
+
+    check-cast v0, Ljava/lang/String;
+
+    invoke-static {v0}, Ll/۫۠᩸;->ۡ(Ljava/lang/String;)Ll/۫۠᩸;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Ll/ܶۘ᩸;-><init>(Ll/۫۠᩸;)V
+
+    invoke-static {p0}, Ll/۬۠᩸;->֨(Ll/ۧܺ᩸;)Ll/֡۠᩸;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_117
+    new-instance p0, Ll/ܿۘ᩸;
+
+    check-cast v0, Ljava/lang/String;
+
+    invoke-direct {p0, v0}, Ll/ܿۘ᩸;-><init>(Ljava/lang/String;)V
+
+    invoke-static {p0}, Ll/۬۠᩸;->֨(Ll/ۧܺ᩸;)Ll/֡۠᩸;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_123
+    check-cast v0, Ljava/lang/Boolean;
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_12e
+
+    const-wide/16 p0, 0x0
+
+    goto :goto_130
+
+    :cond_12e
+    const-wide/16 p0, 0x1
+
+    :goto_130
+    sget-object v0, Ll/۫۠᩸;->֨:Ll/۫۠᩸;
+
+    sget v1, Ll/۬۠᩸;->ܽ:I
+
+    invoke-static {p0, p1, v0}, Ll/᩻۠᩸;->֨(JLl/۫۠᩸;)Ll/᩻۠᩸;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_139
+    invoke-static {p1}, Ll/ۚ۫ۖ;->֫(Ll/᩵ۗ᩸;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ll/۬۠᩸;
+
+    return-object p0
+
+    :pswitch_data_140
+    .packed-switch 0x1
+        :pswitch_139
+        :pswitch_123
+        :pswitch_139
+        :pswitch_139
+        :pswitch_139
+        :pswitch_139
+        :pswitch_139
+        :pswitch_139
+        :pswitch_139
+        :pswitch_117
+        :pswitch_107
+        :pswitch_fc
+        :pswitch_2b
+    .end packed-switch
+.end method

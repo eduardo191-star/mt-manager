@@ -1,0 +1,47 @@
+.class public final Ll/֨֡۬;
+.super Ljava/lang/Object;
+.source "A5XF"
+
+
+# instance fields
+.field public final ֨:J
+
+.field public final ֫:J
+
+.field public final ۙ:I
+
+.field public final ۟:I
+
+.field public final ۡ:J
+
+.field public final ܶ:J
+
+.field public final ܿ:Z
+
+.field public final ᩵:J
+
+
+# direct methods
+.method public constructor <init>(IIJJJJJIZ)V
+    .registers 15
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Ll/֨֡۬;->۟:I
+
+    iput p2, p0, Ll/֨֡۬;->ۙ:I
+
+    iput-wide p3, p0, Ll/֨֡۬;->᩵:J
+
+    iput-wide p5, p0, Ll/֨֡۬;->֫:J
+
+    iput-wide p7, p0, Ll/֨֡۬;->ܶ:J
+
+    iput-wide p9, p0, Ll/֨֡۬;->֨:J
+
+    iput-wide p11, p0, Ll/֨֡۬;->ۡ:J
+
+    iput-boolean p14, p0, Ll/֨֡۬;->ܿ:Z
+
+    return-void
+.end method

@@ -1,0 +1,222 @@
+.class public final Ll/ܰ᩹ۖ;
+.super Ljava/lang/Object;
+.source "QA04"
+
+# interfaces
+.implements Ll/۬᩹ۖ;
+.implements Ll/֡᩹ۖ;
+
+
+# instance fields
+.field public ۗ:[B
+
+.field public ᩹:[I
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>([B[I)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p2, p0, Ll/ܰ᩹ۖ;->᩹:[I
+
+    iput-object p1, p0, Ll/ܰ᩹ۖ;->ۗ:[B
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final size()I
+    .registers 4
+
+    iget-object v0, p0, Ll/ܰ᩹ۖ;->᩹:[I
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_9
+
+    array-length v0, v0
+
+    mul-int/lit8 v0, v0, 0x2
+
+    goto :goto_a
+
+    :cond_9
+    const/4 v0, 0x0
+
+    :goto_a
+    add-int/lit8 v0, v0, 0x4
+
+    iget-object v2, p0, Ll/ܰ᩹ۖ;->ۗ:[B
+
+    if-eqz v2, :cond_11
+
+    array-length v1, v2
+
+    :cond_11
+    add-int/2addr v0, v1
+
+    return v0
+.end method
+
+.method public final ֫()I
+    .registers 2
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final ֫(II[B)I
+    .registers 10
+
+    invoke-static {p1, p3}, Ll/᩶᩹ۖ;->֫(I[B)I
+
+    move-result p2
+
+    add-int/lit8 v0, p1, 0x2
+
+    invoke-static {v0, p3}, Ll/᩶᩹ۖ;->֫(I[B)I
+
+    move-result v0
+
+    add-int/lit8 v1, p1, 0x4
+
+    new-array v2, p2, [I
+
+    iput-object v2, p0, Ll/ܰ᩹ۖ;->᩹:[I
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    :goto_12
+    if-ge v3, p2, :cond_21
+
+    iget-object v4, p0, Ll/ܰ᩹ۖ;->᩹:[I
+
+    invoke-static {v1, p3}, Ll/᩶᩹ۖ;->֫(I[B)I
+
+    move-result v5
+
+    aput v5, v4, v3
+
+    add-int/lit8 v1, v1, 0x2
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_12
+
+    :cond_21
+    new-array p2, v0, [B
+
+    iput-object p2, p0, Ll/ܰ᩹ۖ;->ۗ:[B
+
+    invoke-static {p3, v1, p2, v2, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    add-int/2addr v1, v0
+
+    sub-int/2addr v1, p1
+
+    return v1
+.end method
+
+.method public final ֫(I[B)I
+    .registers 10
+
+    iget-object v0, p0, Ll/ܰ᩹ۖ;->᩹:[I
+
+    const-wide/16 v1, 0x0
+
+    if-eqz v0, :cond_9
+
+    array-length v0, v0
+
+    int-to-long v3, v0
+
+    goto :goto_a
+
+    :cond_9
+    move-wide v3, v1
+
+    :goto_a
+    invoke-static {v3, v4, p1, p2}, Ll/᩶᩹ۖ;->֫(JI[B)V
+
+    iget-object v0, p0, Ll/ܰ᩹ۖ;->ۗ:[B
+
+    if-eqz v0, :cond_13
+
+    array-length v0, v0
+
+    int-to-long v1, v0
+
+    :cond_13
+    add-int/lit8 v0, p1, 0x2
+
+    invoke-static {v1, v2, v0, p2}, Ll/᩶᩹ۖ;->֫(JI[B)V
+
+    add-int/lit8 v0, p1, 0x4
+
+    iget-object v1, p0, Ll/ܰ᩹ۖ;->᩹:[I
+
+    const/4 v2, 0x0
+
+    if-eqz v1, :cond_2e
+
+    array-length v3, v1
+
+    const/4 v4, 0x0
+
+    :goto_21
+    if-ge v4, v3, :cond_2e
+
+    aget v5, v1, v4
+
+    int-to-long v5, v5
+
+    invoke-static {v5, v6, v0, p2}, Ll/᩶᩹ۖ;->֫(JI[B)V
+
+    add-int/lit8 v0, v0, 0x2
+
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_21
+
+    :cond_2e
+    iget-object v1, p0, Ll/ܰ᩹ۖ;->ۗ:[B
+
+    if-eqz v1, :cond_3a
+
+    array-length v3, v1
+
+    invoke-static {v1, v2, p2, v0, v3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    iget-object p2, p0, Ll/ܰ᩹ۖ;->ۗ:[B
+
+    array-length p2, p2
+
+    add-int/2addr v0, p2
+
+    :cond_3a
+    sub-int/2addr v0, p1
+
+    return v0
+.end method
+
+.method public final ۡ()[I
+    .registers 2
+
+    iget-object v0, p0, Ll/ܰ᩹ۖ;->᩹:[I
+
+    return-object v0
+.end method

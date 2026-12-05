@@ -1,0 +1,67 @@
+.class public abstract Ll/ܶۚ֡;
+.super Ljava/lang/Object;
+.source "U87V"
+
+
+# static fields
+.field public static final ֫:Ll/ܶۚ֡;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 5
+
+    invoke-static {}, Ll/ۧ᩺֡;->֫()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1c
+
+    :try_start_6
+    const-class v0, Ljava/lang/reflect/AccessibleObject;
+
+    const-string v1, "canAccess"
+
+    const/4 v2, 0x1
+
+    new-array v2, v2, [Ljava/lang/Class;
+
+    const-class v3, Ljava/lang/Object;
+
+    const/4 v4, 0x0
+
+    aput-object v3, v2, v4
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v0
+
+    new-instance v1, Ll/ۙۚ֡;
+
+    invoke-direct {v1, v0}, Ll/ۙۚ֡;-><init>(Ljava/lang/reflect/Method;)V
+    :try_end_1b
+    .catch Ljava/lang/NoSuchMethodException; {:try_start_6 .. :try_end_1b} :catch_1c
+
+    goto :goto_1d
+
+    :catch_1c
+    :cond_1c
+    const/4 v1, 0x0
+
+    :goto_1d
+    if-nez v1, :cond_24
+
+    new-instance v1, Ll/᩵ۚ֡;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    :cond_24
+    sput-object v1, Ll/ܶۚ֡;->֫:Ll/ܶۚ֡;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract ֫(Ljava/lang/Object;Ljava/lang/reflect/AccessibleObject;)Z
+.end method

@@ -1,0 +1,380 @@
+.class public abstract enum Ll/۟ܶ᩸;
+.super Ljava/lang/Enum;
+.source "N673"
+
+# interfaces
+.implements Ll/۬ܶ᩸;
+
+
+# static fields
+.field public static final enum DAY_OF_QUARTER:Ll/۟ܶ᩸;
+
+.field public static final enum QUARTER_OF_YEAR:Ll/۟ܶ᩸;
+
+.field public static final enum WEEK_BASED_YEAR:Ll/۟ܶ᩸;
+
+.field public static final enum WEEK_OF_WEEK_BASED_YEAR:Ll/۟ܶ᩸;
+
+.field public static final a:[I
+
+.field public static final synthetic b:[Ll/۟ܶ᩸;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 6
+
+    new-instance v0, Ll/ܳ᩵᩸;
+
+    invoke-direct {v0}, Ll/ܳ᩵᩸;-><init>()V
+
+    sput-object v0, Ll/۟ܶ᩸;->DAY_OF_QUARTER:Ll/۟ܶ᩸;
+
+    new-instance v1, Ll/֫ܶ᩸;
+
+    invoke-direct {v1}, Ll/֫ܶ᩸;-><init>()V
+
+    sput-object v1, Ll/۟ܶ᩸;->QUARTER_OF_YEAR:Ll/۟ܶ᩸;
+
+    new-instance v2, Ll/֨ܶ᩸;
+
+    invoke-direct {v2}, Ll/֨ܶ᩸;-><init>()V
+
+    sput-object v2, Ll/۟ܶ᩸;->WEEK_OF_WEEK_BASED_YEAR:Ll/۟ܶ᩸;
+
+    new-instance v3, Ll/ۡܶ᩸;
+
+    invoke-direct {v3}, Ll/ۡܶ᩸;-><init>()V
+
+    sput-object v3, Ll/۟ܶ᩸;->WEEK_BASED_YEAR:Ll/۟ܶ᩸;
+
+    const/4 v4, 0x4
+
+    new-array v4, v4, [Ll/۟ܶ᩸;
+
+    const/4 v5, 0x0
+
+    aput-object v0, v4, v5
+
+    const/4 v0, 0x1
+
+    aput-object v1, v4, v0
+
+    const/4 v0, 0x2
+
+    aput-object v2, v4, v0
+
+    const/4 v0, 0x3
+
+    aput-object v3, v4, v0
+
+    sput-object v4, Ll/۟ܶ᩸;->b:[Ll/۟ܶ᩸;
+
+    const/16 v0, 0x8
+
+    new-array v0, v0, [I
+
+    fill-array-data v0, :array_38
+
+    sput-object v0, Ll/۟ܶ᩸;->a:[I
+
+    return-void
+
+    nop
+
+    :array_38
+    .array-data 4
+        0x0
+        0x5a
+        0xb5
+        0x111
+        0x0
+        0x5b
+        0xb6
+        0x112
+    .end array-data
+.end method
+
+.method public static P(Ll/ܽۡ᩸;)I
+    .registers 6
+
+    invoke-virtual {p0}, Ll/ܽۡ᩸;->V()Ll/ܶ۟᩸;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v0
+
+    invoke-virtual {p0}, Ll/ܽۡ᩸;->W()I
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    sub-int/2addr v1, v2
+
+    rsub-int/lit8 v0, v0, 0x3
+
+    add-int/2addr v0, v1
+
+    div-int/lit8 v3, v0, 0x7
+
+    mul-int/lit8 v3, v3, 0x7
+
+    sub-int/2addr v0, v3
+
+    add-int/lit8 v3, v0, -0x3
+
+    const/4 v4, -0x3
+
+    if-ge v3, v4, :cond_1d
+
+    add-int/lit8 v3, v0, 0x4
+
+    :cond_1d
+    if-ge v1, v3, :cond_3c
+
+    invoke-virtual {p0}, Ll/ܽۡ᩸;->W()I
+
+    move-result v0
+
+    const/16 v1, 0xb4
+
+    if-ne v0, v1, :cond_28
+
+    goto :goto_2e
+
+    :cond_28
+    iget p0, p0, Ll/ܽۡ᩸;->a:I
+
+    invoke-static {p0, v1}, Ll/ܽۡ᩸;->e0(II)Ll/ܽۡ᩸;
+
+    move-result-object p0
+
+    :goto_2e
+    const-wide/16 v0, -0x1
+
+    invoke-virtual {p0, v0, v1}, Ll/ܽۡ᩸;->j0(J)Ll/ܽۡ᩸;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ll/۟ܶ᩸;->T(Ll/ܽۡ᩸;)Ll/᩻ܶ᩸;
+
+    move-result-object p0
+
+    iget-wide v0, p0, Ll/᩻ܶ᩸;->d:J
+
+    long-to-int p0, v0
+
+    return p0
+
+    :cond_3c
+    sub-int/2addr v1, v3
+
+    div-int/lit8 v1, v1, 0x7
+
+    add-int/2addr v1, v2
+
+    const/16 v0, 0x35
+
+    if-ne v1, v0, :cond_51
+
+    if-eq v3, v4, :cond_51
+
+    const/4 v0, -0x2
+
+    if-ne v3, v0, :cond_50
+
+    invoke-virtual {p0}, Ll/ܽۡ᩸;->r()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_50
+
+    goto :goto_51
+
+    :cond_50
+    return v2
+
+    :cond_51
+    :goto_51
+    return v1
+.end method
+
+.method public static R(Ll/ܽۡ᩸;)I
+    .registers 5
+
+    invoke-virtual {p0}, Ll/ܽۡ᩸;->getYear()I
+
+    move-result v0
+
+    invoke-virtual {p0}, Ll/ܽۡ᩸;->W()I
+
+    move-result v1
+
+    const/4 v2, 0x3
+
+    if-gt v1, v2, :cond_1a
+
+    invoke-virtual {p0}, Ll/ܽۡ᩸;->V()Ll/ܶ۟᩸;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Enum;->ordinal()I
+
+    move-result p0
+
+    sub-int/2addr v1, p0
+
+    const/4 p0, -0x2
+
+    if-ge v1, p0, :cond_31
+
+    add-int/lit8 v0, v0, -0x1
+
+    return v0
+
+    :cond_1a
+    const/16 v2, 0x16b
+
+    if-lt v1, v2, :cond_31
+
+    invoke-virtual {p0}, Ll/ܽۡ᩸;->V()Ll/ܶ۟᩸;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v3
+
+    sub-int/2addr v1, v2
+
+    invoke-virtual {p0}, Ll/ܽۡ᩸;->r()Z
+
+    move-result p0
+
+    sub-int/2addr v1, p0
+
+    sub-int/2addr v1, v3
+
+    if-ltz v1, :cond_31
+
+    add-int/lit8 v0, v0, 0x1
+
+    :cond_31
+    return v0
+.end method
+
+.method public static S(I)I
+    .registers 3
+
+    const/4 v0, 0x1
+
+    invoke-static {p0, v0, v0}, Ll/ܽۡ᩸;->of(III)Ll/ܽۡ᩸;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ll/ܽۡ᩸;->V()Ll/ܶ۟᩸;
+
+    move-result-object v0
+
+    sget-object v1, Ll/ܶ۟᩸;->THURSDAY:Ll/ܶ۟᩸;
+
+    if-eq v0, v1, :cond_1f
+
+    invoke-virtual {p0}, Ll/ܽۡ᩸;->V()Ll/ܶ۟᩸;
+
+    move-result-object v0
+
+    sget-object v1, Ll/ܶ۟᩸;->WEDNESDAY:Ll/ܶ۟᩸;
+
+    if-ne v0, v1, :cond_1c
+
+    invoke-virtual {p0}, Ll/ܽۡ᩸;->r()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_1c
+
+    goto :goto_1f
+
+    :cond_1c
+    const/16 p0, 0x34
+
+    return p0
+
+    :cond_1f
+    :goto_1f
+    const/16 p0, 0x35
+
+    return p0
+.end method
+
+.method public static T(Ll/ܽۡ᩸;)Ll/᩻ܶ᩸;
+    .registers 5
+
+    invoke-static {p0}, Ll/۟ܶ᩸;->R(Ll/ܽۡ᩸;)I
+
+    move-result p0
+
+    invoke-static {p0}, Ll/۟ܶ᩸;->S(I)I
+
+    move-result p0
+
+    int-to-long v0, p0
+
+    const-wide/16 v2, 0x1
+
+    invoke-static {v2, v3, v0, v1}, Ll/᩻ܶ᩸;->f(JJ)Ll/᩻ܶ᩸;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Ll/۟ܶ᩸;
+    .registers 2
+
+    const-class v0, Ll/۟ܶ᩸;
+
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    move-result-object p0
+
+    check-cast p0, Ll/۟ܶ᩸;
+
+    return-object p0
+.end method
+
+.method public static values()[Ll/۟ܶ᩸;
+    .registers 1
+
+    sget-object v0, Ll/۟ܶ᩸;->b:[Ll/۟ܶ᩸;
+
+    invoke-virtual {v0}, [Ll/۟ܶ᩸;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [Ll/۟ܶ᩸;
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final isDateBased()Z
+    .registers 2
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public synthetic k(Ljava/util/Map;Ll/᩹ۙ᩸;Ll/ᩴۙ᩸;)Ll/ܺ᩵᩸;
+    .registers 4
+
+    const/4 p1, 0x0
+
+    return-object p1
+.end method

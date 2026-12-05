@@ -1,0 +1,582 @@
+.class public final Ll/᩻ᩴ۟;
+.super Ljava/lang/Object;
+.source "D6UD"
+
+# interfaces
+.implements Ljava/lang/AutoCloseable;
+
+
+# instance fields
+.field public final ۗ:I
+
+.field public final ۘ:[Ll/֡ᩴ۟;
+
+.field public ۠:I
+
+.field public ۧ:I
+
+.field public ܺ:Ll/֨᩶۟;
+
+.field public final ܽ:I
+
+.field public final ᩴ:[I
+
+.field public ᩶:Ll/ۧᩴ۟;
+
+.field public ᩹:Ll/ܽᩴ۟;
+
+
+# direct methods
+.method public constructor <init>(Ll/֨᩶۟;I)V
+    .registers 5
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1}, Ll/֨᩶۟;->֨()I
+
+    move-result v1
+
+    invoke-direct {p0, p1, v0, v1, p2}, Ll/᩻ᩴ۟;-><init>(Ll/֨᩶۟;III)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/֨᩶۟;III)V
+    .registers 6
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-virtual {p1}, Ll/֨᩶۟;->֨()I
+
+    move-result v0
+
+    invoke-static {p2, p3, v0}, Ll/֨᩶۟;->֫(III)V
+
+    iput-object p1, p0, Ll/᩻ᩴ۟;->ܺ:Ll/֨᩶۟;
+
+    iput p2, p0, Ll/᩻ᩴ۟;->ۗ:I
+
+    iput p3, p0, Ll/᩻ᩴ۟;->ܽ:I
+
+    iget-object p2, p1, Ll/֨᩶۟;->ۡ:Ll/۠ᩴ۟;
+
+    if-nez p2, :cond_16
+
+    const/4 p2, 0x0
+
+    goto :goto_18
+
+    :cond_16
+    iget p2, p2, Ll/۠ᩴ۟;->֫:I
+
+    :goto_18
+    new-array p3, p2, [Ll/֡ᩴ۟;
+
+    iput-object p3, p0, Ll/᩻ᩴ۟;->ۘ:[Ll/֡ᩴ۟;
+
+    new-array p2, p2, [I
+
+    iput-object p2, p0, Ll/᩻ᩴ۟;->ᩴ:[I
+
+    iget-object p1, p1, Ll/֨᩶۟;->۟:Ll/ۘۘ۟;
+
+    if-eqz p1, :cond_27
+
+    invoke-virtual {p1}, Ll/ۘۘ۟;->᩷֨()V
+
+    :cond_27
+    :try_start_27
+    invoke-virtual {p0, p4}, Ll/᩻ᩴ۟;->֫(I)V
+    :try_end_2a
+    .catch Ljava/lang/RuntimeException; {:try_start_27 .. :try_end_2a} :catch_2d
+    .catch Ljava/lang/Error; {:try_start_27 .. :try_end_2a} :catch_2b
+
+    return-void
+
+    :catch_2b
+    move-exception p1
+
+    goto :goto_2e
+
+    :catch_2d
+    move-exception p1
+
+    :goto_2e
+    invoke-virtual {p0}, Ll/᩻ᩴ۟;->close()V
+
+    throw p1
+.end method
+
+.method private ۡ()V
+    .registers 7
+
+    iget-object v0, p0, Ll/᩻ᩴ۟;->᩹:Ll/ܽᩴ۟;
+
+    if-eqz v0, :cond_a
+
+    invoke-virtual {v0}, Ll/ܽᩴ۟;->close()V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Ll/᩻ᩴ۟;->᩹:Ll/ܽᩴ۟;
+
+    :cond_a
+    iget-object v0, p0, Ll/᩻ᩴ۟;->ۘ:[Ll/֡ᩴ۟;
+
+    array-length v1, v0
+
+    :cond_d
+    :goto_d
+    add-int/lit8 v1, v1, -0x1
+
+    if-ltz v1, :cond_3e
+
+    aget-object v2, v0, v1
+
+    iget-object v3, p0, Ll/᩻ᩴ۟;->ᩴ:[I
+
+    aget v4, v3, v1
+
+    add-int/lit8 v4, v4, 0x1
+
+    if-ltz v4, :cond_d
+
+    iget-object v2, v2, Ll/֡ᩴ۟;->᩵:[Ll/۠ᩴ۟;
+
+    array-length v5, v2
+
+    if-lt v4, v5, :cond_21
+
+    goto :goto_d
+
+    :cond_21
+    aput v4, v3, v1
+
+    aget-object v2, v2, v4
+
+    :goto_25
+    add-int/lit8 v1, v1, 0x1
+
+    instance-of v4, v2, Ll/֡ᩴ۟;
+
+    const/4 v5, 0x0
+
+    if-eqz v4, :cond_37
+
+    check-cast v2, Ll/֡ᩴ۟;
+
+    iget-object v4, v2, Ll/֡ᩴ۟;->᩵:[Ll/۠ᩴ۟;
+
+    aput-object v2, v0, v1
+
+    aput v5, v3, v1
+
+    aget-object v2, v4, v5
+
+    goto :goto_25
+
+    :cond_37
+    check-cast v2, Ll/ۧᩴ۟;
+
+    iput-object v2, p0, Ll/᩻ᩴ۟;->᩶:Ll/ۧᩴ۟;
+
+    iput v5, p0, Ll/᩻ᩴ۟;->ۧ:I
+
+    return-void
+
+    :cond_3e
+    new-instance v0, Ljava/lang/AssertionError;
+
+    const-string v1, "Missing adjacent leaf"
+
+    invoke-direct {v0, v1}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
+
+    throw v0
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 4
+
+    iget-object v0, p0, Ll/᩻ᩴ۟;->ܺ:Ll/֨᩶۟;
+
+    if-nez v0, :cond_5
+
+    goto :goto_1f
+
+    :cond_5
+    iget-object v0, v0, Ll/֨᩶۟;->۟:Ll/ۘۘ۟;
+
+    const/4 v1, 0x0
+
+    iput-object v1, p0, Ll/᩻ᩴ۟;->ܺ:Ll/֨᩶۟;
+
+    iput-object v1, p0, Ll/᩻ᩴ۟;->᩶:Ll/ۧᩴ۟;
+
+    iget-object v2, p0, Ll/᩻ᩴ۟;->ۘ:[Ll/֡ᩴ۟;
+
+    invoke-static {v2, v1}, Ljava/util/Arrays;->fill([Ljava/lang/Object;Ljava/lang/Object;)V
+
+    :try_start_11
+    iget-object v2, p0, Ll/᩻ᩴ۟;->᩹:Ll/ܽᩴ۟;
+
+    if-eqz v2, :cond_1a
+
+    invoke-virtual {v2}, Ll/ܽᩴ۟;->close()V
+
+    iput-object v1, p0, Ll/᩻ᩴ۟;->᩹:Ll/ܽᩴ۟;
+    :try_end_1a
+    .catchall {:try_start_11 .. :try_end_1a} :catchall_20
+
+    :cond_1a
+    if-eqz v0, :cond_1f
+
+    invoke-virtual {v0}, Ll/ۘۘ۟;->ܶ()V
+
+    :cond_1f
+    :goto_1f
+    return-void
+
+    :catchall_20
+    move-exception v1
+
+    if-eqz v0, :cond_26
+
+    invoke-virtual {v0}, Ll/ۘۘ۟;->ܶ()V
+
+    :cond_26
+    throw v1
+.end method
+
+.method public final position()I
+    .registers 3
+
+    iget-object v0, p0, Ll/᩻ᩴ۟;->ܺ:Ll/֨᩶۟;
+
+    if-eqz v0, :cond_a
+
+    iget v0, p0, Ll/᩻ᩴ۟;->۠:I
+
+    iget v1, p0, Ll/᩻ᩴ۟;->ۗ:I
+
+    sub-int/2addr v0, v1
+
+    return v0
+
+    :cond_a
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    const-string v1, "Text cursor is closed"
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final ֨()C
+    .registers 3
+
+    invoke-virtual {p0}, Ll/᩻ᩴ۟;->֫()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_34
+
+    iget v0, p0, Ll/᩻ᩴ۟;->ۧ:I
+
+    iget-object v1, p0, Ll/᩻ᩴ۟;->᩶:Ll/ۧᩴ۟;
+
+    iget v1, v1, Ll/۠ᩴ۟;->֨:I
+
+    if-ne v0, v1, :cond_11
+
+    invoke-direct {p0}, Ll/᩻ᩴ۟;->ۡ()V
+
+    :cond_11
+    iget-object v0, p0, Ll/᩻ᩴ۟;->᩹:Ll/ܽᩴ۟;
+
+    if-nez v0, :cond_1d
+
+    iget-object v0, p0, Ll/᩻ᩴ۟;->᩶:Ll/ۧᩴ۟;
+
+    invoke-virtual {v0}, Ll/ۧᩴ۟;->ۡ()Ll/ܽᩴ۟;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/᩻ᩴ۟;->᩹:Ll/ܽᩴ۟;
+
+    :cond_1d
+    iget-object v0, p0, Ll/᩻ᩴ۟;->᩹:Ll/ܽᩴ۟;
+
+    iget-object v0, v0, Ll/ܽᩴ۟;->ۗ:Ll/ܿ۠۟;
+
+    iget v1, p0, Ll/᩻ᩴ۟;->ۧ:I
+
+    invoke-virtual {v0, v1}, Ll/ܿ۠۟;->֫(I)C
+
+    move-result v0
+
+    iget v1, p0, Ll/᩻ᩴ۟;->ۧ:I
+
+    add-int/lit8 v1, v1, 0x1
+
+    iput v1, p0, Ll/᩻ᩴ۟;->ۧ:I
+
+    iget v1, p0, Ll/᩻ᩴ۟;->۠:I
+
+    add-int/lit8 v1, v1, 0x1
+
+    iput v1, p0, Ll/᩻ᩴ۟;->۠:I
+
+    return v0
+
+    :cond_34
+    new-instance v0, Ljava/util/NoSuchElementException;
+
+    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
+
+    throw v0
+.end method
+
+.method public final ֫(I)V
+    .registers 7
+
+    iget-object v0, p0, Ll/᩻ᩴ۟;->ܺ:Ll/֨᩶۟;
+
+    if-eqz v0, :cond_52
+
+    iget v0, p0, Ll/᩻ᩴ۟;->ܽ:I
+
+    iget v1, p0, Ll/᩻ᩴ۟;->ۗ:I
+
+    sub-int/2addr v0, v1
+
+    invoke-static {p1, p1, v0}, Ll/֨᩶۟;->֫(III)V
+
+    iget-object v0, p0, Ll/᩻ᩴ۟;->᩹:Ll/ܽᩴ۟;
+
+    const/4 v2, 0x0
+
+    if-eqz v0, :cond_16
+
+    invoke-virtual {v0}, Ll/ܽᩴ۟;->close()V
+
+    iput-object v2, p0, Ll/᩻ᩴ۟;->᩹:Ll/ܽᩴ۟;
+
+    :cond_16
+    add-int/2addr p1, v1
+
+    iput p1, p0, Ll/᩻ᩴ۟;->۠:I
+
+    iget-object v0, p0, Ll/᩻ᩴ۟;->ܺ:Ll/֨᩶۟;
+
+    iget-object v0, v0, Ll/֨᩶۟;->ۡ:Ll/۠ᩴ۟;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_25
+
+    iput-object v2, p0, Ll/᩻ᩴ۟;->᩶:Ll/ۧᩴ۟;
+
+    iput v1, p0, Ll/᩻ᩴ۟;->ۧ:I
+
+    return-void
+
+    :cond_25
+    const/4 v1, 0x0
+
+    :goto_26
+    instance-of v2, v0, Ll/֡ᩴ۟;
+
+    if-eqz v2, :cond_4b
+
+    check-cast v0, Ll/֡ᩴ۟;
+
+    const/4 v2, 0x0
+
+    :goto_2d
+    iget-object v3, v0, Ll/֡ᩴ۟;->᩵:[Ll/۠ᩴ۟;
+
+    array-length v4, v3
+
+    add-int/lit8 v4, v4, -0x1
+
+    if-ge v2, v4, :cond_3e
+
+    aget-object v4, v3, v2
+
+    iget v4, v4, Ll/۠ᩴ۟;->֨:I
+
+    if-lt p1, v4, :cond_3e
+
+    add-int/lit8 v2, v2, 0x1
+
+    sub-int/2addr p1, v4
+
+    goto :goto_2d
+
+    :cond_3e
+    iget-object v4, p0, Ll/᩻ᩴ۟;->ۘ:[Ll/֡ᩴ۟;
+
+    aput-object v0, v4, v1
+
+    iget-object v0, p0, Ll/᩻ᩴ۟;->ᩴ:[I
+
+    aput v2, v0, v1
+
+    aget-object v0, v3, v2
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_26
+
+    :cond_4b
+    check-cast v0, Ll/ۧᩴ۟;
+
+    iput-object v0, p0, Ll/᩻ᩴ۟;->᩶:Ll/ۧᩴ۟;
+
+    iput p1, p0, Ll/᩻ᩴ۟;->ۧ:I
+
+    return-void
+
+    :cond_52
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "Text cursor is closed"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֫([CII)V
+    .registers 8
+
+    iget-object v0, p0, Ll/᩻ᩴ۟;->ܺ:Ll/֨᩶۟;
+
+    if-eqz v0, :cond_4d
+
+    invoke-static {p1, p2, p3}, Ll/᩷ᩴ۟;->֫([CII)V
+
+    iget v0, p0, Ll/᩻ᩴ۟;->ܽ:I
+
+    iget v1, p0, Ll/᩻ᩴ۟;->۠:I
+
+    sub-int/2addr v0, v1
+
+    invoke-static {p3, v0}, Ljava/lang/Math;->min(II)I
+
+    move-result p3
+
+    :goto_10
+    if-lez p3, :cond_4c
+
+    iget v0, p0, Ll/᩻ᩴ۟;->ۧ:I
+
+    iget-object v1, p0, Ll/᩻ᩴ۟;->᩶:Ll/ۧᩴ۟;
+
+    iget v1, v1, Ll/۠ᩴ۟;->֨:I
+
+    if-ne v0, v1, :cond_1d
+
+    invoke-direct {p0}, Ll/᩻ᩴ۟;->ۡ()V
+
+    :cond_1d
+    iget-object v0, p0, Ll/᩻ᩴ۟;->᩶:Ll/ۧᩴ۟;
+
+    iget v0, v0, Ll/۠ᩴ۟;->֨:I
+
+    iget v1, p0, Ll/᩻ᩴ۟;->ۧ:I
+
+    sub-int/2addr v0, v1
+
+    invoke-static {p3, v0}, Ljava/lang/Math;->min(II)I
+
+    move-result v0
+
+    iget-object v1, p0, Ll/᩻ᩴ۟;->᩹:Ll/ܽᩴ۟;
+
+    if-nez v1, :cond_34
+
+    iget-object v1, p0, Ll/᩻ᩴ۟;->᩶:Ll/ۧᩴ۟;
+
+    invoke-virtual {v1}, Ll/ۧᩴ۟;->ۡ()Ll/ܽᩴ۟;
+
+    move-result-object v1
+
+    iput-object v1, p0, Ll/᩻ᩴ۟;->᩹:Ll/ܽᩴ۟;
+
+    :cond_34
+    iget-object v1, p0, Ll/᩻ᩴ۟;->᩹:Ll/ܽᩴ۟;
+
+    iget-object v1, v1, Ll/ܽᩴ۟;->ۗ:Ll/ܿ۠۟;
+
+    iget v2, p0, Ll/᩻ᩴ۟;->ۧ:I
+
+    add-int v3, v2, v0
+
+    invoke-virtual {v1, v2, v3, p1, p2}, Ll/ܿ۠۟;->֫(II[CI)V
+
+    iget v1, p0, Ll/᩻ᩴ۟;->ۧ:I
+
+    add-int/2addr v1, v0
+
+    iput v1, p0, Ll/᩻ᩴ۟;->ۧ:I
+
+    iget v1, p0, Ll/᩻ᩴ۟;->۠:I
+
+    add-int/2addr v1, v0
+
+    iput v1, p0, Ll/᩻ᩴ۟;->۠:I
+
+    add-int/2addr p2, v0
+
+    sub-int/2addr p3, v0
+
+    goto :goto_10
+
+    :cond_4c
+    return-void
+
+    :cond_4d
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string p2, "Text cursor is closed"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֫()Z
+    .registers 3
+
+    iget-object v0, p0, Ll/᩻ᩴ۟;->ܺ:Ll/֨᩶۟;
+
+    if-eqz v0, :cond_e
+
+    iget v0, p0, Ll/᩻ᩴ۟;->۠:I
+
+    iget v1, p0, Ll/᩻ᩴ۟;->ܽ:I
+
+    if-ge v0, v1, :cond_c
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_c
+    const/4 v0, 0x0
+
+    return v0
+
+    :cond_e
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    const-string v1, "Text cursor is closed"
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method

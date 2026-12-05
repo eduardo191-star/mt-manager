@@ -1,0 +1,23 @@
+.class public final Ll/ۧ۫ܿ;
+.super Ljava/lang/Object;
+.source "P77N"
+
+
+# instance fields
+.field public final ֨:[B
+
+.field public final ֫:Ll/۟ۡۚ;
+
+
+# direct methods
+.method public constructor <init>(Ll/۟ۡۚ;[B)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۧ۫ܿ;->֫:Ll/۟ۡۚ;
+
+    iput-object p2, p0, Ll/ۧ۫ܿ;->֨:[B
+
+    return-void
+.end method

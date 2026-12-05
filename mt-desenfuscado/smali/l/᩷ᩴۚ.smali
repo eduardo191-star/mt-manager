@@ -1,0 +1,133 @@
+.class public final enum Ll/᩷ᩴۚ;
+.super Ll/ܰ᩶ۚ;
+.source "UBJ4"
+
+
+# direct methods
+.method public synthetic constructor <init>()V
+    .registers 3
+
+    const-string v0, "Initial"
+
+    const/4 v1, 0x0
+
+    invoke-direct {p0, v0, v1}, Ll/᩷ᩴۚ;-><init>(Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;I)V
+    .registers 4
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, p1, p2, v0}, Ll/ܰ᩶ۚ;-><init>(Ljava/lang/String;II)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public ֫(Ll/۠᩶ۚ;Ll/ۛᩴۚ;)Z
+    .registers 9
+
+    invoke-static {p1}, Ll/ܰ᩶ۚ;->֫(Ll/۠᩶ۚ;)Z
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    if-eqz v0, :cond_8
+
+    return v1
+
+    :cond_8
+    invoke-virtual {p1}, Ll/۠᩶ۚ;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_14
+
+    check-cast p1, Ll/᩹᩶ۚ;
+
+    invoke-virtual {p2, p1}, Ll/ۛᩴۚ;->֫(Ll/᩹᩶ۚ;)V
+
+    return v1
+
+    :cond_14
+    invoke-virtual {p1}, Ll/۠᩶ۚ;->ۡ()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_58
+
+    move-object v0, p1
+
+    check-cast v0, Ll/ۗ᩶ۚ;
+
+    new-instance v2, Ll/֨ᩴۚ;
+
+    iget-object v3, p2, Ll/ᩳۧۚ;->ܿ:Ll/ۖ᩶ۚ;
+
+    iget-object v4, v0, Ll/ۗ᩶ۚ;->ۙ:Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v3, v4}, Ll/ۖ᩶ۚ;->֨(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    iget-object v4, v0, Ll/ۗ᩶ۚ;->ܶ:Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    iget-object v5, v0, Ll/ۗ᩶ۚ;->ܿ:Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-direct {v2, v3, v4, v5}, Ll/֨ᩴۚ;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v3, v0, Ll/ۗ᩶ۚ;->᩵:Ljava/lang/String;
+
+    invoke-virtual {v2, v3}, Ll/֨ᩴۚ;->᩵(Ljava/lang/String;)V
+
+    iget-object v3, p2, Ll/ᩳۧۚ;->ۡ:Ll/֫ᩴۚ;
+
+    invoke-virtual {v3, v2}, Ll/᩵ᩴۚ;->ۡ(Ll/֡ᩴۚ;)V
+
+    invoke-virtual {p2, v2, p1}, Ll/ᩳۧۚ;->֫(Ll/֡ᩴۚ;Ll/۠᩶ۚ;)V
+
+    iget-boolean p1, v0, Ll/ۗ᩶ۚ;->۟:Z
+
+    if-eqz p1, :cond_52
+
+    iget-object p1, p2, Ll/ᩳۧۚ;->ۡ:Ll/֫ᩴۚ;
+
+    sget-object v0, Ll/ܳۗۚ;->᩶:Ll/ܳۗۚ;
+
+    invoke-virtual {p1, v0}, Ll/֫ᩴۚ;->֫(Ll/ܳۗۚ;)V
+
+    :cond_52
+    sget-object p1, Ll/ܰ᩶ۚ;->۠:Ll/ܰ᩶ۚ;
+
+    invoke-virtual {p2, p1}, Ll/ۛᩴۚ;->ۡ(Ll/ܰ᩶ۚ;)V
+
+    return v1
+
+    :cond_58
+    sget-object v0, Ll/ܰ᩶ۚ;->۠:Ll/ܰ᩶ۚ;
+
+    invoke-virtual {p2, v0}, Ll/ۛᩴۚ;->ۡ(Ll/ܰ᩶ۚ;)V
+
+    invoke-virtual {p2, p1}, Ll/ۛᩴۚ;->֫(Ll/۠᩶ۚ;)Z
+
+    move-result p1
+
+    return p1
+.end method

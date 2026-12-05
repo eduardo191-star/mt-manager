@@ -1,0 +1,136 @@
+.class public final Ll/ܶ᩵۟;
+.super Ll/᩵᩵۟;
+.source "UB8Q"
+
+
+# static fields
+.field public static final serialVersionUID:J = 0x1L
+
+
+# instance fields
+.field public final ۗ:[B
+
+.field public ᩴ:I
+
+
+# direct methods
+.method public constructor <init>(Ljava/security/cert/X509Certificate;[B)V
+    .registers 3
+
+    invoke-direct {p0, p1}, Ll/᩵᩵۟;-><init>(Ljava/security/cert/X509Certificate;)V
+
+    const/4 p1, -0x1
+
+    iput p1, p0, Ll/ܶ᩵۟;->ᩴ:I
+
+    invoke-virtual {p2}, [B->clone()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, [B
+
+    iput-object p1, p0, Ll/ܶ᩵۟;->ۗ:[B
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 4
+
+    if-ne p0, p1, :cond_4
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_4
+    instance-of v0, p1, Ljava/security/cert/X509Certificate;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_a
+
+    return v1
+
+    :cond_a
+    :try_start_a
+    invoke-virtual {p0}, Ll/ܶ᩵۟;->getEncoded()[B
+
+    move-result-object v0
+
+    check-cast p1, Ljava/security/cert/X509Certificate;
+
+    invoke-virtual {p1}, Ljava/security/cert/Certificate;->getEncoded()[B
+
+    move-result-object p1
+
+    invoke-static {v0, p1}, Ljava/util/Arrays;->equals([B[B)Z
+
+    move-result p1
+    :try_end_18
+    .catch Ljava/security/cert/CertificateEncodingException; {:try_start_a .. :try_end_18} :catch_19
+
+    return p1
+
+    :catch_19
+    return v1
+.end method
+
+.method public final getEncoded()[B
+    .registers 2
+
+    iget-object v0, p0, Ll/ܶ᩵۟;->ۗ:[B
+
+    if-eqz v0, :cond_b
+
+    invoke-virtual {v0}, [B->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [B
+
+    return-object v0
+
+    :cond_b
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final hashCode()I
+    .registers 3
+
+    iget v0, p0, Ll/ܶ᩵۟;->ᩴ:I
+
+    const/4 v1, -0x1
+
+    if-ne v0, v1, :cond_13
+
+    :try_start_5
+    invoke-virtual {p0}, Ll/ܶ᩵۟;->getEncoded()[B
+
+    move-result-object v0
+
+    invoke-static {v0}, Ljava/util/Arrays;->hashCode([B)I
+
+    move-result v0
+
+    iput v0, p0, Ll/ܶ᩵۟;->ᩴ:I
+    :try_end_f
+    .catch Ljava/security/cert/CertificateEncodingException; {:try_start_5 .. :try_end_f} :catch_10
+
+    goto :goto_13
+
+    :catch_10
+    const/4 v0, 0x0
+
+    iput v0, p0, Ll/ܶ᩵۟;->ᩴ:I
+
+    :cond_13
+    :goto_13
+    iget v0, p0, Ll/ܶ᩵۟;->ᩴ:I
+
+    return v0
+.end method

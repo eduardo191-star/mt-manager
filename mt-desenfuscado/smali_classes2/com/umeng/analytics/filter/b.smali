@@ -1,0 +1,136 @@
+.class public Lcom/umeng/analytics/filter/b;
+.super Lcom/umeng/analytics/filter/EventList;
+.source "IBL9"
+
+
+# instance fields
+.field public a:Lcom/umeng/analytics/filter/d;
+
+.field public b:Ljava/lang/Object;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
+    .registers 3
+
+    invoke-direct {p0, p1, p2}, Lcom/umeng/analytics/filter/EventList;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance p1, Ljava/lang/Object;
+
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/umeng/analytics/filter/b;->b:Ljava/lang/Object;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public eventListChange()V
+    .registers 5
+
+    iget-object v0, p0, Lcom/umeng/analytics/filter/EventList;->mEventList:Ljava/lang/String;
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1d
+
+    iget-object v0, p0, Lcom/umeng/analytics/filter/b;->b:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    const/4 v1, 0x0
+
+    :try_start_c
+    iput-object v1, p0, Lcom/umeng/analytics/filter/b;->a:Lcom/umeng/analytics/filter/d;
+
+    new-instance v1, Lcom/umeng/analytics/filter/d;
+
+    iget-object v2, p0, Lcom/umeng/analytics/filter/EventList;->mEventList:Ljava/lang/String;
+
+    const/4 v3, 0x1
+
+    invoke-direct {v1, v3, v2}, Lcom/umeng/analytics/filter/d;-><init>(ZLjava/lang/String;)V
+
+    iput-object v1, p0, Lcom/umeng/analytics/filter/b;->a:Lcom/umeng/analytics/filter/d;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_1a
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_1c
+    .catchall {:try_start_c .. :try_end_1c} :catchall_1a
+
+    throw v1
+
+    :cond_1d
+    return-void
+.end method
+
+.method public matchHit(Ljava/lang/String;)Z
+    .registers 6
+
+    iget-object v0, p0, Lcom/umeng/analytics/filter/EventList;->mEventList:Ljava/lang/String;
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    if-nez v0, :cond_24
+
+    iget-object v0, p0, Lcom/umeng/analytics/filter/b;->b:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    :try_start_c
+    iget-object v2, p0, Lcom/umeng/analytics/filter/b;->a:Lcom/umeng/analytics/filter/d;
+
+    if-nez v2, :cond_19
+
+    new-instance v2, Lcom/umeng/analytics/filter/d;
+
+    iget-object v3, p0, Lcom/umeng/analytics/filter/EventList;->mEventList:Ljava/lang/String;
+
+    invoke-direct {v2, v1, v3}, Lcom/umeng/analytics/filter/d;-><init>(ZLjava/lang/String;)V
+
+    iput-object v2, p0, Lcom/umeng/analytics/filter/b;->a:Lcom/umeng/analytics/filter/d;
+
+    :cond_19
+    iget-object v1, p0, Lcom/umeng/analytics/filter/b;->a:Lcom/umeng/analytics/filter/d;
+
+    invoke-virtual {v1, p1}, Lcom/umeng/analytics/filter/d;->a(Ljava/lang/String;)Z
+
+    move-result p1
+
+    monitor-exit v0
+
+    return p1
+
+    :catchall_21
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_23
+    .catchall {:try_start_c .. :try_end_23} :catchall_21
+
+    throw p1
+
+    :cond_24
+    return v1
+.end method
+
+.method public setMD5ClearFlag(Z)V
+    .registers 2
+
+    sput-boolean p1, Lcom/umeng/analytics/AnalyticsConfig;->CLEAR_EKV_WL:Z
+
+    return-void
+.end method

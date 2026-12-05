@@ -1,0 +1,24 @@
+.class public final Ll/۬ᩳ᩺;
+.super Ljava/lang/Object;
+.source "W5DU"
+
+# interfaces
+.implements Ll/᩻ܿۚ;
+
+
+# virtual methods
+.method public final ۡ()Ll/۟ᩳ᩺;
+    .registers 2
+
+    const/4 v0, 0x0
+
+    throw v0
+.end method
+
+.method public final ᩺()I
+    .registers 2
+
+    const/4 v0, 0x0
+
+    throw v0
+.end method

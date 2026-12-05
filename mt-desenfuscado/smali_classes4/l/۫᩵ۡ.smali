@@ -1,0 +1,240 @@
+.class public final Ll/۫᩵ۡ;
+.super Ljava/lang/Object;
+.source "E1FH"
+
+# interfaces
+.implements Ll/ۚ᩵ۡ;
+
+
+# virtual methods
+.method public final ֫(Ll/ܶۙۡ;Ll/᩺᩵ۡ;Ll/۫ܰۡ;)V
+    .registers 11
+
+    const/4 v0, 0x1
+
+    invoke-virtual {p1, v0}, Ll/ܶۙۡ;->֨(Z)V
+
+    invoke-virtual {p3}, Ll/۫ܰۡ;->۫()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {v1}, Ljava/lang/String;->hashCode()I
+
+    move-result v2
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x2
+
+    const/4 v5, -0x1
+
+    sparse-switch v2, :sswitch_data_b6
+
+    goto :goto_36
+
+    :sswitch_16
+    const-string v2, "integer-array"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_1f
+
+    goto :goto_36
+
+    :cond_1f
+    const/4 v5, 0x2
+
+    goto :goto_36
+
+    :sswitch_21
+    const-string v2, "array"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_2a
+
+    goto :goto_36
+
+    :cond_2a
+    const/4 v5, 0x1
+
+    goto :goto_36
+
+    :sswitch_2c
+    const-string v2, "string-array"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_35
+
+    goto :goto_36
+
+    :cond_35
+    const/4 v5, 0x0
+
+    :goto_36
+    packed-switch v5, :pswitch_data_c4
+
+    new-instance p1, Ll/ۘ֡ۡ;
+
+    const-string p2, "Unknown tag: <"
+
+    const-string v0, ">"
+
+    invoke-static {p2, v1, v0}, Ll/᩹ܽ֫;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2, p3}, Ll/ۘ֡ۡ;-><init>(Ljava/lang/String;Ll/۟ܰۡ;)V
+
+    throw p1
+
+    :pswitch_47
+    const/4 v3, 0x1
+
+    goto :goto_4a
+
+    :pswitch_49
+    const/4 v3, 0x2
+
+    :goto_4a
+    :pswitch_4a
+    invoke-static {p3}, Ll/۫ܰۡ;->֫(Ll/۫ܰۡ;)Ljava/util/Iterator;
+
+    move-result-object p3
+
+    const v1, 0x1000001
+
+    :goto_51
+    invoke-interface {p3}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_b4
+
+    invoke-interface {p3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ll/۫ܰۡ;
+
+    if-eq v3, v4, :cond_91
+
+    invoke-virtual {v2}, Ll/۫ܰۡ;->ۢ()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_91
+
+    invoke-virtual {v2}, Ll/۫ܰۡ;->ۨ()Ll/۬ܰۡ;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Ll/۬ܰۡ;->ܶ()Ljava/lang/String;
+
+    move-result-object v5
+
+    const-string v6, "@"
+
+    invoke-virtual {v5, v6}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_7f
+
+    invoke-static {p1, v2, p2, v0}, Ll/ۜ᩵ۡ;->֫(Ll/ܶۙۡ;Ll/۫ܰۡ;Ll/᩺᩵ۡ;Z)Ll/᩸ۙۡ;
+
+    move-result-object v2
+
+    add-int/lit8 v5, v1, 0x1
+
+    invoke-virtual {v2, v1}, Ll/᩸ۙۡ;->۟(I)V
+
+    goto :goto_9c
+
+    :cond_7f
+    const-string v6, "?"
+
+    invoke-virtual {v5, v6}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_91
+
+    invoke-static {p1, p2, v2}, Ll/ۜ᩵ۡ;->֫(Ll/ܶۙۡ;Ll/᩺᩵ۡ;Ll/۫ܰۡ;)Ll/᩸ۙۡ;
+
+    move-result-object v2
+
+    add-int/lit8 v5, v1, 0x1
+
+    invoke-virtual {v2, v1}, Ll/᩸ۙۡ;->۟(I)V
+
+    goto :goto_9c
+
+    :cond_91
+    if-nez v3, :cond_9e
+
+    invoke-static {p1, p2, v2}, Ll/ۜ᩵ۡ;->ܿ(Ll/ܶۙۡ;Ll/᩺᩵ۡ;Ll/۫ܰۡ;)Ll/᩸ۙۡ;
+
+    move-result-object v2
+
+    add-int/lit8 v5, v1, 0x1
+
+    invoke-virtual {v2, v1}, Ll/᩸ۙۡ;->۟(I)V
+
+    :goto_9c
+    move v1, v5
+
+    goto :goto_51
+
+    :cond_9e
+    if-ne v3, v0, :cond_aa
+
+    invoke-static {p1, p2, v2}, Ll/ۜ᩵ۡ;->ܶ(Ll/ܶۙۡ;Ll/᩺᩵ۡ;Ll/۫ܰۡ;)Ll/᩸ۙۡ;
+
+    move-result-object v2
+
+    add-int/lit8 v5, v1, 0x1
+
+    invoke-virtual {v2, v1}, Ll/᩸ۙۡ;->۟(I)V
+
+    goto :goto_9c
+
+    :cond_aa
+    invoke-static {p1, p2, v2}, Ll/ܰ᩵ۡ;->֨(Ll/ܶۙۡ;Ll/᩺᩵ۡ;Ll/۫ܰۡ;)Ll/᩸ۙۡ;
+
+    move-result-object v2
+
+    add-int/lit8 v5, v1, 0x1
+
+    invoke-virtual {v2, v1}, Ll/᩸ۙۡ;->۟(I)V
+
+    goto :goto_9c
+
+    :cond_b4
+    return-void
+
+    nop
+
+    :sswitch_data_b6
+    .sparse-switch
+        -0x3d122a63 -> :sswitch_2c
+        0x58c7259 -> :sswitch_21
+        0x7ee9a10a -> :sswitch_16
+    .end sparse-switch
+
+    :pswitch_data_c4
+    .packed-switch 0x0
+        :pswitch_4a
+        :pswitch_49
+        :pswitch_47
+    .end packed-switch
+.end method

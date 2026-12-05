@@ -1,0 +1,902 @@
+.class public Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;
+.super Ljava/lang/Object;
+.source "TransferDBUtil.java"
+
+
+# static fields
+.field public static final ֨:Lcom/amazonaws/logging/Log;
+
+.field public static final ֫:Ljava/lang/Object;
+
+.field public static ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    const-class v0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;
+
+    invoke-static {v0}, Lcom/amazonaws/logging/LogFactory;->֫(Ljava/lang/Class;)Lcom/amazonaws/logging/Log;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->֨:Lcom/amazonaws/logging/Log;
+
+    new-instance v0, Ljava/lang/Object;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->֫:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ll/ۜۖ֡;
+
+    invoke-direct {v0}, Ll/ۜۖ֡;-><init>()V
+
+    sget-object v0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->֫:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    :try_start_b
+    sget-object v1, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;
+
+    if-nez v1, :cond_16
+
+    new-instance v1, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;
+
+    invoke-direct {v1, p1}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;-><init>(Landroid/content/Context;)V
+
+    sput-object v1, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;
+
+    :cond_16
+    monitor-exit v0
+
+    return-void
+
+    :catchall_18
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_1a
+    .catchall {:try_start_b .. :try_end_1a} :catchall_18
+
+    throw p1
+.end method
+
+.method public static ֨(I)Landroid/net/Uri;
+    .registers 3
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    sget-object v1, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;
+
+    invoke-virtual {v1}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֫()Landroid/net/Uri;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, "/part/"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֨(ILjava/lang/String;)V
+    .registers 4
+
+    new-instance v0, Landroid/content/ContentValues;
+
+    invoke-direct {v0}, Landroid/content/ContentValues;-><init>()V
+
+    const-string v1, "etag"
+
+    invoke-virtual {v0, v1, p1}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
+
+    sget-object p1, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;
+
+    invoke-static {p0}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ(I)Landroid/net/Uri;
+
+    move-result-object p0
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p1, p0, v0, v1, v1}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֫(Landroid/net/Uri;Landroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/String;)I
+
+    return-void
+.end method
+
+.method public static ֫(ILcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;)I
+    .registers 8
+
+    new-instance v0, Landroid/content/ContentValues;
+
+    invoke-direct {v0}, Landroid/content/ContentValues;-><init>()V
+
+    const-string v1, "state"
+
+    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v1, v2}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
+
+    sget-object v1, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;->᩶:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;
+
+    invoke-virtual {v1, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_45
+
+    sget-object p1, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;
+
+    invoke-static {p0}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ(I)Landroid/net/Uri;
+
+    move-result-object p0
+
+    sget-object v1, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;->ᩴ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    sget-object v2, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;->᩷:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;
+
+    invoke-virtual {v2}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    sget-object v3, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;->ܺ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;
+
+    invoke-virtual {v3}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    sget-object v4, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;->ۗ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;
+
+    invoke-virtual {v4}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    sget-object v5, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;->ۡ֫:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;
+
+    invoke-virtual {v5}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    filled-new-array {v1, v2, v3, v4, v5}, [Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "state not in (?,?,?,?,?) "
+
+    invoke-virtual {p1, p0, v0, v2, v1}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֫(Landroid/net/Uri;Landroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/String;)I
+
+    move-result p0
+
+    return p0
+
+    :cond_45
+    sget-object p1, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;
+
+    invoke-static {p0}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ(I)Landroid/net/Uri;
+
+    move-result-object p0
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p1, p0, v0, v1, v1}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֫(Landroid/net/Uri;Landroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/String;)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static ֫(Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferRecord;)I
+    .registers 4
+
+    new-instance v0, Landroid/content/ContentValues;
+
+    invoke-direct {v0}, Landroid/content/ContentValues;-><init>()V
+
+    iget v1, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferRecord;->᩻:I
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    const-string v2, "_id"
+
+    invoke-virtual {v0, v2, v1}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    iget-object v1, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferRecord;->᩶:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "state"
+
+    invoke-virtual {v0, v2, v1}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-wide v1, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferRecord;->ۡ:J
+
+    invoke-static {v1, v2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v1
+
+    const-string v2, "bytes_total"
+
+    invoke-virtual {v0, v2, v1}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Long;)V
+
+    iget-wide v1, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferRecord;->֨:J
+
+    invoke-static {v1, v2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v1
+
+    const-string v2, "bytes_current"
+
+    invoke-virtual {v0, v2, v1}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Long;)V
+
+    sget-object v1, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;
+
+    iget p0, p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferRecord;->᩻:I
+
+    invoke-static {p0}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ(I)Landroid/net/Uri;
+
+    move-result-object p0
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v1, p0, v0, v2, v2}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֫(Landroid/net/Uri;Landroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/String;)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static ֫(Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferType;[Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;)Landroid/database/Cursor;
+    .registers 7
+
+    array-length v0, p1
+
+    if-gtz v0, :cond_c
+
+    sget-object v1, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->֨:Lcom/amazonaws/logging/Log;
+
+    const-string v2, "Cannot create a string of 0 or less placeholders."
+
+    invoke-interface {v1, v2}, Lcom/amazonaws/logging/Log;->֫(Ljava/lang/String;)V
+
+    const/4 v1, 0x0
+
+    goto :goto_28
+
+    :cond_c
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    mul-int/lit8 v2, v0, 0x2
+
+    const/4 v3, 0x1
+
+    sub-int/2addr v2, v3
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(I)V
+
+    const-string v2, "?"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :goto_1a
+    if-ge v3, v0, :cond_24
+
+    const-string v2, ",?"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_1a
+
+    :cond_24
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    :goto_28
+    sget-object v2, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferType;->ۗ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferType;
+
+    const/4 v3, 0x0
+
+    const-string v4, "state in ("
+
+    if-ne p0, v2, :cond_44
+
+    const-string p0, ")"
+
+    invoke-static {v4, v1, p0}, Ll/᩹ܽ֫;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    new-array v1, v0, [Ljava/lang/String;
+
+    :goto_37
+    if-ge v3, v0, :cond_63
+
+    aget-object v2, p1, v3
+
+    invoke-virtual {v2}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    aput-object v2, v1, v3
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_37
+
+    :cond_44
+    const-string v2, ") and type=?"
+
+    invoke-static {v4, v1, v2}, Ll/᩹ܽ֫;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    add-int/lit8 v2, v0, 0x1
+
+    new-array v2, v2, [Ljava/lang/String;
+
+    :goto_4e
+    if-ge v3, v0, :cond_5b
+
+    aget-object v4, p1, v3
+
+    invoke-virtual {v4}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    aput-object v4, v2, v3
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_4e
+
+    :cond_5b
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    aput-object p0, v2, v3
+
+    move-object p0, v1
+
+    move-object v1, v2
+
+    :cond_63
+    sget-object p1, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;
+
+    invoke-virtual {p1}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֫()Landroid/net/Uri;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0, p0, v1}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֫(Landroid/net/Uri;Ljava/lang/String;[Ljava/lang/String;)Landroid/database/Cursor;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(ILjava/lang/String;)Ljava/util/ArrayList;
+    .registers 6
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    const/4 v1, 0x0
+
+    :try_start_6
+    sget-object v2, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;
+
+    invoke-static {p0}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->֨(I)Landroid/net/Uri;
+
+    move-result-object p0
+
+    invoke-virtual {v2, p0, v1, v1}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֫(Landroid/net/Uri;Ljava/lang/String;[Ljava/lang/String;)Landroid/database/Cursor;
+
+    move-result-object v1
+
+    :goto_10
+    invoke-interface {v1}, Landroid/database/Cursor;->moveToNext()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_ac
+
+    sget-object p0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;->۠:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;
+
+    const-string v2, "state"
+
+    invoke-interface {v1, v2}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
+
+    move-result v2
+
+    invoke-interface {v1, v2}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v2}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;->֫(Ljava/lang/String;)Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;
+
+    move-result-object v2
+
+    invoke-virtual {p0, v2}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_2d
+
+    goto :goto_10
+
+    :cond_2d
+    new-instance p0, Lcom/amazonaws/services/s3/model/UploadPartRequest;
+
+    invoke-direct {p0}, Lcom/amazonaws/services/s3/model/UploadPartRequest;-><init>()V
+
+    const-string v2, "_id"
+
+    invoke-interface {v1, v2}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
+
+    move-result v2
+
+    invoke-interface {v1, v2}, Landroid/database/Cursor;->getInt(I)I
+
+    move-result v2
+
+    invoke-virtual {p0, v2}, Lcom/amazonaws/services/s3/model/UploadPartRequest;->֫(I)V
+
+    const-string v2, "main_upload_id"
+
+    invoke-interface {v1, v2}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
+
+    move-result v2
+
+    invoke-interface {v1, v2}, Landroid/database/Cursor;->getInt(I)I
+
+    const-string v2, "bucket_name"
+
+    invoke-interface {v1, v2}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
+
+    move-result v2
+
+    invoke-interface {v1, v2}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {p0, v2}, Lcom/amazonaws/services/s3/model/UploadPartRequest;->֫(Ljava/lang/String;)V
+
+    const-string v2, "key"
+
+    invoke-interface {v1, v2}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
+
+    move-result v2
+
+    invoke-interface {v1, v2}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {p0, v2}, Lcom/amazonaws/services/s3/model/UploadPartRequest;->֨(Ljava/lang/String;)V
+
+    invoke-virtual {p0, p1}, Lcom/amazonaws/services/s3/model/UploadPartRequest;->ۡ(Ljava/lang/String;)V
+
+    new-instance v2, Ljava/io/File;
+
+    const-string v3, "file"
+
+    invoke-interface {v1, v3}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
+
+    move-result v3
+
+    invoke-interface {v1, v3}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-direct {v2, v3}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, v2}, Lcom/amazonaws/services/s3/model/UploadPartRequest;->֫(Ljava/io/File;)V
+
+    const-string v2, "file_offset"
+
+    invoke-interface {v1, v2}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
+
+    move-result v2
+
+    invoke-interface {v1, v2}, Landroid/database/Cursor;->getLong(I)J
+
+    move-result-wide v2
+
+    invoke-virtual {p0, v2, v3}, Lcom/amazonaws/services/s3/model/UploadPartRequest;->֫(J)V
+
+    const-string v2, "part_num"
+
+    invoke-interface {v1, v2}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
+
+    move-result v2
+
+    invoke-interface {v1, v2}, Landroid/database/Cursor;->getInt(I)I
+
+    move-result v2
+
+    invoke-virtual {p0, v2}, Lcom/amazonaws/services/s3/model/UploadPartRequest;->ۡ(I)V
+
+    const-string v2, "bytes_total"
+
+    invoke-interface {v1, v2}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
+
+    move-result v2
+
+    invoke-interface {v1, v2}, Landroid/database/Cursor;->getLong(I)J
+
+    move-result-wide v2
+
+    invoke-virtual {p0, v2, v3}, Lcom/amazonaws/services/s3/model/UploadPartRequest;->֨(J)V
+
+    const-string v2, "is_last_part"
+
+    invoke-interface {v1, v2}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
+
+    move-result v2
+
+    invoke-interface {v1, v2}, Landroid/database/Cursor;->getInt(I)I
+
+    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :try_end_aa
+    .catchall {:try_start_6 .. :try_end_aa} :catchall_b0
+
+    goto/16 :goto_10
+
+    :cond_ac
+    invoke-interface {v1}, Landroid/database/Cursor;->close()V
+
+    return-object v0
+
+    :catchall_b0
+    move-exception p0
+
+    if-eqz v1, :cond_b6
+
+    invoke-interface {v1}, Landroid/database/Cursor;->close()V
+
+    :cond_b6
+    throw p0
+.end method
+
+.method public static ֫(I)V
+    .registers 2
+
+    sget-object v0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;
+
+    invoke-static {p0}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ(I)Landroid/net/Uri;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֫(Landroid/net/Uri;)I
+
+    return-void
+.end method
+
+.method public static ֫(IJ)V
+    .registers 5
+
+    new-instance v0, Landroid/content/ContentValues;
+
+    invoke-direct {v0}, Landroid/content/ContentValues;-><init>()V
+
+    const-string v1, "bytes_current"
+
+    invoke-static {p1, p2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object p1
+
+    invoke-virtual {v0, v1, p1}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Long;)V
+
+    sget-object p1, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;
+
+    invoke-static {p0}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ(I)Landroid/net/Uri;
+
+    move-result-object p0
+
+    const/4 p2, 0x0
+
+    invoke-virtual {p1, p0, v0, p2, p2}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֫(Landroid/net/Uri;Landroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/String;)I
+
+    return-void
+.end method
+
+.method public static ۙ(I)J
+    .registers 6
+
+    const/4 v0, 0x0
+
+    :try_start_1
+    sget-object v1, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;
+
+    invoke-static {p0}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->֨(I)Landroid/net/Uri;
+
+    move-result-object p0
+
+    invoke-virtual {v1, p0, v0, v0}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֫(Landroid/net/Uri;Ljava/lang/String;[Ljava/lang/String;)Landroid/database/Cursor;
+
+    move-result-object v0
+
+    const-wide/16 v1, 0x0
+
+    :cond_d
+    :goto_d
+    invoke-interface {v0}, Landroid/database/Cursor;->moveToNext()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_35
+
+    const-string p0, "state"
+
+    invoke-interface {v0, p0}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
+
+    move-result p0
+
+    invoke-interface {v0, p0}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    sget-object v3, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;->۠:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;
+
+    invoke-static {p0}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;->֫(Ljava/lang/String;)Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferState;
+
+    move-result-object p0
+
+    invoke-virtual {v3, p0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_d
+
+    const-string p0, "bytes_total"
+
+    invoke-interface {v0, p0}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
+
+    move-result p0
+
+    invoke-interface {v0, p0}, Landroid/database/Cursor;->getLong(I)J
+
+    move-result-wide v3
+    :try_end_33
+    .catchall {:try_start_1 .. :try_end_33} :catchall_39
+
+    add-long/2addr v1, v3
+
+    goto :goto_d
+
+    :cond_35
+    invoke-interface {v0}, Landroid/database/Cursor;->close()V
+
+    return-wide v1
+
+    :catchall_39
+    move-exception p0
+
+    if-eqz v0, :cond_3f
+
+    invoke-interface {v0}, Landroid/database/Cursor;->close()V
+
+    :cond_3f
+    throw p0
+.end method
+
+.method public static ۟(I)Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferRecord;
+    .registers 4
+
+    const/4 v0, 0x0
+
+    :try_start_1
+    sget-object v1, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;
+
+    invoke-static {p0}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ(I)Landroid/net/Uri;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2, v0, v0}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֫(Landroid/net/Uri;Ljava/lang/String;[Ljava/lang/String;)Landroid/database/Cursor;
+
+    move-result-object v1
+    :try_end_b
+    .catchall {:try_start_1 .. :try_end_b} :catchall_20
+
+    :try_start_b
+    invoke-interface {v1}, Landroid/database/Cursor;->moveToFirst()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_19
+
+    new-instance v0, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferRecord;
+
+    invoke-direct {v0, p0}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferRecord;-><init>(I)V
+
+    invoke-virtual {v0, v1}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferRecord;->֫(Landroid/database/Cursor;)V
+    :try_end_19
+    .catchall {:try_start_b .. :try_end_19} :catchall_1d
+
+    :cond_19
+    invoke-interface {v1}, Landroid/database/Cursor;->close()V
+
+    return-object v0
+
+    :catchall_1d
+    move-exception p0
+
+    move-object v0, v1
+
+    goto :goto_21
+
+    :catchall_20
+    move-exception p0
+
+    :goto_21
+    if-eqz v0, :cond_26
+
+    invoke-interface {v0}, Landroid/database/Cursor;->close()V
+
+    :cond_26
+    throw p0
+.end method
+
+.method public static ۡ(I)Landroid/net/Uri;
+    .registers 3
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    sget-object v1, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;
+
+    invoke-virtual {v1}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֫()Landroid/net/Uri;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, "/"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ۡ(ILjava/lang/String;)V
+    .registers 4
+
+    new-instance v0, Landroid/content/ContentValues;
+
+    invoke-direct {v0}, Landroid/content/ContentValues;-><init>()V
+
+    const-string v1, "multipart_id"
+
+    invoke-virtual {v0, v1, p1}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
+
+    sget-object p1, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;
+
+    invoke-static {p0}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ(I)Landroid/net/Uri;
+
+    move-result-object p0
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p1, p0, v0, v1, v1}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֫(Landroid/net/Uri;Landroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/String;)I
+
+    return-void
+.end method
+
+.method public static ᩵(I)Ljava/util/ArrayList;
+    .registers 5
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    const/4 v1, 0x0
+
+    :try_start_6
+    sget-object v2, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->ۡ:Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;
+
+    invoke-static {p0}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBUtil;->֨(I)Landroid/net/Uri;
+
+    move-result-object p0
+
+    invoke-virtual {v2, p0, v1, v1}, Lcom/amazonaws/mobileconnectors/s3/transferutility/TransferDBBase;->֫(Landroid/net/Uri;Ljava/lang/String;[Ljava/lang/String;)Landroid/database/Cursor;
+
+    move-result-object v1
+
+    :goto_10
+    invoke-interface {v1}, Landroid/database/Cursor;->moveToNext()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_33
+
+    const-string p0, "part_num"
+
+    invoke-interface {v1, p0}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
+
+    move-result p0
+
+    invoke-interface {v1, p0}, Landroid/database/Cursor;->getInt(I)I
+
+    move-result p0
+
+    const-string v2, "etag"
+
+    invoke-interface {v1, v2}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
+
+    move-result v2
+
+    invoke-interface {v1, v2}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    new-instance v3, Lcom/amazonaws/services/s3/model/PartETag;
+
+    invoke-direct {v3, p0, v2}, Lcom/amazonaws/services/s3/model/PartETag;-><init>(ILjava/lang/String;)V
+
+    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :try_end_32
+    .catchall {:try_start_6 .. :try_end_32} :catchall_37
+
+    goto :goto_10
+
+    :cond_33
+    invoke-interface {v1}, Landroid/database/Cursor;->close()V
+
+    return-object v0
+
+    :catchall_37
+    move-exception p0
+
+    if-eqz v1, :cond_3d
+
+    invoke-interface {v1}, Landroid/database/Cursor;->close()V
+
+    :cond_3d
+    throw p0
+.end method

@@ -1,0 +1,410 @@
+.class public final Ll/ۨۢ֨;
+.super Ljava/lang/Object;
+.source "P8TI"
+
+# interfaces
+.implements Ll/ܽ᩻֫;
+
+
+# static fields
+.field public static final ܶ:Ll/᩵᩻֫;
+
+.field public static final ܿ:Ll/᩵᩻֫;
+
+
+# instance fields
+.field public ֨:I
+
+.field public final ֫:J
+
+.field public final ۙ:Ljava/lang/String;
+
+.field public final ۟:[B
+
+.field public final ۡ:J
+
+.field public final ᩵:Ljava/lang/String;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 2
+
+    new-instance v0, Ll/ۙ᩻֫;
+
+    invoke-direct {v0}, Ll/ۙ᩻֫;-><init>()V
+
+    const-string v1, "application/id3"
+
+    invoke-virtual {v0, v1}, Ll/ۙ᩻֫;->᩵(Ljava/lang/String;)V
+
+    invoke-virtual {v0}, Ll/ۙ᩻֫;->֫()Ll/᩵᩻֫;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ۨۢ֨;->ܶ:Ll/᩵᩻֫;
+
+    new-instance v0, Ll/ۙ᩻֫;
+
+    invoke-direct {v0}, Ll/ۙ᩻֫;-><init>()V
+
+    const-string v1, "application/x-scte35"
+
+    invoke-virtual {v0, v1}, Ll/ۙ᩻֫;->᩵(Ljava/lang/String;)V
+
+    invoke-virtual {v0}, Ll/ۙ᩻֫;->֫()Ll/᩵᩻֫;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ۨۢ֨;->ܿ:Ll/᩵᩻֫;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;JJ[B)V
+    .registers 8
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۨۢ֨;->ۙ:Ljava/lang/String;
+
+    iput-object p2, p0, Ll/ۨۢ֨;->᩵:Ljava/lang/String;
+
+    iput-wide p3, p0, Ll/ۨۢ֨;->֫:J
+
+    iput-wide p5, p0, Ll/ۨۢ֨;->ۡ:J
+
+    iput-object p7, p0, Ll/ۨۢ֨;->۟:[B
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 9
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_4
+
+    return v0
+
+    :cond_4
+    const/4 v1, 0x0
+
+    if-eqz p1, :cond_41
+
+    const-class v2, Ll/ۨۢ֨;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v3
+
+    if-eq v2, v3, :cond_10
+
+    goto :goto_41
+
+    :cond_10
+    check-cast p1, Ll/ۨۢ֨;
+
+    iget-wide v2, p0, Ll/ۨۢ֨;->֫:J
+
+    iget-wide v4, p1, Ll/ۨۢ֨;->֫:J
+
+    cmp-long v6, v2, v4
+
+    if-nez v6, :cond_41
+
+    iget-wide v2, p0, Ll/ۨۢ֨;->ۡ:J
+
+    iget-wide v4, p1, Ll/ۨۢ֨;->ۡ:J
+
+    cmp-long v6, v2, v4
+
+    if-nez v6, :cond_41
+
+    iget-object v2, p0, Ll/ۨۢ֨;->ۙ:Ljava/lang/String;
+
+    iget-object v3, p1, Ll/ۨۢ֨;->ۙ:Ljava/lang/String;
+
+    invoke-static {v2, v3}, Ll/֡ܿ᩸;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_41
+
+    iget-object v2, p0, Ll/ۨۢ֨;->᩵:Ljava/lang/String;
+
+    iget-object v3, p1, Ll/ۨۢ֨;->᩵:Ljava/lang/String;
+
+    invoke-static {v2, v3}, Ll/֡ܿ᩸;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_41
+
+    iget-object v2, p0, Ll/ۨۢ֨;->۟:[B
+
+    iget-object p1, p1, Ll/ۨۢ֨;->۟:[B
+
+    invoke-static {v2, p1}, Ljava/util/Arrays;->equals([B[B)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_41
+
+    return v0
+
+    :cond_41
+    :goto_41
+    return v1
+.end method
+
+.method public final hashCode()I
+    .registers 7
+
+    iget v0, p0, Ll/ۨۢ֨;->֨:I
+
+    if-nez v0, :cond_3b
+
+    const/4 v0, 0x0
+
+    iget-object v1, p0, Ll/ۨۢ֨;->ۙ:Ljava/lang/String;
+
+    if-eqz v1, :cond_e
+
+    invoke-virtual {v1}, Ljava/lang/String;->hashCode()I
+
+    move-result v1
+
+    goto :goto_f
+
+    :cond_e
+    const/4 v1, 0x0
+
+    :goto_f
+    add-int/lit16 v1, v1, 0x20f
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget-object v2, p0, Ll/ۨۢ֨;->᩵:Ljava/lang/String;
+
+    if-eqz v2, :cond_1b
+
+    invoke-virtual {v2}, Ljava/lang/String;->hashCode()I
+
+    move-result v0
+
+    :cond_1b
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget-wide v2, p0, Ll/ۨۢ֨;->֫:J
+
+    const/16 v0, 0x20
+
+    ushr-long v4, v2, v0
+
+    xor-long/2addr v2, v4
+
+    long-to-int v3, v2
+
+    add-int/2addr v1, v3
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget-wide v2, p0, Ll/ۨۢ֨;->ۡ:J
+
+    ushr-long v4, v2, v0
+
+    xor-long/2addr v2, v4
+
+    long-to-int v0, v2
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget-object v0, p0, Ll/ۨۢ֨;->۟:[B
+
+    invoke-static {v0}, Ljava/util/Arrays;->hashCode([B)I
+
+    move-result v0
+
+    add-int/2addr v0, v1
+
+    iput v0, p0, Ll/ۨۢ֨;->֨:I
+
+    :cond_3b
+    iget v0, p0, Ll/ۨۢ֨;->֨:I
+
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 4
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "EMSG: scheme="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Ll/ۨۢ֨;->ۙ:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", id="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v1, p0, Ll/ۨۢ֨;->ۡ:J
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v1, ", durationMs="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v1, p0, Ll/ۨۢ֨;->֫:J
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v1, ", value="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Ll/ۨۢ֨;->᩵:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֨()[B
+    .registers 2
+
+    invoke-virtual {p0}, Ll/ۨۢ֨;->֫()Ll/᩵᩻֫;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_9
+
+    iget-object v0, p0, Ll/ۨۢ֨;->۟:[B
+
+    return-object v0
+
+    :cond_9
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final ֫()Ll/᩵᩻֫;
+    .registers 4
+
+    iget-object v0, p0, Ll/ۨۢ֨;->ۙ:Ljava/lang/String;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
+
+    move-result v1
+
+    const/4 v2, -0x1
+
+    sparse-switch v1, :sswitch_data_3a
+
+    goto :goto_2e
+
+    :sswitch_e
+    const-string v1, "https://developer.apple.com/streaming/emsg-id3"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_17
+
+    goto :goto_2e
+
+    :cond_17
+    const/4 v2, 0x2
+
+    goto :goto_2e
+
+    :sswitch_19
+    const-string v1, "https://aomedia.org/emsg/ID3"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_22
+
+    goto :goto_2e
+
+    :cond_22
+    const/4 v2, 0x1
+
+    goto :goto_2e
+
+    :sswitch_24
+    const-string v1, "urn:scte:scte35:2014:bin"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2d
+
+    goto :goto_2e
+
+    :cond_2d
+    const/4 v2, 0x0
+
+    :goto_2e
+    packed-switch v2, :pswitch_data_48
+
+    const/4 v0, 0x0
+
+    return-object v0
+
+    :pswitch_33
+    sget-object v0, Ll/ۨۢ֨;->ܶ:Ll/᩵᩻֫;
+
+    return-object v0
+
+    :pswitch_36
+    sget-object v0, Ll/ۨۢ֨;->ܿ:Ll/᩵᩻֫;
+
+    return-object v0
+
+    nop
+
+    :sswitch_data_3a
+    .sparse-switch
+        -0x578730ab -> :sswitch_24
+        -0x2f712a89 -> :sswitch_19
+        0x4db418c9 -> :sswitch_e
+    .end sparse-switch
+
+    :pswitch_data_48
+    .packed-switch 0x0
+        :pswitch_36
+        :pswitch_33
+        :pswitch_33
+    .end packed-switch
+.end method
+
+.method public final synthetic ֫(Ll/ᩴ᩻֫;)V
+    .registers 2
+
+    return-void
+.end method

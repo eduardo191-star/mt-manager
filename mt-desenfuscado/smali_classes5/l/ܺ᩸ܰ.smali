@@ -1,0 +1,83 @@
+.class public final Ll/ܺ᩸ܰ;
+.super Ljava/lang/Object;
+.source "Z9HI"
+
+# interfaces
+.implements Ll/᩵ۖܰ;
+
+
+# static fields
+.field public static final synthetic ֨:I
+
+.field public static final ۡ:Ll/ۢ֡ۜ;
+
+
+# instance fields
+.field public ֫:Ll/ܺ᩻ܰ;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    const-class v0, Ll/ܺ᩸ܰ;
+
+    invoke-static {v0}, Ll/۬֡ۜ;->֫(Ljava/lang/Class;)Ll/ۢ֡ۜ;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ܺ᩸ܰ;->ۡ:Ll/ۢ֡ۜ;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/ܺ᩻ܰ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܺ᩸ܰ;->֫:Ll/ܺ᩻ܰ;
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֫(Ll/ܺ᩸ܰ;)Ll/ܺ᩻ܰ;
+    .registers 1
+
+    iget-object p0, p0, Ll/ܺ᩸ܰ;->֫:Ll/ܺ᩻ܰ;
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final ֫(Ll/ۜۢܰ;Ljavax/crypto/SecretKey;)Ll/ۜۢܰ;
+    .registers 5
+
+    if-eqz p2, :cond_8
+
+    new-instance v0, Ll/۠᩸ܰ;
+
+    invoke-direct {v0, p0, p1, p2}, Ll/۠᩸ܰ;-><init>(Ll/ܺ᩸ܰ;Ll/ۜۢܰ;Ljavax/crypto/SecretKey;)V
+
+    return-object v0
+
+    :cond_8
+    invoke-virtual {p1}, Ll/֫᩸ܰ;->֨()Ll/ܳ᩻ܰ;
+
+    move-result-object p2
+
+    check-cast p2, Ll/ᩴۢܰ;
+
+    invoke-virtual {p2}, Ll/ᩴۢܰ;->ܶ()Ll/᩻ۢܰ;
+
+    move-result-object p2
+
+    sget-object v0, Ll/ܺ᩸ܰ;->ۡ:Ll/ۢ֡ۜ;
+
+    const-string v1, "Not wrapping {} as signed, as no key is set."
+
+    invoke-interface {v0, p2, v1}, Ll/ۢ֡ۜ;->ۙ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-object p1
+.end method

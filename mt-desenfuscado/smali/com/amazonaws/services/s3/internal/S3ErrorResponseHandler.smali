@@ -1,0 +1,278 @@
+.class public Lcom/amazonaws/services/s3/internal/S3ErrorResponseHandler;
+.super Ljava/lang/Object;
+.source "S3ErrorResponseHandler.java"
+
+# interfaces
+.implements Lcom/amazonaws/http/HttpResponseHandler;
+
+
+# static fields
+.field public static final ֫:Lcom/amazonaws/logging/Log;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    const-class v0, Lcom/amazonaws/services/s3/internal/S3ErrorResponseHandler;
+
+    invoke-static {v0}, Lcom/amazonaws/logging/LogFactory;->֫(Ljava/lang/Class;)Lcom/amazonaws/logging/Log;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/amazonaws/services/s3/internal/S3ErrorResponseHandler;->֫:Lcom/amazonaws/logging/Log;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static ֫(Ljava/lang/String;Lcom/amazonaws/http/HttpResponse;)Lcom/amazonaws/services/s3/model/AmazonS3Exception;
+    .registers 5
+
+    new-instance v0, Lcom/amazonaws/services/s3/model/AmazonS3Exception;
+
+    invoke-direct {v0, p0}, Lcom/amazonaws/AmazonServiceException;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Lcom/amazonaws/http/HttpResponse;->۟()I
+
+    move-result p0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v2, " "
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Lcom/amazonaws/http/HttpResponse;->ۙ()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lcom/amazonaws/AmazonServiceException;->֫(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p0}, Lcom/amazonaws/AmazonServiceException;->֫(I)V
+
+    sget-object p0, Lcom/amazonaws/AmazonServiceException$ErrorType;->ۗ:Lcom/amazonaws/AmazonServiceException$ErrorType;
+
+    invoke-virtual {p1}, Lcom/amazonaws/http/HttpResponse;->֨()Ljava/util/Map;
+
+    move-result-object p0
+
+    const-string p1, "x-amz-request-id"
+
+    invoke-interface {p0, p1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/String;
+
+    invoke-virtual {v0, p1}, Lcom/amazonaws/AmazonServiceException;->ۡ(Ljava/lang/String;)V
+
+    const-string p1, "x-amz-id-2"
+
+    invoke-interface {p0, p1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/String;
+
+    invoke-virtual {v0, p1}, Lcom/amazonaws/services/s3/model/AmazonS3Exception;->ۙ(Ljava/lang/String;)V
+
+    const-string p1, "X-Amz-Cf-Id"
+
+    invoke-interface {p0, p1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/String;
+
+    new-instance p1, Ljava/util/HashMap;
+
+    invoke-direct {p1}, Ljava/util/HashMap;-><init>()V
+
+    const-string v1, "x-amz-bucket-region"
+
+    invoke-interface {p0, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    invoke-virtual {p1, v1, p0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v0, p1}, Lcom/amazonaws/services/s3/model/AmazonS3Exception;->֫(Ljava/util/HashMap;)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final ֫(Lcom/amazonaws/http/HttpResponse;)Ljava/lang/Object;
+    .registers 9
+
+    sget-object v0, Lcom/amazonaws/services/s3/internal/S3ErrorResponseHandler;->֫:Lcom/amazonaws/logging/Log;
+
+    invoke-virtual {p1}, Lcom/amazonaws/http/HttpResponse;->֫()Ljava/io/InputStream;
+
+    move-result-object v1
+
+    if-nez v1, :cond_11
+
+    invoke-virtual {p1}, Lcom/amazonaws/http/HttpResponse;->ۙ()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0, p1}, Lcom/amazonaws/services/s3/internal/S3ErrorResponseHandler;->֫(Ljava/lang/String;Lcom/amazonaws/http/HttpResponse;)Lcom/amazonaws/services/s3/model/AmazonS3Exception;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_11
+    :try_start_11
+    invoke-static {v1}, Lcom/amazonaws/util/IOUtils;->֨(Ljava/io/InputStream;)Ljava/lang/String;
+
+    move-result-object v1
+    :try_end_15
+    .catch Ljava/io/IOException; {:try_start_11 .. :try_end_15} :catch_72
+
+    :try_start_15
+    invoke-static {v1}, Lcom/amazonaws/util/XpathUtils;->֫(Ljava/lang/String;)Lorg/w3c/dom/Document;
+
+    move-result-object v2
+
+    const-string v3, "Error/Message"
+
+    invoke-static {v3, v2}, Lcom/amazonaws/util/XpathUtils;->֫(Ljava/lang/String;Lorg/w3c/dom/Document;)Ljava/lang/String;
+
+    move-result-object v3
+
+    const-string v4, "Error/Code"
+
+    invoke-static {v4, v2}, Lcom/amazonaws/util/XpathUtils;->֫(Ljava/lang/String;Lorg/w3c/dom/Document;)Ljava/lang/String;
+
+    move-result-object v4
+
+    const-string v5, "Error/RequestId"
+
+    invoke-static {v5, v2}, Lcom/amazonaws/util/XpathUtils;->֫(Ljava/lang/String;Lorg/w3c/dom/Document;)Ljava/lang/String;
+
+    move-result-object v5
+
+    const-string v6, "Error/HostId"
+
+    invoke-static {v6, v2}, Lcom/amazonaws/util/XpathUtils;->֫(Ljava/lang/String;Lorg/w3c/dom/Document;)Ljava/lang/String;
+
+    move-result-object v2
+
+    new-instance v6, Lcom/amazonaws/services/s3/model/AmazonS3Exception;
+
+    invoke-direct {v6, v3}, Lcom/amazonaws/AmazonServiceException;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Lcom/amazonaws/http/HttpResponse;->۟()I
+
+    move-result v3
+
+    invoke-virtual {v6, v3}, Lcom/amazonaws/AmazonServiceException;->֫(I)V
+
+    sget-object v3, Lcom/amazonaws/AmazonServiceException$ErrorType;->ۗ:Lcom/amazonaws/AmazonServiceException$ErrorType;
+
+    invoke-virtual {v6, v4}, Lcom/amazonaws/AmazonServiceException;->֫(Ljava/lang/String;)V
+
+    invoke-virtual {v6, v5}, Lcom/amazonaws/AmazonServiceException;->ۡ(Ljava/lang/String;)V
+
+    invoke-virtual {v6, v2}, Lcom/amazonaws/services/s3/model/AmazonS3Exception;->ۙ(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Lcom/amazonaws/http/HttpResponse;->֨()Ljava/util/Map;
+
+    move-result-object v2
+
+    const-string v3, "X-Amz-Cf-Id"
+
+    invoke-interface {v2, v3}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/String;
+    :try_end_54
+    .catch Ljava/lang/Exception; {:try_start_15 .. :try_end_54} :catch_55
+
+    return-object v6
+
+    :catch_55
+    move-exception v2
+
+    invoke-interface {v0}, Lcom/amazonaws/logging/Log;->֫()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_6d
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    const-string v4, "Failed in parsing the response as XML: "
+
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-interface {v0, v3, v2}, Lcom/amazonaws/logging/Log;->֫(Ljava/lang/String;Ljava/lang/Exception;)V
+
+    :cond_6d
+    invoke-static {v1, p1}, Lcom/amazonaws/services/s3/internal/S3ErrorResponseHandler;->֫(Ljava/lang/String;Lcom/amazonaws/http/HttpResponse;)Lcom/amazonaws/services/s3/model/AmazonS3Exception;
+
+    move-result-object p1
+
+    goto :goto_86
+
+    :catch_72
+    move-exception v1
+
+    invoke-interface {v0}, Lcom/amazonaws/logging/Log;->֫()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_7e
+
+    const-string v2, "Failed in reading the error response"
+
+    invoke-interface {v0, v2, v1}, Lcom/amazonaws/logging/Log;->֫(Ljava/lang/String;Ljava/lang/Exception;)V
+
+    :cond_7e
+    invoke-virtual {p1}, Lcom/amazonaws/http/HttpResponse;->ۙ()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0, p1}, Lcom/amazonaws/services/s3/internal/S3ErrorResponseHandler;->֫(Ljava/lang/String;Lcom/amazonaws/http/HttpResponse;)Lcom/amazonaws/services/s3/model/AmazonS3Exception;
+
+    move-result-object p1
+
+    :goto_86
+    return-object p1
+.end method
+
+.method public final ֫()Z
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method

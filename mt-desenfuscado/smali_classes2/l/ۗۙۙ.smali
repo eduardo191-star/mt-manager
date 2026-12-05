@@ -1,0 +1,122 @@
+.class public final Ll/ۗۙۙ;
+.super Ljava/lang/Object;
+.source "V7S3"
+
+# interfaces
+.implements Ljava/lang/CharSequence;
+
+
+# instance fields
+.field public final ۗ:Ljava/lang/CharSequence;
+
+.field public final ᩹:I
+
+
+# direct methods
+.method public constructor <init>(ILjava/lang/CharSequence;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p2, p0, Ll/ۗۙۙ;->ۗ:Ljava/lang/CharSequence;
+
+    invoke-interface {p2}, Ljava/lang/CharSequence;->length()I
+
+    move-result p2
+
+    invoke-static {p2, p1}, Ljava/lang/Math;->min(II)I
+
+    move-result p1
+
+    iput p1, p0, Ll/ۗۙۙ;->᩹:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final charAt(I)C
+    .registers 6
+
+    iget v0, p0, Ll/ۗۙۙ;->᩹:I
+
+    if-ltz p1, :cond_d
+
+    if-ge p1, v0, :cond_d
+
+    iget-object v0, p0, Ll/ۗۙۙ;->ۗ:Ljava/lang/CharSequence;
+
+    invoke-interface {v0, p1}, Ljava/lang/CharSequence;->charAt(I)C
+
+    move-result p1
+
+    return p1
+
+    :cond_d
+    new-instance v1, Ljava/lang/IndexOutOfBoundsException;
+
+    const-string v2, "Index: "
+
+    const-string v3, ", Length: "
+
+    invoke-static {v2, p1, v0, v3}, Ll/ᩳܿ۟;->֫(Ljava/lang/String;IILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v1, p1}, Ljava/lang/IndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+.end method
+
+.method public final length()I
+    .registers 2
+
+    iget v0, p0, Ll/ۗۙۙ;->᩹:I
+
+    return v0
+.end method
+
+.method public final subSequence(II)Ljava/lang/CharSequence;
+    .registers 8
+
+    iget v0, p0, Ll/ۗۙۙ;->᩹:I
+
+    if-ltz p1, :cond_11
+
+    if-ltz p2, :cond_11
+
+    if-gt p1, p2, :cond_11
+
+    if-gt p2, v0, :cond_11
+
+    iget-object v0, p0, Ll/ۗۙۙ;->ۗ:Ljava/lang/CharSequence;
+
+    invoke-interface {v0, p1, p2}, Ljava/lang/CharSequence;->subSequence(II)Ljava/lang/CharSequence;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_11
+    new-instance v1, Ljava/lang/IndexOutOfBoundsException;
+
+    const-string v2, ", end: "
+
+    const-string v3, ", length: "
+
+    const-string v4, "start: "
+
+    invoke-static {v4, p1, v2, v3, p2}, Ll/۠ۖۙ;->֫(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;I)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v1, p1}, Ljava/lang/IndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+.end method

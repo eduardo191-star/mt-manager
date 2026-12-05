@@ -1,0 +1,46 @@
+.class public final Ll/ۡۜ᩺;
+.super Ljava/io/FilterInputStream;
+.source "131S"
+
+# interfaces
+.implements Ll/᩷ᩳ᩻;
+
+
+# instance fields
+.field public final ᩹:Ljava/net/Socket;
+
+
+# direct methods
+.method public constructor <init>(Ljava/net/Socket;Ljava/io/InputStream;)V
+    .registers 3
+
+    invoke-direct {p0, p2}, Ljava/io/FilterInputStream;-><init>(Ljava/io/InputStream;)V
+
+    iput-object p1, p0, Ll/ۡۜ᩺;->᩹:Ljava/net/Socket;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 2
+
+    invoke-super {p0}, Ljava/io/FilterInputStream;->close()V
+
+    iget-object v0, p0, Ll/ۡۜ᩺;->᩹:Ljava/net/Socket;
+
+    invoke-virtual {v0}, Ljava/net/Socket;->close()V
+
+    return-void
+.end method
+
+.method public synthetic transferTo(Ljava/io/OutputStream;)J
+    .registers 4
+
+    invoke-static {p0, p1}, Ll/ܺᩳ᩻;->transferTo(Ljava/io/InputStream;Ljava/io/OutputStream;)J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method

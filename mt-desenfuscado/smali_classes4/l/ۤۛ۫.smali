@@ -1,0 +1,161 @@
+.class public abstract Ll/ۤۛ۫;
+.super Ll/۠ۛ۫;
+.source "B7NW"
+
+# interfaces
+.implements Lbin/mt/plugin/api/ui/builder/PluginBaseViewGroupBuilder;
+
+
+# instance fields
+.field public final ܰ:Ll/ܺۛ۫;
+
+.field public ᩻:Lbin/mt/plugin/api/ui/PluginUI$Style;
+
+
+# direct methods
+.method public constructor <init>(Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;Lbin/mt/plugin/api/ui/PluginUI$Style;)V
+    .registers 3
+
+    invoke-direct {p0, p1}, Ll/۠ۛ۫;-><init>(Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;)V
+
+    new-instance p1, Ll/ܺۛ۫;
+
+    invoke-direct {p1, p0}, Ll/ܺۛ۫;-><init>(Ll/ۤۛ۫;)V
+
+    iput-object p1, p0, Ll/ۤۛ۫;->ܰ:Ll/ܺۛ۫;
+
+    invoke-static {p2}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    iput-object p2, p0, Ll/ۤۛ۫;->᩻:Lbin/mt/plugin/api/ui/PluginUI$Style;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public children(Lbin/mt/plugin/api/util/Consumer;)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 3
+
+    iget-object v0, p0, Ll/ۤۛ۫;->ܰ:Ll/ܺۛ۫;
+
+    invoke-interface {p1, v0}, Lbin/mt/plugin/api/util/Consumer;->accept(Ljava/lang/Object;)V
+
+    return-object p0
+.end method
+
+.method public childrenStyle(Lbin/mt/plugin/api/ui/PluginUI$Style;)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 4
+
+    instance-of v0, p1, Lbin/mt/plugin/api/ui/PluginUI$StyleWrapper;
+
+    if-eqz v0, :cond_12
+
+    move-object v0, p1
+
+    check-cast v0, Lbin/mt/plugin/api/ui/PluginUI$StyleWrapper;
+
+    invoke-virtual {v0}, Lbin/mt/plugin/api/ui/PluginUI$StyleWrapper;->getBaseStyle()Lbin/mt/plugin/api/ui/PluginUI$Style;
+
+    move-result-object v1
+
+    if-nez v1, :cond_12
+
+    iget-object v1, p0, Ll/ۤۛ۫;->᩻:Lbin/mt/plugin/api/ui/PluginUI$Style;
+
+    invoke-virtual {v0, v1}, Lbin/mt/plugin/api/ui/PluginUI$StyleWrapper;->attachStyle(Lbin/mt/plugin/api/ui/PluginUI$Style;)V
+
+    :cond_12
+    const-string v0, "Style cannot be null"
+
+    invoke-static {p1, v0}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    iput-object p1, p0, Ll/ۤۛ۫;->᩻:Lbin/mt/plugin/api/ui/PluginUI$Style;
+
+    return-object p0
+.end method
+
+.method public getChildrenStyle()Lbin/mt/plugin/api/ui/PluginUI$Style;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۤۛ۫;->᩻:Lbin/mt/plugin/api/ui/PluginUI$Style;
+
+    return-object v0
+.end method
+
+.method public ֫(Lbin/mt/plugin/api/ui/PluginUI;Lbin/mt/plugin/api/ui/PluginViewGroup;Landroid/content/Context;)Ll/ۖۛ۫;
+    .registers 7
+
+    invoke-super {p0, p1, p2, p3}, Ll/۠ۛ۫;->֫(Lbin/mt/plugin/api/ui/PluginUI;Lbin/mt/plugin/api/ui/PluginViewGroup;Landroid/content/Context;)Ll/ۚۛ۫;
+
+    move-result-object p2
+
+    check-cast p2, Ll/ۖۛ۫;
+
+    iget-object v0, p0, Ll/ۤۛ۫;->ܰ:Ll/ܺۛ۫;
+
+    iget-object v1, v0, Ll/ܺۛ۫;->֨:Ljava/util/ArrayList;
+
+    invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :goto_e
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_22
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ll/۠ۛ۫;
+
+    invoke-virtual {v2, p1, p2, p3}, Ll/۠ۛ۫;->֫(Lbin/mt/plugin/api/ui/PluginUI;Lbin/mt/plugin/api/ui/PluginViewGroup;Landroid/content/Context;)Ll/ۚۛ۫;
+
+    move-result-object v2
+
+    invoke-virtual {p2, v2}, Ll/ۖۛ۫;->֫(Lbin/mt/plugin/api/ui/PluginView;)V
+
+    goto :goto_e
+
+    :cond_22
+    iget-object p1, v0, Ll/ܺۛ۫;->ۡ:Ljava/util/ArrayList;
+
+    if-eqz p1, :cond_3a
+
+    invoke-virtual {p1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :goto_2a
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result p3
+
+    if-eqz p3, :cond_3a
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object p3
+
+    check-cast p3, [Ljava/lang/String;
+
+    invoke-virtual {p2, p3}, Ll/ۚۛ۫;->unifyWidth([Ljava/lang/String;)V
+
+    goto :goto_2a
+
+    :cond_3a
+    return-object p2
+.end method
+
+.method public bridge synthetic ֫(Lbin/mt/plugin/api/ui/PluginUI;Lbin/mt/plugin/api/ui/PluginViewGroup;Landroid/content/Context;)Ll/ۚۛ۫;
+    .registers 4
+
+    invoke-virtual {p0, p1, p2, p3}, Ll/ۤۛ۫;->֫(Lbin/mt/plugin/api/ui/PluginUI;Lbin/mt/plugin/api/ui/PluginViewGroup;Landroid/content/Context;)Ll/ۖۛ۫;
+
+    move-result-object p1
+
+    return-object p1
+.end method

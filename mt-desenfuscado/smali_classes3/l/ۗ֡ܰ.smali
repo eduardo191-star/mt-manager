@@ -1,0 +1,51 @@
+.class public Ll/ۗ֡ܰ;
+.super Ll/ܽ֡ܰ;
+.source "E9ZE"
+
+
+# static fields
+.field public static ۡ:Ljava/util/EnumSet;
+
+
+# instance fields
+.field public ֨:Ll/᩷֡ܰ;
+
+.field public ֫:Ljava/util/Set;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 2
+
+    sget-object v0, Ll/᩶֡ܰ;->ᩳ:Ll/᩶֡ܰ;
+
+    sget-object v1, Ll/᩶֡ܰ;->ۙ֫:Ll/᩶֡ܰ;
+
+    invoke-static {v0, v1}, Ljava/util/EnumSet;->of(Ljava/lang/Enum;Ljava/lang/Enum;)Ljava/util/EnumSet;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ۗ֡ܰ;->ۡ:Ljava/util/EnumSet;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/util/Set;Ll/᩷֡ܰ;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {p1}, Ljava/util/EnumSet;->copyOf(Ljava/util/Collection;)Ljava/util/EnumSet;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ۗ֡ܰ;->֫:Ljava/util/Set;
+
+    sget-object v0, Ll/ۗ֡ܰ;->ۡ:Ljava/util/EnumSet;
+
+    invoke-interface {p1, v0}, Ljava/util/Set;->addAll(Ljava/util/Collection;)Z
+
+    iput-object p2, p0, Ll/ۗ֡ܰ;->֨:Ll/᩷֡ܰ;
+
+    return-void
+.end method

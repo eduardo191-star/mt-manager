@@ -1,0 +1,42 @@
+.class public final synthetic Ll/֫ۜۨ;
+.super Ljava/lang/Object;
+.source "I1KV"
+
+# interfaces
+.implements Ll/ܰۢ֫;
+
+
+# instance fields
+.field public final synthetic ۗ:[B
+
+.field public final synthetic ᩹:Ll/ۧۜۨ;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/ۧۜۨ;[B)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/֫ۜۨ;->᩹:Ll/ۧۜۨ;
+
+    iput-object p2, p0, Ll/֫ۜۨ;->ۗ:[B
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ljava/lang/Object;)V
+    .registers 4
+
+    iget-object v0, p0, Ll/֫ۜۨ;->ۗ:[B
+
+    check-cast p1, Ll/ۖ᩸ۨ;
+
+    iget-object v1, p0, Ll/֫ۜۨ;->᩹:Ll/ۧۜۨ;
+
+    invoke-static {v1, v0, p1}, Ll/ۧۜۨ;->֫(Ll/ۧۜۨ;[BLl/ۖ᩸ۨ;)V
+
+    return-void
+.end method

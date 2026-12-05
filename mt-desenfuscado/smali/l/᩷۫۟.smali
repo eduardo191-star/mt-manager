@@ -1,0 +1,111 @@
+.class public final synthetic Ll/᩷۫۟;
+.super Ljava/lang/Object;
+.source "U8VQ"
+
+# interfaces
+.implements Ll/ܰۢ֫;
+
+
+# instance fields
+.field public final synthetic ᩹:Landroid/widget/TextView;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/۫ۨ۟;Landroid/widget/TextView;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p2, p0, Ll/᩷۫۟;->᩹:Landroid/widget/TextView;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ljava/lang/Object;)V
+    .registers 5
+
+    check-cast p1, Ljava/lang/String;
+
+    iget-object v0, p0, Ll/᩷۫۟;->᩹:Landroid/widget/TextView;
+
+    invoke-virtual {v0}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    move-result-object v1
+
+    instance-of v2, v1, Landroid/animation/ObjectAnimator;
+
+    if-eqz v2, :cond_11
+
+    check-cast v1, Landroid/animation/ObjectAnimator;
+
+    invoke-virtual {v1}, Landroid/animation/Animator;->cancel()V
+
+    :cond_11
+    if-eqz p1, :cond_2b
+
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1a
+
+    goto :goto_2b
+
+    :cond_1a
+    invoke-virtual {v0}, Landroid/view/View;->getAlpha()F
+
+    move-result v1
+
+    const/high16 v2, 0x3f800000    # 1.0f
+
+    cmpl-float v1, v1, v2
+
+    if-eqz v1, :cond_27
+
+    invoke-virtual {v0, v2}, Landroid/view/View;->setAlpha(F)V
+
+    :cond_27
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    return-void
+
+    :cond_2b
+    :goto_2b
+    const/4 p1, 0x2
+
+    new-array p1, p1, [F
+
+    fill-array-data p1, :array_4c
+
+    const-string v1, "alpha"
+
+    invoke-static {v0, v1, p1}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;
+
+    move-result-object p1
+
+    const-wide/16 v1, 0xc8
+
+    invoke-virtual {p1, v1, v2}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
+
+    move-result-object p1
+
+    new-instance v1, Ll/ܿۨ۟;
+
+    invoke-direct {v1, v0}, Ll/ܿۨ۟;-><init>(Landroid/widget/TextView;)V
+
+    invoke-virtual {p1, v1}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+
+    invoke-virtual {p1}, Landroid/animation/ObjectAnimator;->start()V
+
+    invoke-virtual {v0, p1}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+
+    return-void
+
+    :array_4c
+    .array-data 4
+        0x3f800000    # 1.0f
+        0x3dcccccd    # 0.1f
+    .end array-data
+.end method

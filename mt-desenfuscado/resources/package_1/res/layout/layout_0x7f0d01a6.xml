@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<FrameLayout android:id="@id/id_0x7f0a0404"
+             android:paddingLeft="@dimen/dimen_0x7f0702ad"
+             android:paddingTop="@dimen/dimen_0x7f0702cb"
+             android:paddingRight="@dimen/dimen_0x7f0702ad"
+             android:paddingBottom="16.0dp"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <com.google.android.material.textfield.TextInputLayout android:id="@id/id_0x7f0a040f"
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content">
+    <com.google.android.material.textfield.TextInputEditText android:layout_width="fill_parent"
+                          android:layout_height="wrap_content"
+                          android:hint="@string/string_0x7f120835"
+                          android:inputType="date"
+                          android:imeOptions="flagNoExtractUi" />
+  </com.google.android.material.textfield.TextInputLayout>
+</FrameLayout>

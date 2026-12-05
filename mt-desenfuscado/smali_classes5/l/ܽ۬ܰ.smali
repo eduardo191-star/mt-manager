@@ -1,0 +1,123 @@
+.class public final Ll/ܽ۬ܰ;
+.super Ll/ۜۢܰ;
+.source "9897"
+
+
+# instance fields
+.field public final ۙ:[B
+
+.field public final ܶ:Ll/ۚ۫ܰ;
+
+.field public final ܿ:Ll/᩶۬ܰ;
+
+.field public final ᩵:Ll/ۢۢܰ;
+
+
+# direct methods
+.method public constructor <init>(Ll/᩵ۢܰ;JJLl/᩶۬ܰ;Ll/ۢۢܰ;Ll/ۚ۫ܰ;[B)V
+    .registers 19
+
+    move-object v8, p0
+
+    const/16 v1, 0x21
+
+    sget-object v3, Ll/᩻ۢܰ;->ۙ֫:Ll/᩻ۢܰ;
+
+    move-object v0, p0
+
+    move-object v2, p1
+
+    move-wide v4, p2
+
+    move-wide v6, p4
+
+    invoke-direct/range {v0 .. v7}, Ll/ۜۢܰ;-><init>(ILl/᩵ۢܰ;Ll/᩻ۢܰ;JJ)V
+
+    move-object/from16 v0, p7
+
+    iput-object v0, v8, Ll/ܽ۬ܰ;->᩵:Ll/ۢۢܰ;
+
+    move-object v0, p6
+
+    iput-object v0, v8, Ll/ܽ۬ܰ;->ܿ:Ll/᩶۬ܰ;
+
+    move-object/from16 v0, p8
+
+    iput-object v0, v8, Ll/ܽ۬ܰ;->ܶ:Ll/ۚ۫ܰ;
+
+    move-object/from16 v0, p9
+
+    iput-object v0, v8, Ll/ܽ۬ܰ;->ۙ:[B
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ۟(Ll/ᩳ᩻ܰ;)V
+    .registers 5
+
+    iget v0, p0, Ll/ۜۢܰ;->۟:I
+
+    invoke-virtual {p1, v0}, Ll/ۢܰܰ;->֨(I)V
+
+    iget-object v0, p0, Ll/ܽ۬ܰ;->ܿ:Ll/᩶۬ܰ;
+
+    invoke-virtual {v0}, Ll/᩶۬ܰ;->getValue()J
+
+    move-result-wide v0
+
+    long-to-int v1, v0
+
+    int-to-byte v0, v1
+
+    invoke-virtual {p1, v0}, Ll/ۢܰܰ;->֫(B)V
+
+    iget-object v0, p0, Ll/ܽ۬ܰ;->ܶ:Ll/ۚ۫ܰ;
+
+    if-nez v0, :cond_16
+
+    const/4 v0, 0x0
+
+    goto :goto_1c
+
+    :cond_16
+    invoke-virtual {v0}, Ll/ۚ۫ܰ;->getValue()J
+
+    move-result-wide v0
+
+    long-to-int v1, v0
+
+    int-to-byte v0, v1
+
+    :goto_1c
+    invoke-virtual {p1, v0}, Ll/ۢܰܰ;->֫(B)V
+
+    iget-object v0, p0, Ll/ܽ۬ܰ;->ۙ:[B
+
+    array-length v1, v0
+
+    int-to-long v1, v1
+
+    invoke-virtual {p1, v1, v2}, Ll/ۢܰܰ;->֨(J)V
+
+    const/16 v1, 0x60
+
+    invoke-virtual {p1, v1}, Ll/ۢܰܰ;->֨(I)V
+
+    invoke-virtual {p1}, Ll/ᩳ᩻ܰ;->֡()V
+
+    const-wide/16 v1, 0x0
+
+    invoke-virtual {p1, v1, v2}, Ll/ۢܰܰ;->֨(J)V
+
+    iget-object v1, p0, Ll/ܽ۬ܰ;->᩵:Ll/ۢۢܰ;
+
+    invoke-virtual {v1, p1}, Ll/ۢۢܰ;->֫(Ll/ᩳ᩻ܰ;)V
+
+    array-length v1, v0
+
+    invoke-virtual {p1, v1, v0}, Ll/ۢܰܰ;->֫(I[B)V
+
+    return-void
+.end method

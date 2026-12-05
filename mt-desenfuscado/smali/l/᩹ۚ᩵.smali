@@ -1,0 +1,284 @@
+.class public final Ll/᩹ۚ᩵;
+.super Ljava/lang/Object;
+.source "X1XW"
+
+
+# instance fields
+.field public ֨:Ll/֨᩺ۙ;
+
+.field public final ֫:Z
+
+.field public final ۙ:Ljava/lang/String;
+
+.field public final ۟:Z
+
+.field public ۡ:Ll/ۤ᩸᩵;
+
+.field public final ᩵:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;ZZ)V
+    .registers 6
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩹ۚ᩵;->ۙ:Ljava/lang/String;
+
+    iput-object p2, p0, Ll/᩹ۚ᩵;->᩵:Ljava/lang/String;
+
+    iput-boolean p3, p0, Ll/᩹ۚ᩵;->۟:Z
+
+    iput-boolean p4, p0, Ll/᩹ۚ᩵;->֫:Z
+
+    const-string p3, "/"
+
+    invoke-virtual {p1, p3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result p4
+
+    if-nez p4, :cond_20
+
+    invoke-virtual {p2, p3}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result p4
+
+    if-eqz p4, :cond_20
+
+    invoke-virtual {p2, p3}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result p3
+
+    if-eqz p3, :cond_20
+
+    return-void
+
+    :cond_20
+    new-instance p3, Ljava/lang/IllegalArgumentException;
+
+    const-string p4, "name: "
+
+    const-string v0, " parent: "
+
+    invoke-static {p4, p1, v0, p2}, Lorg/bouncycastle/asn1/bc/ExternalValue$$ExternalSyntheticOutline0;->m(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p3, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p3
+.end method
+
+.method public constructor <init>(Ll/ۤ᩸᩵;)V
+    .registers 6
+
+    invoke-interface {p1}, Ll/ۤ᩸᩵;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-interface {p1}, Ll/ۤ᩸᩵;->getParent()Ljava/lang/String;
+
+    move-result-object v1
+
+    const/4 v2, 0x1
+
+    const/4 v3, 0x0
+
+    invoke-direct {p0, v0, v1, v2, v3}, Ll/᩹ۚ᩵;-><init>(Ljava/lang/String;Ljava/lang/String;ZZ)V
+
+    iput-object p1, p0, Ll/᩹ۚ᩵;->ۡ:Ll/ۤ᩸᩵;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨()Ll/֨᩺ۙ;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩹ۚ᩵;->֨:Ll/֨᩺ۙ;
+
+    return-object v0
+.end method
+
+.method public final ֫()V
+    .registers 4
+
+    iget-boolean v0, p0, Ll/᩹ۚ᩵;->۟:Z
+
+    if-eqz v0, :cond_1f
+
+    iget-object v0, p0, Ll/᩹ۚ᩵;->֨:Ll/֨᩺ۙ;
+
+    if-eqz v0, :cond_9
+
+    goto :goto_1f
+
+    :cond_9
+    new-instance v0, Ljava/lang/RuntimeException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "Failed to get file: "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v2, p0, Ll/᩹ۚ᩵;->ۙ:Ljava/lang/String;
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_1f
+    :goto_1f
+    return-void
+.end method
+
+.method public final ֫(Ll/֨᩺ۙ;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/᩹ۚ᩵;->֨:Ll/֨᩺ۙ;
+
+    return-void
+.end method
+
+.method public final ۙ()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩹ۚ᩵;->᩵:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final ۟()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩹ۚ᩵;->ۙ:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final ۡ()Ll/ۤ᩸᩵;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩹ۚ᩵;->ۡ:Ll/ۤ᩸᩵;
+
+    return-object v0
+.end method
+
+.method public final ۫()Z
+    .registers 2
+
+    iget-boolean v0, p0, Ll/᩹ۚ᩵;->۟:Z
+
+    return v0
+.end method
+
+.method public final ܶ()Ljava/lang/String;
+    .registers 6
+
+    const-string v0, "[:\\\\*?<>\"|]"
+
+    const-string v1, "_"
+
+    iget-object v2, p0, Ll/᩹ۚ᩵;->ۙ:Ljava/lang/String;
+
+    invoke-virtual {v2, v0, v1}, Ljava/lang/String;->replaceAll(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
+
+    move-result v1
+
+    const/16 v2, 0xc8
+
+    if-le v1, v2, :cond_3e
+
+    invoke-static {v0}, Ll/֨᩺ۙ;->۬(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+
+    move-result v3
+
+    sub-int/2addr v2, v3
+
+    const/4 v3, 0x0
+
+    invoke-virtual {v0, v3, v2}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    const/16 v4, 0x32
+
+    if-le v2, v4, :cond_30
+
+    invoke-virtual {v0, v3, v4}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v0
+
+    :cond_30
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    if-le v2, v4, :cond_3a
+
+    invoke-virtual {v1, v3, v4}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v1
+
+    :cond_3a
+    invoke-static {v0, v1}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    :cond_3e
+    return-object v0
+.end method
+
+.method public final ܿ()Z
+    .registers 2
+
+    iget-boolean v0, p0, Ll/᩹ۚ᩵;->֫:Z
+
+    return v0
+.end method
+
+.method public final ᩵()Ljava/lang/String;
+    .registers 3
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object v1, p0, Ll/᩹ۚ᩵;->᩵:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Ll/᩹ۚ᩵;->ۙ:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

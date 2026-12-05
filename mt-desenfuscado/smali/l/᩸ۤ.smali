@@ -1,0 +1,15 @@
+.class public final Ll/᩸ۤ;
+.super Ljava/lang/Object;
+.source "V32V"
+
+
+# direct methods
+.method public static ֫(Landroid/view/VelocityTracker;I)F
+    .registers 2
+
+    invoke-virtual {p0, p1}, Landroid/view/VelocityTracker;->getAxisVelocity(I)F
+
+    move-result p0
+
+    return p0
+.end method

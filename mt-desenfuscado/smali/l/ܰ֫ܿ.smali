@@ -1,0 +1,194 @@
+.class public final Ll/ܰ֫ܿ;
+.super Ljava/lang/Object;
+.source "498X"
+
+# interfaces
+.implements Ll/۬֫ܿ;
+
+
+# instance fields
+.field public ֨:I
+
+.field public final ֫:[B
+
+.field public ۡ:Ll/۬֫ܿ;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .registers 1
+
+    const/16 v0, 0x7c
+
+    invoke-static {v0}, Ll/᩻᩶۫;->ۖ᩶ۡ(I)V
+
+    return-void
+.end method
+
+.method public constructor <init>([B)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܰ֫ܿ;->֫:[B
+
+    const/4 p1, 0x0
+
+    iput p1, p0, Ll/ܰ֫ܿ;->֨:I
+
+    invoke-direct {p0}, Ll/ܰ֫ܿ;->۟()Ll/۬֫ܿ;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ܰ֫ܿ;->ۡ:Ll/۬֫ܿ;
+
+    return-void
+.end method
+
+.method public static native ֫([B)Ll/᩺֫ܿ;
+.end method
+
+.method private native ۟()Ll/۬֫ܿ;
+.end method
+
+
+# virtual methods
+.method public final read()I
+    .registers 3
+
+    :goto_0
+    iget-object v0, p0, Ll/ܰ֫ܿ;->ۡ:Ll/۬֫ܿ;
+
+    const/4 v1, -0x1
+
+    if-nez v0, :cond_6
+
+    return v1
+
+    :cond_6
+    invoke-interface {v0}, Ll/۬֫ܿ;->read()I
+
+    move-result v0
+
+    if-eq v0, v1, :cond_d
+
+    return v0
+
+    :cond_d
+    invoke-direct {p0}, Ll/ܰ֫ܿ;->۟()Ll/۬֫ܿ;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ܰ֫ܿ;->ۡ:Ll/۬֫ܿ;
+
+    goto :goto_0
+.end method
+
+.method public final ֨()I
+    .registers 3
+
+    invoke-virtual {p0}, Ll/ܰ֫ܿ;->֫()B
+
+    move-result v0
+
+    and-int/lit16 v0, v0, 0xff
+
+    invoke-virtual {p0}, Ll/ܰ֫ܿ;->֫()B
+
+    move-result v1
+
+    and-int/lit16 v1, v1, 0xff
+
+    shl-int/lit8 v1, v1, 0x8
+
+    or-int/2addr v0, v1
+
+    invoke-virtual {p0}, Ll/ܰ֫ܿ;->֫()B
+
+    move-result v1
+
+    and-int/lit16 v1, v1, 0xff
+
+    shl-int/lit8 v1, v1, 0x10
+
+    or-int/2addr v0, v1
+
+    invoke-virtual {p0}, Ll/ܰ֫ܿ;->֫()B
+
+    move-result v1
+
+    and-int/lit16 v1, v1, 0xff
+
+    shl-int/lit8 v1, v1, 0x18
+
+    or-int/2addr v0, v1
+
+    return v0
+.end method
+
+.method public final ֫()B
+    .registers 3
+
+    invoke-virtual {p0}, Ll/ܰ֫ܿ;->read()I
+
+    move-result v0
+
+    const/4 v1, -0x1
+
+    if-eq v0, v1, :cond_b
+
+    and-int/lit16 v0, v0, 0xff
+
+    int-to-byte v0, v0
+
+    return v0
+
+    :cond_b
+    new-instance v0, Ljava/io/EOFException;
+
+    invoke-direct {v0}, Ljava/io/EOFException;-><init>()V
+
+    throw v0
+.end method
+
+.method public final ۡ()I
+    .registers 3
+
+    invoke-virtual {p0}, Ll/ܰ֫ܿ;->֫()B
+
+    move-result v0
+
+    and-int/lit16 v0, v0, 0xff
+
+    shl-int/lit8 v0, v0, 0x18
+
+    invoke-virtual {p0}, Ll/ܰ֫ܿ;->֫()B
+
+    move-result v1
+
+    and-int/lit16 v1, v1, 0xff
+
+    shl-int/lit8 v1, v1, 0x10
+
+    or-int/2addr v0, v1
+
+    invoke-virtual {p0}, Ll/ܰ֫ܿ;->֫()B
+
+    move-result v1
+
+    and-int/lit16 v1, v1, 0xff
+
+    shl-int/lit8 v1, v1, 0x8
+
+    or-int/2addr v0, v1
+
+    invoke-virtual {p0}, Ll/ܰ֫ܿ;->֫()B
+
+    move-result v1
+
+    and-int/lit16 v1, v1, 0xff
+
+    or-int/2addr v0, v1
+
+    return v0
+.end method

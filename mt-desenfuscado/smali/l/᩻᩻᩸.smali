@@ -1,0 +1,121 @@
+.class public final synthetic Ll/᩻᩻᩸;
+.super Ljava/lang/Object;
+.source "N673"
+
+# interfaces
+.implements Ljava/util/stream/Collector;
+
+
+# instance fields
+.field public final synthetic a:Ll/ܿ۬᩸;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/ܿ۬᩸;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩻᩻᩸;->a:Ll/ܿ۬᩸;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic accumulator()Ljava/util/function/BiConsumer;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩻᩻᩸;->a:Ll/ܿ۬᩸;
+
+    invoke-interface {v0}, Ll/ܿ۬᩸;->accumulator()Ljava/util/function/BiConsumer;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final synthetic characteristics()Ljava/util/Set;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩻᩻᩸;->a:Ll/ܿ۬᩸;
+
+    invoke-interface {v0}, Ll/ܿ۬᩸;->characteristics()Ljava/util/Set;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/֫᩻᩸;->a(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final synthetic combiner()Ljava/util/function/BinaryOperator;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩻᩻᩸;->a:Ll/ܿ۬᩸;
+
+    invoke-interface {v0}, Ll/ܿ۬᩸;->combiner()Ljava/util/function/BinaryOperator;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final synthetic equals(Ljava/lang/Object;)Z
+    .registers 4
+
+    iget-object v0, p0, Ll/᩻᩻᩸;->a:Ll/ܿ۬᩸;
+
+    instance-of v1, p1, Ll/᩻᩻᩸;
+
+    if-eqz v1, :cond_a
+
+    check-cast p1, Ll/᩻᩻᩸;
+
+    iget-object p1, p1, Ll/᩻᩻᩸;->a:Ll/ܿ۬᩸;
+
+    :cond_a
+    invoke-virtual {v0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final synthetic finisher()Ljava/util/function/Function;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩻᩻᩸;->a:Ll/ܿ۬᩸;
+
+    invoke-interface {v0}, Ll/ܿ۬᩸;->finisher()Ljava/util/function/Function;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final synthetic hashCode()I
+    .registers 2
+
+    iget-object v0, p0, Ll/᩻᩻᩸;->a:Ll/ܿ۬᩸;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final synthetic supplier()Ljava/util/function/Supplier;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩻᩻᩸;->a:Ll/ܿ۬᩸;
+
+    invoke-interface {v0}, Ll/ܿ۬᩸;->supplier()Ljava/util/function/Supplier;
+
+    move-result-object v0
+
+    return-object v0
+.end method

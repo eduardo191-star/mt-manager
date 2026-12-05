@@ -1,0 +1,1217 @@
+.class public abstract Ll/۠ۛ۫;
+.super Ll/ۗ᩹۫;
+.source "37NY"
+
+# interfaces
+.implements Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;
+
+
+# instance fields
+.field public ֡:Ljava/lang/Integer;
+
+.field public ֨:Ljava/lang/Float;
+
+.field public ۙ:Ljava/lang/Boolean;
+
+.field public ۟:Lbin/mt/plugin/api/ui/PluginView$OnClickListener;
+
+.field public ۡ:Landroid/graphics/drawable/Drawable;
+
+.field public ۢ:Z
+
+.field public final ۨ:Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+.field public ۫:Landroid/widget/LinearLayout$LayoutParams;
+
+.field public ۬:Ljava/lang/Object;
+
+.field public ܶ:Lbin/mt/plugin/api/ui/PluginView$OnLongClickListener;
+
+.field public ܿ:Landroid/graphics/Rect;
+
+.field public ᩵:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Landroid/widget/LinearLayout$LayoutParams;
+
+    const/4 v1, -0x2
+
+    invoke-direct {v0, v1, v1}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
+
+    iput-object v0, p0, Ll/۠ۛ۫;->۫:Landroid/widget/LinearLayout$LayoutParams;
+
+    new-instance v0, Landroid/graphics/Rect;
+
+    const/4 v1, -0x1
+
+    invoke-direct {v0, v1, v1, v1, v1}, Landroid/graphics/Rect;-><init>(IIII)V
+
+    iput-object v0, p0, Ll/۠ۛ۫;->ܿ:Landroid/graphics/Rect;
+
+    iput-object p1, p0, Ll/۠ۛ۫;->ۨ:Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    invoke-virtual {p0, p1}, Ll/ۗ᩹۫;->֫(Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public alpha(F)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/۠ۛ۫;->֨:Ljava/lang/Float;
+
+    return-object p0
+.end method
+
+.method public background(Landroid/graphics/drawable/Drawable;)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    iput-object p1, p0, Ll/۠ۛ۫;->ۡ:Landroid/graphics/drawable/Drawable;
+
+    return-object p0
+.end method
+
+.method public backgroundColor(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 4
+
+    iget-object v0, p0, Ll/۠ۛ۫;->ۡ:Landroid/graphics/drawable/Drawable;
+
+    instance-of v1, v0, Landroid/graphics/drawable/ColorDrawable;
+
+    if-eqz v1, :cond_c
+
+    check-cast v0, Landroid/graphics/drawable/ColorDrawable;
+
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/ColorDrawable;->setColor(I)V
+
+    return-object p0
+
+    :cond_c
+    new-instance v0, Landroid/graphics/drawable/ColorDrawable;
+
+    invoke-direct {v0, p1}, Landroid/graphics/drawable/ColorDrawable;-><init>(I)V
+
+    iput-object v0, p0, Ll/۠ۛ۫;->ۡ:Landroid/graphics/drawable/Drawable;
+
+    return-object p0
+.end method
+
+.method public build()Lbin/mt/plugin/api/ui/PluginView;
+    .registers 2
+
+    iget-object v0, p0, Ll/۠ۛ۫;->ۨ:Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    invoke-interface {v0}, Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;->build()Lbin/mt/plugin/api/ui/PluginView;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public enable(Z)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/۠ۛ۫;->ۙ:Ljava/lang/Boolean;
+
+    return-object p0
+.end method
+
+.method public getId()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/۠ۛ۫;->᩵:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public getTag()Ljava/lang/Object;
+    .registers 2
+
+    iget-object v0, p0, Ll/۠ۛ۫;->۬:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public gone()Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    const/16 v0, 0x8
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/۠ۛ۫;->֡:Ljava/lang/Integer;
+
+    return-object p0
+.end method
+
+.method public height(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ۛ۫;->۫:Landroid/widget/LinearLayout$LayoutParams;
+
+    iput p1, v0, Landroid/widget/LinearLayout$LayoutParams;->height:I
+
+    return-object p0
+.end method
+
+.method public final heightDp(F)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    invoke-static {p1}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->height(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final heightMatchParent()Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    const/4 v0, -0x1
+
+    invoke-interface {p0, v0}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->height(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final heightWrapContent()Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    const/4 v0, -0x2
+
+    invoke-interface {p0, v0}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->height(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public id(Ljava/lang/String;)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 5
+
+    if-eqz p1, :cond_4b
+
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_43
+
+    invoke-virtual {p0}, Ll/ۗ᩹۫;->getPluginUI()Lbin/mt/plugin/api/ui/PluginUI;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Lbin/mt/plugin/api/ui/PluginUI;->isStrictIdModeEnabled()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_40
+
+    iget-object v0, p0, Ll/۠ۛ۫;->᩵:Ljava/lang/String;
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1b
+
+    goto :goto_40
+
+    :cond_1b
+    invoke-virtual {p0}, Ll/۠ۛ۫;->֫()Ll/᩺᩹۫;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ll/᩺᩹۫;->֫()Ljava/util/HashSet;
+
+    move-result-object v1
+
+    if-nez v1, :cond_26
+
+    goto :goto_40
+
+    :cond_26
+    if-eqz v0, :cond_2b
+
+    invoke-interface {v1, v0}, Ljava/util/Set;->remove(Ljava/lang/Object;)Z
+
+    :cond_2b
+    invoke-interface {v1, p1}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_32
+
+    goto :goto_40
+
+    :cond_32
+    new-instance v0, Ljava/lang/RuntimeException;
+
+    const-string v1, "The id \""
+
+    const-string v2, " has been used, please use another id or call PluginUI.disableStrictIdMode()"
+
+    invoke-static {v1, p1, v2}, Ll/᩹ܽ֫;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_40
+    :goto_40
+    iput-object p1, p0, Ll/۠ۛ۫;->᩵:Ljava/lang/String;
+
+    return-object p0
+
+    :cond_43
+    new-instance p1, Ljava/lang/NullPointerException;
+
+    const-string v0, "The id cannot be empty"
+
+    invoke-direct {p1, v0}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_4b
+    new-instance p1, Ljava/lang/NullPointerException;
+
+    const-string v0, "The id cannot be null"
+
+    invoke-direct {p1, v0}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public invisible()Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    const/4 v0, 0x4
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/۠ۛ۫;->֡:Ljava/lang/Integer;
+
+    return-object p0
+.end method
+
+.method public layoutGravity(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ۛ۫;->۫:Landroid/widget/LinearLayout$LayoutParams;
+
+    iput p1, v0, Landroid/widget/LinearLayout$LayoutParams;->gravity:I
+
+    return-object p0
+.end method
+
+.method public layoutWeight(F)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ۛ۫;->۫:Landroid/widget/LinearLayout$LayoutParams;
+
+    iput p1, v0, Landroid/widget/LinearLayout$LayoutParams;->weight:F
+
+    return-object p0
+.end method
+
+.method public margin(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ۛ۫;->۫:Landroid/widget/LinearLayout$LayoutParams;
+
+    iput p1, v0, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
+
+    iput p1, v0, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
+
+    iput p1, v0, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
+
+    iput p1, v0, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
+
+    return-object p0
+.end method
+
+.method public margin(IIII)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 6
+
+    iget-object v0, p0, Ll/۠ۛ۫;->۫:Landroid/widget/LinearLayout$LayoutParams;
+
+    iput p1, v0, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
+
+    iput p2, v0, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
+
+    iput p3, v0, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
+
+    iput p4, v0, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
+
+    return-object p0
+.end method
+
+.method public marginBottom(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ۛ۫;->۫:Landroid/widget/LinearLayout$LayoutParams;
+
+    iput p1, v0, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
+
+    return-object p0
+.end method
+
+.method public final marginBottomDp(F)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    invoke-static {p1}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->marginBottom(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final marginDp(F)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    invoke-static {p1}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->margin(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    return-object p0
+.end method
+
+.method public final marginDp(FFFF)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 5
+
+    invoke-static {p1}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p1
+
+    invoke-static {p2}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p2
+
+    invoke-static {p3}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p3
+
+    invoke-static {p4}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p4
+
+    invoke-interface {p0, p1, p2, p3, p4}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->margin(IIII)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    return-object p0
+.end method
+
+.method public marginHorizontal(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ۛ۫;->۫:Landroid/widget/LinearLayout$LayoutParams;
+
+    iput p1, v0, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
+
+    iput p1, v0, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
+
+    return-object p0
+.end method
+
+.method public final marginHorizontalDp(F)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    invoke-static {p1}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->marginHorizontal(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    return-object p0
+.end method
+
+.method public marginLeft(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ۛ۫;->۫:Landroid/widget/LinearLayout$LayoutParams;
+
+    iput p1, v0, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
+
+    return-object p0
+.end method
+
+.method public final marginLeftDp(F)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    invoke-static {p1}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->marginLeft(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public marginRight(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ۛ۫;->۫:Landroid/widget/LinearLayout$LayoutParams;
+
+    iput p1, v0, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
+
+    return-object p0
+.end method
+
+.method public final marginRightDp(F)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    invoke-static {p1}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->marginRight(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public marginTop(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ۛ۫;->۫:Landroid/widget/LinearLayout$LayoutParams;
+
+    iput p1, v0, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
+
+    return-object p0
+.end method
+
+.method public final marginTopDp(F)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    invoke-static {p1}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->marginTop(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public marginVertical(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ۛ۫;->۫:Landroid/widget/LinearLayout$LayoutParams;
+
+    iput p1, v0, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
+
+    iput p1, v0, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
+
+    return-object p0
+.end method
+
+.method public final marginVerticalDp(F)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    invoke-static {p1}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->marginVertical(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    return-object p0
+.end method
+
+.method public onClick(Lbin/mt/plugin/api/ui/PluginView$OnClickListener;)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    iput-object p1, p0, Ll/۠ۛ۫;->۟:Lbin/mt/plugin/api/ui/PluginView$OnClickListener;
+
+    return-object p0
+.end method
+
+.method public onLongClick(Lbin/mt/plugin/api/ui/PluginView$OnLongClickListener;)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    iput-object p1, p0, Ll/۠ۛ۫;->ܶ:Lbin/mt/plugin/api/ui/PluginView$OnLongClickListener;
+
+    return-object p0
+.end method
+
+.method public padding(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ۛ۫;->ܿ:Landroid/graphics/Rect;
+
+    invoke-virtual {v0, p1, p1, p1, p1}, Landroid/graphics/Rect;->set(IIII)V
+
+    return-object p0
+.end method
+
+.method public padding(IIII)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 6
+
+    iget-object v0, p0, Ll/۠ۛ۫;->ܿ:Landroid/graphics/Rect;
+
+    invoke-virtual {v0, p1, p2, p3, p4}, Landroid/graphics/Rect;->set(IIII)V
+
+    return-object p0
+.end method
+
+.method public paddingBottom(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ۛ۫;->ܿ:Landroid/graphics/Rect;
+
+    iput p1, v0, Landroid/graphics/Rect;->bottom:I
+
+    return-object p0
+.end method
+
+.method public final paddingBottomDp(F)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    invoke-static {p1}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->paddingBottom(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final paddingDp(F)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    invoke-static {p1}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->padding(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final paddingDp(FFFF)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 5
+
+    invoke-static {p1}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p1
+
+    invoke-static {p2}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p2
+
+    invoke-static {p3}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p3
+
+    invoke-static {p4}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p4
+
+    invoke-interface {p0, p1, p2, p3, p4}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->padding(IIII)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public paddingHorizontal(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ۛ۫;->ܿ:Landroid/graphics/Rect;
+
+    iput p1, v0, Landroid/graphics/Rect;->left:I
+
+    iput p1, v0, Landroid/graphics/Rect;->right:I
+
+    return-object p0
+.end method
+
+.method public final paddingHorizontalDp(F)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    invoke-static {p1}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->paddingHorizontal(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    return-object p0
+.end method
+
+.method public paddingLeft(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ۛ۫;->ܿ:Landroid/graphics/Rect;
+
+    iput p1, v0, Landroid/graphics/Rect;->left:I
+
+    return-object p0
+.end method
+
+.method public final paddingLeftDp(F)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    invoke-static {p1}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->paddingLeft(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public paddingRight(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ۛ۫;->ܿ:Landroid/graphics/Rect;
+
+    iput p1, v0, Landroid/graphics/Rect;->right:I
+
+    return-object p0
+.end method
+
+.method public final paddingRightDp(F)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    invoke-static {p1}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->paddingRight(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public paddingTop(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ۛ۫;->ܿ:Landroid/graphics/Rect;
+
+    iput p1, v0, Landroid/graphics/Rect;->top:I
+
+    return-object p0
+.end method
+
+.method public final paddingTopDp(F)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    invoke-static {p1}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->paddingTop(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public paddingVertical(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ۛ۫;->ܿ:Landroid/graphics/Rect;
+
+    iput p1, v0, Landroid/graphics/Rect;->top:I
+
+    iput p1, v0, Landroid/graphics/Rect;->bottom:I
+
+    return-object p0
+.end method
+
+.method public final paddingVerticalDp(F)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    invoke-static {p1}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->paddingVertical(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    return-object p0
+.end method
+
+.method public requestFocus()Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/۠ۛ۫;->ۢ:Z
+
+    return-object p0
+.end method
+
+.method public requireId()Ljava/lang/String;
+    .registers 3
+
+    invoke-virtual {p0}, Ll/۠ۛ۫;->getId()Ljava/lang/String;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_d
+
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_d
+
+    return-object v0
+
+    :cond_d
+    new-instance v0, Ljava/lang/NullPointerException;
+
+    const-string v1, "Please set the id first"
+
+    invoke-direct {v0, v1}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public size(II)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 4
+
+    iget-object v0, p0, Ll/۠ۛ۫;->۫:Landroid/widget/LinearLayout$LayoutParams;
+
+    iput p1, v0, Landroid/widget/LinearLayout$LayoutParams;->width:I
+
+    iput p2, v0, Landroid/widget/LinearLayout$LayoutParams;->height:I
+
+    return-object p0
+.end method
+
+.method public final sizeDp(FF)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 3
+
+    invoke-static {p1}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p1
+
+    invoke-static {p2}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p2
+
+    invoke-interface {p0, p1, p2}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->size(II)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    return-object p0
+.end method
+
+.method public tag(Ljava/lang/Object;)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    iput-object p1, p0, Ll/۠ۛ۫;->۬:Ljava/lang/Object;
+
+    return-object p0
+.end method
+
+.method public varargs unifyWidth([Ljava/lang/String;)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 5
+
+    iget-object v0, p0, Ll/۠ۛ۫;->ۨ:Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    instance-of v1, v0, Ll/ܺۛ۫;
+
+    if-eqz v1, :cond_1a
+
+    check-cast v0, Ll/ܺۛ۫;
+
+    iget-object v1, v0, Ll/ܺۛ۫;->ۡ:Ljava/util/ArrayList;
+
+    if-nez v1, :cond_14
+
+    new-instance v1, Ljava/util/ArrayList;
+
+    const/4 v2, 0x1
+
+    invoke-direct {v1, v2}, Ljava/util/ArrayList;-><init>(I)V
+
+    iput-object v1, v0, Ll/ܺۛ۫;->ۡ:Ljava/util/ArrayList;
+
+    :cond_14
+    iget-object v0, v0, Ll/ܺۛ۫;->ۡ:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    return-object p0
+
+    :cond_1a
+    instance-of v1, v0, Ll/᩺᩹۫;
+
+    if-eqz v1, :cond_24
+
+    check-cast v0, Ll/᩺᩹۫;
+
+    invoke-virtual {v0, p1}, Ll/᩺᩹۫;->unifyWidth([Ljava/lang/String;)V
+
+    return-object p0
+
+    :cond_24
+    new-instance p1, Ljava/lang/RuntimeException;
+
+    invoke-direct {p1}, Ljava/lang/RuntimeException;-><init>()V
+
+    throw p1
+.end method
+
+.method public visible()Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    const/4 v0, 0x0
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/۠ۛ۫;->֡:Ljava/lang/Integer;
+
+    return-object p0
+.end method
+
+.method public width(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ۛ۫;->۫:Landroid/widget/LinearLayout$LayoutParams;
+
+    iput p1, v0, Landroid/widget/LinearLayout$LayoutParams;->width:I
+
+    return-object p0
+.end method
+
+.method public final widthDp(F)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    invoke-static {p1}, Ll/ᩳ֫۬;->֫(F)I
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->width(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final widthMatchParent()Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    const/4 v0, -0x1
+
+    invoke-interface {p0, v0}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->width(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final widthWrapContent()Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    const/4 v0, -0x2
+
+    invoke-interface {p0, v0}, Lbin/mt/plugin/api/ui/builder/PluginBaseViewBuilder;->width(I)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public abstract ֫(Landroid/content/Context;)Landroid/view/View;
+.end method
+
+.method public final ֫(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    .registers 6
+
+    invoke-virtual {p0}, Ll/ۗ᩹۫;->getPluginUI()Lbin/mt/plugin/api/ui/PluginUI;
+
+    move-result-object v0
+
+    instance-of v1, p1, Ljava/lang/String;
+
+    if-eqz v1, :cond_2f
+
+    move-object v1, p1
+
+    check-cast v1, Ljava/lang/String;
+
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    const/4 v3, 0x3
+
+    if-lt v2, v3, :cond_2f
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->charAt(I)C
+
+    move-result v2
+
+    const/16 v3, 0x7b
+
+    if-ne v2, v3, :cond_2f
+
+    const/4 v2, 0x1
+
+    invoke-static {v2, v1}, Ll/֨ۗۢ;->֫(ILjava/lang/String;)C
+
+    move-result v2
+
+    const/16 v3, 0x7d
+
+    if-ne v2, v3, :cond_2f
+
+    invoke-interface {v0}, Lbin/mt/plugin/api/ui/PluginUI;->getContext()Lbin/mt/plugin/api/PluginContext;
+
+    move-result-object v0
+
+    invoke-interface {v0, v1}, Lbin/mt/plugin/api/PluginContext;->getStringNullable(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_2f
+
+    return-object v0
+
+    :cond_2f
+    return-object p1
+.end method
+
+.method public abstract ֫(Lbin/mt/plugin/api/ui/PluginUI;Lbin/mt/plugin/api/ui/PluginViewGroup;)Ll/ۚۛ۫;
+.end method
+
+.method public ֫(Lbin/mt/plugin/api/ui/PluginUI;Lbin/mt/plugin/api/ui/PluginViewGroup;Landroid/content/Context;)Ll/ۚۛ۫;
+    .registers 4
+
+    invoke-virtual {p0, p1, p2}, Ll/۠ۛ۫;->֫(Lbin/mt/plugin/api/ui/PluginUI;Lbin/mt/plugin/api/ui/PluginViewGroup;)Ll/ۚۛ۫;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p3}, Ll/۠ۛ۫;->֫(Landroid/content/Context;)Landroid/view/View;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Ll/ۚۛ۫;->֫(Landroid/view/View;)V
+
+    iget-object p3, p0, Ll/۠ۛ۫;->۫:Landroid/widget/LinearLayout$LayoutParams;
+
+    invoke-virtual {p2, p3}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    invoke-virtual {p0, p1}, Ll/۠ۛ۫;->֫(Ll/ۚۛ۫;)V
+
+    return-object p1
+.end method
+
+.method public final ֫()Ll/᩺᩹۫;
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ۛ۫;->ۨ:Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    instance-of v1, v0, Ll/ܺۛ۫;
+
+    if-eqz v1, :cond_f
+
+    check-cast v0, Ll/ܺۛ۫;
+
+    iget-object v0, v0, Ll/ܺۛ۫;->۟:Ll/ۤۛ۫;
+
+    invoke-virtual {v0}, Ll/۠ۛ۫;->֫()Ll/᩺᩹۫;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_f
+    instance-of v1, v0, Ll/᩺᩹۫;
+
+    if-eqz v1, :cond_16
+
+    check-cast v0, Ll/᩺᩹۫;
+
+    return-object v0
+
+    :cond_16
+    check-cast v0, Ll/۠ۛ۫;
+
+    invoke-virtual {v0}, Ll/۠ۛ۫;->֫()Ll/᩺᩹۫;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public ֫(Ll/ۚۛ۫;)V
+    .registers 7
+
+    iget-object v0, p0, Ll/۠ۛ۫;->᩵:Ljava/lang/String;
+
+    if-eqz v0, :cond_7
+
+    invoke-virtual {p1, v0}, Ll/ۚۛ۫;->֨(Ljava/lang/String;)V
+
+    :cond_7
+    iget-object v0, p0, Ll/۠ۛ۫;->۬:Ljava/lang/Object;
+
+    if-eqz v0, :cond_e
+
+    invoke-virtual {p1, v0}, Ll/ۚۛ۫;->setTag(Ljava/lang/Object;)V
+
+    :cond_e
+    iget-object v0, p0, Ll/۠ۛ۫;->ۡ:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_15
+
+    invoke-virtual {p1, v0}, Ll/ۚۛ۫;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
+    :cond_15
+    iget-object v0, p0, Ll/۠ۛ۫;->ܿ:Landroid/graphics/Rect;
+
+    iget v1, v0, Landroid/graphics/Rect;->left:I
+
+    iget v2, v0, Landroid/graphics/Rect;->top:I
+
+    iget v3, v0, Landroid/graphics/Rect;->right:I
+
+    iget v0, v0, Landroid/graphics/Rect;->bottom:I
+
+    const/4 v4, -0x1
+
+    if-ne v1, v4, :cond_28
+
+    if-ne v2, v4, :cond_28
+
+    if-ne v3, v4, :cond_28
+
+    if-eq v0, v4, :cond_43
+
+    :cond_28
+    if-ne v1, v4, :cond_2e
+
+    invoke-virtual {p1}, Ll/ۚۛ۫;->getPaddingLeft()I
+
+    move-result v1
+
+    :cond_2e
+    if-ne v2, v4, :cond_34
+
+    invoke-virtual {p1}, Ll/ۚۛ۫;->getPaddingTop()I
+
+    move-result v2
+
+    :cond_34
+    if-ne v3, v4, :cond_3a
+
+    invoke-virtual {p1}, Ll/ۚۛ۫;->getPaddingRight()I
+
+    move-result v3
+
+    :cond_3a
+    if-ne v0, v4, :cond_40
+
+    invoke-virtual {p1}, Ll/ۚۛ۫;->getPaddingBottom()I
+
+    move-result v0
+
+    :cond_40
+    invoke-virtual {p1, v1, v2, v3, v0}, Ll/ۚۛ۫;->setPadding(IIII)V
+
+    :cond_43
+    iget-object v0, p0, Ll/۠ۛ۫;->۟:Lbin/mt/plugin/api/ui/PluginView$OnClickListener;
+
+    if-eqz v0, :cond_4a
+
+    invoke-virtual {p1, v0}, Ll/ۚۛ۫;->setOnClickListener(Lbin/mt/plugin/api/ui/PluginView$OnClickListener;)V
+
+    :cond_4a
+    iget-object v0, p0, Ll/۠ۛ۫;->ܶ:Lbin/mt/plugin/api/ui/PluginView$OnLongClickListener;
+
+    if-eqz v0, :cond_51
+
+    invoke-virtual {p1, v0}, Ll/ۚۛ۫;->setOnLongClickListener(Lbin/mt/plugin/api/ui/PluginView$OnLongClickListener;)V
+
+    :cond_51
+    iget-object v0, p0, Ll/۠ۛ۫;->ۙ:Ljava/lang/Boolean;
+
+    if-eqz v0, :cond_5c
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    invoke-virtual {p1, v0}, Ll/ۚۛ۫;->setEnabled(Z)V
+
+    :cond_5c
+    iget-object v0, p0, Ll/۠ۛ۫;->֨:Ljava/lang/Float;
+
+    if-eqz v0, :cond_67
+
+    invoke-virtual {v0}, Ljava/lang/Float;->floatValue()F
+
+    move-result v0
+
+    invoke-virtual {p1, v0}, Ll/ۚۛ۫;->setAlpha(F)V
+
+    :cond_67
+    iget-boolean v0, p0, Ll/۠ۛ۫;->ۢ:Z
+
+    if-eqz v0, :cond_6e
+
+    invoke-virtual {p1}, Ll/ۚۛ۫;->requestFocus()Z
+
+    :cond_6e
+    iget-object v0, p0, Ll/۠ۛ۫;->֡:Ljava/lang/Integer;
+
+    if-eqz v0, :cond_79
+
+    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
+
+    move-result v0
+
+    invoke-virtual {p1, v0}, Ll/ۚۛ۫;->setVisibility(I)V
+
+    :cond_79
+    return-void
+.end method

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <item android:icon="@drawable/drawable_0x7f0801c6"
+        android:id="@id/id_0x7f0a037c"
+        android:title="@string/string_0x7f120792"
+        app:attr_0x7f040427="id_0x7f0a006c" />
+  <item android:icon="@drawable/drawable_0x7f0801d4"
+        android:id="@id/more"
+        android:title="@string/string_0x7f120768"
+        app:attr_0x7f040427="id_0x7f0a006c">
+    <menu>
+      <item android:icon="@drawable/drawable_0x7f080248"
+            android:id="@id/id_0x7f0a03ae"
+            android:title="@string/string_0x7f1209c4" />
+      <item android:icon="@drawable/drawable_0x7f080256"
+            android:id="@id/id_0x7f0a03cb"
+            android:title="@string/string_0x7f120bcd" />
+      <item android:icon="@drawable/drawable_0x7f080254"
+            android:id="@id/id_0x7f0a03bd"
+            android:title="@string/string_0x7f1207bc" />
+      <item android:icon="@drawable/drawable_0x7f08022e"
+            android:id="@id/id_0x7f0a0399"
+            android:title="@string/string_0x7f1207a2" />
+      <item android:icon="@drawable/drawable_0x7f080270"
+            android:id="@id/id_0x7f0a03cc"
+            android:title="@string/string_0x7f120b73"
+            android:checkable="true" />
+      <item android:icon="@drawable/drawable_0x7f08025a"
+            android:id="@id/id_0x7f0a03c1"
+            android:title="@string/string_0x7f120b08" />
+      <item android:icon="@drawable/drawable_0x7f080211"
+            android:id="@id/id_0x7f0a037b"
+            android:title="@string/string_0x7f12031a" />
+    </menu>
+  </item>
+</menu>

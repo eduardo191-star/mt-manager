@@ -1,0 +1,821 @@
+.class public Lcom/google/android/material/appbar/MaterialToolbar;
+.super Ll/ܰ᩻;
+.source "MaterialToolbar.java"
+
+
+# static fields
+.field public static final DEF_STYLE_RES:I
+
+.field public static final LOGO_SCALE_TYPE_ARRAY:[Landroid/widget/ImageView$ScaleType;
+
+
+# instance fields
+.field public logoAdjustViewBounds:Ljava/lang/Boolean;
+
+.field public logoScaleType:Landroid/widget/ImageView$ScaleType;
+
+.field public navigationIconTint:Ljava/lang/Integer;
+
+.field public subtitleCentered:Z
+
+.field public titleCentered:Z
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 3
+
+    sget v0, Ll/ۛܳ۬;->ᩳ᩷:I
+
+    sput v0, Lcom/google/android/material/appbar/MaterialToolbar;->DEF_STYLE_RES:I
+
+    const/16 v0, 0x8
+
+    new-array v0, v0, [Landroid/widget/ImageView$ScaleType;
+
+    sget-object v1, Landroid/widget/ImageView$ScaleType;->MATRIX:Landroid/widget/ImageView$ScaleType;
+
+    const/4 v2, 0x0
+
+    aput-object v1, v0, v2
+
+    sget-object v1, Landroid/widget/ImageView$ScaleType;->FIT_XY:Landroid/widget/ImageView$ScaleType;
+
+    const/4 v2, 0x1
+
+    aput-object v1, v0, v2
+
+    sget-object v1, Landroid/widget/ImageView$ScaleType;->FIT_START:Landroid/widget/ImageView$ScaleType;
+
+    const/4 v2, 0x2
+
+    aput-object v1, v0, v2
+
+    sget-object v1, Landroid/widget/ImageView$ScaleType;->FIT_CENTER:Landroid/widget/ImageView$ScaleType;
+
+    const/4 v2, 0x3
+
+    aput-object v1, v0, v2
+
+    sget-object v1, Landroid/widget/ImageView$ScaleType;->FIT_END:Landroid/widget/ImageView$ScaleType;
+
+    const/4 v2, 0x4
+
+    aput-object v1, v0, v2
+
+    sget-object v1, Landroid/widget/ImageView$ScaleType;->CENTER:Landroid/widget/ImageView$ScaleType;
+
+    const/4 v2, 0x5
+
+    aput-object v1, v0, v2
+
+    sget-object v1, Landroid/widget/ImageView$ScaleType;->CENTER_CROP:Landroid/widget/ImageView$ScaleType;
+
+    const/4 v2, 0x6
+
+    aput-object v1, v0, v2
+
+    sget-object v1, Landroid/widget/ImageView$ScaleType;->CENTER_INSIDE:Landroid/widget/ImageView$ScaleType;
+
+    const/4 v2, 0x7
+
+    aput-object v1, v0, v2
+
+    sput-object v0, Lcom/google/android/material/appbar/MaterialToolbar;->LOGO_SCALE_TYPE_ARRAY:[Landroid/widget/ImageView$ScaleType;
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;)V
+    .registers 3
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, p1, v0}, Lcom/google/android/material/appbar/MaterialToolbar;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .registers 4
+
+    sget v0, Ll/ۨܳ۬;->֡᩷:I
+
+    invoke-direct {p0, p1, p2, v0}, Lcom/google/android/material/appbar/MaterialToolbar;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    .registers 11
+
+    sget v4, Lcom/google/android/material/appbar/MaterialToolbar;->DEF_STYLE_RES:I
+
+    invoke-static {p1, p2, p3, v4}, Lcom/google/android/material/theme/overlay/MaterialThemeOverlay;->wrap(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1, p2, p3}, Ll/ܰ᩻;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object p1
+
+    sget-object v2, Ll/᩹ܳ۬;->۫֨֫:[I
+
+    const/4 v6, 0x0
+
+    new-array v5, v6, [I
+
+    move-object v0, p1
+
+    move-object v1, p2
+
+    move v3, p3
+
+    invoke-static/range {v0 .. v5}, Lcom/google/android/material/internal/ThemeEnforcement;->obtainStyledAttributes(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
+
+    move-result-object p2
+
+    sget p3, Ll/᩹ܳ۬;->۬֨֫:I
+
+    invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
+
+    move-result p3
+
+    const/4 v0, -0x1
+
+    if-eqz p3, :cond_2b
+
+    sget p3, Ll/᩹ܳ۬;->۬֨֫:I
+
+    invoke-virtual {p2, p3, v0}, Landroid/content/res/TypedArray;->getColor(II)I
+
+    move-result p3
+
+    invoke-virtual {p0, p3}, Lcom/google/android/material/appbar/MaterialToolbar;->setNavigationIconTint(I)V
+
+    :cond_2b
+    sget p3, Ll/᩹ܳ۬;->ܰ֨֫:I
+
+    invoke-virtual {p2, p3, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+
+    move-result p3
+
+    iput-boolean p3, p0, Lcom/google/android/material/appbar/MaterialToolbar;->titleCentered:Z
+
+    sget p3, Ll/᩹ܳ۬;->֡֨֫:I
+
+    invoke-virtual {p2, p3, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+
+    move-result p3
+
+    iput-boolean p3, p0, Lcom/google/android/material/appbar/MaterialToolbar;->subtitleCentered:Z
+
+    sget p3, Ll/᩹ܳ۬;->ۢ֨֫:I
+
+    invoke-virtual {p2, p3, v0}, Landroid/content/res/TypedArray;->getInt(II)I
+
+    move-result p3
+
+    if-ltz p3, :cond_4c
+
+    sget-object v0, Lcom/google/android/material/appbar/MaterialToolbar;->LOGO_SCALE_TYPE_ARRAY:[Landroid/widget/ImageView$ScaleType;
+
+    array-length v1, v0
+
+    if-ge p3, v1, :cond_4c
+
+    aget-object p3, v0, p3
+
+    iput-object p3, p0, Lcom/google/android/material/appbar/MaterialToolbar;->logoScaleType:Landroid/widget/ImageView$ScaleType;
+
+    :cond_4c
+    sget p3, Ll/᩹ܳ۬;->ۨ֨֫:I
+
+    invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
+
+    move-result p3
+
+    if-eqz p3, :cond_60
+
+    sget p3, Ll/᩹ܳ۬;->ۨ֨֫:I
+
+    invoke-virtual {p2, p3, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+
+    move-result p3
+
+    invoke-static {p3}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p3
+
+    iput-object p3, p0, Lcom/google/android/material/appbar/MaterialToolbar;->logoAdjustViewBounds:Ljava/lang/Boolean;
+
+    :cond_60
+    invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
+
+    invoke-direct {p0, p1}, Lcom/google/android/material/appbar/MaterialToolbar;->initBackground(Landroid/content/Context;)V
+
+    return-void
+.end method
+
+.method private calculateTitleBoundLimits(Landroid/widget/TextView;Landroid/widget/TextView;)Landroid/util/Pair;
+    .registers 10
+
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v0
+
+    div-int/lit8 v1, v0, 0x2
+
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
+
+    move-result v2
+
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingRight()I
+
+    move-result v3
+
+    sub-int/2addr v0, v3
+
+    const/4 v3, 0x0
+
+    :goto_10
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    move-result v4
+
+    if-ge v3, v4, :cond_49
+
+    invoke-virtual {p0, v3}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Landroid/view/View;->getVisibility()I
+
+    move-result v5
+
+    const/16 v6, 0x8
+
+    if-eq v5, v6, :cond_46
+
+    if-eq v4, p1, :cond_46
+
+    if-eq v4, p2, :cond_46
+
+    invoke-virtual {v4}, Landroid/view/View;->getRight()I
+
+    move-result v5
+
+    if-ge v5, v1, :cond_36
+
+    invoke-virtual {v4}, Landroid/view/View;->getRight()I
+
+    move-result v5
+
+    if-le v5, v2, :cond_36
+
+    invoke-virtual {v4}, Landroid/view/View;->getRight()I
+
+    move-result v2
+
+    :cond_36
+    invoke-virtual {v4}, Landroid/view/View;->getLeft()I
+
+    move-result v5
+
+    if-le v5, v1, :cond_46
+
+    invoke-virtual {v4}, Landroid/view/View;->getLeft()I
+
+    move-result v5
+
+    if-ge v5, v0, :cond_46
+
+    invoke-virtual {v4}, Landroid/view/View;->getLeft()I
+
+    move-result v0
+
+    :cond_46
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_10
+
+    :cond_49
+    new-instance p1, Landroid/util/Pair;
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p2
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    invoke-direct {p1, p2, v0}, Landroid/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    return-object p1
+.end method
+
+.method private initBackground(Landroid/content/Context;)V
+    .registers 4
+
+    invoke-virtual {p0}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
+
+    move-result-object v0
+
+    if-nez v0, :cond_c
+
+    const/4 v0, 0x0
+
+    invoke-static {v0}, Landroid/content/res/ColorStateList;->valueOf(I)Landroid/content/res/ColorStateList;
+
+    move-result-object v0
+
+    goto :goto_10
+
+    :cond_c
+    invoke-static {v0}, Lcom/google/android/material/drawable/DrawableUtils;->getColorStateListOrNull(Landroid/graphics/drawable/Drawable;)Landroid/content/res/ColorStateList;
+
+    move-result-object v0
+
+    :goto_10
+    if-eqz v0, :cond_27
+
+    new-instance v1, Lcom/google/android/material/shape/MaterialShapeDrawable;
+
+    invoke-direct {v1}, Lcom/google/android/material/shape/MaterialShapeDrawable;-><init>()V
+
+    invoke-virtual {v1, v0}, Lcom/google/android/material/shape/MaterialShapeDrawable;->setFillColor(Landroid/content/res/ColorStateList;)V
+
+    invoke-virtual {v1, p1}, Lcom/google/android/material/shape/MaterialShapeDrawable;->initializeElevationOverlay(Landroid/content/Context;)V
+
+    invoke-static {p0}, Ll/۟᩷;->ܿ(Landroid/view/View;)F
+
+    move-result p1
+
+    invoke-virtual {v1, p1}, Lcom/google/android/material/shape/MaterialShapeDrawable;->setElevation(F)V
+
+    invoke-virtual {p0, v1}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
+    :cond_27
+    return-void
+.end method
+
+.method private layoutTitleCenteredHorizontally(Landroid/view/View;Landroid/util/Pair;)V
+    .registers 7
+
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v0
+
+    invoke-virtual {p1}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v1
+
+    div-int/lit8 v0, v0, 0x2
+
+    div-int/lit8 v2, v1, 0x2
+
+    sub-int/2addr v0, v2
+
+    add-int/2addr v1, v0
+
+    iget-object v2, p2, Landroid/util/Pair;->first:Ljava/lang/Object;
+
+    check-cast v2, Ljava/lang/Integer;
+
+    invoke-virtual {v2}, Ljava/lang/Integer;->intValue()I
+
+    move-result v2
+
+    sub-int/2addr v2, v0
+
+    const/4 v3, 0x0
+
+    invoke-static {v2, v3}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    iget-object p2, p2, Landroid/util/Pair;->second:Ljava/lang/Object;
+
+    check-cast p2, Ljava/lang/Integer;
+
+    invoke-virtual {p2}, Ljava/lang/Integer;->intValue()I
+
+    move-result p2
+
+    sub-int p2, v1, p2
+
+    invoke-static {p2, v3}, Ljava/lang/Math;->max(II)I
+
+    move-result p2
+
+    invoke-static {v2, p2}, Ljava/lang/Math;->max(II)I
+
+    move-result p2
+
+    if-lez p2, :cond_41
+
+    add-int/2addr v0, p2
+
+    sub-int/2addr v1, p2
+
+    sub-int p2, v1, v0
+
+    const/high16 v2, 0x40000000    # 2.0f
+
+    invoke-static {p2, v2}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result p2
+
+    invoke-virtual {p1}, Landroid/view/View;->getMeasuredHeightAndState()I
+
+    move-result v2
+
+    invoke-virtual {p1, p2, v2}, Landroid/view/View;->measure(II)V
+
+    :cond_41
+    invoke-virtual {p1}, Landroid/view/View;->getTop()I
+
+    move-result p2
+
+    invoke-virtual {p1}, Landroid/view/View;->getBottom()I
+
+    move-result v2
+
+    invoke-virtual {p1, v0, p2, v1, v2}, Landroid/view/View;->layout(IIII)V
+
+    return-void
+.end method
+
+.method private maybeCenterTitleViews()V
+    .registers 5
+
+    iget-boolean v0, p0, Lcom/google/android/material/appbar/MaterialToolbar;->titleCentered:Z
+
+    if-nez v0, :cond_9
+
+    iget-boolean v0, p0, Lcom/google/android/material/appbar/MaterialToolbar;->subtitleCentered:Z
+
+    if-nez v0, :cond_9
+
+    goto :goto_2c
+
+    :cond_9
+    invoke-static {p0}, Lcom/google/android/material/internal/ToolbarUtils;->getTitleTextView(Ll/ܰ᩻;)Landroid/widget/TextView;
+
+    move-result-object v0
+
+    invoke-static {p0}, Lcom/google/android/material/internal/ToolbarUtils;->getSubtitleTextView(Ll/ܰ᩻;)Landroid/widget/TextView;
+
+    move-result-object v1
+
+    if-nez v0, :cond_16
+
+    if-nez v1, :cond_16
+
+    goto :goto_2c
+
+    :cond_16
+    invoke-direct {p0, v0, v1}, Lcom/google/android/material/appbar/MaterialToolbar;->calculateTitleBoundLimits(Landroid/widget/TextView;Landroid/widget/TextView;)Landroid/util/Pair;
+
+    move-result-object v2
+
+    iget-boolean v3, p0, Lcom/google/android/material/appbar/MaterialToolbar;->titleCentered:Z
+
+    if-eqz v3, :cond_23
+
+    if-eqz v0, :cond_23
+
+    invoke-direct {p0, v0, v2}, Lcom/google/android/material/appbar/MaterialToolbar;->layoutTitleCenteredHorizontally(Landroid/view/View;Landroid/util/Pair;)V
+
+    :cond_23
+    iget-boolean v0, p0, Lcom/google/android/material/appbar/MaterialToolbar;->subtitleCentered:Z
+
+    if-eqz v0, :cond_2c
+
+    if-eqz v1, :cond_2c
+
+    invoke-direct {p0, v1, v2}, Lcom/google/android/material/appbar/MaterialToolbar;->layoutTitleCenteredHorizontally(Landroid/view/View;Landroid/util/Pair;)V
+
+    :cond_2c
+    :goto_2c
+    return-void
+.end method
+
+.method private maybeTintNavigationIcon(Landroid/graphics/drawable/Drawable;)Landroid/graphics/drawable/Drawable;
+    .registers 3
+
+    if-eqz p1, :cond_17
+
+    iget-object v0, p0, Lcom/google/android/material/appbar/MaterialToolbar;->navigationIconTint:Ljava/lang/Integer;
+
+    if-eqz v0, :cond_17
+
+    invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->mutate()Landroid/graphics/drawable/Drawable;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ll/᩶ۧ;->᩵(Landroid/graphics/drawable/Drawable;)Landroid/graphics/drawable/Drawable;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lcom/google/android/material/appbar/MaterialToolbar;->navigationIconTint:Ljava/lang/Integer;
+
+    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
+
+    move-result v0
+
+    invoke-static {p1, v0}, Ll/᩶ۧ;->֨(Landroid/graphics/drawable/Drawable;I)V
+
+    :cond_17
+    return-object p1
+.end method
+
+.method private updateLogoImageView()V
+    .registers 3
+
+    invoke-static {p0}, Lcom/google/android/material/internal/ToolbarUtils;->getLogoImageView(Ll/ܰ᩻;)Landroid/widget/ImageView;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_18
+
+    iget-object v1, p0, Lcom/google/android/material/appbar/MaterialToolbar;->logoAdjustViewBounds:Ljava/lang/Boolean;
+
+    if-eqz v1, :cond_11
+
+    invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setAdjustViewBounds(Z)V
+
+    :cond_11
+    iget-object v1, p0, Lcom/google/android/material/appbar/MaterialToolbar;->logoScaleType:Landroid/widget/ImageView$ScaleType;
+
+    if-eqz v1, :cond_18
+
+    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
+
+    :cond_18
+    return-void
+.end method
+
+
+# virtual methods
+.method public clearNavigationIconTint()V
+    .registers 4
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/google/android/material/appbar/MaterialToolbar;->navigationIconTint:Ljava/lang/Integer;
+
+    invoke-virtual {p0}, Ll/ܰ᩻;->getNavigationIcon()Landroid/graphics/drawable/Drawable;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_17
+
+    invoke-virtual {v1}, Landroid/graphics/drawable/Drawable;->mutate()Landroid/graphics/drawable/Drawable;
+
+    move-result-object v2
+
+    invoke-static {v2}, Ll/᩶ۧ;->᩵(Landroid/graphics/drawable/Drawable;)Landroid/graphics/drawable/Drawable;
+
+    move-result-object v2
+
+    invoke-static {v2, v0}, Ll/᩶ۧ;->֫(Landroid/graphics/drawable/Drawable;Landroid/content/res/ColorStateList;)V
+
+    invoke-virtual {p0, v1}, Lcom/google/android/material/appbar/MaterialToolbar;->setNavigationIcon(Landroid/graphics/drawable/Drawable;)V
+
+    :cond_17
+    return-void
+.end method
+
+.method public getLogoScaleType()Landroid/widget/ImageView$ScaleType;
+    .registers 2
+
+    iget-object v0, p0, Lcom/google/android/material/appbar/MaterialToolbar;->logoScaleType:Landroid/widget/ImageView$ScaleType;
+
+    return-object v0
+.end method
+
+.method public getNavigationIconTint()Ljava/lang/Integer;
+    .registers 2
+
+    iget-object v0, p0, Lcom/google/android/material/appbar/MaterialToolbar;->navigationIconTint:Ljava/lang/Integer;
+
+    return-object v0
+.end method
+
+.method public inflateMenu(I)V
+    .registers 5
+
+    invoke-virtual {p0}, Ll/ܰ᩻;->getMenu()Landroid/view/Menu;
+
+    move-result-object v0
+
+    instance-of v1, v0, Ll/ۘܿ;
+
+    if-eqz v1, :cond_e
+
+    move-object v2, v0
+
+    check-cast v2, Ll/ۘܿ;
+
+    invoke-virtual {v2}, Ll/ۘܿ;->stopDispatchingItemsChanged()V
+
+    :cond_e
+    invoke-super {p0, p1}, Ll/ܰ᩻;->inflateMenu(I)V
+
+    if-eqz v1, :cond_18
+
+    check-cast v0, Ll/ۘܿ;
+
+    invoke-virtual {v0}, Ll/ۘܿ;->startDispatchingItemsChanged()V
+
+    :cond_18
+    return-void
+.end method
+
+.method public isLogoAdjustViewBounds()Z
+    .registers 2
+
+    iget-object v0, p0, Lcom/google/android/material/appbar/MaterialToolbar;->logoAdjustViewBounds:Ljava/lang/Boolean;
+
+    if-eqz v0, :cond_c
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_c
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_c
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public isSubtitleCentered()Z
+    .registers 2
+
+    iget-boolean v0, p0, Lcom/google/android/material/appbar/MaterialToolbar;->subtitleCentered:Z
+
+    return v0
+.end method
+
+.method public isTitleCentered()Z
+    .registers 2
+
+    iget-boolean v0, p0, Lcom/google/android/material/appbar/MaterialToolbar;->titleCentered:Z
+
+    return v0
+.end method
+
+.method public onAttachedToWindow()V
+    .registers 1
+
+    invoke-super {p0}, Ll/ܰ᩻;->onAttachedToWindow()V
+
+    invoke-static {p0}, Lcom/google/android/material/shape/MaterialShapeUtils;->setParentAbsoluteElevation(Landroid/view/View;)V
+
+    return-void
+.end method
+
+.method public onLayout(ZIIII)V
+    .registers 6
+
+    invoke-super/range {p0 .. p5}, Ll/ܰ᩻;->onLayout(ZIIII)V
+
+    invoke-direct {p0}, Lcom/google/android/material/appbar/MaterialToolbar;->maybeCenterTitleViews()V
+
+    invoke-direct {p0}, Lcom/google/android/material/appbar/MaterialToolbar;->updateLogoImageView()V
+
+    return-void
+.end method
+
+.method public setElevation(F)V
+    .registers 2
+
+    invoke-super {p0, p1}, Landroid/view/ViewGroup;->setElevation(F)V
+
+    invoke-static {p0, p1}, Lcom/google/android/material/shape/MaterialShapeUtils;->setElevation(Landroid/view/View;F)V
+
+    return-void
+.end method
+
+.method public setLogoAdjustViewBounds(Z)V
+    .registers 3
+
+    iget-object v0, p0, Lcom/google/android/material/appbar/MaterialToolbar;->logoAdjustViewBounds:Ljava/lang/Boolean;
+
+    if-eqz v0, :cond_c
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    if-eq v0, p1, :cond_b
+
+    goto :goto_c
+
+    :cond_b
+    return-void
+
+    :cond_c
+    :goto_c
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/google/android/material/appbar/MaterialToolbar;->logoAdjustViewBounds:Ljava/lang/Boolean;
+
+    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
+
+    return-void
+.end method
+
+.method public setLogoScaleType(Landroid/widget/ImageView$ScaleType;)V
+    .registers 3
+
+    iget-object v0, p0, Lcom/google/android/material/appbar/MaterialToolbar;->logoScaleType:Landroid/widget/ImageView$ScaleType;
+
+    if-eq v0, p1, :cond_9
+
+    iput-object p1, p0, Lcom/google/android/material/appbar/MaterialToolbar;->logoScaleType:Landroid/widget/ImageView$ScaleType;
+
+    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
+
+    :cond_9
+    return-void
+.end method
+
+.method public setNavigationIcon(Landroid/graphics/drawable/Drawable;)V
+    .registers 2
+
+    invoke-direct {p0, p1}, Lcom/google/android/material/appbar/MaterialToolbar;->maybeTintNavigationIcon(Landroid/graphics/drawable/Drawable;)Landroid/graphics/drawable/Drawable;
+
+    move-result-object p1
+
+    invoke-super {p0, p1}, Ll/ܰ᩻;->setNavigationIcon(Landroid/graphics/drawable/Drawable;)V
+
+    return-void
+.end method
+
+.method public setNavigationIconTint(I)V
+    .registers 2
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/google/android/material/appbar/MaterialToolbar;->navigationIconTint:Ljava/lang/Integer;
+
+    invoke-virtual {p0}, Ll/ܰ᩻;->getNavigationIcon()Landroid/graphics/drawable/Drawable;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_f
+
+    invoke-virtual {p0, p1}, Lcom/google/android/material/appbar/MaterialToolbar;->setNavigationIcon(Landroid/graphics/drawable/Drawable;)V
+
+    :cond_f
+    return-void
+.end method
+
+.method public setSubtitleCentered(Z)V
+    .registers 3
+
+    iget-boolean v0, p0, Lcom/google/android/material/appbar/MaterialToolbar;->subtitleCentered:Z
+
+    if-eq v0, p1, :cond_9
+
+    iput-boolean p1, p0, Lcom/google/android/material/appbar/MaterialToolbar;->subtitleCentered:Z
+
+    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
+
+    :cond_9
+    return-void
+.end method
+
+.method public setTitleCentered(Z)V
+    .registers 3
+
+    iget-boolean v0, p0, Lcom/google/android/material/appbar/MaterialToolbar;->titleCentered:Z
+
+    if-eq v0, p1, :cond_9
+
+    iput-boolean p1, p0, Lcom/google/android/material/appbar/MaterialToolbar;->titleCentered:Z
+
+    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
+
+    :cond_9
+    return-void
+.end method

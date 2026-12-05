@@ -1,0 +1,968 @@
+.class public final Ll/۟֨ܿ;
+.super Ljava/lang/Object;
+.source "D7B1"
+
+
+# instance fields
+.field public final ֨:Ll/֨֨ܿ;
+
+.field public final ֫:Ll/֡᩶۫;
+
+.field public ۙ:Ll/᩷ۤۨ;
+
+.field public ۟:Ll/᩷ۤۨ;
+
+.field public final ۡ:Ljava/lang/Runnable;
+
+.field public final ܶ:Ll/ۚܶܿ;
+
+.field public final ܿ:I
+
+.field public ᩵:Landroid/widget/TextView;
+
+
+# direct methods
+.method public constructor <init>(Ll/֡᩶۫;Ljava/lang/Runnable;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ll/ۚܶܿ;
+
+    invoke-direct {v0}, Ll/ۚܶܿ;-><init>()V
+
+    iput-object v0, p0, Ll/۟֨ܿ;->ܶ:Ll/ۚܶܿ;
+
+    new-instance v0, Ll/֨֨ܿ;
+
+    invoke-direct {v0, p0}, Ll/֨֨ܿ;-><init>(Ll/۟֨ܿ;)V
+
+    iput-object v0, p0, Ll/۟֨ܿ;->֨:Ll/֨֨ܿ;
+
+    invoke-static {}, Ll/ۘ֫ܿ;->֫()I
+
+    move-result v0
+
+    iput v0, p0, Ll/۟֨ܿ;->ܿ:I
+
+    iput-object p1, p0, Ll/۟֨ܿ;->֫:Ll/֡᩶۫;
+
+    iput-object p2, p0, Ll/۟֨ܿ;->ۡ:Ljava/lang/Runnable;
+
+    return-void
+.end method
+
+.method public static ֨(Landroid/view/View;)I
+    .registers 5
+
+    new-instance v0, Landroid/util/TypedValue;
+
+    invoke-direct {v0}, Landroid/util/TypedValue;-><init>()V
+
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
+
+    move-result-object v1
+
+    const v2, 0x1010036
+
+    const/4 v3, 0x1
+
+    invoke-virtual {v1, v2, v0, v3}, Landroid/content/res/Resources$Theme;->resolveAttribute(ILandroid/util/TypedValue;Z)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_29
+
+    iget v1, v0, Landroid/util/TypedValue;->resourceId:I
+
+    if-eqz v1, :cond_26
+
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object p0
+
+    iget v0, v0, Landroid/util/TypedValue;->resourceId:I
+
+    invoke-static {p0, v0}, Ll/ܽ᩶;->֫(Landroid/content/Context;I)I
+
+    move-result p0
+
+    return p0
+
+    :cond_26
+    iget p0, v0, Landroid/util/TypedValue;->data:I
+
+    return p0
+
+    :cond_29
+    const v0, 0x7f0a0681
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/widget/TextView;
+
+    if-eqz v0, :cond_39
+
+    invoke-virtual {v0}, Landroid/widget/TextView;->getCurrentTextColor()I
+
+    move-result p0
+
+    return p0
+
+    :cond_39
+    const v0, 0x7f0a04a2
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p0
+
+    check-cast p0, Landroid/widget/TextView;
+
+    invoke-virtual {p0}, Landroid/widget/TextView;->getCurrentTextColor()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static bridge synthetic ֨(Ll/۟֨ܿ;)Ll/֡᩶۫;
+    .registers 1
+
+    iget-object p0, p0, Ll/۟֨ܿ;->֫:Ll/֡᩶۫;
+
+    return-object p0
+.end method
+
+.method public static ֨(Ll/۟֨ܿ;Ll/᩺ܶܿ;Ll/᩷ۤۨ;)V
+    .registers 9
+
+    iget-object v0, p0, Ll/۟֨ܿ;->֫:Ll/֡᩶۫;
+
+    invoke-virtual {v0}, Ll/֡᩶۫;->buildDialog()Ll/ۤۤۨ;
+
+    move-result-object v1
+
+    const v2, 0x7f120787
+
+    invoke-virtual {v1, v2}, Ll/ۤۤۨ;->֨(I)V
+
+    iget-object v3, p1, Ll/᩺ܶܿ;->᩵:Ljava/lang/String;
+
+    const/4 v4, 0x1
+
+    new-array v4, v4, [Ljava/lang/Object;
+
+    const/4 v5, 0x0
+
+    aput-object v3, v4, v5
+
+    const v3, 0x7f12006a
+
+    invoke-virtual {v0, v3, v4}, Landroid/content/Context;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Ll/ۤۤۨ;->֫(Ljava/lang/CharSequence;)V
+
+    new-instance v0, Ll/᩷֫ܿ;
+
+    invoke-direct {v0, p0, p1, p2}, Ll/᩷֫ܿ;-><init>(Ll/۟֨ܿ;Ll/᩺ܶܿ;Ll/᩷ۤۨ;)V
+
+    invoke-virtual {v1, v2, v0}, Ll/ۤۤۨ;->۟(ILandroid/content/DialogInterface$OnClickListener;)V
+
+    const p0, 0x7f120161
+
+    const/4 p1, 0x0
+
+    invoke-virtual {v1, p0, p1}, Ll/ۤۤۨ;->֨(ILandroid/content/DialogInterface$OnClickListener;)V
+
+    invoke-virtual {v1}, Ll/ۤۤۨ;->ۡ()Ll/᩷ۤۨ;
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֫(Landroid/view/View;)I
+    .registers 1
+
+    invoke-static {p0}, Ll/۟֨ܿ;->֨(Landroid/view/View;)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static synthetic ֫(Ll/۟֨ܿ;)Ll/֫֨ܿ;
+    .registers 1
+
+    :try_start_0
+    iget-object p0, p0, Ll/۟֨ܿ;->ܶ:Ll/ۚܶܿ;
+
+    invoke-virtual {p0}, Ll/ۚܶܿ;->֫()Ljava/util/ArrayList;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ll/֫֨ܿ;->֫(Ljava/util/ArrayList;)Ll/֫֨ܿ;
+
+    move-result-object p0
+    :try_end_a
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_a} :catch_b
+
+    return-object p0
+
+    :catch_b
+    move-exception p0
+
+    invoke-static {p0}, Ll/֫֨ܿ;->֫(Ljava/lang/Exception;)Ll/֫֨ܿ;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private ֫(Ljava/util/List;)V
+    .registers 6
+
+    iget v0, p0, Ll/۟֨ܿ;->ܿ:I
+
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
+    move-result v1
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->min(II)I
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    invoke-interface {p1, v1, v0}, Ljava/util/List;->subList(II)Ljava/util/List;
+
+    move-result-object v2
+
+    iget-object v3, p0, Ll/۟֨ܿ;->֨:Ll/֨֨ܿ;
+
+    invoke-virtual {v3, v2}, Ll/֨֨ܿ;->֫(Ljava/util/List;)V
+
+    iget-object v2, p0, Ll/۟֨ܿ;->᩵:Landroid/widget/TextView;
+
+    invoke-interface {p1}, Ljava/util/List;->isEmpty()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1d
+
+    goto :goto_1f
+
+    :cond_1d
+    const/16 v1, 0x8
+
+    :goto_1f
+    invoke-virtual {v2, v1}, Landroid/view/View;->setVisibility(I)V
+
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
+    move-result p1
+
+    if-ge v0, p1, :cond_35
+
+    sget p1, Ll/ۚ᩵ܿ;->ۧ:I
+
+    sget-object p1, Ll/֫ۢ۬;->֨:Ljava/util/concurrent/ExecutorService;
+
+    new-instance v0, Ll/ܳۨ۬;
+
+    const/4 v1, 0x3
+
+    invoke-direct {v0, v1}, Ll/ܳۨ۬;-><init>(I)V
+
+    invoke-interface {p1, v0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
+    :cond_35
+    return-void
+.end method
+
+.method public static ֫(Ll/֡᩶۫;Ljava/lang/Runnable;)V
+    .registers 10
+
+    new-instance v0, Ll/۟֨ܿ;
+
+    invoke-direct {v0, p0, p1}, Ll/۟֨ܿ;-><init>(Ll/֡᩶۫;Ljava/lang/Runnable;)V
+
+    new-instance p0, Ljava/util/concurrent/FutureTask;
+
+    new-instance p1, Ll/ܺ֫ܿ;
+
+    invoke-direct {p1, v0}, Ll/ܺ֫ܿ;-><init>(Ll/۟֨ܿ;)V
+
+    invoke-direct {p0, p1}, Ljava/util/concurrent/FutureTask;-><init>(Ljava/util/concurrent/Callable;)V
+
+    new-instance p1, Ljava/lang/Thread;
+
+    const-string v1, "MT MCP initial workspace scan"
+
+    invoke-direct {p1, p0, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ljava/lang/Thread;->start()V
+
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
+    move-result-wide v1
+
+    const-wide/16 v3, 0x12c
+
+    add-long/2addr v1, v3
+
+    const p1, 0x7f0d0079
+
+    iget-object v3, v0, Ll/۟֨ܿ;->֫:Ll/֡᩶۫;
+
+    invoke-virtual {v3, p1}, Ll/֡᩶۫;->֫(I)Landroid/view/View;
+
+    move-result-object p1
+
+    const v4, 0x7f0a06e8
+
+    invoke-virtual {p1, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v4
+
+    check-cast v4, Landroid/widget/TextView;
+
+    iget v5, v0, Ll/۟֨ܿ;->ܿ:I
+
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v5
+
+    const/4 v6, 0x1
+
+    new-array v6, v6, [Ljava/lang/Object;
+
+    const/4 v7, 0x0
+
+    aput-object v5, v6, v7
+
+    const v5, 0x7f12007e
+
+    invoke-virtual {v3, v5, v6}, Landroid/content/Context;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v4, v5}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    const v4, 0x7f0a04d5
+
+    invoke-virtual {p1, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v4
+
+    check-cast v4, Ll/ۡ᩶ۢ;
+
+    const v5, 0x7f0a019e
+
+    invoke-virtual {p1, v5}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v5
+
+    check-cast v5, Landroid/widget/TextView;
+
+    iput-object v5, v0, Ll/۟֨ܿ;->᩵:Landroid/widget/TextView;
+
+    new-instance v5, Ll/᩶᩶֨;
+
+    invoke-direct {v5, v3}, Ll/᩶᩶֨;-><init>(Landroid/content/Context;)V
+
+    invoke-virtual {v4, v5}, Ll/ۢۧ֨;->setLayoutManager(Ll/ۗܽ֨;)V
+
+    iget-object v5, v0, Ll/۟֨ܿ;->֨:Ll/֨֨ܿ;
+
+    invoke-virtual {v4, v5}, Ll/ۢۧ֨;->setAdapter(Ll/ܶܽ֨;)V
+
+    invoke-virtual {v3}, Ll/ۛۙ;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v5
+
+    iget v5, v5, Landroid/util/DisplayMetrics;->heightPixels:I
+
+    mul-int/lit8 v5, v5, 0x2
+
+    div-int/lit8 v5, v5, 0x3
+
+    invoke-virtual {v4, v5}, Ll/ۡ᩶ۢ;->֫(I)V
+
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
+    move-result-wide v4
+
+    sub-long/2addr v1, v4
+
+    const-wide/16 v4, 0x0
+
+    invoke-static {v4, v5, v1, v2}, Ljava/lang/Math;->max(JJ)J
+
+    move-result-wide v1
+
+    const/4 v4, 0x0
+
+    :try_start_86
+    sget-object v5, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
+
+    invoke-virtual {p0, v1, v2, v5}, Ljava/util/concurrent/FutureTask;->get(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/֫֨ܿ;
+    :try_end_8e
+    .catch Ljava/util/concurrent/TimeoutException; {:try_start_86 .. :try_end_8e} :catch_a3
+    .catch Ljava/lang/InterruptedException; {:try_start_86 .. :try_end_8e} :catch_9c
+    .catch Ljava/util/concurrent/ExecutionException; {:try_start_86 .. :try_end_8e} :catch_8f
+
+    goto :goto_a4
+
+    :catch_8f
+    move-exception v1
+
+    new-instance v2, Ljava/lang/Exception;
+
+    const-string v5, "Unable to load workspaces"
+
+    invoke-direct {v2, v5, v1}, Ljava/lang/Exception;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    invoke-static {v2}, Ll/֫֨ܿ;->֫(Ljava/lang/Exception;)Ll/֫֨ܿ;
+
+    move-result-object v1
+
+    goto :goto_a4
+
+    :catch_9c
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/Thread;->interrupt()V
+
+    :catch_a3
+    move-object v1, v4
+
+    :goto_a4
+    if-eqz v1, :cond_aa
+
+    invoke-direct {v0, v1, v7}, Ll/۟֨ܿ;->֫(Ll/֫֨ܿ;Z)V
+
+    goto :goto_b1
+
+    :cond_aa
+    iget-object v2, v0, Ll/۟֨ܿ;->᩵:Landroid/widget/TextView;
+
+    const/16 v5, 0x8
+
+    invoke-virtual {v2, v5}, Landroid/view/View;->setVisibility(I)V
+
+    :goto_b1
+    invoke-virtual {v3}, Ll/֡᩶۫;->buildDialog()Ll/ۤۤۨ;
+
+    move-result-object v2
+
+    const v5, 0x7f12007d
+
+    invoke-virtual {v2, v5}, Ll/ۤۤۨ;->֨(I)V
+
+    invoke-virtual {v2, p1}, Ll/ۤۤۨ;->֫(Landroid/view/View;)V
+
+    const p1, 0x7f12018c
+
+    invoke-virtual {v2, p1, v4}, Ll/ۤۤۨ;->۟(ILandroid/content/DialogInterface$OnClickListener;)V
+
+    invoke-virtual {v2}, Ll/ۤۤۨ;->ۡ()Ll/᩷ۤۨ;
+
+    move-result-object p1
+
+    iput-object p1, v0, Ll/۟֨ܿ;->ۙ:Ll/᩷ۤۨ;
+
+    invoke-static {p1}, Ll/ܿ֫۬;->֨(Ll/᩷ۤۨ;)V
+
+    if-nez v1, :cond_df
+
+    new-instance p1, Ljava/lang/Thread;
+
+    new-instance v1, Ll/۠֫ܿ;
+
+    invoke-direct {v1, v0, p0}, Ll/۠֫ܿ;-><init>(Ll/۟֨ܿ;Ljava/util/concurrent/FutureTask;)V
+
+    const-string p0, "MT MCP initial workspace apply"
+
+    invoke-direct {p1, v1, p0}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ljava/lang/Thread;->start()V
+
+    goto :goto_ec
+
+    :cond_df
+    invoke-static {v1}, Ll/֫֨ܿ;->֫(Ll/֫֨ܿ;)Ljava/lang/Exception;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_ec
+
+    invoke-static {v1}, Ll/֫֨ܿ;->֫(Ll/֫֨ܿ;)Ljava/lang/Exception;
+
+    move-result-object p0
+
+    invoke-virtual {v3, p0, v4}, Ll/֡᩶۫;->֫(Ljava/lang/Throwable;Landroid/content/DialogInterface$OnDismissListener;)V
+
+    :cond_ec
+    :goto_ec
+    return-void
+.end method
+
+.method private ֫(Ll/֫֨ܿ;Z)V
+    .registers 5
+
+    invoke-static {p1}, Ll/֫֨ܿ;->֫(Ll/֫֨ܿ;)Ljava/lang/Exception;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1e
+
+    invoke-static {p1}, Ll/֫֨ܿ;->֫(Ll/֫֨ܿ;)Ljava/lang/Exception;
+
+    move-result-object p1
+
+    iget-object v0, p0, Ll/۟֨ܿ;->֨:Ll/֨֨ܿ;
+
+    invoke-virtual {v0}, Ll/֨֨ܿ;->֫()V
+
+    iget-object v0, p0, Ll/۟֨ܿ;->᩵:Landroid/widget/TextView;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    if-eqz p2, :cond_1d
+
+    iget-object p2, p0, Ll/۟֨ܿ;->֫:Ll/֡᩶۫;
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p2, p1, v0}, Ll/֡᩶۫;->֫(Ljava/lang/Throwable;Landroid/content/DialogInterface$OnDismissListener;)V
+
+    :cond_1d
+    return-void
+
+    :cond_1e
+    invoke-static {p1}, Ll/֫֨ܿ;->֨(Ll/֫֨ܿ;)Ljava/util/List;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Ll/۟֨ܿ;->֫(Ljava/util/List;)V
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֫(Ll/۟֨ܿ;Ljava/util/ArrayList;)V
+    .registers 2
+
+    invoke-direct {p0, p1}, Ll/۟֨ܿ;->֫(Ljava/util/List;)V
+
+    return-void
+.end method
+
+.method public static synthetic ֫(Ll/۟֨ܿ;Ll/֫֨ܿ;)V
+    .registers 3
+
+    const/4 v0, 0x1
+
+    invoke-direct {p0, p1, v0}, Ll/۟֨ܿ;->֫(Ll/֫֨ܿ;Z)V
+
+    return-void
+.end method
+
+.method public static ֫(Ll/۟֨ܿ;Ll/᩷ۤۨ;)V
+    .registers 3
+
+    invoke-virtual {p1}, Ll/᩷ۤۨ;->ܶ()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_9
+
+    invoke-virtual {p1}, Ll/᩷ۤۨ;->dismiss()V
+
+    :cond_9
+    iget-object v0, p0, Ll/۟֨ܿ;->۟:Ll/᩷ۤۨ;
+
+    if-ne v0, p1, :cond_10
+
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Ll/۟֨ܿ;->۟:Ll/᩷ۤۨ;
+
+    :cond_10
+    return-void
+.end method
+
+.method public static ֫(Ll/۟֨ܿ;Ll/᩺ܶܿ;)V
+    .registers 9
+
+    iget-object v0, p0, Ll/۟֨ܿ;->֫:Ll/֡᩶۫;
+
+    const v1, 0x7f0d007a
+
+    invoke-virtual {v0, v1}, Ll/֡᩶۫;->֫(I)Landroid/view/View;
+
+    move-result-object v1
+
+    const v2, 0x7f0a04a1
+
+    invoke-virtual {v1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v2
+
+    check-cast v2, Landroid/widget/TextView;
+
+    const v3, 0x7f0a04a2
+
+    invoke-virtual {v1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v3
+
+    check-cast v3, Landroid/widget/TextView;
+
+    iget-object v4, p1, Ll/᩺ܶܿ;->ۡ:Ljava/lang/String;
+
+    if-eqz v4, :cond_21
+
+    const/4 v4, 0x1
+
+    goto :goto_22
+
+    :cond_21
+    const/4 v4, 0x0
+
+    :goto_22
+    iget-object v5, p1, Ll/᩺ܶܿ;->ܿ:Ljava/lang/String;
+
+    const v6, 0x7f1202ee
+
+    if-eqz v4, :cond_3f
+
+    const v4, 0x7f120071
+
+    invoke-virtual {v2, v4}, Landroid/widget/TextView;->setText(I)V
+
+    iget-object v2, p1, Ll/᩺ܶܿ;->ۡ:Ljava/lang/String;
+
+    invoke-virtual {v3, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    const v2, 0x7f0603a4
+
+    invoke-static {v0, v2}, Ll/ܽ᩶;->֫(Landroid/content/Context;I)I
+
+    move-result v2
+
+    invoke-virtual {v3, v2}, Landroid/widget/TextView;->setTextColor(I)V
+
+    goto :goto_7d
+
+    :cond_3f
+    const v4, 0x7f120070
+
+    invoke-virtual {v2, v4}, Landroid/widget/TextView;->setText(I)V
+
+    if-eqz v5, :cond_6f
+
+    invoke-virtual {v5}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_4e
+
+    goto :goto_6f
+
+    :cond_4e
+    const/16 v2, 0x2f
+
+    invoke-virtual {v5, v2}, Ljava/lang/String;->lastIndexOf(I)I
+
+    move-result v2
+
+    const/16 v4, 0x5c
+
+    invoke-virtual {v5, v4}, Ljava/lang/String;->lastIndexOf(I)I
+
+    move-result v4
+
+    invoke-static {v2, v4}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    if-ltz v2, :cond_6d
+
+    add-int/lit8 v2, v2, 0x1
+
+    invoke-virtual {v5}, Ljava/lang/String;->length()I
+
+    move-result v4
+
+    if-ge v2, v4, :cond_6d
+
+    invoke-virtual {v5, v2}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    goto :goto_73
+
+    :cond_6d
+    move-object v2, v5
+
+    goto :goto_73
+
+    :cond_6f
+    :goto_6f
+    invoke-virtual {v0, v6}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    :goto_73
+    invoke-virtual {v3, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    invoke-static {v1}, Ll/۟֨ܿ;->֨(Landroid/view/View;)I
+
+    move-result v2
+
+    invoke-virtual {v3, v2}, Landroid/widget/TextView;->setTextColor(I)V
+
+    :goto_7d
+    invoke-static {v3}, Ll/᩵ۡ۬;->֫(Landroid/widget/TextView;)V
+
+    iget-wide v2, p1, Ll/᩺ܶܿ;->۟:J
+
+    invoke-static {v2, v3}, Ll/᩷۫۬;->֨(J)Ljava/lang/String;
+
+    move-result-object v2
+
+    const v3, 0x7f0a057d
+
+    invoke-virtual {v1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v3
+
+    check-cast v3, Landroid/widget/TextView;
+
+    invoke-virtual {v3, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    invoke-static {v3}, Ll/᩵ۡ۬;->֫(Landroid/widget/TextView;)V
+
+    iget-wide v2, p1, Ll/᩺ܶܿ;->ۙ:J
+
+    invoke-static {v2, v3}, Ll/۟۫۬;->֫(J)Ljava/lang/String;
+
+    move-result-object v2
+
+    const v3, 0x7f0a02ea
+
+    invoke-virtual {v1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v3
+
+    check-cast v3, Landroid/widget/TextView;
+
+    invoke-virtual {v3, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    invoke-static {v3}, Ll/᩵ۡ۬;->֫(Landroid/widget/TextView;)V
+
+    iget-object v2, p1, Ll/᩺ܶܿ;->᩵:Ljava/lang/String;
+
+    const v3, 0x7f0a0552
+
+    invoke-virtual {v1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v3
+
+    check-cast v3, Landroid/widget/TextView;
+
+    invoke-virtual {v3, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    invoke-static {v3}, Ll/᩵ۡ۬;->֫(Landroid/widget/TextView;)V
+
+    if-eqz v5, :cond_c3
+
+    invoke-virtual {v5}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_c7
+
+    :cond_c3
+    invoke-virtual {v0, v6}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v5
+
+    :cond_c7
+    const v2, 0x7f0a0591
+
+    invoke-virtual {v1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v2
+
+    check-cast v2, Landroid/widget/TextView;
+
+    invoke-virtual {v2, v5}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    invoke-static {v2}, Ll/᩵ۡ۬;->֫(Landroid/widget/TextView;)V
+
+    invoke-virtual {v0}, Ll/֡᩶۫;->buildDialog()Ll/ۤۤۨ;
+
+    move-result-object v0
+
+    const v2, 0x7f120079
+
+    invoke-virtual {v0, v2}, Ll/ۤۤۨ;->֨(I)V
+
+    invoke-virtual {v0, v1}, Ll/ۤۤۨ;->֫(Landroid/view/View;)V
+
+    const v1, 0x7f12018c
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v1, v2}, Ll/ۤۤۨ;->۟(ILandroid/content/DialogInterface$OnClickListener;)V
+
+    const v1, 0x7f120787
+
+    invoke-virtual {v0, v1, v2}, Ll/ۤۤۨ;->ۡ(ILandroid/content/DialogInterface$OnClickListener;)V
+
+    const v1, 0x7f1204fe
+
+    invoke-virtual {v0, v1, v2}, Ll/ۤۤۨ;->֨(ILandroid/content/DialogInterface$OnClickListener;)V
+
+    invoke-virtual {v0}, Ll/ۤۤۨ;->ۡ()Ll/᩷ۤۨ;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/۟֨ܿ;->۟:Ll/᩷ۤۨ;
+
+    invoke-virtual {v0}, Ll/᩷ۤۨ;->ۡ()Landroid/widget/Button;
+
+    move-result-object v1
+
+    new-instance v2, Ll/ۡ᩷ۢ;
+
+    const/4 v3, 0x2
+
+    invoke-direct {v2, p0, v0, p1, v3}, Ll/ۡ᩷ۢ;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+
+    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    invoke-virtual {v0}, Ll/᩷ۤۨ;->۟()Landroid/widget/Button;
+
+    move-result-object v1
+
+    new-instance v2, Ll/ܳ֨۬;
+
+    invoke-direct {v2, p0, p1, v0}, Ll/ܳ֨۬;-><init>(Ll/۟֨ܿ;Ll/᩺ܶܿ;Ll/᩷ۤۨ;)V
+
+    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    return-void
+.end method
+
+.method public static ֫(Ll/۟֨ܿ;Ll/᩺ܶܿ;Ll/᩷ۤۨ;)V
+    .registers 4
+
+    invoke-virtual {p2}, Ll/᩷ۤۨ;->ܶ()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_9
+
+    invoke-virtual {p2}, Ll/᩷ۤۨ;->dismiss()V
+
+    :cond_9
+    iget-object v0, p0, Ll/۟֨ܿ;->۟:Ll/᩷ۤۨ;
+
+    if-ne v0, p2, :cond_10
+
+    const/4 p2, 0x0
+
+    iput-object p2, p0, Ll/۟֨ܿ;->۟:Ll/᩷ۤۨ;
+
+    :cond_10
+    iget-object p2, p0, Ll/۟֨ܿ;->֫:Ll/֡᩶۫;
+
+    instance-of v0, p2, Lbin/mt/plus/Main;
+
+    if-eqz v0, :cond_39
+
+    check-cast p2, Lbin/mt/plus/Main;
+
+    iget-object v0, p0, Ll/۟֨ܿ;->ۙ:Ll/᩷ۤۨ;
+
+    if-eqz v0, :cond_1f
+
+    invoke-virtual {v0}, Ll/᩷ۤۨ;->dismiss()V
+
+    :cond_1f
+    iget-object p0, p0, Ll/۟֨ܿ;->ۡ:Ljava/lang/Runnable;
+
+    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
+
+    invoke-virtual {p2}, Lbin/mt/plus/Main;->ۨ֫()Ll/ۙۗ᩵;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_38
+
+    invoke-virtual {p0}, Ll/ۙۗ᩵;->ܿ()Ll/᩷᩺᩵;
+
+    move-result-object p0
+
+    iget-object p1, p1, Ll/᩺ܶܿ;->֨:Ll/֨᩺ۙ;
+
+    invoke-virtual {p1}, Ll/֨᩺ۙ;->۬֫()Ljava/lang/String;
+
+    move-result-object p1
+
+    const/4 p2, 0x1
+
+    invoke-virtual {p0, p1, p2}, Ll/᩷᩺᩵;->֨(Ljava/lang/String;Z)V
+
+    :cond_38
+    return-void
+
+    :cond_39
+    iget-object p0, p0, Ll/۟֨ܿ;->ۙ:Ll/᩷ۤۨ;
+
+    if-eqz p0, :cond_40
+
+    invoke-virtual {p0}, Ll/᩷ۤۨ;->dismiss()V
+
+    :cond_40
+    iget-object p0, p1, Ll/᩺ܶܿ;->֨:Ll/֨᩺ۙ;
+
+    invoke-virtual {p0}, Ll/֨᩺ۙ;->۬֫()Ljava/lang/String;
+
+    move-result-object p0
+
+    const/4 p1, 0x0
+
+    invoke-static {p2, p0, p1}, Lbin/mt/plus/Main;->֫(Landroid/app/Activity;Ljava/lang/String;Z)V
+
+    return-void
+.end method
+
+.method public static bridge synthetic ۡ(Ll/۟֨ܿ;)Ll/ۚܶܿ;
+    .registers 1
+
+    iget-object p0, p0, Ll/۟֨ܿ;->ܶ:Ll/ۚܶܿ;
+
+    return-object p0
+.end method

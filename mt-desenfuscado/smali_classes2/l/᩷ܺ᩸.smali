@@ -1,0 +1,232 @@
+.class public final Ll/᩷ܺ᩸;
+.super Ll/ܿۧ᩸;
+.source "KIY5"
+
+# interfaces
+.implements Ll/ۜܺ᩸;
+.implements Ll/۬᩹᩸;
+.implements Ljava/lang/Comparable;
+
+
+# instance fields
+.field public final ۘ:Ll/۫ۤ᩸;
+
+.field public final ۠:Ljava/util/ArrayList;
+
+.field public final ۧ:Ll/ۡۘ᩸;
+
+.field public final ܽ:Ljava/util/ArrayList;
+
+
+# direct methods
+.method public constructor <init>(Ll/۫ۤ᩸;Ll/ۡۘ᩸;)V
+    .registers 4
+
+    invoke-direct {p0}, Ll/۬ܽ᩸;-><init>()V
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v0, p0, Ll/᩷ܺ᩸;->۠:Ljava/util/ArrayList;
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v0, p0, Ll/᩷ܺ᩸;->ܽ:Ljava/util/ArrayList;
+
+    iput-object p1, p0, Ll/᩷ܺ᩸;->ۘ:Ll/۫ۤ᩸;
+
+    iput-object p2, p0, Ll/᩷ܺ᩸;->ۧ:Ll/ۡۘ᩸;
+
+    return-void
+.end method
+
+.method public static ֫(Ll/۫ۤ᩸;Ljava/lang/String;)Ll/᩷ܺ᩸;
+    .registers 4
+
+    invoke-virtual {p0, p1}, Ll/۫ۤ᩸;->֫(Ljava/lang/String;)Ll/᩷ܺ᩸;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_7
+
+    return-object v0
+
+    :cond_7
+    invoke-static {p0, p1}, Ll/ۡۘ᩸;->֫(Ll/۫ۤ᩸;Ljava/lang/String;)Ll/ۡۘ᩸;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ll/ۡۘ᩸;->֨()Ll/ۡۘ᩸;
+
+    move-result-object v0
+
+    if-nez v0, :cond_13
+
+    const/4 v0, 0x0
+
+    goto :goto_1b
+
+    :cond_13
+    invoke-virtual {v0}, Ll/ۡۘ᩸;->֫()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {p0, v0}, Ll/᩷ܺ᩸;->֫(Ll/۫ۤ᩸;Ljava/lang/String;)Ll/᩷ܺ᩸;
+
+    move-result-object v0
+
+    :goto_1b
+    new-instance v1, Ll/᩷ܺ᩸;
+
+    invoke-direct {v1, p0, p1}, Ll/᩷ܺ᩸;-><init>(Ll/۫ۤ᩸;Ll/ۡۘ᩸;)V
+
+    if-eqz v0, :cond_27
+
+    iget-object p1, v0, Ll/᩷ܺ᩸;->۠:Ljava/util/ArrayList;
+
+    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :cond_27
+    invoke-virtual {p0, v1}, Ll/۫ۤ᩸;->֫(Ll/᩷ܺ᩸;)V
+
+    return-object v1
+.end method
+
+.method public static ֫(Ll/۫ۤ᩸;Ljava/lang/String;Ll/ۢܺ᩸;)Ll/᩷ܺ᩸;
+    .registers 3
+
+    invoke-static {p0, p1}, Ll/᩷ܺ᩸;->֫(Ll/۫ۤ᩸;Ljava/lang/String;)Ll/᩷ܺ᩸;
+
+    move-result-object p0
+
+    iget-object p1, p0, Ll/᩷ܺ᩸;->ܽ:Ljava/util/ArrayList;
+
+    invoke-virtual {p1, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final compareTo(Ljava/lang/Object;)I
+    .registers 3
+
+    check-cast p1, Ll/᩷ܺ᩸;
+
+    iget-object v0, p0, Ll/᩷ܺ᩸;->ۧ:Ll/ۡۘ᩸;
+
+    invoke-virtual {v0}, Ll/ۡۘ᩸;->֫()Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object p1, p1, Ll/᩷ܺ᩸;->ۧ:Ll/ۡۘ᩸;
+
+    invoke-virtual {p1}, Ll/ۡۘ᩸;->֫()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->compareTo(Ljava/lang/String;)I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 3
+
+    if-ne p0, p1, :cond_4
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_4
+    instance-of v0, p1, Ll/᩷ܺ᩸;
+
+    if-nez v0, :cond_a
+
+    const/4 p1, 0x0
+
+    return p1
+
+    :cond_a
+    check-cast p1, Ll/᩷ܺ᩸;
+
+    iget-object p1, p1, Ll/᩷ܺ᩸;->ۧ:Ll/ۡۘ᩸;
+
+    iget-object v0, p0, Ll/᩷ܺ᩸;->ۧ:Ll/ۡۘ᩸;
+
+    invoke-virtual {v0, p1}, Ll/ۡۘ᩸;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final hashCode()I
+    .registers 2
+
+    iget-object v0, p0, Ll/᩷ܺ᩸;->ۧ:Ll/ۡۘ᩸;
+
+    invoke-virtual {v0}, Ll/ۡۘ᩸;->hashCode()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩷ܺ᩸;->ۧ:Ll/ۡۘ᩸;
+
+    invoke-virtual {v0}, Ll/ۡۘ᩸;->֫()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final typeName()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "package"
+
+    return-object v0
+.end method
+
+.method public final ֫֫()Ll/ۡۘ᩸;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩷ܺ᩸;->ۧ:Ll/ۡۘ᩸;
+
+    return-object v0
+.end method
+
+.method public final ۛ()Ll/۫᩹᩸;
+    .registers 2
+
+    sget-object v0, Ll/۫᩹᩸;->۠:Ll/۫᩹᩸;
+
+    return-object v0
+.end method
+
+.method public final ᩳ()Ljava/util/List;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩷ܺ᩸;->ܽ:Ljava/util/ArrayList;
+
+    return-object v0
+.end method
+
+.method public final ᩹()Ll/۫ۤ᩸;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩷ܺ᩸;->ۘ:Ll/۫ۤ᩸;
+
+    return-object v0
+.end method

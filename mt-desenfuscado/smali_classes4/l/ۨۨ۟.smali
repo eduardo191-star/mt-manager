@@ -1,0 +1,67 @@
+.class public Ll/ۨۨ۟;
+.super Ll/ᩳ۬۟;
+.source "G8VT"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ll/ᩳ۬۟;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ll/ܺ۟ۨ;Ll/ۘ᩹֨;)V
+    .registers 4
+
+    invoke-super {p0, p1, p2}, Ll/ᩳ۬۟;->֫(Ll/ܺ۟ۨ;Ll/ۘ᩹֨;)V
+
+    const-string p1, "edit_show_line_numbers"
+
+    invoke-virtual {p2, p1}, Ll/۬᩹֨;->֨(Ljava/lang/CharSequence;)Ll/ۛۛ֨;
+
+    move-result-object p1
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, v0}, Ll/ۛۛ֨;->᩵(Z)V
+
+    const-string p1, "edit_fixed_line_numbers"
+
+    invoke-virtual {p2, p1}, Ll/۬᩹֨;->֨(Ljava/lang/CharSequence;)Ll/ۛۛ֨;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v0}, Ll/ۛۛ֨;->᩵(Z)V
+
+    const-string p1, "edit_text_font_size"
+
+    invoke-virtual {p2, p1}, Ll/۬᩹֨;->֨(Ljava/lang/CharSequence;)Ll/ۛۛ֨;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v0}, Ll/ۛۛ֨;->᩵(Z)V
+
+    const-string p1, "diff_text_font_size"
+
+    invoke-virtual {p2, p1}, Ll/۬᩹֨;->֨(Ljava/lang/CharSequence;)Ll/ۛۛ֨;
+
+    move-result-object p1
+
+    const/4 p2, 0x1
+
+    invoke-virtual {p1, p2}, Ll/ۛۛ֨;->᩵(Z)V
+
+    return-void
+.end method
+
+.method public final ۗ()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "DiffPreferences"
+
+    return-object v0
+.end method

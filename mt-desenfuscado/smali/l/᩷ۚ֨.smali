@@ -1,0 +1,15 @@
+.class public final Ll/᩷ۚ֨;
+.super Ljava/lang/Object;
+.source "J8GM"
+
+
+# direct methods
+.method public static ֫(Landroid/view/SurfaceView;)V
+    .registers 2
+
+    const/4 v0, 0x2
+
+    invoke-virtual {p0, v0}, Landroid/view/SurfaceView;->setSurfaceLifecycle(I)V
+
+    return-void
+.end method

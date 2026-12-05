@@ -1,0 +1,35 @@
+.class public final Ll/ۛ֨;
+.super Ll/᩺֨;
+.source "25NL"
+
+
+# instance fields
+.field public final synthetic ᩵:Ll/᩹֨;
+
+
+# direct methods
+.method public constructor <init>(Ll/᩹֨;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ۛ֨;->᩵:Ll/᩹֨;
+
+    invoke-direct {p0}, Landroid/os/Binder;-><init>()V
+
+    sget-object p1, Ll/ۚ֨;->֨:Ljava/lang/String;
+
+    invoke-virtual {p0, p0, p1}, Landroid/os/Binder;->attachInterface(Landroid/os/IInterface;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(ILandroid/os/Bundle;)V
+    .registers 4
+
+    iget-object v0, p0, Ll/ۛ֨;->᩵:Ll/᩹֨;
+
+    invoke-virtual {v0, p1, p2}, Ll/᩹֨;->֫(ILandroid/os/Bundle;)V
+
+    return-void
+.end method

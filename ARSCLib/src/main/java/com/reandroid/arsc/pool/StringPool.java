@@ -28,6 +28,7 @@ import com.reandroid.json.JSONArray;
 import com.reandroid.json.JSONConvert;
 import com.reandroid.json.JSONObject;
 import com.reandroid.utils.CompareUtil;
+import com.reandroid.utils.InvisibleCharCodec;
 import com.reandroid.utils.NumbersUtil;
 import com.reandroid.utils.StringsUtil;
 import com.reandroid.utils.collection.CollectionUtil;
@@ -397,5 +398,23 @@ public abstract class StringPool<T extends StringItem> extends Chunk<StringPoolH
         for (T stringItem : stringPool) {
             getOrCreate(stringItem);
         }
+    }
+
+    /**
+     * Decodes / strips strings protected with invisible characters.
+     * Returns the number of changed strings.
+     */
+    public int decryptInvisibleStrings() {
+        int count = 0;
+        for (T item : this) {
+            InvisibleCharCodec.Result result = item.decodeInvisibleChars();
+            if (result != null) {
+                count++;
+            }
+        }
+        if (count != 0) {
+            refresh();
+        }
+        return count;
     }
 }

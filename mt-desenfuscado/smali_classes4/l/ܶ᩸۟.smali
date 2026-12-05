@@ -1,0 +1,2165 @@
+.class public final Ll/ܶ᩸۟;
+.super Ljava/lang/Object;
+.source "L6RY"
+
+# interfaces
+.implements Ljava/lang/AutoCloseable;
+
+
+# instance fields
+.field public ۗ:[B
+
+.field public ۘ:Ll/ۖ֫ۙ;
+
+.field public final ۠:Ljava/util/UUID;
+
+.field public final ۤ:I
+
+.field public final ۧ:J
+
+.field public ܺ:Ll/᩵᩸۟;
+
+.field public ܽ:Ll/᩸֫ۙ;
+
+.field public ᩳ:Ll/᩺ۡۙ;
+
+.field public ᩴ:Ll/ᩴۘ۟;
+
+.field public ᩶:Ll/ܺܰ۟;
+
+.field public final ᩷:J
+
+.field public ᩹:Ll/᩸ܰ۟;
+
+
+# direct methods
+.method public constructor <init>(Ll/᩸ܰ۟;Ll/ܺܰ۟;Ll/᩺ۡۙ;Ll/ۖ֫ۙ;Ll/᩸֫ۙ;JILjava/util/UUID;J[B)V
+    .registers 13
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܶ᩸۟;->᩹:Ll/᩸ܰ۟;
+
+    iput-object p2, p0, Ll/ܶ᩸۟;->᩶:Ll/ܺܰ۟;
+
+    iput-object p3, p0, Ll/ܶ᩸۟;->ᩳ:Ll/᩺ۡۙ;
+
+    iput-object p4, p0, Ll/ܶ᩸۟;->ۘ:Ll/ۖ֫ۙ;
+
+    iput-object p5, p0, Ll/ܶ᩸۟;->ܽ:Ll/᩸֫ۙ;
+
+    iput-object p12, p0, Ll/ܶ᩸۟;->ۗ:[B
+
+    iput-wide p6, p0, Ll/ܶ᩸۟;->᩷:J
+
+    iput p8, p0, Ll/ܶ᩸۟;->ۤ:I
+
+    iput-object p9, p0, Ll/ܶ᩸۟;->۠:Ljava/util/UUID;
+
+    iput-wide p10, p0, Ll/ܶ᩸۟;->ۧ:J
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Ll/᩸ܰ۟;Ll/᩺ۡۙ;Ll/ۖ֫ۙ;Ll/᩸֫ۙ;JI[B)V
+    .registers 22
+
+    const/4 v9, 0x0
+
+    const-wide/16 v10, -0x1
+
+    const/4 v2, 0x0
+
+    move-object v0, p0
+
+    move-object v1, p1
+
+    move-object v3, p2
+
+    move-object/from16 v4, p3
+
+    move-object/from16 v5, p4
+
+    move-wide/from16 v6, p5
+
+    move/from16 v8, p7
+
+    move-object/from16 v12, p8
+
+    invoke-direct/range {v0 .. v12}, Ll/ܶ᩸۟;-><init>(Ll/᩸ܰ۟;Ll/ܺܰ۟;Ll/᩺ۡۙ;Ll/ۖ֫ۙ;Ll/᩸֫ۙ;JILjava/util/UUID;J[B)V
+
+    return-void
+.end method
+
+.method public static ֫(Landroid/os/Bundle;)J
+    .registers 20
+
+    invoke-virtual/range {p0 .. p0}, Landroid/os/BaseBundle;->keySet()Ljava/util/Set;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    const-wide/16 v1, 0xc
+
+    move-wide v9, v1
+
+    :goto_b
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_6b
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/String;
+
+    if-eqz v1, :cond_63
+
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    int-to-long v3, v2
+
+    const-wide/16 v13, 0x2
+
+    const-wide/16 v7, 0x5
+
+    move-wide v5, v13
+
+    invoke-static/range {v3 .. v10}, Ll/ۨۜۢ;->֫(JJJJ)J
+
+    move-result-wide v17
+
+    move-object/from16 v2, p0
+
+    invoke-virtual {v2, v1}, Landroid/os/BaseBundle;->get(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    instance-of v3, v1, Ljava/lang/String;
+
+    const-wide/16 v15, 0x4
+
+    if-eqz v3, :cond_3f
+
+    check-cast v1, Ljava/lang/String;
+
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+
+    move-result v1
+
+    int-to-long v11, v1
+
+    invoke-static/range {v11 .. v18}, Ll/ۨۜۢ;->֫(JJJJ)J
+
+    move-result-wide v9
+
+    goto :goto_b
+
+    :cond_3f
+    instance-of v3, v1, Ljava/lang/Boolean;
+
+    if-eqz v3, :cond_46
+
+    const-wide/16 v3, 0x1
+
+    goto :goto_55
+
+    :cond_46
+    instance-of v3, v1, Ljava/lang/Integer;
+
+    if-eqz v3, :cond_4f
+
+    add-long v17, v17, v15
+
+    :goto_4c
+    move-wide/from16 v9, v17
+
+    goto :goto_b
+
+    :cond_4f
+    instance-of v3, v1, Ljava/lang/Long;
+
+    if-eqz v3, :cond_58
+
+    const-wide/16 v3, 0x8
+
+    :goto_55
+    add-long v17, v17, v3
+
+    goto :goto_4c
+
+    :cond_58
+    if-nez v1, :cond_5b
+
+    goto :goto_4c
+
+    :cond_5b
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Unsupported fragment config value"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_63
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Invalid fragment config key"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_6b
+    return-wide v9
+.end method
+
+.method public static ֫(Ll/ۖܿۡ;)Ll/۟᩸۟;
+    .registers 8
+
+    invoke-virtual {p0}, Ll/ۖܿۡ;->available()J
+
+    move-result-wide v0
+
+    const-wide/16 v2, 0x8
+
+    cmp-long v4, v0, v2
+
+    if-ltz v4, :cond_32
+
+    invoke-virtual {p0}, Ll/ۖܿۡ;->readInt()I
+
+    move-result v0
+
+    if-ltz v0, :cond_2a
+
+    int-to-long v1, v0
+
+    invoke-virtual {p0}, Ll/ۖܿۡ;->available()J
+
+    move-result-wide v3
+
+    const-wide/16 v5, 0x4
+
+    sub-long/2addr v3, v5
+
+    cmp-long v5, v1, v3
+
+    if-gtz v5, :cond_2a
+
+    new-instance v1, Ll/۟᩸۟;
+
+    invoke-virtual {p0}, Ll/ۖܿۡ;->getPosition()J
+
+    move-result-wide v2
+
+    long-to-int v3, v2
+
+    invoke-direct {v1, v3, v0}, Ll/۟᩸۟;-><init>(II)V
+
+    invoke-virtual {p0, v0}, Ll/ۖܿۡ;->skipBytes(I)V
+
+    return-object v1
+
+    :cond_2a
+    new-instance p0, Ljava/io/IOException;
+
+    const-string v0, "Invalid fragment recovery field length"
+
+    invoke-direct {p0, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_32
+    new-instance p0, Ljava/io/IOException;
+
+    const-string v0, "Missing fragment recovery field"
+
+    invoke-direct {p0, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method private ֫(Ll/ᩳᩴ۟;Landroid/os/Bundle;Ll/۟ۗ۟;Ll/᩺ۡۙ;)Ll/ۡ᩸۟;
+    .registers 16
+
+    iget-object v0, p0, Ll/ܶ᩸۟;->ܺ:Ll/᩵᩸۟;
+
+    invoke-static {v0}, Ll/᩵᩸۟;->֫(Ll/᩵᩸۟;)[B
+
+    move-result-object v5
+
+    iget-object v0, p0, Ll/ܶ᩸۟;->ܺ:Ll/᩵᩸۟;
+
+    invoke-static {v0}, Ll/᩵᩸۟;->֫(Ll/᩵᩸۟;)[B
+
+    move-result-object v0
+
+    array-length v6, v0
+
+    iget-object v7, p0, Ll/ܶ᩸۟;->ۗ:[B
+
+    iget-object v9, p0, Ll/ܶ᩸۟;->ܺ:Ll/᩵᩸۟;
+
+    iget-object v10, p0, Ll/ܶ᩸۟;->ܽ:Ll/᩸֫ۙ;
+
+    const/high16 v8, 0x800000
+
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move-object v3, p3
+
+    move-object v4, p4
+
+    invoke-static/range {v1 .. v10}, Ll/ܶ᩸۟;->֫(Ll/ᩳᩴ۟;Landroid/os/Bundle;Ll/۟ۗ۟;Ll/᩺ۡۙ;[BI[BILl/᩵᩸۟;Ll/᩸֫ۙ;)Ll/ۡ᩸۟;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public static ֫(Ll/ᩳᩴ۟;Landroid/os/Bundle;Ll/۟ۗ۟;Ll/᩺ۡۙ;[BI[BIIILl/ᩴۘ۟;Ll/᩵᩸۟;Ll/᩸֫ۙ;)Ll/ۡ᩸۟;
+    .registers 27
+
+    move-object/from16 v0, p2
+
+    move/from16 v1, p5
+
+    move-object/from16 v2, p6
+
+    move/from16 v3, p7
+
+    move/from16 v4, p8
+
+    move-object v5, p1
+
+    invoke-static {v3, p1}, Ll/᩸ܰ۟;->֫(ILandroid/os/Bundle;)Ll/᩸ܰ۟;
+
+    move-result-object v5
+
+    invoke-virtual {v5, v3}, Ll/᩸ܰ۟;->֫(I)[B
+
+    move-result-object v3
+
+    new-instance v6, Ll/ۚܿۡ;
+
+    invoke-direct {v6, v4}, Ll/ۚܿۡ;-><init>(I)V
+
+    const v7, 0x32465345
+
+    invoke-virtual {v6, v7}, Ll/ۚܿۡ;->writeInt(I)V
+
+    const/4 v7, 0x1
+
+    invoke-virtual {v6, v7}, Ll/ۚܿۡ;->writeInt(I)V
+
+    invoke-virtual {v6, v4}, Ll/ۚܿۡ;->writeInt(I)V
+
+    invoke-virtual {p0}, Ll/ᩳᩴ۟;->ܶ()J
+
+    move-result-wide v8
+
+    invoke-virtual {v6, v8, v9}, Ll/ۚܿۡ;->֨(J)V
+
+    invoke-virtual {p0}, Ll/᩷ᩴ۟;->length()I
+
+    move-result v8
+
+    invoke-virtual {v6, v8}, Ll/ۚܿۡ;->writeInt(I)V
+
+    invoke-virtual {v6, v3}, Ll/ۚܿۡ;->֨([B)V
+
+    move/from16 v3, p9
+
+    invoke-virtual {v6, v3}, Ll/ۚܿۡ;->writeInt(I)V
+
+    const/4 v3, 0x0
+
+    if-eqz v0, :cond_3f
+
+    goto :goto_40
+
+    :cond_3f
+    const/4 v7, 0x0
+
+    :goto_40
+    invoke-virtual {v6, v7}, Ll/ۚܿۡ;->֫(Z)V
+
+    if-eqz v0, :cond_48
+
+    invoke-virtual {v0, v6}, Ll/۟ۗ۟;->֫(Ll/ۚܿۡ;)V
+
+    :cond_48
+    invoke-virtual/range {p3 .. p3}, Ll/᩺ۡۙ;->֫()J
+
+    move-result-wide v7
+
+    long-to-int v0, v7
+
+    invoke-virtual {v6, v0}, Ll/ۚܿۡ;->writeInt(I)V
+
+    move-object/from16 v7, p3
+
+    invoke-virtual {v7, v6}, Ll/᩺ۡۙ;->֫(Ll/ۚܿۡ;)V
+
+    invoke-virtual {v6, v1}, Ll/ۚܿۡ;->writeInt(I)V
+
+    new-instance v8, Ll/۟᩸۟;
+
+    invoke-virtual {v6}, Ll/ۚܿۡ;->size()I
+
+    move-result v0
+
+    invoke-direct {v8, v0, v1}, Ll/۟᩸۟;-><init>(II)V
+
+    move-object/from16 v0, p4
+
+    invoke-virtual {v6, v0, v3, v1}, Ll/ۚܿۡ;->write([BII)V
+
+    array-length v0, v2
+
+    invoke-virtual {v6, v0}, Ll/ۚܿۡ;->writeInt(I)V
+
+    new-instance v9, Ll/۟᩸۟;
+
+    invoke-virtual {v6}, Ll/ۚܿۡ;->size()I
+
+    move-result v0
+
+    array-length v1, v2
+
+    invoke-direct {v9, v0, v1}, Ll/۟᩸۟;-><init>(II)V
+
+    array-length v0, v2
+
+    invoke-virtual {v6, v2, v3, v0}, Ll/ۚܿۡ;->write([BII)V
+
+    invoke-virtual {v6}, Ll/ۚܿۡ;->size()I
+
+    move-result v0
+
+    add-int/lit8 v1, v4, -0x4
+
+    if-ne v0, v1, :cond_b8
+
+    invoke-virtual {v6}, Ll/ۚܿۡ;->֨()[B
+
+    move-result-object v0
+
+    invoke-virtual {v6}, Ll/ۚܿۡ;->size()I
+
+    move-result v1
+
+    new-instance v2, Ljava/util/zip/CRC32;
+
+    invoke-direct {v2}, Ljava/util/zip/CRC32;-><init>()V
+
+    invoke-virtual {v2, v0, v3, v1}, Ljava/util/zip/CRC32;->update([BII)V
+
+    invoke-virtual {v2}, Ljava/util/zip/CRC32;->getValue()J
+
+    move-result-wide v0
+
+    long-to-int v1, v0
+
+    invoke-virtual {v6, v1}, Ll/ۚܿۡ;->writeInt(I)V
+
+    new-instance v12, Ll/ۡ᩸۟;
+
+    invoke-virtual {v6}, Ll/ۚܿۡ;->ܶ()[B
+
+    move-result-object v1
+
+    invoke-virtual {p0}, Ll/ᩳᩴ۟;->ܶ()J
+
+    move-result-wide v10
+
+    invoke-virtual {p0}, Ll/᩷ᩴ۟;->length()I
+
+    move-result v13
+
+    move-object v0, v12
+
+    move-object/from16 v2, p10
+
+    move-object/from16 v3, p11
+
+    move-object v4, v5
+
+    move-object/from16 v5, p3
+
+    move-object/from16 v6, p12
+
+    move-object v7, v8
+
+    move-object v8, v9
+
+    move-wide v9, v10
+
+    move v11, v13
+
+    invoke-direct/range {v0 .. v11}, Ll/ۡ᩸۟;-><init>([BLl/ᩴۘ۟;Ll/᩵᩸۟;Ll/᩸ܰ۟;Ll/᩺ۡۙ;Ll/᩸֫ۙ;Ll/۟᩸۟;Ll/۟᩸۟;JI)V
+
+    return-object v12
+
+    :cond_b8
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    const-string v1, "Fragment state changed while being captured"
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public static ֫(Ll/ᩳᩴ۟;Landroid/os/Bundle;Ll/۟ۗ۟;Ll/᩺ۡۙ;[BI[BILl/᩵᩸۟;Ll/᩸֫ۙ;)Ll/ۡ᩸۟;
+    .registers 33
+
+    move-object/from16 v0, p0
+
+    move-object/from16 v3, p2
+
+    move/from16 v6, p5
+
+    move-object/from16 v7, p6
+
+    move/from16 v8, p7
+
+    invoke-static/range {p1 .. p1}, Ll/ܶ᩸۟;->֫(Landroid/os/Bundle;)J
+
+    move-result-wide v1
+
+    if-nez v3, :cond_12
+
+    const/4 v4, 0x0
+
+    goto :goto_16
+
+    :cond_12
+    invoke-virtual {v3, v8}, Ll/۟ۗ۟;->֫(I)I
+
+    move-result v4
+
+    :goto_16
+    int-to-long v4, v4
+
+    const-wide/16 v9, 0x1
+
+    add-long/2addr v4, v9
+
+    const-wide/16 v9, 0x30
+
+    add-long/2addr v9, v1
+
+    add-long/2addr v9, v4
+
+    invoke-virtual/range {p3 .. p3}, Ll/᩺ۡۙ;->֫()J
+
+    move-result-wide v11
+
+    add-long/2addr v11, v9
+
+    int-to-long v9, v6
+
+    add-long/2addr v11, v9
+
+    array-length v13, v7
+
+    int-to-long v13, v13
+
+    add-long/2addr v11, v13
+
+    const/16 v13, 0x30
+
+    if-lt v8, v13, :cond_e4
+
+    int-to-long v13, v8
+
+    cmp-long v15, v11, v13
+
+    if-gtz v15, :cond_e4
+
+    const-wide/32 v13, 0x7ffffff7
+
+    cmp-long v15, v11, v13
+
+    if-gtz v15, :cond_e4
+
+    const/4 v13, 0x0
+
+    move-object/from16 v14, p4
+
+    invoke-static {v13, v14, v6, v8}, Ll/ۖ֫ۙ;->֨(I[BII)I
+
+    move-result v13
+
+    const-wide/16 v15, 0x14
+
+    sub-long v9, v11, v9
+
+    mul-long v9, v9, v15
+
+    add-long v19, v9, v11
+
+    int-to-long v9, v13
+
+    const-wide/32 v21, 0x10000
+
+    const-wide/16 v17, 0x4
+
+    move-wide v15, v9
+
+    invoke-static/range {v15 .. v22}, Ll/ۨۜۢ;->֫(JJJJ)J
+
+    move-result-wide v9
+
+    invoke-virtual/range {p0 .. p0}, Ll/᩷ᩴ۟;->᩵()Ll/֨᩶۟;
+
+    move-result-object v13
+
+    iget-object v13, v13, Ll/֨᩶۟;->۟:Ll/ۘۘ۟;
+
+    if-nez v13, :cond_60
+
+    const-wide v15, 0x7fffffffffffffffL
+
+    goto :goto_66
+
+    :cond_60
+    iget-object v13, v13, Ll/ۘۘ۟;->᩶:Ll/᩶ۘ۟;
+
+    invoke-virtual {v13}, Ll/᩶ۘ۟;->ۡ()J
+
+    move-result-wide v15
+
+    :goto_66
+    cmp-long v13, v9, v15
+
+    if-gtz v13, :cond_dc
+
+    add-long v9, v11, v1
+
+    invoke-virtual/range {p1 .. p1}, Landroid/os/BaseBundle;->size()I
+
+    move-result v13
+
+    int-to-long v13, v13
+
+    const-wide/16 v15, 0x80
+
+    mul-long v13, v13, v15
+
+    add-long/2addr v13, v9
+
+    invoke-virtual/range {p3 .. p3}, Ll/᩺ۡۙ;->֫()J
+
+    move-result-wide v9
+
+    add-long/2addr v9, v13
+
+    const-wide/16 v13, 0x2000
+
+    add-long/2addr v9, v13
+
+    invoke-virtual {v0, v9, v10}, Ll/ᩳᩴ۟;->֨(J)Ll/ᩴۘ۟;
+
+    move-result-object v17
+
+    if-nez p8, :cond_86
+
+    move v9, v6
+
+    goto :goto_87
+
+    :cond_86
+    const/4 v9, 0x0
+
+    :goto_87
+    int-to-long v9, v9
+
+    add-long/2addr v9, v11
+
+    const-wide/16 v18, 0x2
+
+    mul-long v1, v1, v18
+
+    add-long/2addr v1, v9
+
+    :try_start_8e
+    invoke-virtual/range {p1 .. p1}, Landroid/os/BaseBundle;->size()I
+
+    move-result v9
+
+    int-to-long v9, v9
+
+    mul-long v9, v9, v15
+
+    add-long/2addr v9, v1
+
+    array-length v1, v7
+
+    int-to-long v1, v1
+
+    add-long/2addr v9, v1
+
+    add-long/2addr v9, v13
+
+    invoke-virtual {v0, v9, v10}, Ll/ᩳᩴ۟;->֨(J)Ll/ᩴۘ۟;
+
+    move-result-object v14
+    :try_end_9e
+    .catchall {:try_start_8e .. :try_end_9e} :catchall_d2
+
+    long-to-int v9, v11
+
+    long-to-int v10, v4
+
+    move-object/from16 v1, p0
+
+    move-object/from16 v2, p1
+
+    move-object/from16 v3, p2
+
+    move-object/from16 v4, p3
+
+    move-object/from16 v5, p4
+
+    move/from16 v6, p5
+
+    move-object/from16 v7, p6
+
+    move/from16 v8, p7
+
+    move-object/from16 v11, v17
+
+    move-object/from16 v12, p8
+
+    move-object/from16 v13, p9
+
+    :try_start_b6
+    invoke-static/range {v1 .. v13}, Ll/ܶ᩸۟;->֫(Ll/ᩳᩴ۟;Landroid/os/Bundle;Ll/۟ۗ۟;Ll/᩺ۡۙ;[BI[BIIILl/ᩴۘ۟;Ll/᩵᩸۟;Ll/᩸֫ۙ;)Ll/ۡ᩸۟;
+
+    move-result-object v0
+    :try_end_ba
+    .catchall {:try_start_b6 .. :try_end_ba} :catchall_c4
+
+    if-eqz v14, :cond_c3
+
+    :try_start_bc
+    invoke-virtual {v14}, Ll/ᩴۘ۟;->close()V
+    :try_end_bf
+    .catchall {:try_start_bc .. :try_end_bf} :catchall_c0
+
+    return-object v0
+
+    :catchall_c0
+    move-exception v0
+
+    const/4 v1, 0x1
+
+    goto :goto_d4
+
+    :cond_c3
+    return-object v0
+
+    :catchall_c4
+    move-exception v0
+
+    move-object v1, v0
+
+    if-eqz v14, :cond_d1
+
+    :try_start_c8
+    invoke-virtual {v14}, Ll/ᩴۘ۟;->close()V
+    :try_end_cb
+    .catchall {:try_start_c8 .. :try_end_cb} :catchall_cc
+
+    goto :goto_d1
+
+    :catchall_cc
+    move-exception v0
+
+    move-object v2, v0
+
+    :try_start_ce
+    invoke-virtual {v1, v2}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :cond_d1
+    :goto_d1
+    throw v1
+    :try_end_d2
+    .catchall {:try_start_ce .. :try_end_d2} :catchall_d2
+
+    :catchall_d2
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :goto_d4
+    if-nez v1, :cond_db
+
+    if-eqz v17, :cond_db
+
+    invoke-virtual/range {v17 .. v17}, Ll/ᩴۘ۟;->close()V
+
+    :cond_db
+    throw v0
+
+    :cond_dc
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Fragment state exceeds recovery workspace budget"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_e4
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Fragment state exceeds recovery limit"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public static ֫(Ll/ᩳᩴ۟;Landroid/os/Bundle;Ll/۟ۗ۟;Ll/᩺ۡۙ;[B[BI)Ll/ۡ᩸۟;
+    .registers 17
+
+    move-object v4, p4
+
+    array-length v5, v4
+
+    const/4 v8, 0x0
+
+    const/4 v9, 0x0
+
+    move-object v0, p0
+
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move-object v3, p3
+
+    move-object v6, p5
+
+    move/from16 v7, p6
+
+    invoke-static/range {v0 .. v9}, Ll/ܶ᩸۟;->֫(Ll/ᩳᩴ۟;Landroid/os/Bundle;Ll/۟ۗ۟;Ll/᩺ۡۙ;[BI[BILl/᩵᩸۟;Ll/᩸֫ۙ;)Ll/ۡ᩸۟;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method private ֫(Ljava/util/UUID;J)Ll/ܶ᩸۟;
+    .registers 19
+
+    move-object v0, p0
+
+    new-instance v14, Ll/ܶ᩸۟;
+
+    iget-object v2, v0, Ll/ܶ᩸۟;->᩹:Ll/᩸ܰ۟;
+
+    iget-object v3, v0, Ll/ܶ᩸۟;->᩶:Ll/ܺܰ۟;
+
+    iget-object v4, v0, Ll/ܶ᩸۟;->ᩳ:Ll/᩺ۡۙ;
+
+    iget-object v5, v0, Ll/ܶ᩸۟;->ۘ:Ll/ۖ֫ۙ;
+
+    iget-object v6, v0, Ll/ܶ᩸۟;->ܽ:Ll/᩸֫ۙ;
+
+    iget v9, v0, Ll/ܶ᩸۟;->ۤ:I
+
+    iget-object v13, v0, Ll/ܶ᩸۟;->ۗ:[B
+
+    iget-wide v7, v0, Ll/ܶ᩸۟;->᩷:J
+
+    move-object v1, v14
+
+    move-object/from16 v10, p1
+
+    move-wide/from16 v11, p2
+
+    invoke-direct/range {v1 .. v13}, Ll/ܶ᩸۟;-><init>(Ll/᩸ܰ۟;Ll/ܺܰ۟;Ll/᩺ۡۙ;Ll/ۖ֫ۙ;Ll/᩸֫ۙ;JILjava/util/UUID;J[B)V
+
+    iget-object v1, v0, Ll/ܶ᩸۟;->ᩴ:Ll/ᩴۘ۟;
+
+    iput-object v1, v14, Ll/ܶ᩸۟;->ᩴ:Ll/ᩴۘ۟;
+
+    iget-object v1, v0, Ll/ܶ᩸۟;->ܺ:Ll/᩵᩸۟;
+
+    iput-object v1, v14, Ll/ܶ᩸۟;->ܺ:Ll/᩵᩸۟;
+
+    const/4 v1, 0x0
+
+    iput-object v1, v0, Ll/ܶ᩸۟;->ᩴ:Ll/ᩴۘ۟;
+
+    iput-object v1, v0, Ll/ܶ᩸۟;->ܺ:Ll/᩵᩸۟;
+
+    iput-object v1, v0, Ll/ܶ᩸۟;->᩹:Ll/᩸ܰ۟;
+
+    iput-object v1, v0, Ll/ܶ᩸۟;->᩶:Ll/ܺܰ۟;
+
+    iput-object v1, v0, Ll/ܶ᩸۟;->ᩳ:Ll/᩺ۡۙ;
+
+    iput-object v1, v0, Ll/ܶ᩸۟;->ۘ:Ll/ۖ֫ۙ;
+
+    iput-object v1, v0, Ll/ܶ᩸۟;->ܽ:Ll/᩸֫ۙ;
+
+    iput-object v1, v0, Ll/ܶ᩸۟;->ۗ:[B
+
+    return-object v14
+.end method
+
+.method public static ֫(Ll/֨᩸۟;ILl/ᩳᩴ۟;)Ll/ܶ᩸۟;
+    .registers 37
+
+    move/from16 v0, p1
+
+    move-object/from16 v1, p2
+
+    invoke-virtual/range {p0 .. p0}, Ll/֨᩸۟;->֫()[B
+
+    move-result-object v2
+
+    if-ltz v0, :cond_14a
+
+    array-length v3, v2
+
+    if-gt v3, v0, :cond_14a
+
+    array-length v3, v2
+
+    const/16 v4, 0x30
+
+    if-lt v3, v4, :cond_14a
+
+    new-instance v3, Ll/ۖܿۡ;
+
+    invoke-direct {v3, v2}, Ll/ۖܿۡ;-><init>([B)V
+
+    array-length v4, v2
+
+    add-int/lit8 v4, v4, -0x4
+
+    int-to-long v4, v4
+
+    invoke-virtual {v3, v4, v5}, Ll/ۖܿۡ;->seek(J)V
+
+    invoke-virtual {v3}, Ll/ۖܿۡ;->readInt()I
+
+    move-result v4
+
+    array-length v5, v2
+
+    add-int/lit8 v5, v5, -0x4
+
+    new-instance v6, Ljava/util/zip/CRC32;
+
+    invoke-direct {v6}, Ljava/util/zip/CRC32;-><init>()V
+
+    const/4 v7, 0x0
+
+    invoke-virtual {v6, v2, v7, v5}, Ljava/util/zip/CRC32;->update([BII)V
+
+    invoke-virtual {v6}, Ljava/util/zip/CRC32;->getValue()J
+
+    move-result-wide v5
+
+    long-to-int v6, v5
+
+    if-ne v4, v6, :cond_142
+
+    const-wide/16 v4, 0x0
+
+    invoke-virtual {v3, v4, v5}, Ll/ۖܿۡ;->seek(J)V
+
+    invoke-virtual {v3}, Ll/ۖܿۡ;->readInt()I
+
+    move-result v4
+
+    const v5, 0x32465345
+
+    if-ne v4, v5, :cond_13a
+
+    invoke-virtual {v3}, Ll/ۖܿۡ;->readInt()I
+
+    move-result v4
+
+    const/4 v5, 0x1
+
+    if-ne v4, v5, :cond_13a
+
+    invoke-virtual {v3}, Ll/ۖܿۡ;->readInt()I
+
+    move-result v4
+
+    array-length v5, v2
+
+    if-ne v4, v5, :cond_13a
+
+    invoke-virtual {v3}, Ll/ۖܿۡ;->readLong()J
+
+    move-result-wide v4
+
+    invoke-virtual {v3}, Ll/ۖܿۡ;->readInt()I
+
+    move-result v6
+
+    invoke-virtual/range {p2 .. p2}, Ll/ᩳᩴ۟;->ܶ()J
+
+    move-result-wide v7
+
+    cmp-long v9, v4, v7
+
+    if-nez v9, :cond_132
+
+    invoke-virtual/range {p2 .. p2}, Ll/᩷ᩴ۟;->length()I
+
+    move-result v4
+
+    if-ne v6, v4, :cond_132
+
+    invoke-static {v3}, Ll/ܶ᩸۟;->֫(Ll/ۖܿۡ;)Ll/۟᩸۟;
+
+    move-result-object v4
+
+    iget v5, v4, Ll/۟᩸۟;->֫:I
+
+    invoke-static {v3}, Ll/ܶ᩸۟;->֫(Ll/ۖܿۡ;)Ll/۟᩸۟;
+
+    move-result-object v6
+
+    iget v7, v6, Ll/۟᩸۟;->֫:I
+
+    invoke-static {v3}, Ll/ܶ᩸۟;->֫(Ll/ۖܿۡ;)Ll/۟᩸۟;
+
+    move-result-object v8
+
+    invoke-static {v3}, Ll/ܶ᩸۟;->֫(Ll/ۖܿۡ;)Ll/۟᩸۟;
+
+    move-result-object v9
+
+    invoke-static {v3}, Ll/ܶ᩸۟;->֫(Ll/ۖܿۡ;)Ll/۟᩸۟;
+
+    move-result-object v10
+
+    iget v11, v10, Ll/۟᩸۟;->֨:I
+
+    iget v10, v10, Ll/۟᩸۟;->֫:I
+
+    invoke-virtual {v3}, Ll/ۖܿۡ;->available()J
+
+    move-result-wide v12
+
+    const-wide/16 v14, 0x4
+
+    cmp-long v3, v12, v14
+
+    if-nez v3, :cond_12a
+
+    array-length v3, v2
+
+    iget v12, v9, Ll/۟᩸۟;->֫:I
+
+    sub-int/2addr v3, v12
+
+    int-to-long v12, v3
+
+    const-wide/16 v16, 0x10
+
+    mul-long v16, v16, v12
+
+    const-wide/16 v18, 0x400
+
+    move/from16 v20, v10
+
+    move v3, v11
+
+    add-long v10, v16, v18
+
+    invoke-virtual {v1, v10, v11}, Ll/ᩳᩴ۟;->֨(J)Ll/ᩴۘ۟;
+
+    move-result-object v10
+
+    mul-long v12, v12, v14
+
+    const-wide/16 v14, 0x2000
+
+    add-long/2addr v12, v14
+
+    const/4 v11, 0x0
+
+    :try_start_a7
+    invoke-virtual {v1, v12, v13}, Ll/ᩳᩴ۟;->֨(J)Ll/ᩴۘ۟;
+
+    move-result-object v12
+    :try_end_ab
+    .catchall {:try_start_a7 .. :try_end_ab} :catchall_11b
+
+    move-object/from16 v13, p0
+
+    :try_start_ad
+    invoke-static {v13, v9, v0, v1}, Ll/᩵᩸۟;->֫(Ll/֨᩸۟;Ll/۟᩸۟;ILl/ᩳᩴ۟;)Ll/᩵᩸۟;
+
+    move-result-object v11
+
+    invoke-static {v11}, Ll/᩵᩸۟;->֨(Ll/᩵᩸۟;)Ll/ۖ֫ۙ;
+
+    move-result-object v25
+
+    new-instance v9, Ll/ܶ᩸۟;
+
+    new-instance v13, Ljava/io/ByteArrayInputStream;
+
+    iget v4, v4, Ll/۟᩸۟;->֨:I
+
+    invoke-direct {v13, v2, v4, v5}, Ljava/io/ByteArrayInputStream;-><init>([BII)V
+
+    int-to-long v4, v5
+
+    invoke-static {v0, v4, v5, v13}, Ll/᩸ܰ۟;->֫(IJLjava/io/InputStream;)Ll/᩸ܰ۟;
+
+    move-result-object v22
+
+    new-instance v4, Ljava/io/ByteArrayInputStream;
+
+    iget v5, v6, Ll/۟᩸۟;->֨:I
+
+    invoke-direct {v4, v2, v5, v7}, Ljava/io/ByteArrayInputStream;-><init>([BII)V
+
+    int-to-long v5, v7
+
+    invoke-static {v0, v5, v6, v4}, Ll/ܺܰ۟;->֫(IJLjava/io/InputStream;)Ll/ܺܰ۟;
+
+    move-result-object v23
+
+    iget v4, v8, Ll/۟᩸۟;->֨:I
+
+    iget v5, v8, Ll/۟᩸۟;->֫:I
+
+    add-int/2addr v5, v4
+
+    invoke-static {v2, v4, v5}, Ljava/util/Arrays;->copyOfRange([BII)[B
+
+    move-result-object v4
+
+    invoke-static {v0, v4}, Ll/᩺ۡۙ;->֫(I[B)Ll/᩺ۡۙ;
+
+    move-result-object v24
+
+    new-instance v4, Ljava/io/ByteArrayInputStream;
+
+    move/from16 v5, v20
+
+    invoke-direct {v4, v2, v3, v5}, Ljava/io/ByteArrayInputStream;-><init>([BII)V
+
+    int-to-long v6, v5
+
+    invoke-static {v4, v6, v7, v0}, Ll/᩸֫ۙ;->֫(Ljava/io/ByteArrayInputStream;JI)Ll/᩸֫ۙ;
+
+    move-result-object v26
+
+    invoke-virtual/range {p2 .. p2}, Ll/ᩳᩴ۟;->ܶ()J
+
+    move-result-wide v27
+
+    invoke-virtual/range {p2 .. p2}, Ll/᩷ᩴ۟;->length()I
+
+    move-result v29
+
+    add-int v0, v5, v3
+
+    invoke-static {v2, v3, v0}, Ljava/util/Arrays;->copyOfRange([BII)[B
+
+    move-result-object v33
+
+    const/16 v30, 0x0
+
+    const-wide/16 v31, -0x1
+
+    move-object/from16 v21, v9
+
+    invoke-direct/range {v21 .. v33}, Ll/ܶ᩸۟;-><init>(Ll/᩸ܰ۟;Ll/ܺܰ۟;Ll/᩺ۡۙ;Ll/ۖ֫ۙ;Ll/᩸֫ۙ;JILjava/util/UUID;J[B)V
+
+    iput-object v10, v9, Ll/ܶ᩸۟;->ᩴ:Ll/ᩴۘ۟;
+
+    iput-object v11, v9, Ll/ܶ᩸۟;->ܺ:Ll/᩵᩸۟;
+    :try_end_103
+    .catchall {:try_start_ad .. :try_end_103} :catchall_10d
+
+    if-eqz v12, :cond_10c
+
+    :try_start_105
+    invoke-virtual {v12}, Ll/ᩴۘ۟;->close()V
+    :try_end_108
+    .catchall {:try_start_105 .. :try_end_108} :catchall_109
+
+    return-object v9
+
+    :catchall_109
+    move-exception v0
+
+    const/4 v1, 0x1
+
+    goto :goto_11d
+
+    :cond_10c
+    return-object v9
+
+    :catchall_10d
+    move-exception v0
+
+    move-object v1, v0
+
+    if-eqz v12, :cond_11a
+
+    :try_start_111
+    invoke-virtual {v12}, Ll/ᩴۘ۟;->close()V
+    :try_end_114
+    .catchall {:try_start_111 .. :try_end_114} :catchall_115
+
+    goto :goto_11a
+
+    :catchall_115
+    move-exception v0
+
+    move-object v2, v0
+
+    :try_start_117
+    invoke-virtual {v1, v2}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :cond_11a
+    :goto_11a
+    throw v1
+    :try_end_11b
+    .catchall {:try_start_117 .. :try_end_11b} :catchall_11b
+
+    :catchall_11b
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :goto_11d
+    if-nez v1, :cond_129
+
+    if-eqz v11, :cond_124
+
+    invoke-virtual {v11}, Ll/᩵᩸۟;->close()V
+
+    :cond_124
+    if-eqz v10, :cond_129
+
+    invoke-virtual {v10}, Ll/ᩴۘ۟;->close()V
+
+    :cond_129
+    throw v0
+
+    :cond_12a
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Trailing fragment recovery state fields"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_132
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Fragment state belongs to another text revision"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_13a
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Unsupported fragment recovery state"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_142
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Invalid fragment recovery state checksum"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_14a
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Invalid fragment recovery state length"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public static ֫(Ll/ۢۘ۟;Ll/ۜܳ᩻;Ll/᩶ۘ۟;I)Ll/ܶ᩸۟;
+    .registers 16
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    invoke-virtual {p0}, Ll/ۢۘ۟;->᩵()Ljava/util/UUID;
+
+    move-result-object v7
+
+    invoke-virtual {p0}, Ll/ۢۘ۟;->ۡ()J
+
+    move-result-wide v8
+    :try_end_a
+    .catchall {:try_start_2 .. :try_end_a} :catchall_95
+
+    :try_start_a
+    invoke-virtual {p0}, Ll/ۢۘ۟;->֫()[B
+
+    move-result-object v1
+
+    invoke-static {v7, v1}, Ll/ۨۡۙ;->֫(Ljava/util/UUID;[B)Ll/֫ۧ۟;
+
+    move-result-object v1
+    :try_end_12
+    .catch Ljava/lang/IllegalStateException; {:try_start_a .. :try_end_12} :catch_8c
+    .catchall {:try_start_a .. :try_end_12} :catchall_95
+
+    if-eqz v1, :cond_84
+
+    :try_start_14
+    invoke-virtual {v1}, Ll/֫ۧ۟;->֨()J
+
+    move-result-wide v2
+
+    int-to-long v4, p3
+
+    cmp-long v6, v2, v4
+
+    if-gtz v6, :cond_7c
+
+    invoke-virtual {p0}, Ll/ۢۘ۟;->ܶ()Ll/ᩳᩴ۟;
+
+    move-result-object p0
+
+    monitor-exit v0
+    :try_end_22
+    .catchall {:try_start_14 .. :try_end_22} :catchall_95
+
+    :try_start_22
+    invoke-virtual {v1}, Ll/֫ۧ۟;->֨()J
+
+    move-result-wide v2
+
+    long-to-int v0, v2
+
+    invoke-virtual {v1}, Ll/֫ۧ۟;->֨()J
+
+    move-result-wide v2
+
+    const-wide/16 v10, 0x20
+
+    add-long/2addr v2, v10
+
+    invoke-virtual {p2, v2, v3}, Ll/᩶ۘ۟;->֫(J)Ll/ᩴۘ۟;
+
+    move-result-object v2
+    :try_end_32
+    .catchall {:try_start_22 .. :try_end_32} :catchall_72
+
+    :try_start_32
+    new-instance v10, Ll/֨᩸۟;
+
+    new-array v0, v0, [B
+
+    invoke-direct {v10, v0, v2}, Ll/֨᩸۟;-><init>([BLl/ᩴۘ۟;)V
+    :try_end_39
+    .catch Ljava/lang/RuntimeException; {:try_start_32 .. :try_end_39} :catch_6d
+    .catch Ljava/lang/Error; {:try_start_32 .. :try_end_39} :catch_6b
+    .catchall {:try_start_32 .. :try_end_39} :catchall_72
+
+    :try_start_39
+    invoke-virtual {v10}, Ll/֨᩸۟;->֫()[B
+
+    move-result-object v6
+
+    move-object v0, v1
+
+    move-object v1, p1
+
+    move-object v2, v7
+
+    move-wide v3, v4
+
+    move-object v5, p2
+
+    invoke-virtual/range {v0 .. v6}, Ll/֫ۧ۟;->֫(Ll/ۜܳ᩻;Ljava/util/UUID;JLl/᩶ۘ۟;[B)V
+
+    invoke-static {v10, p3, p0}, Ll/ܶ᩸۟;->֫(Ll/֨᩸۟;ILl/ᩳᩴ۟;)Ll/ܶ᩸۟;
+
+    move-result-object p1
+    :try_end_49
+    .catchall {:try_start_39 .. :try_end_49} :catchall_61
+
+    :try_start_49
+    invoke-direct {p1, v7, v8, v9}, Ll/ܶ᩸۟;->֫(Ljava/util/UUID;J)Ll/ܶ᩸۟;
+
+    move-result-object p2
+    :try_end_4d
+    .catchall {:try_start_49 .. :try_end_4d} :catchall_57
+
+    :try_start_4d
+    invoke-virtual {p1}, Ll/ܶ᩸۟;->close()V
+    :try_end_50
+    .catchall {:try_start_4d .. :try_end_50} :catchall_61
+
+    :try_start_50
+    invoke-virtual {v10}, Ll/֨᩸۟;->close()V
+    :try_end_53
+    .catchall {:try_start_50 .. :try_end_53} :catchall_72
+
+    invoke-virtual {p0}, Ll/᩷ᩴ۟;->close()V
+
+    return-object p2
+
+    :catchall_57
+    move-exception p2
+
+    :try_start_58
+    invoke-virtual {p1}, Ll/ܶ᩸۟;->close()V
+    :try_end_5b
+    .catchall {:try_start_58 .. :try_end_5b} :catchall_5c
+
+    goto :goto_60
+
+    :catchall_5c
+    move-exception p1
+
+    :try_start_5d
+    invoke-virtual {p2, p1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_60
+    throw p2
+    :try_end_61
+    .catchall {:try_start_5d .. :try_end_61} :catchall_61
+
+    :catchall_61
+    move-exception p1
+
+    :try_start_62
+    invoke-virtual {v10}, Ll/֨᩸۟;->close()V
+    :try_end_65
+    .catchall {:try_start_62 .. :try_end_65} :catchall_66
+
+    goto :goto_6a
+
+    :catchall_66
+    move-exception p2
+
+    :try_start_67
+    invoke-virtual {p1, p2}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_6a
+    throw p1
+
+    :catch_6b
+    move-exception p1
+
+    goto :goto_6e
+
+    :catch_6d
+    move-exception p1
+
+    :goto_6e
+    invoke-virtual {v2}, Ll/ᩴۘ۟;->close()V
+
+    throw p1
+    :try_end_72
+    .catchall {:try_start_67 .. :try_end_72} :catchall_72
+
+    :catchall_72
+    move-exception p1
+
+    :try_start_73
+    invoke-virtual {p0}, Ll/᩷ᩴ۟;->close()V
+    :try_end_76
+    .catchall {:try_start_73 .. :try_end_76} :catchall_77
+
+    goto :goto_7b
+
+    :catchall_77
+    move-exception p0
+
+    invoke-virtual {p1, p0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_7b
+    throw p1
+
+    :cond_7c
+    :try_start_7c
+    new-instance p0, Ljava/io/IOException;
+
+    const-string p1, "Fragment state exceeds recovery limit"
+
+    invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_84
+    new-instance p0, Ljava/io/IOException;
+
+    const-string p1, "Fragment recovery attachment is missing"
+
+    invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :catch_8c
+    move-exception p0
+
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "Invalid fragment recovery metadata"
+
+    invoke-direct {p1, p2, p0}, Ljava/io/IOException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw p1
+
+    :catchall_95
+    move-exception p0
+
+    monitor-exit v0
+    :try_end_97
+    .catchall {:try_start_7c .. :try_end_97} :catchall_95
+
+    throw p0
+.end method
+
+.method public static bridge synthetic ֫(Ll/ܶ᩸۟;Ll/ᩴۘ۟;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ܶ᩸۟;->ᩴ:Ll/ᩴۘ۟;
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֫(Ll/ܶ᩸۟;Ll/᩵᩸۟;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ܶ᩸۟;->ܺ:Ll/᩵᩸۟;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 3
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Ll/ܶ᩸۟;->᩹:Ll/᩸ܰ۟;
+
+    iput-object v0, p0, Ll/ܶ᩸۟;->᩶:Ll/ܺܰ۟;
+
+    iput-object v0, p0, Ll/ܶ᩸۟;->ᩳ:Ll/᩺ۡۙ;
+
+    iput-object v0, p0, Ll/ܶ᩸۟;->ۘ:Ll/ۖ֫ۙ;
+
+    iput-object v0, p0, Ll/ܶ᩸۟;->ܽ:Ll/᩸֫ۙ;
+
+    iput-object v0, p0, Ll/ܶ᩸۟;->ۗ:[B
+
+    iget-object v1, p0, Ll/ܶ᩸۟;->ܺ:Ll/᩵᩸۟;
+
+    iput-object v0, p0, Ll/ܶ᩸۟;->ܺ:Ll/᩵᩸۟;
+
+    if-eqz v1, :cond_16
+
+    invoke-virtual {v1}, Ll/᩵᩸۟;->close()V
+
+    :cond_16
+    iget-object v1, p0, Ll/ܶ᩸۟;->ᩴ:Ll/ᩴۘ۟;
+
+    iput-object v0, p0, Ll/ܶ᩸۟;->ᩴ:Ll/ᩴۘ۟;
+
+    if-eqz v1, :cond_1f
+
+    invoke-virtual {v1}, Ll/ᩴۘ۟;->close()V
+
+    :cond_1f
+    return-void
+.end method
+
+.method public final ֫()Ll/ۙ᩸۟;
+    .registers 3
+
+    iget-object v0, p0, Ll/ܶ᩸۟;->۠:Ljava/util/UUID;
+
+    if-eqz v0, :cond_17
+
+    :try_start_4
+    new-instance v0, Ll/ۙ᩸۟;
+
+    iget-object v1, p0, Ll/ܶ᩸۟;->᩶:Ll/ܺܰ۟;
+
+    invoke-virtual {v1}, Ll/ܺܰ۟;->֫()Ll/۟ۗ۟;
+
+    move-result-object v1
+
+    invoke-direct {v0, p0, v1}, Ll/ۙ᩸۟;-><init>(Ll/ܶ᩸۟;Ll/۟ۗ۟;)V
+    :try_end_f
+    .catch Ljava/lang/RuntimeException; {:try_start_4 .. :try_end_f} :catch_12
+    .catch Ljava/lang/Error; {:try_start_4 .. :try_end_f} :catch_10
+
+    return-object v0
+
+    :catch_10
+    move-exception v0
+
+    goto :goto_13
+
+    :catch_12
+    move-exception v0
+
+    :goto_13
+    invoke-virtual {p0}, Ll/ܶ᩸۟;->close()V
+
+    throw v0
+
+    :cond_17
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    const-string v1, "Fragment state is not bound to a recovery candidate"
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final ֫(Ll/֡ۘ۟;Ll/۟ۗ۟;)Ll/ۙ᩸۟;
+    .registers 10
+
+    move-object v0, p1
+
+    monitor-enter v0
+
+    :try_start_2
+    invoke-virtual {p1}, Ll/֡ۘ۟;->֨֫()Ll/ᩳᩴ۟;
+
+    move-result-object v1
+    :try_end_6
+    .catchall {:try_start_2 .. :try_end_6} :catchall_47
+
+    :try_start_6
+    invoke-virtual {v1}, Ll/ᩳᩴ۟;->ܶ()J
+
+    move-result-wide v2
+
+    iget-wide v4, p0, Ll/ܶ᩸۟;->᩷:J
+
+    cmp-long v6, v2, v4
+
+    if-nez v6, :cond_35
+
+    invoke-virtual {v1}, Ll/᩷ᩴ۟;->length()I
+
+    move-result v2
+
+    iget v3, p0, Ll/ܶ᩸۟;->ۤ:I
+    :try_end_16
+    .catchall {:try_start_6 .. :try_end_16} :catchall_3d
+
+    if-ne v2, v3, :cond_35
+
+    :try_start_18
+    invoke-virtual {v1}, Ll/᩷ᩴ۟;->close()V
+
+    invoke-virtual {p1}, Ll/֡ۘ۟;->ܳ()Ljava/util/UUID;
+
+    move-result-object v1
+
+    invoke-virtual {p1}, Ll/֡ۘ۟;->᩷()J
+
+    move-result-wide v2
+
+    invoke-direct {p0, v1, v2, v3}, Ll/ܶ᩸۟;->֫(Ljava/util/UUID;J)Ll/ܶ᩸۟;
+
+    move-result-object p1
+    :try_end_27
+    .catchall {:try_start_18 .. :try_end_27} :catchall_47
+
+    :try_start_27
+    new-instance v1, Ll/ۙ᩸۟;
+
+    invoke-direct {v1, p1, p2}, Ll/ۙ᩸۟;-><init>(Ll/ܶ᩸۟;Ll/۟ۗ۟;)V
+    :try_end_2c
+    .catch Ljava/lang/RuntimeException; {:try_start_27 .. :try_end_2c} :catch_30
+    .catch Ljava/lang/Error; {:try_start_27 .. :try_end_2c} :catch_2e
+    .catchall {:try_start_27 .. :try_end_2c} :catchall_47
+
+    :try_start_2c
+    monitor-exit v0
+
+    return-object v1
+
+    :catch_2e
+    move-exception p2
+
+    goto :goto_31
+
+    :catch_30
+    move-exception p2
+
+    :goto_31
+    invoke-virtual {p1}, Ll/ܶ᩸۟;->close()V
+
+    throw p2
+    :try_end_35
+    .catchall {:try_start_2c .. :try_end_35} :catchall_47
+
+    :cond_35
+    :try_start_35
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string p2, "Migrated fragment text no longer matches"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+    :try_end_3d
+    .catchall {:try_start_35 .. :try_end_3d} :catchall_3d
+
+    :catchall_3d
+    move-exception p1
+
+    :try_start_3e
+    invoke-virtual {v1}, Ll/᩷ᩴ۟;->close()V
+    :try_end_41
+    .catchall {:try_start_3e .. :try_end_41} :catchall_42
+
+    goto :goto_46
+
+    :catchall_42
+    move-exception p2
+
+    :try_start_43
+    invoke-virtual {p1, p2}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_46
+    throw p1
+
+    :catchall_47
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_49
+    .catchall {:try_start_43 .. :try_end_49} :catchall_47
+
+    throw p1
+.end method
+
+.method public final ֫(Ll/ᩳᩴ۟;Landroid/os/Bundle;Ll/۟ۗ۟;)Ll/ۡ᩸۟;
+    .registers 5
+
+    iget-object v0, p0, Ll/ܶ᩸۟;->ᩳ:Ll/᩺ۡۙ;
+
+    invoke-direct {p0, p1, p2, p3, v0}, Ll/ܶ᩸۟;->֫(Ll/ᩳᩴ۟;Landroid/os/Bundle;Ll/۟ۗ۟;Ll/᩺ۡۙ;)Ll/ۡ᩸۟;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(Ll/ᩳᩴ۟;Landroid/os/Bundle;Ll/۟ۗ۟;Ljava/lang/String;IIZ)Ll/ۡ᩸۟;
+    .registers 9
+
+    iget-object v0, p0, Ll/ܶ᩸۟;->ᩳ:Ll/᩺ۡۙ;
+
+    invoke-virtual {v0, p5, p6, p4}, Ll/᩺ۡۙ;->֫(IILjava/lang/String;)Ll/᩺ۡۙ;
+
+    move-result-object p4
+
+    if-eqz p7, :cond_10
+
+    invoke-virtual {p1}, Ll/᩷ᩴ۟;->length()I
+
+    move-result p5
+
+    invoke-static {p2, p4, p5}, Ll/᩹᩻۟;->֫(Landroid/os/Bundle;Ll/᩺ۡۙ;I)Ll/᩺ۡۙ;
+
+    move-result-object p4
+
+    :cond_10
+    invoke-direct {p0, p1, p2, p3, p4}, Ll/ܶ᩸۟;->֫(Ll/ᩳᩴ۟;Landroid/os/Bundle;Ll/۟ۗ۟;Ll/᩺ۡۙ;)Ll/ۡ᩸۟;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(Ll/ᩳᩴ۟;Landroid/os/Bundle;Ll/۟ۗ۟;Ljava/lang/String;Z)Ll/ۡ᩸۟;
+    .registers 8
+
+    invoke-virtual {p1}, Ll/᩷ᩴ۟;->length()I
+
+    move-result v0
+
+    iget-object v1, p0, Ll/ܶ᩸۟;->ᩳ:Ll/᩺ۡۙ;
+
+    invoke-virtual {v1, p4}, Ll/᩺ۡۙ;->֨(Ljava/lang/String;)Ll/᩺ۡۙ;
+
+    move-result-object p4
+
+    if-eqz p5, :cond_10
+
+    invoke-static {p2, p4, v0}, Ll/᩹᩻۟;->֫(Landroid/os/Bundle;Ll/᩺ۡۙ;I)Ll/᩺ۡۙ;
+
+    move-result-object p4
+
+    :cond_10
+    invoke-direct {p0, p1, p2, p3, p4}, Ll/ܶ᩸۟;->֫(Ll/ᩳᩴ۟;Landroid/os/Bundle;Ll/۟ۗ۟;Ll/᩺ۡۙ;)Ll/ۡ᩸۟;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(Ll/ᩳᩴ۟;Landroid/os/Bundle;Ll/۟ۗ۟;Ll/᩺ۡۙ;I)Ll/ܶ᩸۟;
+    .registers 24
+
+    move-object/from16 v1, p0
+
+    move-object/from16 v0, p3
+
+    move/from16 v2, p5
+
+    invoke-static/range {p2 .. p2}, Ll/ܶ᩸۟;->֫(Landroid/os/Bundle;)J
+
+    move-result-wide v3
+
+    invoke-virtual/range {p4 .. p4}, Ll/᩺ۡۙ;->֫()J
+
+    move-result-wide v5
+
+    add-long/2addr v5, v3
+
+    iget-object v3, v1, Ll/ܶ᩸۟;->ۗ:[B
+
+    array-length v3, v3
+
+    int-to-long v3, v3
+
+    add-long/2addr v5, v3
+
+    const-wide/16 v3, 0x1
+
+    add-long/2addr v5, v3
+
+    if-nez v0, :cond_1b
+
+    const/4 v0, 0x0
+
+    goto :goto_1f
+
+    :cond_1b
+    invoke-virtual {v0, v2}, Ll/۟ۗ۟;->֫(I)I
+
+    move-result v0
+
+    :goto_1f
+    int-to-long v3, v0
+
+    add-long/2addr v5, v3
+
+    const/16 v0, 0x30
+
+    if-lt v2, v0, :cond_89
+
+    const-wide/16 v3, 0x30
+
+    add-long/2addr v3, v5
+
+    iget-object v0, v1, Ll/ܶ᩸۟;->ܺ:Ll/᩵᩸۟;
+
+    invoke-static {v0}, Ll/᩵᩸۟;->֫(Ll/᩵᩸۟;)[B
+
+    move-result-object v0
+
+    array-length v0, v0
+
+    int-to-long v7, v0
+
+    add-long/2addr v3, v7
+
+    int-to-long v7, v2
+
+    cmp-long v0, v3, v7
+
+    if-gtz v0, :cond_89
+
+    const-wide/16 v3, 0x10
+
+    mul-long v5, v5, v3
+
+    const-wide/16 v3, 0x400
+
+    add-long/2addr v5, v3
+
+    move-object/from16 v0, p1
+
+    invoke-virtual {v0, v5, v6}, Ll/ᩳᩴ۟;->֨(J)Ll/ᩴۘ۟;
+
+    move-result-object v3
+
+    const/4 v4, 0x0
+
+    move-object/from16 v5, p2
+
+    :try_start_46
+    invoke-static {v2, v5}, Ll/᩸ܰ۟;->֫(ILandroid/os/Bundle;)Ll/᩸ܰ۟;
+
+    move-result-object v6
+
+    iget-object v2, v1, Ll/ܶ᩸۟;->ܺ:Ll/᩵᩸۟;
+
+    invoke-virtual {v2}, Ll/᩵᩸۟;->᩷֨()V
+    :try_end_4f
+    .catch Ljava/io/IOException; {:try_start_46 .. :try_end_4f} :catch_7d
+    .catch Ljava/lang/RuntimeException; {:try_start_46 .. :try_end_4f} :catch_7b
+    .catch Ljava/lang/Error; {:try_start_46 .. :try_end_4f} :catch_79
+
+    :try_start_4f
+    new-instance v4, Ll/ܶ᩸۟;
+
+    invoke-static {v2}, Ll/᩵᩸۟;->֨(Ll/᩵᩸۟;)Ll/ۖ֫ۙ;
+
+    move-result-object v9
+
+    iget-object v10, v1, Ll/ܶ᩸۟;->ܽ:Ll/᩸֫ۙ;
+
+    invoke-virtual/range {p1 .. p1}, Ll/ᩳᩴ۟;->ܶ()J
+
+    move-result-wide v11
+
+    invoke-virtual/range {p1 .. p1}, Ll/᩷ᩴ۟;->length()I
+
+    move-result v13
+
+    iget-object v0, v1, Ll/ܶ᩸۟;->ۗ:[B
+
+    const/4 v7, 0x0
+
+    const/4 v14, 0x0
+
+    const-wide/16 v15, -0x1
+
+    move-object v5, v4
+
+    move-object/from16 v8, p4
+
+    move-object/from16 v17, v0
+
+    invoke-direct/range {v5 .. v17}, Ll/ܶ᩸۟;-><init>(Ll/᩸ܰ۟;Ll/ܺܰ۟;Ll/᩺ۡۙ;Ll/ۖ֫ۙ;Ll/᩸֫ۙ;JILjava/util/UUID;J[B)V
+
+    iput-object v3, v4, Ll/ܶ᩸۟;->ᩴ:Ll/ᩴۘ۟;
+
+    iput-object v2, v4, Ll/ܶ᩸۟;->ܺ:Ll/᩵᩸۟;
+    :try_end_71
+    .catch Ljava/io/IOException; {:try_start_4f .. :try_end_71} :catch_76
+    .catch Ljava/lang/RuntimeException; {:try_start_4f .. :try_end_71} :catch_74
+    .catch Ljava/lang/Error; {:try_start_4f .. :try_end_71} :catch_72
+
+    return-object v4
+
+    :catch_72
+    move-exception v0
+
+    goto :goto_77
+
+    :catch_74
+    move-exception v0
+
+    goto :goto_77
+
+    :catch_76
+    move-exception v0
+
+    :goto_77
+    move-object v4, v2
+
+    goto :goto_7e
+
+    :catch_79
+    move-exception v0
+
+    goto :goto_7e
+
+    :catch_7b
+    move-exception v0
+
+    goto :goto_7e
+
+    :catch_7d
+    move-exception v0
+
+    :goto_7e
+    if-eqz v4, :cond_83
+
+    invoke-virtual {v4}, Ll/᩵᩸۟;->close()V
+
+    :cond_83
+    if-eqz v3, :cond_88
+
+    invoke-virtual {v3}, Ll/ᩴۘ۟;->close()V
+
+    :cond_88
+    throw v0
+
+    :cond_89
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v2, "Fragment state exceeds recovery limit"
+
+    invoke-direct {v0, v2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final ֫(Ll/֡ۘ۟;)V
+    .registers 8
+
+    move-object v0, p1
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-object v1, p0, Ll/ܶ᩸۟;->۠:Ljava/util/UUID;
+
+    if-eqz v1, :cond_47
+
+    invoke-virtual {p1}, Ll/֡ۘ۟;->ܳ()Ljava/util/UUID;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/util/UUID;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_47
+
+    iget-wide v1, p0, Ll/ܶ᩸۟;->ۧ:J
+
+    invoke-virtual {p1}, Ll/֡ۘ۟;->᩷()J
+
+    move-result-wide v3
+
+    cmp-long v5, v1, v3
+
+    if-nez v5, :cond_47
+
+    invoke-virtual {p1}, Ll/֡ۘ۟;->֨֫()Ll/ᩳᩴ۟;
+
+    move-result-object p1
+    :try_end_1e
+    .catchall {:try_start_2 .. :try_end_1e} :catchall_4f
+
+    :try_start_1e
+    invoke-virtual {p1}, Ll/ᩳᩴ۟;->ܶ()J
+
+    move-result-wide v1
+
+    iget-wide v3, p0, Ll/ܶ᩸۟;->᩷:J
+
+    cmp-long v5, v1, v3
+
+    if-nez v5, :cond_35
+
+    invoke-virtual {p1}, Ll/᩷ᩴ۟;->length()I
+
+    move-result v1
+
+    iget v2, p0, Ll/ܶ᩸۟;->ۤ:I
+    :try_end_2e
+    .catchall {:try_start_1e .. :try_end_2e} :catchall_3d
+
+    if-ne v1, v2, :cond_35
+
+    :try_start_30
+    invoke-virtual {p1}, Ll/᩷ᩴ۟;->close()V
+
+    monitor-exit v0
+    :try_end_34
+    .catchall {:try_start_30 .. :try_end_34} :catchall_4f
+
+    return-void
+
+    :cond_35
+    :try_start_35
+    new-instance v1, Ljava/lang/IllegalStateException;
+
+    const-string v2, "Fragment recovery text no longer matches"
+
+    invoke-direct {v1, v2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+    :try_end_3d
+    .catchall {:try_start_35 .. :try_end_3d} :catchall_3d
+
+    :catchall_3d
+    move-exception v1
+
+    :try_start_3e
+    invoke-virtual {p1}, Ll/᩷ᩴ۟;->close()V
+    :try_end_41
+    .catchall {:try_start_3e .. :try_end_41} :catchall_42
+
+    goto :goto_46
+
+    :catchall_42
+    move-exception p1
+
+    :try_start_43
+    invoke-virtual {v1, p1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_46
+    throw v1
+
+    :cond_47
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v1, "Fragment recovery candidate is no longer current"
+
+    invoke-direct {p1, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :catchall_4f
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_51
+    .catchall {:try_start_43 .. :try_end_51} :catchall_4f
+
+    throw p1
+.end method

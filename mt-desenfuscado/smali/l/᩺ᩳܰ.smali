@@ -1,0 +1,23 @@
+.class public final Ll/᩺ᩳܰ;
+.super Ll/ۚᩳܰ;
+.source "Q8AH"
+
+
+# virtual methods
+.method public final ֫()Ll/᩸ᩳܰ;
+    .registers 2
+
+    new-instance v0, Ll/᩸ᩳܰ;
+
+    invoke-direct {v0}, Ll/᩸ᩳܰ;-><init>()V
+
+    return-object v0
+.end method
+
+.method public final ֫(I)[Ll/ۖᩳܰ;
+    .registers 2
+
+    new-array p1, p1, [Ll/᩸ᩳܰ;
+
+    return-object p1
+.end method

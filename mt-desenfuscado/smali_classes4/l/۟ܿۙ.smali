@@ -1,0 +1,136 @@
+.class public final Ll/۟ܿۙ;
+.super Ll/ۘ۠ۙ;
+.source "4AWI"
+
+
+# instance fields
+.field public final synthetic ܶ:Ll/ۙܿۙ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۙܿۙ;Ll/֡᩶۫;)V
+    .registers 3
+
+    iput-object p1, p0, Ll/۟ܿۙ;->ܶ:Ll/ۙܿۙ;
+
+    invoke-direct {p0, p2}, Ll/ۘ۠ۙ;-><init>(Ll/֡᩶۫;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ۡ()Z
+    .registers 6
+
+    const v0, 0x7f120d11
+
+    const/4 v1, 0x0
+
+    :try_start_4
+    invoke-virtual {p0, v1}, Ll/ۘ۠ۙ;->֫(I)Ll/᩻ۤ۟;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ll/ۜᩳ۟;->᩵֨()Ll/ۧܳ۟;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v2}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result v2
+    :try_end_14
+    .catch Ljava/lang/NumberFormatException; {:try_start_4 .. :try_end_14} :catch_5d
+
+    const/4 v3, 0x1
+
+    :try_start_15
+    invoke-virtual {p0, v3}, Ll/ۘ۠ۙ;->֫(I)Ll/᩻ۤ۟;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Ll/ۜᩳ۟;->᩵֨()Ll/ۧܳ۟;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v4}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result v0
+    :try_end_25
+    .catch Ljava/lang/NumberFormatException; {:try_start_15 .. :try_end_25} :catch_4b
+
+    sget v1, Ll/ۢܿۙ;->֫:I
+
+    if-ge v2, v3, :cond_2a
+
+    const/4 v2, 0x1
+
+    :cond_2a
+    if-ge v0, v2, :cond_2d
+
+    move v0, v2
+
+    :cond_2d
+    sget-object v1, Ll/֡ᩴ۫;->᩶:Ll/ۘ۫۬;
+
+    invoke-interface {v1}, Ll/ۘ۫۬;->edit()Ll/ۧ۫۬;
+
+    move-result-object v1
+
+    const-string v4, "text_function_min_line"
+
+    invoke-interface {v1, v2, v4}, Ll/ۧ۫۬;->֫(ILjava/lang/String;)Ll/ۧ۫۬;
+
+    move-result-object v1
+
+    const-string v2, "text_function_max_line"
+
+    invoke-interface {v1, v0, v2}, Ll/ۧ۫۬;->֫(ILjava/lang/String;)Ll/ۧ۫۬;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ll/ۧ۫۬;->apply()V
+
+    invoke-static {}, Ll/ۢܿۙ;->۟()V
+
+    iget-object v0, p0, Ll/۟ܿۙ;->ܶ:Ll/ۙܿۙ;
+
+    invoke-static {v0}, Ll/ۙܿۙ;->֫(Ll/ۙܿۙ;)V
+
+    return v3
+
+    :catch_4b
+    invoke-static {v0}, Ll/۟᩷ۨ;->֫(I)Ll/۟᩷ۨ;
+
+    invoke-virtual {p0, v3}, Ll/ۘ۠ۙ;->֫(I)Ll/᩻ۤ۟;
+
+    move-result-object v0
+
+    :goto_52
+    invoke-virtual {v0}, Ll/ۜᩳ۟;->᩻ۡ()I
+
+    move-result v2
+
+    invoke-virtual {v0, v1, v2}, Ll/᩻ۤ۟;->ۨ(II)V
+
+    invoke-virtual {v0}, Landroid/view/View;->requestFocus()Z
+
+    return v1
+
+    :catch_5d
+    invoke-static {v0}, Ll/۟᩷ۨ;->֫(I)Ll/۟᩷ۨ;
+
+    invoke-virtual {p0, v1}, Ll/ۘ۠ۙ;->֫(I)Ll/᩻ۤ۟;
+
+    move-result-object v0
+
+    goto :goto_52
+.end method

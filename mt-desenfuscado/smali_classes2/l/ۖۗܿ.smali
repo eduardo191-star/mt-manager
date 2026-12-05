@@ -1,0 +1,19 @@
+.class public final Ll/ۖۗܿ;
+.super Ljava/io/IOException;
+.source "16WT"
+
+
+# instance fields
+.field public final ᩹:Ll/ۘ᩵ܿ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۘ᩵ܿ;)V
+    .registers 2
+
+    invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/Throwable;)V
+
+    iput-object p1, p0, Ll/ۖۗܿ;->᩹:Ll/ۘ᩵ܿ;
+
+    return-void
+.end method

@@ -1,0 +1,84 @@
+.class public final Ll/᩶ۘ֫;
+.super Ljava/lang/Object;
+.source "68UW"
+
+
+# direct methods
+.method public static ֫(Landroid/media/AudioTrack;Ll/ۤۘ֫;)J
+    .registers 9
+
+    iget v0, p1, Ll/ۤۘ֫;->۫:I
+
+    if-nez v0, :cond_10
+
+    invoke-virtual {p0}, Landroid/media/AudioTrack;->getBufferSizeInFrames()I
+
+    move-result p0
+
+    int-to-long v0, p0
+
+    iget p0, p1, Ll/ۤۘ֫;->ۢ:I
+
+    invoke-static {p0, v0, v1}, Ll/ᩳ᩺֫;->֫(IJ)J
+
+    move-result-wide p0
+
+    return-wide p0
+
+    :cond_10
+    invoke-virtual {p0}, Landroid/media/AudioTrack;->getBufferSizeInFrames()I
+
+    move-result p0
+
+    int-to-long v0, p0
+
+    iget p0, p1, Ll/ۤۘ֫;->ܿ:I
+
+    invoke-static {p0}, Ll/ܿ۫֨;->֫(I)I
+
+    move-result p0
+
+    const p1, -0x7fffffff
+
+    if-eq p0, p1, :cond_22
+
+    const/4 p1, 0x1
+
+    goto :goto_23
+
+    :cond_22
+    const/4 p1, 0x0
+
+    :goto_23
+    invoke-static {p1}, Ll/ۖۖ֫;->֨(Z)V
+
+    int-to-long v4, p0
+
+    sget-object v6, Ljava/math/RoundingMode;->DOWN:Ljava/math/RoundingMode;
+
+    const-wide/32 v2, 0xf4240
+
+    invoke-static/range {v0 .. v6}, Ll/ᩳ᩺֫;->֫(JJJLjava/math/RoundingMode;)J
+
+    move-result-wide p0
+
+    return-wide p0
+.end method
+
+.method public static ֫(Landroid/media/AudioTrack;Ll/ۘۧ֫;)V
+    .registers 2
+
+    if-nez p1, :cond_4
+
+    const/4 p1, 0x0
+
+    goto :goto_6
+
+    :cond_4
+    iget-object p1, p1, Ll/ۘۧ֫;->֫:Landroid/media/AudioDeviceInfo;
+
+    :goto_6
+    invoke-virtual {p0, p1}, Landroid/media/AudioTrack;->setPreferredDevice(Landroid/media/AudioDeviceInfo;)Z
+
+    return-void
+.end method

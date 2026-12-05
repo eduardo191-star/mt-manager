@@ -1,0 +1,113 @@
+.class public final Ll/ᩳ᩸;
+.super Ljava/lang/Object;
+.source "R5S6"
+
+
+# static fields
+.field public static final ֨:[Ljava/lang/Object;
+
+.field public static final ֫:[I
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 2
+
+    const/4 v0, 0x0
+
+    new-array v1, v0, [I
+
+    sput-object v1, Ll/ᩳ᩸;->֫:[I
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    sput-object v0, Ll/ᩳ᩸;->֨:[Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public static final ֫(II[I)I
+    .registers 6
+
+    const-string v0, "array"
+
+    invoke-static {p2, v0}, Ll/᩵ܺۖ;->ۡ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    add-int/lit8 p0, p0, -0x1
+
+    const/4 v0, 0x0
+
+    :goto_8
+    if-gt v0, p0, :cond_1b
+
+    add-int v1, v0, p0
+
+    ushr-int/lit8 v1, v1, 0x1
+
+    aget v2, p2, v1
+
+    if-ge v2, p1, :cond_15
+
+    add-int/lit8 v0, v1, 0x1
+
+    goto :goto_8
+
+    :cond_15
+    if-le v2, p1, :cond_1a
+
+    add-int/lit8 p0, v1, -0x1
+
+    goto :goto_8
+
+    :cond_1a
+    return v1
+
+    :cond_1b
+    not-int p0, v0
+
+    return p0
+.end method
+
+.method public static final ֫(J[JI)I
+    .registers 9
+
+    const-string v0, "array"
+
+    invoke-static {p2, v0}, Ll/᩵ܺۖ;->ۡ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    add-int/lit8 p3, p3, -0x1
+
+    const/4 v0, 0x0
+
+    :goto_8
+    if-gt v0, p3, :cond_1d
+
+    add-int v1, v0, p3
+
+    ushr-int/lit8 v1, v1, 0x1
+
+    aget-wide v2, p2, v1
+
+    cmp-long v4, v2, p0
+
+    if-gez v4, :cond_17
+
+    add-int/lit8 v0, v1, 0x1
+
+    goto :goto_8
+
+    :cond_17
+    if-lez v4, :cond_1c
+
+    add-int/lit8 p3, v1, -0x1
+
+    goto :goto_8
+
+    :cond_1c
+    return v1
+
+    :cond_1d
+    not-int p0, v0
+
+    return p0
+.end method

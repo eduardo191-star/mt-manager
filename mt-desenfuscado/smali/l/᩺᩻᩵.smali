@@ -1,0 +1,578 @@
+.class public final Ll/᩺᩻᩵;
+.super Ljava/io/DataInputStream;
+.source "D6GY"
+
+# interfaces
+.implements Ll/᩷ᩳ᩻;
+
+
+# instance fields
+.field public final ۗ:I
+
+.field public final synthetic ᩴ:Ll/ۚ᩻᩵;
+
+.field public final ᩹:Ljava/io/ByteArrayInputStream;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۚ᩻᩵;II)V
+    .registers 6
+
+    new-instance v0, Ljava/io/ByteArrayInputStream;
+
+    invoke-static {p1}, Ll/ۚ᩻᩵;->֫(Ll/ۚ᩻᩵;)[B
+
+    move-result-object v1
+
+    invoke-direct {v0, v1, p2, p3}, Ljava/io/ByteArrayInputStream;-><init>([BII)V
+
+    add-int/2addr p2, p3
+
+    iput-object p1, p0, Ll/᩺᩻᩵;->ᩴ:Ll/ۚ᩻᩵;
+
+    invoke-direct {p0, v0}, Ljava/io/DataInputStream;-><init>(Ljava/io/InputStream;)V
+
+    iput-object v0, p0, Ll/᩺᩻᩵;->᩹:Ljava/io/ByteArrayInputStream;
+
+    iput p2, p0, Ll/᩺᩻᩵;->ۗ:I
+
+    return-void
+.end method
+
+.method private ֨(IZ)Ljava/lang/String;
+    .registers 9
+
+    const/16 v0, 0x40
+
+    if-gt p1, v0, :cond_9a
+
+    invoke-virtual {p0}, Ljava/io/DataInputStream;->readByte()B
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x1
+
+    packed-switch v0, :pswitch_data_a2
+
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "Invalid type kind"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :pswitch_15
+    invoke-virtual {p0}, Ljava/io/DataInputStream;->readUnsignedByte()I
+
+    move-result p1
+
+    int-to-char p1, p1
+
+    const-string v0, "VZBSCIJFD"
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v0
+
+    if-ltz v0, :cond_29
+
+    if-eqz p2, :cond_98
+
+    invoke-static {p1}, Ljava/lang/String;->valueOf(C)Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_29
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "Invalid primitive type"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :pswitch_31
+    add-int/2addr p1, v2
+
+    invoke-direct {p0, p1, p2}, Ll/᩺᩻᩵;->֨(IZ)Ljava/lang/String;
+
+    move-result-object p1
+
+    if-eqz p2, :cond_98
+
+    const-string p2, "["
+
+    invoke-static {p2, p1}, Ll/ۢۖ۟;->֫(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+
+    :pswitch_3f
+    add-int/2addr p1, v2
+
+    invoke-direct {p0, p1, v1}, Ll/᩺᩻᩵;->֨(IZ)Ljava/lang/String;
+
+    invoke-direct {p0, p1, p2}, Ll/᩺᩻᩵;->֨(IZ)Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+
+    :pswitch_48
+    invoke-virtual {p0}, Ll/᩺᩻᩵;->֫()Ljava/lang/String;
+
+    add-int/2addr p1, v2
+
+    invoke-virtual {p0, p1, p2}, Ll/᩺᩻᩵;->֫(IZ)Ljava/util/List;
+
+    move-result-object p1
+
+    if-nez p2, :cond_53
+
+    goto :goto_98
+
+    :cond_53
+    invoke-interface {p1}, Ljava/util/List;->isEmpty()Z
+
+    move-result p2
+
+    if-eqz p2, :cond_5a
+
+    goto :goto_8f
+
+    :cond_5a
+    invoke-interface {p1, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/String;
+
+    return-object p1
+
+    :pswitch_61
+    invoke-virtual {p0}, Ljava/io/DataInputStream;->readInt()I
+
+    move-result v3
+
+    if-ltz v3, :cond_7f
+
+    iget-object v4, p0, Ll/᩺᩻᩵;->ᩴ:Ll/ۚ᩻᩵;
+
+    invoke-static {v4}, Ll/ۚ᩻᩵;->֨(Ll/ۚ᩻᩵;)[Ljava/lang/String;
+
+    move-result-object v5
+
+    array-length v5, v5
+
+    if-ge v3, v5, :cond_7f
+
+    if-ne v0, v2, :cond_76
+
+    add-int/2addr p1, v2
+
+    invoke-virtual {p0, p1, v1}, Ll/᩺᩻᩵;->֫(IZ)Ljava/util/List;
+
+    :cond_76
+    if-eqz p2, :cond_98
+
+    invoke-static {v4}, Ll/ۚ᩻᩵;->֨(Ll/ۚ᩻᩵;)[Ljava/lang/String;
+
+    move-result-object p1
+
+    aget-object p1, p1, v3
+
+    return-object p1
+
+    :cond_7f
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "Invalid type index"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :pswitch_87
+    invoke-virtual {p0}, Ljava/io/DataInputStream;->readByte()B
+
+    move-result v0
+
+    if-nez v0, :cond_92
+
+    if-eqz p2, :cond_98
+
+    :goto_8f
+    const-string p1, "Ljava/lang/Object;"
+
+    return-object p1
+
+    :cond_92
+    add-int/2addr p1, v2
+
+    invoke-direct {p0, p1, p2}, Ll/᩺᩻᩵;->֨(IZ)Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_98
+    :goto_98
+    :pswitch_98
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :cond_9a
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "Excessive type nesting"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :pswitch_data_a2
+    .packed-switch -0x1
+        :pswitch_98
+        :pswitch_87
+        :pswitch_61
+        :pswitch_48
+        :pswitch_3f
+        :pswitch_61
+        :pswitch_31
+        :pswitch_15
+    .end packed-switch
+.end method
+
+.method private ֫(IIZ)Ljava/util/List;
+    .registers 7
+
+    iget-object v0, p0, Ll/᩺᩻᩵;->᩹:Ljava/io/ByteArrayInputStream;
+
+    invoke-virtual {v0}, Ljava/io/ByteArrayInputStream;->available()I
+
+    move-result v0
+
+    if-gt p1, v0, :cond_22
+
+    if-eqz p3, :cond_10
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0, p1}, Ljava/util/ArrayList;-><init>(I)V
+
+    goto :goto_12
+
+    :cond_10
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+
+    :goto_12
+    const/4 v1, 0x0
+
+    :goto_13
+    if-ge v1, p1, :cond_21
+
+    invoke-direct {p0, p2, p3}, Ll/᩺᩻᩵;->֨(IZ)Ljava/lang/String;
+
+    move-result-object v2
+
+    if-eqz p3, :cond_1e
+
+    invoke-interface {v0, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    :cond_1e
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_13
+
+    :cond_21
+    return-object v0
+
+    :cond_22
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "Invalid type count"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+
+# virtual methods
+.method public final position()I
+    .registers 3
+
+    iget-object v0, p0, Ll/᩺᩻᩵;->᩹:Ljava/io/ByteArrayInputStream;
+
+    invoke-virtual {v0}, Ljava/io/ByteArrayInputStream;->available()I
+
+    move-result v0
+
+    iget v1, p0, Ll/᩺᩻᩵;->ۗ:I
+
+    sub-int/2addr v1, v0
+
+    return v1
+.end method
+
+.method public synthetic transferTo(Ljava/io/OutputStream;)J
+    .registers 4
+
+    invoke-static {p0, p1}, Ll/ܺᩳ᩻;->transferTo(Ljava/io/InputStream;Ljava/io/OutputStream;)J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final ֨()Ljava/lang/String;
+    .registers 4
+
+    invoke-virtual {p0}, Ljava/io/DataInputStream;->readUnsignedShort()I
+
+    move-result v0
+
+    sget-object v1, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    iget-object v2, p0, Ll/᩺᩻᩵;->᩹:Ljava/io/ByteArrayInputStream;
+
+    invoke-virtual {v2}, Ljava/io/ByteArrayInputStream;->available()I
+
+    move-result v2
+
+    if-gt v0, v2, :cond_19
+
+    new-array v0, v0, [B
+
+    invoke-virtual {p0, v0}, Ljava/io/DataInputStream;->readFully([B)V
+
+    new-instance v2, Ljava/lang/String;
+
+    invoke-direct {v2, v0, v1}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
+
+    return-object v2
+
+    :cond_19
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Truncated class set string"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final ֨(Z)Ljava/util/List;
+    .registers 4
+
+    invoke-virtual {p0}, Ljava/io/DataInputStream;->readByte()B
+
+    move-result v0
+
+    const/4 v1, -0x1
+
+    if-eq v0, v1, :cond_29
+
+    if-nez v0, :cond_a
+
+    goto :goto_29
+
+    :cond_a
+    const/4 v1, -0x2
+
+    if-ne v0, v1, :cond_19
+
+    if-eqz p1, :cond_16
+
+    const-string p1, "Ljava/lang/Object;"
+
+    invoke-static {p1}, Ljava/util/Collections;->singletonList(Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_16
+    sget-object p1, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+
+    return-object p1
+
+    :cond_19
+    if-ltz v0, :cond_21
+
+    const/4 v1, 0x0
+
+    invoke-direct {p0, v0, v1, p1}, Ll/᩺᩻᩵;->֫(IIZ)Ljava/util/List;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_21
+    new-instance p1, Ljava/io/IOException;
+
+    const-string v0, "Invalid parent count"
+
+    invoke-direct {p1, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_29
+    :goto_29
+    sget-object p1, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+
+    return-object p1
+.end method
+
+.method public final ֫()Ljava/lang/String;
+    .registers 4
+
+    invoke-virtual {p0}, Ljava/io/DataInputStream;->readUnsignedByte()I
+
+    move-result v0
+
+    sget-object v1, Ljava/nio/charset/StandardCharsets;->US_ASCII:Ljava/nio/charset/Charset;
+
+    iget-object v2, p0, Ll/᩺᩻᩵;->᩹:Ljava/io/ByteArrayInputStream;
+
+    invoke-virtual {v2}, Ljava/io/ByteArrayInputStream;->available()I
+
+    move-result v2
+
+    if-gt v0, v2, :cond_19
+
+    new-array v0, v0, [B
+
+    invoke-virtual {p0, v0}, Ljava/io/DataInputStream;->readFully([B)V
+
+    new-instance v2, Ljava/lang/String;
+
+    invoke-direct {v2, v0, v1}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
+
+    return-object v2
+
+    :cond_19
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Truncated class set string"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final ֫(IZ)Ljava/util/List;
+    .registers 4
+
+    invoke-virtual {p0}, Ljava/io/DataInputStream;->readUnsignedByte()I
+
+    move-result v0
+
+    invoke-direct {p0, v0, p1, p2}, Ll/᩺᩻᩵;->֫(IIZ)Ljava/util/List;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(Z)Ll/ۖ᩻᩵;
+    .registers 7
+
+    invoke-virtual {p0}, Ll/᩺᩻᩵;->֫()Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p0, v1, p1}, Ll/᩺᩻᩵;->֫(IZ)Ljava/util/List;
+
+    move-result-object v2
+
+    invoke-direct {p0, v1, p1}, Ll/᩺᩻᩵;->֨(IZ)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {p0, v1, v1}, Ll/᩺᩻᩵;->֫(IZ)Ljava/util/List;
+
+    invoke-direct {p0, v1, v1}, Ll/᩺᩻᩵;->֨(IZ)Ljava/lang/String;
+
+    invoke-virtual {p0, v1, v1}, Ll/᩺᩻᩵;->֫(IZ)Ljava/util/List;
+
+    invoke-virtual {p0}, Ljava/io/DataInputStream;->readInt()I
+
+    move-result v4
+
+    invoke-virtual {p0, v1, v1}, Ll/᩺᩻᩵;->֫(IZ)Ljava/util/List;
+
+    if-nez p1, :cond_21
+
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :cond_21
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    const/16 v0, 0x28
+
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-interface {v2}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :goto_2f
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_3f
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/String;
+
+    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto :goto_2f
+
+    :cond_3f
+    new-instance v0, Ll/ۖ᩻᩵;
+
+    const/16 v1, 0x29
+
+    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1, v4}, Ll/ۖ᩻᩵;-><init>(Ljava/lang/String;I)V
+
+    return-object v0
+.end method
+
+.method public final ۡ()I
+    .registers 2
+
+    iget-object v0, p0, Ll/᩺᩻᩵;->᩹:Ljava/io/ByteArrayInputStream;
+
+    invoke-virtual {v0}, Ljava/io/ByteArrayInputStream;->available()I
+
+    move-result v0
+
+    return v0
+.end method

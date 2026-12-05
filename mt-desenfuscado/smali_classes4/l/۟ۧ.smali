@@ -1,0 +1,62 @@
+.class public final synthetic Ll/۟ۧ;
+.super Ljava/lang/Object;
+.source "G55Z"
+
+# interfaces
+.implements Ll/ۙ᩺֫;
+.implements Ll/ۡ۠᩵;
+.implements Ll/۟ۚ֡;
+
+
+# direct methods
+.method public static ֫(DDDD)D
+    .registers 8
+
+    mul-double p0, p0, p2
+
+    add-double/2addr p0, p4
+
+    div-double/2addr p0, p6
+
+    return-wide p0
+.end method
+
+.method public static bridge synthetic ֫(Landroid/graphics/Insets;)I
+    .registers 1
+
+    iget p0, p0, Landroid/graphics/Insets;->right:I
+
+    return p0
+.end method
+
+
+# virtual methods
+.method public accept(Landroid/widget/TextView;)V
+    .registers 3
+
+    const-string v0, "0"
+
+    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    return-void
+.end method
+
+.method public construct()Ljava/lang/Object;
+    .registers 2
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    return-object v0
+.end method
+
+.method public invoke(Ljava/lang/Object;)V
+    .registers 2
+
+    check-cast p1, Ll/ۙۧ֫;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    return-void
+.end method

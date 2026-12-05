@@ -1,0 +1,123 @@
+.class public final enum Ll/ۡۚۛ;
+.super Ll/ܽۚۛ;
+.source "H7RN"
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ll/ᩴۚۛ;Ll/ۗۚۛ;)V
+    .registers 17
+
+    const/4 v8, 0x0
+
+    move-object v0, p0
+
+    move-object v1, p1
+
+    move v2, p2
+
+    move-object v3, p3
+
+    move-object v4, p4
+
+    move-object v5, p5
+
+    move-object v6, p6
+
+    move-object/from16 v7, p7
+
+    invoke-direct/range {v0 .. v8}, Ll/ܽۚۛ;-><init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ll/ᩴۚۛ;Ll/ۗۚۛ;I)V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Ll/ᩴۚۛ;Ll/ۗۚۛ;)V
+    .registers 11
+
+    const-string v4, "opt.arg.limitmods"
+
+    const-string v5, "opt.limitmods"
+
+    const-string v1, "LIMIT_MODULES"
+
+    const/16 v2, 0x4d
+
+    const-string v3, "--limit-modules"
+
+    move-object v0, p0
+
+    move-object v6, p1
+
+    move-object v7, p2
+
+    invoke-direct/range {v0 .. v7}, Ll/ۡۚۛ;-><init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ll/ᩴۚۛ;Ll/ۗۚۛ;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public ֫(Ll/ۘۚۛ;Ljava/lang/String;Ljava/lang/String;)V
+    .registers 5
+
+    invoke-virtual {p3}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_25
+
+    invoke-virtual {p0}, Ll/ۡۚۛ;->ۙ()Ljava/util/regex/Pattern;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p3}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/util/regex/Matcher;->matches()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1c
+
+    sget-object p2, Ll/ܽۚۛ;->ܺ֫:Ll/ܽۚۛ;
+
+    iget-object p2, p2, Ll/ܽۚۛ;->ܺ:Ljava/lang/String;
+
+    invoke-virtual {p1, p2, p3}, Ll/ۘۚۛ;->֫(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+
+    :cond_1c
+    invoke-static {p2, p3}, Ll/۟᩹ۛ;->֫(Ljava/lang/String;Ljava/lang/String;)Ll/ۡۧۛ;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Ll/ۘۚۛ;->֫(Ll/ۡۧۛ;)Ll/᩹ۚۛ;
+
+    move-result-object p1
+
+    throw p1
+
+    :cond_25
+    invoke-static {p2}, Ll/۟᩹ۛ;->֫(Ljava/lang/String;)Ll/ۡۧۛ;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Ll/ۘۚۛ;->֫(Ll/ۡۧۛ;)Ll/᩹ۚۛ;
+
+    move-result-object p1
+
+    throw p1
+.end method
+
+.method public ۙ()Ljava/util/regex/Pattern;
+    .registers 2
+
+    const-string v0, ",*[^,].*"
+
+    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
+
+    move-result-object v0
+
+    return-object v0
+.end method

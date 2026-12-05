@@ -1,0 +1,90 @@
+.class public final Ll/۬ۙܿ;
+.super Ljava/lang/Object;
+.source "C7AH"
+
+
+# instance fields
+.field public final ֫:Ljava/util/HashSet;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/HashSet;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/۬ۙܿ;->֫:Ljava/util/HashSet;
+
+    return-void
+.end method
+
+.method public static varargs ֫([Ljava/lang/String;)Ll/۬ۙܿ;
+    .registers 6
+
+    new-instance v0, Ljava/util/HashSet;
+
+    invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
+
+    const-string v1, "2025-11-25"
+
+    invoke-virtual {v0, v1}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    array-length v1, p0
+
+    const/4 v2, 0x0
+
+    :goto_c
+    if-ge v2, v1, :cond_1b
+
+    aget-object v3, p0, v2
+
+    const-string v4, "supportedProtocolVersion"
+
+    invoke-static {v3, v4}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    invoke-virtual {v0, v3}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_c
+
+    :cond_1b
+    new-instance p0, Ll/۬ۙܿ;
+
+    invoke-direct {p0, v0}, Ll/۬ۙܿ;-><init>(Ljava/util/HashSet;)V
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final ֨(Ljava/lang/String;)Z
+    .registers 3
+
+    iget-object v0, p0, Ll/۬ۙܿ;->֫:Ljava/util/HashSet;
+
+    invoke-virtual {v0, p1}, Ljava/util/HashSet;->contains(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final ֫(Ljava/lang/String;)Ljava/lang/String;
+    .registers 3
+
+    iget-object v0, p0, Ll/۬ۙܿ;->֫:Ljava/util/HashSet;
+
+    invoke-virtual {v0, p1}, Ljava/util/HashSet;->contains(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_9
+
+    return-object p1
+
+    :cond_9
+    const-string p1, "2025-11-25"
+
+    return-object p1
+.end method

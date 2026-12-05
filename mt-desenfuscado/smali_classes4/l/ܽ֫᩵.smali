@@ -1,0 +1,208 @@
+.class public final Ll/ܽ֫᩵;
+.super Ljava/lang/Object;
+.source "FIQP"
+
+
+# instance fields
+.field public ֨:J
+
+.field public ֫:Ll/᩶֫᩵;
+
+.field public final ۟:Ljava/util/ArrayList;
+
+.field public ۡ:Ll/۠֫᩵;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v0, p0, Ll/ܽ֫᩵;->۟:Ljava/util/ArrayList;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(IIIII)V
+    .registers 25
+
+    move-object/from16 v0, p0
+
+    if-nez p4, :cond_7
+
+    if-nez p5, :cond_7
+
+    return-void
+
+    :cond_7
+    iget-object v1, v0, Ll/ܽ֫᩵;->۟:Ljava/util/ArrayList;
+
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
+
+    move-result v2
+
+    const v3, 0x186a0
+
+    const/4 v4, 0x1
+
+    if-lt v2, v3, :cond_2b
+
+    invoke-static {v1, v4}, Ll/ᩴ۫۟;->֫(Ljava/util/ArrayList;I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ll/ܺ֫᩵;
+
+    iget-wide v5, v2, Ll/ܺ֫᩵;->ܶ:J
+
+    iput-wide v5, v0, Ll/ܽ֫᩵;->֨:J
+
+    iget v3, v2, Ll/ܺ֫᩵;->ۡ:I
+
+    iget v5, v2, Ll/ܺ֫᩵;->ۙ:I
+
+    iget v6, v2, Ll/ܺ֫᩵;->۟:I
+
+    add-int v6, p4, v6
+
+    iget v2, v2, Ll/ܺ֫᩵;->᩵:I
+
+    add-int v2, p5, v2
+
+    const/4 v7, 0x4
+
+    goto :goto_35
+
+    :cond_2b
+    move/from16 v7, p1
+
+    move/from16 v3, p2
+
+    move/from16 v5, p3
+
+    move/from16 v6, p4
+
+    move/from16 v2, p5
+
+    :goto_35
+    const/4 v8, 0x2
+
+    const/4 v9, 0x3
+
+    if-nez v6, :cond_3b
+
+    const/4 v7, 0x3
+
+    goto :goto_3e
+
+    :cond_3b
+    if-nez v2, :cond_3e
+
+    const/4 v7, 0x2
+
+    :cond_3e
+    :goto_3e
+    invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
+
+    move-result v10
+
+    if-nez v10, :cond_73
+
+    invoke-static {v1, v4}, Lcom/umeng/analytics/pro/j$$ExternalSyntheticOutline0;->m(Ljava/util/ArrayList;I)Ljava/lang/Object;
+
+    move-result-object v10
+
+    check-cast v10, Ll/ܺ֫᩵;
+
+    iget v11, v10, Ll/ܺ֫᩵;->֨:I
+
+    iget v12, v10, Ll/ܺ֫᩵;->᩵:I
+
+    iget v13, v10, Ll/ܺ֫᩵;->ۙ:I
+
+    iget v14, v10, Ll/ܺ֫᩵;->۟:I
+
+    iget v15, v10, Ll/ܺ֫᩵;->ۡ:I
+
+    if-ne v11, v7, :cond_73
+
+    add-int v11, v15, v14
+
+    if-ne v11, v3, :cond_73
+
+    add-int v11, v13, v12
+
+    if-ne v11, v5, :cond_73
+
+    if-eqz v7, :cond_68
+
+    if-eq v7, v8, :cond_68
+
+    if-eq v7, v9, :cond_68
+
+    if-ne v14, v12, :cond_73
+
+    if-ne v6, v2, :cond_73
+
+    :cond_68
+    invoke-static {v1, v4}, Ll/ۤܰ۟;->֫(Ljava/util/ArrayList;I)V
+
+    iget-wide v3, v10, Ll/ܺ֫᩵;->ܶ:J
+
+    iput-wide v3, v0, Ll/ܽ֫᩵;->֨:J
+
+    add-int/2addr v6, v14
+
+    add-int/2addr v2, v12
+
+    move v12, v15
+
+    goto :goto_75
+
+    :cond_73
+    move v12, v3
+
+    move v13, v5
+
+    :goto_75
+    new-instance v3, Ll/ܺ֫᩵;
+
+    iget-wide v4, v0, Ll/ܽ֫᩵;->֨:J
+
+    move-object v10, v3
+
+    move v11, v7
+
+    move v14, v6
+
+    move v15, v2
+
+    move-wide/from16 v16, v4
+
+    move/from16 v18, v7
+
+    invoke-direct/range {v10 .. v18}, Ll/ܺ֫᩵;-><init>(IIIIIJI)V
+
+    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    iget-wide v3, v0, Ll/ܽ֫᩵;->֨:J
+
+    invoke-static {v6, v2}, Ljava/lang/Math;->max(II)I
+
+    move-result v1
+
+    int-to-long v1, v1
+
+    add-long/2addr v3, v1
+
+    iput-wide v3, v0, Ll/ܽ֫᩵;->֨:J
+
+    return-void
+.end method

@@ -1,0 +1,74 @@
+.class public final Ll/ܳ۠֡;
+.super Ljava/lang/Object;
+.source "D9PY"
+
+# interfaces
+.implements Ll/ۤۘ֡;
+
+
+# virtual methods
+.method public final compareTo(Ljava/lang/Object;)I
+    .registers 2
+
+    check-cast p1, Ll/ܳ۠֡;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final getNumber()I
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ֫(Ll/ܽۤ֡;Ll/ۧۤ֡;)Ll/ܽۤ֡;
+    .registers 3
+
+    check-cast p1, Ll/᩷۠֡;
+
+    check-cast p2, Ll/۟ܺ֡;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final ۙۡ()Z
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ۟֨()Ll/᩸ܳ֡;
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final ۟ۡ()Ll/ۖܳ֡;
+    .registers 2
+
+    const/4 v0, 0x0
+
+    throw v0
+.end method
+
+.method public final ܳ֫()Z
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method

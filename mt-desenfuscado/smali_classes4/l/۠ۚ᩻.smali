@@ -1,0 +1,58 @@
+.class public Ll/۠ۚ᩻;
+.super Ljava/lang/Object;
+.source "4N1"
+
+# interfaces
+.implements Ll/ܿۗ᩻;
+
+
+# instance fields
+.field public ۗ:Ljava/lang/Object;
+
+.field public ᩹:I
+
+
+# direct methods
+.method public constructor <init>(ILjava/lang/Object;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Ll/۠ۚ᩻;->᩹:I
+
+    iput-object p2, p0, Ll/۠ۚ᩻;->ۗ:Ljava/lang/Object;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getKey()Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/۠ۚ᩻;->֫()I
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final getValue()Ljava/lang/Object;
+    .registers 2
+
+    iget-object v0, p0, Ll/۠ۚ᩻;->ۗ:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public final ֫()I
+    .registers 2
+
+    iget v0, p0, Ll/۠ۚ᩻;->᩹:I
+
+    return v0
+.end method

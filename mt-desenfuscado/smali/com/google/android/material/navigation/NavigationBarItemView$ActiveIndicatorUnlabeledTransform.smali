@@ -1,0 +1,35 @@
+.class public Lcom/google/android/material/navigation/NavigationBarItemView$ActiveIndicatorUnlabeledTransform;
+.super Lcom/google/android/material/navigation/NavigationBarItemView$ActiveIndicatorTransform;
+.source "NavigationBarItemView.java"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, Lcom/google/android/material/navigation/NavigationBarItemView$ActiveIndicatorTransform;-><init>(Lcom/google/android/material/navigation/NavigationBarItemView$1;)V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lcom/google/android/material/navigation/NavigationBarItemView$1;)V
+    .registers 2
+
+    invoke-direct {p0}, Lcom/google/android/material/navigation/NavigationBarItemView$ActiveIndicatorUnlabeledTransform;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public calculateScaleY(FF)F
+    .registers 3
+
+    invoke-virtual {p0, p1, p2}, Lcom/google/android/material/navigation/NavigationBarItemView$ActiveIndicatorTransform;->calculateScaleX(FF)F
+
+    move-result p1
+
+    return p1
+.end method

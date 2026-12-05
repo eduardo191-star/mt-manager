@@ -1,0 +1,41 @@
+.class public final Ll/ܳۛܿ;
+.super Ljava/lang/Object;
+.source "R6YN"
+
+
+# instance fields
+.field public final ֨:[B
+
+.field public final ֫:J
+
+.field public final ۙ:J
+
+.field public final ۟:Ljava/lang/String;
+
+.field public final ۡ:J
+
+
+# direct methods
+.method public constructor <init>(JJLjava/lang/String;[B)V
+    .registers 9
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p6, p0, Ll/ܳۛܿ;->֨:[B
+
+    iput-wide p1, p0, Ll/ܳۛܿ;->֫:J
+
+    array-length p6, p6
+
+    int-to-long v0, p6
+
+    add-long/2addr p1, v0
+
+    iput-wide p1, p0, Ll/ܳۛܿ;->ۡ:J
+
+    iput-wide p3, p0, Ll/ܳۛܿ;->ۙ:J
+
+    iput-object p5, p0, Ll/ܳۛܿ;->۟:Ljava/lang/String;
+
+    return-void
+.end method

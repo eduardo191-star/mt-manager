@@ -1,0 +1,156 @@
+.class public final Ll/ۚ᩵᩻;
+.super Landroid/text/style/MetricAffectingSpan;
+.source "V8Y4"
+
+# interfaces
+.implements Landroid/text/style/LeadingMarginSpan;
+
+
+# instance fields
+.field public final ۗ:Landroid/graphics/Rect;
+
+.field public final ᩴ:Ll/᩵᩵᩻;
+
+.field public final ᩹:Landroid/graphics/Paint;
+
+
+# direct methods
+.method public constructor <init>(Ll/᩵᩵᩻;)V
+    .registers 3
+
+    invoke-direct {p0}, Landroid/text/style/MetricAffectingSpan;-><init>()V
+
+    invoke-static {}, Ll/᩶᩵᩻;->֨()Landroid/graphics/Rect;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ۚ᩵᩻;->ۗ:Landroid/graphics/Rect;
+
+    invoke-static {}, Ll/᩶᩵᩻;->֫()Landroid/graphics/Paint;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ۚ᩵᩻;->᩹:Landroid/graphics/Paint;
+
+    iput-object p1, p0, Ll/ۚ᩵᩻;->ᩴ:Ll/᩵᩵᩻;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final drawLeadingMargin(Landroid/graphics/Canvas;Landroid/graphics/Paint;IIIIILjava/lang/CharSequence;IIZLandroid/text/Layout;)V
+    .registers 14
+
+    sget-object p6, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
+
+    iget-object p8, p0, Ll/ۚ᩵᩻;->᩹:Landroid/graphics/Paint;
+
+    invoke-virtual {p8, p6}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
+
+    iget-object p6, p0, Ll/ۚ᩵᩻;->ᩴ:Ll/᩵᩵᩻;
+
+    invoke-virtual {p6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p2}, Landroid/graphics/Paint;->getColor()I
+
+    move-result p2
+
+    const/16 p6, 0x19
+
+    invoke-static {p2, p6}, Ll/ۛ۬᩻;->֫(II)I
+
+    move-result p2
+
+    invoke-virtual {p8, p2}, Landroid/graphics/Paint;->setColor(I)V
+
+    if-lez p4, :cond_20
+
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->getWidth()I
+
+    move-result p2
+
+    goto :goto_29
+
+    :cond_20
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->getWidth()I
+
+    move-result p2
+
+    sub-int p2, p3, p2
+
+    move v0, p3
+
+    move p3, p2
+
+    move p2, v0
+
+    :goto_29
+    iget-object p4, p0, Ll/ۚ᩵᩻;->ۗ:Landroid/graphics/Rect;
+
+    invoke-virtual {p4, p3, p5, p2, p7}, Landroid/graphics/Rect;->set(IIII)V
+
+    invoke-virtual {p1, p4, p8}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/Rect;Landroid/graphics/Paint;)V
+
+    return-void
+.end method
+
+.method public final getLeadingMargin(Z)I
+    .registers 2
+
+    iget-object p1, p0, Ll/ۚ᩵᩻;->ᩴ:Ll/᩵᩵᩻;
+
+    invoke-virtual {p1}, Ll/᩵᩵᩻;->۟()I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final updateDrawState(Landroid/text/TextPaint;)V
+    .registers 4
+
+    iget-object v0, p0, Ll/ۚ᩵᩻;->ᩴ:Ll/᩵᩵᩻;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    sget-object v0, Landroid/graphics/Typeface;->MONOSPACE:Landroid/graphics/Typeface;
+
+    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
+
+    invoke-virtual {p1}, Landroid/graphics/Paint;->getTextSize()F
+
+    move-result v0
+
+    const v1, 0x3f5eb852    # 0.87f
+
+    mul-float v0, v0, v1
+
+    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setTextSize(F)V
+
+    return-void
+.end method
+
+.method public final updateMeasureState(Landroid/text/TextPaint;)V
+    .registers 4
+
+    iget-object v0, p0, Ll/ۚ᩵᩻;->ᩴ:Ll/᩵᩵᩻;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    sget-object v0, Landroid/graphics/Typeface;->MONOSPACE:Landroid/graphics/Typeface;
+
+    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
+
+    invoke-virtual {p1}, Landroid/graphics/Paint;->getTextSize()F
+
+    move-result v0
+
+    const v1, 0x3f5eb852    # 0.87f
+
+    mul-float v0, v0, v1
+
+    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setTextSize(F)V
+
+    return-void
+.end method

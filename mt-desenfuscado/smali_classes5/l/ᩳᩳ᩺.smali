@@ -1,0 +1,232 @@
+.class public abstract Ll/ᩳᩳ᩺;
+.super Ll/ܳᩳ᩺;
+.source "Y68W"
+
+# interfaces
+.implements Ll/֫ۨۚ;
+
+
+# virtual methods
+.method public final bridge synthetic compareTo(Ljava/lang/Object;)I
+    .registers 2
+
+    check-cast p1, Ll/֫ۨۚ;
+
+    invoke-virtual {p0, p1}, Ll/ᩳᩳ᩺;->֫(Ll/֫ۨۚ;)I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 5
+
+    const/4 v0, 0x0
+
+    if-eqz p1, :cond_43
+
+    instance-of v1, p1, Ll/֫ۨۚ;
+
+    if-eqz v1, :cond_43
+
+    check-cast p1, Ll/֫ۨۚ;
+
+    invoke-interface {p0}, Ll/֫ۨۚ;->᩵()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-interface {p1}, Ll/֫ۨۚ;->᩵()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_43
+
+    invoke-interface {p0}, Ll/֫ۨۚ;->getName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-interface {p1}, Ll/֫ۨۚ;->getName()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_43
+
+    invoke-interface {p0}, Ll/֫ۨۚ;->ۡ()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-interface {p1}, Ll/֫ۨۚ;->ۡ()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_43
+
+    invoke-interface {p0}, Ll/֫ۨۚ;->ܰ()Ljava/util/List;
+
+    move-result-object v1
+
+    invoke-interface {p1}, Ll/֫ۨۚ;->ܰ()Ljava/util/List;
+
+    move-result-object p1
+
+    invoke-static {v1, p1}, Ll/֨ۗۚ;->֫(Ljava/util/List;Ljava/util/List;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_43
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_43
+    return v0
+.end method
+
+.method public final hashCode()I
+    .registers 3
+
+    invoke-interface {p0}, Ll/֫ۨۚ;->᩵()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
+
+    move-result v0
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    invoke-interface {p0}, Ll/֫ۨۚ;->getName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/String;->hashCode()I
+
+    move-result v1
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    invoke-interface {p0}, Ll/֫ۨۚ;->ۡ()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
+
+    move-result v0
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    invoke-interface {p0}, Ll/֫ۨۚ;->ܰ()Ljava/util/List;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Ljava/util/List;->hashCode()I
+
+    move-result v1
+
+    add-int/2addr v1, v0
+
+    return v1
+.end method
+
+.method public toString()Ljava/lang/String;
+    .registers 2
+
+    const/4 v0, 0x0
+
+    invoke-static {p0, v0}, Ll/᩹ܰۚ;->֫(Ll/֫ۨۚ;Z)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/֫ۨۚ;)I
+    .registers 4
+
+    invoke-interface {p0}, Ll/֫ۨۚ;->᩵()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-interface {p1}, Ll/֫ۨۚ;->᩵()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->compareTo(Ljava/lang/String;)I
+
+    move-result v0
+
+    if-eqz v0, :cond_f
+
+    return v0
+
+    :cond_f
+    invoke-interface {p0}, Ll/֫ۨۚ;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-interface {p1}, Ll/֫ۨۚ;->getName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->compareTo(Ljava/lang/String;)I
+
+    move-result v0
+
+    if-eqz v0, :cond_1e
+
+    return v0
+
+    :cond_1e
+    invoke-interface {p0}, Ll/֫ۨۚ;->ۡ()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-interface {p1}, Ll/֫ۨۚ;->ۡ()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->compareTo(Ljava/lang/String;)I
+
+    move-result v0
+
+    if-eqz v0, :cond_2d
+
+    return v0
+
+    :cond_2d
+    invoke-static {}, Ll/ۧ۫֡;->ۡ()Ll/ۧ۫֡;
+
+    move-result-object v0
+
+    invoke-interface {p0}, Ll/֫ۨۚ;->ܰ()Ljava/util/List;
+
+    move-result-object v1
+
+    invoke-interface {p1}, Ll/֫ۨۚ;->ܰ()Ljava/util/List;
+
+    move-result-object p1
+
+    invoke-static {v0, v1, p1}, Ll/ۡۗۚ;->֫(Ljava/util/Comparator;Ljava/util/List;Ljava/util/List;)I
+
+    move-result p1
+
+    return p1
+.end method

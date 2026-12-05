@@ -1,0 +1,240 @@
+.class public final Ll/ܺۚ᩸;
+.super Ll/ۢ᩸᩸;
+.source "N673"
+
+# interfaces
+.implements Ll/ܽܿ᩸;
+
+
+# virtual methods
+.method public final d()V
+    .registers 4
+
+    new-instance v0, Ll/ܽ۬᩸;
+
+    invoke-direct {v0}, Ll/֨ܰ᩸;-><init>()V
+
+    iput-object v0, p0, Ll/ۢ᩸᩸;->h:Ll/ۘ֡᩸;
+
+    invoke-static {v0}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v1, Ll/ۚۚ᩸;
+
+    const/4 v2, 0x1
+
+    invoke-direct {v1, v0, v2}, Ll/ۚۚ᩸;-><init>(Ljava/util/function/IntConsumer;I)V
+
+    iget-object v0, p0, Ll/ۢ᩸᩸;->b:Ll/᩵֡᩸;
+
+    invoke-virtual {v0, v1}, Ll/᩵֡᩸;->g0(Ll/᩵ۚ᩸;)Ll/᩵ۚ᩸;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ۢ᩸᩸;->e:Ll/᩵ۚ᩸;
+
+    new-instance v0, Ll/᩸ᩳ᩻;
+
+    const/16 v1, 0x12
+
+    invoke-direct {v0, v1, p0}, Ll/᩸ᩳ᩻;-><init>(ILjava/lang/Object;)V
+
+    iput-object v0, p0, Ll/ۢ᩸᩸;->f:Ljava/util/function/BooleanSupplier;
+
+    return-void
+.end method
+
+.method public final e(Ll/᩷ܿ᩸;)Ll/ۢ᩸᩸;
+    .registers 5
+
+    new-instance v0, Ll/ܺۚ᩸;
+
+    iget-object v1, p0, Ll/ۢ᩸᩸;->b:Ll/᩵֡᩸;
+
+    iget-boolean v2, p0, Ll/ۢ᩸᩸;->a:Z
+
+    invoke-direct {v0, v1, p1, v2}, Ll/ۢ᩸᩸;-><init>(Ll/᩵֡᩸;Ll/᩷ܿ᩸;Z)V
+
+    return-object v0
+.end method
+
+.method public final bridge synthetic forEachRemaining(Ljava/lang/Object;)V
+    .registers 2
+
+    check-cast p1, Ljava/util/function/IntConsumer;
+
+    invoke-virtual {p0, p1}, Ll/ܺۚ᩸;->forEachRemaining(Ljava/util/function/IntConsumer;)V
+
+    return-void
+.end method
+
+.method public final synthetic forEachRemaining(Ljava/util/function/Consumer;)V
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/᩶ܿ᩸;->a(Ll/ܽܿ᩸;Ljava/util/function/Consumer;)V
+
+    return-void
+.end method
+
+.method public final forEachRemaining(Ljava/util/function/IntConsumer;)V
+    .registers 4
+
+    iget-object v0, p0, Ll/ۢ᩸᩸;->h:Ll/ۘ֡᩸;
+
+    if-nez v0, :cond_22
+
+    iget-boolean v0, p0, Ll/ۢ᩸᩸;->i:Z
+
+    if-nez v0, :cond_22
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {p0}, Ll/ۢ᩸᩸;->c()V
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/ۚۚ᩸;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p1, v1}, Ll/ۚۚ᩸;-><init>(Ljava/util/function/IntConsumer;I)V
+
+    iget-object p1, p0, Ll/ۢ᩸᩸;->d:Ll/᩷ܿ᩸;
+
+    iget-object v1, p0, Ll/ۢ᩸᩸;->b:Ll/᩵֡᩸;
+
+    invoke-virtual {v1, p1, v0}, Ll/᩵֡᩸;->f0(Ll/᩷ܿ᩸;Ll/᩵ۚ᩸;)Ll/᩵ۚ᩸;
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Ll/ۢ᩸᩸;->i:Z
+
+    return-void
+
+    :cond_22
+    invoke-virtual {p0, p1}, Ll/ܺۚ᩸;->tryAdvance(Ljava/util/function/IntConsumer;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_22
+
+    return-void
+.end method
+
+.method public final bridge synthetic tryAdvance(Ljava/lang/Object;)Z
+    .registers 2
+
+    check-cast p1, Ljava/util/function/IntConsumer;
+
+    invoke-virtual {p0, p1}, Ll/ܺۚ᩸;->tryAdvance(Ljava/util/function/IntConsumer;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final synthetic tryAdvance(Ljava/util/function/Consumer;)Z
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/᩶ܿ᩸;->b(Ll/ܽܿ᩸;Ljava/util/function/Consumer;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final tryAdvance(Ljava/util/function/IntConsumer;)Z
+    .registers 10
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {p0}, Ll/ۢ᩸᩸;->a()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_32
+
+    iget-object v1, p0, Ll/ۢ᩸᩸;->h:Ll/ۘ֡᩸;
+
+    check-cast v1, Ll/ܽ۬᩸;
+
+    iget-wide v2, p0, Ll/ۢ᩸᩸;->g:J
+
+    invoke-virtual {v1, v2, v3}, Ll/֨ܰ᩸;->r(J)I
+
+    move-result v4
+
+    iget v5, v1, Ll/ۘ֡᩸;->c:I
+
+    if-nez v5, :cond_21
+
+    if-nez v4, :cond_21
+
+    iget-object v1, v1, Ll/֨ܰ᩸;->e:Ljava/lang/Object;
+
+    check-cast v1, [I
+
+    long-to-int v3, v2
+
+    aget v1, v1, v3
+
+    goto :goto_2f
+
+    :cond_21
+    iget-object v5, v1, Ll/֨ܰ᩸;->f:[Ljava/lang/Object;
+
+    check-cast v5, [[I
+
+    aget-object v5, v5, v4
+
+    iget-object v1, v1, Ll/ۘ֡᩸;->d:[J
+
+    aget-wide v6, v1, v4
+
+    sub-long/2addr v2, v6
+
+    long-to-int v1, v2
+
+    aget v1, v5, v1
+
+    :goto_2f
+    invoke-interface {p1, v1}, Ljava/util/function/IntConsumer;->accept(I)V
+
+    :cond_32
+    return v0
+.end method
+
+.method public final trySplit()Ll/ܺܿ᩸;
+    .registers 2
+
+    invoke-super {p0}, Ll/ۢ᩸᩸;->trySplit()Ll/᩷ܿ᩸;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ܽܿ᩸;
+
+    return-object v0
+.end method
+
+.method public final trySplit()Ll/ܽܿ᩸;
+    .registers 2
+
+    invoke-super {p0}, Ll/ۢ᩸᩸;->trySplit()Ll/᩷ܿ᩸;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ܽܿ᩸;
+
+    return-object v0
+.end method
+
+.method public final trySplit()Ll/᩷ܿ᩸;
+    .registers 2
+
+    invoke-super {p0}, Ll/ۢ᩸᩸;->trySplit()Ll/᩷ܿ᩸;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ܽܿ᩸;
+
+    return-object v0
+.end method

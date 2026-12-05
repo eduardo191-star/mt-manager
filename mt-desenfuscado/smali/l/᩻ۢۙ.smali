@@ -1,0 +1,277 @@
+.class public final Ll/᩻ۢۙ;
+.super Ljava/lang/Object;
+.source "M6ZT"
+
+
+# instance fields
+.field public final ֨:[J
+
+.field public final ֫:[J
+
+.field public final ۟:I
+
+.field public final ۡ:[J
+
+
+# direct methods
+.method public constructor <init>(I)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Ll/᩻ۢۙ;->۟:I
+
+    new-array v0, p1, [J
+
+    iput-object v0, p0, Ll/᩻ۢۙ;->֫:[J
+
+    mul-int/lit16 v0, p1, 0x80
+
+    new-array v0, v0, [J
+
+    iput-object v0, p0, Ll/᩻ۢۙ;->֨:[J
+
+    new-array p1, p1, [J
+
+    iput-object p1, p0, Ll/᩻ۢۙ;->ۡ:[J
+
+    return-void
+.end method
+
+.method public static ֫([Ll/ۧܰۡ;)Ll/᩻ۢۙ;
+    .registers 14
+
+    array-length v0, p0
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    :goto_3
+    if-ge v2, v0, :cond_73
+
+    aget-object v3, p0, v2
+
+    invoke-virtual {v3}, Ll/ۧܰۡ;->ۙ()Z
+
+    move-result v4
+
+    if-nez v4, :cond_70
+
+    invoke-virtual {v3}, Ll/ۧܰۡ;->۟()Z
+
+    move-result v4
+
+    if-nez v4, :cond_70
+
+    invoke-virtual {v3}, Ll/ۧܰۡ;->֫()Z
+
+    move-result v3
+
+    if-nez v3, :cond_70
+
+    new-instance v0, Ll/᩻ۢۙ;
+
+    array-length v2, p0
+
+    add-int/lit8 v2, v2, 0x3f
+
+    ushr-int/lit8 v2, v2, 0x6
+
+    invoke-direct {v0, v2}, Ll/᩻ۢۙ;-><init>(I)V
+
+    :goto_23
+    array-length v2, p0
+
+    if-ge v1, v2, :cond_6f
+
+    aget-object v2, p0, v1
+
+    ushr-int/lit8 v3, v1, 0x6
+
+    and-int/lit8 v4, v1, 0x3f
+
+    const-wide/16 v5, 0x1
+
+    shl-long v11, v5, v4
+
+    invoke-virtual {v2}, Ll/ۧܰۡ;->ۙ()Z
+
+    move-result v4
+
+    if-nez v4, :cond_65
+
+    invoke-virtual {v2}, Ll/ۧܰۡ;->۟()Z
+
+    move-result v4
+
+    if-nez v4, :cond_65
+
+    invoke-virtual {v2}, Ll/ۧܰۡ;->֫()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_43
+
+    goto :goto_65
+
+    :cond_43
+    invoke-virtual {v2}, Ll/ۧܰۡ;->ۡ()J
+
+    move-result-wide v7
+
+    const/4 v5, 0x0
+
+    move-object v4, v0
+
+    move v6, v3
+
+    move-wide v9, v11
+
+    invoke-direct/range {v4 .. v10}, Ll/᩻ۢۙ;->֫(IIJJ)V
+
+    invoke-virtual {v2}, Ll/ۧܰۡ;->֨()J
+
+    move-result-wide v7
+
+    const/16 v5, 0x40
+
+    invoke-direct/range {v4 .. v10}, Ll/᩻ۢۙ;->֫(IIJJ)V
+
+    invoke-virtual {v2}, Ll/ۧܰۡ;->᩵()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_6c
+
+    iget-object v2, v0, Ll/᩻ۢۙ;->ۡ:[J
+
+    aget-wide v4, v2, v3
+
+    or-long/2addr v4, v11
+
+    aput-wide v4, v2, v3
+
+    goto :goto_6c
+
+    :cond_65
+    :goto_65
+    iget-object v2, v0, Ll/᩻ۢۙ;->֫:[J
+
+    aget-wide v4, v2, v3
+
+    or-long/2addr v4, v11
+
+    aput-wide v4, v2, v3
+
+    :cond_6c
+    :goto_6c
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_23
+
+    :cond_6f
+    return-object v0
+
+    :cond_70
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_3
+
+    :cond_73
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method private ֫(IIJJ)V
+    .registers 11
+
+    :goto_0
+    const-wide/16 v0, 0x0
+
+    cmp-long v2, p3, v0
+
+    if-eqz v2, :cond_1d
+
+    invoke-static {p3, p4}, Ljava/lang/Long;->numberOfTrailingZeros(J)I
+
+    move-result v0
+
+    add-int/2addr v0, p1
+
+    const-wide/16 v1, 0x1
+
+    sub-long v1, p3, v1
+
+    and-long/2addr p3, v1
+
+    iget v1, p0, Ll/᩻ۢۙ;->۟:I
+
+    mul-int v0, v0, v1
+
+    add-int/2addr v0, p2
+
+    iget-object v1, p0, Ll/᩻ۢۙ;->֨:[J
+
+    aget-wide v2, v1, v0
+
+    or-long/2addr v2, p5
+
+    aput-wide v2, v1, v0
+
+    goto :goto_0
+
+    :cond_1d
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫()I
+    .registers 2
+
+    iget v0, p0, Ll/᩻ۢۙ;->۟:I
+
+    return v0
+.end method
+
+.method public final ֫(II)J
+    .registers 8
+
+    iget-object v0, p0, Ll/᩻ۢۙ;->֫:[J
+
+    aget-wide v1, v0, p1
+
+    if-ltz p2, :cond_1c
+
+    const/16 v0, 0x80
+
+    if-ge p2, v0, :cond_16
+
+    iget v0, p0, Ll/᩻ۢۙ;->۟:I
+
+    mul-int p2, p2, v0
+
+    add-int/2addr p2, p1
+
+    iget-object p1, p0, Ll/᩻ۢۙ;->֨:[J
+
+    aget-wide v3, p1, p2
+
+    or-long p1, v1, v3
+
+    return-wide p1
+
+    :cond_16
+    iget-object p2, p0, Ll/᩻ۢۙ;->ۡ:[J
+
+    aget-wide p1, p2, p1
+
+    or-long/2addr p1, v1
+
+    return-wide p1
+
+    :cond_1c
+    return-wide v1
+.end method

@@ -1,0 +1,192 @@
+.class public final Ll/ۚ۫֨;
+.super Ljava/lang/Object;
+.source "U8LZ"
+
+
+# static fields
+.field public static final ۡ:Ljava/util/regex/Pattern;
+
+
+# instance fields
+.field public ֨:I
+
+.field public ֫:I
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    const-string v0, "^ [0-9a-fA-F]{8} ([0-9a-fA-F]{8}) ([0-9a-fA-F]{8})"
+
+    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ۚ۫֨;->ۡ:Ljava/util/regex/Pattern;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, -0x1
+
+    iput v0, p0, Ll/ۚ۫֨;->֫:I
+
+    iput v0, p0, Ll/ۚ۫֨;->֨:I
+
+    return-void
+.end method
+
+.method private ֫(Ljava/lang/String;)Z
+    .registers 6
+
+    sget-object v0, Ll/ۚ۫֨;->ۡ:Ljava/util/regex/Pattern;
+
+    invoke-virtual {v0, p1}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/util/regex/Matcher;->find()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2b
+
+    const/4 v0, 0x1
+
+    :try_start_d
+    invoke-virtual {p1, v0}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    sget-object v2, Ll/ᩳ᩺֫;->۟:Ljava/lang/String;
+
+    const/16 v2, 0x10
+
+    invoke-static {v1, v2}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;I)I
+
+    move-result v1
+
+    const/4 v3, 0x2
+
+    invoke-virtual {p1, v3}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p1, v2}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;I)I
+
+    move-result p1
+
+    if-gtz v1, :cond_26
+
+    if-lez p1, :cond_2b
+
+    :cond_26
+    iput v1, p0, Ll/ۚ۫֨;->֫:I
+
+    iput p1, p0, Ll/ۚ۫֨;->֨:I
+    :try_end_2a
+    .catch Ljava/lang/NumberFormatException; {:try_start_d .. :try_end_2a} :catch_2b
+
+    return v0
+
+    :catch_2b
+    :cond_2b
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+
+# virtual methods
+.method public final ֫(Ll/ۧ᩻֫;)V
+    .registers 7
+
+    const/4 v0, 0x0
+
+    :goto_1
+    invoke-virtual {p1}, Ll/ۧ᩻֫;->֫()I
+
+    move-result v1
+
+    if-ge v0, v1, :cond_48
+
+    invoke-virtual {p1, v0}, Ll/ۧ᩻֫;->֫(I)Ll/ܽ᩻֫;
+
+    move-result-object v1
+
+    instance-of v2, v1, Ll/᩹ۢ֨;
+
+    const-string v3, "iTunSMPB"
+
+    if-eqz v2, :cond_24
+
+    check-cast v1, Ll/᩹ۢ֨;
+
+    iget-object v2, v1, Ll/᩹ۢ֨;->֨:Ljava/lang/String;
+
+    invoke-virtual {v3, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_45
+
+    iget-object v1, v1, Ll/᩹ۢ֨;->۟:Ljava/lang/String;
+
+    invoke-direct {p0, v1}, Ll/ۚ۫֨;->֫(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_45
+
+    goto :goto_48
+
+    :cond_24
+    instance-of v2, v1, Ll/۠ۢ֨;
+
+    if-eqz v2, :cond_45
+
+    check-cast v1, Ll/۠ۢ֨;
+
+    const-string v2, "com.apple.iTunes"
+
+    iget-object v4, v1, Ll/۠ۢ֨;->ۡ:Ljava/lang/String;
+
+    invoke-virtual {v2, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_45
+
+    iget-object v2, v1, Ll/۠ۢ֨;->֨:Ljava/lang/String;
+
+    invoke-virtual {v3, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_45
+
+    iget-object v1, v1, Ll/۠ۢ֨;->۟:Ljava/lang/String;
+
+    invoke-direct {p0, v1}, Ll/ۚ۫֨;->֫(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_45
+
+    goto :goto_48
+
+    :cond_45
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_1
+
+    :cond_48
+    :goto_48
+    return-void
+.end method

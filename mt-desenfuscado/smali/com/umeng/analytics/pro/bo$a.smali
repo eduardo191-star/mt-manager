@@ -1,0 +1,50 @@
+.class public Lcom/umeng/analytics/pro/bo$a;
+.super Ljava/lang/Object;
+.source "N62X"
+
+# interfaces
+.implements Lcom/umeng/analytics/pro/bw;
+
+
+# instance fields
+.field public final a:J
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const-wide/16 v0, -0x1
+
+    iput-wide v0, p0, Lcom/umeng/analytics/pro/bo$a;->a:J
+
+    return-void
+.end method
+
+.method public constructor <init>(I)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    int-to-long v0, p1
+
+    iput-wide v0, p0, Lcom/umeng/analytics/pro/bo$a;->a:J
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lcom/umeng/analytics/pro/ci;)Lcom/umeng/analytics/pro/bu;
+    .registers 5
+
+    new-instance v0, Lcom/umeng/analytics/pro/bo;
+
+    iget-wide v1, p0, Lcom/umeng/analytics/pro/bo$a;->a:J
+
+    invoke-direct {v0, p1, v1, v2}, Lcom/umeng/analytics/pro/bo;-><init>(Lcom/umeng/analytics/pro/ci;J)V
+
+    return-object v0
+.end method

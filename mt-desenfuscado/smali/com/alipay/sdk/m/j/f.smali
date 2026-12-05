@@ -1,0 +1,29 @@
+.class public final Lcom/alipay/sdk/m/j/f;
+.super Lcom/alipay/sdk/m/j/e;
+.source "N673"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Lcom/alipay/sdk/m/j/e;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()V
+    .registers 2
+
+    const/4 v0, 0x0
+
+    iput-byte v0, p0, Lcom/alipay/sdk/m/j/e;->a:B
+
+    new-array v0, v0, [B
+
+    iput-object v0, p0, Lcom/alipay/sdk/m/j/e;->b:[B
+
+    return-void
+.end method

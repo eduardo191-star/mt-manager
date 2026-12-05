@@ -1,0 +1,53 @@
+.class public final Ll/ᩳܳ᩺;
+.super Ljava/lang/Object;
+.source "H4NZ"
+
+# interfaces
+.implements Ll/ܿ֫֡;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/ۡ֫ۚ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۡ֫ۚ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ᩳܳ᩺;->᩹:Ll/ۡ֫ۚ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 3
+
+    check-cast p1, Ll/ܺܳ᩺;
+
+    iget-object v0, p0, Ll/ᩳܳ᩺;->᩹:Ll/ۡ֫ۚ;
+
+    invoke-static {v0}, Ll/ۡ֫ۚ;->֫(Ll/ۡ֫ۚ;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_f
+
+    invoke-virtual {p1}, Ll/ܺܳ᩺;->֨()Ljava/util/Set;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_f
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "This iterator was invalidated by a change to this MutableMethodImplementation."
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method

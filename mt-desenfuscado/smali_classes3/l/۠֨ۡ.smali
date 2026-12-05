@@ -1,0 +1,19 @@
+.class public interface abstract Ll/۠֨ۡ;
+.super Ljava/lang/Object;
+.source "PANW"
+
+
+# static fields
+.field public static final ֫:Ll/ۘ֨ۡ;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    sget-object v0, Ll/ۘ֨ۡ;->֫:Ll/ۘ֨ۡ;
+
+    sput-object v0, Ll/۠֨ۡ;->֫:Ll/ۘ֨ۡ;
+
+    return-void
+.end method

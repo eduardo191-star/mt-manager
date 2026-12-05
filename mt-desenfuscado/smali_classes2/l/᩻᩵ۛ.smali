@@ -1,0 +1,98 @@
+.class public final Ll/᩻᩵ۛ;
+.super Ll/ۜ᩵ۛ;
+.source "57L9"
+
+
+# instance fields
+.field public final synthetic ۧ:Ll/۫ܶۛ;
+
+
+# direct methods
+.method public constructor <init>(Ll/۫ܶۛ;Ll/ۗᩴۛ;)V
+    .registers 3
+
+    iput-object p1, p0, Ll/᩻᩵ۛ;->ۧ:Ll/۫ܶۛ;
+
+    invoke-direct {p0, p1, p2}, Ll/ۜ᩵ۛ;-><init>(Ll/۫ܶۛ;Ll/ۗᩴۛ;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final test(Ljava/lang/Object;Ljava/lang/Object;)Z
+    .registers 5
+
+    check-cast p1, Ll/۟ܽۜ;
+
+    check-cast p2, Ll/۟ܽۜ;
+
+    iget-object v0, p0, Ll/᩻᩵ۛ;->ۧ:Ll/۫ܶۛ;
+
+    invoke-static {v0}, Ll/۫ܶۛ;->֨(Ll/۫ܶۛ;)Ll/ۢ۠ۜ;
+
+    move-result-object v1
+
+    invoke-virtual {v1, p1}, Ll/ۢ۠ۜ;->ᩴ(Ll/۟ܽۜ;)Ll/۟ܽۜ;
+
+    move-result-object p1
+
+    sget-object v1, Ll/ۗܽۜ;->ۧ:Ll/ۗܽۜ;
+
+    invoke-virtual {p1, v1}, Ll/۟ܽۜ;->֫(Ll/ۗܽۜ;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_26
+
+    invoke-static {v0}, Ll/۫ܶۛ;->֨(Ll/۫ܶۛ;)Ll/ۢ۠ۜ;
+
+    move-result-object p1
+
+    invoke-virtual {p1, p2}, Ll/ۢ۠ۜ;->ᩴ(Ll/۟ܽۜ;)Ll/۟ܽۜ;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v1}, Ll/۟ܽۜ;->֫(Ll/ۗܽۜ;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_26
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_26
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final ֫(Ll/۟ܽۜ;Ll/۟ܽۜ;)Ll/ᩳۗۜ;
+    .registers 4
+
+    iget-object p1, p0, Ll/᩻᩵ۛ;->ۧ:Ll/۫ܶۛ;
+
+    invoke-static {p1}, Ll/۫ܶۛ;->֫(Ll/۫ܶۛ;)Ll/᩹ᩴۜ;
+
+    move-result-object p2
+
+    iget-object p2, p2, Ll/᩹ᩴۜ;->ܿ:Ll/֡᩶ۜ;
+
+    invoke-static {p1}, Ll/۫ܶۛ;->֫(Ll/۫ܶۛ;)Ll/᩹ᩴۜ;
+
+    move-result-object p1
+
+    iget-object p1, p1, Ll/᩹ᩴۜ;->ܿ:Ll/֡᩶ۜ;
+
+    new-instance v0, Ll/ۚ᩵ۛ;
+
+    invoke-direct {v0, p0, p2, p1}, Ll/ۚ᩵ۛ;-><init>(Ll/ۜ᩵ۛ;Ll/۟ܽۜ;Ll/۟ܽۜ;)V
+
+    invoke-virtual {p0, v0}, Ll/ۧ᩵ۛ;->֫(Ljava/util/function/Predicate;)Ll/ᩳۗۜ;
+
+    move-result-object p1
+
+    return-object p1
+.end method

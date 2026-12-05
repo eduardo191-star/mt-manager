@@ -1,0 +1,107 @@
+.class public final Ll/ۚ۠ۨ;
+.super Ljava/lang/Object;
+.source "V7BB"
+
+
+# instance fields
+.field public final ֨:Z
+
+.field public final ֫:J
+
+.field public final ۟:Z
+
+.field public final ۡ:J
+
+
+# direct methods
+.method public constructor <init>(JJZZ)V
+    .registers 7
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-boolean p5, p0, Ll/ۚ۠ۨ;->֨:Z
+
+    iput-boolean p6, p0, Ll/ۚ۠ۨ;->۟:Z
+
+    iput-wide p1, p0, Ll/ۚ۠ۨ;->ۡ:J
+
+    iput-wide p3, p0, Ll/ۚ۠ۨ;->֫:J
+
+    return-void
+.end method
+
+.method public static ֫()Ll/ۚ۠ۨ;
+    .registers 8
+
+    new-instance v7, Ll/ۚ۠ۨ;
+
+    const-wide/16 v1, 0x0
+
+    const-wide/16 v3, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    move-object v0, v7
+
+    invoke-direct/range {v0 .. v6}, Ll/ۚ۠ۨ;-><init>(JJZZ)V
+
+    return-object v7
+.end method
+
+.method public static ֫(J)Ll/ۚ۠ۨ;
+    .registers 9
+
+    const-wide/16 v0, 0x0
+
+    cmp-long v2, p0, v0
+
+    if-gtz v2, :cond_9
+
+    const-wide/16 p0, -0x1
+
+    goto :goto_c
+
+    :cond_9
+    const-wide/16 v0, 0x1
+
+    sub-long/2addr p0, v0
+
+    :goto_c
+    move-wide v3, p0
+
+    new-instance p0, Ll/ۚ۠ۨ;
+
+    const/4 v6, 0x1
+
+    const-wide/16 v1, 0x0
+
+    const/4 v5, 0x0
+
+    move-object v0, p0
+
+    invoke-direct/range {v0 .. v6}, Ll/ۚ۠ۨ;-><init>(JJZZ)V
+
+    return-object p0
+.end method
+
+.method public static ֫(JJ)Ll/ۚ۠ۨ;
+    .registers 12
+
+    new-instance v7, Ll/ۚ۠ۨ;
+
+    const/4 v5, 0x1
+
+    const/4 v6, 0x1
+
+    move-object v0, v7
+
+    move-wide v1, p0
+
+    move-wide v3, p2
+
+    invoke-direct/range {v0 .. v6}, Ll/ۚ۠ۨ;-><init>(JJZZ)V
+
+    return-object v7
+.end method

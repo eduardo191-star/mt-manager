@@ -1,0 +1,46 @@
+.class public final Ll/ܽۧ۬;
+.super Ll/֨ۘ۬;
+.source "JBI9"
+
+
+# instance fields
+.field public final synthetic ֨:Ll/ۗ᩶۬;
+
+.field public final synthetic ֫:Ll/ۗ᩶۬;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۧۧ۬;Ll/ۗ᩶۬;Ll/ۗ᩶۬;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p2, p0, Ll/ܽۧ۬;->֨:Ll/ۗ᩶۬;
+
+    iput-object p3, p0, Ll/ܽۧ۬;->֫:Ll/ۗ᩶۬;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ll/ۗ᩶۬;)Ll/ۗ᩶۬;
+    .registers 4
+
+    invoke-virtual {p1}, Ll/ۗ᩶۬;->᩻()I
+
+    move-result v0
+
+    iget-object v1, p0, Ll/ܽۧ۬;->֨:Ll/ۗ᩶۬;
+
+    invoke-virtual {v1}, Ll/ۗ᩶۬;->᩻()I
+
+    move-result v1
+
+    if-ne v0, v1, :cond_e
+
+    iget-object p1, p0, Ll/ܽۧ۬;->֫:Ll/ۗ᩶۬;
+
+    :cond_e
+    return-object p1
+.end method

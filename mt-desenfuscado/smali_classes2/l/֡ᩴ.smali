@@ -1,0 +1,140 @@
+.class public final Ll/֡ᩴ;
+.super Ljava/lang/Object;
+.source "N5WY"
+
+
+# instance fields
+.field public final ֨:Landroid/os/Bundle;
+
+.field public ֫:Z
+
+.field public final ۙ:Ljava/lang/CharSequence;
+
+.field public ۟:Z
+
+.field public final ۡ:Ll/ܺۧ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ܺۧ;Landroid/text/SpannableStringBuilder;)V
+    .registers 5
+
+    new-instance v0, Landroid/os/Bundle;
+
+    invoke-direct {v0}, Landroid/os/Bundle;-><init>()V
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v1, 0x1
+
+    iput-boolean v1, p0, Ll/֡ᩴ;->֫:Z
+
+    iput-boolean v1, p0, Ll/֡ᩴ;->۟:Z
+
+    iput-object p1, p0, Ll/֡ᩴ;->ۡ:Ll/ܺۧ;
+
+    invoke-static {p2}, Ll/᩸ᩴ;->֨(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/֡ᩴ;->ۙ:Ljava/lang/CharSequence;
+
+    iput-object v0, p0, Ll/֡ᩴ;->֨:Landroid/os/Bundle;
+
+    iput-boolean v1, p0, Ll/֡ᩴ;->֫:Z
+
+    iput-boolean v1, p0, Ll/֡ᩴ;->۟:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫()Ll/ܰᩴ;
+    .registers 14
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    new-instance v1, Ljava/util/ArrayList;
+
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
+
+    move-result v2
+
+    const/4 v3, 0x0
+
+    if-eqz v2, :cond_13
+
+    move-object v10, v3
+
+    goto :goto_20
+
+    :cond_13
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v2
+
+    new-array v2, v2, [Ll/ۢ᩶;
+
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [Ll/ۢ᩶;
+
+    move-object v10, v0
+
+    :goto_20
+    invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_28
+
+    :goto_26
+    move-object v9, v3
+
+    goto :goto_36
+
+    :cond_28
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    new-array v0, v0, [Ll/ۢ᩶;
+
+    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object v0
+
+    move-object v3, v0
+
+    check-cast v3, [Ll/ۢ᩶;
+
+    goto :goto_26
+
+    :goto_36
+    new-instance v0, Ll/ܰᩴ;
+
+    iget-boolean v11, p0, Ll/֡ᩴ;->֫:Z
+
+    iget-boolean v12, p0, Ll/֡ᩴ;->۟:Z
+
+    iget-object v5, p0, Ll/֡ᩴ;->ۡ:Ll/ܺۧ;
+
+    iget-object v6, p0, Ll/֡ᩴ;->ۙ:Ljava/lang/CharSequence;
+
+    const/4 v7, 0x0
+
+    iget-object v8, p0, Ll/֡ᩴ;->֨:Landroid/os/Bundle;
+
+    move-object v4, v0
+
+    invoke-direct/range {v4 .. v12}, Ll/ܰᩴ;-><init>(Ll/ܺۧ;Ljava/lang/CharSequence;Landroid/app/PendingIntent;Landroid/os/Bundle;[Ll/ۢ᩶;[Ll/ۢ᩶;ZZ)V
+
+    return-object v0
+.end method

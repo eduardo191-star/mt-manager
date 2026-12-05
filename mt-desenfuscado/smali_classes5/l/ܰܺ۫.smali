@@ -1,0 +1,795 @@
+.class public Ll/ܰܺ۫;
+.super Ll/֡᩶۫;
+.source "C5P7"
+
+
+# static fields
+.field public static final synthetic ܿ֨:I
+
+
+# instance fields
+.field public ۙ֨:Ljava/lang/String;
+
+.field public ۟֨:Landroid/text/SpannableStringBuilder;
+
+.field public ܶ֨:[Landroid/widget/TextView;
+
+.field public ᩵֨:Ll/֨᩺ۙ;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ll/֡᩶۫;-><init>()V
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֨(Ll/ܰܺ۫;)[Landroid/widget/TextView;
+    .registers 1
+
+    iget-object p0, p0, Ll/ܰܺ۫;->ܶ֨:[Landroid/widget/TextView;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic ֫(Ll/ܰܺ۫;)Ljava/lang/String;
+    .registers 1
+
+    iget-object p0, p0, Ll/ܰܺ۫;->ۙ֨:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public static ֫(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Ljava/lang/String;)V
+    .registers 7
+
+    invoke-static {p2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_7
+
+    return-void
+
+    :cond_7
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result v0
+
+    if-lez v0, :cond_12
+
+    const-string v0, "\n\n"
+
+    invoke-virtual {p0, v0}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+
+    :cond_12
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result v0
+
+    invoke-virtual {p0, p1}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result p1
+
+    new-instance v1, Landroid/text/style/ForegroundColorSpan;
+
+    sget v2, Ll/᩸ܺ۫;->֫:I
+
+    invoke-direct {v1, v2}, Landroid/text/style/ForegroundColorSpan;-><init>(I)V
+
+    const/16 v2, 0x21
+
+    invoke-virtual {p0, v1, v0, p1, v2}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    new-instance v1, Landroid/text/style/StyleSpan;
+
+    const/4 v3, 0x1
+
+    invoke-direct {v1, v3}, Landroid/text/style/StyleSpan;-><init>(I)V
+
+    invoke-virtual {p0, v1, v0, p1, v2}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    const-string p1, "\n"
+
+    invoke-virtual {p0, p1}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result p1
+
+    invoke-virtual {p0, p2}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result p2
+
+    new-instance v0, Landroid/text/style/ForegroundColorSpan;
+
+    sget v1, Ll/᩸ܺ۫;->ܿ֫:I
+
+    invoke-direct {v0, v1}, Landroid/text/style/ForegroundColorSpan;-><init>(I)V
+
+    invoke-virtual {p0, v0, p1, p2, v2}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    return-void
+.end method
+
+.method private ֫(Ll/֨᩺ۙ;)V
+    .registers 7
+
+    :try_start_0
+    invoke-virtual {p1}, Ll/֨᩺ۙ;->ۨ֨()Ljava/io/InputStream;
+
+    move-result-object p1
+    :try_end_4
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_4} :catch_aa
+
+    :try_start_4
+    invoke-static {p1}, Ll/ܽۛܰ;->֫(Ljava/io/InputStream;)Ll/ܽۛܰ;
+
+    move-result-object v0
+
+    invoke-virtual {p0}, Ll/ۛۙ;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
+
+    move-result-object v1
+
+    iget-object v1, v1, Landroid/content/res/Configuration;->locale:Ljava/util/Locale;
+
+    new-instance v2, Landroid/text/SpannableStringBuilder;
+
+    invoke-direct {v2}, Landroid/text/SpannableStringBuilder;-><init>()V
+
+    const-string v3, "Full Name"
+
+    const/4 v4, 0x4
+
+    invoke-virtual {v0, v4, v1}, Ll/ܽۛܰ;->֫(ILjava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v2, v3, v4}, Ll/ܰܺ۫;->֫(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v3, "Font Family"
+
+    const/4 v4, 0x1
+
+    invoke-virtual {v0, v4, v1}, Ll/ܽۛܰ;->֫(ILjava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v2, v3, v4}, Ll/ܰܺ۫;->֫(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v3, "Font Subfamily"
+
+    const/4 v4, 0x2
+
+    invoke-virtual {v0, v4, v1}, Ll/ܽۛܰ;->֫(ILjava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v2, v3, v4}, Ll/ܰܺ۫;->֫(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v3, "Unique Subfamily Identification"
+
+    const/4 v4, 0x3
+
+    invoke-virtual {v0, v4, v1}, Ll/ܽۛܰ;->֫(ILjava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v2, v3, v4}, Ll/ܰܺ۫;->֫(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v3, "Version"
+
+    const/4 v4, 0x5
+
+    invoke-virtual {v0, v4, v1}, Ll/ܽۛܰ;->֫(ILjava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v2, v3, v4}, Ll/ܰܺ۫;->֫(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v3, "Post Script"
+
+    const/4 v4, 0x6
+
+    invoke-virtual {v0, v4, v1}, Ll/ܽۛܰ;->֫(ILjava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v2, v3, v4}, Ll/ܰܺ۫;->֫(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v3, "Trademark"
+
+    const/4 v4, 0x7
+
+    invoke-virtual {v0, v4, v1}, Ll/ܽۛܰ;->֫(ILjava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v2, v3, v4}, Ll/ܰܺ۫;->֫(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v3, "Manufacturer"
+
+    const/16 v4, 0x8
+
+    invoke-virtual {v0, v4, v1}, Ll/ܽۛܰ;->֫(ILjava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v2, v3, v4}, Ll/ܰܺ۫;->֫(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v3, "Designer"
+
+    const/16 v4, 0x9
+
+    invoke-virtual {v0, v4, v1}, Ll/ܽۛܰ;->֫(ILjava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v2, v3, v4}, Ll/ܰܺ۫;->֫(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v3, "Description"
+
+    const/16 v4, 0xa
+
+    invoke-virtual {v0, v4, v1}, Ll/ܽۛܰ;->֫(ILjava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v2, v3, v4}, Ll/ܰܺ۫;->֫(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v3, "Copyright"
+
+    const/4 v4, 0x0
+
+    invoke-virtual {v0, v4, v1}, Ll/ܽۛܰ;->֫(ILjava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v2, v3, v4}, Ll/ܰܺ۫;->֫(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v3, "License"
+
+    const/16 v4, 0xd
+
+    invoke-virtual {v0, v4, v1}, Ll/ܽۛܰ;->֫(ILjava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v2, v3, v0}, Ll/ܰܺ۫;->֫(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Ljava/lang/String;)V
+
+    iput-object v2, p0, Ll/ܰܺ۫;->۟֨:Landroid/text/SpannableStringBuilder;
+
+    invoke-virtual {p0}, Ll/ۛۙ;->invalidateOptionsMenu()V
+    :try_end_98
+    .catchall {:try_start_4 .. :try_end_98} :catchall_9e
+
+    if-eqz p1, :cond_aa
+
+    :try_start_9a
+    invoke-virtual {p1}, Ljava/io/InputStream;->close()V
+    :try_end_9d
+    .catch Ljava/io/IOException; {:try_start_9a .. :try_end_9d} :catch_aa
+
+    return-void
+
+    :catchall_9e
+    move-exception v0
+
+    if-eqz p1, :cond_a9
+
+    :try_start_a1
+    invoke-virtual {p1}, Ljava/io/InputStream;->close()V
+    :try_end_a4
+    .catchall {:try_start_a1 .. :try_end_a4} :catchall_a5
+
+    goto :goto_a9
+
+    :catchall_a5
+    move-exception p1
+
+    :try_start_a6
+    invoke-virtual {v0, p1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :cond_a9
+    :goto_a9
+    throw v0
+    :try_end_aa
+    .catch Ljava/io/IOException; {:try_start_a6 .. :try_end_aa} :catch_aa
+
+    :catch_aa
+    :cond_aa
+    return-void
+.end method
+
+.method public static bridge synthetic ֫(Ll/ܰܺ۫;Ljava/lang/String;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ܰܺ۫;->ۙ֨:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onCreate(Landroid/os/Bundle;)V
+    .registers 7
+
+    invoke-super {p0, p1}, Ll/֡᩶۫;->onCreate(Landroid/os/Bundle;)V
+
+    const p1, 0x7f120404
+
+    invoke-virtual {p0, p1}, Ll/֡᩶۫;->֨(I)Landroid/view/View;
+
+    const p1, 0x7f0d0028
+
+    invoke-virtual {p0, p1}, Ll/֡᩶۫;->֨(I)Landroid/view/View;
+
+    const/4 p1, 0x6
+
+    new-array v0, p1, [I
+
+    fill-array-data v0, :array_120
+
+    new-array p1, p1, [Landroid/widget/TextView;
+
+    iput-object p1, p0, Ll/ܰܺ۫;->ܶ֨:[Landroid/widget/TextView;
+
+    const/4 p1, 0x0
+
+    const/4 v1, 0x0
+
+    :goto_1b
+    iget-object v2, p0, Ll/ܰܺ۫;->ܶ֨:[Landroid/widget/TextView;
+
+    array-length v3, v2
+
+    if-ge v1, v3, :cond_2d
+
+    aget v3, v0, v1
+
+    invoke-virtual {p0, v3}, Ll/֡᩶۫;->֨(I)Landroid/view/View;
+
+    move-result-object v3
+
+    check-cast v3, Landroid/widget/TextView;
+
+    aput-object v3, v2, v1
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_1b
+
+    :cond_2d
+    sget-object v0, Ll/֡ᩴ۫;->᩶:Ll/ۘ۫۬;
+
+    const-string v1, "font_viewer_displayed_text"
+
+    const-string v2, ""
+
+    invoke-interface {v0, v1, v2}, Ll/ۘ۫۬;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ܰܺ۫;->ۙ֨:Ljava/lang/String;
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_48
+
+    const v0, 0x7f120093
+
+    invoke-virtual {p0, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ܰܺ۫;->ۙ֨:Ljava/lang/String;
+
+    :cond_48
+    iget-object v0, p0, Ll/ܰܺ۫;->ۙ֨:Ljava/lang/String;
+
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    const/16 v1, 0xc8
+
+    if-le v0, v1, :cond_5a
+
+    iget-object v0, p0, Ll/ܰܺ۫;->ۙ֨:Ljava/lang/String;
+
+    invoke-virtual {v0, p1, v1}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ܰܺ۫;->ۙ֨:Ljava/lang/String;
+
+    :cond_5a
+    iget-object v0, p0, Ll/ܰܺ۫;->ܶ֨:[Landroid/widget/TextView;
+
+    array-length v1, v0
+
+    const/4 v2, 0x0
+
+    :goto_5e
+    if-ge v2, v1, :cond_6a
+
+    aget-object v3, v0, v2
+
+    iget-object v4, p0, Ll/ܰܺ۫;->ۙ֨:Ljava/lang/String;
+
+    invoke-virtual {v3, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_5e
+
+    :cond_6a
+    const v0, 0x7f0a068a
+
+    invoke-virtual {p0, v0}, Ll/֡᩶۫;->֨(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ܰ᩻;
+
+    iput-object v0, p0, Ll/֡᩶۫;->ܺ֫:Ll/ܰ᩻;
+
+    invoke-virtual {p0, v0}, Ll/֡᩶۫;->֫(Ll/ܰ᩻;)V
+
+    invoke-virtual {p0}, Ll/֡᩶۫;->ۤ()V
+
+    iget-object v0, p0, Ll/֡᩶۫;->ܺ֫:Ll/ܰ᩻;
+
+    new-instance v1, Ll/ۛ֨᩵;
+
+    const/4 v2, 0x3
+
+    invoke-direct {v1, v2, p0}, Ll/ۛ֨᩵;-><init>(ILjava/lang/Object;)V
+
+    invoke-virtual {v0, v1}, Ll/ܰ᩻;->setNavigationOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    invoke-static {p0}, Ll/᩹᩺ۙ;->֫(Ll/֡᩶۫;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_8e
+
+    goto/16 :goto_11e
+
+    :cond_8e
+    :try_start_8e
+    invoke-virtual {p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/᩹᩺ۙ;->֫(Landroid/content/Intent;)Ll/֨᩺ۙ;
+
+    move-result-object v0
+
+    iget-object v1, p0, Ll/֡᩶۫;->ܺ֫:Ll/ܰ᩻;
+
+    invoke-virtual {v0}, Ll/֨᩺ۙ;->getName()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ll/ܰ᩻;->setSubtitle(Ljava/lang/CharSequence;)V
+    :try_end_9f
+    .catchall {:try_start_8e .. :try_end_9f} :catchall_115
+
+    :try_start_9f
+    new-instance v1, Ljava/io/FileInputStream;
+
+    invoke-virtual {v0}, Ll/֨᩺ۙ;->۬֫()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/io/FileInputStream;-><init>(Ljava/lang/String;)V
+    :try_end_a8
+    .catch Ljava/lang/Exception; {:try_start_9f .. :try_end_a8} :catch_d4
+    .catchall {:try_start_9f .. :try_end_a8} :catchall_115
+
+    :try_start_a8
+    sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v3, 0x1a
+
+    if-lt v2, v3, :cond_be
+
+    new-instance v2, Landroid/graphics/Typeface$Builder;
+
+    invoke-virtual {v1}, Ljava/io/FileInputStream;->getFD()Ljava/io/FileDescriptor;
+
+    move-result-object v2
+
+    new-instance v3, Landroid/graphics/Typeface$Builder;
+
+    invoke-direct {v3, v2}, Landroid/graphics/Typeface$Builder;-><init>(Ljava/io/FileDescriptor;)V
+
+    invoke-virtual {v3}, Landroid/graphics/Typeface$Builder;->build()Landroid/graphics/Typeface;
+
+    move-result-object v2
+
+    goto :goto_c6
+
+    :cond_be
+    invoke-virtual {v0}, Ll/֨᩺ۙ;->֫֫()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v2}, Landroid/graphics/Typeface;->createFromFile(Ljava/lang/String;)Landroid/graphics/Typeface;
+
+    move-result-object v2
+    :try_end_c6
+    .catchall {:try_start_a8 .. :try_end_c6} :catchall_ca
+
+    :goto_c6
+    :try_start_c6
+    invoke-virtual {v1}, Ljava/io/FileInputStream;->close()V
+    :try_end_c9
+    .catch Ljava/lang/Exception; {:try_start_c6 .. :try_end_c9} :catch_d4
+    .catchall {:try_start_c6 .. :try_end_c9} :catchall_115
+
+    goto :goto_ea
+
+    :catchall_ca
+    move-exception v2
+
+    :try_start_cb
+    invoke-virtual {v1}, Ljava/io/FileInputStream;->close()V
+    :try_end_ce
+    .catchall {:try_start_cb .. :try_end_ce} :catchall_cf
+
+    goto :goto_d3
+
+    :catchall_cf
+    move-exception v1
+
+    :try_start_d0
+    invoke-virtual {v2, v1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_d3
+    throw v2
+    :try_end_d4
+    .catch Ljava/lang/Exception; {:try_start_d0 .. :try_end_d4} :catch_d4
+    .catchall {:try_start_d0 .. :try_end_d4} :catchall_115
+
+    :catch_d4
+    :try_start_d4
+    sget-object v1, Ll/ۚ᩺ۙ;->ܿ:Ll/֨᩺ۙ;
+
+    invoke-virtual {v1}, Ll/֨᩺ۙ;->᩻֫()Ll/֨᩺ۙ;
+
+    move-result-object v1
+
+    iput-object v1, p0, Ll/ܰܺ۫;->᩵֨:Ll/֨᩺ۙ;
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v1, v2, v2}, Ll/֨᩺ۙ;->֫(Ll/֨᩺ۙ;Ll/ۜۖۙ;Ll/᩻ᩴۙ;)V
+
+    iget-object v0, p0, Ll/ܰܺ۫;->᩵֨:Ll/֨᩺ۙ;
+
+    invoke-virtual {v0}, Ll/֨᩺ۙ;->֫֫()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Landroid/graphics/Typeface;->createFromFile(Ljava/lang/String;)Landroid/graphics/Typeface;
+
+    move-result-object v2
+
+    :goto_ea
+    if-eqz v2, :cond_10d
+
+    sget-object v1, Landroid/graphics/Typeface;->DEFAULT:Landroid/graphics/Typeface;
+
+    if-eq v2, v1, :cond_10d
+
+    iget-object v1, p0, Ll/ܰܺ۫;->ܶ֨:[Landroid/widget/TextView;
+
+    array-length v3, v1
+
+    :goto_f3
+    if-ge p1, v3, :cond_fd
+
+    aget-object v4, v1, p1
+
+    invoke-virtual {v4, v2}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
+
+    add-int/lit8 p1, p1, 0x1
+
+    goto :goto_f3
+
+    :cond_fd
+    const p1, 0x7f0a060e
+
+    invoke-virtual {p0, p1}, Ll/֡᩶۫;->֨(I)Landroid/view/View;
+
+    move-result-object p1
+
+    check-cast p1, Landroid/widget/TextView;
+
+    invoke-virtual {p1, v2}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
+
+    invoke-direct {p0, v0}, Ll/ܰܺ۫;->֫(Ll/֨᩺ۙ;)V
+
+    goto :goto_11e
+
+    :cond_10d
+    new-instance p1, Ljava/lang/Exception;
+
+    const-string v0, "Invalid font file"
+
+    invoke-direct {p1, v0}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
+
+    throw p1
+    :try_end_115
+    .catchall {:try_start_d4 .. :try_end_115} :catchall_115
+
+    :catchall_115
+    const p1, 0x7f1208d0
+
+    invoke-static {p1}, Ll/۟᩷ۨ;->֫(I)Ll/۟᩷ۨ;
+
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+
+    :goto_11e
+    return-void
+
+    nop
+
+    :array_120
+    .array-data 4
+        0x7f0a0610
+        0x7f0a0611
+        0x7f0a0612
+        0x7f0a0613
+        0x7f0a0614
+        0x7f0a0615
+    .end array-data
+.end method
+
+.method public final onCreateOptionsMenu(Landroid/view/Menu;)Z
+    .registers 4
+
+    invoke-virtual {p0}, Ll/ۛۙ;->getMenuInflater()Landroid/view/MenuInflater;
+
+    move-result-object v0
+
+    const v1, 0x7f0f000d
+
+    invoke-virtual {v0, v1, p1}, Landroid/view/MenuInflater;->inflate(ILandroid/view/Menu;)V
+
+    iget-object v0, p0, Ll/ܰܺ۫;->۟֨:Landroid/text/SpannableStringBuilder;
+
+    if-nez v0, :cond_19
+
+    const v0, 0x7f0a02ab
+
+    invoke-interface {p1, v0}, Landroid/view/Menu;->findItem(I)Landroid/view/MenuItem;
+
+    move-result-object p1
+
+    const/4 v0, 0x0
+
+    invoke-interface {p1, v0}, Landroid/view/MenuItem;->setVisible(Z)Landroid/view/MenuItem;
+
+    :cond_19
+    const/4 p1, 0x1
+
+    return p1
+.end method
+
+.method public final onDestroy()V
+    .registers 2
+
+    invoke-super {p0}, Ll/֡᩶۫;->onDestroy()V
+
+    iget-object v0, p0, Ll/ܰܺ۫;->᩵֨:Ll/֨᩺ۙ;
+
+    if-eqz v0, :cond_a
+
+    invoke-virtual {v0}, Ll/֨᩺ۙ;->ۧ()Z
+
+    :cond_a
+    return-void
+.end method
+
+.method public final onOptionsItemSelected(Landroid/view/MenuItem;)Z
+    .registers 5
+
+    invoke-interface {p1}, Landroid/view/MenuItem;->getItemId()I
+
+    move-result p1
+
+    const v0, 0x7f0a0183
+
+    const/4 v1, 0x1
+
+    if-ne p1, v0, :cond_29
+
+    new-instance p1, Ll/֡ܺ۫;
+
+    invoke-direct {p1, p0, p0}, Ll/֡ܺ۫;-><init>(Ll/ܰܺ۫;Ll/ܰܺ۫;)V
+
+    const v0, 0x7f1202e1
+
+    invoke-virtual {p1, v0}, Ll/᩷ۘۙ;->۬(I)V
+
+    iget-object v0, p0, Ll/ܰܺ۫;->ۙ֨:Ljava/lang/String;
+
+    invoke-virtual {p1, v0}, Ll/᩷ۘۙ;->֫(Ljava/lang/CharSequence;)V
+
+    const/16 v0, 0xc8
+
+    invoke-virtual {p1, v0}, Ll/᩷ۘۙ;->᩵(I)V
+
+    invoke-virtual {p1}, Ll/᩷ۘۙ;->ۢ()V
+
+    invoke-virtual {p1}, Ll/᩷ۘۙ;->᩻()V
+
+    invoke-virtual {p1, v1}, Ll/᩷ۘۙ;->֨(Z)V
+
+    return v1
+
+    :cond_29
+    const v0, 0x7f0a02ab
+
+    if-ne p1, v0, :cond_52
+
+    invoke-virtual {p0}, Ll/֡᩶۫;->buildDialog()Ll/ۤۤۨ;
+
+    move-result-object p1
+
+    iget-object v0, p0, Ll/ܰܺ۫;->۟֨:Landroid/text/SpannableStringBuilder;
+
+    invoke-virtual {p1, v0}, Ll/ۤۤۨ;->֫(Ljava/lang/CharSequence;)V
+
+    const v0, 0x7f12018c
+
+    const/4 v2, 0x0
+
+    invoke-virtual {p1, v0, v2}, Ll/ۤۤۨ;->۟(ILandroid/content/DialogInterface$OnClickListener;)V
+
+    invoke-virtual {p1}, Ll/ۤۤۨ;->ۡ()Ll/᩷ۤۨ;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ll/ܿ֫۬;->֫(Ll/᩷ۤۨ;)V
+
+    const v0, 0x102000b
+
+    invoke-virtual {p1, v0}, Ll/᩷ۤۨ;->֫(I)Landroid/view/View;
+
+    move-result-object p1
+
+    check-cast p1, Landroid/widget/TextView;
+
+    invoke-virtual {p1, v1}, Landroid/widget/TextView;->setTextIsSelectable(Z)V
+
+    return v1
+
+    :cond_52
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final ۗ()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "FontViewer"
+
+    return-object v0
+.end method

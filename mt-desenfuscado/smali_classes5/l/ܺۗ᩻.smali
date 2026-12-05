@@ -1,0 +1,469 @@
+.class public final Ll/ܺۗ᩻;
+.super Ll/۠ۚ᩻;
+.source "X5U"
+
+# interfaces
+.implements Ljava/lang/Cloneable;
+
+
+# instance fields
+.field public ܽ:Ll/ܺۗ᩻;
+
+.field public ᩴ:I
+
+.field public ᩶:Ll/ܺۗ᩻;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 3
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x0
+
+    invoke-direct {p0, v0, v1}, Ll/۠ۚ᩻;-><init>(ILjava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(ILjava/lang/Object;)V
+    .registers 3
+
+    invoke-direct {p0, p1, p2}, Ll/۠ۚ᩻;-><init>(ILjava/lang/Object;)V
+
+    const/high16 p1, -0x40000000    # -2.0f
+
+    iput p1, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic clone()Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/ܺۗ᩻;->clone()Ll/ܺۗ᩻;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final clone()Ll/ܺۗ᩻;
+    .registers 3
+
+    :try_start_0
+    invoke-super {p0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ܺۗ᩻;
+    :try_end_6
+    .catch Ljava/lang/CloneNotSupportedException; {:try_start_0 .. :try_end_6} :catch_13
+
+    iget v1, p0, Ll/۠ۚ᩻;->᩹:I
+
+    iput v1, v0, Ll/۠ۚ᩻;->᩹:I
+
+    iget-object v1, p0, Ll/۠ۚ᩻;->ۗ:Ljava/lang/Object;
+
+    iput-object v1, v0, Ll/۠ۚ᩻;->ۗ:Ljava/lang/Object;
+
+    iget v1, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    iput v1, v0, Ll/ܺۗ᩻;->ᩴ:I
+
+    return-object v0
+
+    :catch_13
+    new-instance v0, Ljava/lang/InternalError;
+
+    invoke-direct {v0}, Ljava/lang/InternalError;-><init>()V
+
+    throw v0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 5
+
+    instance-of v0, p1, Ljava/util/Map$Entry;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_6
+
+    return v1
+
+    :cond_6
+    check-cast p1, Ljava/util/Map$Entry;
+
+    iget v0, p0, Ll/۠ۚ᩻;->᩹:I
+
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/Integer;
+
+    invoke-virtual {v2}, Ljava/lang/Integer;->intValue()I
+
+    move-result v2
+
+    if-ne v0, v2, :cond_24
+
+    iget-object v0, p0, Ll/۠ۚ᩻;->ۗ:Ljava/lang/Object;
+
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object p1
+
+    invoke-static {v0, p1}, Ll/֡ܿ᩸;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_24
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_24
+    return v1
+.end method
+
+.method public final hashCode()I
+    .registers 3
+
+    iget v0, p0, Ll/۠ۚ᩻;->᩹:I
+
+    iget-object v1, p0, Ll/۠ۚ᩻;->ۗ:Ljava/lang/Object;
+
+    if-nez v1, :cond_8
+
+    const/4 v1, 0x0
+
+    goto :goto_c
+
+    :cond_8
+    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
+
+    move-result v1
+
+    :goto_c
+    xor-int/2addr v0, v1
+
+    return v0
+.end method
+
+.method public final setValue(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ۚ᩻;->ۗ:Ljava/lang/Object;
+
+    iput-object p1, p0, Ll/۠ۚ᩻;->ۗ:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 3
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget v1, p0, Ll/۠ۚ᩻;->᩹:I
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, "=>"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Ll/۠ۚ᩻;->ۗ:Ljava/lang/Object;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֡()Ll/ܺۗ᩻;
+    .registers 4
+
+    iget-object v0, p0, Ll/ܺۗ᩻;->᩶:Ll/ܺۗ᩻;
+
+    iget v1, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    const/high16 v2, 0x40000000    # 2.0f
+
+    and-int/2addr v1, v2
+
+    if-nez v1, :cond_13
+
+    :goto_9
+    iget v1, v0, Ll/ܺۗ᩻;->ᩴ:I
+
+    const/high16 v2, -0x80000000
+
+    and-int/2addr v1, v2
+
+    if-nez v1, :cond_13
+
+    iget-object v0, v0, Ll/ܺۗ᩻;->ܽ:Ll/ܺۗ᩻;
+
+    goto :goto_9
+
+    :cond_13
+    return-object v0
+.end method
+
+.method public final ֨(Ll/ܺۗ᩻;)V
+    .registers 4
+
+    iget v0, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    const v1, 0x7fffffff
+
+    and-int/2addr v0, v1
+
+    iput v0, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    iput-object p1, p0, Ll/ܺۗ᩻;->ܽ:Ll/ܺۗ᩻;
+
+    return-void
+.end method
+
+.method public final ֨()Z
+    .registers 3
+
+    iget v0, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    const/4 v1, 0x1
+
+    and-int/2addr v0, v1
+
+    if-eqz v0, :cond_7
+
+    return v1
+
+    :cond_7
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ֫(Ll/ܺۗ᩻;)V
+    .registers 4
+
+    iget v0, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    const/high16 v1, 0x40000000    # 2.0f
+
+    or-int/2addr v0, v1
+
+    iput v0, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    iput-object p1, p0, Ll/ܺۗ᩻;->᩶:Ll/ܺۗ᩻;
+
+    return-void
+.end method
+
+.method public final ֫(Z)V
+    .registers 2
+
+    if-eqz p1, :cond_9
+
+    iget p1, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    or-int/lit8 p1, p1, 0x1
+
+    iput p1, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    return-void
+
+    :cond_9
+    iget p1, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    and-int/lit8 p1, p1, -0x2
+
+    iput p1, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    return-void
+.end method
+
+.method public final ۟(Z)V
+    .registers 3
+
+    iget p1, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    const v0, 0x7fffffff
+
+    and-int/2addr p1, v0
+
+    iput p1, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    return-void
+.end method
+
+.method public final ۡ()Ll/ܺۗ᩻;
+    .registers 3
+
+    iget v0, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    const/high16 v1, 0x40000000    # 2.0f
+
+    and-int/2addr v0, v1
+
+    if-eqz v0, :cond_9
+
+    const/4 v0, 0x0
+
+    return-object v0
+
+    :cond_9
+    iget-object v0, p0, Ll/ܺۗ᩻;->᩶:Ll/ܺۗ᩻;
+
+    return-object v0
+.end method
+
+.method public final ۡ(Ll/ܺۗ᩻;)V
+    .registers 4
+
+    iget v0, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    const/high16 v1, -0x80000000
+
+    or-int/2addr v0, v1
+
+    iput v0, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    iput-object p1, p0, Ll/ܺۗ᩻;->ܽ:Ll/ܺۗ᩻;
+
+    return-void
+.end method
+
+.method public final ۡ(Z)V
+    .registers 3
+
+    if-eqz p1, :cond_a
+
+    iget p1, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    const/high16 v0, 0x40000000    # 2.0f
+
+    or-int/2addr p1, v0
+
+    iput p1, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    return-void
+
+    :cond_a
+    iget p1, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    const v0, -0x40000001    # -1.9999999f
+
+    and-int/2addr p1, v0
+
+    iput p1, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    return-void
+.end method
+
+.method public final ܰ()Ll/ܺۗ᩻;
+    .registers 3
+
+    iget v0, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    const/high16 v1, -0x80000000
+
+    and-int/2addr v0, v1
+
+    if-eqz v0, :cond_9
+
+    const/4 v0, 0x0
+
+    return-object v0
+
+    :cond_9
+    iget-object v0, p0, Ll/ܺۗ᩻;->ܽ:Ll/ܺۗ᩻;
+
+    return-object v0
+.end method
+
+.method public final ܿ()Z
+    .registers 3
+
+    iget v0, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    const/high16 v1, 0x40000000    # 2.0f
+
+    and-int/2addr v0, v1
+
+    if-eqz v0, :cond_9
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_9
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ᩵()Ll/ܺۗ᩻;
+    .registers 4
+
+    iget-object v0, p0, Ll/ܺۗ᩻;->ܽ:Ll/ܺۗ᩻;
+
+    iget v1, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    const/high16 v2, -0x80000000
+
+    and-int/2addr v1, v2
+
+    if-nez v1, :cond_13
+
+    :goto_9
+    iget v1, v0, Ll/ܺۗ᩻;->ᩴ:I
+
+    const/high16 v2, 0x40000000    # 2.0f
+
+    and-int/2addr v1, v2
+
+    if-nez v1, :cond_13
+
+    iget-object v0, v0, Ll/ܺۗ᩻;->᩶:Ll/ܺۗ᩻;
+
+    goto :goto_9
+
+    :cond_13
+    return-object v0
+.end method
+
+.method public final ᩸()Z
+    .registers 3
+
+    iget v0, p0, Ll/ܺۗ᩻;->ᩴ:I
+
+    const/high16 v1, -0x80000000
+
+    and-int/2addr v0, v1
+
+    if-eqz v0, :cond_9
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_9
+    const/4 v0, 0x0
+
+    return v0
+.end method

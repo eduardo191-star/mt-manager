@@ -1,0 +1,356 @@
+.class public final Ll/ܽܳ۟;
+.super Ljava/lang/Object;
+.source "B6NL"
+
+
+# instance fields
+.field public ֨:Z
+
+.field public volatile ֫:Z
+
+.field public final ۙ:Landroid/os/Handler;
+
+.field public ۟:Z
+
+.field public final ۡ:Ll/ܳ۠ۙ;
+
+.field public final ۢ:I
+
+.field public final ۨ:Ll/ۧܳ۟;
+
+.field public final ۫:Ll/ۨۡ۬;
+
+.field public final ۬:Ll/ۜᩳ۟;
+
+.field public final ܶ:Ljava/lang/Runnable;
+
+.field public final ܿ:Ljava/util/function/BooleanSupplier;
+
+.field public final ᩵:I
+
+
+# direct methods
+.method public constructor <init>(Ll/ۜᩳ۟;Ll/֡᩶۫;ILjava/util/function/BooleanSupplier;)V
+    .registers 8
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Landroid/os/Handler;
+
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    iput-object v0, p0, Ll/ܽܳ۟;->ۙ:Landroid/os/Handler;
+
+    new-instance v1, Ll/᩶ܳ۟;
+
+    invoke-direct {v1, p0}, Ll/᩶ܳ۟;-><init>(Ll/ܽܳ۟;)V
+
+    iput-object v1, p0, Ll/ܽܳ۟;->ܶ:Ljava/lang/Runnable;
+
+    iput-object p1, p0, Ll/ܽܳ۟;->۬:Ll/ۜᩳ۟;
+
+    invoke-virtual {p1}, Ll/ۜᩳ۟;->᩵֨()Ll/ۧܳ۟;
+
+    move-result-object v2
+
+    iput-object v2, p0, Ll/ܽܳ۟;->ۨ:Ll/ۧܳ۟;
+
+    invoke-interface {v2}, Ll/ܺۗ۟;->ۚ֨()I
+
+    move-result v2
+
+    iput v2, p0, Ll/ܽܳ۟;->ۢ:I
+
+    iget v2, p1, Ll/ۜᩳ۟;->ۨ֫:I
+
+    iput v2, p0, Ll/ܽܳ۟;->᩵:I
+
+    invoke-static {p1}, Ll/ۨۡ۬;->֫(Ll/ۜᩳ۟;)Ll/ۨۡ۬;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ܽܳ۟;->۫:Ll/ۨۡ۬;
+
+    iput-object p4, p0, Ll/ܽܳ۟;->ܿ:Ljava/util/function/BooleanSupplier;
+
+    if-nez p2, :cond_33
+
+    const/4 p1, 0x0
+
+    goto :goto_38
+
+    :cond_33
+    new-instance p1, Ll/ܳ۠ۙ;
+
+    invoke-direct {p1, p2, p3}, Ll/ܳ۠ۙ;-><init>(Ll/֡᩶۫;I)V
+
+    :goto_38
+    iput-object p1, p0, Ll/ܽܳ۟;->ۡ:Ll/ܳ۠ۙ;
+
+    if-eqz p1, :cond_50
+
+    new-instance p2, Ll/᩵ۤۢ;
+
+    const/4 p3, 0x3
+
+    invoke-direct {p2, p3, p0}, Ll/᩵ۤۢ;-><init>(ILjava/lang/Object;)V
+
+    invoke-virtual {p1, p2}, Ll/ܳ۠ۙ;->֫(Ljava/lang/Runnable;)V
+
+    new-instance p1, Ll/֨᩻;
+
+    const/4 p2, 0x2
+
+    invoke-direct {p1, p2, p0}, Ll/֨᩻;-><init>(ILjava/lang/Object;)V
+
+    const-wide/16 p2, 0x12c
+
+    invoke-virtual {v0, p1, p2, p3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    :cond_50
+    const-wide/16 p1, 0xc8
+
+    invoke-virtual {v0, v1, p1, p2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֨(Ll/ܽܳ۟;)Z
+    .registers 1
+
+    iget-boolean p0, p0, Ll/ܽܳ۟;->۟:Z
+
+    return p0
+.end method
+
+.method public static synthetic ֫(Ll/ܽܳ۟;)V
+    .registers 2
+
+    iget-boolean v0, p0, Ll/ܽܳ۟;->۟:Z
+
+    if-nez v0, :cond_f
+
+    invoke-virtual {p0}, Ll/ܽܳ۟;->ܶ()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_f
+
+    iget-object p0, p0, Ll/ܽܳ۟;->ۡ:Ll/ܳ۠ۙ;
+
+    invoke-virtual {p0}, Ll/ܳ۠ۙ;->᩵()V
+
+    :cond_f
+    return-void
+.end method
+
+.method public static bridge synthetic ۡ(Ll/ܽܳ۟;)Landroid/os/Handler;
+    .registers 1
+
+    iget-object p0, p0, Ll/ܽܳ۟;->ۙ:Landroid/os/Handler;
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final ֨()Z
+    .registers 2
+
+    iget-boolean v0, p0, Ll/ܽܳ۟;->֫:Z
+
+    if-nez v0, :cond_18
+
+    iget-object v0, p0, Ll/ܽܳ۟;->۫:Ll/ۨۡ۬;
+
+    invoke-virtual {v0}, Ll/ۨۡ۬;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_18
+
+    iget-boolean v0, p0, Ll/ܽܳ۟;->֨:Z
+
+    if-nez v0, :cond_16
+
+    invoke-virtual {p0}, Ll/ܽܳ۟;->ܶ()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_18
+
+    :cond_16
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_18
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ֫()Z
+    .registers 2
+
+    invoke-virtual {p0}, Ll/ܽܳ۟;->ܶ()Z
+
+    move-result v0
+
+    if-nez v0, :cond_8
+
+    const/4 v0, 0x0
+
+    return v0
+
+    :cond_8
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ܽܳ۟;->֨:Z
+
+    invoke-virtual {p0}, Ll/ܽܳ۟;->ۙ()V
+
+    return v0
+.end method
+
+.method public final ۙ()V
+    .registers 3
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ܽܳ۟;->۟:Z
+
+    iget-object v0, p0, Ll/ܽܳ۟;->ۙ:Landroid/os/Handler;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacksAndMessages(Ljava/lang/Object;)V
+
+    iget-object v0, p0, Ll/ܽܳ۟;->ۡ:Ll/ܳ۠ۙ;
+
+    if-eqz v0, :cond_10
+
+    invoke-virtual {v0}, Ll/ܳ۠ۙ;->֫()V
+
+    :cond_10
+    return-void
+.end method
+
+.method public final ۟()V
+    .registers 3
+
+    iget-boolean v0, p0, Ll/ܽܳ۟;->֫:Z
+
+    if-nez v0, :cond_f
+
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Thread;->isInterrupted()Z
+
+    move-result v0
+
+    if-nez v0, :cond_f
+
+    return-void
+
+    :cond_f
+    new-instance v0, Ljava/util/concurrent/CancellationException;
+
+    const-string v1, "Editor search canceled"
+
+    invoke-direct {v0, v1}, Ljava/util/concurrent/CancellationException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final ۡ()V
+    .registers 2
+
+    iget-boolean v0, p0, Ll/ܽܳ۟;->֨:Z
+
+    if-eqz v0, :cond_5
+
+    return-void
+
+    :cond_5
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ܽܳ۟;->֫:Z
+
+    invoke-virtual {p0}, Ll/ܽܳ۟;->ۙ()V
+
+    return-void
+.end method
+
+.method public final ܶ()Z
+    .registers 3
+
+    iget-boolean v0, p0, Ll/ܽܳ۟;->֫:Z
+
+    if-nez v0, :cond_30
+
+    iget-object v0, p0, Ll/ܽܳ۟;->۫:Ll/ۨۡ۬;
+
+    invoke-virtual {v0}, Ll/ۨۡ۬;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_30
+
+    iget-object v0, p0, Ll/ܽܳ۟;->۬:Ll/ۜᩳ۟;
+
+    invoke-virtual {v0}, Ll/ۜᩳ۟;->᩵֨()Ll/ۧܳ۟;
+
+    move-result-object v0
+
+    iget-object v1, p0, Ll/ܽܳ۟;->ۨ:Ll/ۧܳ۟;
+
+    if-ne v0, v1, :cond_30
+
+    invoke-interface {v1}, Ll/ܺۗ۟;->ۚ֨()I
+
+    move-result v0
+
+    iget v1, p0, Ll/ܽܳ۟;->ۢ:I
+
+    if-ne v0, v1, :cond_30
+
+    iget-object v0, p0, Ll/ܽܳ۟;->۬:Ll/ۜᩳ۟;
+
+    iget v0, v0, Ll/ۜᩳ۟;->ۨ֫:I
+
+    iget v1, p0, Ll/ܽܳ۟;->᩵:I
+
+    if-ne v0, v1, :cond_30
+
+    iget-object v0, p0, Ll/ܽܳ۟;->ܿ:Ljava/util/function/BooleanSupplier;
+
+    invoke-interface {v0}, Ljava/util/function/BooleanSupplier;->getAsBoolean()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_30
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_30
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ᩵()Z
+    .registers 2
+
+    iget-boolean v0, p0, Ll/ܽܳ۟;->֫:Z
+
+    return v0
+.end method

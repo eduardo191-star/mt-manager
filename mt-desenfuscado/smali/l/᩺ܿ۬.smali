@@ -1,0 +1,105 @@
+.class public final Ll/᩺ܿ۬;
+.super Ljava/lang/Object;
+.source "P9RB"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static ֫(Ljava/lang/String;)[B
+    .registers 5
+
+    const-class v0, Ll/᩺ܿ۬;
+
+    invoke-virtual {v0, p0}, Ljava/lang/Class;->getResourceAsStream(Ljava/lang/String;)Ljava/io/InputStream;
+
+    move-result-object p0
+
+    const/4 v0, 0x4
+
+    :try_start_7
+    invoke-static {p0, v0}, Ll/֫ۖ᩺;->֫(Ljava/io/InputStream;I)[B
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    invoke-static {v1, v0}, Ll/ᩳܿ۬;->֫(I[B)I
+
+    move-result v0
+
+    const v2, -0x479d9e05
+
+    if-ne v0, v2, :cond_2c
+
+    invoke-static {p0, v1}, Ll/ۖ۫۬;->֫(Ljava/io/InputStream;I)[B
+
+    move-result-object v0
+
+    :goto_19
+    array-length v2, v0
+
+    if-ge v1, v2, :cond_28
+
+    aget-byte v2, v0, v1
+
+    array-length v3, v0
+
+    div-int/lit8 v3, v3, 0x2
+
+    xor-int/2addr v2, v3
+
+    int-to-byte v2, v2
+
+    aput-byte v2, v0, v1
+    :try_end_25
+    .catchall {:try_start_7 .. :try_end_25} :catchall_34
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_19
+
+    :cond_28
+    invoke-virtual {p0}, Ljava/io/InputStream;->close()V
+
+    return-object v0
+
+    :cond_2c
+    :try_start_2c
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Bad magic"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+    :try_end_34
+    .catchall {:try_start_2c .. :try_end_34} :catchall_34
+
+    :catchall_34
+    move-exception v0
+
+    if-eqz p0, :cond_3f
+
+    :try_start_37
+    invoke-virtual {p0}, Ljava/io/InputStream;->close()V
+    :try_end_3a
+    .catchall {:try_start_37 .. :try_end_3a} :catchall_3b
+
+    goto :goto_3f
+
+    :catchall_3b
+    move-exception p0
+
+    invoke-virtual {v0, p0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :cond_3f
+    :goto_3f
+    throw v0
+.end method

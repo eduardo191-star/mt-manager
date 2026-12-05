@@ -1,0 +1,572 @@
+.class public final Ll/ᩳۡ;
+.super Ljava/lang/Object;
+.source "K234"
+
+
+# instance fields
+.field public final ֨:Ljava/lang/Runnable;
+
+.field public ֫:Z
+
+.field public ۙ:Landroid/window/OnBackInvokedDispatcher;
+
+.field public ۟:Ll/ۚۡ;
+
+.field public ۡ:Z
+
+.field public final ܶ:Ll/᩹ܽۖ;
+
+.field public ᩵:Landroid/window/OnBackInvokedCallback;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, Ll/ᩳۡ;-><init>(Ljava/lang/Runnable;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/Runnable;)V
+    .registers 6
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ᩳۡ;->֨:Ljava/lang/Runnable;
+
+    new-instance p1, Ll/᩹ܽۖ;
+
+    invoke-direct {p1}, Ll/᩹ܽۖ;-><init>()V
+
+    iput-object p1, p0, Ll/ᩳۡ;->ܶ:Ll/᩹ܽۖ;
+
+    sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v0, 0x21
+
+    if-lt p1, v0, :cond_3e
+
+    const/16 v0, 0x22
+
+    if-lt p1, v0, :cond_31
+
+    new-instance p1, Ll/ۜۡ;
+
+    invoke-direct {p1, p0}, Ll/ۜۡ;-><init>(Ll/ᩳۡ;)V
+
+    new-instance v0, Ll/ۛۡ;
+
+    invoke-direct {v0, p0}, Ll/ۛۡ;-><init>(Ll/ᩳۡ;)V
+
+    new-instance v1, Ll/᩹ۡ;
+
+    invoke-direct {v1, p0}, Ll/᩹ۡ;-><init>(Ll/ᩳۡ;)V
+
+    new-instance v2, Ll/ۗۡ;
+
+    invoke-direct {v2, p0}, Ll/ۗۡ;-><init>(Ll/ᩳۡ;)V
+
+    sget-object v3, Ll/ۘۡ;->֫:Ll/ۘۡ;
+
+    invoke-virtual {v3, p1, v0, v1, v2}, Ll/ۘۡ;->֫(Ll/᩸۠ۖ;Ll/᩸۠ۖ;Ll/ۙ۠ۖ;Ll/ۙ۠ۖ;)Landroid/window/OnBackInvokedCallback;
+
+    move-result-object p1
+
+    goto :goto_3c
+
+    :cond_31
+    new-instance p1, Ll/ᩴۡ;
+
+    invoke-direct {p1, p0}, Ll/ᩴۡ;-><init>(Ll/ᩳۡ;)V
+
+    sget-object v0, Ll/ܽۡ;->֫:Ll/ܽۡ;
+
+    invoke-virtual {v0, p1}, Ll/ܽۡ;->֫(Ll/ۙ۠ۖ;)Landroid/window/OnBackInvokedCallback;
+
+    move-result-object p1
+
+    :goto_3c
+    iput-object p1, p0, Ll/ᩳۡ;->᩵:Landroid/window/OnBackInvokedCallback;
+
+    :cond_3e
+    return-void
+.end method
+
+.method public static final synthetic ֨(Ll/ᩳۡ;)Ll/᩹ܽۖ;
+    .registers 1
+
+    iget-object p0, p0, Ll/ᩳۡ;->ܶ:Ll/᩹ܽۖ;
+
+    return-object p0
+.end method
+
+.method private final ֨()V
+    .registers 5
+
+    iget-boolean v0, p0, Ll/ᩳۡ;->ۡ:Z
+
+    const/4 v1, 0x0
+
+    iget-object v2, p0, Ll/ᩳۡ;->ܶ:Ll/᩹ܽۖ;
+
+    if-eqz v2, :cond_e
+
+    invoke-virtual {v2}, Ll/᩹ܽۖ;->isEmpty()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_e
+
+    goto :goto_25
+
+    :cond_e
+    invoke-virtual {v2}, Ljava/util/AbstractList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :cond_12
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_25
+
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ll/ۚۡ;
+
+    invoke-virtual {v3}, Ll/ۚۡ;->ۡ()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_12
+
+    const/4 v1, 0x1
+
+    :cond_25
+    :goto_25
+    iput-boolean v1, p0, Ll/ᩳۡ;->ۡ:Z
+
+    if-eq v1, v0, :cond_32
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v2, 0x21
+
+    if-lt v0, v2, :cond_32
+
+    invoke-direct {p0, v1}, Ll/ᩳۡ;->֫(Z)V
+
+    :cond_32
+    return-void
+.end method
+
+.method public static final ֨(Ll/ᩳۡ;Ll/ᩴ֨;)V
+    .registers 5
+
+    iget-object v0, p0, Ll/ᩳۡ;->ܶ:Ll/᩹ܽۖ;
+
+    invoke-virtual {v0}, Ll/᩹ܽۖ;->֨()I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Ljava/util/AbstractList;->listIterator(I)Ljava/util/ListIterator;
+
+    move-result-object v0
+
+    :cond_a
+    invoke-interface {v0}, Ljava/util/ListIterator;->hasPrevious()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1e
+
+    invoke-interface {v0}, Ljava/util/ListIterator;->previous()Ljava/lang/Object;
+
+    move-result-object v1
+
+    move-object v2, v1
+
+    check-cast v2, Ll/ۚۡ;
+
+    invoke-virtual {v2}, Ll/ۚۡ;->ۡ()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_a
+
+    goto :goto_1f
+
+    :cond_1e
+    const/4 v1, 0x0
+
+    :goto_1f
+    check-cast v1, Ll/ۚۡ;
+
+    iput-object v1, p0, Ll/ᩳۡ;->۟:Ll/ۚۡ;
+
+    if-eqz v1, :cond_2a
+
+    const-string p0, "backEvent"
+
+    invoke-static {p1, p0}, Ll/᩵ܺۖ;->ۡ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    :cond_2a
+    return-void
+.end method
+
+.method public static final synthetic ֫(Ll/ᩳۡ;)Ll/ۚۡ;
+    .registers 1
+
+    iget-object p0, p0, Ll/ᩳۡ;->۟:Ll/ۚۡ;
+
+    return-object p0
+.end method
+
+.method public static final ֫(Ll/ᩳۡ;Ll/ᩴ֨;)V
+    .registers 4
+
+    iget-object p0, p0, Ll/ᩳۡ;->ܶ:Ll/᩹ܽۖ;
+
+    invoke-virtual {p0}, Ll/᩹ܽۖ;->֨()I
+
+    move-result v0
+
+    invoke-virtual {p0, v0}, Ljava/util/AbstractList;->listIterator(I)Ljava/util/ListIterator;
+
+    move-result-object p0
+
+    :cond_a
+    invoke-interface {p0}, Ljava/util/ListIterator;->hasPrevious()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1e
+
+    invoke-interface {p0}, Ljava/util/ListIterator;->previous()Ljava/lang/Object;
+
+    move-result-object v0
+
+    move-object v1, v0
+
+    check-cast v1, Ll/ۚۡ;
+
+    invoke-virtual {v1}, Ll/ۚۡ;->ۡ()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_a
+
+    goto :goto_1f
+
+    :cond_1e
+    const/4 v0, 0x0
+
+    :goto_1f
+    check-cast v0, Ll/ۚۡ;
+
+    if-eqz v0, :cond_28
+
+    const-string p0, "backEvent"
+
+    invoke-static {p1, p0}, Ll/᩵ܺۖ;->ۡ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    :cond_28
+    return-void
+.end method
+
+.method private final ֫(Z)V
+    .registers 7
+
+    iget-object v0, p0, Ll/ᩳۡ;->ۙ:Landroid/window/OnBackInvokedDispatcher;
+
+    iget-object v1, p0, Ll/ᩳۡ;->᩵:Landroid/window/OnBackInvokedCallback;
+
+    if-eqz v0, :cond_23
+
+    if-eqz v1, :cond_23
+
+    const/4 v2, 0x0
+
+    sget-object v3, Ll/ܽۡ;->֫:Ll/ܽۡ;
+
+    if-eqz p1, :cond_18
+
+    iget-boolean v4, p0, Ll/ᩳۡ;->֫:Z
+
+    if-nez v4, :cond_18
+
+    invoke-virtual {v3, v0, v2, v1}, Ll/ܽۡ;->֫(Ljava/lang/Object;ILjava/lang/Object;)V
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Ll/ᩳۡ;->֫:Z
+
+    return-void
+
+    :cond_18
+    if-nez p1, :cond_23
+
+    iget-boolean p1, p0, Ll/ᩳۡ;->֫:Z
+
+    if-eqz p1, :cond_23
+
+    invoke-virtual {v3, v0, v1}, Ll/ܽۡ;->֫(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    iput-boolean v2, p0, Ll/ᩳۡ;->֫:Z
+
+    :cond_23
+    return-void
+.end method
+
+.method public static final synthetic ۙ(Ll/ᩳۡ;)V
+    .registers 1
+
+    invoke-direct {p0}, Ll/ᩳۡ;->֨()V
+
+    return-void
+.end method
+
+.method public static final synthetic ۟(Ll/ᩳۡ;)V
+    .registers 2
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Ll/ᩳۡ;->۟:Ll/ۚۡ;
+
+    return-void
+.end method
+
+.method public static final ۡ(Ll/ᩳۡ;)V
+    .registers 5
+
+    iget-object v0, p0, Ll/ᩳۡ;->ܶ:Ll/᩹ܽۖ;
+
+    invoke-virtual {v0}, Ll/᩹ܽۖ;->֨()I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Ljava/util/AbstractList;->listIterator(I)Ljava/util/ListIterator;
+
+    move-result-object v0
+
+    :cond_a
+    invoke-interface {v0}, Ljava/util/ListIterator;->hasPrevious()Z
+
+    move-result v1
+
+    const/4 v2, 0x0
+
+    if-eqz v1, :cond_1f
+
+    invoke-interface {v0}, Ljava/util/ListIterator;->previous()Ljava/lang/Object;
+
+    move-result-object v1
+
+    move-object v3, v1
+
+    check-cast v3, Ll/ۚۡ;
+
+    invoke-virtual {v3}, Ll/ۚۡ;->ۡ()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_a
+
+    goto :goto_20
+
+    :cond_1f
+    move-object v1, v2
+
+    :goto_20
+    check-cast v1, Ll/ۚۡ;
+
+    iput-object v2, p0, Ll/ᩳۡ;->۟:Ll/ۚۡ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ll/ۚۡ;)Ll/᩶֨;
+    .registers 11
+
+    const-string v0, "onBackPressedCallback"
+
+    invoke-static {p1, v0}, Ll/᩵ܺۖ;->ۡ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget-object v0, p0, Ll/ᩳۡ;->ܶ:Ll/᩹ܽۖ;
+
+    invoke-virtual {v0, p1}, Ll/᩹ܽۖ;->addLast(Ljava/lang/Object;)V
+
+    new-instance v0, Ll/ܺۡ;
+
+    invoke-direct {v0, p0, p1}, Ll/ܺۡ;-><init>(Ll/ᩳۡ;Ll/ۚۡ;)V
+
+    invoke-virtual {p1, v0}, Ll/ۚۡ;->֫(Ll/᩶֨;)V
+
+    invoke-direct {p0}, Ll/ᩳۡ;->֨()V
+
+    new-instance v8, Ll/᩷ۡ;
+
+    const-string v6, "updateEnabledCallbacks()V"
+
+    const/4 v7, 0x0
+
+    const/4 v2, 0x0
+
+    const-class v4, Ll/ᩳۡ;
+
+    const-string v5, "updateEnabledCallbacks"
+
+    move-object v1, v8
+
+    move-object v3, p0
+
+    invoke-direct/range {v1 .. v7}, Ll/ۙܺۖ;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    invoke-virtual {p1, v8}, Ll/ۚۡ;->֫(Ll/ۙ۠ۖ;)V
+
+    return-object v0
+.end method
+
+.method public final ֫()V
+    .registers 5
+
+    iget-object v0, p0, Ll/ᩳۡ;->ܶ:Ll/᩹ܽۖ;
+
+    invoke-virtual {v0}, Ll/᩹ܽۖ;->֨()I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Ljava/util/AbstractList;->listIterator(I)Ljava/util/ListIterator;
+
+    move-result-object v0
+
+    :cond_a
+    invoke-interface {v0}, Ljava/util/ListIterator;->hasPrevious()Z
+
+    move-result v1
+
+    const/4 v2, 0x0
+
+    if-eqz v1, :cond_1f
+
+    invoke-interface {v0}, Ljava/util/ListIterator;->previous()Ljava/lang/Object;
+
+    move-result-object v1
+
+    move-object v3, v1
+
+    check-cast v3, Ll/ۚۡ;
+
+    invoke-virtual {v3}, Ll/ۚۡ;->ۡ()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_a
+
+    goto :goto_20
+
+    :cond_1f
+    move-object v1, v2
+
+    :goto_20
+    check-cast v1, Ll/ۚۡ;
+
+    iput-object v2, p0, Ll/ᩳۡ;->۟:Ll/ۚۡ;
+
+    if-eqz v1, :cond_2a
+
+    invoke-virtual {v1}, Ll/ۚۡ;->֨()V
+
+    return-void
+
+    :cond_2a
+    iget-object v0, p0, Ll/ᩳۡ;->֨:Ljava/lang/Runnable;
+
+    if-eqz v0, :cond_31
+
+    invoke-interface {v0}, Ljava/lang/Runnable;->run()V
+
+    :cond_31
+    return-void
+.end method
+
+.method public final ֫(Landroid/window/OnBackInvokedDispatcher;)V
+    .registers 3
+
+    const-string v0, "invoker"
+
+    invoke-static {p1, v0}, Ll/᩵ܺۖ;->ۡ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iput-object p1, p0, Ll/ᩳۡ;->ۙ:Landroid/window/OnBackInvokedDispatcher;
+
+    iget-boolean p1, p0, Ll/ᩳۡ;->ۡ:Z
+
+    invoke-direct {p0, p1}, Ll/ᩳۡ;->֫(Z)V
+
+    return-void
+.end method
+
+.method public final ֫(Ll/ۡۢ֫;Ll/ۚۡ;)V
+    .registers 11
+
+    const-string v0, "owner"
+
+    invoke-static {p1, v0}, Ll/᩵ܺۖ;->ۡ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "onBackPressedCallback"
+
+    invoke-static {p2, v0}, Ll/᩵ܺۖ;->ۡ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-interface {p1}, Ll/ۡۢ֫;->getLifecycle()Ll/᩷ۨ֫;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ll/᩷ۨ֫;->֫()Ll/ۤۨ֫;
+
+    move-result-object v0
+
+    sget-object v1, Ll/ۤۨ֫;->᩶:Ll/ۤۨ֫;
+
+    if-ne v0, v1, :cond_17
+
+    return-void
+
+    :cond_17
+    new-instance v0, Ll/۠ۡ;
+
+    invoke-direct {v0, p0, p1, p2}, Ll/۠ۡ;-><init>(Ll/ᩳۡ;Ll/᩷ۨ֫;Ll/ۚۡ;)V
+
+    invoke-virtual {p2, v0}, Ll/ۚۡ;->֫(Ll/᩶֨;)V
+
+    invoke-direct {p0}, Ll/ᩳۡ;->֨()V
+
+    new-instance p1, Ll/ۤۡ;
+
+    const-string v6, "updateEnabledCallbacks()V"
+
+    const/4 v7, 0x0
+
+    const/4 v2, 0x0
+
+    const-class v4, Ll/ᩳۡ;
+
+    const-string v5, "updateEnabledCallbacks"
+
+    move-object v1, p1
+
+    move-object v3, p0
+
+    invoke-direct/range {v1 .. v7}, Ll/ۙܺۖ;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    invoke-virtual {p2, p1}, Ll/ۚۡ;->֫(Ll/ۙ۠ۖ;)V
+
+    return-void
+.end method

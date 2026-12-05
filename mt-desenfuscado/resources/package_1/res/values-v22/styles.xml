@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<resources>
+  <style name="style_0x7f130067" parent="@style/style_0x7f1300cc" />
+  <style name="style_0x7f13006e" parent="@style/style_0x7f1300cd" />
+  <style name="style_0x7f1300cc" parent="@style/style_0x7f1300c0">
+    <item name="attr_0x7f04001a">?android:attr/actionModeShareDrawable</item>
+    <item name="attr_0x7f0401b6">?android:attr/editTextBackground</item>
+  </style>
+  <style name="style_0x7f1300cd" parent="@style/style_0x7f1300c2">
+    <item name="attr_0x7f04001a">?android:attr/actionModeShareDrawable</item>
+    <item name="attr_0x7f0401b6">?android:attr/editTextBackground</item>
+  </style>
+</resources>

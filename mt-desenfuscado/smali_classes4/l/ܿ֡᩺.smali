@@ -1,0 +1,966 @@
+.class public Ll/ܿ֡᩺;
+.super Ljava/lang/Object;
+.source "0AST"
+
+# interfaces
+.implements Ljava/util/Set;
+
+
+# instance fields
+.field public ۗ:[Ll/۟֡᩺;
+
+.field public final ۘ:Z
+
+.field public ۠:Z
+
+.field public ۤ:I
+
+.field public ۧ:Z
+
+.field public ܺ:Z
+
+.field public ܽ:Ljava/util/BitSet;
+
+.field public ᩴ:Ll/ۙ֡᩺;
+
+.field public final ᩶:Ljava/util/ArrayList;
+
+.field public ᩹:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 3
+
+    const/4 v0, 0x1
+
+    const/4 v1, 0x0
+
+    invoke-direct {p0, v0, v1}, Ll/ܿ֡᩺;-><init>(ZZ)V
+
+    return-void
+.end method
+
+.method public constructor <init>(ZZ)V
+    .registers 5
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Ll/ܿ֡᩺;->ܺ:Z
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    const/4 v1, 0x7
+
+    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
+
+    iput-object v0, p0, Ll/ܿ֡᩺;->᩶:Ljava/util/ArrayList;
+
+    const/4 v0, -0x1
+
+    iput v0, p0, Ll/ܿ֡᩺;->᩹:I
+
+    iput-boolean p1, p0, Ll/ܿ֡᩺;->ۘ:Z
+
+    if-eqz p2, :cond_1c
+
+    const/16 p1, 0x8
+
+    new-array p1, p1, [Ll/۟֡᩺;
+
+    iput-object p1, p0, Ll/ܿ֡᩺;->ۗ:[Ll/۟֡᩺;
+
+    return-void
+
+    :cond_1c
+    new-instance p1, Ll/ܶ֡᩺;
+
+    sget-object p2, Ll/᩵֡᩺;->֫:Ll/᩵֡᩺;
+
+    const/4 v0, 0x2
+
+    invoke-direct {p1, p2, v0}, Ll/᩸᩻᩺;-><init>(Ll/ۛ۬᩻;I)V
+
+    iput-object p1, p0, Ll/ܿ֡᩺;->ᩴ:Ll/ۙ֡᩺;
+
+    return-void
+.end method
+
+.method private ֫(IILl/ᩳܰ᩺;)I
+    .registers 8
+
+    add-int/lit16 v0, p1, 0xd9
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    add-int/2addr v0, p2
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    invoke-virtual {p3}, Ljava/lang/Object;->hashCode()I
+
+    move-result v1
+
+    add-int/2addr v1, v0
+
+    iget-object v0, p0, Ll/ܿ֡᩺;->ۗ:[Ll/۟֡᩺;
+
+    array-length v0, v0
+
+    add-int/lit8 v0, v0, -0x1
+
+    ushr-int/lit8 v2, v1, 0x10
+
+    xor-int/2addr v1, v2
+
+    :goto_14
+    and-int/2addr v1, v0
+
+    iget-object v2, p0, Ll/ܿ֡᩺;->ۗ:[Ll/۟֡᩺;
+
+    aget-object v2, v2, v1
+
+    if-eqz v2, :cond_31
+
+    iget-object v3, v2, Ll/۟֡᩺;->ۙ:Ll/֡֡᩺;
+
+    iget v3, v3, Ll/֡֡᩺;->ۙ:I
+
+    if-ne v3, p1, :cond_2e
+
+    iget v3, v2, Ll/۟֡᩺;->֫:I
+
+    if-ne v3, p2, :cond_2e
+
+    iget-object v2, v2, Ll/۟֡᩺;->۟:Ll/ᩳܰ᩺;
+
+    invoke-virtual {v2, p3}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_2e
+
+    goto :goto_31
+
+    :cond_2e
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_14
+
+    :cond_31
+    :goto_31
+    return v1
+.end method
+
+.method private ֫(Ll/۟֡᩺;Ll/᩺ܰ᩺;ILl/ۖ᩻᩺;)V
+    .registers 7
+
+    iget-boolean v0, p0, Ll/ܿ֡᩺;->ۘ:Z
+
+    xor-int/lit8 v0, v0, 0x1
+
+    iget-object v1, p1, Ll/۟֡᩺;->֨:Ll/᩺ܰ᩺;
+
+    invoke-static {v1, p2, v0, p4}, Ll/᩺ܰ᩺;->֫(Ll/᩺ܰ᩺;Ll/᩺ܰ᩺;ZLl/ۖ᩻᩺;)Ll/᩺ܰ᩺;
+
+    move-result-object p2
+
+    iget p4, p1, Ll/۟֡᩺;->ۡ:I
+
+    invoke-static {p4, p3}, Ljava/lang/Math;->max(II)I
+
+    move-result p4
+
+    iput p4, p1, Ll/۟֡᩺;->ۡ:I
+
+    const/high16 v0, 0x40000000    # 2.0f
+
+    and-int/2addr p3, v0
+
+    if-eqz p3, :cond_1b
+
+    or-int p3, p4, v0
+
+    iput p3, p1, Ll/۟֡᩺;->ۡ:I
+
+    :cond_1b
+    iput-object p2, p1, Ll/۟֡᩺;->֨:Ll/᩺ܰ᩺;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final add(Ljava/lang/Object;)Z
+    .registers 3
+
+    check-cast p1, Ll/۟֡᩺;
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, p1, v0}, Ll/ܿ֡᩺;->֫(Ll/۟֡᩺;Ll/ۖ᩻᩺;)V
+
+    const/4 p1, 0x1
+
+    return p1
+.end method
+
+.method public final addAll(Ljava/util/Collection;)Z
+    .registers 4
+
+    invoke-interface {p1}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :goto_4
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_15
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/۟֡᩺;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p0, v0, v1}, Ll/ܿ֡᩺;->֫(Ll/۟֡᩺;Ll/ۖ᩻᩺;)V
+
+    goto :goto_4
+
+    :cond_15
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final clear()V
+    .registers 3
+
+    iget-boolean v0, p0, Ll/ܿ֡᩺;->ܺ:Z
+
+    if-nez v0, :cond_1b
+
+    iget-object v0, p0, Ll/ܿ֡᩺;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
+
+    const/4 v0, -0x1
+
+    iput v0, p0, Ll/ܿ֡᩺;->᩹:I
+
+    iget-object v0, p0, Ll/ܿ֡᩺;->ۗ:[Ll/۟֡᩺;
+
+    if-eqz v0, :cond_15
+
+    const/4 v1, 0x0
+
+    invoke-static {v0, v1}, Ljava/util/Arrays;->fill([Ljava/lang/Object;Ljava/lang/Object;)V
+
+    return-void
+
+    :cond_15
+    iget-object v0, p0, Ll/ܿ֡᩺;->ᩴ:Ll/ۙ֡᩺;
+
+    invoke-virtual {v0}, Ll/᩸᩻᩺;->clear()V
+
+    return-void
+
+    :cond_1b
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    const-string v1, "This set is readonly"
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final contains(Ljava/lang/Object;)Z
+    .registers 7
+
+    iget-object v0, p0, Ll/ܿ֡᩺;->ۗ:[Ll/۟֡᩺;
+
+    const-string v1, "This method is not implemented for readonly sets."
+
+    if-eqz v0, :cond_36
+
+    instance-of v2, p1, Ll/۟֡᩺;
+
+    const/4 v3, 0x0
+
+    if-eqz v2, :cond_35
+
+    check-cast p1, Ll/۟֡᩺;
+
+    const/4 v2, 0x1
+
+    if-eqz v0, :cond_24
+
+    iget-object v1, p1, Ll/۟֡᩺;->ۙ:Ll/֡֡᩺;
+
+    iget v1, v1, Ll/֡֡᩺;->ۙ:I
+
+    iget v4, p1, Ll/۟֡᩺;->֫:I
+
+    iget-object p1, p1, Ll/۟֡᩺;->۟:Ll/ᩳܰ᩺;
+
+    invoke-direct {p0, v1, v4, p1}, Ll/ܿ֡᩺;->֫(IILl/ᩳܰ᩺;)I
+
+    move-result p1
+
+    aget-object p1, v0, p1
+
+    if-eqz p1, :cond_22
+
+    const/4 p1, 0x1
+
+    goto :goto_2c
+
+    :cond_22
+    const/4 p1, 0x0
+
+    goto :goto_2c
+
+    :cond_24
+    iget-object v0, p0, Ll/ܿ֡᩺;->ᩴ:Ll/ۙ֡᩺;
+
+    if-eqz v0, :cond_2f
+
+    invoke-virtual {v0, p1}, Ll/᩸᩻᩺;->֨(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    :goto_2c
+    if-eqz p1, :cond_35
+
+    return v2
+
+    :cond_2f
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {p1, v1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_35
+    return v3
+
+    :cond_36
+    iget-object v0, p0, Ll/ܿ֡᩺;->ᩴ:Ll/ۙ֡᩺;
+
+    if-eqz v0, :cond_3f
+
+    invoke-virtual {v0, p1}, Ll/᩸᩻᩺;->contains(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_3f
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {p1, v1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final containsAll(Ljava/util/Collection;)Z
+    .registers 2
+
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {p1}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    throw p1
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 4
+
+    if-ne p1, p0, :cond_3
+
+    goto :goto_34
+
+    :cond_3
+    instance-of v0, p1, Ll/ܿ֡᩺;
+
+    if-nez v0, :cond_8
+
+    goto :goto_36
+
+    :cond_8
+    check-cast p1, Ll/ܿ֡᩺;
+
+    iget-object v0, p0, Ll/ܿ֡᩺;->᩶:Ljava/util/ArrayList;
+
+    if-eqz v0, :cond_36
+
+    iget-object v1, p1, Ll/ܿ֡᩺;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_36
+
+    iget-boolean v0, p0, Ll/ܿ֡᩺;->ۘ:Z
+
+    iget-boolean v1, p1, Ll/ܿ֡᩺;->ۘ:Z
+
+    if-ne v0, v1, :cond_36
+
+    iget v0, p0, Ll/ܿ֡᩺;->ۤ:I
+
+    iget v1, p1, Ll/ܿ֡᩺;->ۤ:I
+
+    if-ne v0, v1, :cond_36
+
+    iget-object v0, p0, Ll/ܿ֡᩺;->ܽ:Ljava/util/BitSet;
+
+    iget-object v1, p1, Ll/ܿ֡᩺;->ܽ:Ljava/util/BitSet;
+
+    if-ne v0, v1, :cond_36
+
+    iget-boolean v0, p0, Ll/ܿ֡᩺;->۠:Z
+
+    iget-boolean v1, p1, Ll/ܿ֡᩺;->۠:Z
+
+    if-ne v0, v1, :cond_36
+
+    iget-boolean v0, p0, Ll/ܿ֡᩺;->ۧ:Z
+
+    iget-boolean p1, p1, Ll/ܿ֡᩺;->ۧ:Z
+
+    if-ne v0, p1, :cond_36
+
+    :goto_34
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_36
+    :goto_36
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final hashCode()I
+    .registers 4
+
+    iget-boolean v0, p0, Ll/ܿ֡᩺;->ܺ:Z
+
+    iget-object v1, p0, Ll/ܿ֡᩺;->᩶:Ljava/util/ArrayList;
+
+    if-eqz v0, :cond_14
+
+    iget v0, p0, Ll/ܿ֡᩺;->᩹:I
+
+    const/4 v2, -0x1
+
+    if-ne v0, v2, :cond_11
+
+    invoke-virtual {v1}, Ljava/util/ArrayList;->hashCode()I
+
+    move-result v0
+
+    iput v0, p0, Ll/ܿ֡᩺;->᩹:I
+
+    :cond_11
+    iget v0, p0, Ll/ܿ֡᩺;->᩹:I
+
+    return v0
+
+    :cond_14
+    invoke-virtual {v1}, Ljava/util/ArrayList;->hashCode()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final isEmpty()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/ܿ֡᩺;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final iterator()Ljava/util/Iterator;
+    .registers 2
+
+    iget-object v0, p0, Ll/ܿ֡᩺;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final remove(Ljava/lang/Object;)Z
+    .registers 2
+
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {p1}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    throw p1
+.end method
+
+.method public final removeAll(Ljava/util/Collection;)Z
+    .registers 2
+
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {p1}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    throw p1
+.end method
+
+.method public final retainAll(Ljava/util/Collection;)Z
+    .registers 2
+
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {p1}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    throw p1
+.end method
+
+.method public final size()I
+    .registers 2
+
+    iget-object v0, p0, Ll/ܿ֡᩺;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final toArray()[Ljava/lang/Object;
+    .registers 3
+
+    iget-object v0, p0, Ll/ܿ֡᩺;->ۗ:[Ll/۟֡᩺;
+
+    if-eqz v0, :cond_13
+
+    iget-object v0, p0, Ll/ܿ֡᩺;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v1
+
+    new-array v1, v1, [Ll/۟֡᩺;
+
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [Ll/۟֡᩺;
+
+    return-object v0
+
+    :cond_13
+    iget-object v0, p0, Ll/ܿ֡᩺;->ᩴ:Ll/ۙ֡᩺;
+
+    invoke-virtual {v0}, Ll/᩸᩻᩺;->toArray()[Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [Ll/۟֡᩺;
+
+    return-object v0
+.end method
+
+.method public final toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    .registers 3
+
+    iget-object v0, p0, Ll/ܿ֡᩺;->ۗ:[Ll/۟֡᩺;
+
+    if-eqz v0, :cond_b
+
+    iget-object v0, p0, Ll/ܿ֡᩺;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_b
+    iget-object v0, p0, Ll/ܿ֡᩺;->ᩴ:Ll/ۙ֡᩺;
+
+    invoke-virtual {v0, p1}, Ll/᩸᩻᩺;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 3
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object v1, p0, Ll/ܿ֡᩺;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v1, p0, Ll/ܿ֡᩺;->۠:Z
+
+    if-eqz v1, :cond_1c
+
+    const-string v1, ",hasSemanticContext="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v1, p0, Ll/ܿ֡᩺;->۠:Z
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    :cond_1c
+    iget v1, p0, Ll/ܿ֡᩺;->ۤ:I
+
+    if-eqz v1, :cond_2a
+
+    const-string v1, ",uniqueAlt="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v1, p0, Ll/ܿ֡᩺;->ۤ:I
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :cond_2a
+    iget-object v1, p0, Ll/ܿ֡᩺;->ܽ:Ljava/util/BitSet;
+
+    if-eqz v1, :cond_38
+
+    const-string v1, ",conflictingAlts="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Ll/ܿ֡᩺;->ܽ:Ljava/util/BitSet;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    :cond_38
+    iget-boolean v1, p0, Ll/ܿ֡᩺;->ۧ:Z
+
+    if-eqz v1, :cond_41
+
+    const-string v1, ",dipsIntoOuterContext"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :cond_41
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֨()Ljava/util/BitSet;
+    .registers 4
+
+    new-instance v0, Ljava/util/BitSet;
+
+    invoke-direct {v0}, Ljava/util/BitSet;-><init>()V
+
+    iget-object v1, p0, Ll/ܿ֡᩺;->᩶:Ljava/util/ArrayList;
+
+    invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :goto_b
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1d
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ll/۟֡᩺;
+
+    iget v2, v2, Ll/۟֡᩺;->֫:I
+
+    invoke-virtual {v0, v2}, Ljava/util/BitSet;->set(I)V
+
+    goto :goto_b
+
+    :cond_1d
+    return-object v0
+.end method
+
+.method public final ֫(Ll/۟֡᩺;Ll/֡֡᩺;Ll/᩺ܰ᩺;Ll/ᩳܰ᩺;Ll/ۖ᩻᩺;)V
+    .registers 9
+
+    iget-boolean v0, p0, Ll/ܿ֡᩺;->ܺ:Z
+
+    if-nez v0, :cond_32
+
+    iget-object v0, p0, Ll/ܿ֡᩺;->ۗ:[Ll/۟֡᩺;
+
+    if-eqz v0, :cond_29
+
+    iget v1, p2, Ll/֡֡᩺;->ۙ:I
+
+    iget v2, p1, Ll/۟֡᩺;->֫:I
+
+    invoke-direct {p0, v1, v2, p4}, Ll/ܿ֡᩺;->֫(IILl/ᩳܰ᩺;)I
+
+    move-result v1
+
+    aget-object v0, v0, v1
+
+    if-eqz v0, :cond_29
+
+    sget-object p2, Ll/ۘܰ᩺;->֫:Ll/ۘܰ᩺;
+
+    const/4 v1, 0x1
+
+    if-eq p4, p2, :cond_1b
+
+    iput-boolean v1, p0, Ll/ܿ֡᩺;->۠:Z
+
+    :cond_1b
+    iget p1, p1, Ll/۟֡᩺;->ۡ:I
+
+    const p2, -0x40000001    # -1.9999999f
+
+    and-int/2addr p2, p1
+
+    if-lez p2, :cond_25
+
+    iput-boolean v1, p0, Ll/ܿ֡᩺;->ۧ:Z
+
+    :cond_25
+    invoke-direct {p0, v0, p3, p1, p5}, Ll/ܿ֡᩺;->֫(Ll/۟֡᩺;Ll/᩺ܰ᩺;ILl/ۖ᩻᩺;)V
+
+    return-void
+
+    :cond_29
+    new-instance v0, Ll/۟֡᩺;
+
+    invoke-direct {v0, p1, p2, p3, p4}, Ll/۟֡᩺;-><init>(Ll/۟֡᩺;Ll/֡֡᩺;Ll/᩺ܰ᩺;Ll/ᩳܰ᩺;)V
+
+    invoke-virtual {p0, v0, p5}, Ll/ܿ֡᩺;->֫(Ll/۟֡᩺;Ll/ۖ᩻᩺;)V
+
+    return-void
+
+    :cond_32
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string p2, "This set is readonly"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֫(Ll/۟֡᩺;Ll/ۖ᩻᩺;)V
+    .registers 13
+
+    iget-boolean v0, p0, Ll/ܿ֡᩺;->ܺ:Z
+
+    if-nez v0, :cond_86
+
+    iget-object v0, p1, Ll/۟֡᩺;->۟:Ll/ᩳܰ᩺;
+
+    iget-object v1, p1, Ll/۟֡᩺;->ۙ:Ll/֡֡᩺;
+
+    sget-object v2, Ll/ۘܰ᩺;->֫:Ll/ۘܰ᩺;
+
+    const/4 v3, 0x1
+
+    if-eq v0, v2, :cond_f
+
+    iput-boolean v3, p0, Ll/ܿ֡᩺;->۠:Z
+
+    :cond_f
+    iget v2, p1, Ll/۟֡᩺;->ۡ:I
+
+    const v4, -0x40000001    # -1.9999999f
+
+    and-int/2addr v2, v4
+
+    if-lez v2, :cond_19
+
+    iput-boolean v3, p0, Ll/ܿ֡᩺;->ۧ:Z
+
+    :cond_19
+    iget-object v2, p0, Ll/ܿ֡᩺;->ۗ:[Ll/۟֡᩺;
+
+    iget-object v3, p0, Ll/ܿ֡᩺;->᩶:Ljava/util/ArrayList;
+
+    if-eqz v2, :cond_6c
+
+    iget v2, v1, Ll/֡֡᩺;->ۙ:I
+
+    iget v4, p1, Ll/۟֡᩺;->֫:I
+
+    invoke-direct {p0, v2, v4, v0}, Ll/ܿ֡᩺;->֫(IILl/ᩳܰ᩺;)I
+
+    move-result v2
+
+    iget-object v5, p0, Ll/ܿ֡᩺;->ۗ:[Ll/۟֡᩺;
+
+    aget-object v5, v5, v2
+
+    if-eqz v5, :cond_2e
+
+    goto :goto_75
+
+    :cond_2e
+    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
+
+    move-result v5
+
+    iget-object v6, p0, Ll/ܿ֡᩺;->ۗ:[Ll/۟֡᩺;
+
+    array-length v7, v6
+
+    div-int/lit8 v7, v7, 0x2
+
+    if-lt v5, v7, :cond_66
+
+    array-length v2, v6
+
+    mul-int/lit8 v2, v2, 0x2
+
+    new-array v2, v2, [Ll/۟֡᩺;
+
+    iput-object v2, p0, Ll/ܿ֡᩺;->ۗ:[Ll/۟֡᩺;
+
+    const/4 v2, 0x0
+
+    :goto_41
+    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
+
+    move-result v5
+
+    if-ge v2, v5, :cond_60
+
+    invoke-virtual {v3, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Ll/۟֡᩺;
+
+    iget-object v6, p0, Ll/ܿ֡᩺;->ۗ:[Ll/۟֡᩺;
+
+    iget-object v7, v5, Ll/۟֡᩺;->ۙ:Ll/֡֡᩺;
+
+    iget v7, v7, Ll/֡֡᩺;->ۙ:I
+
+    iget v8, v5, Ll/۟֡᩺;->֫:I
+
+    iget-object v9, v5, Ll/۟֡᩺;->۟:Ll/ᩳܰ᩺;
+
+    invoke-direct {p0, v7, v8, v9}, Ll/ܿ֡᩺;->֫(IILl/ᩳܰ᩺;)I
+
+    move-result v7
+
+    aput-object v5, v6, v7
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_41
+
+    :cond_60
+    iget v1, v1, Ll/֡֡᩺;->ۙ:I
+
+    invoke-direct {p0, v1, v4, v0}, Ll/ܿ֡᩺;->֫(IILl/ᩳܰ᩺;)I
+
+    move-result v2
+
+    :cond_66
+    iget-object v0, p0, Ll/ܿ֡᩺;->ۗ:[Ll/۟֡᩺;
+
+    aput-object p1, v0, v2
+
+    move-object v5, p1
+
+    goto :goto_75
+
+    :cond_6c
+    iget-object v0, p0, Ll/ܿ֡᩺;->ᩴ:Ll/ۙ֡᩺;
+
+    invoke-virtual {v0, p1}, Ll/᩸᩻᩺;->۟(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    move-object v5, v0
+
+    check-cast v5, Ll/۟֡᩺;
+
+    :goto_75
+    if-ne v5, p1, :cond_7e
+
+    const/4 p2, -0x1
+
+    iput p2, p0, Ll/ܿ֡᩺;->᩹:I
+
+    invoke-virtual {v3, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    return-void
+
+    :cond_7e
+    iget-object v0, p1, Ll/۟֡᩺;->֨:Ll/᩺ܰ᩺;
+
+    iget p1, p1, Ll/۟֡᩺;->ۡ:I
+
+    invoke-direct {p0, v5, v0, p1, p2}, Ll/ܿ֡᩺;->֫(Ll/۟֡᩺;Ll/᩺ܰ᩺;ILl/ۖ᩻᩺;)V
+
+    return-void
+
+    :cond_86
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string p2, "This set is readonly"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ۡ()V
+    .registers 2
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ܿ֡᩺;->ܺ:Z
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Ll/ܿ֡᩺;->ᩴ:Ll/ۙ֡᩺;
+
+    iput-object v0, p0, Ll/ܿ֡᩺;->ۗ:[Ll/۟֡᩺;
+
+    return-void
+.end method

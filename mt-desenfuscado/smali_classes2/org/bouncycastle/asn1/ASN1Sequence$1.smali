@@ -1,0 +1,20 @@
+.class public Lorg/bouncycastle/asn1/ASN1Sequence$1;
+.super Lorg/bouncycastle/asn1/ASN1UniversalType;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Class;I)V
+    .registers 3
+
+    invoke-direct {p0, p1, p2}, Lorg/bouncycastle/asn1/ASN1UniversalType;-><init>(Ljava/lang/Class;I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public fromImplicitConstructed(Lorg/bouncycastle/asn1/ASN1Sequence;)Lorg/bouncycastle/asn1/ASN1Primitive;
+    .registers 2
+
+    return-object p1
+.end method

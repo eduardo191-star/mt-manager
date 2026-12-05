@@ -1,0 +1,21 @@
+.class public final synthetic Ll/᩺֨᩺;
+.super Ll/۫ܺۖ;
+.source "TAXM"
+
+
+# virtual methods
+.method public final get()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۤ۠ۖ;->᩶:Ljava/lang/Object;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

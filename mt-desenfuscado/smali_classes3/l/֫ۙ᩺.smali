@@ -1,0 +1,17 @@
+.class public final Ll/֫ۙ᩺;
+.super Lnet/sf/sevenzipjbinding/impl/OutArchiveImpl;
+.source "HB6B"
+
+# interfaces
+.implements Lnet/sf/sevenzipjbinding/IOutCreateArchiveGZip;
+.implements Lnet/sf/sevenzipjbinding/IOutUpdateArchiveGZip;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Lnet/sf/sevenzipjbinding/impl/OutArchiveImpl;-><init>()V
+
+    return-void
+.end method

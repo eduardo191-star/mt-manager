@@ -1,0 +1,50 @@
+.class public final synthetic Ll/᩷ᩴۡ;
+.super Ljava/lang/Object;
+.source "28VT"
+
+# interfaces
+.implements Landroid/widget/CompoundButton$OnCheckedChangeListener;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/ۤᩴۡ;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/ۤᩴۡ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩷ᩴۡ;->᩹:Ll/ۤᩴۡ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onCheckedChanged(Landroid/widget/CompoundButton;Z)V
+    .registers 4
+
+    sget p1, Ll/ۛ᩶ۡ;->᩸֨:I
+
+    sget-object p1, Ll/֡ᩴ۫;->᩶:Ll/ۘ۫۬;
+
+    invoke-interface {p1}, Ll/ۘ۫۬;->edit()Ll/ۧ۫۬;
+
+    move-result-object p1
+
+    const-string v0, "apk_signature_info_upper_case"
+
+    invoke-interface {p1, v0, p2}, Ll/ۧ۫۬;->putBoolean(Ljava/lang/String;Z)Ll/ۧ۫۬;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Ll/ۧ۫۬;->apply()V
+
+    iget-object p1, p0, Ll/᩷ᩴۡ;->᩹:Ll/ۤᩴۡ;
+
+    invoke-virtual {p1}, Ll/ۤᩴۡ;->run()V
+
+    return-void
+.end method

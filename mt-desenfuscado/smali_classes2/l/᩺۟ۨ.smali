@@ -1,0 +1,71 @@
+.class public Ll/᩺۟ۨ;
+.super Ll/᩻۟ۨ;
+.source "J942"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ll/᩻۟ۨ;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨֫()V
+    .registers 5
+
+    invoke-virtual {p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+
+    move-result-object v0
+
+    const-string v1, "bin.mt.plus.tool.RemoteManageActivity.EXTRA_PROTOCOL"
+
+    invoke-virtual {v0, v1}, Landroid/content/Intent;->hasExtra(Ljava/lang/String;)Z
+
+    move-result v2
+
+    const/4 v3, 0x0
+
+    if-eqz v2, :cond_15
+
+    invoke-virtual {v0, v1, v3}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
+
+    move-result v0
+
+    invoke-static {p0, v0}, Ll/ۤܺۙ;->֫(Ll/֡᩶۫;I)V
+
+    return-void
+
+    :cond_15
+    sget v0, Ll/ۤܺۙ;->֫:I
+
+    sget-object v0, Ll/֡ᩴ۫;->ᩴ:Landroid/content/SharedPreferences;
+
+    const-string v1, "remote_manager_last_protocol"
+
+    invoke-interface {v0, v1, v3}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    if-ne v0, v1, :cond_23
+
+    const/4 v3, 0x1
+
+    :cond_23
+    invoke-static {p0, v3}, Ll/ۤܺۙ;->֫(Ll/֡᩶۫;I)V
+
+    return-void
+.end method
+
+.method public final ۗ()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "RemoteManageActivity"
+
+    return-object v0
+.end method

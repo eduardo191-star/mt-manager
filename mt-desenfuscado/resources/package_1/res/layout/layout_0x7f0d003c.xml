@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<FrameLayout android:layout_width="fill_parent"
+             android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android">
+  <LinearLayout android:orientation="vertical"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent">
+    <l.ܰ᩻ android:id="@id/id_0x7f0a068a"
+          android:background="?attr/attr_0x7f04011a"
+          android:layout_width="fill_parent"
+          android:layout_height="wrap_content" />
+    <FrameLayout android:layout_width="fill_parent"
+                 android:layout_height="fill_parent">
+      <View android:background="@drawable/drawable_0x7f0802c2"
+            android:layout_width="fill_parent"
+            android:layout_height="3.0dp"
+            android:alpha="?attr/attr_0x7f04043d" />
+      <l.᩸۠֨ android:id="@id/id_0x7f0a04f0"
+             android:layout_width="fill_parent"
+             android:layout_height="fill_parent">
+        <l.ܿᩴۢ android:id="@id/id_0x7f0a04d5"
+               android:scrollbars="vertical"
+               android:layout_width="fill_parent"
+               android:layout_height="fill_parent" />
+      </l.᩸۠֨>
+    </FrameLayout>
+  </LinearLayout>
+  <FrameLayout android:id="@id/id_0x7f0a019e"
+               android:paddingBottom="?attr/attr_0x7f040003"
+               android:layout_width="fill_parent"
+               android:layout_height="fill_parent"
+               android:layout_marginTop="?attr/attr_0x7f040003">
+    <TextView android:textSize="20.0sp"
+              android:textColor="?android:attr/textColorSecondary"
+              android:gravity="center"
+              android:focusable="true"
+              android:focusableInTouchMode="true"
+              android:visibility="gone"
+              android:clickable="true"
+              android:layout_width="fill_parent"
+              android:layout_height="fill_parent"
+              android:text="@string/string_0x7f120570" />
+  </FrameLayout>
+</FrameLayout>

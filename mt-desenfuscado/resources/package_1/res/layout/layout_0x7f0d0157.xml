@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<FrameLayout android:paddingLeft="?attr/attr_0x7f040305"
+             android:paddingTop="12.0dp"
+             android:paddingRight="?attr/attr_0x7f040306"
+             android:paddingBottom="12.0dp"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <TextView android:ellipsize="end"
+            android:id="@id/textView1"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:maxLines="5"
+            style="?attr/attr_0x7f0404ca" />
+</FrameLayout>

@@ -1,0 +1,1752 @@
+.class public final Ll/ۗܶ᩸;
+.super Ljava/lang/Object;
+.source "N673"
+
+# interfaces
+.implements Ljava/io/Serializable;
+
+
+# static fields
+.field public static final i:[J
+
+.field public static final j:[Ll/᩹ܶ᩸;
+
+.field public static final k:[Ll/ۧۡ᩸;
+
+.field public static final l:[Ll/ۚܶ᩸;
+
+.field public static final serialVersionUID:J = 0x2a3f985312278703L
+
+
+# instance fields
+.field public final a:[J
+
+.field public final b:[Ll/ۡ۟᩸;
+
+.field public final c:[J
+
+.field public final d:[Ll/ۧۡ᩸;
+
+.field public final e:[Ll/ۡ۟᩸;
+
+.field public final f:[Ll/᩹ܶ᩸;
+
+.field public final g:Ljava/util/TimeZone;
+
+.field public final transient h:Ll/֡۫᩸;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 2
+
+    const/4 v0, 0x0
+
+    new-array v1, v0, [J
+
+    sput-object v1, Ll/ۗܶ᩸;->i:[J
+
+    new-array v1, v0, [Ll/᩹ܶ᩸;
+
+    sput-object v1, Ll/ۗܶ᩸;->j:[Ll/᩹ܶ᩸;
+
+    new-array v1, v0, [Ll/ۧۡ᩸;
+
+    sput-object v1, Ll/ۗܶ᩸;->k:[Ll/ۧۡ᩸;
+
+    new-array v0, v0, [Ll/ۚܶ᩸;
+
+    sput-object v0, Ll/ۗܶ᩸;->l:[Ll/ۚܶ᩸;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/util/TimeZone;)V
+    .registers 5
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ll/֡۫᩸;
+
+    invoke-direct {v0}, Ll/֡۫᩸;-><init>()V
+
+    iput-object v0, p0, Ll/ۗܶ᩸;->h:Ll/֡۫᩸;
+
+    const/4 v0, 0x1
+
+    new-array v0, v0, [Ll/ۡ۟᩸;
+
+    iput-object v0, p0, Ll/ۗܶ᩸;->b:[Ll/ۡ۟᩸;
+
+    invoke-virtual {p1}, Ljava/util/TimeZone;->getRawOffset()I
+
+    move-result v1
+
+    invoke-static {v1}, Ll/ۗܶ᩸;->h(I)Ll/ۡ۟᩸;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    aput-object v1, v0, v2
+
+    sget-object v1, Ll/ۗܶ᩸;->i:[J
+
+    iput-object v1, p0, Ll/ۗܶ᩸;->a:[J
+
+    iput-object v1, p0, Ll/ۗܶ᩸;->c:[J
+
+    sget-object v1, Ll/ۗܶ᩸;->k:[Ll/ۧۡ᩸;
+
+    iput-object v1, p0, Ll/ۗܶ᩸;->d:[Ll/ۧۡ᩸;
+
+    iput-object v0, p0, Ll/ۗܶ᩸;->e:[Ll/ۡ۟᩸;
+
+    sget-object v0, Ll/ۗܶ᩸;->j:[Ll/᩹ܶ᩸;
+
+    iput-object v0, p0, Ll/ۗܶ᩸;->f:[Ll/᩹ܶ᩸;
+
+    iput-object p1, p0, Ll/ۗܶ᩸;->g:Ljava/util/TimeZone;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/ۡ۟᩸;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ll/֡۫᩸;
+
+    invoke-direct {v0}, Ll/֡۫᩸;-><init>()V
+
+    iput-object v0, p0, Ll/ۗܶ᩸;->h:Ll/֡۫᩸;
+
+    const/4 v0, 0x1
+
+    new-array v0, v0, [Ll/ۡ۟᩸;
+
+    iput-object v0, p0, Ll/ۗܶ᩸;->b:[Ll/ۡ۟᩸;
+
+    const/4 v1, 0x0
+
+    aput-object p1, v0, v1
+
+    sget-object p1, Ll/ۗܶ᩸;->i:[J
+
+    iput-object p1, p0, Ll/ۗܶ᩸;->a:[J
+
+    iput-object p1, p0, Ll/ۗܶ᩸;->c:[J
+
+    sget-object p1, Ll/ۗܶ᩸;->k:[Ll/ۧۡ᩸;
+
+    iput-object p1, p0, Ll/ۗܶ᩸;->d:[Ll/ۧۡ᩸;
+
+    iput-object v0, p0, Ll/ۗܶ᩸;->e:[Ll/ۡ۟᩸;
+
+    sget-object p1, Ll/ۗܶ᩸;->j:[Ll/᩹ܶ᩸;
+
+    iput-object p1, p0, Ll/ۗܶ᩸;->f:[Ll/᩹ܶ᩸;
+
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Ll/ۗܶ᩸;->g:Ljava/util/TimeZone;
+
+    return-void
+.end method
+
+.method public constructor <init>([J[Ll/ۡ۟᩸;[J[Ll/ۡ۟᩸;[Ll/᩹ܶ᩸;)V
+    .registers 11
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ll/֡۫᩸;
+
+    invoke-direct {v0}, Ll/֡۫᩸;-><init>()V
+
+    iput-object v0, p0, Ll/ۗܶ᩸;->h:Ll/֡۫᩸;
+
+    iput-object p1, p0, Ll/ۗܶ᩸;->a:[J
+
+    iput-object p2, p0, Ll/ۗܶ᩸;->b:[Ll/ۡ۟᩸;
+
+    iput-object p3, p0, Ll/ۗܶ᩸;->c:[J
+
+    iput-object p4, p0, Ll/ۗܶ᩸;->e:[Ll/ۡ۟᩸;
+
+    iput-object p5, p0, Ll/ۗܶ᩸;->f:[Ll/᩹ܶ᩸;
+
+    array-length p1, p3
+
+    if-nez p1, :cond_1c
+
+    sget-object p1, Ll/ۗܶ᩸;->k:[Ll/ۧۡ᩸;
+
+    iput-object p1, p0, Ll/ۗܶ᩸;->d:[Ll/ۧۡ᩸;
+
+    goto :goto_81
+
+    :cond_1c
+    new-instance p1, Ljava/util/ArrayList;
+
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    const/4 p2, 0x0
+
+    :goto_22
+    array-length p5, p3
+
+    if-ge p2, p5, :cond_73
+
+    aget-object p5, p4, p2
+
+    add-int/lit8 v0, p2, 0x1
+
+    aget-object v1, p4, v0
+
+    new-instance v2, Ll/ۚܶ᩸;
+
+    aget-wide v3, p3, p2
+
+    invoke-direct {v2, v3, v4, p5, v1}, Ll/ۚܶ᩸;-><init>(JLl/ۡ۟᩸;Ll/ۡ۟᩸;)V
+
+    invoke-virtual {v2}, Ll/ۚܶ᩸;->i()Z
+
+    move-result p2
+
+    if-eqz p2, :cond_55
+
+    iget-object p2, v2, Ll/ۚܶ᩸;->b:Ll/ۧۡ᩸;
+
+    invoke-virtual {p1, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    iget-object p2, v2, Ll/ۚܶ᩸;->b:Ll/ۧۡ᩸;
+
+    iget-object p5, v2, Ll/ۚܶ᩸;->d:Ll/ۡ۟᩸;
+
+    invoke-virtual {p5}, Ll/ۡ۟᩸;->getTotalSeconds()I
+
+    move-result p5
+
+    iget-object v1, v2, Ll/ۚܶ᩸;->c:Ll/ۡ۟᩸;
+
+    invoke-virtual {v1}, Ll/ۡ۟᩸;->getTotalSeconds()I
+
+    move-result v1
+
+    sub-int/2addr p5, v1
+
+    int-to-long v1, p5
+
+    invoke-virtual {p2, v1, v2}, Ll/ۧۡ᩸;->W(J)Ll/ۧۡ᩸;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_71
+
+    :cond_55
+    iget-object p2, v2, Ll/ۚܶ᩸;->b:Ll/ۧۡ᩸;
+
+    iget-object p5, v2, Ll/ۚܶ᩸;->d:Ll/ۡ۟᩸;
+
+    invoke-virtual {p5}, Ll/ۡ۟᩸;->getTotalSeconds()I
+
+    move-result p5
+
+    iget-object v1, v2, Ll/ۚܶ᩸;->c:Ll/ۡ۟᩸;
+
+    invoke-virtual {v1}, Ll/ۡ۟᩸;->getTotalSeconds()I
+
+    move-result v1
+
+    sub-int/2addr p5, v1
+
+    int-to-long v3, p5
+
+    invoke-virtual {p2, v3, v4}, Ll/ۧۡ᩸;->W(J)Ll/ۧۡ᩸;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    iget-object p2, v2, Ll/ۚܶ᩸;->b:Ll/ۧۡ᩸;
+
+    invoke-virtual {p1, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :goto_71
+    move p2, v0
+
+    goto :goto_22
+
+    :cond_73
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
+
+    move-result p2
+
+    new-array p2, p2, [Ll/ۧۡ᩸;
+
+    invoke-virtual {p1, p2}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, [Ll/ۧۡ᩸;
+
+    iput-object p1, p0, Ll/ۗܶ᩸;->d:[Ll/ۧۡ᩸;
+
+    :goto_81
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Ll/ۗܶ᩸;->g:Ljava/util/TimeZone;
+
+    return-void
+.end method
+
+.method public static a(Ll/ۧۡ᩸;Ll/ۚܶ᩸;)Ljava/lang/Object;
+    .registers 5
+
+    iget-object v0, p1, Ll/ۚܶ᩸;->b:Ll/ۧۡ᩸;
+
+    invoke-virtual {p1}, Ll/ۚܶ᩸;->i()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2f
+
+    invoke-virtual {p0, v0}, Ll/ۧۡ᩸;->T(Ll/᩺۟᩸;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_11
+
+    iget-object p0, p1, Ll/ۚܶ᩸;->c:Ll/ۡ۟᩸;
+
+    return-object p0
+
+    :cond_11
+    iget-object v0, p1, Ll/ۚܶ᩸;->b:Ll/ۧۡ᩸;
+
+    iget-object v1, p1, Ll/ۚܶ᩸;->d:Ll/ۡ۟᩸;
+
+    invoke-virtual {v1}, Ll/ۡ۟᩸;->getTotalSeconds()I
+
+    move-result v1
+
+    iget-object v2, p1, Ll/ۚܶ᩸;->c:Ll/ۡ۟᩸;
+
+    invoke-virtual {v2}, Ll/ۡ۟᩸;->getTotalSeconds()I
+
+    move-result v2
+
+    sub-int/2addr v1, v2
+
+    int-to-long v1, v1
+
+    invoke-virtual {v0, v1, v2}, Ll/ۧۡ᩸;->W(J)Ll/ۧۡ᩸;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Ll/ۧۡ᩸;->T(Ll/᩺۟᩸;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_2c
+
+    goto :goto_55
+
+    :cond_2c
+    iget-object p0, p1, Ll/ۚܶ᩸;->d:Ll/ۡ۟᩸;
+
+    return-object p0
+
+    :cond_2f
+    invoke-virtual {p0, v0}, Ll/ۧۡ᩸;->T(Ll/᩺۟᩸;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_38
+
+    iget-object p0, p1, Ll/ۚܶ᩸;->d:Ll/ۡ۟᩸;
+
+    return-object p0
+
+    :cond_38
+    iget-object v0, p1, Ll/ۚܶ᩸;->b:Ll/ۧۡ᩸;
+
+    iget-object v1, p1, Ll/ۚܶ᩸;->d:Ll/ۡ۟᩸;
+
+    invoke-virtual {v1}, Ll/ۡ۟᩸;->getTotalSeconds()I
+
+    move-result v1
+
+    iget-object v2, p1, Ll/ۚܶ᩸;->c:Ll/ۡ۟᩸;
+
+    invoke-virtual {v2}, Ll/ۡ۟᩸;->getTotalSeconds()I
+
+    move-result v2
+
+    sub-int/2addr v1, v2
+
+    int-to-long v1, v1
+
+    invoke-virtual {v0, v1, v2}, Ll/ۧۡ᩸;->W(J)Ll/ۧۡ᩸;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Ll/ۧۡ᩸;->T(Ll/᩺۟᩸;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_55
+
+    iget-object p0, p1, Ll/ۚܶ᩸;->c:Ll/ۡ۟᩸;
+
+    return-object p0
+
+    :cond_55
+    :goto_55
+    return-object p1
+.end method
+
+.method public static c(JLl/ۡ۟᩸;)I
+    .registers 5
+
+    invoke-virtual {p2}, Ll/ۡ۟᩸;->getTotalSeconds()I
+
+    move-result p2
+
+    int-to-long v0, p2
+
+    add-long/2addr p0, v0
+
+    const p2, 0x15180
+
+    int-to-long v0, p2
+
+    invoke-static {p0, p1, v0, v1}, Ll/۫ᩳ᩻;->z(JJ)J
+
+    move-result-wide p0
+
+    invoke-static {p0, p1}, Ll/ܽۡ᩸;->d0(J)Ll/ܽۡ᩸;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ll/ܽۡ᩸;->getYear()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static h(I)Ll/ۡ۟᩸;
+    .registers 1
+
+    div-int/lit16 p0, p0, 0x3e8
+
+    invoke-static {p0}, Ll/ۡ۟᩸;->ofTotalSeconds(I)Ll/ۡ۟᩸;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private readObject(Ljava/io/ObjectInputStream;)V
+    .registers 3
+
+    new-instance p1, Ljava/io/InvalidObjectException;
+
+    const-string v0, "Deserialization via serialization delegate"
+
+    invoke-direct {p1, v0}, Ljava/io/InvalidObjectException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method private writeReplace()Ljava/lang/Object;
+    .registers 3
+
+    new-instance v0, Ll/᩺ܶ᩸;
+
+    iget-object v1, p0, Ll/ۗܶ᩸;->g:Ljava/util/TimeZone;
+
+    if-eqz v1, :cond_9
+
+    const/16 v1, 0x64
+
+    goto :goto_a
+
+    :cond_9
+    const/4 v1, 0x1
+
+    :goto_a
+    invoke-direct {v0, v1, p0}, Ll/᩺ܶ᩸;-><init>(BLjava/lang/Object;)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final b(I)[Ll/ۚܶ᩸;
+    .registers 23
+
+    move-object/from16 v0, p0
+
+    move/from16 v1, p1
+
+    sget-object v2, Ll/ۗܶ᩸;->l:[Ll/ۚܶ᩸;
+
+    invoke-static/range {p1 .. p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v3
+
+    iget-object v4, v0, Ll/ۗܶ᩸;->h:Ll/֡۫᩸;
+
+    invoke-interface {v4, v3}, Ljava/util/concurrent/ConcurrentMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, [Ll/ۚܶ᩸;
+
+    if-eqz v4, :cond_15
+
+    return-object v4
+
+    :cond_15
+    iget-object v4, v0, Ll/ۗܶ᩸;->g:Ljava/util/TimeZone;
+
+    const-wide/16 v6, 0x1
+
+    const/4 v8, 0x0
+
+    if-eqz v4, :cond_da
+
+    const/16 v4, 0x708
+
+    if-ge v1, v4, :cond_21
+
+    return-object v2
+
+    :cond_21
+    add-int/lit8 v4, v1, -0x1
+
+    sget-object v10, Ll/ۧۡ᩸;->c:Ll/ۧۡ᩸;
+
+    const/16 v10, 0xc
+
+    const/16 v11, 0x1f
+
+    invoke-static {v4, v10, v11}, Ll/ܽۡ᩸;->of(III)Ll/ܽۡ᩸;
+
+    move-result-object v4
+
+    sget-object v10, Ll/᩷᩵᩸;->HOUR_OF_DAY:Ll/᩷᩵᩸;
+
+    int-to-long v11, v8
+
+    invoke-virtual {v10, v11, v12}, Ll/᩷᩵᩸;->P(J)V
+
+    sget-object v10, Ll/ۘۡ᩸;->h:[Ll/ۘۡ᩸;
+
+    aget-object v10, v10, v8
+
+    new-instance v11, Ll/ۧۡ᩸;
+
+    invoke-direct {v11, v4, v10}, Ll/ۧۡ᩸;-><init>(Ll/ܽۡ᩸;Ll/ۘۡ᩸;)V
+
+    iget-object v4, v0, Ll/ۗܶ᩸;->b:[Ll/ۡ۟᩸;
+
+    aget-object v4, v4, v8
+
+    invoke-static {v11, v4}, Ll/۫ᩳ᩻;->j(Ll/᩺۟᩸;Ll/ۡ۟᩸;)J
+
+    move-result-wide v10
+
+    iget-object v4, v0, Ll/ۗܶ᩸;->g:Ljava/util/TimeZone;
+
+    const-wide/16 v12, 0x3e8
+
+    mul-long v14, v10, v12
+
+    invoke-virtual {v4, v14, v15}, Ljava/util/TimeZone;->getOffset(J)I
+
+    move-result v4
+
+    const-wide/32 v14, 0x1e7cb00
+
+    add-long/2addr v14, v10
+
+    :goto_52
+    cmp-long v8, v10, v14
+
+    if-gez v8, :cond_cc
+
+    const-wide/32 v16, 0x76a700
+
+    add-long v16, v10, v16
+
+    iget-object v8, v0, Ll/ۗܶ᩸;->g:Ljava/util/TimeZone;
+
+    move-wide/from16 v18, v6
+
+    mul-long v5, v16, v12
+
+    invoke-virtual {v8, v5, v6}, Ljava/util/TimeZone;->getOffset(J)I
+
+    move-result v5
+
+    if-eq v4, v5, :cond_c7
+
+    move-wide/from16 v6, v18
+
+    :goto_69
+    sub-long v18, v16, v10
+
+    cmp-long v5, v18, v6
+
+    if-lez v5, :cond_8c
+
+    add-long v5, v16, v10
+
+    const-wide/16 v7, 0x2
+
+    invoke-static {v5, v6, v7, v8}, Ll/۫ᩳ᩻;->z(JJ)J
+
+    move-result-wide v5
+
+    iget-object v7, v0, Ll/ۗܶ᩸;->g:Ljava/util/TimeZone;
+
+    move-wide/from16 v19, v10
+
+    mul-long v9, v5, v12
+
+    invoke-virtual {v7, v9, v10}, Ljava/util/TimeZone;->getOffset(J)I
+
+    move-result v7
+
+    if-ne v7, v4, :cond_85
+
+    move-wide v10, v5
+
+    goto :goto_89
+
+    :cond_85
+    move-wide/from16 v16, v5
+
+    move-wide/from16 v10, v19
+
+    :goto_89
+    const-wide/16 v6, 0x1
+
+    goto :goto_69
+
+    :cond_8c
+    move-wide/from16 v19, v10
+
+    iget-object v5, v0, Ll/ۗܶ᩸;->g:Ljava/util/TimeZone;
+
+    mul-long v10, v19, v12
+
+    invoke-virtual {v5, v10, v11}, Ljava/util/TimeZone;->getOffset(J)I
+
+    move-result v5
+
+    if-eq v5, v4, :cond_9b
+
+    move-wide/from16 v10, v19
+
+    goto :goto_9d
+
+    :cond_9b
+    move-wide/from16 v10, v16
+
+    :goto_9d
+    invoke-static {v4}, Ll/ۗܶ᩸;->h(I)Ll/ۡ۟᩸;
+
+    move-result-object v4
+
+    iget-object v5, v0, Ll/ۗܶ᩸;->g:Ljava/util/TimeZone;
+
+    mul-long v6, v10, v12
+
+    invoke-virtual {v5, v6, v7}, Ljava/util/TimeZone;->getOffset(J)I
+
+    move-result v5
+
+    invoke-static {v5}, Ll/ۗܶ᩸;->h(I)Ll/ۡ۟᩸;
+
+    move-result-object v6
+
+    invoke-static {v10, v11, v6}, Ll/ۗܶ᩸;->c(JLl/ۡ۟᩸;)I
+
+    move-result v7
+
+    if-ne v7, v1, :cond_c5
+
+    array-length v7, v2
+
+    const/4 v8, 0x1
+
+    add-int/2addr v7, v8
+
+    invoke-static {v2, v7}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, [Ll/ۚܶ᩸;
+
+    array-length v7, v2
+
+    sub-int/2addr v7, v8
+
+    new-instance v8, Ll/ۚܶ᩸;
+
+    invoke-direct {v8, v10, v11, v4, v6}, Ll/ۚܶ᩸;-><init>(JLl/ۡ۟᩸;Ll/ۡ۟᩸;)V
+
+    aput-object v8, v2, v7
+
+    :cond_c5
+    move v4, v5
+
+    goto :goto_c9
+
+    :cond_c7
+    move-wide/from16 v10, v16
+
+    :goto_c9
+    const-wide/16 v6, 0x1
+
+    goto :goto_52
+
+    :cond_cc
+    const/16 v4, 0x77c
+
+    if-gt v4, v1, :cond_d9
+
+    const/16 v4, 0x834
+
+    if-ge v1, v4, :cond_d9
+
+    iget-object v1, v0, Ll/ۗܶ᩸;->h:Ll/֡۫᩸;
+
+    invoke-interface {v1, v3, v2}, Ljava/util/concurrent/ConcurrentMap;->putIfAbsent(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_d9
+    return-object v2
+
+    :cond_da
+    iget-object v2, v0, Ll/ۗܶ᩸;->f:[Ll/᩹ܶ᩸;
+
+    array-length v4, v2
+
+    new-array v4, v4, [Ll/ۚܶ᩸;
+
+    const/4 v5, 0x0
+
+    :goto_e0
+    array-length v6, v2
+
+    if-ge v5, v6, :cond_1ab
+
+    aget-object v6, v2, v5
+
+    iget-byte v7, v6, Ll/᩹ܶ᩸;->b:B
+
+    const-string v9, "month"
+
+    if-gez v7, :cond_128
+
+    iget-object v7, v6, Ll/᩹ܶ᩸;->a:Ll/ۚ᩵᩸;
+
+    sget-object v8, Ll/ۙۙ᩸;->c:Ll/ۙۙ᩸;
+
+    int-to-long v10, v1
+
+    invoke-virtual {v8, v10, v11}, Ll/ۙۙ᩸;->O(J)Z
+
+    move-result v8
+
+    invoke-virtual {v7, v8}, Ll/ۚ᩵᩸;->S(Z)I
+
+    move-result v8
+
+    const/4 v12, 0x1
+
+    add-int/2addr v8, v12
+
+    iget-byte v12, v6, Ll/᩹ܶ᩸;->b:B
+
+    add-int/2addr v8, v12
+
+    sget-object v12, Ll/ܽۡ᩸;->d:Ll/ܽۡ᩸;
+
+    sget-object v12, Ll/᩷᩵᩸;->YEAR:Ll/᩷᩵᩸;
+
+    invoke-virtual {v12, v10, v11}, Ll/᩷᩵᩸;->P(J)V
+
+    invoke-static {v7, v9}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    sget-object v9, Ll/᩷᩵᩸;->DAY_OF_MONTH:Ll/᩷᩵᩸;
+
+    int-to-long v10, v8
+
+    invoke-virtual {v9, v10, v11}, Ll/᩷᩵᩸;->P(J)V
+
+    invoke-virtual {v7}, Ll/ۚ᩵᩸;->getValue()I
+
+    move-result v7
+
+    invoke-static {v1, v7, v8}, Ll/ܽۡ᩸;->S(III)Ll/ܽۡ᩸;
+
+    move-result-object v7
+
+    iget-object v8, v6, Ll/᩹ܶ᩸;->c:Ll/ܶ۟᩸;
+
+    if-eqz v8, :cond_154
+
+    invoke-virtual {v8}, Ll/ܶ۟᩸;->getValue()I
+
+    move-result v8
+
+    new-instance v9, Ll/ۨܶ᩸;
+
+    const/4 v10, 0x1
+
+    invoke-direct {v9, v8, v10}, Ll/ۨܶ᩸;-><init>(II)V
+
+    invoke-virtual {v7, v9}, Ll/ܽۡ᩸;->m0(Ll/۫ܶ᩸;)Ll/ܽۡ᩸;
+
+    move-result-object v7
+
+    goto :goto_154
+
+    :cond_128
+    iget-object v10, v6, Ll/᩹ܶ᩸;->a:Ll/ۚ᩵᩸;
+
+    sget-object v11, Ll/ܽۡ᩸;->d:Ll/ܽۡ᩸;
+
+    sget-object v11, Ll/᩷᩵᩸;->YEAR:Ll/᩷᩵᩸;
+
+    int-to-long v12, v1
+
+    invoke-virtual {v11, v12, v13}, Ll/᩷᩵᩸;->P(J)V
+
+    invoke-static {v10, v9}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    sget-object v9, Ll/᩷᩵᩸;->DAY_OF_MONTH:Ll/᩷᩵᩸;
+
+    int-to-long v11, v7
+
+    invoke-virtual {v9, v11, v12}, Ll/᩷᩵᩸;->P(J)V
+
+    invoke-virtual {v10}, Ll/ۚ᩵᩸;->getValue()I
+
+    move-result v9
+
+    invoke-static {v1, v9, v7}, Ll/ܽۡ᩸;->S(III)Ll/ܽۡ᩸;
+
+    move-result-object v7
+
+    iget-object v9, v6, Ll/᩹ܶ᩸;->c:Ll/ܶ۟᩸;
+
+    if-eqz v9, :cond_154
+
+    invoke-virtual {v9}, Ll/ܶ۟᩸;->getValue()I
+
+    move-result v9
+
+    new-instance v10, Ll/ۨܶ᩸;
+
+    invoke-direct {v10, v9, v8}, Ll/ۨܶ᩸;-><init>(II)V
+
+    invoke-virtual {v7, v10}, Ll/ܽۡ᩸;->m0(Ll/۫ܶ᩸;)Ll/ܽۡ᩸;
+
+    move-result-object v7
+
+    :cond_154
+    :goto_154
+    iget-boolean v8, v6, Ll/᩹ܶ᩸;->e:Z
+
+    if-eqz v8, :cond_15e
+
+    const-wide/16 v8, 0x1
+
+    invoke-virtual {v7, v8, v9}, Ll/ܽۡ᩸;->g0(J)Ll/ܽۡ᩸;
+
+    move-result-object v7
+
+    :cond_15e
+    iget-object v8, v6, Ll/᩹ܶ᩸;->d:Ll/ۘۡ᩸;
+
+    invoke-static {v7, v8}, Ll/ۧۡ᩸;->of(Ll/ܽۡ᩸;Ll/ۘۡ᩸;)Ll/ۧۡ᩸;
+
+    move-result-object v7
+
+    iget-object v8, v6, Ll/᩹ܶ᩸;->f:Ll/ۛܶ᩸;
+
+    iget-object v9, v6, Ll/᩹ܶ᩸;->g:Ll/ۡ۟᩸;
+
+    iget-object v10, v6, Ll/᩹ܶ᩸;->h:Ll/ۡ۟᩸;
+
+    invoke-virtual {v8}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    sget-object v11, Ll/ۜܶ᩸;->a:[I
+
+    invoke-virtual {v8}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v8
+
+    aget v8, v11, v8
+
+    const/4 v11, 0x1
+
+    if-eq v8, v11, :cond_18b
+
+    const/4 v12, 0x2
+
+    if-eq v8, v12, :cond_17c
+
+    goto :goto_19b
+
+    :cond_17c
+    invoke-virtual {v10}, Ll/ۡ۟᩸;->getTotalSeconds()I
+
+    move-result v8
+
+    invoke-virtual {v9}, Ll/ۡ۟᩸;->getTotalSeconds()I
+
+    move-result v9
+
+    sub-int/2addr v8, v9
+
+    int-to-long v8, v8
+
+    invoke-virtual {v7, v8, v9}, Ll/ۧۡ᩸;->W(J)Ll/ۧۡ᩸;
+
+    move-result-object v7
+
+    goto :goto_19b
+
+    :cond_18b
+    invoke-virtual {v10}, Ll/ۡ۟᩸;->getTotalSeconds()I
+
+    move-result v8
+
+    sget-object v9, Ll/ۡ۟᩸;->f:Ll/ۡ۟᩸;
+
+    invoke-virtual {v9}, Ll/ۡ۟᩸;->getTotalSeconds()I
+
+    move-result v9
+
+    sub-int/2addr v8, v9
+
+    int-to-long v8, v8
+
+    invoke-virtual {v7, v8, v9}, Ll/ۧۡ᩸;->W(J)Ll/ۧۡ᩸;
+
+    move-result-object v7
+
+    :goto_19b
+    new-instance v8, Ll/ۚܶ᩸;
+
+    iget-object v9, v6, Ll/᩹ܶ᩸;->h:Ll/ۡ۟᩸;
+
+    iget-object v6, v6, Ll/᩹ܶ᩸;->i:Ll/ۡ۟᩸;
+
+    invoke-direct {v8, v7, v9, v6}, Ll/ۚܶ᩸;-><init>(Ll/ۧۡ᩸;Ll/ۡ۟᩸;Ll/ۡ۟᩸;)V
+
+    aput-object v8, v4, v5
+
+    add-int/lit8 v5, v5, 0x1
+
+    const/4 v8, 0x0
+
+    goto/16 :goto_e0
+
+    :cond_1ab
+    const/16 v5, 0x834
+
+    if-ge v1, v5, :cond_1b4
+
+    iget-object v1, v0, Ll/ۗܶ᩸;->h:Ll/֡۫᩸;
+
+    invoke-interface {v1, v3, v4}, Ljava/util/concurrent/ConcurrentMap;->putIfAbsent(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_1b4
+    return-object v4
+.end method
+
+.method public final d(Ll/᩶ۡ᩸;)Ll/ۡ۟᩸;
+    .registers 9
+
+    iget-object v0, p0, Ll/ۗܶ᩸;->g:Ljava/util/TimeZone;
+
+    if-eqz v0, :cond_11
+
+    invoke-virtual {p1}, Ll/᩶ۡ᩸;->toEpochMilli()J
+
+    move-result-wide v1
+
+    invoke-virtual {v0, v1, v2}, Ljava/util/TimeZone;->getOffset(J)I
+
+    move-result p1
+
+    invoke-static {p1}, Ll/ۗܶ᩸;->h(I)Ll/ۡ۟᩸;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_11
+    iget-object v0, p0, Ll/ۗܶ᩸;->c:[J
+
+    array-length v0, v0
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_1c
+
+    iget-object p1, p0, Ll/ۗܶ᩸;->b:[Ll/ۡ۟᩸;
+
+    aget-object p1, p1, v1
+
+    return-object p1
+
+    :cond_1c
+    invoke-virtual {p1}, Ll/᩶ۡ᩸;->getEpochSecond()J
+
+    move-result-wide v2
+
+    iget-object p1, p0, Ll/ۗܶ᩸;->f:[Ll/᩹ܶ᩸;
+
+    array-length p1, p1
+
+    if-lez p1, :cond_54
+
+    iget-object p1, p0, Ll/ۗܶ᩸;->c:[J
+
+    array-length v0, p1
+
+    add-int/lit8 v0, v0, -0x1
+
+    aget-wide v4, p1, v0
+
+    cmp-long p1, v2, v4
+
+    if-lez p1, :cond_54
+
+    iget-object p1, p0, Ll/ۗܶ᩸;->e:[Ll/ۡ۟᩸;
+
+    array-length v0, p1
+
+    add-int/lit8 v0, v0, -0x1
+
+    aget-object p1, p1, v0
+
+    invoke-static {v2, v3, p1}, Ll/ۗܶ᩸;->c(JLl/ۡ۟᩸;)I
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, Ll/ۗܶ᩸;->b(I)[Ll/ۚܶ᩸;
+
+    move-result-object p1
+
+    const/4 v0, 0x0
+
+    :goto_40
+    array-length v4, p1
+
+    if-ge v1, v4, :cond_51
+
+    aget-object v0, p1, v1
+
+    iget-wide v4, v0, Ll/ۚܶ᩸;->a:J
+
+    cmp-long v6, v2, v4
+
+    if-gez v6, :cond_4e
+
+    iget-object p1, v0, Ll/ۚܶ᩸;->c:Ll/ۡ۟᩸;
+
+    return-object p1
+
+    :cond_4e
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_40
+
+    :cond_51
+    iget-object p1, v0, Ll/ۚܶ᩸;->d:Ll/ۡ۟᩸;
+
+    return-object p1
+
+    :cond_54
+    iget-object p1, p0, Ll/ۗܶ᩸;->c:[J
+
+    invoke-static {p1, v2, v3}, Ljava/util/Arrays;->binarySearch([JJ)I
+
+    move-result p1
+
+    if-gez p1, :cond_5f
+
+    neg-int p1, p1
+
+    add-int/lit8 p1, p1, -0x2
+
+    :cond_5f
+    iget-object v0, p0, Ll/ۗܶ᩸;->e:[Ll/ۡ۟᩸;
+
+    add-int/lit8 p1, p1, 0x1
+
+    aget-object p1, v0, p1
+
+    return-object p1
+.end method
+
+.method public final e(Ll/ۧۡ᩸;)Ljava/lang/Object;
+    .registers 10
+
+    iget-object v0, p0, Ll/ۗܶ᩸;->g:Ljava/util/TimeZone;
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    if-eqz v0, :cond_46
+
+    iget-object v0, p1, Ll/ۧۡ᩸;->a:Ll/ܽۡ᩸;
+
+    invoke-virtual {v0}, Ll/ܽۡ᩸;->getYear()I
+
+    move-result v0
+
+    invoke-virtual {p0, v0}, Ll/ۗܶ᩸;->b(I)[Ll/ۚܶ᩸;
+
+    move-result-object v0
+
+    array-length v3, v0
+
+    if-nez v3, :cond_2a
+
+    iget-object v0, p0, Ll/ۗܶ᩸;->g:Ljava/util/TimeZone;
+
+    iget-object v1, p0, Ll/ۗܶ᩸;->b:[Ll/ۡ۟᩸;
+
+    aget-object v1, v1, v2
+
+    invoke-static {p1, v1}, Ll/۫ᩳ᩻;->j(Ll/᩺۟᩸;Ll/ۡ۟᩸;)J
+
+    move-result-wide v1
+
+    const-wide/16 v3, 0x3e8
+
+    mul-long v1, v1, v3
+
+    invoke-virtual {v0, v1, v2}, Ljava/util/TimeZone;->getOffset(J)I
+
+    move-result p1
+
+    invoke-static {p1}, Ll/ۗܶ᩸;->h(I)Ll/ۡ۟᩸;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_2a
+    array-length v3, v0
+
+    :goto_2b
+    if-ge v2, v3, :cond_45
+
+    aget-object v1, v0, v2
+
+    invoke-static {p1, v1}, Ll/ۗܶ᩸;->a(Ll/ۧۡ᩸;Ll/ۚܶ᩸;)Ljava/lang/Object;
+
+    move-result-object v4
+
+    instance-of v5, v4, Ll/ۚܶ᩸;
+
+    if-nez v5, :cond_44
+
+    iget-object v1, v1, Ll/ۚܶ᩸;->c:Ll/ۡ۟᩸;
+
+    invoke-virtual {v4, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_40
+
+    goto :goto_44
+
+    :cond_40
+    add-int/lit8 v2, v2, 0x1
+
+    move-object v1, v4
+
+    goto :goto_2b
+
+    :cond_44
+    :goto_44
+    return-object v4
+
+    :cond_45
+    return-object v1
+
+    :cond_46
+    iget-object v0, p0, Ll/ۗܶ᩸;->c:[J
+
+    array-length v0, v0
+
+    if-nez v0, :cond_50
+
+    iget-object p1, p0, Ll/ۗܶ᩸;->b:[Ll/ۡ۟᩸;
+
+    aget-object p1, p1, v2
+
+    return-object p1
+
+    :cond_50
+    iget-object v0, p0, Ll/ۗܶ᩸;->f:[Ll/᩹ܶ᩸;
+
+    array-length v0, v0
+
+    if-lez v0, :cond_b8
+
+    iget-object v0, p0, Ll/ۗܶ᩸;->d:[Ll/ۧۡ᩸;
+
+    array-length v3, v0
+
+    add-int/lit8 v3, v3, -0x1
+
+    aget-object v0, v0, v3
+
+    if-eqz v0, :cond_68
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p1, v0}, Ll/ۧۡ᩸;->R(Ll/ۧۡ᩸;)I
+
+    move-result v0
+
+    if-lez v0, :cond_b8
+
+    goto :goto_92
+
+    :cond_68
+    invoke-virtual {p1}, Ll/ۧۡ᩸;->toLocalDate()Ll/ܽۡ᩸;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ll/ܽۡ᩸;->D()J
+
+    move-result-wide v3
+
+    invoke-virtual {v0}, Ll/ۧۡ᩸;->toLocalDate()Ll/ܽۡ᩸;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Ll/ܽۡ᩸;->D()J
+
+    move-result-wide v5
+
+    cmp-long v7, v3, v5
+
+    if-gtz v7, :cond_92
+
+    if-nez v7, :cond_b8
+
+    invoke-interface {p1}, Ll/᩺۟᩸;->toLocalTime()Ll/ۘۡ᩸;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ll/ۘۡ᩸;->c0()J
+
+    move-result-wide v3
+
+    invoke-interface {v0}, Ll/᩺۟᩸;->toLocalTime()Ll/ۘۡ᩸;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ll/ۘۡ᩸;->c0()J
+
+    move-result-wide v5
+
+    cmp-long v0, v3, v5
+
+    if-lez v0, :cond_b8
+
+    :cond_92
+    :goto_92
+    iget-object v0, p1, Ll/ۧۡ᩸;->a:Ll/ܽۡ᩸;
+
+    invoke-virtual {v0}, Ll/ܽۡ᩸;->getYear()I
+
+    move-result v0
+
+    invoke-virtual {p0, v0}, Ll/ۗܶ᩸;->b(I)[Ll/ۚܶ᩸;
+
+    move-result-object v0
+
+    array-length v3, v0
+
+    :goto_9d
+    if-ge v2, v3, :cond_b7
+
+    aget-object v1, v0, v2
+
+    invoke-static {p1, v1}, Ll/ۗܶ᩸;->a(Ll/ۧۡ᩸;Ll/ۚܶ᩸;)Ljava/lang/Object;
+
+    move-result-object v4
+
+    instance-of v5, v4, Ll/ۚܶ᩸;
+
+    if-nez v5, :cond_b6
+
+    iget-object v1, v1, Ll/ۚܶ᩸;->c:Ll/ۡ۟᩸;
+
+    invoke-virtual {v4, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_b2
+
+    goto :goto_b6
+
+    :cond_b2
+    add-int/lit8 v2, v2, 0x1
+
+    move-object v1, v4
+
+    goto :goto_9d
+
+    :cond_b6
+    :goto_b6
+    return-object v4
+
+    :cond_b7
+    return-object v1
+
+    :cond_b8
+    iget-object v0, p0, Ll/ۗܶ᩸;->d:[Ll/ۧۡ᩸;
+
+    invoke-static {v0, p1}, Ljava/util/Arrays;->binarySearch([Ljava/lang/Object;Ljava/lang/Object;)I
+
+    move-result p1
+
+    const/4 v0, -0x1
+
+    if-ne p1, v0, :cond_c6
+
+    iget-object p1, p0, Ll/ۗܶ᩸;->e:[Ll/ۡ۟᩸;
+
+    aget-object p1, p1, v2
+
+    return-object p1
+
+    :cond_c6
+    if-gez p1, :cond_cc
+
+    neg-int p1, p1
+
+    add-int/lit8 p1, p1, -0x2
+
+    goto :goto_e0
+
+    :cond_cc
+    iget-object v0, p0, Ll/ۗܶ᩸;->d:[Ll/ۧۡ᩸;
+
+    array-length v1, v0
+
+    add-int/lit8 v1, v1, -0x1
+
+    if-ge p1, v1, :cond_e0
+
+    aget-object v1, v0, p1
+
+    add-int/lit8 v2, p1, 0x1
+
+    aget-object v0, v0, v2
+
+    invoke-virtual {v1, v0}, Ll/ۧۡ᩸;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_e0
+
+    move p1, v2
+
+    :cond_e0
+    :goto_e0
+    and-int/lit8 v0, p1, 0x1
+
+    if-nez v0, :cond_10c
+
+    iget-object v0, p0, Ll/ۗܶ᩸;->d:[Ll/ۧۡ᩸;
+
+    aget-object v1, v0, p1
+
+    add-int/lit8 v2, p1, 0x1
+
+    aget-object v0, v0, v2
+
+    iget-object v2, p0, Ll/ۗܶ᩸;->e:[Ll/ۡ۟᩸;
+
+    div-int/lit8 p1, p1, 0x2
+
+    aget-object v3, v2, p1
+
+    add-int/lit8 p1, p1, 0x1
+
+    aget-object p1, v2, p1
+
+    invoke-virtual {p1}, Ll/ۡ۟᩸;->getTotalSeconds()I
+
+    move-result v2
+
+    invoke-virtual {v3}, Ll/ۡ۟᩸;->getTotalSeconds()I
+
+    move-result v4
+
+    if-le v2, v4, :cond_106
+
+    new-instance v0, Ll/ۚܶ᩸;
+
+    invoke-direct {v0, v1, v3, p1}, Ll/ۚܶ᩸;-><init>(Ll/ۧۡ᩸;Ll/ۡ۟᩸;Ll/ۡ۟᩸;)V
+
+    return-object v0
+
+    :cond_106
+    new-instance v1, Ll/ۚܶ᩸;
+
+    invoke-direct {v1, v0, v3, p1}, Ll/ۚܶ᩸;-><init>(Ll/ۧۡ᩸;Ll/ۡ۟᩸;Ll/ۡ۟᩸;)V
+
+    return-object v1
+
+    :cond_10c
+    iget-object v0, p0, Ll/ۗܶ᩸;->e:[Ll/ۡ۟᩸;
+
+    div-int/lit8 p1, p1, 0x2
+
+    add-int/lit8 p1, p1, 0x1
+
+    aget-object p1, v0, p1
+
+    return-object p1
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 6
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_4
+
+    return v0
+
+    :cond_4
+    instance-of v1, p1, Ll/ۗܶ᩸;
+
+    const/4 v2, 0x0
+
+    if-eqz v1, :cond_48
+
+    check-cast p1, Ll/ۗܶ᩸;
+
+    iget-object v1, p0, Ll/ۗܶ᩸;->g:Ljava/util/TimeZone;
+
+    iget-object v3, p1, Ll/ۗܶ᩸;->g:Ljava/util/TimeZone;
+
+    invoke-static {v1, v3}, Ll/֡ܿ᩸;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_48
+
+    iget-object v1, p0, Ll/ۗܶ᩸;->a:[J
+
+    iget-object v3, p1, Ll/ۗܶ᩸;->a:[J
+
+    invoke-static {v1, v3}, Ljava/util/Arrays;->equals([J[J)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_48
+
+    iget-object v1, p0, Ll/ۗܶ᩸;->b:[Ll/ۡ۟᩸;
+
+    iget-object v3, p1, Ll/ۗܶ᩸;->b:[Ll/ۡ۟᩸;
+
+    invoke-static {v1, v3}, Ljava/util/Arrays;->equals([Ljava/lang/Object;[Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_48
+
+    iget-object v1, p0, Ll/ۗܶ᩸;->c:[J
+
+    iget-object v3, p1, Ll/ۗܶ᩸;->c:[J
+
+    invoke-static {v1, v3}, Ljava/util/Arrays;->equals([J[J)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_48
+
+    iget-object v1, p0, Ll/ۗܶ᩸;->e:[Ll/ۡ۟᩸;
+
+    iget-object v3, p1, Ll/ۗܶ᩸;->e:[Ll/ۡ۟᩸;
+
+    invoke-static {v1, v3}, Ljava/util/Arrays;->equals([Ljava/lang/Object;[Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_48
+
+    iget-object v1, p0, Ll/ۗܶ᩸;->f:[Ll/᩹ܶ᩸;
+
+    iget-object p1, p1, Ll/ۗܶ᩸;->f:[Ll/᩹ܶ᩸;
+
+    invoke-static {v1, p1}, Ljava/util/Arrays;->equals([Ljava/lang/Object;[Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_48
+
+    return v0
+
+    :cond_48
+    return v2
+.end method
+
+.method public final f(Ll/ۧۡ᩸;)Ljava/util/List;
+    .registers 5
+
+    invoke-virtual {p0, p1}, Ll/ۗܶ᩸;->e(Ll/ۧۡ᩸;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    instance-of v0, p1, Ll/ۚܶ᩸;
+
+    if-eqz v0, :cond_25
+
+    check-cast p1, Ll/ۚܶ᩸;
+
+    invoke-virtual {p1}, Ll/ۚܶ᩸;->i()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_13
+
+    sget-object p1, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+
+    return-object p1
+
+    :cond_13
+    iget-object v0, p1, Ll/ۚܶ᩸;->c:Ll/ۡ۟᩸;
+
+    iget-object p1, p1, Ll/ۚܶ᩸;->d:Ll/ۡ۟᩸;
+
+    const/4 v1, 0x2
+
+    new-array v1, v1, [Ljava/lang/Object;
+
+    const/4 v2, 0x0
+
+    aput-object v0, v1, v2
+
+    const/4 v0, 0x1
+
+    aput-object p1, v1, v0
+
+    invoke-static {v1}, Ll/۫ᩳ᩻;->B([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_25
+    check-cast p1, Ll/ۡ۟᩸;
+
+    invoke-static {p1}, Ljava/util/Collections;->singletonList(Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final g(Ll/᩶ۡ᩸;)Z
+    .registers 5
+
+    iget-object v0, p0, Ll/ۗܶ᩸;->g:Ljava/util/TimeZone;
+
+    if-eqz v0, :cond_d
+
+    invoke-virtual {v0}, Ljava/util/TimeZone;->getRawOffset()I
+
+    move-result v0
+
+    invoke-static {v0}, Ll/ۗܶ᩸;->h(I)Ll/ۡ۟᩸;
+
+    move-result-object v0
+
+    goto :goto_2d
+
+    :cond_d
+    iget-object v0, p0, Ll/ۗܶ᩸;->c:[J
+
+    array-length v0, v0
+
+    if-nez v0, :cond_18
+
+    iget-object v0, p0, Ll/ۗܶ᩸;->b:[Ll/ۡ۟᩸;
+
+    const/4 v1, 0x0
+
+    aget-object v0, v0, v1
+
+    goto :goto_2d
+
+    :cond_18
+    invoke-virtual {p1}, Ll/᩶ۡ᩸;->getEpochSecond()J
+
+    move-result-wide v0
+
+    iget-object v2, p0, Ll/ۗܶ᩸;->a:[J
+
+    invoke-static {v2, v0, v1}, Ljava/util/Arrays;->binarySearch([JJ)I
+
+    move-result v0
+
+    if-gez v0, :cond_27
+
+    neg-int v0, v0
+
+    add-int/lit8 v0, v0, -0x2
+
+    :cond_27
+    iget-object v1, p0, Ll/ۗܶ᩸;->b:[Ll/ۡ۟᩸;
+
+    add-int/lit8 v0, v0, 0x1
+
+    aget-object v0, v1, v0
+
+    :goto_2d
+    invoke-virtual {p0, p1}, Ll/ۗܶ᩸;->d(Ll/᩶ۡ᩸;)Ll/ۡ۟᩸;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Ll/ۡ۟᩸;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    xor-int/lit8 p1, p1, 0x1
+
+    return p1
+.end method
+
+.method public final hashCode()I
+    .registers 3
+
+    iget-object v0, p0, Ll/ۗܶ᩸;->g:Ljava/util/TimeZone;
+
+    invoke-static {v0}, Ll/֡ܿ᩸;->hashCode(Ljava/lang/Object;)I
+
+    move-result v0
+
+    iget-object v1, p0, Ll/ۗܶ᩸;->a:[J
+
+    invoke-static {v1}, Ljava/util/Arrays;->hashCode([J)I
+
+    move-result v1
+
+    xor-int/2addr v0, v1
+
+    iget-object v1, p0, Ll/ۗܶ᩸;->b:[Ll/ۡ۟᩸;
+
+    invoke-static {v1}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
+
+    move-result v1
+
+    xor-int/2addr v0, v1
+
+    iget-object v1, p0, Ll/ۗܶ᩸;->c:[J
+
+    invoke-static {v1}, Ljava/util/Arrays;->hashCode([J)I
+
+    move-result v1
+
+    xor-int/2addr v0, v1
+
+    iget-object v1, p0, Ll/ۗܶ᩸;->e:[Ll/ۡ۟᩸;
+
+    invoke-static {v1}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
+
+    move-result v1
+
+    xor-int/2addr v0, v1
+
+    iget-object v1, p0, Ll/ۗܶ᩸;->f:[Ll/᩹ܶ᩸;
+
+    invoke-static {v1}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
+
+    move-result v1
+
+    xor-int/2addr v0, v1
+
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 5
+
+    iget-object v0, p0, Ll/ۗܶ᩸;->g:Ljava/util/TimeZone;
+
+    const-string v1, "]"
+
+    if-eqz v0, :cond_1c
+
+    invoke-virtual {v0}, Ljava/util/TimeZone;->getID()Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v3, "ZoneRules[timeZone="
+
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_1c
+    iget-object v0, p0, Ll/ۗܶ᩸;->b:[Ll/ۡ۟᩸;
+
+    array-length v2, v0
+
+    add-int/lit8 v2, v2, -0x1
+
+    aget-object v0, v0, v2
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v3, "ZoneRules[currentStandardOffset="
+
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

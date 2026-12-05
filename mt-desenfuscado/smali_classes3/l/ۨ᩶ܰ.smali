@@ -1,0 +1,58 @@
+.class public final synthetic Ll/ۨ᩶ܰ;
+.super Ljava/lang/Object;
+.source "HAFC"
+
+# interfaces
+.implements Ljava/util/concurrent/ThreadFactory;
+
+
+# instance fields
+.field public final synthetic ֫:I
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .registers 2
+
+    iput p1, p0, Ll/ۨ᩶ܰ;->֫:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
+    .registers 4
+
+    iget v0, p0, Ll/ۨ᩶ܰ;->֫:I
+
+    packed-switch v0, :pswitch_data_18
+
+    new-instance v0, Ljava/lang/Thread;
+
+    const-string v1, "MCP credential metadata"
+
+    invoke-direct {v0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
+    const/4 p1, 0x1
+
+    invoke-virtual {v0, p1}, Ljava/lang/Thread;->setDaemon(Z)V
+
+    return-object v0
+
+    :pswitch_11
+    new-instance v0, Ljava/lang/Thread;
+
+    invoke-direct {v0, p1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
+
+    return-object v0
+
+    nop
+
+    :pswitch_data_18
+    .packed-switch 0x0
+        :pswitch_11
+    .end packed-switch
+.end method

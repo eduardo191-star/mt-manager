@@ -1,0 +1,193 @@
+.class public Lcom/alipay/sdk/m/u/f;
+.super Lcom/alipay/sdk/m/t/e;
+.source "N673"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Lcom/alipay/sdk/m/t/e;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lcom/alipay/sdk/m/w/a;Landroid/content/Context;Ljava/lang/String;)Lcom/alipay/sdk/m/t/b;
+    .registers 8
+
+    const-string p1, "mdap post"
+
+    const-string v0, "mspl"
+
+    invoke-static {v0, p1}, Lcom/alipay/sdk/m/y/g;->d(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string p1, "UTF-8"
+
+    invoke-static {p1}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
+
+    move-result-object v1
+
+    invoke-virtual {p3, v1}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+
+    move-result-object p3
+
+    invoke-static {p3}, Lcom/alipay/sdk/m/p/b;->a([B)[B
+
+    move-result-object p3
+
+    new-instance v1, Ljava/util/HashMap;
+
+    invoke-direct {v1}, Ljava/util/HashMap;-><init>()V
+
+    invoke-static {}, Lcom/alipay/sdk/m/w/b;->c()Lcom/alipay/sdk/m/w/b;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Lcom/alipay/sdk/m/w/b;->d()Ljava/lang/String;
+
+    move-result-object v2
+
+    const-string v3, "utdId"
+
+    invoke-virtual {v1, v3, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v2, "logHeader"
+
+    const-string v3, "RAW"
+
+    invoke-virtual {v1, v2, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v2, "bizCode"
+
+    const-string v3, "alipaysdk"
+
+    invoke-virtual {v1, v2, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v2, "productId"
+
+    const-string v3, "alipaysdk_android"
+
+    invoke-virtual {v1, v2, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v2, "Content-Encoding"
+
+    const-string v3, "Gzip"
+
+    invoke-virtual {v1, v2, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v2, "productVersion"
+
+    const-string v3, "15.8.40"
+
+    invoke-virtual {v1, v2, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v2, Lcom/alipay/sdk/m/s/b$a;
+
+    const-string v3, "https://loggw-exsdk.alipay.com/loggw/logUpload.do"
+
+    invoke-direct {v2, v3, v1, p3}, Lcom/alipay/sdk/m/s/b$a;-><init>(Ljava/lang/String;Ljava/util/Map;[B)V
+
+    invoke-static {p2, v2}, Lcom/alipay/sdk/m/s/b;->a(Landroid/content/Context;Lcom/alipay/sdk/m/s/b$a;)Lcom/alipay/sdk/m/s/b$b;
+
+    move-result-object p2
+
+    new-instance p3, Ljava/lang/StringBuilder;
+
+    const-string v1, "mdap got "
+
+    invoke-direct {p3, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p3, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p3
+
+    invoke-static {v0, p3}, Lcom/alipay/sdk/m/y/g;->d(Ljava/lang/String;Ljava/lang/String;)V
+
+    if-eqz p2, :cond_8b
+
+    invoke-static {p2}, Lcom/alipay/sdk/m/t/e;->a(Lcom/alipay/sdk/m/s/b$b;)Z
+
+    move-result p3
+
+    :try_start_6c
+    iget-object p2, p2, Lcom/alipay/sdk/m/s/b$b;->c:[B
+
+    if-eqz p3, :cond_74
+
+    invoke-static {p2}, Lcom/alipay/sdk/m/p/b;->b([B)[B
+
+    move-result-object p2
+
+    :cond_74
+    new-instance p3, Ljava/lang/String;
+
+    invoke-static {p1}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
+
+    move-result-object p1
+
+    invoke-direct {p3, p2, p1}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
+    :try_end_7d
+    .catch Ljava/lang/Exception; {:try_start_6c .. :try_end_7d} :catch_85
+
+    new-instance p1, Lcom/alipay/sdk/m/t/b;
+
+    const-string p2, ""
+
+    invoke-direct {p1, p2, p3}, Lcom/alipay/sdk/m/t/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-object p1
+
+    :catch_85
+    move-exception p1
+
+    invoke-static {p1}, Lcom/alipay/sdk/m/y/g;->a(Ljava/lang/Throwable;)V
+
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :cond_8b
+    new-instance p1, Ljava/lang/RuntimeException;
+
+    const-string p2, "Response is null"
+
+    invoke-direct {p1, p2}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public a(Lcom/alipay/sdk/m/w/a;Ljava/lang/String;Lorg/json/JSONObject;)Ljava/lang/String;
+    .registers 4
+
+    return-object p2
+.end method
+
+.method public a(ZLjava/lang/String;)Ljava/util/Map;
+    .registers 3
+
+    new-instance p1, Ljava/util/HashMap;
+
+    invoke-direct {p1}, Ljava/util/HashMap;-><init>()V
+
+    return-object p1
+.end method
+
+.method public a()Lorg/json/JSONObject;
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public c()Z
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method

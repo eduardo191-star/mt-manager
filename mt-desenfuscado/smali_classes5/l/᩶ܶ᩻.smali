@@ -1,0 +1,15 @@
+.class public final Ll/᩶ܶ᩻;
+.super Ll/ܽܶ᩻;
+.source "491A"
+
+
+# virtual methods
+.method public final ֫(Ljava/lang/String;)Ljava/lang/Iterable;
+    .registers 3
+
+    new-instance v0, Ll/ᩴܶ᩻;
+
+    invoke-direct {v0, p1}, Ll/ᩴܶ᩻;-><init>(Ljava/lang/String;)V
+
+    return-object v0
+.end method

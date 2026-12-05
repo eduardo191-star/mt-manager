@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:background="@color/color_0x7f060057"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <l.۬᩹ android:background="@drawable/drawable_0x7f0801a0"
+        android:layout_width="fill_parent"
+        android:layout_height="115.0dp">
+    <l.ۚܳۢ android:id="@id/icon"
+           android:padding="14.0dp"
+           android:layout_width="103.0dp"
+           android:layout_height="103.0dp"
+           android:layout_margin="10.0dp"
+           android:contentDescription="@string/string_0x7f120093"
+           app:attr_0x7f0402d7="id_0x7f0a0469"
+           app:attr_0x7f0402db="id_0x7f0a0469" />
+    <TextView android:textSize="25.0sp"
+              android:textColor="?attr/attr_0x7f040513"
+              android:gravity="center_vertical"
+              android:layout_gravity="bottom"
+              android:id="@id/id_0x7f0a0079"
+              android:paddingBottom="6.0dp"
+              android:layout_width="0.0dp"
+              android:layout_height="wrap_content"
+              android:layout_marginLeft="5.0dp"
+              android:layout_marginTop="10.0dp"
+              android:text="@string/string_0x7f120093"
+              app:attr_0x7f0402bf="@id/id_0x7f0a06c9"
+              app:attr_0x7f0402c4="id_0x7f0a0469"
+              app:attr_0x7f0402d6="@id/icon"
+              app:attr_0x7f0402db="id_0x7f0a0469"
+              app:attr_0x7f0402dd="id_0x7f0a0463" />
+    <TextView android:textSize="13.0sp"
+              android:textColor="?attr/attr_0x7f040513"
+              android:id="@id/id_0x7f0a06c9"
+              android:layout_width="0.0dp"
+              android:layout_height="wrap_content"
+              android:singleLine="true"
+              android:alpha="0.85"
+              app:attr_0x7f0402be="id_0x7f0a0469"
+              app:attr_0x7f0402c4="id_0x7f0a0469"
+              app:attr_0x7f0402d7="@id/id_0x7f0a0079"
+              app:attr_0x7f0402da="@id/id_0x7f0a0079" />
+    <TextView android:textSize="9.0sp"
+              android:textStyle="bold"
+              android:textColor="?attr/attr_0x7f04047a"
+              android:id="@id/id_0x7f0a01ea"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:layout_margin="10.0dp"
+              android:alpha="0.65"
+              app:attr_0x7f0402c4="id_0x7f0a0469"
+              app:attr_0x7f0402db="id_0x7f0a0469" />
+  </l.۬᩹>
+  <ScrollView android:layout_width="fill_parent"
+              android:layout_height="wrap_content">
+    <FrameLayout android:id="@id/id_0x7f0a0116"
+                 android:layout_width="fill_parent"
+                 android:layout_height="wrap_content">
+      <include layout="@layout/layout_0x7f0d00c0" />
+      <FrameLayout android:id="@id/id_0x7f0a000e"
+                   android:visibility="gone"
+                   android:layout_width="fill_parent"
+                   android:layout_height="wrap_content"
+                   android:layout_marginTop="54.0dp">
+        <View android:background="?android:attr/listDivider"
+              android:layout_width="fill_parent"
+              android:layout_height="1.0px" />
+        <include layout="@layout/layout_0x7f0d006d" />
+      </FrameLayout>
+      <FrameLayout android:id="@id/id_0x7f0a06c0"
+                   android:paddingTop="54.0dp"
+                   android:visibility="gone"
+                   android:layout_width="fill_parent"
+                   android:layout_height="wrap_content">
+        <View android:background="?android:attr/listDivider"
+              android:layout_width="fill_parent"
+              android:layout_height="1.0px" />
+        <include layout="@layout/layout_0x7f0d010b" />
+      </FrameLayout>
+    </FrameLayout>
+  </ScrollView>
+</LinearLayout>

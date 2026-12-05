@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:paddingLeft="?attr/attr_0x7f04018a"
+              android:paddingRight="?attr/attr_0x7f04018a"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <TextView android:ellipsize="end"
+            android:gravity="start"
+            android:id="@id/title"
+            android:paddingTop="@dimen/dimen_0x7f070025"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/string_0x7f120ab4"
+            android:singleLine="true"
+            android:textAlignment="viewStart"
+            style="?android:attr/windowTitleStyle" />
+  <TextView android:paddingTop="@dimen/dimen_0x7f070025"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/string_0x7f1201f0"
+            style="@style/style_0x7f130025" />
+  <l.֡ۧۢ android:id="@id/id_0x7f0a0186"
+         android:layout_width="fill_parent"
+         android:layout_height="wrap_content"
+         app:attr_0x7f0403ef="dex_constant" />
+  <TextView android:gravity="center_vertical"
+            android:paddingTop="10.0dp"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:text="@string/string_0x7f120ac9"
+            style="@style/style_0x7f130025" />
+  <LinearLayout android:orientation="horizontal"
+                android:paddingTop="5.0dp"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+    <RadioButton android:id="@id/id_0x7f0a04c5"
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:text="@string/string_0x7f120bbf"
+                 android:layout_weight="1.0" />
+    <RadioButton android:id="@id/id_0x7f0a04c6"
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:text="@string/string_0x7f1204ee"
+                 android:layout_weight="1.0" />
+    <RadioButton android:id="@id/radioButton3"
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:text="@string/string_0x7f12046f"
+                 android:layout_weight="1.0" />
+  </LinearLayout>
+</LinearLayout>

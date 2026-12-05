@@ -1,0 +1,1402 @@
+.class public final Ll/ۧۡۢ;
+.super Ljava/lang/Object;
+.source "G1TQ"
+
+
+# instance fields
+.field public final ֨:I
+
+.field public final ֫:[F
+
+.field public final ۙ:F
+
+.field public final ۟:I
+
+.field public final ۡ:I
+
+.field public final ܶ:F
+
+.field public final ܿ:Landroid/graphics/Typeface;
+
+.field public final ᩵:Ll/ۘ۬ۡ;
+
+
+# direct methods
+.method public constructor <init>(FLandroid/graphics/Typeface;)V
+    .registers 7
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ll/ۘ۬ۡ;
+
+    invoke-direct {v0}, Ll/ۘ۬ۡ;-><init>()V
+
+    iput-object v0, p0, Ll/ۧۡۢ;->᩵:Ll/ۘ۬ۡ;
+
+    const/16 v1, 0x7f
+
+    new-array v1, v1, [F
+
+    iput-object v1, p0, Ll/ۧۡۢ;->֫:[F
+
+    iput p1, p0, Ll/ۧۡۢ;->ܶ:F
+
+    iput-object p2, p0, Ll/ۧۡۢ;->ܿ:Landroid/graphics/Typeface;
+
+    invoke-virtual {v0, p2}, Ll/ۘ۬ۡ;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
+
+    const/4 p2, 0x1
+
+    invoke-virtual {v0, p2}, Landroid/graphics/Paint;->setAntiAlias(Z)V
+
+    invoke-virtual {v0, p1}, Landroid/graphics/Paint;->setTextSize(F)V
+
+    invoke-virtual {v0}, Landroid/graphics/Paint;->getFontSpacing()F
+
+    move-result p1
+
+    float-to-double v1, p1
+
+    invoke-static {v1, v2}, Ljava/lang/Math;->ceil(D)D
+
+    move-result-wide v1
+
+    double-to-int p1, v1
+
+    iput p1, p0, Ll/ۧۡۢ;->ۡ:I
+
+    invoke-virtual {v0}, Landroid/graphics/Paint;->ascent()F
+
+    move-result v1
+
+    float-to-double v1, v1
+
+    invoke-static {v1, v2}, Ljava/lang/Math;->ceil(D)D
+
+    move-result-wide v1
+
+    double-to-int v1, v1
+
+    iput v1, p0, Ll/ۧۡۢ;->֨:I
+
+    add-int/2addr p1, v1
+
+    iput p1, p0, Ll/ۧۡۢ;->۟:I
+
+    const-string p1, "X"
+
+    invoke-virtual {v0, p1}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    move-result p1
+
+    iput p1, p0, Ll/ۧۡۢ;->ۙ:F
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string v0, " "
+
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x0
+
+    :goto_4a
+    iget-object v2, p0, Ll/ۧۡۢ;->֫:[F
+
+    array-length v2, v2
+
+    if-ge v1, v2, :cond_60
+
+    int-to-char v2, v1
+
+    invoke-virtual {p1, v0, v2}, Ljava/lang/StringBuilder;->setCharAt(IC)V
+
+    iget-object v2, p0, Ll/ۧۡۢ;->֫:[F
+
+    iget-object v3, p0, Ll/ۧۡۢ;->᩵:Ll/ۘ۬ۡ;
+
+    invoke-virtual {v3, p1, v0, p2}, Landroid/graphics/Paint;->measureText(Ljava/lang/CharSequence;II)F
+
+    move-result v3
+
+    aput v3, v2, v1
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_4a
+
+    :cond_60
+    return-void
+.end method
+
+.method private ֫(Landroid/graphics/Canvas;[C[IFIIIIFIIIJZ)V
+    .registers 42
+
+    move-object/from16 v0, p0
+
+    move/from16 v7, p10
+
+    move/from16 v8, p11
+
+    move/from16 v9, p12
+
+    invoke-static/range {p13 .. p14}, Ll/᩹ۡۢ;->֨(J)I
+
+    move-result v1
+
+    const-wide/16 v2, 0x7ff
+
+    and-long v2, p13, v2
+
+    long-to-int v10, v2
+
+    invoke-static/range {p13 .. p14}, Ll/᩹ۡۢ;->֫(J)I
+
+    move-result v2
+
+    and-int/lit8 v3, v10, 0x9
+
+    if-eqz v3, :cond_1c
+
+    const/4 v3, 0x1
+
+    const/4 v11, 0x1
+
+    goto :goto_1e
+
+    :cond_1c
+    const/4 v3, 0x0
+
+    const/4 v11, 0x0
+
+    :goto_1e
+    and-int/lit8 v3, v10, 0x4
+
+    if-eqz v3, :cond_25
+
+    const/4 v3, 0x1
+
+    const/4 v12, 0x1
+
+    goto :goto_27
+
+    :cond_25
+    const/4 v3, 0x0
+
+    const/4 v12, 0x0
+
+    :goto_27
+    and-int/lit8 v3, v10, 0x2
+
+    if-eqz v3, :cond_2e
+
+    const/4 v3, 0x1
+
+    const/4 v13, 0x1
+
+    goto :goto_30
+
+    :cond_2e
+    const/4 v3, 0x0
+
+    const/4 v13, 0x0
+
+    :goto_30
+    and-int/lit8 v3, v10, 0x40
+
+    if-eqz v3, :cond_37
+
+    const/4 v3, 0x1
+
+    const/4 v14, 0x1
+
+    goto :goto_39
+
+    :cond_37
+    const/4 v3, 0x0
+
+    const/4 v14, 0x0
+
+    :goto_39
+    and-int/lit16 v3, v10, 0x100
+
+    if-eqz v3, :cond_40
+
+    const/4 v3, 0x1
+
+    const/4 v15, 0x1
+
+    goto :goto_42
+
+    :cond_40
+    const/4 v3, 0x0
+
+    const/4 v15, 0x0
+
+    :goto_42
+    const/high16 v3, -0x1000000
+
+    and-int v4, v1, v3
+
+    const/16 v5, 0x8
+
+    if-eq v4, v3, :cond_54
+
+    if-eqz v11, :cond_52
+
+    if-ltz v1, :cond_52
+
+    if-ge v1, v5, :cond_52
+
+    add-int/lit8 v1, v1, 0x8
+
+    :cond_52
+    aget v1, p3, v1
+
+    :cond_54
+    and-int v4, v2, v3
+
+    if-eq v4, v3, :cond_5a
+
+    aget v2, p3, v2
+
+    :cond_5a
+    and-int/lit8 v3, v10, 0x10
+
+    if-eqz v3, :cond_60
+
+    const/4 v3, 0x1
+
+    goto :goto_61
+
+    :cond_60
+    const/4 v3, 0x0
+
+    :goto_61
+    xor-int v3, p15, v3
+
+    if-eqz v3, :cond_67
+
+    move v6, v2
+
+    goto :goto_69
+
+    :cond_67
+    move v6, v1
+
+    move v1, v2
+
+    :goto_69
+    move/from16 v2, p5
+
+    int-to-float v2, v2
+
+    iget v3, v0, Ll/ۧۡۢ;->ۙ:F
+
+    mul-float v2, v2, v3
+
+    const/high16 v16, -0x1000000
+
+    move/from16 v4, p6
+
+    int-to-float v4, v4
+
+    mul-float v5, v4, v3
+
+    add-float/2addr v5, v2
+
+    div-float v3, p9, v3
+
+    sub-float v17, v3, v4
+
+    move/from16 p13, v6
+
+    invoke-static/range {v17 .. v17}, Ljava/lang/Math;->abs(F)F
+
+    move-result v6
+
+    move/from16 p14, v13
+
+    move/from16 v17, v14
+
+    float-to-double v13, v6
+
+    const-wide v18, 0x3f847ae147ae147bL    # 0.01
+
+    const/high16 v6, 0x3f800000    # 1.0f
+
+    cmpl-double v20, v13, v18
+
+    if-lez v20, :cond_a7
+
+    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
+
+    div-float v13, v4, v3
+
+    move-object/from16 v14, p1
+
+    invoke-virtual {v14, v13, v6}, Landroid/graphics/Canvas;->scale(FF)V
+
+    div-float/2addr v3, v4
+
+    mul-float v2, v2, v3
+
+    mul-float v5, v5, v3
+
+    const/4 v3, 0x1
+
+    move/from16 v22, v2
+
+    move v6, v5
+
+    const/4 v13, 0x1
+
+    goto :goto_ae
+
+    :cond_a7
+    move-object/from16 v14, p1
+
+    const/4 v3, 0x0
+
+    move/from16 v22, v2
+
+    move v6, v5
+
+    const/4 v13, 0x0
+
+    :goto_ae
+    const/16 v2, 0x101
+
+    aget v2, p3, v2
+
+    const/high16 v18, 0x3f800000    # 1.0f
+
+    iget v5, v0, Ll/ۧۡۢ;->֨:I
+
+    const/16 v19, 0x101
+
+    iget v4, v0, Ll/ۧۡۢ;->۟:I
+
+    iget-object v3, v0, Ll/ۧۡۢ;->᩵:Ll/ۘ۬ۡ;
+
+    if-eq v1, v2, :cond_e0
+
+    invoke-virtual {v3, v1}, Landroid/graphics/Paint;->setColor(I)V
+
+    int-to-float v1, v4
+
+    sub-float v1, p4, v1
+
+    int-to-float v2, v5
+
+    add-float v20, v1, v2
+
+    move-object/from16 v1, p1
+
+    move/from16 v2, v22
+
+    move-object/from16 p5, v3
+
+    move/from16 v3, v20
+
+    move v0, v4
+
+    move v4, v6
+
+    move/from16 v20, v5
+
+    move/from16 v5, p4
+
+    move/from16 v14, p13
+
+    move/from16 p6, v13
+
+    move v13, v6
+
+    move-object/from16 v6, p5
+
+    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    goto :goto_ea
+
+    :cond_e0
+    move/from16 v14, p13
+
+    move-object/from16 p5, v3
+
+    move v0, v4
+
+    move/from16 v20, v5
+
+    move/from16 p6, v13
+
+    move v13, v6
+
+    :goto_ea
+    if-eqz v8, :cond_101
+
+    move-object/from16 v6, p5
+
+    invoke-virtual {v6, v8}, Landroid/graphics/Paint;->setColor(I)V
+
+    sub-int v4, v0, v20
+
+    int-to-float v1, v4
+
+    sub-float v3, p4, v1
+
+    add-float v4, v13, v18
+
+    move-object/from16 v1, p1
+
+    move/from16 v2, v22
+
+    move/from16 v5, p4
+
+    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    :cond_101
+    if-eqz v7, :cond_13e
+
+    move-object/from16 v6, p5
+
+    invoke-virtual {v6, v7}, Landroid/graphics/Paint;->setColor(I)V
+
+    sub-int v4, v0, v20
+
+    int-to-float v1, v4
+
+    const-wide/high16 v2, 0x4010000000000000L    # 4.0
+
+    const/4 v4, 0x1
+
+    if-ne v9, v4, :cond_116
+
+    float-to-double v4, v1
+
+    div-double/2addr v4, v2
+
+    double-to-float v1, v4
+
+    move/from16 p5, v0
+
+    goto :goto_130
+
+    :cond_116
+    const/4 v4, 0x2
+
+    if-ne v9, v4, :cond_12c
+
+    float-to-double v4, v13
+
+    sub-float v9, v13, v22
+
+    const/high16 v13, 0x40400000    # 3.0f
+
+    mul-float v9, v9, v13
+
+    move/from16 p5, v0
+
+    move/from16 v18, v1
+
+    float-to-double v0, v9
+
+    div-double/2addr v0, v2
+
+    sub-double/2addr v4, v0
+
+    double-to-float v0, v4
+
+    move v4, v0
+
+    move/from16 v1, v18
+
+    goto :goto_131
+
+    :cond_12c
+    move/from16 p5, v0
+
+    move/from16 v18, v1
+
+    :goto_130
+    move v4, v13
+
+    :goto_131
+    sub-float v3, p4, v1
+
+    move-object/from16 v1, p1
+
+    move/from16 v2, v22
+
+    move/from16 v5, p4
+
+    move-object v0, v6
+
+    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    goto :goto_144
+
+    :cond_13e
+    move/from16 v25, v0
+
+    move-object/from16 v0, p5
+
+    move/from16 p5, v25
+
+    :goto_144
+    and-int/lit8 v1, v10, 0x20
+
+    if-nez v1, :cond_1be
+
+    if-eqz v7, :cond_14f
+
+    const/16 v1, 0x100
+
+    aget v6, p3, v1
+
+    goto :goto_194
+
+    :cond_14f
+    if-eqz v8, :cond_154
+
+    aget v6, p3, v19
+
+    goto :goto_194
+
+    :cond_154
+    if-eqz v15, :cond_193
+
+    shr-int/lit8 v1, v14, 0x10
+
+    const/16 v2, 0xff
+
+    and-int/2addr v1, v2
+
+    shr-int/lit8 v3, v14, 0x8
+
+    and-int/2addr v3, v2
+
+    and-int/lit16 v4, v14, 0xff
+
+    sget-boolean v5, Ll/ۛ֨ۢ;->ۡ:Z
+
+    if-eqz v5, :cond_171
+
+    mul-int/lit8 v1, v1, 0x2
+
+    div-int/lit8 v1, v1, 0x3
+
+    mul-int/lit8 v3, v3, 0x2
+
+    div-int/lit8 v3, v3, 0x3
+
+    mul-int/lit8 v4, v4, 0x2
+
+    div-int/lit8 v4, v4, 0x3
+
+    goto :goto_189
+
+    :cond_171
+    mul-int/lit8 v1, v1, 0x4
+
+    div-int/lit8 v1, v1, 0x3
+
+    invoke-static {v2, v1}, Ljava/lang/Math;->min(II)I
+
+    move-result v1
+
+    mul-int/lit8 v3, v3, 0x4
+
+    div-int/lit8 v3, v3, 0x3
+
+    invoke-static {v2, v3}, Ljava/lang/Math;->min(II)I
+
+    move-result v3
+
+    mul-int/lit8 v4, v4, 0x4
+
+    div-int/lit8 v4, v4, 0x3
+
+    invoke-static {v2, v4}, Ljava/lang/Math;->min(II)I
+
+    move-result v4
+
+    :goto_189
+    shl-int/lit8 v1, v1, 0x10
+
+    add-int v1, v1, v16
+
+    shl-int/lit8 v2, v3, 0x8
+
+    add-int/2addr v1, v2
+
+    add-int v6, v1, v4
+
+    goto :goto_194
+
+    :cond_193
+    move v6, v14
+
+    :goto_194
+    invoke-virtual {v0, v11}, Landroid/graphics/Paint;->setFakeBoldText(Z)V
+
+    invoke-virtual {v0, v12}, Landroid/graphics/Paint;->setUnderlineText(Z)V
+
+    if-eqz p14, :cond_1a0
+
+    const v1, -0x414ccccd    # -0.35f
+
+    goto :goto_1a1
+
+    :cond_1a0
+    const/4 v1, 0x0
+
+    :goto_1a1
+    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setTextSkewX(F)V
+
+    move/from16 v3, v17
+
+    invoke-virtual {v0, v3}, Landroid/graphics/Paint;->setStrikeThruText(Z)V
+
+    invoke-virtual {v0, v6}, Landroid/graphics/Paint;->setColor(I)V
+
+    move/from16 v1, p5
+
+    int-to-float v1, v1
+
+    sub-float v23, p4, v1
+
+    move-object/from16 v18, p1
+
+    move-object/from16 v19, p2
+
+    move/from16 v20, p7
+
+    move/from16 v21, p8
+
+    move-object/from16 v24, v0
+
+    invoke-virtual/range {v18 .. v24}, Landroid/graphics/Canvas;->drawText([CIIFFLandroid/graphics/Paint;)V
+
+    :cond_1be
+    if-eqz p6, :cond_1c3
+
+    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
+
+    :cond_1c3
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ll/ᩴ֨ۢ;Landroid/graphics/Canvas;IIIII)V
+    .registers 55
+
+    move-object/from16 v15, p0
+
+    move-object/from16 v13, p1
+
+    move/from16 v14, p4
+
+    move/from16 v12, p5
+
+    invoke-virtual/range {p1 .. p1}, Ll/ᩴ֨ۢ;->ۨ()Z
+
+    move-result v16
+
+    iget v0, v13, Ll/ᩴ֨ۢ;->ۗ:I
+
+    add-int v11, p3, v0
+
+    iget v10, v13, Ll/ᩴ֨ۢ;->ܿ:I
+
+    invoke-virtual/range {p1 .. p1}, Ll/ᩴ֨ۢ;->֨()I
+
+    move-result v17
+
+    invoke-virtual/range {p1 .. p1}, Ll/ᩴ֨ۢ;->ۡ()I
+
+    move-result v9
+
+    invoke-virtual/range {p1 .. p1}, Ll/ᩴ֨ۢ;->ۢ()Z
+
+    move-result v18
+
+    invoke-virtual/range {p1 .. p1}, Ll/ᩴ֨ۢ;->ۙ()Ll/ۜ֨ۢ;
+
+    move-result-object v8
+
+    iget-object v0, v13, Ll/ᩴ֨ۢ;->ܶ:Ll/᩹֨ۢ;
+
+    iget-object v7, v0, Ll/᩹֨ۢ;->֫:[I
+
+    iget-object v6, v0, Ll/᩹֨ۢ;->֫:[I
+
+    invoke-virtual/range {p1 .. p1}, Ll/ᩴ֨ۢ;->۟()I
+
+    move-result v19
+
+    if-eqz v16, :cond_3a
+
+    const/16 v0, 0x100
+
+    aget v0, v7, v0
+
+    sget-object v1, Landroid/graphics/PorterDuff$Mode;->SRC:Landroid/graphics/PorterDuff$Mode;
+
+    move-object/from16 v5, p2
+
+    invoke-virtual {v5, v0, v1}, Landroid/graphics/Canvas;->drawColor(ILandroid/graphics/PorterDuff$Mode;)V
+
+    goto :goto_3c
+
+    :cond_3a
+    move-object/from16 v5, p2
+
+    :goto_3c
+    iget v0, v15, Ll/ۧۡۢ;->۟:I
+
+    int-to-float v0, v0
+
+    move/from16 v4, p3
+
+    :goto_41
+    if-ge v4, v11, :cond_25c
+
+    iget v1, v15, Ll/ۧۡۢ;->ۡ:I
+
+    int-to-float v1, v1
+
+    add-float v20, v0, v1
+
+    if-ne v4, v9, :cond_4f
+
+    if-eqz v18, :cond_4f
+
+    move/from16 v3, v17
+
+    goto :goto_51
+
+    :cond_4f
+    const/4 v0, -0x1
+
+    const/4 v3, -0x1
+
+    :goto_51
+    if-lt v4, v14, :cond_64
+
+    if-gt v4, v12, :cond_64
+
+    if-ne v4, v14, :cond_5a
+
+    move/from16 v0, p6
+
+    goto :goto_5b
+
+    :cond_5a
+    const/4 v0, -0x1
+
+    :goto_5b
+    if-ne v4, v12, :cond_60
+
+    move/from16 v1, p7
+
+    goto :goto_62
+
+    :cond_60
+    iget v1, v13, Ll/ᩴ֨ۢ;->ܿ:I
+
+    :goto_62
+    move v2, v0
+
+    goto :goto_67
+
+    :cond_64
+    const/4 v0, -0x1
+
+    const/4 v1, -0x1
+
+    const/4 v2, -0x1
+
+    :goto_67
+    invoke-virtual {v8, v4}, Ll/ۜ֨ۢ;->֨(I)I
+
+    move-result v0
+
+    invoke-virtual {v8, v0}, Ll/ۜ֨ۢ;->֫(I)Ll/ܳ֨ۢ;
+
+    move-result-object v0
+
+    iget-object v13, v0, Ll/ܳ֨ۢ;->᩵:[C
+
+    invoke-virtual {v0}, Ll/ܳ֨ۢ;->֫()I
+
+    move-result v14
+
+    const-wide/16 v21, 0x0
+
+    const/16 v23, 0x0
+
+    const/16 v24, 0x0
+
+    const/16 v25, 0x0
+
+    const/16 v26, 0x0
+
+    const/16 v27, -0x1
+
+    const/16 v28, 0x0
+
+    const/16 v29, 0x0
+
+    const/16 v30, 0x0
+
+    move/from16 v23, v4
+
+    move/from16 p3, v14
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v12, 0x0
+
+    const/4 v14, 0x0
+
+    :goto_8f
+    const/16 v24, 0x103
+
+    const/16 v25, 0x102
+
+    if-ge v14, v10, :cond_203
+
+    move-object/from16 v26, v8
+
+    aget-char v8, v13, v12
+
+    invoke-static {v8}, Ljava/lang/Character;->isHighSurrogate(C)Z
+
+    move-result v31
+
+    if-eqz v31, :cond_a5
+
+    const/16 v32, 0x2
+
+    move/from16 v33, v11
+
+    const/4 v11, 0x2
+
+    goto :goto_aa
+
+    :cond_a5
+    const/16 v32, 0x1
+
+    move/from16 v33, v11
+
+    const/4 v11, 0x1
+
+    :goto_aa
+    if-eqz v31, :cond_b7
+
+    add-int/lit8 v31, v12, 0x1
+
+    move/from16 v32, v9
+
+    aget-char v9, v13, v31
+
+    invoke-static {v8, v9}, Ljava/lang/Character;->toCodePoint(CC)I
+
+    move-result v8
+
+    goto :goto_b9
+
+    :cond_b7
+    move/from16 v32, v9
+
+    :goto_b9
+    invoke-static {v8}, Ll/ۗۡۢ;->֫(I)I
+
+    move-result v9
+
+    move/from16 v31, v10
+
+    if-eq v3, v14, :cond_cb
+
+    const/4 v10, 0x2
+
+    if-ne v9, v10, :cond_c9
+
+    add-int/lit8 v10, v14, 0x1
+
+    if-ne v3, v10, :cond_c9
+
+    goto :goto_cb
+
+    :cond_c9
+    const/4 v10, 0x0
+
+    goto :goto_cc
+
+    :cond_cb
+    :goto_cb
+    const/4 v10, 0x1
+
+    :goto_cc
+    if-lt v14, v2, :cond_d6
+
+    if-gt v14, v1, :cond_d6
+
+    const/16 v34, 0x1
+
+    move/from16 v35, v3
+
+    const/4 v3, 0x1
+
+    goto :goto_db
+
+    :cond_d6
+    const/16 v34, 0x0
+
+    move/from16 v35, v3
+
+    const/4 v3, 0x0
+
+    :goto_db
+    invoke-virtual {v0, v14}, Ll/ܳ֨ۢ;->֨(I)J
+
+    move-result-wide v36
+
+    move-object/from16 v34, v0
+
+    iget-object v0, v15, Ll/ۧۡۢ;->֫:[F
+
+    move/from16 v38, v1
+
+    array-length v1, v0
+
+    if-ge v8, v1, :cond_eb
+
+    aget v0, v0, v8
+
+    goto :goto_f1
+
+    :cond_eb
+    iget-object v0, v15, Ll/ۧۡۢ;->᩵:Ll/ۘ۬ۡ;
+
+    invoke-virtual {v0, v13, v12, v11}, Landroid/graphics/Paint;->measureText([CII)F
+
+    move-result v0
+
+    :goto_f1
+    move/from16 v39, v0
+
+    iget v0, v15, Ll/ۧۡۢ;->ۙ:F
+
+    div-float v0, v39, v0
+
+    int-to-float v1, v9
+
+    sub-float/2addr v0, v1
+
+    invoke-static {v0}, Ljava/lang/Math;->abs(F)F
+
+    move-result v0
+
+    float-to-double v0, v0
+
+    const-wide v40, 0x3f847ae147ae147bL    # 0.01
+
+    cmpl-double v8, v0, v40
+
+    if-lez v8, :cond_10b
+
+    const/4 v0, 0x1
+
+    const/16 v40, 0x1
+
+    goto :goto_10e
+
+    :cond_10b
+    const/4 v0, 0x0
+
+    const/16 v40, 0x0
+
+    :goto_10e
+    cmp-long v0, v36, v21
+
+    if-nez v0, :cond_139
+
+    if-ne v10, v4, :cond_139
+
+    if-ne v3, v5, :cond_139
+
+    if-nez v40, :cond_139
+
+    if-eqz v30, :cond_11b
+
+    goto :goto_139
+
+    :cond_11b
+    move/from16 v46, p3
+
+    move/from16 v41, v2
+
+    move-object/from16 v43, v6
+
+    move-object/from16 v44, v7
+
+    move/from16 v25, v11
+
+    move-object/from16 v45, v13
+
+    move/from16 v24, v14
+
+    move/from16 v0, v27
+
+    move/from16 v40, v30
+
+    move/from16 v30, v32
+
+    move/from16 v32, v33
+
+    move/from16 v42, v35
+
+    move/from16 v27, v9
+
+    move/from16 v33, v12
+
+    goto/16 :goto_1b6
+
+    :cond_139
+    :goto_139
+    if-nez v14, :cond_158
+
+    move/from16 v46, p3
+
+    move/from16 v41, v2
+
+    move-object/from16 v43, v6
+
+    move-object/from16 v44, v7
+
+    move/from16 v27, v9
+
+    move/from16 v28, v10
+
+    move/from16 v25, v11
+
+    move-object/from16 v45, v13
+
+    move/from16 v24, v14
+
+    move/from16 v30, v32
+
+    move/from16 v32, v33
+
+    move/from16 v42, v35
+
+    move/from16 v35, v3
+
+    move/from16 v33, v12
+
+    goto :goto_1aa
+
+    :cond_158
+    sub-int v8, v14, v27
+
+    sub-int v30, v12, v28
+
+    if-eqz v4, :cond_163
+
+    aget v0, v6, v25
+
+    move/from16 v25, v0
+
+    goto :goto_166
+
+    :cond_163
+    const/4 v0, 0x0
+
+    const/16 v25, 0x0
+
+    :goto_166
+    if-eqz v5, :cond_16d
+
+    aget v0, v6, v24
+
+    move/from16 v24, v0
+
+    goto :goto_170
+
+    :cond_16d
+    const/4 v0, 0x0
+
+    const/16 v24, 0x0
+
+    :goto_170
+    move-object/from16 v0, p0
+
+    move-object/from16 v1, p2
+
+    move/from16 v41, v2
+
+    move-object v2, v13
+
+    move/from16 v42, v35
+
+    move/from16 v35, v3
+
+    move-object v3, v7
+
+    move/from16 v4, v20
+
+    move/from16 v5, v27
+
+    move-object/from16 v43, v6
+
+    move v6, v8
+
+    move-object/from16 v44, v7
+
+    move/from16 v7, v28
+
+    move/from16 v8, v30
+
+    move/from16 v27, v9
+
+    move/from16 v30, v32
+
+    move/from16 v9, v29
+
+    move/from16 v28, v10
+
+    move/from16 v10, v25
+
+    move/from16 v25, v11
+
+    move/from16 v32, v33
+
+    move/from16 v11, v24
+
+    move/from16 v33, v12
+
+    move/from16 v12, v19
+
+    move/from16 v46, p3
+
+    move-object/from16 v45, v13
+
+    move/from16 v24, v14
+
+    move-wide/from16 v13, v21
+
+    move/from16 v15, v16
+
+    invoke-direct/range {v0 .. v15}, Ll/ۧۡۢ;->֫(Landroid/graphics/Canvas;[C[IFIIIIFIIIJZ)V
+
+    :goto_1aa
+    const/16 v29, 0x0
+
+    move/from16 v0, v24
+
+    move/from16 v4, v28
+
+    move/from16 v28, v33
+
+    move/from16 v5, v35
+
+    move-wide/from16 v21, v36
+
+    :goto_1b6
+    add-float v29, v29, v39
+
+    add-int v14, v24, v27
+
+    add-int v12, v33, v25
+
+    move/from16 v1, v46
+
+    :goto_1be
+    if-ge v12, v1, :cond_1e3
+
+    aget-char v2, v45, v12
+
+    invoke-static {v2}, Ljava/lang/Character;->isHighSurrogate(C)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1d0
+
+    add-int/lit8 v3, v12, 0x1
+
+    aget-char v3, v45, v3
+
+    invoke-static {v2, v3}, Ljava/lang/Character;->toCodePoint(CC)I
+
+    move-result v2
+
+    :cond_1d0
+    invoke-static {v2}, Ll/ۗۡۢ;->֫(I)I
+
+    move-result v2
+
+    if-gtz v2, :cond_1e3
+
+    aget-char v2, v45, v12
+
+    invoke-static {v2}, Ljava/lang/Character;->isHighSurrogate(C)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1e0
+
+    const/4 v2, 0x2
+
+    goto :goto_1e1
+
+    :cond_1e0
+    const/4 v2, 0x1
+
+    :goto_1e1
+    add-int/2addr v12, v2
+
+    goto :goto_1be
+
+    :cond_1e3
+    move-object/from16 v15, p0
+
+    move/from16 v27, v0
+
+    move/from16 p3, v1
+
+    move-object/from16 v8, v26
+
+    move/from16 v9, v30
+
+    move/from16 v10, v31
+
+    move/from16 v11, v32
+
+    move-object/from16 v0, v34
+
+    move/from16 v1, v38
+
+    move/from16 v30, v40
+
+    move/from16 v2, v41
+
+    move/from16 v3, v42
+
+    move-object/from16 v6, v43
+
+    move-object/from16 v7, v44
+
+    move-object/from16 v13, v45
+
+    goto/16 :goto_8f
+
+    :cond_203
+    move-object/from16 v43, v6
+
+    move-object/from16 v44, v7
+
+    move-object/from16 v26, v8
+
+    move/from16 v30, v9
+
+    move/from16 v31, v10
+
+    move/from16 v32, v11
+
+    move/from16 v33, v12
+
+    move-object/from16 v45, v13
+
+    sub-int v6, v31, v27
+
+    sub-int v8, v33, v28
+
+    if-eqz v4, :cond_21d
+
+    aget v0, v43, v25
+
+    move v10, v0
+
+    goto :goto_21f
+
+    :cond_21d
+    const/4 v0, 0x0
+
+    const/4 v10, 0x0
+
+    :goto_21f
+    if-eqz v5, :cond_225
+
+    aget v0, v43, v24
+
+    move v11, v0
+
+    goto :goto_227
+
+    :cond_225
+    const/4 v0, 0x0
+
+    const/4 v11, 0x0
+
+    :goto_227
+    move-object/from16 v0, p0
+
+    move-object/from16 v1, p2
+
+    move-object/from16 v2, v45
+
+    move-object/from16 v3, v44
+
+    move/from16 v4, v20
+
+    move/from16 v5, v27
+
+    move/from16 v7, v28
+
+    move/from16 v9, v29
+
+    move/from16 v12, v19
+
+    move-wide/from16 v13, v21
+
+    move/from16 v15, v16
+
+    invoke-direct/range {v0 .. v15}, Ll/ۧۡۢ;->֫(Landroid/graphics/Canvas;[C[IFIIIIFIIIJZ)V
+
+    add-int/lit8 v4, v23, 0x1
+
+    move-object/from16 v15, p0
+
+    move-object/from16 v13, p1
+
+    move-object/from16 v5, p2
+
+    move/from16 v14, p4
+
+    move/from16 v12, p5
+
+    move/from16 v0, v20
+
+    move-object/from16 v8, v26
+
+    move/from16 v9, v30
+
+    move/from16 v10, v31
+
+    move/from16 v11, v32
+
+    move-object/from16 v6, v43
+
+    move-object/from16 v7, v44
+
+    goto/16 :goto_41
+
+    :cond_25c
+    return-void
+.end method

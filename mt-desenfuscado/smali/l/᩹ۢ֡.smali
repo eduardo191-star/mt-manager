@@ -1,0 +1,32 @@
+.class public abstract Ll/᩹ۢ֡;
+.super Ll/ۛۢ֡;
+.source "04XQ"
+
+# interfaces
+.implements Ljava/util/ListIterator;
+
+
+# virtual methods
+.method public final add(Ljava/lang/Object;)V
+    .registers 2
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {p1}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    throw p1
+.end method
+
+.method public final set(Ljava/lang/Object;)V
+    .registers 2
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {p1}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    throw p1
+.end method

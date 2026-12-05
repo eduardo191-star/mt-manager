@@ -1,0 +1,314 @@
+.class public final enum Ll/ܶ۠ܶ;
+.super Ljava/lang/Enum;
+.source "C9PC"
+
+# interfaces
+.implements Ll/᩻᩷֡;
+
+
+# static fields
+.field public static final synthetic $VALUES:[Ll/ܶ۠ܶ;
+
+.field public static final enum COW_COPY:Ll/ܶ۠ܶ;
+
+.field public static final COW_COPY_VALUE:I = 0x0
+
+.field public static final enum COW_REPLACE:Ll/ܶ۠ܶ;
+
+.field public static final COW_REPLACE_VALUE:I = 0x2
+
+.field public static final enum COW_XOR:Ll/ܶ۠ܶ;
+
+.field public static final COW_XOR_VALUE:I = 0x1
+
+.field public static final VALUES:[Ll/ܶ۠ܶ;
+
+.field public static final internalValueMap:Ll/۫ܺ֡;
+
+
+# instance fields
+.field public final value:I
+
+
+# direct methods
+.method public static synthetic $values()[Ll/ܶ۠ܶ;
+    .registers 3
+
+    const/4 v0, 0x3
+
+    new-array v0, v0, [Ll/ܶ۠ܶ;
+
+    sget-object v1, Ll/ܶ۠ܶ;->COW_COPY:Ll/ܶ۠ܶ;
+
+    const/4 v2, 0x0
+
+    aput-object v1, v0, v2
+
+    sget-object v1, Ll/ܶ۠ܶ;->COW_XOR:Ll/ܶ۠ܶ;
+
+    const/4 v2, 0x1
+
+    aput-object v1, v0, v2
+
+    sget-object v1, Ll/ܶ۠ܶ;->COW_REPLACE:Ll/ܶ۠ܶ;
+
+    const/4 v2, 0x2
+
+    aput-object v1, v0, v2
+
+    return-object v0
+.end method
+
+.method public static constructor <clinit>()V
+    .registers 3
+
+    new-instance v0, Ll/ܶ۠ܶ;
+
+    const-string v1, "COW_COPY"
+
+    const/4 v2, 0x0
+
+    invoke-direct {v0, v1, v2, v2}, Ll/ܶ۠ܶ;-><init>(Ljava/lang/String;II)V
+
+    sput-object v0, Ll/ܶ۠ܶ;->COW_COPY:Ll/ܶ۠ܶ;
+
+    new-instance v0, Ll/ܶ۠ܶ;
+
+    const-string v1, "COW_XOR"
+
+    const/4 v2, 0x1
+
+    invoke-direct {v0, v1, v2, v2}, Ll/ܶ۠ܶ;-><init>(Ljava/lang/String;II)V
+
+    sput-object v0, Ll/ܶ۠ܶ;->COW_XOR:Ll/ܶ۠ܶ;
+
+    new-instance v0, Ll/ܶ۠ܶ;
+
+    const-string v1, "COW_REPLACE"
+
+    const/4 v2, 0x2
+
+    invoke-direct {v0, v1, v2, v2}, Ll/ܶ۠ܶ;-><init>(Ljava/lang/String;II)V
+
+    sput-object v0, Ll/ܶ۠ܶ;->COW_REPLACE:Ll/ܶ۠ܶ;
+
+    invoke-static {}, Ll/ܶ۠ܶ;->$values()[Ll/ܶ۠ܶ;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ܶ۠ܶ;->$VALUES:[Ll/ܶ۠ܶ;
+
+    sget-object v0, Ll/ᩴ᩷֡;->ᩴ:Ll/ᩴ᩷֡;
+
+    const-class v1, Ll/ܶ۠ܶ;
+
+    invoke-virtual {v1}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Ll/᩶᩷֡;->֫(Ll/ᩴ᩷֡;Ljava/lang/String;)V
+
+    new-instance v0, Ll/᩵۠ܶ;
+
+    invoke-direct {v0}, Ll/᩵۠ܶ;-><init>()V
+
+    sput-object v0, Ll/ܶ۠ܶ;->internalValueMap:Ll/۫ܺ֡;
+
+    invoke-static {}, Ll/ܶ۠ܶ;->values()[Ll/ܶ۠ܶ;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ܶ۠ܶ;->VALUES:[Ll/ܶ۠ܶ;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;II)V
+    .registers 4
+
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    iput p3, p0, Ll/ܶ۠ܶ;->value:I
+
+    return-void
+.end method
+
+.method public static forNumber(I)Ll/ܶ۠ܶ;
+    .registers 2
+
+    if-eqz p0, :cond_10
+
+    const/4 v0, 0x1
+
+    if-eq p0, v0, :cond_d
+
+    const/4 v0, 0x2
+
+    if-eq p0, v0, :cond_a
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_a
+    sget-object p0, Ll/ܶ۠ܶ;->COW_REPLACE:Ll/ܶ۠ܶ;
+
+    return-object p0
+
+    :cond_d
+    sget-object p0, Ll/ܶ۠ܶ;->COW_XOR:Ll/ܶ۠ܶ;
+
+    return-object p0
+
+    :cond_10
+    sget-object p0, Ll/ܶ۠ܶ;->COW_COPY:Ll/ܶ۠ܶ;
+
+    return-object p0
+.end method
+
+.method public static final getDescriptor()Ll/ܽۧ֡;
+    .registers 2
+
+    invoke-static {}, Ll/ܿ۠ܶ;->getDescriptor()Ll/ۜۧ֡;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ll/ۜۧ֡;->᩻()Ljava/util/List;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    invoke-interface {v0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ܽۧ֡;
+
+    return-object v0
+.end method
+
+.method public static internalGetValueMap()Ll/۫ܺ֡;
+    .registers 1
+
+    sget-object v0, Ll/ܶ۠ܶ;->internalValueMap:Ll/۫ܺ֡;
+
+    return-object v0
+.end method
+
+.method public static valueOf(I)Ll/ܶ۠ܶ;
+    .registers 1
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    invoke-static {p0}, Ll/ܶ۠ܶ;->forNumber(I)Ll/ܶ۠ܶ;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Ll/ܶ۠ܶ;
+    .registers 2
+
+    const-class v0, Ll/ܶ۠ܶ;
+
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    move-result-object p0
+
+    check-cast p0, Ll/ܶ۠ܶ;
+
+    return-object p0
+.end method
+
+.method public static valueOf(Ll/۠ۧ֡;)Ll/ܶ۠ܶ;
+    .registers 3
+
+    invoke-virtual {p0}, Ll/۠ۧ֡;->getType()Ll/ܽۧ֡;
+
+    move-result-object v0
+
+    invoke-static {}, Ll/ܶ۠ܶ;->getDescriptor()Ll/ܽۧ֡;
+
+    move-result-object v1
+
+    if-ne v0, v1, :cond_13
+
+    sget-object v0, Ll/ܶ۠ܶ;->VALUES:[Ll/ܶ۠ܶ;
+
+    invoke-virtual {p0}, Ll/۠ۧ֡;->۬()I
+
+    move-result p0
+
+    aget-object p0, v0, p0
+
+    return-object p0
+
+    :cond_13
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "EnumValueDescriptor is not for this type."
+
+    invoke-direct {p0, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public static values()[Ll/ܶ۠ܶ;
+    .registers 1
+
+    sget-object v0, Ll/ܶ۠ܶ;->$VALUES:[Ll/ܶ۠ܶ;
+
+    invoke-virtual {v0}, [Ll/ܶ۠ܶ;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [Ll/ܶ۠ܶ;
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final getDescriptorForType()Ll/ܽۧ֡;
+    .registers 2
+
+    invoke-static {}, Ll/ܶ۠ܶ;->getDescriptor()Ll/ܽۧ֡;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final getNumber()I
+    .registers 2
+
+    iget v0, p0, Ll/ܶ۠ܶ;->value:I
+
+    return v0
+.end method
+
+.method public final getValueDescriptor()Ll/۠ۧ֡;
+    .registers 3
+
+    invoke-static {}, Ll/ܶ۠ܶ;->getDescriptor()Ll/ܽۧ֡;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ll/ܽۧ֡;->۬()Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-virtual {p0}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    invoke-interface {v0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/۠ۧ֡;
+
+    return-object v0
+.end method

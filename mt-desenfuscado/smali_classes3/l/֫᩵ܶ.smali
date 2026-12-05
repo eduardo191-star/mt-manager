@@ -1,0 +1,244 @@
+.class public final Ll/֫᩵ܶ;
+.super Ljava/io/InputStream;
+.source "672L"
+
+# interfaces
+.implements Ll/᩷ᩳ᩻;
+
+
+# instance fields
+.field public ۗ:Z
+
+.field public final ᩴ:Ljava/io/BufferedInputStream;
+
+.field public ᩹:Ll/۠ܽ᩺;
+
+
+# direct methods
+.method public constructor <init>(Ljava/io/InputStream;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/io/InputStream;-><init>()V
+
+    instance-of v0, p1, Ljava/io/BufferedInputStream;
+
+    if-eqz v0, :cond_a
+
+    check-cast p1, Ljava/io/BufferedInputStream;
+
+    goto :goto_12
+
+    :cond_a
+    new-instance v0, Ljava/io/BufferedInputStream;
+
+    const/high16 v1, 0x10000
+
+    invoke-direct {v0, p1, v1}, Ljava/io/BufferedInputStream;-><init>(Ljava/io/InputStream;I)V
+
+    move-object p1, v0
+
+    :goto_12
+    iput-object p1, p0, Ll/֫᩵ܶ;->ᩴ:Ljava/io/BufferedInputStream;
+
+    new-instance v0, Ll/۠ܽ᩺;
+
+    invoke-direct {v0, p1}, Ll/۠ܽ᩺;-><init>(Ljava/io/InputStream;)V
+
+    iput-object v0, p0, Ll/֫᩵ܶ;->᩹:Ll/۠ܽ᩺;
+
+    return-void
+.end method
+
+.method private ֫()Z
+    .registers 8
+
+    iget-object v0, p0, Ll/֫᩵ܶ;->ᩴ:Ljava/io/BufferedInputStream;
+
+    const/4 v1, 0x4
+
+    invoke-virtual {v0, v1}, Ljava/io/BufferedInputStream;->mark(I)V
+
+    new-array v2, v1, [B
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    :goto_a
+    if-ge v4, v1, :cond_18
+
+    rsub-int/lit8 v5, v4, 0x4
+
+    invoke-virtual {v0, v2, v4, v5}, Ljava/io/BufferedInputStream;->read([BII)I
+
+    move-result v5
+
+    const/4 v6, -0x1
+
+    if-ne v5, v6, :cond_16
+
+    goto :goto_18
+
+    :cond_16
+    add-int/2addr v4, v5
+
+    goto :goto_a
+
+    :cond_18
+    :goto_18
+    const/4 v5, 0x1
+
+    if-nez v4, :cond_1e
+
+    iput-boolean v5, p0, Ll/֫᩵ܶ;->ۗ:Z
+
+    return v3
+
+    :cond_1e
+    if-ne v4, v1, :cond_49
+
+    aget-byte v1, v2, v3
+
+    const/16 v3, 0x42
+
+    if-ne v1, v3, :cond_49
+
+    aget-byte v1, v2, v5
+
+    const/16 v3, 0x5a
+
+    if-ne v1, v3, :cond_49
+
+    const/4 v1, 0x2
+
+    aget-byte v1, v2, v1
+
+    const/16 v3, 0x68
+
+    if-ne v1, v3, :cond_49
+
+    const/4 v1, 0x3
+
+    aget-byte v1, v2, v1
+
+    const/16 v2, 0x31
+
+    if-lt v1, v2, :cond_49
+
+    const/16 v2, 0x39
+
+    if-gt v1, v2, :cond_49
+
+    invoke-virtual {v0}, Ljava/io/BufferedInputStream;->reset()V
+
+    new-instance v1, Ll/۠ܽ᩺;
+
+    invoke-direct {v1, v0}, Ll/۠ܽ᩺;-><init>(Ljava/io/InputStream;)V
+
+    iput-object v1, p0, Ll/֫᩵ܶ;->᩹:Ll/۠ܽ᩺;
+
+    return v5
+
+    :cond_49
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Invalid trailing BZIP2 member"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 2
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/֫᩵ܶ;->ۗ:Z
+
+    iget-object v0, p0, Ll/֫᩵ܶ;->ᩴ:Ljava/io/BufferedInputStream;
+
+    invoke-virtual {v0}, Ljava/io/BufferedInputStream;->close()V
+
+    return-void
+.end method
+
+.method public final read()I
+    .registers 3
+
+    :cond_0
+    iget-boolean v0, p0, Ll/֫᩵ܶ;->ۗ:Z
+
+    const/4 v1, -0x1
+
+    if-nez v0, :cond_14
+
+    iget-object v0, p0, Ll/֫᩵ܶ;->᩹:Ll/۠ܽ᩺;
+
+    invoke-virtual {v0}, Ll/۠ܽ᩺;->read()I
+
+    move-result v0
+
+    if-eq v0, v1, :cond_e
+
+    return v0
+
+    :cond_e
+    invoke-direct {p0}, Ll/֫᩵ܶ;->֫()Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    :cond_14
+    return v1
+.end method
+
+.method public final read([BII)I
+    .registers 6
+
+    if-nez p3, :cond_4
+
+    const/4 p1, 0x0
+
+    return p1
+
+    :cond_4
+    iget-boolean v0, p0, Ll/֫᩵ܶ;->ۗ:Z
+
+    const/4 v1, -0x1
+
+    if-nez v0, :cond_18
+
+    iget-object v0, p0, Ll/֫᩵ܶ;->᩹:Ll/۠ܽ᩺;
+
+    invoke-virtual {v0, p1, p2, p3}, Ll/۠ܽ᩺;->read([BII)I
+
+    move-result v0
+
+    if-eq v0, v1, :cond_12
+
+    return v0
+
+    :cond_12
+    invoke-direct {p0}, Ll/֫᩵ܶ;->֫()Z
+
+    move-result v0
+
+    if-nez v0, :cond_4
+
+    :cond_18
+    return v1
+.end method
+
+.method public synthetic transferTo(Ljava/io/OutputStream;)J
+    .registers 4
+
+    invoke-static {p0, p1}, Ll/ܺᩳ᩻;->transferTo(Ljava/io/InputStream;Ljava/io/OutputStream;)J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method

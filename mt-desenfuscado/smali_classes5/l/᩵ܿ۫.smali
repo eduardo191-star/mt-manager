@@ -1,0 +1,478 @@
+.class public final Ll/᩵ܿ۫;
+.super Ll/ۤ۠۬;
+.source "H74F"
+
+
+# instance fields
+.field public final ֨:Ljava/lang/String;
+
+.field public final ֫:I
+
+.field public final ۙ:I
+
+.field public final ۟:I
+
+.field public final ۡ:F
+
+.field public final ܶ:Ljava/lang/String;
+
+.field public final ܿ:I
+
+.field public final ᩵:I
+
+
+# direct methods
+.method public constructor <init>(IIIIFLjava/lang/String;Ljava/lang/String;I)V
+    .registers 9
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Ll/᩵ܿ۫;->ܿ:I
+
+    iput p2, p0, Ll/᩵ܿ۫;->۟:I
+
+    iput p3, p0, Ll/᩵ܿ۫;->֫:I
+
+    iput p4, p0, Ll/᩵ܿ۫;->᩵:I
+
+    iput p5, p0, Ll/᩵ܿ۫;->ۡ:F
+
+    iput-object p6, p0, Ll/᩵ܿ۫;->֨:Ljava/lang/String;
+
+    iput-object p7, p0, Ll/᩵ܿ۫;->ܶ:Ljava/lang/String;
+
+    iput p8, p0, Ll/᩵ܿ۫;->ۙ:I
+
+    return-void
+.end method
+
+.method public static ֫(Ll/᩵ܿ۫;Ll/᩵᩻֫;)Z
+    .registers 4
+
+    iget v0, p0, Ll/᩵ܿ۫;->ܿ:I
+
+    iget v1, p1, Ll/᩵᩻֫;->۫֫:I
+
+    if-ne v0, v1, :cond_38
+
+    iget v0, p0, Ll/᩵ܿ۫;->۟:I
+
+    iget v1, p1, Ll/᩵᩻֫;->ۜ:I
+
+    if-ne v0, v1, :cond_38
+
+    iget v0, p0, Ll/᩵ܿ۫;->֫:I
+
+    iget v1, p1, Ll/᩵᩻֫;->ۡ:I
+
+    if-ne v0, v1, :cond_38
+
+    iget v0, p0, Ll/᩵ܿ۫;->᩵:I
+
+    iget v1, p1, Ll/᩵᩻֫;->ۤ:I
+
+    if-ne v0, v1, :cond_38
+
+    iget v0, p0, Ll/᩵ܿ۫;->ۡ:F
+
+    iget v1, p1, Ll/᩵᩻֫;->ۖ:F
+
+    invoke-static {v0, v1}, Ljava/lang/Float;->compare(FF)I
+
+    move-result v0
+
+    if-nez v0, :cond_38
+
+    iget-object v0, p0, Ll/᩵ܿ۫;->֨:Ljava/lang/String;
+
+    iget-object v1, p1, Ll/᩵᩻֫;->᩵:Ljava/lang/String;
+
+    invoke-static {v0, v1}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_38
+
+    iget-object p0, p0, Ll/᩵ܿ۫;->ܶ:Ljava/lang/String;
+
+    iget-object p1, p1, Ll/᩵᩻֫;->֨֫:Ljava/lang/String;
+
+    invoke-static {p0, p1}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_38
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_38
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 4
+
+    instance-of v0, p1, Ll/᩵ܿ۫;
+
+    if-eqz v0, :cond_42
+
+    check-cast p1, Ll/᩵ܿ۫;
+
+    iget v0, p0, Ll/᩵ܿ۫;->ܿ:I
+
+    iget v1, p1, Ll/᩵ܿ۫;->ܿ:I
+
+    if-ne v0, v1, :cond_42
+
+    iget v0, p0, Ll/᩵ܿ۫;->۟:I
+
+    iget v1, p1, Ll/᩵ܿ۫;->۟:I
+
+    if-ne v0, v1, :cond_42
+
+    iget v0, p0, Ll/᩵ܿ۫;->֫:I
+
+    iget v1, p1, Ll/᩵ܿ۫;->֫:I
+
+    if-ne v0, v1, :cond_42
+
+    iget v0, p0, Ll/᩵ܿ۫;->᩵:I
+
+    iget v1, p1, Ll/᩵ܿ۫;->᩵:I
+
+    if-ne v0, v1, :cond_42
+
+    iget v0, p0, Ll/᩵ܿ۫;->ۙ:I
+
+    iget v1, p1, Ll/᩵ܿ۫;->ۙ:I
+
+    if-ne v0, v1, :cond_42
+
+    iget v0, p0, Ll/᩵ܿ۫;->ۡ:F
+
+    iget v1, p1, Ll/᩵ܿ۫;->ۡ:F
+
+    cmpl-float v0, v0, v1
+
+    if-nez v0, :cond_42
+
+    iget-object v0, p0, Ll/᩵ܿ۫;->֨:Ljava/lang/String;
+
+    iget-object v1, p1, Ll/᩵ܿ۫;->֨:Ljava/lang/String;
+
+    invoke-static {v0, v1}, Ll/֡ܿ᩸;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_42
+
+    iget-object v0, p0, Ll/᩵ܿ۫;->ܶ:Ljava/lang/String;
+
+    iget-object p1, p1, Ll/᩵ܿ۫;->ܶ:Ljava/lang/String;
+
+    invoke-static {v0, p1}, Ll/֡ܿ᩸;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_42
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_42
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final hashCode()I
+    .registers 4
+
+    iget v0, p0, Ll/᩵ܿ۫;->ܿ:I
+
+    const/16 v1, 0x1f
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget v2, p0, Ll/᩵ܿ۫;->۟:I
+
+    add-int/2addr v0, v2
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget v2, p0, Ll/᩵ܿ۫;->֫:I
+
+    add-int/2addr v0, v2
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget v2, p0, Ll/᩵ܿ۫;->᩵:I
+
+    add-int/2addr v0, v2
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget v2, p0, Ll/᩵ܿ۫;->ۙ:I
+
+    add-int/2addr v0, v2
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget v2, p0, Ll/᩵ܿ۫;->ۡ:F
+
+    invoke-static {v2}, Ljava/lang/Float;->floatToIntBits(F)I
+
+    move-result v2
+
+    add-int/2addr v2, v0
+
+    mul-int/lit8 v2, v2, 0x1f
+
+    iget-object v0, p0, Ll/᩵ܿ۫;->֨:Ljava/lang/String;
+
+    invoke-static {v2, v1, v0}, Ll/ۢۘ᩻;->֫(IILjava/lang/String;)I
+
+    move-result v0
+
+    iget-object v1, p0, Ll/᩵ܿ۫;->ܶ:Ljava/lang/String;
+
+    invoke-static {v1}, Ll/֡ܿ᩸;->hashCode(Ljava/lang/Object;)I
+
+    move-result v1
+
+    add-int/2addr v1, v0
+
+    return v1
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 9
+
+    iget v0, p0, Ll/᩵ܿ۫;->ܿ:I
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    iget v1, p0, Ll/᩵ܿ۫;->۟:I
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    iget v2, p0, Ll/᩵ܿ۫;->֫:I
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    iget v3, p0, Ll/᩵ܿ۫;->᩵:I
+
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v3
+
+    iget v4, p0, Ll/᩵ܿ۫;->ۡ:F
+
+    invoke-static {v4}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v4
+
+    iget v5, p0, Ll/᩵ܿ۫;->ۙ:I
+
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v5
+
+    const/16 v6, 0x8
+
+    new-array v6, v6, [Ljava/lang/Object;
+
+    const/4 v7, 0x0
+
+    aput-object v0, v6, v7
+
+    const/4 v0, 0x1
+
+    aput-object v1, v6, v0
+
+    const/4 v1, 0x2
+
+    aput-object v2, v6, v1
+
+    const/4 v1, 0x3
+
+    aput-object v3, v6, v1
+
+    const/4 v1, 0x4
+
+    aput-object v4, v6, v1
+
+    const/4 v1, 0x5
+
+    iget-object v2, p0, Ll/᩵ܿ۫;->֨:Ljava/lang/String;
+
+    aput-object v2, v6, v1
+
+    const/4 v1, 0x6
+
+    iget-object v2, p0, Ll/᩵ܿ۫;->ܶ:Ljava/lang/String;
+
+    aput-object v2, v6, v1
+
+    const/4 v1, 0x7
+
+    aput-object v5, v6, v1
+
+    const-string v1, "width;height;averageBitrate;peakBitrate;frameRate;codecs;sampleMimeType;matchingOrdinal"
+
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    if-nez v2, :cond_4f
+
+    new-array v1, v7, [Ljava/lang/String;
+
+    goto :goto_55
+
+    :cond_4f
+    const-string v2, ";"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v1
+
+    :goto_55
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v3, "["
+
+    const-class v4, Ll/᩵ܿ۫;
+
+    invoke-static {v4, v2, v3}, Lorg/bouncycastle/asn1/bc/ExternalValue$$ExternalSyntheticOutline0;->m(Ljava/lang/Class;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+
+    :goto_61
+    array-length v3, v1
+
+    if-ge v7, v3, :cond_7f
+
+    aget-object v3, v1, v7
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v3, "="
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    aget-object v3, v6, v7
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    array-length v3, v1
+
+    sub-int/2addr v3, v0
+
+    if-eq v7, v3, :cond_7c
+
+    const-string v3, ", "
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :cond_7c
+    add-int/lit8 v7, v7, 0x1
+
+    goto :goto_61
+
+    :cond_7f
+    const-string v0, "]"
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֨()Landroid/os/Bundle;
+    .registers 4
+
+    new-instance v0, Landroid/os/Bundle;
+
+    invoke-direct {v0}, Landroid/os/Bundle;-><init>()V
+
+    const-string v1, "schema"
+
+    const/4 v2, 0x1
+
+    invoke-virtual {v0, v1, v2}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
+
+    const-string v1, "width"
+
+    iget v2, p0, Ll/᩵ܿ۫;->ܿ:I
+
+    invoke-virtual {v0, v1, v2}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
+
+    const-string v1, "height"
+
+    iget v2, p0, Ll/᩵ܿ۫;->۟:I
+
+    invoke-virtual {v0, v1, v2}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
+
+    const-string v1, "average_bitrate"
+
+    iget v2, p0, Ll/᩵ܿ۫;->֫:I
+
+    invoke-virtual {v0, v1, v2}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
+
+    const-string v1, "peak_bitrate"
+
+    iget v2, p0, Ll/᩵ܿ۫;->᩵:I
+
+    invoke-virtual {v0, v1, v2}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
+
+    const-string v1, "frame_rate"
+
+    iget v2, p0, Ll/᩵ܿ۫;->ۡ:F
+
+    invoke-virtual {v0, v1, v2}, Landroid/os/Bundle;->putFloat(Ljava/lang/String;F)V
+
+    const-string v1, "codecs"
+
+    iget-object v2, p0, Ll/᩵ܿ۫;->֨:Ljava/lang/String;
+
+    invoke-virtual {v0, v1, v2}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v1, "sample_mime_type"
+
+    iget-object v2, p0, Ll/᩵ܿ۫;->ܶ:Ljava/lang/String;
+
+    invoke-virtual {v0, v1, v2}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v1, "matching_ordinal"
+
+    iget v2, p0, Ll/᩵ܿ۫;->ۙ:I
+
+    invoke-virtual {v0, v1, v2}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
+
+    return-object v0
+.end method
+
+.method public final ֫()I
+    .registers 2
+
+    iget v0, p0, Ll/᩵ܿ۫;->ۙ:I
+
+    return v0
+.end method

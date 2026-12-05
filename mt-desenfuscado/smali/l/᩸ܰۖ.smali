@@ -1,0 +1,54 @@
+.class public abstract Ll/᩸ܰۖ;
+.super Ljava/util/EventObject;
+.source "1A27"
+
+# interfaces
+.implements Ljava/lang/Cloneable;
+
+
+# static fields
+.field public static final serialVersionUID:J = -0x76c5b4f8185b11bfL
+
+
+# virtual methods
+.method public bridge synthetic clone()Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/᩸ܰۖ;->clone()Ll/᩸ܰۖ;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public clone()Ll/᩸ܰۖ;
+    .registers 2
+
+    :try_start_0
+    invoke-super {p0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/᩸ܰۖ;
+    :try_end_6
+    .catch Ljava/lang/CloneNotSupportedException; {:try_start_0 .. :try_end_6} :catch_7
+
+    return-object v0
+
+    :catch_7
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public abstract getName()Ljava/lang/String;
+.end method
+
+.method public abstract ֨()Ll/᩺ܰۖ;
+.end method
+
+.method public abstract ֫()Ll/۬ܰۖ;
+.end method
+
+.method public abstract ۡ()Ljava/lang/String;
+.end method

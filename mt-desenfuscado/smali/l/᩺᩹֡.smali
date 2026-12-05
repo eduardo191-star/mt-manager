@@ -1,0 +1,110 @@
+.class public final Ll/᩺᩹֡;
+.super Ljava/lang/Object;
+.source "Q882"
+
+
+# static fields
+.field public static final ֨:Ll/ܰ᩺֡;
+
+.field public static final ֫:Ll/ۗۚ֡;
+
+.field public static final ۙ:Ll/ۗۚ֡;
+
+.field public static final ۟:Z
+
+.field public static final ۡ:Ljava/util/List;
+
+.field public static final ܶ:Ll/ܰ᩺֡;
+
+.field public static final ᩵:Ll/ܰ᩺֡;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 6
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x1
+
+    :try_start_2
+    const-string v2, "java.sql.Date"
+
+    invoke-static {v2}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+    :try_end_7
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_2 .. :try_end_7} :catch_9
+
+    const/4 v2, 0x1
+
+    goto :goto_a
+
+    :catch_9
+    const/4 v2, 0x0
+
+    :goto_a
+    sput-boolean v2, Ll/᩺᩹֡;->۟:Z
+
+    if-eqz v2, :cond_3d
+
+    new-instance v2, Ll/᩸᩹֡;
+
+    invoke-direct {v2}, Ll/᩸᩹֡;-><init>()V
+
+    sput-object v2, Ll/᩺᩹֡;->֫:Ll/ۗۚ֡;
+
+    new-instance v2, Ll/ۖ᩹֡;
+
+    invoke-direct {v2}, Ll/ۖ᩹֡;-><init>()V
+
+    sput-object v2, Ll/᩺᩹֡;->ۙ:Ll/ۗۚ֡;
+
+    sget-object v2, Ll/ۢ᩹֡;->֨:Ll/ܰ᩺֡;
+
+    sput-object v2, Ll/᩺᩹֡;->֨:Ll/ܰ᩺֡;
+
+    sget-object v3, Ll/֡᩹֡;->֨:Ll/ܰ᩺֡;
+
+    sput-object v3, Ll/᩺᩹֡;->ܶ:Ll/ܰ᩺֡;
+
+    sget-object v4, Ll/᩻᩹֡;->֨:Ll/ܰ᩺֡;
+
+    sput-object v4, Ll/᩺᩹֡;->᩵:Ll/ܰ᩺֡;
+
+    const/4 v5, 0x3
+
+    new-array v5, v5, [Ll/ܰ᩺֡;
+
+    aput-object v3, v5, v0
+
+    aput-object v2, v5, v1
+
+    const/4 v0, 0x2
+
+    aput-object v4, v5, v0
+
+    invoke-static {v5}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/֫ܿ᩸;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
+
+    move-result-object v0
+
+    sput-object v0, Ll/᩺᩹֡;->ۡ:Ljava/util/List;
+
+    goto :goto_46
+
+    :cond_3d
+    const/4 v0, 0x0
+
+    sput-object v0, Ll/᩺᩹֡;->֫:Ll/ۗۚ֡;
+
+    sput-object v0, Ll/᩺᩹֡;->ۙ:Ll/ۗۚ֡;
+
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+
+    sput-object v0, Ll/᩺᩹֡;->ۡ:Ljava/util/List;
+
+    :goto_46
+    return-void
+.end method

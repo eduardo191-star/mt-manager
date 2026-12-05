@@ -1,0 +1,26 @@
+.class public final Ll/᩸ۚ۬;
+.super Ljava/lang/Object;
+.source "JBHA"
+
+
+# instance fields
+.field public ֫:Z
+
+
+# virtual methods
+.method public final ֫()V
+    .registers 2
+
+    iget-boolean v0, p0, Ll/᩸ۚ۬;->֫:Z
+
+    if-eqz v0, :cond_5
+
+    return-void
+
+    :cond_5
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/᩸ۚ۬;->֫:Z
+
+    return-void
+.end method

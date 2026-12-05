@@ -1,0 +1,216 @@
+.class public final Ll/ۤᩳۜ;
+.super Ll/۠ۘۛ;
+.source "542M"
+
+
+# instance fields
+.field public final ۙ:Ll/۟ܽۜ;
+
+.field public final ۟:Ll/۟ܽۜ;
+
+.field public final ܶ:Ljava/lang/String;
+
+.field public final synthetic ᩵:Ll/֨ܳۜ;
+
+
+# direct methods
+.method public constructor <init>(Ll/֨ܳۜ;Ll/֫ۧۛ;Ljava/lang/String;Ll/۟ܽۜ;Ll/۟ܽۜ;)V
+    .registers 6
+
+    iput-object p1, p0, Ll/ۤᩳۜ;->᩵:Ll/֨ܳۜ;
+
+    invoke-direct {p0, p2}, Ll/۠ۘۛ;-><init>(Ll/֫ۧۛ;)V
+
+    iput-object p3, p0, Ll/ۤᩳۜ;->ܶ:Ljava/lang/String;
+
+    iput-object p4, p0, Ll/ۤᩳۜ;->ۙ:Ll/۟ܽۜ;
+
+    iput-object p5, p0, Ll/ۤᩳۜ;->۟:Ll/۟ܽۜ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ۟(Ll/ۙ᩹ۜ;)V
+    .registers 10
+
+    invoke-super {p0, p1}, Ll/۠ۘۛ;->۟(Ll/ۙ᩹ۜ;)V
+
+    sget-object v0, Ll/ۘᩳۜ;->ۡ:[I
+
+    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    aget v0, v0, v1
+
+    const/4 v1, 0x2
+
+    const/4 v2, 0x0
+
+    const-string v3, "compiler"
+
+    iget-object v4, p0, Ll/ۤᩳۜ;->᩵:Ll/֨ܳۜ;
+
+    const/4 v5, 0x1
+
+    if-eq v0, v5, :cond_87
+
+    if-ne v0, v1, :cond_73
+
+    invoke-static {v4}, Ll/֨ܳۜ;->᩵(Ll/֨ܳۜ;)Ll/ۘۗۜ;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_72
+
+    invoke-static {v4}, Ll/֨ܳۜ;->᩵(Ll/֨ܳۜ;)Ll/ۘۗۜ;
+
+    move-result-object p1
+
+    invoke-static {v4}, Ll/֨ܳۜ;->ܿ(Ll/֨ܳۜ;)Ll/᩹ᩴۜ;
+
+    move-result-object v0
+
+    iget-object v0, v0, Ll/᩹ᩴۜ;->۬֨:Ll/۟ܽۜ;
+
+    iget-object v0, v0, Ll/۟ܽۜ;->ۗ:Ll/۟ᩴۜ;
+
+    invoke-virtual {p1, v0}, Ll/ۨᩴۜ;->֫(Ll/ۨᩴۜ;)Ll/᩻ۜۜ;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_72
+
+    invoke-static {v4}, Ll/֨ܳۜ;->᩵(Ll/֨ܳۜ;)Ll/ۘۗۜ;
+
+    move-result-object p1
+
+    invoke-static {v4, p1}, Ll/֨ܳۜ;->֫(Ll/֨ܳۜ;Ll/ۘۗۜ;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_72
+
+    invoke-static {v4}, Ll/֨ܳۜ;->۫(Ll/֨ܳۜ;)Ll/ۢ۠ۜ;
+
+    move-result-object p1
+
+    invoke-static {v4}, Ll/֨ܳۜ;->᩵(Ll/֨ܳۜ;)Ll/ۘۗۜ;
+
+    move-result-object v0
+
+    iget-object v0, v0, Ll/ۨᩴۜ;->۠:Ll/۟ܽۜ;
+
+    invoke-virtual {v0}, Ll/۟ܽۜ;->ᩳ()Ll/᩹ۧۛ;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ll/᩹ۧۛ;->last()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/۟ܽۜ;
+
+    invoke-virtual {p1, v0}, Ll/ۢ۠ۜ;->ۖ(Ll/۟ܽۜ;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_72
+
+    invoke-virtual {p0}, Ll/۠ۘۛ;->֨()Ll/֫ۧۛ;
+
+    move-result-object p1
+
+    invoke-static {v4}, Ll/֨ܳۜ;->᩵(Ll/֨ܳۜ;)Ll/ۘۗۜ;
+
+    move-result-object v0
+
+    iget-object v0, v0, Ll/ۘۗۜ;->ܳ:Ll/᩹ۧۛ;
+
+    invoke-virtual {v0}, Ll/᩹ۧۛ;->last()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ۨᩴۜ;
+
+    sget-object v1, Ll/ܶ᩹ۛ;->֫:Ll/ۢۧۛ;
+
+    new-instance v1, Ll/ۢۧۛ;
+
+    new-array v5, v5, [Ljava/lang/Object;
+
+    aput-object v0, v5, v2
+
+    const-string v0, "varargs.unsafe.use.varargs.param"
+
+    invoke-direct {v1, v3, v0, v5}, Ll/ۢۧۛ;-><init>(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-virtual {v4, p1, v1}, Ll/֨ܳۜ;->ۡ(Ll/֫ۧۛ;Ll/ۢۧۛ;)V
+
+    :cond_72
+    return-void
+
+    :cond_73
+    new-instance v0, Ljava/lang/AssertionError;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "Unexpected lint: "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
+
+    throw v0
+
+    :cond_87
+    invoke-virtual {p0}, Ll/۠ۘۛ;->֨()Ll/֫ۧۛ;
+
+    move-result-object p1
+
+    invoke-static {v4}, Ll/֨ܳۜ;->֨(Ll/֨ܳۜ;)Ll/ۙۧۛ;
+
+    move-result-object v0
+
+    iget-object v6, p0, Ll/ۤᩳۜ;->ܶ:Ljava/lang/String;
+
+    new-array v7, v2, [Ljava/lang/Object;
+
+    invoke-virtual {v0, v6, v7}, Ll/ۙۧۛ;->֨(Ljava/lang/String;[Ljava/lang/Object;)Ll/۬ۧۛ;
+
+    move-result-object v0
+
+    sget-object v6, Ll/ܶ᩹ۛ;->֫:Ll/ۢۧۛ;
+
+    new-instance v6, Ll/ۢۧۛ;
+
+    const/4 v7, 0x3
+
+    new-array v7, v7, [Ljava/lang/Object;
+
+    aput-object v0, v7, v2
+
+    iget-object v0, p0, Ll/ۤᩳۜ;->ۙ:Ll/۟ܽۜ;
+
+    aput-object v0, v7, v5
+
+    iget-object v0, p0, Ll/ۤᩳۜ;->۟:Ll/۟ܽۜ;
+
+    aput-object v0, v7, v1
+
+    const-string v0, "prob.found.req"
+
+    invoke-direct {v6, v3, v0, v7}, Ll/ۢۧۛ;-><init>(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-virtual {v4, p1, v6}, Ll/֨ܳۜ;->֨(Ll/֫ۧۛ;Ll/ۢۧۛ;)V
+
+    return-void
+.end method

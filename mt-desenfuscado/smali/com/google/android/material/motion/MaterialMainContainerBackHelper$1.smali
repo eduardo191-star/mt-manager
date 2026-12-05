@@ -1,0 +1,40 @@
+.class public Lcom/google/android/material/motion/MaterialMainContainerBackHelper$1;
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "MaterialMainContainerBackHelper.java"
+
+
+# instance fields
+.field public final synthetic this$0:Lcom/google/android/material/motion/MaterialMainContainerBackHelper;
+
+.field public final synthetic val$collapsedView:Landroid/view/View;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/material/motion/MaterialMainContainerBackHelper;Landroid/view/View;)V
+    .registers 3
+
+    iput-object p1, p0, Lcom/google/android/material/motion/MaterialMainContainerBackHelper$1;->this$0:Lcom/google/android/material/motion/MaterialMainContainerBackHelper;
+
+    iput-object p2, p0, Lcom/google/android/material/motion/MaterialMainContainerBackHelper$1;->val$collapsedView:Landroid/view/View;
+
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onAnimationEnd(Landroid/animation/Animator;)V
+    .registers 3
+
+    iget-object p1, p0, Lcom/google/android/material/motion/MaterialMainContainerBackHelper$1;->val$collapsedView:Landroid/view/View;
+
+    if-eqz p1, :cond_8
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_8
+    return-void
+.end method

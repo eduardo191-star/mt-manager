@@ -1,0 +1,42 @@
+.class public final Ll/᩵ۧۖ;
+.super Ljava/lang/Object;
+.source "F5KS"
+
+# interfaces
+.implements Ljava/lang/Iterable;
+
+
+# instance fields
+.field public final ᩹:Ll/ᩳܽۖ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ᩳܽۖ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩵ۧۖ;->᩹:Ll/ᩳܽۖ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final iterator()Ljava/util/Iterator;
+    .registers 3
+
+    new-instance v0, Ll/ܶۧۖ;
+
+    iget-object v1, p0, Ll/᩵ۧۖ;->᩹:Ll/ᩳܽۖ;
+
+    iget-object v1, v1, Ll/ᩳܽۖ;->᩹:Ljava/util/List;
+
+    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ll/ܶۧۖ;-><init>(Ljava/util/Iterator;)V
+
+    return-object v0
+.end method

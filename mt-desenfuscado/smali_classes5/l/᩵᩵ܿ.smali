@@ -1,0 +1,259 @@
+.class public final Ll/᩵᩵ܿ;
+.super Ljava/lang/Object;
+.source "9IQO"
+
+
+# static fields
+.field public static ֨:Ljava/lang/ref/SoftReference;
+
+.field public static ֫:Ljava/lang/ref/SoftReference;
+
+
+# direct methods
+.method public static declared-synchronized ֨()Ll/ᩳۡۡ;
+    .registers 3
+
+    const-class v0, Ll/᩵᩵ܿ;
+
+    monitor-enter v0
+
+    :try_start_3
+    sget-object v1, Ll/᩵᩵ܿ;->֨:Ljava/lang/ref/SoftReference;
+
+    if-eqz v1, :cond_11
+
+    invoke-virtual {v1}, Ljava/lang/ref/SoftReference;->get()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/ᩳۡۡ;
+    :try_end_d
+    .catchall {:try_start_3 .. :try_end_d} :catchall_23
+
+    if-eqz v1, :cond_11
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_11
+    :try_start_11
+    invoke-static {}, Ll/᩵᩵ܿ;->֫()Ll/ۜܶۡ;
+
+    move-result-object v1
+
+    new-instance v2, Ll/ᩳۡۡ;
+
+    invoke-direct {v2, v1}, Ll/ᩳۡۡ;-><init>(Ll/ᩳ᩵ۡ;)V
+
+    new-instance v1, Ljava/lang/ref/SoftReference;
+
+    invoke-direct {v1, v2}, Ljava/lang/ref/SoftReference;-><init>(Ljava/lang/Object;)V
+
+    sput-object v1, Ll/᩵᩵ܿ;->֨:Ljava/lang/ref/SoftReference;
+    :try_end_21
+    .catchall {:try_start_11 .. :try_end_21} :catchall_23
+
+    monitor-exit v0
+
+    return-object v2
+
+    :catchall_23
+    move-exception v1
+
+    :try_start_24
+    monitor-exit v0
+    :try_end_25
+    .catchall {:try_start_24 .. :try_end_25} :catchall_23
+
+    throw v1
+.end method
+
+.method public static ֨(Ljava/lang/String;)Z
+    .registers 2
+
+    const-string v0, "GET"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_12
+
+    const-string v0, "HEAD"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_12
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_12
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public static ֫(Ll/ᩴܰۡ;Ljava/lang/CharSequence;)Ll/ۛܰۡ;
+    .registers 3
+
+    invoke-virtual {p0, p1}, Ll/ᩴܰۡ;->matcher(Ljava/lang/CharSequence;)Ll/ۛܰۡ;
+
+    move-result-object p1
+
+    const/16 v0, 0x1388
+
+    invoke-virtual {p1, v0}, Ll/ۛܰۡ;->setTimeoutMillis(I)V
+
+    invoke-virtual {p0}, Ll/ᩴܰۡ;->flags()I
+
+    move-result p0
+
+    and-int/lit8 p0, p0, 0x10
+
+    if-nez p0, :cond_13
+
+    const/4 p0, 0x1
+
+    goto :goto_14
+
+    :cond_13
+    const/4 p0, 0x0
+
+    :goto_14
+    invoke-virtual {p1, p0}, Ll/ۛܰۡ;->֨(Z)V
+
+    return-object p1
+.end method
+
+.method public static declared-synchronized ֫()Ll/ۜܶۡ;
+    .registers 3
+
+    const-class v0, Ll/᩵᩵ܿ;
+
+    monitor-enter v0
+
+    :try_start_3
+    sget-object v1, Ll/᩵᩵ܿ;->֫:Ljava/lang/ref/SoftReference;
+
+    if-eqz v1, :cond_11
+
+    invoke-virtual {v1}, Ljava/lang/ref/SoftReference;->get()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/ۜܶۡ;
+    :try_end_d
+    .catchall {:try_start_3 .. :try_end_d} :catchall_2c
+
+    if-eqz v1, :cond_11
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_11
+    :try_start_11
+    new-instance v1, Ll/ۜܶۡ;
+
+    const-string v2, "/assets/1"
+
+    invoke-static {v2}, Ll/᩺ܿ۬;->֫(Ljava/lang/String;)[B
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ll/ۜܶۡ;-><init>([B)V
+
+    new-instance v2, Ljava/lang/ref/SoftReference;
+
+    invoke-direct {v2, v1}, Ljava/lang/ref/SoftReference;-><init>(Ljava/lang/Object;)V
+
+    sput-object v2, Ll/᩵᩵ܿ;->֫:Ljava/lang/ref/SoftReference;
+    :try_end_23
+    .catch Ljava/io/IOException; {:try_start_11 .. :try_end_23} :catch_25
+    .catchall {:try_start_11 .. :try_end_23} :catchall_2c
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catch_25
+    move-exception v1
+
+    :try_start_26
+    new-instance v2, Ljava/lang/Error;
+
+    invoke-direct {v2, v1}, Ljava/lang/Error;-><init>(Ljava/lang/Throwable;)V
+
+    throw v2
+
+    :catchall_2c
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_2e
+    .catchall {:try_start_26 .. :try_end_2e} :catchall_2c
+
+    throw v1
+.end method
+
+.method public static ֫(Ljava/lang/String;)Z
+    .registers 2
+
+    const-string v0, "POST"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2b
+
+    const-string v0, "PATCH"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2b
+
+    const-string v0, "PUT"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2b
+
+    const-string v0, "DELETE"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2b
+
+    const-string v0, "MOVE"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_29
+
+    goto :goto_2b
+
+    :cond_29
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_2b
+    :goto_2b
+    const/4 p0, 0x1
+
+    return p0
+.end method

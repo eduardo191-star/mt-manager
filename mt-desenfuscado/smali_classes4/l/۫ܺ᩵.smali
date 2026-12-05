@@ -1,0 +1,105 @@
+.class public final synthetic Ll/۫ܺ᩵;
+.super Ljava/lang/Object;
+.source "E142"
+
+# interfaces
+.implements Ll/֨᩷ܰ;
+
+
+# instance fields
+.field public final synthetic ۗ:I
+
+.field public final synthetic ᩹:Landroid/view/View;
+
+
+# direct methods
+.method public synthetic constructor <init>(ILandroid/view/View;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p2, p0, Ll/۫ܺ᩵;->᩹:Landroid/view/View;
+
+    iput p1, p0, Ll/۫ܺ᩵;->ۗ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(FLjava/lang/Float;Ljava/lang/Float;)Ljava/lang/Object;
+    .registers 9
+
+    const p2, 0x3fb33333    # 1.4f
+
+    mul-float p1, p1, p2
+
+    iget-object p2, p0, Ll/۫ܺ᩵;->᩹:Landroid/view/View;
+
+    const/high16 p3, 0x40a00000    # 5.0f
+
+    const v0, 0x3e4ccccd    # 0.2f
+
+    cmpg-float v1, p1, v0
+
+    if-gtz v1, :cond_1a
+
+    mul-float p1, p1, p3
+
+    invoke-virtual {p2, p1}, Landroid/view/View;->setAlpha(F)V
+
+    const/4 p1, 0x0
+
+    invoke-virtual {p2, p1}, Landroid/view/View;->setTranslationY(F)V
+
+    goto :goto_3d
+
+    :cond_1a
+    iget v1, p0, Ll/۫ܺ᩵;->ۗ:I
+
+    const/high16 v2, 0x3f800000    # 1.0f
+
+    const v3, 0x3f99999a    # 1.2f
+
+    cmpg-float v4, p1, v3
+
+    if-gtz v4, :cond_31
+
+    sub-float/2addr p1, v0
+
+    invoke-virtual {p2, v2}, Landroid/view/View;->setAlpha(F)V
+
+    neg-int p3, v1
+
+    int-to-float p3, p3
+
+    mul-float p3, p3, p1
+
+    invoke-virtual {p2, p3}, Landroid/view/View;->setTranslationY(F)V
+
+    goto :goto_3d
+
+    :cond_31
+    sub-float/2addr p1, v3
+
+    mul-float p1, p1, p3
+
+    sub-float/2addr v2, p1
+
+    invoke-virtual {p2, v2}, Landroid/view/View;->setAlpha(F)V
+
+    neg-int p1, v1
+
+    int-to-float p1, p1
+
+    invoke-virtual {p2, p1}, Landroid/view/View;->setTranslationY(F)V
+
+    :goto_3d
+    const/4 p1, 0x0
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p1
+
+    return-object p1
+.end method

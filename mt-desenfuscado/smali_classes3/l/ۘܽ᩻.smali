@@ -1,0 +1,580 @@
+.class public final Ll/ۘܽ᩻;
+.super Ljava/io/OutputStream;
+.source "B1QE"
+
+# interfaces
+.implements Ll/ۤܽ᩻;
+.implements Ljava/io/ObjectOutput;
+.implements Ll/ܺܽ᩻;
+
+
+# instance fields
+.field public ۗ:I
+
+.field public ᩴ:I
+
+.field public ᩹:[B
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    const/16 v0, 0x10
+
+    invoke-direct {p0, v0}, Ll/ۘܽ᩻;-><init>(I)V
+
+    return-void
+.end method
+
+.method public constructor <init>(I)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/io/OutputStream;-><init>()V
+
+    new-array p1, p1, [B
+
+    iput-object p1, p0, Ll/ۘܽ᩻;->᩹:[B
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 1
+
+    return-void
+.end method
+
+.method public final position(J)V
+    .registers 6
+
+    const-wide/32 v0, 0x7fffffff
+
+    cmp-long v2, p1, v0
+
+    if-gtz v2, :cond_b
+
+    long-to-int p2, p1
+
+    iput p2, p0, Ll/ۘܽ᩻;->ᩴ:I
+
+    return-void
+
+    :cond_b
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    const-string v1, "Position too large: "
+
+    invoke-static {p1, p2, v1}, Ll/ۢ᩸᩻;->֫(JLjava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final write(I)V
+    .registers 5
+
+    iget v0, p0, Ll/ۘܽ᩻;->ᩴ:I
+
+    iget-object v1, p0, Ll/ۘܽ᩻;->᩹:[B
+
+    array-length v2, v1
+
+    if-lt v0, v2, :cond_11
+
+    add-int/lit8 v0, v0, 0x1
+
+    iget v2, p0, Ll/ۘܽ᩻;->ۗ:I
+
+    invoke-static {v0, v2, v1}, Ll/ܺ۬᩻;->֫(II[B)[B
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ۘܽ᩻;->᩹:[B
+
+    :cond_11
+    iget-object v0, p0, Ll/ۘܽ᩻;->᩹:[B
+
+    iget v1, p0, Ll/ۘܽ᩻;->ᩴ:I
+
+    add-int/lit8 v2, v1, 0x1
+
+    iput v2, p0, Ll/ۘܽ᩻;->ᩴ:I
+
+    int-to-byte p1, p1
+
+    aput-byte p1, v0, v1
+
+    iget p1, p0, Ll/ۘܽ᩻;->ۗ:I
+
+    if-ge p1, v2, :cond_22
+
+    iput v2, p0, Ll/ۘܽ᩻;->ۗ:I
+
+    :cond_22
+    return-void
+.end method
+
+.method public final write([B)V
+    .registers 4
+
+    const/4 v0, 0x0
+
+    array-length v1, p1
+
+    invoke-virtual {p0, p1, v0, v1}, Ll/ۘܽ᩻;->write([BII)V
+
+    return-void
+.end method
+
+.method public final write([BII)V
+    .registers 8
+
+    array-length v0, p1
+
+    invoke-static {v0, p2, p3}, Ll/ᩴ۬ۜ;->֨(III)V
+
+    iget v0, p0, Ll/ۘܽ᩻;->ᩴ:I
+
+    add-int v1, v0, p3
+
+    iget-object v2, p0, Ll/ۘܽ᩻;->᩹:[B
+
+    array-length v3, v2
+
+    if-le v1, v3, :cond_15
+
+    add-int v1, v0, p3
+
+    invoke-static {v1, v0, v2}, Ll/ܺ۬᩻;->֫(II[B)[B
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ۘܽ᩻;->᩹:[B
+
+    :cond_15
+    iget-object v0, p0, Ll/ۘܽ᩻;->᩹:[B
+
+    iget v1, p0, Ll/ۘܽ᩻;->ᩴ:I
+
+    invoke-static {p1, p2, v0, v1, p3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    iget p1, p0, Ll/ۘܽ᩻;->ᩴ:I
+
+    add-int p2, p1, p3
+
+    iget v0, p0, Ll/ۘܽ᩻;->ۗ:I
+
+    if-le p2, v0, :cond_29
+
+    add-int/2addr p1, p3
+
+    iput p1, p0, Ll/ۘܽ᩻;->ᩴ:I
+
+    iput p1, p0, Ll/ۘܽ᩻;->ۗ:I
+
+    :cond_29
+    return-void
+.end method
+
+.method public final writeBoolean(Z)V
+    .registers 2
+
+    invoke-virtual {p0, p1}, Ll/ۘܽ᩻;->write(I)V
+
+    return-void
+.end method
+
+.method public final writeByte(I)V
+    .registers 2
+
+    invoke-virtual {p0, p1}, Ll/ۘܽ᩻;->write(I)V
+
+    return-void
+.end method
+
+.method public final writeBytes(Ljava/lang/String;)V
+    .registers 5
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    :goto_5
+    if-ge v1, v0, :cond_12
+
+    invoke-virtual {p1, v1}, Ljava/lang/String;->charAt(I)C
+
+    move-result v2
+
+    int-to-byte v2, v2
+
+    invoke-virtual {p0, v2}, Ll/ۘܽ᩻;->write(I)V
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_5
+
+    :cond_12
+    return-void
+.end method
+
+.method public final writeChar(I)V
+    .registers 3
+
+    shr-int/lit8 v0, p1, 0x8
+
+    invoke-virtual {p0, v0}, Ll/ۘܽ᩻;->write(I)V
+
+    invoke-virtual {p0, p1}, Ll/ۘܽ᩻;->write(I)V
+
+    return-void
+.end method
+
+.method public final writeChars(Ljava/lang/String;)V
+    .registers 5
+
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    :goto_5
+    if-ge v1, v0, :cond_11
+
+    invoke-virtual {p1, v1}, Ljava/lang/String;->charAt(I)C
+
+    move-result v2
+
+    invoke-virtual {p0, v2}, Ll/ۘܽ᩻;->writeChar(I)V
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_5
+
+    :cond_11
+    return-void
+.end method
+
+.method public final writeDouble(D)V
+    .registers 3
+
+    invoke-static {p1, p2}, Ljava/lang/Double;->doubleToLongBits(D)J
+
+    move-result-wide p1
+
+    invoke-virtual {p0, p1, p2}, Ll/ۘܽ᩻;->writeLong(J)V
+
+    return-void
+.end method
+
+.method public final writeFloat(F)V
+    .registers 2
+
+    invoke-static {p1}, Ljava/lang/Float;->floatToIntBits(F)I
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, Ll/ۘܽ᩻;->writeInt(I)V
+
+    return-void
+.end method
+
+.method public final writeInt(I)V
+    .registers 3
+
+    shr-int/lit8 v0, p1, 0x18
+
+    invoke-virtual {p0, v0}, Ll/ۘܽ᩻;->write(I)V
+
+    shr-int/lit8 v0, p1, 0x10
+
+    invoke-virtual {p0, v0}, Ll/ۘܽ᩻;->write(I)V
+
+    shr-int/lit8 v0, p1, 0x8
+
+    invoke-virtual {p0, v0}, Ll/ۘܽ᩻;->write(I)V
+
+    invoke-virtual {p0, p1}, Ll/ۘܽ᩻;->write(I)V
+
+    return-void
+.end method
+
+.method public final writeLong(J)V
+    .registers 5
+
+    const/16 v0, 0x20
+
+    shr-long v0, p1, v0
+
+    long-to-int v1, v0
+
+    invoke-virtual {p0, v1}, Ll/ۘܽ᩻;->writeInt(I)V
+
+    long-to-int p2, p1
+
+    invoke-virtual {p0, p2}, Ll/ۘܽ᩻;->writeInt(I)V
+
+    return-void
+.end method
+
+.method public final writeObject(Ljava/lang/Object;)V
+    .registers 3
+
+    new-instance v0, Ljava/io/ObjectOutputStream;
+
+    invoke-direct {v0, p0}, Ljava/io/ObjectOutputStream;-><init>(Ljava/io/OutputStream;)V
+
+    :try_start_5
+    invoke-virtual {v0, p1}, Ljava/io/ObjectOutputStream;->writeObject(Ljava/lang/Object;)V
+
+    invoke-virtual {v0}, Ljava/io/ObjectOutputStream;->flush()V
+    :try_end_b
+    .catchall {:try_start_5 .. :try_end_b} :catchall_f
+
+    invoke-virtual {v0}, Ljava/io/ObjectOutputStream;->close()V
+
+    return-void
+
+    :catchall_f
+    move-exception p1
+
+    :try_start_10
+    invoke-virtual {v0}, Ljava/io/ObjectOutputStream;->close()V
+    :try_end_13
+    .catchall {:try_start_10 .. :try_end_13} :catchall_14
+
+    goto :goto_18
+
+    :catchall_14
+    move-exception v0
+
+    invoke-virtual {p1, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_18
+    throw p1
+.end method
+
+.method public final writeShort(I)V
+    .registers 3
+
+    shr-int/lit8 v0, p1, 0x8
+
+    invoke-virtual {p0, v0}, Ll/ۘܽ᩻;->write(I)V
+
+    invoke-virtual {p0, p1}, Ll/ۘܽ᩻;->write(I)V
+
+    return-void
+.end method
+
+.method public final writeUTF(Ljava/lang/String;)V
+    .registers 11
+
+    iget v0, p0, Ll/ۘܽ᩻;->ᩴ:I
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p0, v1}, Ll/ۘܽ᩻;->writeShort(I)V
+
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    const/4 v3, 0x0
+
+    :goto_b
+    const/4 v4, 0x2
+
+    const/4 v5, 0x1
+
+    if-ge v3, v2, :cond_77
+
+    invoke-virtual {p1, v3}, Ljava/lang/String;->charAt(I)C
+
+    move-result v6
+
+    const/16 v7, 0x80
+
+    if-eqz v6, :cond_1d
+
+    if-ge v6, v7, :cond_1d
+
+    invoke-virtual {p0, v6}, Ll/ۘܽ᩻;->write(I)V
+
+    goto :goto_48
+
+    :cond_1d
+    const/16 v8, 0x800
+
+    if-lt v6, v8, :cond_39
+
+    shr-int/lit8 v8, v6, 0xc
+
+    and-int/lit8 v8, v8, 0xf
+
+    or-int/lit16 v8, v8, 0xe0
+
+    invoke-virtual {p0, v8}, Ll/ۘܽ᩻;->write(I)V
+
+    shr-int/lit8 v8, v6, 0x6
+
+    and-int/lit8 v8, v8, 0x3f
+
+    or-int/2addr v8, v7
+
+    invoke-virtual {p0, v8}, Ll/ۘܽ᩻;->write(I)V
+
+    and-int/lit8 v6, v6, 0x3f
+
+    or-int/2addr v6, v7
+
+    invoke-virtual {p0, v6}, Ll/ۘܽ᩻;->write(I)V
+
+    goto :goto_48
+
+    :cond_39
+    shr-int/lit8 v8, v6, 0x6
+
+    and-int/lit8 v8, v8, 0x1f
+
+    or-int/lit16 v8, v8, 0xc0
+
+    invoke-virtual {p0, v8}, Ll/ۘܽ᩻;->write(I)V
+
+    and-int/lit8 v6, v6, 0x3f
+
+    or-int/2addr v6, v7
+
+    invoke-virtual {p0, v6}, Ll/ۘܽ᩻;->write(I)V
+
+    :goto_48
+    iget v6, p0, Ll/ۘܽ᩻;->ᩴ:I
+
+    sub-int/2addr v6, v0
+
+    const v7, 0x10001
+
+    if-gt v6, v7, :cond_53
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_b
+
+    :cond_53
+    iput v0, p0, Ll/ۘܽ᩻;->ᩴ:I
+
+    iput v0, p0, Ll/ۘܽ᩻;->ۗ:I
+
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    const/16 v3, 0x63
+
+    invoke-virtual {p1, v1, v3}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object p1
+
+    new-array v3, v4, [Ljava/lang/Object;
+
+    aput-object v2, v3, v1
+
+    aput-object p1, v3, v5
+
+    const-string p1, "UTF encoded string too long: %d: %s"
+
+    invoke-static {p1, v3}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_77
+    iget p1, p0, Ll/ۘܽ᩻;->ᩴ:I
+
+    sub-int/2addr p1, v0
+
+    sub-int/2addr p1, v4
+
+    iget-object v1, p0, Ll/ۘܽ᩻;->᩹:[B
+
+    shr-int/lit8 v2, p1, 0x8
+
+    int-to-byte v2, v2
+
+    aput-byte v2, v1, v0
+
+    add-int/2addr v0, v5
+
+    int-to-byte p1, p1
+
+    aput-byte p1, v1, v0
+
+    return-void
+.end method
+
+.method public final ֨()V
+    .registers 5
+
+    iget-object v0, p0, Ll/ۘܽ᩻;->᩹:[B
+
+    iget v1, p0, Ll/ۘܽ᩻;->ۗ:I
+
+    array-length v2, v0
+
+    if-lt v1, v2, :cond_8
+
+    goto :goto_14
+
+    :cond_8
+    if-nez v1, :cond_d
+
+    sget-object v2, Ll/ܺ۬᩻;->֫:[B
+
+    goto :goto_f
+
+    :cond_d
+    new-array v2, v1, [B
+
+    :goto_f
+    const/4 v3, 0x0
+
+    invoke-static {v0, v3, v2, v3, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    move-object v0, v2
+
+    :goto_14
+    iput-object v0, p0, Ll/ۘܽ᩻;->᩹:[B
+
+    return-void
+.end method
+
+.method public final ֫()V
+    .registers 2
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Ll/ۘܽ᩻;->ۗ:I
+
+    iput v0, p0, Ll/ۘܽ᩻;->ᩴ:I
+
+    return-void
+.end method

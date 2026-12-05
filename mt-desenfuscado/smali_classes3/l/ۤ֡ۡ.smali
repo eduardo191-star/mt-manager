@@ -1,0 +1,230 @@
+.class public final Ll/ۤ֡ۡ;
+.super Ljava/io/Writer;
+.source "A9RY"
+
+
+# instance fields
+.field public ۗ:I
+
+.field public ᩴ:I
+
+.field public final ᩶:Ljava/io/Writer;
+
+.field public ᩹:I
+
+
+# direct methods
+.method public constructor <init>(Ljava/io/Writer;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/io/Writer;-><init>()V
+
+    const/4 v0, 0x1
+
+    iput v0, p0, Ll/ۤ֡ۡ;->ۗ:I
+
+    iput v0, p0, Ll/ۤ֡ۡ;->᩹:I
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Ll/ۤ֡ۡ;->ᩴ:I
+
+    iput-object p1, p0, Ll/ۤ֡ۡ;->᩶:Ljava/io/Writer;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 2
+
+    iget-object v0, p0, Ll/ۤ֡ۡ;->᩶:Ljava/io/Writer;
+
+    invoke-virtual {v0}, Ljava/io/Writer;->close()V
+
+    return-void
+.end method
+
+.method public final flush()V
+    .registers 2
+
+    iget-object v0, p0, Ll/ۤ֡ۡ;->᩶:Ljava/io/Writer;
+
+    invoke-virtual {v0}, Ljava/io/Writer;->flush()V
+
+    return-void
+.end method
+
+.method public final getPosition()I
+    .registers 2
+
+    iget v0, p0, Ll/ۤ֡ۡ;->ᩴ:I
+
+    return v0
+.end method
+
+.method public final write(I)V
+    .registers 4
+
+    iget-object v0, p0, Ll/ۤ֡ۡ;->᩶:Ljava/io/Writer;
+
+    invoke-virtual {v0, p1}, Ljava/io/Writer;->write(I)V
+
+    iget v0, p0, Ll/ۤ֡ۡ;->ᩴ:I
+
+    const/4 v1, 0x1
+
+    add-int/2addr v0, v1
+
+    iput v0, p0, Ll/ۤ֡ۡ;->ᩴ:I
+
+    const/16 v0, 0xa
+
+    if-ne p1, v0, :cond_17
+
+    iget p1, p0, Ll/ۤ֡ۡ;->ۗ:I
+
+    add-int/2addr p1, v1
+
+    iput p1, p0, Ll/ۤ֡ۡ;->ۗ:I
+
+    iput v1, p0, Ll/ۤ֡ۡ;->᩹:I
+
+    return-void
+
+    :cond_17
+    iget p1, p0, Ll/ۤ֡ۡ;->᩹:I
+
+    add-int/2addr p1, v1
+
+    iput p1, p0, Ll/ۤ֡ۡ;->᩹:I
+
+    return-void
+.end method
+
+.method public final write(Ljava/lang/String;II)V
+    .registers 8
+
+    iget-object v0, p0, Ll/ۤ֡ۡ;->᩶:Ljava/io/Writer;
+
+    invoke-virtual {v0, p1, p2, p3}, Ljava/io/Writer;->write(Ljava/lang/String;II)V
+
+    iget v0, p0, Ll/ۤ֡ۡ;->ᩴ:I
+
+    add-int/2addr v0, p3
+
+    iput v0, p0, Ll/ۤ֡ۡ;->ᩴ:I
+
+    const/4 v0, 0x0
+
+    :goto_b
+    if-ge v0, p3, :cond_28
+
+    add-int v1, p2, v0
+
+    invoke-virtual {p1, v1}, Ljava/lang/String;->charAt(I)C
+
+    move-result v1
+
+    const/16 v2, 0xa
+
+    const/4 v3, 0x1
+
+    if-ne v1, v2, :cond_20
+
+    iget v1, p0, Ll/ۤ֡ۡ;->ۗ:I
+
+    add-int/2addr v1, v3
+
+    iput v1, p0, Ll/ۤ֡ۡ;->ۗ:I
+
+    iput v3, p0, Ll/ۤ֡ۡ;->᩹:I
+
+    goto :goto_25
+
+    :cond_20
+    iget v1, p0, Ll/ۤ֡ۡ;->᩹:I
+
+    add-int/2addr v1, v3
+
+    iput v1, p0, Ll/ۤ֡ۡ;->᩹:I
+
+    :goto_25
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_b
+
+    :cond_28
+    return-void
+.end method
+
+.method public final write([CII)V
+    .registers 8
+
+    iget-object v0, p0, Ll/ۤ֡ۡ;->᩶:Ljava/io/Writer;
+
+    invoke-virtual {v0, p1, p2, p3}, Ljava/io/Writer;->write([CII)V
+
+    iget v0, p0, Ll/ۤ֡ۡ;->ᩴ:I
+
+    add-int/2addr v0, p3
+
+    iput v0, p0, Ll/ۤ֡ۡ;->ᩴ:I
+
+    const/4 v0, 0x0
+
+    :goto_b
+    if-ge v0, p3, :cond_26
+
+    add-int v1, p2, v0
+
+    aget-char v1, p1, v1
+
+    const/16 v2, 0xa
+
+    const/4 v3, 0x1
+
+    if-ne v1, v2, :cond_1e
+
+    iget v1, p0, Ll/ۤ֡ۡ;->ۗ:I
+
+    add-int/2addr v1, v3
+
+    iput v1, p0, Ll/ۤ֡ۡ;->ۗ:I
+
+    iput v3, p0, Ll/ۤ֡ۡ;->᩹:I
+
+    goto :goto_23
+
+    :cond_1e
+    iget v1, p0, Ll/ۤ֡ۡ;->᩹:I
+
+    add-int/2addr v1, v3
+
+    iput v1, p0, Ll/ۤ֡ۡ;->᩹:I
+
+    :goto_23
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_b
+
+    :cond_26
+    return-void
+.end method
+
+.method public final ֨()I
+    .registers 2
+
+    iget v0, p0, Ll/ۤ֡ۡ;->ۗ:I
+
+    return v0
+.end method
+
+.method public final ֫()I
+    .registers 2
+
+    iget v0, p0, Ll/ۤ֡ۡ;->᩹:I
+
+    return v0
+.end method

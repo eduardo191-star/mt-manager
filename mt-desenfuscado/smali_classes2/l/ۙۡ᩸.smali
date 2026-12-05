@@ -1,0 +1,159 @@
+.class public final Ll/ۙۡ᩸;
+.super Ljava/lang/Object;
+.source "N673"
+
+# interfaces
+.implements Ljava/security/PrivilegedAction;
+
+
+# instance fields
+.field public final synthetic a:I
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .registers 2
+
+    iput p1, p0, Ll/ۙۡ᩸;->a:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()Ljava/lang/Object;
+    .registers 8
+
+    iget v0, p0, Ll/ۙۡ᩸;->a:I
+
+    const-string v1, "org.openjdk.java.util.stream.tripwire"
+
+    packed-switch v0, :pswitch_data_70
+
+    invoke-static {v1}, Ljava/lang/Boolean;->getBoolean(Ljava/lang/String;)Z
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    return-object v0
+
+    :pswitch_10
+    const-string v0, "java.util.secureRandomSeed"
+
+    invoke-static {v0}, Ljava/lang/Boolean;->getBoolean(Ljava/lang/String;)Z
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    return-object v0
+
+    :pswitch_1b
+    invoke-static {v1}, Ljava/lang/Boolean;->getBoolean(Ljava/lang/String;)Z
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    return-object v0
+
+    :pswitch_24
+    sget-object v0, Ll/۟ۡ᩸;->a:Ljava/lang/Object;
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    const-class v1, Ll/۟ۡ᩸;
+
+    invoke-static {}, Ljava/lang/ClassLoader;->getSystemClassLoader()Ljava/lang/ClassLoader;
+
+    move-result-object v2
+
+    invoke-static {v1, v2}, Ljava/util/ServiceLoader;->load(Ljava/lang/Class;Ljava/lang/ClassLoader;)Ljava/util/ServiceLoader;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/util/ServiceLoader;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :cond_39
+    :goto_39
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_6f
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ll/۟ۡ᩸;
+
+    invoke-virtual {v2}, Ll/۟ۡ᩸;->getScheme()Ljava/lang/String;
+
+    move-result-object v3
+
+    const-string v4, "file"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_39
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v4
+
+    const/4 v5, 0x0
+
+    :cond_56
+    if-ge v5, v4, :cond_6b
+
+    invoke-virtual {v0, v5}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v6
+
+    add-int/lit8 v5, v5, 0x1
+
+    check-cast v6, Ll/۟ۡ᩸;
+
+    invoke-virtual {v6}, Ll/۟ۡ᩸;->getScheme()Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-virtual {v6, v3}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_56
+
+    goto :goto_39
+
+    :cond_6b
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_39
+
+    :cond_6f
+    return-object v0
+
+    :pswitch_data_70
+    .packed-switch 0x0
+        :pswitch_24
+        :pswitch_1b
+        :pswitch_10
+    .end packed-switch
+.end method

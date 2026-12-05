@@ -1,0 +1,20 @@
+.class public final Ll/ۢۗ֡;
+.super Ljava/lang/Object;
+.source "Y4D9"
+
+# interfaces
+.implements Ll/᩵ۗ֡;
+
+
+# virtual methods
+.method public final ֫(II[B)[B
+    .registers 6
+
+    new-array v0, p2, [B
+
+    const/4 v1, 0x0
+
+    invoke-static {p3, p1, v0, v1, p2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    return-object v0
+.end method

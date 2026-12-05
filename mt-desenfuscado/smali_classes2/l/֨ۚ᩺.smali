@@ -1,0 +1,114 @@
+.class public final Ll/֨ۚ᩺;
+.super Ljava/lang/Object;
+.source "J540"
+
+# interfaces
+.implements Ljava/io/Serializable;
+
+
+# static fields
+.field public static final serialVersionUID:J = -0x6f449111453ca76aL
+
+
+# instance fields
+.field public final ۗ:Ll/᩵ۚ᩺;
+
+.field public final ᩹:Ll/᩵ۜ᩺;
+
+
+# direct methods
+.method public constructor <init>(Ll/᩵ۚ᩺;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ll/᩵ۜ᩺;
+
+    invoke-direct {v0}, Ll/᩵ۜ᩺;-><init>()V
+
+    iput-object v0, p0, Ll/֨ۚ᩺;->᩹:Ll/᩵ۜ᩺;
+
+    iput-object p1, p0, Ll/֨ۚ᩺;->ۗ:Ll/᩵ۚ᩺;
+
+    return-void
+.end method
+
+.method private readObject(Ljava/io/ObjectInputStream;)V
+    .registers 3
+
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    const-string v0, "Serialization is not supported"
+
+    invoke-direct {p1, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method private writeObject(Ljava/io/ObjectOutputStream;)V
+    .registers 3
+
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    const-string v0, "Serialization is not supported"
+
+    invoke-direct {p1, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+
+# virtual methods
+.method public final ֨()V
+    .registers 4
+
+    iget-object v0, p0, Ll/֨ۚ᩺;->᩹:Ll/᩵ۜ᩺;
+
+    invoke-virtual {v0}, Ll/᩵ۜ᩺;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_17
+
+    new-instance v1, Ll/᩷᩺᩺;
+
+    iget-object v2, p0, Ll/֨ۚ᩺;->ۗ:Ll/᩵ۚ᩺;
+
+    invoke-direct {v1, v2}, Ljava/util/EventObject;-><init>(Ljava/lang/Object;)V
+
+    new-instance v1, Ll/ܳ᩺᩺;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {v0, v1}, Ll/֫ܳ᩻;->forEach(Ljava/lang/Iterable;Ljava/util/function/Consumer;)V
+
+    :cond_17
+    return-void
+.end method
+
+.method public final ֫()V
+    .registers 4
+
+    iget-object v0, p0, Ll/֨ۚ᩺;->᩹:Ll/᩵ۜ᩺;
+
+    invoke-virtual {v0}, Ll/᩵ۜ᩺;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_17
+
+    new-instance v1, Ll/᩷᩺᩺;
+
+    iget-object v2, p0, Ll/֨ۚ᩺;->ۗ:Ll/᩵ۚ᩺;
+
+    invoke-direct {v1, v2}, Ljava/util/EventObject;-><init>(Ljava/lang/Object;)V
+
+    new-instance v1, Ll/֫ۚ᩺;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {v0, v1}, Ll/֫ܳ᩻;->forEach(Ljava/lang/Iterable;Ljava/util/function/Consumer;)V
+
+    :cond_17
+    return-void
+.end method

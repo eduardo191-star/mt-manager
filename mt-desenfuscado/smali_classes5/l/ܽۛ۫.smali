@@ -1,0 +1,141 @@
+.class public abstract Ll/ܽۛ۫;
+.super Ll/᩶ۛ۫;
+.source "07NZ"
+
+# interfaces
+.implements Lbin/mt/plugin/api/ui/builder/PluginBaseCompoundButtonBuilder;
+
+
+# instance fields
+.field public ۧ:Lbin/mt/plugin/api/ui/PluginCompoundButton$OnCheckedChangeListener;
+
+.field public ܽ:Ljava/lang/Boolean;
+
+
+# virtual methods
+.method public final check()Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    iput-object v0, p0, Ll/ܽۛ۫;->ܽ:Ljava/lang/Boolean;
+
+    return-object p0
+.end method
+
+.method public final checked(Lbin/mt/json/JSONObject;)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 3
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, p1, v0}, Ll/ܽۛ۫;->checked(Lbin/mt/json/JSONObject;Z)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+
+    return-object p0
+.end method
+
+.method public final checked(Lbin/mt/json/JSONObject;Z)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 4
+
+    if-nez p1, :cond_9
+
+    invoke-static {p2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ܽۛ۫;->ܽ:Ljava/lang/Boolean;
+
+    return-object p0
+
+    :cond_9
+    invoke-virtual {p0}, Ll/۠ۛ۫;->requireId()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0, p2}, Lbin/mt/json/JSONObject;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result p1
+
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ܽۛ۫;->ܽ:Ljava/lang/Boolean;
+
+    return-object p0
+.end method
+
+.method public final checked(Z)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ܽۛ۫;->ܽ:Ljava/lang/Boolean;
+
+    return-object p0
+.end method
+
+.method public final onCheckedChange(Lbin/mt/plugin/api/ui/PluginCompoundButton$OnCheckedChangeListener;)Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    iput-object p1, p0, Ll/ܽۛ۫;->ۧ:Lbin/mt/plugin/api/ui/PluginCompoundButton$OnCheckedChangeListener;
+
+    return-object p0
+.end method
+
+.method public final uncheck()Lbin/mt/plugin/api/ui/builder/PluginUIBuilder;
+    .registers 2
+
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    iput-object v0, p0, Ll/ܽۛ۫;->ܽ:Ljava/lang/Boolean;
+
+    return-object p0
+.end method
+
+.method public bridge synthetic ֫(Ll/ۚۛ۫;)V
+    .registers 2
+
+    check-cast p1, Ll/ܺۜ۫;
+
+    invoke-virtual {p0, p1}, Ll/ܽۛ۫;->֫(Ll/ܺۜ۫;)V
+
+    return-void
+.end method
+
+.method public ֫(Ll/ܺۜ۫;)V
+    .registers 3
+
+    invoke-super {p0, p1}, Ll/ۘۛ۫;->֫(Ll/᩻ۛ۫;)V
+
+    iget-object v0, p0, Ll/ܽۛ۫;->ۧ:Lbin/mt/plugin/api/ui/PluginCompoundButton$OnCheckedChangeListener;
+
+    if-eqz v0, :cond_a
+
+    invoke-virtual {p1, v0}, Ll/ܺۜ۫;->setOnCheckedChangeListener(Lbin/mt/plugin/api/ui/PluginCompoundButton$OnCheckedChangeListener;)V
+
+    :cond_a
+    iget-object v0, p0, Ll/ܽۛ۫;->ܽ:Ljava/lang/Boolean;
+
+    if-eqz v0, :cond_15
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    invoke-virtual {p1, v0}, Ll/ܺۜ۫;->setChecked(Z)V
+
+    :cond_15
+    return-void
+.end method
+
+.method public bridge synthetic ֫(Ll/᩻ۛ۫;)V
+    .registers 2
+
+    check-cast p1, Ll/ܺۜ۫;
+
+    invoke-virtual {p0, p1}, Ll/ܽۛ۫;->֫(Ll/ܺۜ۫;)V
+
+    return-void
+.end method

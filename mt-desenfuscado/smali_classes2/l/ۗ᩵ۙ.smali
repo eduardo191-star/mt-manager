@@ -1,0 +1,18 @@
+.class public final synthetic Ll/ۗ᩵ۙ;
+.super Ljava/lang/Object;
+.source "NAVX"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# virtual methods
+.method public final run()V
+    .registers 2
+
+    const/4 v0, 0x1
+
+    invoke-static {v0}, Ll/֡ᩴ۫;->֫(Z)V
+
+    return-void
+.end method

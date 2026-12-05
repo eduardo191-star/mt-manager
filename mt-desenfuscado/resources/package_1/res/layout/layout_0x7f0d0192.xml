@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<TextView android:layout_width="@dimen/dimen_0x7f0702b3"
+          android:layout_height="@dimen/dimen_0x7f0702b4"
+          style="?attr/attr_0x7f04031b" xmlns:android="http://schemas.android.com/apk/res/android" />

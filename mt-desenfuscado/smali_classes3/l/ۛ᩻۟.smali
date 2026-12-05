@@ -1,0 +1,59 @@
+.class public final synthetic Ll/ۛ᩻۟;
+.super Ljava/lang/Object;
+.source "76RQ"
+
+# interfaces
+.implements Ll/۫ܰۖ;
+.implements Ll/ᩴ۫۬;
+
+
+# instance fields
+.field public final synthetic ᩹:Ljava/lang/Object;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/lang/Object;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ۛ᩻۟;->᩹:Ljava/lang/Object;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public ֨(Ljava/lang/Object;Ljava/lang/Throwable;)V
+    .registers 3
+
+    iget-object p2, p0, Ll/ۛ᩻۟;->᩹:Ljava/lang/Object;
+
+    check-cast p2, Ll/᩷᩻۟;
+
+    check-cast p1, Ljava/lang/Void;
+
+    const/4 p1, 0x0
+
+    invoke-virtual {p2, p1}, Ll/᩷᩻۟;->֫(Ljava/lang/Throwable;)V
+
+    return-void
+.end method
+
+.method public ֫(Ljava/lang/Object;)V
+    .registers 3
+
+    iget-object v0, p0, Ll/ۛ᩻۟;->᩹:Ljava/lang/Object;
+
+    check-cast v0, Ll/ۜᩳ۟;
+
+    check-cast p1, Ljava/lang/Integer;
+
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p1
+
+    invoke-virtual {v0, p1}, Ll/ۜᩳ۟;->ܰ(I)V
+
+    return-void
+.end method

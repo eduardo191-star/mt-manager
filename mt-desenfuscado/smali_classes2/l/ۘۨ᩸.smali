@@ -1,0 +1,17 @@
+.class public final synthetic Ll/ۘۨ᩸;
+.super Ljava/lang/Object;
+.source "N673"
+
+
+# direct methods
+.method public static identity()Ljava/util/function/UnaryOperator;
+    .registers 2
+
+    new-instance v0, Ll/᩹ᩳ᩻;
+
+    const/16 v1, 0xc
+
+    invoke-direct {v0, v1}, Ll/᩹ᩳ᩻;-><init>(I)V
+
+    return-object v0
+.end method

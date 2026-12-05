@@ -1,0 +1,375 @@
+.class public final Ll/ܽܽۖ;
+.super Ll/ܳܽۖ;
+
+
+# direct methods
+.method public static ֨(Ljava/lang/Iterable;)Ljava/util/List;
+    .registers 5
+
+    const-string v0, "<this>"
+
+    invoke-static {p0, v0}, Ll/᩵ܺۖ;->ۡ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    instance-of v0, p0, Ljava/util/Collection;
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x1
+
+    if-eqz v0, :cond_34
+
+    move-object v0, p0
+
+    check-cast v0, Ljava/util/Collection;
+
+    invoke-interface {v0}, Ljava/util/Collection;->size()I
+
+    move-result v3
+
+    if-eqz v3, :cond_6c
+
+    if-eq v3, v2, :cond_1c
+
+    new-instance p0, Ljava/util/ArrayList;
+
+    invoke-direct {p0, v0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    return-object p0
+
+    :cond_1c
+    instance-of v2, p0, Ljava/util/List;
+
+    if-eqz v2, :cond_27
+
+    check-cast p0, Ljava/util/List;
+
+    invoke-interface {p0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object p0
+
+    goto :goto_2f
+
+    :cond_27
+    invoke-interface {v0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object p0
+
+    :goto_2f
+    invoke-static {p0}, Ll/ܽܽۖ;->֫(Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_34
+    if-eqz v0, :cond_3e
+
+    check-cast p0, Ljava/util/Collection;
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0, p0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    goto :goto_5a
+
+    :cond_3e
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    const-string v3, "<this>"
+
+    invoke-static {p0, v3}, Ll/᩵ܺۖ;->ۡ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :goto_4c
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_5a
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    invoke-interface {v0, v3}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
+
+    goto :goto_4c
+
+    :cond_5a
+    :goto_5a
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result p0
+
+    if-eqz p0, :cond_6c
+
+    if-eq p0, v2, :cond_63
+
+    return-object v0
+
+    :cond_63
+    invoke-interface {v0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ll/ܽܽۖ;->֫(Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_6c
+    sget-object p0, Ll/֨ۧۖ;->᩹:Ll/֨ۧۖ;
+
+    return-object p0
+.end method
+
+.method public static ֫(Ljava/lang/Iterable;)I
+    .registers 2
+
+    instance-of v0, p0, Ljava/util/Collection;
+
+    if-eqz v0, :cond_b
+
+    check-cast p0, Ljava/util/Collection;
+
+    invoke-interface {p0}, Ljava/util/Collection;->size()I
+
+    move-result p0
+
+    return p0
+
+    :cond_b
+    const/16 p0, 0xa
+
+    return p0
+.end method
+
+.method public static ֫(Ljava/util/List;)I
+    .registers 2
+
+    const-string v0, "<this>"
+
+    invoke-static {p0, v0}, Ll/᩵ܺۖ;->ۡ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    move-result p0
+
+    add-int/lit8 p0, p0, -0x1
+
+    return p0
+.end method
+
+.method public static ֫(Ljava/util/Collection;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ll/᩸۠ۖ;I)Ljava/lang/String;
+    .registers 15
+
+    and-int/lit8 v0, p5, 0x2
+
+    const-string v1, ""
+
+    if-eqz v0, :cond_8
+
+    move-object v5, v1
+
+    goto :goto_9
+
+    :cond_8
+    move-object v5, p2
+
+    :goto_9
+    and-int/lit8 p2, p5, 0x4
+
+    if-eqz p2, :cond_f
+
+    move-object v6, v1
+
+    goto :goto_10
+
+    :cond_f
+    move-object v6, p3
+
+    :goto_10
+    and-int/lit8 p2, p5, 0x20
+
+    if-eqz p2, :cond_15
+
+    const/4 p4, 0x0
+
+    :cond_15
+    move-object v8, p4
+
+    const-string p2, "<this>"
+
+    invoke-static {p0, p2}, Ll/᩵ܺۖ;->ۡ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v7, "..."
+
+    move-object v2, p0
+
+    move-object v3, p2
+
+    move-object v4, p1
+
+    invoke-static/range {v2 .. v8}, Ll/ܳܽۖ;->֫(Ljava/lang/Iterable;Ljava/lang/StringBuilder;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ll/᩸۠ۖ;)V
+
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(Ljava/lang/Object;)Ljava/util/List;
+    .registers 2
+
+    invoke-static {p0}, Ljava/util/Collections;->singletonList(Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object p0
+
+    const-string v0, "singletonList(...)"
+
+    invoke-static {p0, v0}, Ll/᩵ܺۖ;->֨(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-object p0
+.end method
+
+.method public static varargs ֫([Ljava/lang/Object;)Ljava/util/List;
+    .registers 2
+
+    array-length v0, p0
+
+    if-lez v0, :cond_d
+
+    invoke-static {p0}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object p0
+
+    const-string v0, "asList(...)"
+
+    invoke-static {p0, v0}, Ll/᩵ܺۖ;->֨(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-object p0
+
+    :cond_d
+    sget-object p0, Ll/֨ۧۖ;->᩹:Ll/֨ۧۖ;
+
+    return-object p0
+.end method
+
+.method public static synthetic ֫(Ljava/lang/StringBuilder;Ljava/util/ArrayList;)V
+    .registers 9
+
+    const-string v4, ""
+
+    const-string v5, "..."
+
+    const-string v2, "\n"
+
+    const/4 v6, 0x0
+
+    move-object v0, p1
+
+    move-object v1, p0
+
+    move-object v3, v4
+
+    invoke-static/range {v0 .. v6}, Ll/ܳܽۖ;->֫(Ljava/lang/Iterable;Ljava/lang/StringBuilder;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ll/᩸۠ۖ;)V
+
+    return-void
+.end method
+
+.method public static ֫(Ljava/util/ArrayList;Ll/᩸۠ۖ;)V
+    .registers 8
+
+    const-string v0, "<this>"
+
+    invoke-static {p0, v0}, Ll/᩵ܺۖ;->ۡ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-static {p0}, Ll/ܽܽۖ;->֫(Ljava/util/List;)I
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    if-ltz v0, :cond_2c
+
+    const/4 v2, 0x0
+
+    :goto_d
+    invoke-virtual {p0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    invoke-interface {p1, v3}, Ll/᩸۠ۖ;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ljava/lang/Boolean;
+
+    invoke-virtual {v4}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v4
+
+    const/4 v5, 0x1
+
+    if-ne v4, v5, :cond_1f
+
+    goto :goto_26
+
+    :cond_1f
+    if-eq v2, v1, :cond_24
+
+    invoke-virtual {p0, v2, v3}, Ljava/util/ArrayList;->set(ILjava/lang/Object;)Ljava/lang/Object;
+
+    :cond_24
+    add-int/lit8 v2, v2, 0x1
+
+    :goto_26
+    if-eq v1, v0, :cond_2b
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_d
+
+    :cond_2b
+    move v1, v2
+
+    :cond_2c
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
+
+    move-result p1
+
+    if-ge v1, p1, :cond_40
+
+    invoke-static {p0}, Ll/ܽܽۖ;->֫(Ljava/util/List;)I
+
+    move-result p1
+
+    if-gt v1, p1, :cond_40
+
+    :goto_38
+    invoke-virtual {p0, p1}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
+
+    if-eq p1, v1, :cond_40
+
+    add-int/lit8 p1, p1, -0x1
+
+    goto :goto_38
+
+    :cond_40
+    return-void
+.end method

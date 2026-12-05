@@ -1,0 +1,995 @@
+.class public final Ll/ۤۨ;
+.super Ljava/lang/Object;
+.source "A4YL"
+
+# interfaces
+.implements Ll/֨ܰ;
+
+
+# instance fields
+.field public final ֨:[I
+
+.field public final ֫:[I
+
+.field public final ۙ:[I
+
+.field public final ۟:[I
+
+.field public final ۡ:[I
+
+.field public final ᩵:[I
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 5
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const v0, 0x7f080072
+
+    const v1, 0x7f080028
+
+    const v2, 0x7f080074
+
+    filled-new-array {v2, v0, v1}, [I
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ۤۨ;->ۡ:[I
+
+    const/4 v0, 0x7
+
+    new-array v1, v0, [I
+
+    fill-array-data v1, :array_50
+
+    iput-object v1, p0, Ll/ۤۨ;->ۙ:[I
+
+    new-array v0, v0, [I
+
+    fill-array-data v0, :array_62
+
+    iput-object v0, p0, Ll/ۤۨ;->֨:[I
+
+    const v0, 0x7f080037
+
+    const v1, 0x7f080058
+
+    const v2, 0x7f080059
+
+    filled-new-array {v2, v0, v1}, [I
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ۤۨ;->֫:[I
+
+    const v0, 0x7f08006b
+
+    const v1, 0x7f080075
+
+    filled-new-array {v0, v1}, [I
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ۤۨ;->᩵:[I
+
+    const v0, 0x7f08002c
+
+    const v1, 0x7f080032
+
+    const v2, 0x7f08002b
+
+    const v3, 0x7f080031
+
+    filled-new-array {v2, v3, v0, v1}, [I
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ۤۨ;->۟:[I
+
+    return-void
+
+    nop
+
+    :array_50
+    .array-data 4
+        0x7f080040
+        0x7f080063
+        0x7f080047
+        0x7f080042
+        0x7f080043
+        0x7f080046
+        0x7f080045
+    .end array-data
+
+    :array_62
+    .array-data 4
+        0x7f080071
+        0x7f080073
+        0x7f080039
+        0x7f08006d
+        0x7f08006e
+        0x7f08006f
+        0x7f080070
+    .end array-data
+.end method
+
+.method public static ֨(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+    .registers 7
+
+    const v0, 0x7f0400fd
+
+    invoke-static {p0, v0}, Ll/ܺܰ;->֨(Landroid/content/Context;I)I
+
+    move-result v0
+
+    const v1, 0x7f0400fa
+
+    invoke-static {p0, v1}, Ll/ܺܰ;->֫(Landroid/content/Context;I)I
+
+    move-result p0
+
+    invoke-static {v0, p1}, Ll/ۙۧ;->֨(II)I
+
+    move-result v1
+
+    invoke-static {v0, p1}, Ll/ۙۧ;->֨(II)I
+
+    move-result v0
+
+    const/4 v2, 0x4
+
+    new-array v2, v2, [[I
+
+    sget-object v3, Ll/ܺܰ;->֨:[I
+
+    const/4 v4, 0x0
+
+    aput-object v3, v2, v4
+
+    sget-object v3, Ll/ܺܰ;->ۙ:[I
+
+    const/4 v4, 0x1
+
+    aput-object v3, v2, v4
+
+    sget-object v3, Ll/ܺܰ;->۟:[I
+
+    const/4 v4, 0x2
+
+    aput-object v3, v2, v4
+
+    sget-object v3, Ll/ܺܰ;->ۡ:[I
+
+    const/4 v4, 0x3
+
+    aput-object v3, v2, v4
+
+    filled-new-array {p0, v1, v0, p1}, [I
+
+    move-result-object p0
+
+    new-instance p1, Landroid/content/res/ColorStateList;
+
+    invoke-direct {p1, v2, p0}, Landroid/content/res/ColorStateList;-><init>([[I[I)V
+
+    return-object p1
+.end method
+
+.method public static ֨(Ll/۟ܰ;Landroid/content/Context;I)Landroid/graphics/drawable/LayerDrawable;
+    .registers 7
+
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result p2
+
+    const v0, 0x7f080067
+
+    invoke-virtual {p0, p1, v0}, Ll/۟ܰ;->֫(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object v0
+
+    const v1, 0x7f080068
+
+    invoke-virtual {p0, p1, v1}, Ll/۟ܰ;->֫(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object p0
+
+    instance-of p1, v0, Landroid/graphics/drawable/BitmapDrawable;
+
+    const/4 v1, 0x0
+
+    if-eqz p1, :cond_33
+
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->getIntrinsicWidth()I
+
+    move-result p1
+
+    if-ne p1, p2, :cond_33
+
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->getIntrinsicHeight()I
+
+    move-result p1
+
+    if-ne p1, p2, :cond_33
+
+    check-cast v0, Landroid/graphics/drawable/BitmapDrawable;
+
+    new-instance p1, Landroid/graphics/drawable/BitmapDrawable;
+
+    invoke-virtual {v0}, Landroid/graphics/drawable/BitmapDrawable;->getBitmap()Landroid/graphics/Bitmap;
+
+    move-result-object v2
+
+    invoke-direct {p1, v2}, Landroid/graphics/drawable/BitmapDrawable;-><init>(Landroid/graphics/Bitmap;)V
+
+    goto :goto_4f
+
+    :cond_33
+    sget-object p1, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
+
+    invoke-static {p2, p2, p1}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
+
+    move-result-object p1
+
+    new-instance v2, Landroid/graphics/Canvas;
+
+    invoke-direct {v2, p1}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
+
+    invoke-virtual {v0, v1, v1, p2, p2}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
+
+    invoke-virtual {v0, v2}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
+
+    new-instance v0, Landroid/graphics/drawable/BitmapDrawable;
+
+    invoke-direct {v0, p1}, Landroid/graphics/drawable/BitmapDrawable;-><init>(Landroid/graphics/Bitmap;)V
+
+    new-instance v2, Landroid/graphics/drawable/BitmapDrawable;
+
+    invoke-direct {v2, p1}, Landroid/graphics/drawable/BitmapDrawable;-><init>(Landroid/graphics/Bitmap;)V
+
+    move-object p1, v2
+
+    :goto_4f
+    sget-object v2, Landroid/graphics/Shader$TileMode;->REPEAT:Landroid/graphics/Shader$TileMode;
+
+    invoke-virtual {p1, v2}, Landroid/graphics/drawable/BitmapDrawable;->setTileModeX(Landroid/graphics/Shader$TileMode;)V
+
+    instance-of v2, p0, Landroid/graphics/drawable/BitmapDrawable;
+
+    if-eqz v2, :cond_67
+
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->getIntrinsicWidth()I
+
+    move-result v2
+
+    if-ne v2, p2, :cond_67
+
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->getIntrinsicHeight()I
+
+    move-result v2
+
+    if-ne v2, p2, :cond_67
+
+    check-cast p0, Landroid/graphics/drawable/BitmapDrawable;
+
+    goto :goto_7d
+
+    :cond_67
+    sget-object v2, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
+
+    invoke-static {p2, p2, v2}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
+
+    move-result-object v2
+
+    new-instance v3, Landroid/graphics/Canvas;
+
+    invoke-direct {v3, v2}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
+
+    invoke-virtual {p0, v1, v1, p2, p2}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
+
+    invoke-virtual {p0, v3}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
+
+    new-instance p0, Landroid/graphics/drawable/BitmapDrawable;
+
+    invoke-direct {p0, v2}, Landroid/graphics/drawable/BitmapDrawable;-><init>(Landroid/graphics/Bitmap;)V
+
+    :goto_7d
+    new-instance p2, Landroid/graphics/drawable/LayerDrawable;
+
+    const/4 v2, 0x3
+
+    new-array v2, v2, [Landroid/graphics/drawable/Drawable;
+
+    aput-object v0, v2, v1
+
+    const/4 v0, 0x1
+
+    aput-object p0, v2, v0
+
+    const/4 p0, 0x2
+
+    aput-object p1, v2, p0
+
+    invoke-direct {p2, v2}, Landroid/graphics/drawable/LayerDrawable;-><init>([Landroid/graphics/drawable/Drawable;)V
+
+    const/high16 p1, 0x1020000
+
+    invoke-virtual {p2, v1, p1}, Landroid/graphics/drawable/LayerDrawable;->setId(II)V
+
+    const p1, 0x102000f
+
+    invoke-virtual {p2, v0, p1}, Landroid/graphics/drawable/LayerDrawable;->setId(II)V
+
+    const p1, 0x102000d
+
+    invoke-virtual {p2, p0, p1}, Landroid/graphics/drawable/LayerDrawable;->setId(II)V
+
+    return-object p2
+.end method
+
+.method public static ֫(Landroid/graphics/drawable/Drawable;ILandroid/graphics/PorterDuff$Mode;)V
+    .registers 3
+
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->mutate()Landroid/graphics/drawable/Drawable;
+
+    move-result-object p0
+
+    if-nez p2, :cond_a
+
+    invoke-static {}, Ll/᩷ۨ;->֫()Landroid/graphics/PorterDuff$Mode;
+
+    move-result-object p2
+
+    :cond_a
+    invoke-static {p1, p2}, Ll/᩷ۨ;->֫(ILandroid/graphics/PorterDuff$Mode;)Landroid/graphics/PorterDuffColorFilter;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->setColorFilter(Landroid/graphics/ColorFilter;)V
+
+    return-void
+.end method
+
+.method public static ֫(I[I)Z
+    .registers 6
+
+    array-length v0, p1
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    :goto_3
+    if-ge v2, v0, :cond_e
+
+    aget v3, p1, v2
+
+    if-ne v3, p0, :cond_b
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_b
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_3
+
+    :cond_e
+    return v1
+.end method
+
+
+# virtual methods
+.method public final ֨(Landroid/content/Context;ILandroid/graphics/drawable/Drawable;)Z
+    .registers 10
+
+    invoke-static {}, Ll/᩷ۨ;->֫()Landroid/graphics/PorterDuff$Mode;
+
+    move-result-object v0
+
+    iget-object v1, p0, Ll/ۤۨ;->ۡ:[I
+
+    invoke-static {p2, v1}, Ll/ۤۨ;->֫(I[I)Z
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    const/4 v3, 0x0
+
+    const/4 v4, -0x1
+
+    if-eqz v1, :cond_13
+
+    const p2, 0x7f0400fe
+
+    goto :goto_43
+
+    :cond_13
+    iget-object v1, p0, Ll/ۤۨ;->֨:[I
+
+    invoke-static {p2, v1}, Ll/ۤۨ;->֫(I[I)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1f
+
+    const p2, 0x7f0400fc
+
+    goto :goto_43
+
+    :cond_1f
+    iget-object v1, p0, Ll/ۤۨ;->֫:[I
+
+    invoke-static {p2, v1}, Ll/ۤۨ;->֫(I[I)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2a
+
+    sget-object v0, Landroid/graphics/PorterDuff$Mode;->MULTIPLY:Landroid/graphics/PorterDuff$Mode;
+
+    goto :goto_40
+
+    :cond_2a
+    const v1, 0x7f08004d
+
+    if-ne p2, v1, :cond_3b
+
+    const p2, 0x42233333    # 40.8f
+
+    invoke-static {p2}, Ljava/lang/Math;->round(F)I
+
+    move-result p2
+
+    const/4 v1, 0x1
+
+    const v5, 0x1010030
+
+    goto :goto_4c
+
+    :cond_3b
+    const v1, 0x7f08003b
+
+    if-ne p2, v1, :cond_49
+
+    :goto_40
+    const p2, 0x1010031
+
+    :goto_43
+    const/4 v1, -0x1
+
+    const/4 v5, 0x1
+
+    move v5, p2
+
+    const/4 p2, -0x1
+
+    const/4 v1, 0x1
+
+    goto :goto_4c
+
+    :cond_49
+    const/4 v5, 0x0
+
+    const/4 p2, -0x1
+
+    const/4 v1, 0x0
+
+    :goto_4c
+    if-eqz v1, :cond_63
+
+    invoke-virtual {p3}, Landroid/graphics/drawable/Drawable;->mutate()Landroid/graphics/drawable/Drawable;
+
+    move-result-object p3
+
+    invoke-static {p1, v5}, Ll/ܺܰ;->֨(Landroid/content/Context;I)I
+
+    move-result p1
+
+    invoke-static {p1, v0}, Ll/᩷ۨ;->֫(ILandroid/graphics/PorterDuff$Mode;)Landroid/graphics/PorterDuffColorFilter;
+
+    move-result-object p1
+
+    invoke-virtual {p3, p1}, Landroid/graphics/drawable/Drawable;->setColorFilter(Landroid/graphics/ColorFilter;)V
+
+    if-eq p2, v4, :cond_62
+
+    invoke-virtual {p3, p2}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
+
+    :cond_62
+    return v2
+
+    :cond_63
+    return v3
+.end method
+
+.method public final ֫(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+    .registers 11
+
+    const v0, 0x7f08003c
+
+    if-ne p2, v0, :cond_d
+
+    const p2, 0x7f060015
+
+    invoke-static {p1, p2}, Ll/ܽ᩶;->֨(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_d
+    const v0, 0x7f08006a
+
+    if-ne p2, v0, :cond_1a
+
+    const p2, 0x7f060018
+
+    invoke-static {p1, p2}, Ll/ܽ᩶;->֨(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_1a
+    const v0, 0x7f080069
+
+    const/4 v1, 0x0
+
+    if-ne p2, v0, :cond_7c
+
+    const/4 p2, 0x3
+
+    new-array v0, p2, [[I
+
+    new-array p2, p2, [I
+
+    const v2, 0x7f040132
+
+    invoke-static {p1, v2}, Ll/ܺܰ;->ۡ(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+
+    move-result-object v3
+
+    const/4 v4, 0x2
+
+    const v5, 0x7f0400fc
+
+    const/4 v6, 0x1
+
+    if-eqz v3, :cond_58
+
+    invoke-virtual {v3}, Landroid/content/res/ColorStateList;->isStateful()Z
+
+    move-result v7
+
+    if-eqz v7, :cond_58
+
+    sget-object v2, Ll/ܺܰ;->֨:[I
+
+    aput-object v2, v0, v1
+
+    invoke-virtual {v3, v2, v1}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+
+    move-result v2
+
+    aput v2, p2, v1
+
+    sget-object v1, Ll/ܺܰ;->֫:[I
+
+    aput-object v1, v0, v6
+
+    invoke-static {p1, v5}, Ll/ܺܰ;->֨(Landroid/content/Context;I)I
+
+    move-result p1
+
+    aput p1, p2, v6
+
+    sget-object p1, Ll/ܺܰ;->ۡ:[I
+
+    aput-object p1, v0, v4
+
+    invoke-virtual {v3}, Landroid/content/res/ColorStateList;->getDefaultColor()I
+
+    move-result p1
+
+    aput p1, p2, v4
+
+    goto :goto_76
+
+    :cond_58
+    sget-object v3, Ll/ܺܰ;->֨:[I
+
+    aput-object v3, v0, v1
+
+    invoke-static {p1, v2}, Ll/ܺܰ;->֫(Landroid/content/Context;I)I
+
+    move-result v3
+
+    aput v3, p2, v1
+
+    sget-object v1, Ll/ܺܰ;->֫:[I
+
+    aput-object v1, v0, v6
+
+    invoke-static {p1, v5}, Ll/ܺܰ;->֨(Landroid/content/Context;I)I
+
+    move-result v1
+
+    aput v1, p2, v6
+
+    sget-object v1, Ll/ܺܰ;->ۡ:[I
+
+    aput-object v1, v0, v4
+
+    invoke-static {p1, v2}, Ll/ܺܰ;->֨(Landroid/content/Context;I)I
+
+    move-result p1
+
+    aput p1, p2, v4
+
+    :goto_76
+    new-instance p1, Landroid/content/res/ColorStateList;
+
+    invoke-direct {p1, v0, p2}, Landroid/content/res/ColorStateList;-><init>([[I[I)V
+
+    return-object p1
+
+    :cond_7c
+    const v0, 0x7f080030
+
+    if-ne p2, v0, :cond_8d
+
+    const p2, 0x7f0400fa
+
+    invoke-static {p1, p2}, Ll/ܺܰ;->֨(Landroid/content/Context;I)I
+
+    move-result p2
+
+    invoke-static {p1, p2}, Ll/ۤۨ;->֨(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_8d
+    const v0, 0x7f08002a
+
+    if-ne p2, v0, :cond_97
+
+    invoke-static {p1, v1}, Ll/ۤۨ;->֨(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_97
+    const v0, 0x7f08002f
+
+    if-ne p2, v0, :cond_a8
+
+    const p2, 0x7f0400f3
+
+    invoke-static {p1, p2}, Ll/ܺܰ;->֨(Landroid/content/Context;I)I
+
+    move-result p2
+
+    invoke-static {p1, p2}, Ll/ۤۨ;->֨(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_a8
+    const v0, 0x7f080065
+
+    if-eq p2, v0, :cond_f2
+
+    const v0, 0x7f080066
+
+    if-ne p2, v0, :cond_b3
+
+    goto :goto_f2
+
+    :cond_b3
+    iget-object v0, p0, Ll/ۤۨ;->ۙ:[I
+
+    invoke-static {p2, v0}, Ll/ۤۨ;->֫(I[I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_c3
+
+    const p2, 0x7f0400fe
+
+    invoke-static {p1, p2}, Ll/ܺܰ;->ۡ(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_c3
+    iget-object v0, p0, Ll/ۤۨ;->᩵:[I
+
+    invoke-static {p2, v0}, Ll/ۤۨ;->֫(I[I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_d3
+
+    const p2, 0x7f060014
+
+    invoke-static {p1, p2}, Ll/ܽ᩶;->֨(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_d3
+    iget-object v0, p0, Ll/ۤۨ;->۟:[I
+
+    invoke-static {p2, v0}, Ll/ۤۨ;->֫(I[I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_e3
+
+    const p2, 0x7f060013
+
+    invoke-static {p1, p2}, Ll/ܽ᩶;->֨(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_e3
+    const v0, 0x7f080062
+
+    if-ne p2, v0, :cond_f0
+
+    const p2, 0x7f060016
+
+    invoke-static {p1, p2}, Ll/ܽ᩶;->֨(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_f0
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :cond_f2
+    :goto_f2
+    const p2, 0x7f060017
+
+    invoke-static {p1, p2}, Ll/ܽ᩶;->֨(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫(Ll/۟ܰ;Landroid/content/Context;I)Landroid/graphics/drawable/LayerDrawable;
+    .registers 6
+
+    const v0, 0x7f080038
+
+    if-ne p3, v0, :cond_22
+
+    new-instance p3, Landroid/graphics/drawable/LayerDrawable;
+
+    const v0, 0x7f080037
+
+    invoke-virtual {p1, p2, v0}, Ll/۟ܰ;->֫(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object v0
+
+    const v1, 0x7f080039
+
+    invoke-virtual {p1, p2, v1}, Ll/۟ܰ;->֫(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object p1
+
+    const/4 p2, 0x2
+
+    new-array p2, p2, [Landroid/graphics/drawable/Drawable;
+
+    const/4 v1, 0x0
+
+    aput-object v0, p2, v1
+
+    const/4 v0, 0x1
+
+    aput-object p1, p2, v0
+
+    invoke-direct {p3, p2}, Landroid/graphics/drawable/LayerDrawable;-><init>([Landroid/graphics/drawable/Drawable;)V
+
+    return-object p3
+
+    :cond_22
+    const v0, 0x7f08005b
+
+    if-ne p3, v0, :cond_2f
+
+    const p3, 0x7f07003b
+
+    invoke-static {p1, p2, p3}, Ll/ۤۨ;->֨(Ll/۟ܰ;Landroid/content/Context;I)Landroid/graphics/drawable/LayerDrawable;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_2f
+    const v0, 0x7f08005a
+
+    if-ne p3, v0, :cond_3c
+
+    const p3, 0x7f07003c
+
+    invoke-static {p1, p2, p3}, Ll/ۤۨ;->֨(Ll/۟ܰ;Landroid/content/Context;I)Landroid/graphics/drawable/LayerDrawable;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_3c
+    const v0, 0x7f08005c
+
+    if-ne p3, v0, :cond_49
+
+    const p3, 0x7f07003d
+
+    invoke-static {p1, p2, p3}, Ll/ۤۨ;->֨(Ll/۟ܰ;Landroid/content/Context;I)Landroid/graphics/drawable/LayerDrawable;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_49
+    const/4 p1, 0x0
+
+    return-object p1
+.end method
+
+.method public final ֫(Landroid/content/Context;ILandroid/graphics/drawable/Drawable;)Z
+    .registers 11
+
+    const v0, 0x7f080064
+
+    const/4 v1, 0x1
+
+    const v2, 0x102000d
+
+    const v3, 0x102000f
+
+    const/high16 v4, 0x1020000
+
+    const v5, 0x7f0400fc
+
+    const v6, 0x7f0400fe
+
+    if-ne p2, v0, :cond_44
+
+    check-cast p3, Landroid/graphics/drawable/LayerDrawable;
+
+    invoke-virtual {p3, v4}, Landroid/graphics/drawable/LayerDrawable;->findDrawableByLayerId(I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object p2
+
+    invoke-static {p1, v6}, Ll/ܺܰ;->֨(Landroid/content/Context;I)I
+
+    move-result v0
+
+    invoke-static {}, Ll/᩷ۨ;->֫()Landroid/graphics/PorterDuff$Mode;
+
+    move-result-object v4
+
+    invoke-static {p2, v0, v4}, Ll/ۤۨ;->֫(Landroid/graphics/drawable/Drawable;ILandroid/graphics/PorterDuff$Mode;)V
+
+    invoke-virtual {p3, v3}, Landroid/graphics/drawable/LayerDrawable;->findDrawableByLayerId(I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object p2
+
+    invoke-static {p1, v6}, Ll/ܺܰ;->֨(Landroid/content/Context;I)I
+
+    move-result v0
+
+    invoke-static {}, Ll/᩷ۨ;->֫()Landroid/graphics/PorterDuff$Mode;
+
+    move-result-object v3
+
+    invoke-static {p2, v0, v3}, Ll/ۤۨ;->֫(Landroid/graphics/drawable/Drawable;ILandroid/graphics/PorterDuff$Mode;)V
+
+    invoke-virtual {p3, v2}, Landroid/graphics/drawable/LayerDrawable;->findDrawableByLayerId(I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object p2
+
+    invoke-static {p1, v5}, Ll/ܺܰ;->֨(Landroid/content/Context;I)I
+
+    move-result p1
+
+    invoke-static {}, Ll/᩷ۨ;->֫()Landroid/graphics/PorterDuff$Mode;
+
+    move-result-object p3
+
+    invoke-static {p2, p1, p3}, Ll/ۤۨ;->֫(Landroid/graphics/drawable/Drawable;ILandroid/graphics/PorterDuff$Mode;)V
+
+    return v1
+
+    :cond_44
+    const v0, 0x7f08005b
+
+    if-eq p2, v0, :cond_56
+
+    const v0, 0x7f08005a
+
+    if-eq p2, v0, :cond_56
+
+    const v0, 0x7f08005c
+
+    if-ne p2, v0, :cond_54
+
+    goto :goto_56
+
+    :cond_54
+    const/4 p1, 0x0
+
+    return p1
+
+    :cond_56
+    :goto_56
+    check-cast p3, Landroid/graphics/drawable/LayerDrawable;
+
+    invoke-virtual {p3, v4}, Landroid/graphics/drawable/LayerDrawable;->findDrawableByLayerId(I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object p2
+
+    invoke-static {p1, v6}, Ll/ܺܰ;->֫(Landroid/content/Context;I)I
+
+    move-result v0
+
+    invoke-static {}, Ll/᩷ۨ;->֫()Landroid/graphics/PorterDuff$Mode;
+
+    move-result-object v4
+
+    invoke-static {p2, v0, v4}, Ll/ۤۨ;->֫(Landroid/graphics/drawable/Drawable;ILandroid/graphics/PorterDuff$Mode;)V
+
+    invoke-virtual {p3, v3}, Landroid/graphics/drawable/LayerDrawable;->findDrawableByLayerId(I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object p2
+
+    invoke-static {p1, v5}, Ll/ܺܰ;->֨(Landroid/content/Context;I)I
+
+    move-result v0
+
+    invoke-static {}, Ll/᩷ۨ;->֫()Landroid/graphics/PorterDuff$Mode;
+
+    move-result-object v3
+
+    invoke-static {p2, v0, v3}, Ll/ۤۨ;->֫(Landroid/graphics/drawable/Drawable;ILandroid/graphics/PorterDuff$Mode;)V
+
+    invoke-virtual {p3, v2}, Landroid/graphics/drawable/LayerDrawable;->findDrawableByLayerId(I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object p2
+
+    invoke-static {p1, v5}, Ll/ܺܰ;->֨(Landroid/content/Context;I)I
+
+    move-result p1
+
+    invoke-static {}, Ll/᩷ۨ;->֫()Landroid/graphics/PorterDuff$Mode;
+
+    move-result-object p3
+
+    invoke-static {p2, p1, p3}, Ll/ۤۨ;->֫(Landroid/graphics/drawable/Drawable;ILandroid/graphics/PorterDuff$Mode;)V
+
+    return v1
+.end method

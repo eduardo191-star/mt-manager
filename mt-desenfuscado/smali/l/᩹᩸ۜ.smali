@@ -1,0 +1,20 @@
+.class public final Ll/᩹᩸ۜ;
+.super Ljava/util/concurrent/ScheduledThreadPoolExecutor;
+.source "D4TB"
+
+# interfaces
+.implements Ljava/lang/AutoCloseable;
+
+
+# static fields
+.field public static final synthetic ᩹:I
+
+
+# virtual methods
+.method public final synthetic close()V
+    .registers 1
+
+    invoke-static {p0}, Ll/ۜ᩸ۜ;->֫(Ljava/util/concurrent/ExecutorService;)V
+
+    return-void
+.end method

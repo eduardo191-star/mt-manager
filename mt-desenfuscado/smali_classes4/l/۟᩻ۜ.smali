@@ -1,0 +1,157 @@
+.class public final Ll/۟᩻ۜ;
+.super Ll/ۡ᩻ۜ;
+.source "L1RM"
+
+
+# instance fields
+.field public final ᩵:Ljava/util/ArrayList;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 3
+
+    new-instance v0, Ll/ᩴܰۜ;
+
+    const-string v1, "XZ Stream or its Index has grown too big"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    invoke-direct {p0, v0}, Ll/ۡ᩻ۜ;-><init>(Ll/ᩴܰۜ;)V
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v0, p0, Ll/۟᩻ۜ;->᩵:Ljava/util/ArrayList;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(JJ)V
+    .registers 6
+
+    invoke-super {p0, p1, p2, p3, p4}, Ll/ۡ᩻ۜ;->֫(JJ)V
+
+    new-instance v0, Ll/᩵᩻ۜ;
+
+    invoke-direct {v0, p1, p2, p3, p4}, Ll/᩵᩻ۜ;-><init>(JJ)V
+
+    iget-object p1, p0, Ll/۟᩻ۜ;->᩵:Ljava/util/ArrayList;
+
+    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    return-void
+.end method
+
+.method public final ֫(Ljava/io/OutputStream;)V
+    .registers 9
+
+    new-instance v0, Ljava/util/zip/CRC32;
+
+    invoke-direct {v0}, Ljava/util/zip/CRC32;-><init>()V
+
+    new-instance v1, Ljava/util/zip/CheckedOutputStream;
+
+    invoke-direct {v1, p1, v0}, Ljava/util/zip/CheckedOutputStream;-><init>(Ljava/io/OutputStream;Ljava/util/zip/Checksum;)V
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v1, v2}, Ljava/util/zip/CheckedOutputStream;->write(I)V
+
+    iget-wide v3, p0, Ll/ۡ᩻ۜ;->۟:J
+
+    invoke-static {v1, v3, v4}, Ll/ᩳܰۜ;->֫(Ljava/io/OutputStream;J)V
+
+    iget-object v3, p0, Ll/۟᩻ۜ;->᩵:Ljava/util/ArrayList;
+
+    invoke-virtual {v3}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v3
+
+    :goto_19
+    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_30
+
+    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ll/᩵᩻ۜ;
+
+    iget-wide v5, v4, Ll/᩵᩻ۜ;->֨:J
+
+    invoke-static {v1, v5, v6}, Ll/ᩳܰۜ;->֫(Ljava/io/OutputStream;J)V
+
+    iget-wide v4, v4, Ll/᩵᩻ۜ;->֫:J
+
+    invoke-static {v1, v4, v5}, Ll/ᩳܰۜ;->֫(Ljava/io/OutputStream;J)V
+
+    goto :goto_19
+
+    :cond_30
+    invoke-virtual {p0}, Ll/ۡ᩻ۜ;->֫()I
+
+    move-result v3
+
+    :goto_34
+    if-lez v3, :cond_3c
+
+    invoke-virtual {v1, v2}, Ljava/util/zip/CheckedOutputStream;->write(I)V
+
+    add-int/lit8 v3, v3, -0x1
+
+    goto :goto_34
+
+    :cond_3c
+    invoke-virtual {v0}, Ljava/util/zip/CRC32;->getValue()J
+
+    move-result-wide v0
+
+    :goto_40
+    const/4 v3, 0x4
+
+    if-ge v2, v3, :cond_4f
+
+    mul-int/lit8 v3, v2, 0x8
+
+    ushr-long v3, v0, v3
+
+    long-to-int v4, v3
+
+    int-to-byte v3, v4
+
+    invoke-virtual {p1, v3}, Ljava/io/OutputStream;->write(I)V
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_40
+
+    :cond_4f
+    return-void
+.end method
+
+.method public final ۡ()J
+    .registers 7
+
+    iget-wide v0, p0, Ll/ۡ᩻ۜ;->֫:J
+
+    const-wide/16 v2, 0xc
+
+    add-long/2addr v0, v2
+
+    invoke-virtual {p0}, Ll/ۡ᩻ۜ;->֨()J
+
+    move-result-wide v4
+
+    add-long/2addr v4, v0
+
+    add-long/2addr v4, v2
+
+    return-wide v4
+.end method

@@ -1,0 +1,33 @@
+.class public final synthetic Ll/ۘᩴ᩻;
+.super Ljava/lang/Object;
+.source "51QH"
+
+
+# direct methods
+.method public static ֫(Ll/۠ᩴ᩻;Ljava/util/function/Predicate;)Z
+    .registers 3
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    instance-of v0, p1, Ljava/util/function/IntPredicate;
+
+    if-eqz v0, :cond_7
+
+    check-cast p1, Ljava/util/function/IntPredicate;
+
+    goto :goto_d
+
+    :cond_7
+    new-instance v0, Ll/ۧᩴ᩻;
+
+    invoke-direct {v0, p1}, Ll/ۧᩴ᩻;-><init>(Ljava/util/function/Predicate;)V
+
+    move-object p1, v0
+
+    :goto_d
+    invoke-interface {p0, p1}, Ll/۠ᩴ᩻;->֫(Ljava/util/function/IntPredicate;)Z
+
+    move-result p0
+
+    return p0
+.end method

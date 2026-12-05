@@ -1,0 +1,47 @@
+.class public final Lcom/alipay/sdk/m/j/c;
+.super Lcom/alipay/sdk/m/j/b;
+.source "N673"
+
+
+# instance fields
+.field public final f:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;)V
+    .registers 2
+
+    invoke-direct {p0}, Lcom/alipay/sdk/m/j/b;-><init>()V
+
+    iput-object p1, p0, Lcom/alipay/sdk/m/j/c;->f:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()V
+    .registers 3
+
+    const/4 v0, 0x1
+
+    iput-byte v0, p0, Lcom/alipay/sdk/m/j/b;->a:B
+
+    iget-object v0, p0, Lcom/alipay/sdk/m/j/c;->f:Ljava/lang/String;
+
+    const-string v1, "UTF-8"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->getBytes(Ljava/lang/String;)[B
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/alipay/sdk/m/j/b;->c:[B
+
+    array-length v0, v0
+
+    int-to-byte v0, v0
+
+    iput-byte v0, p0, Lcom/alipay/sdk/m/j/b;->b:B
+
+    return-void
+.end method

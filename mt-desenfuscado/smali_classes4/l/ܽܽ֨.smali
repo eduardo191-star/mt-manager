@@ -1,0 +1,18 @@
+.class public abstract Ll/ܽܽ֨;
+.super Ljava/lang/Object;
+.source "Y6A7"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract onFling(II)Z
+.end method

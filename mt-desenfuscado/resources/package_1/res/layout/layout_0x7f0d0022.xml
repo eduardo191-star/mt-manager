@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:layout_width="fill_parent"
+              android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android">
+  <LinearLayout android:paddingTop="5.0dp"
+                android:paddingBottom="5.0dp"
+                android:visibility="gone"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+    <Button android:id="@id/button1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/string_0x7f120af3"
+            android:layout_weight="3.0" />
+    <Button android:id="@id/button2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/string_0x7f120161"
+            android:layout_weight="1.0" />
+  </LinearLayout>
+  <TextView android:textSize="15.0sp"
+            android:paddingLeft="8.0dp"
+            android:paddingRight="8.0dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/string_0x7f12030d" />
+  <l.᩺ᩴۢ android:id="@id/id_0x7f0a051c"
+         android:layout_width="fill_parent"
+         android:layout_height="fill_parent">
+    <TextView android:textSize="12.0sp"
+              android:id="@id/textView1"
+              android:paddingLeft="8.0dp"
+              android:paddingRight="8.0dp"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" />
+  </l.᩺ᩴۢ>
+</LinearLayout>

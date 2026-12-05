@@ -1,0 +1,156 @@
+.class public final Ll/᩹᩹᩺;
+.super Ljava/lang/Object;
+.source "F6M7"
+
+# interfaces
+.implements Ll/ۡܽ᩺;
+
+
+# instance fields
+.field public final ֨:Ll/᩸ܽ᩺;
+
+.field public final ֫:Ll/۫ܽ᩺;
+
+
+# direct methods
+.method public constructor <init>(Ll/۫ܽ᩺;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩹᩹᩺;->֫:Ll/۫ܽ᩺;
+
+    invoke-interface {p1}, Ll/۫ܽ᩺;->֫()Ll/᩸ܽ᩺;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/᩹᩹᩺;->֨:Ll/᩸ܽ᩺;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨()Ljava/util/Set;
+    .registers 5
+
+    const/4 v0, 0x1
+
+    new-array v1, v0, [Ljava/lang/Object;
+
+    const/4 v2, 0x0
+
+    const-class v3, Ll/ۚ᩹᩺;
+
+    aput-object v3, v1, v2
+
+    new-instance v3, Ljava/util/HashSet;
+
+    invoke-direct {v3, v0}, Ljava/util/HashSet;-><init>(I)V
+
+    aget-object v0, v1, v2
+
+    invoke-static {v0}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v3, v0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1d
+
+    invoke-static {v3}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_1d
+    new-instance v1, Ljava/lang/IllegalArgumentException;
+
+    const-string v2, "duplicate element: "
+
+    invoke-static {v2, v0}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {v1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+.end method
+
+.method public final ֫(Ll/֫᩶᩺;)V
+    .registers 7
+
+    instance-of v0, p1, Ll/ۚ᩹᩺;
+
+    if-eqz v0, :cond_47
+
+    new-instance v0, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
+
+    const-string v1, "type"
+
+    const-string v2, "checkbox"
+
+    invoke-interface {v0, v1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v1, "disabled"
+
+    const-string v2, ""
+
+    invoke-interface {v0, v1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-object v1, p1
+
+    check-cast v1, Ll/ۚ᩹᩺;
+
+    invoke-virtual {v1}, Ll/ۚ᩹᩺;->۫()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_25
+
+    const-string v1, "checked"
+
+    invoke-interface {v0, v1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_25
+    iget-object v1, p0, Ll/᩹᩹᩺;->֫:Ll/۫ܽ᩺;
+
+    const-string v2, "input"
+
+    invoke-interface {v1, p1, v2, v0}, Ll/۫ܽ᩺;->֫(Ll/֫᩶᩺;Ljava/lang/String;Ljava/util/Map;)Ljava/util/LinkedHashMap;
+
+    move-result-object v0
+
+    const/4 v3, 0x0
+
+    iget-object v4, p0, Ll/᩹᩹᩺;->֨:Ll/᩸ܽ᩺;
+
+    invoke-virtual {v4, v2, v0, v3}, Ll/᩸ܽ᩺;->֫(Ljava/lang/String;Ljava/util/Map;Z)V
+
+    const-string v0, " "
+
+    invoke-virtual {v4, v0}, Ll/᩸ܽ᩺;->۟(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ll/֫᩶᩺;->֫()Ll/֫᩶᩺;
+
+    move-result-object p1
+
+    :goto_3c
+    if-eqz p1, :cond_47
+
+    invoke-virtual {p1}, Ll/֫᩶᩺;->ۡ()Ll/֫᩶᩺;
+
+    move-result-object v0
+
+    invoke-interface {v1, p1}, Ll/۫ܽ᩺;->֫(Ll/֫᩶᩺;)V
+
+    move-object p1, v0
+
+    goto :goto_3c
+
+    :cond_47
+    return-void
+.end method

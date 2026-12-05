@@ -1,0 +1,30 @@
+.class public final Ll/ۖܶ᩻;
+.super Ljava/lang/Object;
+.source "C8ZQ"
+
+# interfaces
+.implements Ll/֡ܶ᩻;
+
+
+# instance fields
+.field public final synthetic ֨:Landroid/widget/TextView;
+
+.field public final ֫:Ljava/lang/Runnable;
+
+
+# direct methods
+.method public constructor <init>(Landroid/widget/TextView;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۖܶ᩻;->֨:Landroid/widget/TextView;
+
+    new-instance p1, Ll/᩸ܶ᩻;
+
+    invoke-direct {p1, p0}, Ll/᩸ܶ᩻;-><init>(Ll/ۖܶ᩻;)V
+
+    iput-object p1, p0, Ll/ۖܶ᩻;->֫:Ljava/lang/Runnable;
+
+    return-void
+.end method

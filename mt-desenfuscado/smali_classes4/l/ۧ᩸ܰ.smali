@@ -1,0 +1,268 @@
+.class public final Ll/ۧ᩸ܰ;
+.super Ll/ۜۢܰ;
+.source "V9I0"
+
+
+# instance fields
+.field public final ۙ:Ljavax/crypto/SecretKey;
+
+.field public final synthetic ܶ:Ll/ۘ᩸ܰ;
+
+.field public final ᩵:Ll/ۜۢܰ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۘ᩸ܰ;Ll/ۜۢܰ;Ljavax/crypto/SecretKey;)V
+    .registers 4
+
+    iput-object p1, p0, Ll/ۧ᩸ܰ;->ܶ:Ll/ۘ᩸ܰ;
+
+    invoke-direct {p0}, Ll/ۜۢܰ;-><init>()V
+
+    iput-object p2, p0, Ll/ۧ᩸ܰ;->᩵:Ll/ۜۢܰ;
+
+    iput-object p3, p0, Ll/ۧ᩸ܰ;->ۙ:Ljavax/crypto/SecretKey;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .registers 3
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "Encrypted["
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Ll/ۧ᩸ܰ;->᩵:Ll/ۜۢܰ;
+
+    invoke-virtual {v1}, Ll/ۜۢܰ;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "]"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֨()Ll/ܳ᩻ܰ;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۧ᩸ܰ;->᩵:Ll/ۜۢܰ;
+
+    invoke-virtual {v0}, Ll/֫᩸ܰ;->֨()Ll/ܳ᩻ܰ;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ᩴۢܰ;
+
+    return-object v0
+.end method
+
+.method public final bridge synthetic ֫(Ll/ᩳ᩻ܰ;)V
+    .registers 2
+
+    invoke-virtual {p0, p1}, Ll/ۧ᩸ܰ;->ۡ(Ll/ᩳ᩻ܰ;)V
+
+    return-void
+.end method
+
+.method public final ۙ()I
+    .registers 2
+
+    iget-object v0, p0, Ll/ۧ᩸ܰ;->᩵:Ll/ۜۢܰ;
+
+    invoke-virtual {v0}, Ll/ۜۢܰ;->ۙ()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final ۡ()I
+    .registers 2
+
+    iget-object v0, p0, Ll/ۧ᩸ܰ;->᩵:Ll/ۜۢܰ;
+
+    invoke-virtual {v0}, Ll/֫᩸ܰ;->ۡ()I
+
+    move-result v0
+
+    add-int/lit8 v0, v0, 0x34
+
+    return v0
+.end method
+
+.method public final ۡ(Ll/ᩳ᩻ܰ;)V
+    .registers 13
+
+    new-instance v0, Ll/ᩳ᩻ܰ;
+
+    iget-object v1, p0, Ll/ۧ᩸ܰ;->᩵:Ll/ۜۢܰ;
+
+    invoke-virtual {v1}, Ll/֫᩸ܰ;->ۡ()I
+
+    move-result v2
+
+    invoke-direct {v0, v2}, Ll/ᩳ᩻ܰ;-><init>(I)V
+
+    invoke-virtual {v1, v0}, Ll/ۜۢܰ;->ۡ(Ll/ᩳ᩻ܰ;)V
+
+    invoke-virtual {v0}, Ll/ۢܰܰ;->֫()[B
+
+    move-result-object v2
+
+    invoke-virtual {v0}, Ll/ۢܰܰ;->۬()I
+
+    move-result v0
+
+    iget-object v3, p0, Ll/ۧ᩸ܰ;->ܶ:Ll/ۘ᩸ܰ;
+
+    invoke-virtual {v3}, Ll/ۘ᩸ܰ;->֫()[B
+
+    move-result-object v4
+
+    new-instance v5, Ljavax/crypto/spec/GCMParameterSpec;
+
+    array-length v6, v4
+
+    const/16 v7, 0x80
+
+    const/4 v8, 0x0
+
+    invoke-direct {v5, v7, v4, v8, v6}, Ljavax/crypto/spec/GCMParameterSpec;-><init>(I[BII)V
+
+    new-instance v6, Ll/ۘۢܰ;
+
+    invoke-virtual {v1}, Ll/֫᩸ܰ;->֨()Ll/ܳ᩻ܰ;
+
+    move-result-object v7
+
+    check-cast v7, Ll/ᩴۢܰ;
+
+    invoke-virtual {v7}, Ll/ᩴۢܰ;->ۨ()J
+
+    move-result-wide v9
+
+    invoke-direct {v6, v9, v10, v0, v4}, Ll/ۘۢܰ;-><init>(JI[B)V
+
+    invoke-static {v6}, Ll/ۘ᩸ܰ;->֫(Ll/ۘۢܰ;)[B
+
+    move-result-object v4
+
+    :try_start_38
+    invoke-static {v3}, Ll/ۘ᩸ܰ;->֨(Ll/ۘ᩸ܰ;)Ll/ܺ᩻ܰ;
+
+    move-result-object v7
+
+    invoke-static {v3}, Ll/ۘ᩸ܰ;->֫(Ll/ۘ᩸ܰ;)Ll/ܳۢܰ;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ll/ܳۢܰ;->֫()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v7}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {v3}, Ll/۫᩻ܰ;->֫(Ljava/lang/String;)Ll/ۤܰܰ;
+
+    move-result-object v3
+
+    sget-object v7, Ll/᩷ܰܰ;->ᩴ:Ll/᩷ܰܰ;
+
+    iget-object v9, p0, Ll/ۧ᩸ܰ;->ۙ:Ljavax/crypto/SecretKey;
+
+    invoke-interface {v9}, Ljava/security/Key;->getEncoded()[B
+
+    move-result-object v9
+
+    invoke-interface {v3, v7, v9, v5}, Ll/ۤܰܰ;->֫(Ll/᩷ܰܰ;[BLjavax/crypto/spec/GCMParameterSpec;)V
+
+    invoke-interface {v3, v4}, Ll/ۤܰܰ;->֫([B)V
+
+    invoke-interface {v3, v0, v2}, Ll/ۤܰܰ;->֨(I[B)[B
+
+    move-result-object v1
+    :try_end_5d
+    .catch Ll/ۡ᩻ܰ; {:try_start_38 .. :try_end_5d} :catch_7b
+    .catchall {:try_start_38 .. :try_end_5d} :catchall_79
+
+    array-length v2, v1
+
+    add-int/lit8 v3, v0, 0x10
+
+    if-ne v2, v3, :cond_71
+
+    invoke-virtual {v6}, Ll/ۘۢܰ;->ܿ()[B
+
+    move-result-object v2
+
+    array-length v3, v2
+
+    invoke-static {v1, v0, v2, v8, v3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    invoke-virtual {v6, p1}, Ll/ۘۢܰ;->֨(Ll/ᩳ᩻ܰ;)V
+
+    invoke-virtual {p1, v0, v1}, Ll/ۢܰܰ;->֫(I[B)V
+
+    return-void
+
+    :cond_71
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "Invalid length for cipherText after encryption."
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :catchall_79
+    move-exception p1
+
+    throw p1
+
+    :catch_7b
+    move-exception p1
+
+    invoke-static {}, Ll/ۘ᩸ܰ;->֨()Ll/ۢ֡ۜ;
+
+    move-result-object v0
+
+    const-string v2, "Security exception while encrypting packet << {} >>"
+
+    invoke-virtual {v1}, Ll/֫᩸ܰ;->֨()Ll/ܳ᩻ܰ;
+
+    move-result-object v1
+
+    invoke-interface {v0, v1, v2}, Ll/ۢ֡ۜ;->֫(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance v0, Ll/᩺᩸ܰ;
+
+    invoke-direct {v0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw v0
+.end method
+
+.method public final ᩵()Ll/ۜۢܰ;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۧ᩸ܰ;->᩵:Ll/ۜۢܰ;
+
+    invoke-virtual {v0}, Ll/ۜۢܰ;->᩵()Ll/ۜۢܰ;
+
+    move-result-object v0
+
+    return-object v0
+.end method

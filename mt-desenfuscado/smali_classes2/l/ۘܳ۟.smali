@@ -1,0 +1,119 @@
+.class public final Ll/ۘܳ۟;
+.super Ljava/lang/Object;
+.source "J5IM"
+
+
+# instance fields
+.field public ֨:I
+
+.field public ֫:Z
+
+.field public ۡ:I
+
+
+# virtual methods
+.method public final ֫(Landroid/graphics/Canvas;IIIFZLl/ۘ۬ۡ;Ll/ܽۡۙ;Ll/᩹ۡۙ;)V
+    .registers 14
+
+    iget-boolean v0, p0, Ll/ۘܳ۟;->֫:Z
+
+    if-eqz v0, :cond_5c
+
+    iget v0, p0, Ll/ۘܳ۟;->ۡ:I
+
+    iget v1, p0, Ll/ۘܳ۟;->֨:I
+
+    if-gt p2, v0, :cond_c
+
+    if-ge p3, v0, :cond_14
+
+    :cond_c
+    if-gt p2, v1, :cond_10
+
+    if-ge p3, v1, :cond_14
+
+    :cond_10
+    if-le p2, v0, :cond_5c
+
+    if-ge p3, v1, :cond_5c
+
+    :cond_14
+    invoke-static {p2, v0}, Ljava/lang/Math;->max(II)I
+
+    move-result v0
+
+    invoke-static {p3, v1}, Ljava/lang/Math;->min(II)I
+
+    move-result v2
+
+    check-cast p8, Ll/᩷ܺ۟;
+
+    const/4 v3, 0x0
+
+    invoke-virtual {p8, p2, v3, v0}, Ll/᩷ܺ۟;->֫(IFI)F
+
+    move-result v0
+
+    invoke-virtual {p8, p2, v3, v2}, Ll/᩷ܺ۟;->֫(IFI)F
+
+    move-result p2
+
+    if-ge p3, v1, :cond_30
+
+    if-eqz p6, :cond_2d
+
+    if-ne p3, p4, :cond_30
+
+    :cond_2d
+    iget p3, p9, Ll/᩹ۡۙ;->᩵֫:F
+
+    add-float/2addr p2, p3
+
+    :cond_30
+    move p4, p2
+
+    invoke-virtual {p9}, Ll/ܿܿ۬;->᩵()F
+
+    move-result p2
+
+    invoke-virtual {p9}, Ll/ܿܿ۬;->ܿ()F
+
+    move-result p3
+
+    add-float/2addr p3, p5
+
+    const p5, 0x3da3d70a    # 0.08f
+
+    mul-float p5, p5, p2
+
+    add-float/2addr p5, p3
+
+    invoke-virtual {p9}, Ll/ܿܿ۬;->ܰ()I
+
+    move-result p3
+
+    const p6, -0x55000001
+
+    and-int/2addr p3, p6
+
+    invoke-virtual {p7, p3}, Landroid/graphics/Paint;->setColor(I)V
+
+    const p3, 0x3d23d70a    # 0.04f
+
+    mul-float p2, p2, p3
+
+    invoke-virtual {p7, p2}, Landroid/graphics/Paint;->setStrokeWidth(F)V
+
+    move p2, v0
+
+    move p3, p5
+
+    move-object p6, p7
+
+    invoke-virtual/range {p1 .. p6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+
+    invoke-virtual {p7, v3}, Landroid/graphics/Paint;->setStrokeWidth(F)V
+
+    :cond_5c
+    return-void
+.end method

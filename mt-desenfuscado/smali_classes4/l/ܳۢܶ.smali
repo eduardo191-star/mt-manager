@@ -1,0 +1,34 @@
+.class public final synthetic Ll/ܳۢܶ;
+.super Ljava/lang/Object;
+.source "X992"
+
+# interfaces
+.implements Landroid/widget/AdapterView$OnItemClickListener;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/ܶ۬ܶ;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/ܶ۬ܶ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܳۢܶ;->᩹:Ll/ܶ۬ܶ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onItemClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
+    .registers 6
+
+    iget-object p1, p0, Ll/ܳۢܶ;->᩹:Ll/ܶ۬ܶ;
+
+    invoke-static {p1, p3}, Ll/ܶ۬ܶ;->֫(Ll/ܶ۬ܶ;I)V
+
+    return-void
+.end method

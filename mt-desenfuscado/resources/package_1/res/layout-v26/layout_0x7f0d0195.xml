@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<com.google.android.material.datepicker.MaterialCalendarGridView android:gravity="center"
+                      android:id="@id/id_0x7f0a03ea"
+                      android:addStatesFromChildren="false"
+                      android:descendantFocusability="afterDescendants"
+                      android:layout_width="fill_parent"
+                      android:layout_height="fill_parent"
+                      android:listSelector="@android:color/transparent"
+                      android:horizontalSpacing="@dimen/dimen_0x7f0702c1"
+                      android:verticalSpacing="@dimen/dimen_0x7f0702c2"
+                      android:defaultFocusHighlightEnabled="false" xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,20 @@
+.class public final Ll/۟ۗ֡;
+.super Ljava/lang/Object;
+.source "Y4D9"
+
+# interfaces
+.implements Ll/᩵ۗ֡;
+
+
+# virtual methods
+.method public final ֫(II[B)[B
+    .registers 4
+
+    add-int/2addr p2, p1
+
+    invoke-static {p3, p1, p2}, Ljava/util/Arrays;->copyOfRange([BII)[B
+
+    move-result-object p1
+
+    return-object p1
+.end method

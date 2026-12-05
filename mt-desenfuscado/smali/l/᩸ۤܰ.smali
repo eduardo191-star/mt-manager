@@ -1,0 +1,69 @@
+.class public abstract Ll/᩸ۤܰ;
+.super Ljava/lang/Object;
+.source "21VS"
+
+# interfaces
+.implements Ljava/lang/Cloneable;
+
+
+# instance fields
+.field public ۗ:Z
+
+.field public ᩴ:Landroid/view/animation/Interpolator;
+
+.field public ᩹:F
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Ll/᩸ۤܰ;->ᩴ:Landroid/view/animation/Interpolator;
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Ll/᩸ۤܰ;->ۗ:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic clone()Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/᩸ۤܰ;->clone()Ll/᩸ۤܰ;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public abstract clone()Ll/᩸ۤܰ;
+.end method
+
+.method public abstract ֨()Ljava/lang/Float;
+.end method
+
+.method public final ֫()Landroid/view/animation/Interpolator;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩸ۤܰ;->ᩴ:Landroid/view/animation/Interpolator;
+
+    return-object v0
+.end method
+
+.method public final ֫(Landroid/view/animation/Interpolator;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/᩸ۤܰ;->ᩴ:Landroid/view/animation/Interpolator;
+
+    return-void
+.end method
+
+.method public abstract ֫(Ljava/lang/Object;)V
+.end method

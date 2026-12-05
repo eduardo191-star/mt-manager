@@ -1,0 +1,185 @@
+.class public final Ll/ۗۚ᩸;
+.super Ll/ܿۖ᩸;
+.source "N673"
+
+
+# instance fields
+.field public final synthetic b:I
+
+.field public final synthetic c:Ll/᩵֡᩸;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/᩵֡᩸;Ll/᩵ۚ᩸;I)V
+    .registers 4
+
+    iput p3, p0, Ll/ۗۚ᩸;->b:I
+
+    iput-object p1, p0, Ll/ۗۚ᩸;->c:Ll/᩵֡᩸;
+
+    invoke-direct {p0, p2}, Ll/ܿۖ᩸;-><init>(Ll/᩵ۚ᩸;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(I)V
+    .registers 4
+
+    iget v0, p0, Ll/ۗۚ᩸;->b:I
+
+    packed-switch v0, :pswitch_data_72
+
+    iget-object v0, p0, Ll/ۗۚ᩸;->c:Ll/᩵֡᩸;
+
+    check-cast v0, Ll/ܳۚ᩸;
+
+    iget-object v0, v0, Ll/ܳۚ᩸;->t:Ljava/lang/Object;
+
+    check-cast v0, Ljava/util/function/IntPredicate;
+
+    invoke-interface {v0, p1}, Ljava/util/function/IntPredicate;->test(I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_71
+
+    iget-object v0, p0, Ll/ܿۖ᩸;->a:Ll/᩵ۚ᩸;
+
+    invoke-interface {v0, p1}, Ll/᩵ۚ᩸;->accept(I)V
+
+    goto :goto_71
+
+    :pswitch_19
+    iget-object v0, p0, Ll/ۗۚ᩸;->c:Ll/᩵֡᩸;
+
+    check-cast v0, Ll/᩹ۚ᩸;
+
+    iget-object v0, v0, Ll/᩹ۚ᩸;->t:Ljava/lang/Object;
+
+    check-cast v0, Ljava/util/function/IntToDoubleFunction;
+
+    invoke-interface {v0, p1}, Ljava/util/function/IntToDoubleFunction;->applyAsDouble(I)D
+
+    move-result-wide v0
+
+    iget-object p1, p0, Ll/ܿۖ᩸;->a:Ll/᩵ۚ᩸;
+
+    invoke-interface {p1, v0, v1}, Ll/᩵ۚ᩸;->accept(D)V
+
+    return-void
+
+    :pswitch_2b
+    iget-object v0, p0, Ll/ۗۚ᩸;->c:Ll/᩵֡᩸;
+
+    check-cast v0, Ll/᩹ۜ᩸;
+
+    iget-object v0, v0, Ll/᩹ۜ᩸;->t:Ljava/lang/Object;
+
+    check-cast v0, Ljava/util/function/IntToLongFunction;
+
+    invoke-interface {v0, p1}, Ljava/util/function/IntToLongFunction;->applyAsLong(I)J
+
+    move-result-wide v0
+
+    iget-object p1, p0, Ll/ܿۖ᩸;->a:Ll/᩵ۚ᩸;
+
+    invoke-interface {p1, v0, v1}, Ll/᩵ۚ᩸;->accept(J)V
+
+    return-void
+
+    :pswitch_3d
+    iget-object v0, p0, Ll/ۗۚ᩸;->c:Ll/᩵֡᩸;
+
+    check-cast v0, Ll/ܳۚ᩸;
+
+    iget-object v0, v0, Ll/ܳۚ᩸;->t:Ljava/lang/Object;
+
+    check-cast v0, Ljava/util/function/IntUnaryOperator;
+
+    invoke-interface {v0, p1}, Ljava/util/function/IntUnaryOperator;->applyAsInt(I)I
+
+    move-result p1
+
+    iget-object v0, p0, Ll/ܿۖ᩸;->a:Ll/᩵ۚ᩸;
+
+    invoke-interface {v0, p1}, Ll/᩵ۚ᩸;->accept(I)V
+
+    return-void
+
+    :pswitch_4f
+    iget-object v0, p0, Ll/ۗۚ᩸;->c:Ll/᩵֡᩸;
+
+    check-cast v0, Ll/ܳۚ᩸;
+
+    iget-object v0, v0, Ll/ܳۚ᩸;->t:Ljava/lang/Object;
+
+    check-cast v0, Ljava/util/function/IntConsumer;
+
+    invoke-interface {v0, p1}, Ljava/util/function/IntConsumer;->accept(I)V
+
+    iget-object v0, p0, Ll/ܿۖ᩸;->a:Ll/᩵ۚ᩸;
+
+    invoke-interface {v0, p1}, Ll/᩵ۚ᩸;->accept(I)V
+
+    return-void
+
+    :pswitch_60
+    iget-object v0, p0, Ll/ۗۚ᩸;->c:Ll/᩵֡᩸;
+
+    check-cast v0, Ll/ۢۚ᩸;
+
+    iget-object v0, v0, Ll/ۢۚ᩸;->t:Ljava/lang/Object;
+
+    check-cast v0, Ljava/util/function/IntFunction;
+
+    invoke-interface {v0, p1}, Ljava/util/function/IntFunction;->apply(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    iget-object v0, p0, Ll/ܿۖ᩸;->a:Ll/᩵ۚ᩸;
+
+    invoke-interface {v0, p1}, Ljava/util/function/Consumer;->accept(Ljava/lang/Object;)V
+
+    :cond_71
+    :goto_71
+    return-void
+
+    :pswitch_data_72
+    .packed-switch 0x0
+        :pswitch_60
+        :pswitch_4f
+        :pswitch_3d
+        :pswitch_2b
+        :pswitch_19
+    .end packed-switch
+.end method
+
+.method public c(J)V
+    .registers 5
+
+    iget v0, p0, Ll/ۗۚ᩸;->b:I
+
+    packed-switch v0, :pswitch_data_12
+
+    invoke-super {p0, p1, p2}, Ll/ܿۖ᩸;->c(J)V
+
+    return-void
+
+    :pswitch_9
+    iget-object p1, p0, Ll/ܿۖ᩸;->a:Ll/᩵ۚ᩸;
+
+    const-wide/16 v0, -0x1
+
+    invoke-interface {p1, v0, v1}, Ll/᩵ۚ᩸;->c(J)V
+
+    return-void
+
+    nop
+
+    :pswitch_data_12
+    .packed-switch 0x5
+        :pswitch_9
+    .end packed-switch
+.end method

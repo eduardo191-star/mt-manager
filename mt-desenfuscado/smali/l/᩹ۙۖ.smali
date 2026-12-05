@@ -1,0 +1,1514 @@
+.class public final Ll/᩹ۙۖ;
+.super Ljava/lang/Object;
+.source "X6IH"
+
+
+# static fields
+.field public static final ۟:Ll/ۢ֡ۜ;
+
+.field public static final synthetic ۡ:I
+
+
+# instance fields
+.field public final ֨:Ll/᩸ۙۖ;
+
+.field public final ֫:Ll/ۤܺ᩸;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    const-class v0, Ll/᩹ۙۖ;
+
+    invoke-static {v0}, Ll/۬֡ۜ;->֫(Ljava/lang/Class;)Ll/ۢ֡ۜ;
+
+    move-result-object v0
+
+    sput-object v0, Ll/᩹ۙۖ;->۟:Ll/ۢ֡ۜ;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/ۤܺ᩸;Ll/᩸ۙۖ;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩹ۙۖ;->֫:Ll/ۤܺ᩸;
+
+    iput-object p2, p0, Ll/᩹ۙۖ;->֨:Ll/᩸ۙۖ;
+
+    return-void
+.end method
+
+.method public static ֫(Ll/ۤܺ᩸;Ll/᩹ۤ᩸;)V
+    .registers 7
+
+    invoke-virtual {p1}, Ll/᩹ۤ᩸;->ۤ()Ljava/util/ArrayList;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :goto_8
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2f
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/ۛۤ᩸;
+
+    invoke-virtual {v1}, Ll/ۛۤ᩸;->֫()Ll/ۚܺ᩸;
+
+    move-result-object v1
+
+    new-instance v2, Ll/ᩴۨۖ;
+
+    invoke-direct {v2, p0}, Ll/ᩴۨۖ;-><init>(Ll/ۤܺ᩸;)V
+
+    new-instance v3, Ll/ܳ۠᩸;
+
+    const/4 v4, 0x1
+
+    invoke-direct {v3, v4, v2}, Ll/ܳ۠᩸;-><init>(ILjava/lang/Object;)V
+
+    invoke-static {p0, v1, v3}, Ll/ۖۨۖ;->֫(Ll/ۤܺ᩸;Ll/ۚܺ᩸;Ll/ܳ۠᩸;)V
+
+    new-instance v3, Ll/ۛۙۖ;
+
+    invoke-direct {v3, v1, v2, p1}, Ll/ۛۙۖ;-><init>(Ll/ۚܺ᩸;Ll/ᩴۨۖ;Ll/᩹ۤ᩸;)V
+
+    invoke-static {p0, v1, v3}, Ll/ۜ۟ۖ;->֫(Ll/ۤܺ᩸;Ll/ۚܺ᩸;Ll/ۚ۟᩺;)V
+
+    goto :goto_8
+
+    :cond_2f
+    return-void
+.end method
+
+.method public static ֫(Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;)Z
+    .registers 4
+
+    invoke-virtual {p0}, Ljava/util/LinkedHashMap;->keySet()Ljava/util/Set;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    const/4 v0, 0x0
+
+    :goto_9
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_25
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/֨ܺ᩸;
+
+    if-eqz v0, :cond_1e
+
+    invoke-virtual {v1, v0}, Ll/֨ܺ᩸;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1e
+
+    goto :goto_27
+
+    :cond_1e
+    invoke-virtual {p1, v1}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/֨ܺ᩸;
+
+    goto :goto_9
+
+    :cond_25
+    if-eqz v0, :cond_29
+
+    :goto_27
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_29
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public static ֫(Ll/֨ܺ᩸;Ll/ۚܺ᩸;)Z
+    .registers 4
+
+    invoke-static {p1}, Ll/ۖۨۖ;->ۨ(Ll/ۚܺ᩸;)Z
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_3e
+
+    instance-of v0, p1, Ll/֨ܺ᩸;
+
+    if-eqz v0, :cond_14
+
+    check-cast p1, Ll/֨ܺ᩸;
+
+    invoke-static {p1}, Ll/᩻۫ۖ;->֨(Ll/֨ܺ᩸;)Ll/֨ܺ᩸;
+
+    move-result-object p1
+
+    if-ne p1, p0, :cond_3e
+
+    goto :goto_35
+
+    :cond_14
+    instance-of v0, p1, Ll/ᩴܺ᩸;
+
+    if-eqz v0, :cond_37
+
+    check-cast p1, Ll/ᩴܺ᩸;
+
+    invoke-interface {p1}, Ll/ᩴܺ᩸;->ᩴ()Ljava/util/List;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :cond_22
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_35
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ۚܺ᩸;
+
+    invoke-static {p0, v0}, Ll/᩹ۙۖ;->֫(Ll/֨ܺ᩸;Ll/ۚܺ᩸;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_22
+
+    goto :goto_3e
+
+    :cond_35
+    :goto_35
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_37
+    sget-object p0, Ll/᩹ۙۖ;->۟:Ll/ۢ֡ۜ;
+
+    const-string p1, "Unexpected container type in switch"
+
+    invoke-interface {p0, p1}, Ll/ۢ֡ۜ;->֨(Ljava/lang/String;)V
+
+    :cond_3e
+    :goto_3e
+    return v1
+.end method
+
+.method public static synthetic ֫(Ll/᩹ۙۖ;Ll/֨ܺ᩸;Ll/ۛۤ᩸;)Z
+    .registers 4
+
+    invoke-virtual {p2}, Ll/ۛۤ᩸;->֨()Ljava/util/List;
+
+    move-result-object p0
+
+    sget-object v0, Ll/᩹ۤ᩸;->ۘ:Ljava/lang/Object;
+
+    invoke-interface {p0, v0}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_18
+
+    invoke-virtual {p2}, Ll/ۛۤ᩸;->֫()Ll/ۚܺ᩸;
+
+    move-result-object p0
+
+    invoke-static {p1, p0}, Ll/᩹ۙۖ;->֫(Ll/֨ܺ᩸;Ll/ۚܺ᩸;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_18
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_18
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+
+# virtual methods
+.method public final ֫(Ll/᩺ۤ᩸;Ll/֨ܺ᩸;Ll/۠ۘ᩸;Ll/᩺ۙۖ;)Ll/֨ܺ᩸;
+    .registers 22
+
+    move-object/from16 v0, p0
+
+    move-object/from16 v1, p2
+
+    move-object/from16 v2, p3
+
+    move-object/from16 v3, p4
+
+    invoke-virtual/range {p3 .. p3}, Ll/۠ۘ᩸;->ᩴ֫()[I
+
+    move-result-object v4
+
+    array-length v4, v4
+
+    new-instance v5, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v5, v4}, Ljava/util/LinkedHashMap;-><init>(I)V
+
+    invoke-virtual/range {p3 .. p3}, Ll/۠ۘ᩸;->ۗ֫()[Ll/֨ܺ᩸;
+
+    move-result-object v6
+
+    const/4 v7, 0x0
+
+    :goto_17
+    if-ge v7, v4, :cond_31
+
+    aget-object v8, v6, v7
+
+    new-instance v9, Ll/ܶܶܿ;
+
+    const/4 v10, 0x6
+
+    invoke-direct {v9, v10}, Ll/ܶܶܿ;-><init>(I)V
+
+    invoke-static {v5, v8, v9}, Ll/ۨܿ᩸;->computeIfAbsent(Ljava/util/Map;Ljava/lang/Object;Ljava/util/function/Function;)Ljava/lang/Object;
+
+    move-result-object v8
+
+    check-cast v8, Ljava/util/List;
+
+    invoke-virtual {v2, v7}, Ll/۠ۘ᩸;->ܶ(I)Ljava/lang/Object;
+
+    move-result-object v9
+
+    invoke-interface {v8, v9}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    add-int/lit8 v7, v7, 0x1
+
+    goto :goto_17
+
+    :cond_31
+    invoke-virtual/range {p3 .. p3}, Ll/۠ۘ᩸;->ۚ֫()Ll/֨ܺ᩸;
+
+    move-result-object v4
+
+    if-eqz v4, :cond_48
+
+    new-instance v6, Ll/᩷ܿܶ;
+
+    const/4 v7, 0x6
+
+    invoke-direct {v6, v7}, Ll/᩷ܿܶ;-><init>(I)V
+
+    invoke-static {v5, v4, v6}, Ll/ۨܿ᩸;->computeIfAbsent(Ljava/util/Map;Ljava/lang/Object;Ljava/util/function/Function;)Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, Ljava/util/List;
+
+    sget-object v7, Ll/᩹ۤ᩸;->ۘ:Ljava/lang/Object;
+
+    invoke-interface {v6, v7}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    :cond_48
+    new-instance v6, Ll/᩹ۤ᩸;
+
+    move-object/from16 v7, p1
+
+    invoke-direct {v6, v7, v1}, Ll/᩹ۤ᩸;-><init>(Ll/ᩴܺ᩸;Ll/֨ܺ᩸;)V
+
+    new-instance v8, Ll/ۛۧ᩸;
+
+    invoke-direct {v8, v6}, Ll/ۛۧ᩸;-><init>(Ll/᩹ۤ᩸;)V
+
+    invoke-virtual {v2, v8}, Ll/۬ܽ᩸;->֫(Ll/ۨۗ᩸;)V
+
+    invoke-virtual/range {p1 .. p1}, Ll/᩺ۤ᩸;->ᩴ()Ljava/util/List;
+
+    move-result-object v7
+
+    check-cast v7, Ljava/util/ArrayList;
+
+    invoke-virtual {v7, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    invoke-virtual {v3, v6}, Ll/᩺ۙۖ;->֫(Ll/ۖۤ᩸;)V
+
+    iget-object v7, v0, Ll/᩹ۙۖ;->֫:Ll/ۤܺ᩸;
+
+    invoke-static {v7}, Ll/᩻۫ۖ;->֨(Ll/ۤܺ᩸;)Ljava/util/BitSet;
+
+    move-result-object v8
+
+    invoke-virtual/range {p2 .. p2}, Ll/֨ܺ᩸;->᩷()Ljava/util/List;
+
+    move-result-object v9
+
+    invoke-interface {v9}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v9
+
+    :goto_71
+    invoke-interface {v9}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v10
+
+    if-eqz v10, :cond_8e
+
+    invoke-interface {v9}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v10
+
+    check-cast v10, Ll/֨ܺ᩸;
+
+    sget-object v11, Ll/۫ܽ᩸;->ۗ֫:Ll/۫ܽ᩸;
+
+    invoke-virtual {v10, v11}, Ll/۬ܽ᩸;->֫(Ll/۫ܽ᩸;)Z
+
+    move-result v11
+
+    if-eqz v11, :cond_86
+
+    goto :goto_71
+
+    :cond_86
+    invoke-virtual {v10}, Ll/֨ܺ᩸;->ᩳ()Ljava/util/BitSet;
+
+    move-result-object v10
+
+    invoke-virtual {v8, v10}, Ljava/util/BitSet;->or(Ljava/util/BitSet;)V
+
+    goto :goto_71
+
+    :cond_8e
+    invoke-virtual/range {p2 .. p2}, Ll/֨ܺ᩸;->getId()I
+
+    move-result v9
+
+    invoke-virtual {v8, v9}, Ljava/util/BitSet;->clear(I)V
+
+    invoke-virtual {v7}, Ll/ۤܺ᩸;->᩸֫()Ll/֨ܺ᩸;
+
+    move-result-object v9
+
+    invoke-virtual {v9}, Ll/֨ܺ᩸;->getId()I
+
+    move-result v9
+
+    invoke-virtual {v8, v9}, Ljava/util/BitSet;->clear(I)V
+
+    invoke-virtual {v8}, Ljava/util/BitSet;->cardinality()I
+
+    move-result v9
+
+    iget-object v10, v0, Ll/᩹ۙۖ;->֨:Ll/᩸ۙۖ;
+
+    const/4 v11, 0x1
+
+    if-ne v9, v11, :cond_af
+
+    invoke-static {v7, v8}, Ll/᩻۫ۖ;->֨(Ll/ۤܺ᩸;Ljava/util/BitSet;)Ll/֨ܺ᩸;
+
+    move-result-object v8
+
+    goto/16 :goto_1bf
+
+    :cond_af
+    invoke-virtual {v7, v1}, Ll/ۤܺ᩸;->֨(Ll/֨ܺ᩸;)Ll/ۨۧ᩸;
+
+    move-result-object v9
+
+    if-eqz v9, :cond_19e
+
+    invoke-virtual {v9}, Ll/ۨۧ᩸;->ܿ()Ll/֨ܺ᩸;
+
+    move-result-object v11
+
+    invoke-virtual {v11}, Ll/֨ܺ᩸;->ܿ֫()Ljava/util/BitSet;
+
+    move-result-object v11
+
+    invoke-virtual {v8, v11}, Ljava/util/BitSet;->andNot(Ljava/util/BitSet;)V
+
+    invoke-virtual {v9}, Ll/ۨۧ᩸;->֫()Ll/֨ܺ᩸;
+
+    move-result-object v11
+
+    invoke-virtual {v11}, Ll/֨ܺ᩸;->ܿ֫()Ljava/util/BitSet;
+
+    move-result-object v11
+
+    invoke-virtual {v8, v11}, Ljava/util/BitSet;->andNot(Ljava/util/BitSet;)V
+
+    invoke-virtual {v9}, Ll/ۨۧ᩸;->֫()Ll/֨ܺ᩸;
+
+    move-result-object v9
+
+    invoke-virtual {v8}, Ljava/util/BitSet;->cardinality()I
+
+    move-result v11
+
+    const/4 v12, 0x2
+
+    if-ne v11, v12, :cond_191
+
+    invoke-virtual {v9}, Ll/֨ܺ᩸;->getId()I
+
+    move-result v11
+
+    invoke-virtual {v8, v11}, Ljava/util/BitSet;->get(I)Z
+
+    move-result v11
+
+    if-eqz v11, :cond_191
+
+    invoke-static {v7, v8}, Ll/᩻۫ۖ;->֫(Ll/ۤܺ᩸;Ljava/util/BitSet;)Ljava/util/List;
+
+    move-result-object v11
+
+    invoke-interface {v11, v9}, Ljava/util/List;->remove(Ljava/lang/Object;)Z
+
+    invoke-static {v11}, Ll/ۛۨۖ;->֫(Ljava/util/List;)Ljava/lang/Object;
+
+    move-result-object v11
+
+    check-cast v11, Ll/֨ܺ᩸;
+
+    if-eqz v11, :cond_191
+
+    invoke-virtual/range {p2 .. p2}, Ll/֨ܺ᩸;->᩷()Ljava/util/List;
+
+    move-result-object v12
+
+    invoke-interface {v12}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v12
+
+    const/4 v13, 0x0
+
+    :goto_f8
+    invoke-interface {v12}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v14
+
+    if-eqz v14, :cond_183
+
+    invoke-interface {v12}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v14
+
+    check-cast v14, Ll/֨ܺ᩸;
+
+    invoke-virtual {v14}, Ll/֨ܺ᩸;->ᩳ()Ljava/util/BitSet;
+
+    move-result-object v15
+
+    invoke-virtual {v9}, Ll/֨ܺ᩸;->getId()I
+
+    move-result v2
+
+    invoke-virtual {v15, v2}, Ljava/util/BitSet;->get(I)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_177
+
+    if-eq v14, v11, :cond_177
+
+    new-instance v2, Ljava/util/HashSet;
+
+    invoke-static {v7, v14, v14}, Ll/᩻۫ۖ;->֫(Ll/ۤܺ᩸;Ll/֨ܺ᩸;Ll/֨ܺ᩸;)Ljava/util/ArrayList;
+
+    move-result-object v15
+
+    invoke-direct {v2, v15}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
+
+    invoke-virtual {v2, v11}, Ljava/util/HashSet;->contains(Ljava/lang/Object;)Z
+
+    move-result v15
+
+    if-nez v15, :cond_177
+
+    invoke-virtual {v11}, Ll/֨ܺ᩸;->ۨ֫()Ljava/util/List;
+
+    move-result-object v15
+
+    invoke-static {v15}, Ll/۠ܶ᩸;->stream(Ljava/util/Collection;)Ll/ۖ۬᩸;
+
+    move-result-object v15
+
+    move-object/from16 p1, v11
+
+    new-instance v11, Ll/ۡۤۜ;
+
+    move-object/from16 v16, v12
+
+    const/4 v12, 0x1
+
+    invoke-direct {v11, v12, v2}, Ll/ۡۤۜ;-><init>(ILjava/lang/Object;)V
+
+    invoke-interface {v15, v11}, Ll/ۖ۬᩸;->anyMatch(Ljava/util/function/Predicate;)Z
+
+    move-result v11
+
+    if-eqz v11, :cond_13c
+
+    goto :goto_17b
+
+    :cond_13c
+    invoke-virtual {v9}, Ll/֨ܺ᩸;->ۨ֫()Ljava/util/List;
+
+    move-result-object v11
+
+    invoke-interface {v11}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v11
+
+    :cond_144
+    invoke-interface {v11}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v12
+
+    if-eqz v12, :cond_17b
+
+    invoke-interface {v11}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v12
+
+    check-cast v12, Ll/֨ܺ᩸;
+
+    invoke-virtual {v2, v12}, Ljava/util/HashSet;->contains(Ljava/lang/Object;)Z
+
+    move-result v15
+
+    if-nez v15, :cond_158
+
+    if-ne v12, v14, :cond_144
+
+    :cond_158
+    invoke-virtual {v12}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    sget-object v2, Ll/۫ܽ᩸;->ۨ֨:Ll/۫ܽ᩸;
+
+    invoke-virtual {v12, v2}, Ll/۬ܽ᩸;->֫(Ll/۫ܽ᩸;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_17b
+
+    invoke-virtual {v12}, Ll/֨ܺ᩸;->֫()Ljava/util/List;
+
+    move-result-object v2
+
+    new-instance v11, Ll/ۧܺ᩸;
+
+    sget-object v12, Ll/ۜۘ᩸;->֨֫:Ll/ۜۘ᩸;
+
+    const/4 v13, 0x0
+
+    invoke-direct {v11, v12, v13}, Ll/ۧܺ᩸;-><init>(Ll/ۜۘ᩸;I)V
+
+    check-cast v2, Ljava/util/ArrayList;
+
+    invoke-virtual {v2, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    const/4 v2, 0x1
+
+    const/4 v13, 0x1
+
+    goto :goto_17b
+
+    :cond_177
+    move-object/from16 p1, v11
+
+    move-object/from16 v16, v12
+
+    :cond_17b
+    :goto_17b
+    move-object/from16 v11, p1
+
+    move-object/from16 v2, p3
+
+    move-object/from16 v12, v16
+
+    goto/16 :goto_f8
+
+    :cond_183
+    move-object/from16 p1, v11
+
+    if-eqz v13, :cond_191
+
+    invoke-virtual {v9}, Ll/֨ܺ᩸;->getId()I
+
+    move-result v2
+
+    invoke-virtual {v8, v2}, Ljava/util/BitSet;->clear(I)V
+
+    move-object/from16 v11, p1
+
+    goto :goto_192
+
+    :cond_191
+    const/4 v11, 0x0
+
+    :goto_192
+    invoke-virtual {v8}, Ljava/util/BitSet;->isEmpty()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1a0
+
+    invoke-virtual {v7}, Ll/ۤܺ᩸;->᩸֫()Ll/֨ܺ᩸;
+
+    move-result-object v1
+
+    goto/16 :goto_323
+
+    :cond_19e
+    const/4 v2, 0x0
+
+    move-object v11, v2
+
+    :cond_1a0
+    if-nez v11, :cond_1be
+
+    invoke-virtual/range {p2 .. p2}, Ll/֨ܺ᩸;->ۙ֫()Ll/֨ܺ᩸;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ll/֨ܺ᩸;->getId()I
+
+    move-result v9
+
+    invoke-virtual {v8, v9}, Ljava/util/BitSet;->get(I)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_1b2
+
+    move-object v8, v2
+
+    goto :goto_1bf
+
+    :cond_1b2
+    invoke-virtual/range {p2 .. p2}, Ll/֨ܺ᩸;->ܿ֫()Ljava/util/BitSet;
+
+    move-result-object v2
+
+    invoke-virtual {v8, v2}, Ljava/util/BitSet;->andNot(Ljava/util/BitSet;)V
+
+    invoke-static {v7, v8}, Ll/᩻۫ۖ;->֨(Ll/ۤܺ᩸;Ljava/util/BitSet;)Ll/֨ܺ᩸;
+
+    move-result-object v8
+
+    goto :goto_1bf
+
+    :cond_1be
+    move-object v8, v11
+
+    :goto_1bf
+    if-eqz v8, :cond_1cb
+
+    invoke-virtual {v7, v8}, Ll/ۤܺ᩸;->ۡ(Ll/֨ܺ᩸;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1cb
+
+    invoke-virtual {v7}, Ll/ۤܺ᩸;->᩸֫()Ll/֨ܺ᩸;
+
+    move-result-object v8
+
+    :cond_1cb
+    invoke-virtual/range {p2 .. p2}, Ll/֨ܺ᩸;->ۙ֫()Ll/֨ܺ᩸;
+
+    move-result-object v2
+
+    if-nez v8, :cond_2b8
+
+    invoke-virtual {v7}, Ll/ۤܺ᩸;->᩸֫()Ll/֨ܺ᩸;
+
+    move-result-object v9
+
+    if-ne v2, v9, :cond_2b8
+
+    invoke-virtual {v7}, Ll/ۤܺ᩸;->᩸֫()Ll/֨ܺ᩸;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ll/֨ܺ᩸;->ۨ֫()Ljava/util/List;
+
+    move-result-object v2
+
+    invoke-interface {v2}, Ljava/util/List;->size()I
+
+    move-result v8
+
+    const/4 v9, 0x1
+
+    if-ne v8, v9, :cond_1ef
+
+    const/4 v1, 0x0
+
+    invoke-interface {v2, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/֨ܺ᩸;
+
+    goto/16 :goto_323
+
+    :cond_1ef
+    invoke-virtual {v7}, Ll/ۤܺ᩸;->ۡ()Ll/۫۠᩸;
+
+    move-result-object v9
+
+    sget-object v11, Ll/۫۠᩸;->ᩳ:Ll/۫۠᩸;
+
+    if-ne v9, v11, :cond_217
+
+    invoke-interface {v2}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v9
+
+    :cond_1fb
+    invoke-interface {v9}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v11
+
+    if-eqz v11, :cond_286
+
+    invoke-interface {v9}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v11
+
+    check-cast v11, Ll/֨ܺ᩸;
+
+    invoke-static {v11}, Ll/᩻۫ۖ;->֨(Ll/᩻ܺ᩸;)Ll/ۧܺ᩸;
+
+    move-result-object v11
+
+    if-eqz v11, :cond_323
+
+    invoke-virtual {v11}, Ll/ۧܺ᩸;->getType()Ll/ۜۘ᩸;
+
+    move-result-object v11
+
+    sget-object v12, Ll/ۜۘ᩸;->ۘ֫:Ll/ۜۘ᩸;
+
+    if-eq v11, v12, :cond_1fb
+
+    goto/16 :goto_323
+
+    :cond_217
+    new-instance v9, Ljava/util/ArrayList;
+
+    invoke-direct {v9}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-interface {v2}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v11
+
+    :goto_220
+    invoke-interface {v11}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v12
+
+    if-eqz v12, :cond_245
+
+    invoke-interface {v11}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v12
+
+    check-cast v12, Ll/֨ܺ᩸;
+
+    invoke-static {v12}, Ll/᩻۫ۖ;->֨(Ll/᩻ܺ᩸;)Ll/ۧܺ᩸;
+
+    move-result-object v12
+
+    if-eqz v12, :cond_323
+
+    invoke-virtual {v12}, Ll/ۧܺ᩸;->getType()Ll/ۜۘ᩸;
+
+    move-result-object v13
+
+    sget-object v14, Ll/ۜۘ᩸;->ۘ֫:Ll/ۜۘ᩸;
+
+    if-eq v13, v14, :cond_23c
+
+    goto/16 :goto_323
+
+    :cond_23c
+    const/4 v13, 0x0
+
+    invoke-virtual {v12, v13}, Ll/ۧܺ᩸;->۟(I)Ll/۬۠᩸;
+
+    move-result-object v12
+
+    invoke-virtual {v9, v12}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_220
+
+    :cond_245
+    const/4 v11, 0x0
+
+    invoke-virtual {v9, v11}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v11
+
+    check-cast v11, Ll/۬۠᩸;
+
+    invoke-virtual {v11}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    instance-of v12, v11, Ll/ۚ۠᩸;
+
+    if-eqz v12, :cond_272
+
+    check-cast v11, Ll/ۚ۠᩸;
+
+    const/4 v12, 0x1
+
+    :goto_256
+    if-ge v12, v8, :cond_286
+
+    invoke-virtual {v9, v12}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v13
+
+    check-cast v13, Ll/۬۠᩸;
+
+    invoke-virtual {v13}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    instance-of v14, v13, Ll/ۚ۠᩸;
+
+    if-eqz v14, :cond_323
+
+    check-cast v13, Ll/ۚ۠᩸;
+
+    invoke-virtual {v13, v11}, Ll/ۚ۠᩸;->֨(Ll/ۚ۠᩸;)Z
+
+    move-result v13
+
+    if-nez v13, :cond_26f
+
+    goto/16 :goto_323
+
+    :cond_26f
+    add-int/lit8 v12, v12, 0x1
+
+    goto :goto_256
+
+    :cond_272
+    const/4 v12, 0x1
+
+    :goto_273
+    if-ge v12, v8, :cond_286
+
+    invoke-virtual {v9, v12}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v13
+
+    check-cast v13, Ll/۬۠᩸;
+
+    invoke-virtual {v13, v11}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v13
+
+    if-nez v13, :cond_283
+
+    goto/16 :goto_323
+
+    :cond_283
+    add-int/lit8 v12, v12, 0x1
+
+    goto :goto_273
+
+    :cond_286
+    invoke-interface {v2}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :goto_28a
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v9
+
+    if-eqz v9, :cond_29a
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v9
+
+    check-cast v9, Ll/֨ܺ᩸;
+
+    invoke-virtual {v3, v9}, Ll/᩺ۙۖ;->֫(Ll/֨ܺ᩸;)V
+
+    goto :goto_28a
+
+    :cond_29a
+    const/4 v1, 0x1
+
+    :goto_29b
+    if-ge v1, v8, :cond_2b0
+
+    invoke-interface {v2, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v9
+
+    check-cast v9, Ll/֨ܺ᩸;
+
+    sget-object v11, Ll/۫ܽ᩸;->ᩳ֫:Ll/۫ܽ᩸;
+
+    invoke-virtual {v9, v11}, Ll/۬ܽ᩸;->֨(Ll/۫ܽ᩸;)V
+
+    sget-object v11, Ll/۫ܽ᩸;->ۗ:Ll/۫ܽ᩸;
+
+    invoke-virtual {v9, v11}, Ll/۬ܽ᩸;->֨(Ll/۫ܽ᩸;)V
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_29b
+
+    :cond_2b0
+    const/4 v1, 0x0
+
+    invoke-interface {v2, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/֨ܺ᩸;
+
+    goto :goto_323
+
+    :cond_2b8
+    invoke-virtual/range {p3 .. p3}, Ll/۠ۘ᩸;->ۚ֫()Ll/֨ܺ᩸;
+
+    move-result-object v9
+
+    if-ne v2, v9, :cond_2d9
+
+    invoke-virtual/range {p2 .. p2}, Ll/֨ܺ᩸;->᩷()Ljava/util/List;
+
+    move-result-object v9
+
+    invoke-interface {v9, v2}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_2d9
+
+    invoke-virtual/range {p2 .. p2}, Ll/֨ܺ᩸;->ᩳ()Ljava/util/BitSet;
+
+    move-result-object v9
+
+    invoke-virtual {v2}, Ll/֨ܺ᩸;->getId()I
+
+    move-result v11
+
+    invoke-virtual {v9, v11}, Ljava/util/BitSet;->get(I)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_2d9
+
+    invoke-virtual {v3, v2}, Ll/᩺ۙۖ;->֫(Ll/֨ܺ᩸;)V
+
+    :cond_2d9
+    if-nez v8, :cond_2f6
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v8, "Failed to find \'out\' block for switch in "
+
+    invoke-direct {v2, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v8, ". Please report as an issue."
+
+    invoke-virtual {v2, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v7, v2}, Ll/᩺ۧ᩸;->۟(Ljava/lang/String;)V
+
+    invoke-virtual/range {p2 .. p2}, Ll/֨ܺ᩸;->ۙ֫()Ll/֨ܺ᩸;
+
+    move-result-object v2
+
+    goto :goto_2f7
+
+    :cond_2f6
+    move-object v2, v8
+
+    :goto_2f7
+    if-eqz v2, :cond_322
+
+    invoke-virtual {v10, v2}, Ll/᩸ۙۖ;->֨(Ll/֨ܺ᩸;)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_322
+
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    const-string v9, "Switch \'out\' block "
+
+    invoke-direct {v8, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v8, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v2, " for "
+
+    invoke-virtual {v8, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v2, " already processed. Defaulting to fallback option."
+
+    invoke-virtual {v8, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v7, v2}, Ll/᩺ۧ᩸;->۟(Ljava/lang/String;)V
+
+    invoke-virtual/range {p2 .. p2}, Ll/֨ܺ᩸;->ۙ֫()Ll/֨ܺ᩸;
+
+    move-result-object v1
+
+    goto :goto_323
+
+    :cond_322
+    move-object v1, v2
+
+    :cond_323
+    :goto_323
+    invoke-virtual {v3, v1}, Ll/᩺ۙۖ;->֫(Ll/֨ܺ᩸;)V
+
+    new-instance v2, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
+
+    if-eqz v1, :cond_3f5
+
+    invoke-virtual {v5}, Ljava/util/LinkedHashMap;->keySet()Ljava/util/Set;
+
+    move-result-object v8
+
+    invoke-static {v7}, Ll/᩻۫ۖ;->֨(Ll/ۤܺ᩸;)Ljava/util/BitSet;
+
+    move-result-object v9
+
+    invoke-interface {v8}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    move-result-object v8
+
+    :goto_339
+    invoke-interface {v8}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v11
+
+    if-eqz v11, :cond_34d
+
+    invoke-interface {v8}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v11
+
+    check-cast v11, Ll/֨ܺ᩸;
+
+    invoke-virtual {v11}, Ll/֨ܺ᩸;->getId()I
+
+    move-result v11
+
+    invoke-virtual {v9, v11}, Ljava/util/BitSet;->set(I)V
+
+    goto :goto_339
+
+    :cond_34d
+    invoke-virtual {v1}, Ll/֨ܺ᩸;->ܶ֫()I
+
+    move-result v8
+
+    invoke-virtual {v9, v8}, Ljava/util/BitSet;->clear(I)V
+
+    invoke-virtual {v6}, Ll/᩹ۤ᩸;->᩷()Ll/֨ܺ᩸;
+
+    move-result-object v8
+
+    invoke-virtual {v8}, Ll/֨ܺ᩸;->۬֫()Ljava/util/List;
+
+    move-result-object v8
+
+    invoke-interface {v8}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v8
+
+    :cond_360
+    :goto_360
+    invoke-interface {v8}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v11
+
+    if-eqz v11, :cond_39e
+
+    invoke-interface {v8}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v11
+
+    check-cast v11, Ll/֨ܺ᩸;
+
+    invoke-virtual {v11}, Ll/֨ܺ᩸;->ᩳ()Ljava/util/BitSet;
+
+    move-result-object v12
+
+    invoke-virtual {v12, v9}, Ljava/util/BitSet;->intersects(Ljava/util/BitSet;)Z
+
+    move-result v13
+
+    if-eqz v13, :cond_360
+
+    new-instance v13, Ljava/util/BitSet;
+
+    invoke-virtual {v7}, Ll/ۤܺ᩸;->ܿ֫()Ljava/util/List;
+
+    move-result-object v14
+
+    invoke-interface {v14}, Ljava/util/List;->size()I
+
+    move-result v14
+
+    invoke-direct {v13, v14}, Ljava/util/BitSet;-><init>(I)V
+
+    invoke-virtual {v12}, Ljava/util/BitSet;->isEmpty()Z
+
+    move-result v14
+
+    if-nez v14, :cond_38c
+
+    invoke-virtual {v13, v12}, Ljava/util/BitSet;->or(Ljava/util/BitSet;)V
+
+    :cond_38c
+    invoke-virtual {v1}, Ll/֨ܺ᩸;->ܶ֫()I
+
+    move-result v12
+
+    invoke-virtual {v13, v12}, Ljava/util/BitSet;->clear(I)V
+
+    invoke-virtual {v13, v9}, Ljava/util/BitSet;->and(Ljava/util/BitSet;)V
+
+    invoke-static {v7, v13}, Ll/᩻۫ۖ;->֨(Ll/ۤܺ᩸;Ljava/util/BitSet;)Ll/֨ܺ᩸;
+
+    move-result-object v12
+
+    invoke-interface {v2, v11, v12}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_360
+
+    :cond_39e
+    invoke-interface {v2}, Ljava/util/Map;->isEmpty()Z
+
+    move-result v8
+
+    if-nez v8, :cond_3f5
+
+    invoke-static {v5, v2}, Ll/᩹ۙۖ;->֫(Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_3f5
+
+    new-instance v8, Ljava/util/ArrayList;
+
+    invoke-interface {v5}, Ljava/util/Map;->size()I
+
+    move-result v9
+
+    invoke-direct {v8, v9}, Ljava/util/ArrayList;-><init>(I)V
+
+    invoke-virtual {v5}, Ljava/util/LinkedHashMap;->keySet()Ljava/util/Set;
+
+    move-result-object v9
+
+    invoke-virtual {v8, v9}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    new-instance v9, Ll/ۜۙۖ;
+
+    invoke-direct {v9, v2}, Ll/ۜۙۖ;-><init>(Ljava/util/LinkedHashMap;)V
+
+    invoke-static {v8, v9}, Ll/ܶܿ᩸;->sort(Ljava/util/List;Ljava/util/Comparator;)V
+
+    new-instance v9, Ljava/util/LinkedHashMap;
+
+    invoke-interface {v5}, Ljava/util/Map;->size()I
+
+    move-result v11
+
+    invoke-direct {v9, v11}, Ljava/util/LinkedHashMap;-><init>(I)V
+
+    invoke-virtual {v8}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v8
+
+    :goto_3cf
+    invoke-interface {v8}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v11
+
+    if-eqz v11, :cond_3e5
+
+    invoke-interface {v8}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v11
+
+    check-cast v11, Ll/֨ܺ᩸;
+
+    invoke-virtual {v5, v11}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v12
+
+    check-cast v12, Ljava/util/List;
+
+    invoke-interface {v9, v11, v12}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_3cf
+
+    :cond_3e5
+    invoke-static {v9, v2}, Ll/᩹ۙۖ;->֫(Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_3f4
+
+    const-string v8, "Can\'t fix incorrect switch cases order, some code will duplicate"
+
+    invoke-virtual {v7, v8}, Ll/᩺ۧ᩸;->۟(Ljava/lang/String;)V
+
+    invoke-virtual {v2}, Ljava/util/LinkedHashMap;->clear()V
+
+    goto :goto_3f5
+
+    :cond_3f4
+    move-object v5, v9
+
+    :cond_3f5
+    :goto_3f5
+    invoke-interface {v5}, Ljava/util/Map;->entrySet()Ljava/util/Set;
+
+    move-result-object v5
+
+    invoke-interface {v5}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object v5
+
+    :goto_3fd
+    invoke-interface {v5}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v8
+
+    if-eqz v8, :cond_443
+
+    invoke-interface {v5}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v8
+
+    check-cast v8, Ljava/util/Map$Entry;
+
+    invoke-interface {v8}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v9
+
+    check-cast v9, Ljava/util/List;
+
+    invoke-interface {v8}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v8
+
+    check-cast v8, Ll/֨ܺ᩸;
+
+    invoke-virtual {v3, v8}, Ll/᩺ۙۖ;->֨(Ll/֨ܺ᩸;)Z
+
+    move-result v11
+
+    if-eqz v11, :cond_425
+
+    new-instance v8, Ll/᩺ۤ᩸;
+
+    invoke-virtual/range {p4 .. p4}, Ll/᩺ۙۖ;->ۡ()Ll/ᩴܺ᩸;
+
+    move-result-object v11
+
+    invoke-direct {v8, v11}, Ll/᩺ۤ᩸;-><init>(Ll/ᩴܺ᩸;)V
+
+    goto :goto_43f
+
+    :cond_425
+    invoke-virtual {v2, v8}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v11
+
+    check-cast v11, Ll/֨ܺ᩸;
+
+    invoke-virtual {v3, v11}, Ll/᩺ۙۖ;->֫(Ll/֨ܺ᩸;)V
+
+    invoke-virtual {v10, v8}, Ll/᩸ۙۖ;->ۡ(Ll/֨ܺ᩸;)Ll/᩺ۤ᩸;
+
+    move-result-object v8
+
+    invoke-virtual {v3, v11}, Ll/᩺ۙۖ;->ۡ(Ll/֨ܺ᩸;)V
+
+    if-eqz v11, :cond_43f
+
+    sget-object v12, Ll/۫ܽ᩸;->ܰ֫:Ll/۫ܽ᩸;
+
+    invoke-virtual {v11, v12}, Ll/۬ܽ᩸;->֨(Ll/۫ܽ᩸;)V
+
+    invoke-virtual {v8, v12}, Ll/۬ܽ᩸;->֨(Ll/۫ܽ᩸;)V
+
+    :cond_43f
+    :goto_43f
+    invoke-virtual {v6, v9, v8}, Ll/᩹ۤ᩸;->֫(Ljava/util/List;Ll/ۚܺ᩸;)V
+
+    goto :goto_3fd
+
+    :cond_443
+    if-nez v4, :cond_447
+
+    const/4 v2, 0x1
+
+    goto :goto_458
+
+    :cond_447
+    invoke-virtual {v6}, Ll/᩹ۤ᩸;->ۤ()Ljava/util/ArrayList;
+
+    move-result-object v2
+
+    invoke-static {v2}, Ll/۠ܶ᩸;->stream(Ljava/util/Collection;)Ll/ۖ۬᩸;
+
+    move-result-object v2
+
+    new-instance v4, Ll/ۚۙۖ;
+
+    invoke-direct {v4, v0, v1}, Ll/ۚۙۖ;-><init>(Ll/᩹ۙۖ;Ll/֨ܺ᩸;)V
+
+    invoke-interface {v2, v4}, Ll/ۖ۬᩸;->anyMatch(Ljava/util/function/Predicate;)Z
+
+    move-result v2
+
+    :goto_458
+    if-eqz v2, :cond_4a0
+
+    new-instance v2, Ljava/util/ArrayList;
+
+    invoke-virtual {v6}, Ll/᩹ۤ᩸;->ۤ()Ljava/util/ArrayList;
+
+    move-result-object v4
+
+    invoke-direct {v2, v4}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    invoke-virtual {v2}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :cond_467
+    :goto_467
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_4a0
+
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ll/ۛۤ᩸;
+
+    invoke-virtual {v4}, Ll/ۛۤ᩸;->֫()Ll/ۚܺ᩸;
+
+    move-result-object v5
+
+    invoke-static {v1, v5}, Ll/᩹ۙۖ;->֫(Ll/֨ܺ᩸;Ll/ۚܺ᩸;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_467
+
+    invoke-virtual {v4}, Ll/ۛۤ᩸;->֨()Ljava/util/List;
+
+    move-result-object v5
+
+    sget-object v8, Ll/᩹ۤ᩸;->ۘ:Ljava/lang/Object;
+
+    invoke-interface {v5, v8}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_48f
+
+    invoke-virtual/range {p3 .. p3}, Ll/۠ۘ᩸;->ۙۡ()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_467
+
+    :cond_48f
+    invoke-virtual {v4}, Ll/ۛۤ᩸;->֫()Ll/ۚܺ᩸;
+
+    move-result-object v5
+
+    sget-object v8, Ll/۫ܽ᩸;->֨֫:Ll/۫ܽ᩸;
+
+    invoke-static {v7, v5, v8}, Ll/ۖۨۖ;->֫(Ll/ۤܺ᩸;Ll/ۚܺ᩸;Ll/۫ܽ᩸;)V
+
+    invoke-virtual {v6}, Ll/᩹ۤ᩸;->ۤ()Ljava/util/ArrayList;
+
+    move-result-object v5
+
+    invoke-virtual {v5, v4}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+
+    goto :goto_467
+
+    :cond_4a0
+    invoke-virtual/range {p4 .. p4}, Ll/᩺ۙۖ;->۟()V
+
+    return-object v1
+.end method

@@ -1,0 +1,1773 @@
+.class public final Ll/ۜۖ۟;
+.super Ljava/lang/Object;
+.source "G6MK"
+
+
+# instance fields
+.field public final ֨:Ll/᩻ۖ۟;
+
+.field public ֫:Ljava/lang/String;
+
+.field public ۙ:Z
+
+.field public final ۟:Ll/ۜ᩸۟;
+
+.field public ۡ:Ljava/lang/Exception;
+
+.field public final ۢ:J
+
+.field public final ۨ:Ll/ۚۖ۟;
+
+.field public final ۫:Ll/ۧ᩸۟;
+
+.field public final ܶ:Landroid/os/Handler;
+
+.field public ܿ:Z
+
+.field public ᩵:J
+
+
+# direct methods
+.method public constructor <init>(Ll/ۧ᩸۟;Ll/ۜ᩸۟;)V
+    .registers 6
+
+    new-instance v0, Ll/᩻ۖ۟;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v1, Landroid/os/Handler;
+
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    iput-object v1, p0, Ll/ۜۖ۟;->ܶ:Landroid/os/Handler;
+
+    new-instance v1, Ll/ۚۖ۟;
+
+    invoke-direct {v1, p0}, Ll/ۚۖ۟;-><init>(Ll/ۜۖ۟;)V
+
+    iput-object v1, p0, Ll/ۜۖ۟;->ۨ:Ll/ۚۖ۟;
+
+    const-wide/16 v1, -0x1
+
+    iput-wide v1, p0, Ll/ۜۖ۟;->᩵:J
+
+    iput-object p1, p0, Ll/ۜۖ۟;->۫:Ll/ۧ᩸۟;
+
+    iput-object p2, p0, Ll/ۜۖ۟;->۟:Ll/ۜ᩸۟;
+
+    iput-object v0, p0, Ll/ۜۖ۟;->֨:Ll/᩻ۖ۟;
+
+    const-wide/16 p1, 0x4e20
+
+    iput-wide p1, p0, Ll/ۜۖ۟;->ۢ:J
+
+    return-void
+.end method
+
+.method public static ֨(Ll/ۜۖ۟;Ljava/lang/String;)V
+    .registers 5
+
+    iget-object v0, p0, Ll/ۜۖ۟;->ܶ:Landroid/os/Handler;
+
+    :try_start_2
+    iget-object v1, p0, Ll/ۜۖ۟;->۟:Ll/ۜ᩸۟;
+
+    iget-object v2, v1, Ll/ۜ᩸۟;->᩹:Ljava/lang/Object;
+
+    check-cast v2, Ll/ۜܳ᩻;
+
+    iget-object v1, v1, Ll/ۜ᩸۟;->ۗ:Ljava/lang/Object;
+
+    check-cast v1, Ljava/lang/String;
+
+    invoke-static {v2, v1, p1}, Ll/ۜۖ۟;->֫(Ll/ۜܳ᩻;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    new-instance v1, Ll/ۖۖ۟;
+
+    invoke-direct {v1, p0, p1}, Ll/ۖۖ۟;-><init>(Ll/ۜۖ۟;Ljava/lang/String;)V
+
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    :try_end_18
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_18} :catch_19
+
+    return-void
+
+    :catch_19
+    move-exception p1
+
+    new-instance v1, Ll/᩺ۖ۟;
+
+    invoke-direct {v1, p0, p1}, Ll/᩺ۖ۟;-><init>(Ll/ۜۖ۟;Ljava/lang/Exception;)V
+
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    return-void
+.end method
+
+.method public static ֫(Ll/ۜܳ᩻;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .registers 13
+
+    invoke-static {}, Ll/ۚ᩺ۙ;->ۡ()Ll/֨᩺ۙ;
+
+    move-result-object v0
+
+    const-string v1, "version=2.26.11 (26110366)\npackage="
+
+    invoke-virtual {v0}, Ll/֨᩺ۙ;->ܺ()V
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v3, "text-recovery-"
+
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v3
+
+    invoke-virtual {v2, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v3, "-"
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-static {}, Ljava/util/UUID;->randomUUID()Ljava/util/UUID;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v3, ".zip"
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Ll/֨᩺ۙ;->۟(Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object v3
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, ".tmp"
+
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Ll/֨᩺ۙ;->۟(Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object v0
+
+    const/4 v2, 0x0
+
+    :try_start_46
+    new-instance v4, Ljava/util/zip/ZipOutputStream;
+
+    invoke-virtual {v0}, Ll/֨᩺ۙ;->ۙ֨()Ljava/io/BufferedOutputStream;
+
+    move-result-object v5
+
+    invoke-direct {v4, v5}, Ljava/util/zip/ZipOutputStream;-><init>(Ljava/io/OutputStream;)V
+    :try_end_4f
+    .catchall {:try_start_46 .. :try_end_4f} :catchall_17a
+
+    const/4 v5, 0x1
+
+    :try_start_50
+    invoke-virtual {v4, v5}, Ljava/util/zip/ZipOutputStream;->setLevel(I)V
+
+    const-string v5, "diagnostics.txt"
+
+    new-instance v6, Ljava/lang/StringBuilder;
+
+    invoke-direct {v6, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {}, Ll/ۗ֨ۨ;->᩻()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v6, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "\nmanufacturer="
+
+    invoke-virtual {v6, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    sget-object v1, Landroid/os/Build;->MANUFACTURER:Ljava/lang/String;
+
+    invoke-virtual {v6, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "\nmodel="
+
+    invoke-virtual {v6, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    sget-object v1, Landroid/os/Build;->MODEL:Ljava/lang/String;
+
+    invoke-virtual {v6, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "\nandroid="
+
+    invoke-virtual {v6, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    sget-object v1, Landroid/os/Build$VERSION;->RELEASE:Ljava/lang/String;
+
+    invoke-virtual {v6, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "\nsdk="
+
+    invoke-virtual {v6, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    invoke-virtual {v6, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, "\nstateName="
+
+    invoke-virtual {v6, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v6, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "\ndirectory="
+
+    invoke-virtual {v6, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v6, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, "\n"
+
+    invoke-virtual {v6, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v6, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-static {v4, v5, p2}, Ll/ۜۖ۟;->֫(Ljava/util/zip/ZipOutputStream;Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string p2, "threads.txt"
+
+    invoke-static {}, Ll/ۜۖ۟;->ۙ()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v4, p2, v1}, Ll/ۜۖ۟;->֫(Ljava/util/zip/ZipOutputStream;Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string p2, "load-timings.txt"
+
+    invoke-static {}, Ll/ᩳ᩸۟;->۟()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v4, p2, v1}, Ll/ۜۖ۟;->֫(Ljava/util/zip/ZipOutputStream;Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string p2, "logcat.txt"
+
+    invoke-static {}, Ll/ۜۖ۟;->۟()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v4, p2, v1}, Ll/ۜۖ۟;->֫(Ljava/util/zip/ZipOutputStream;Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance p2, Ljava/util/ArrayList;
+
+    invoke-direct {p2}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-interface {p0}, Ll/ۜܳ᩻;->toAbsolutePath()Ll/ۜܳ᩻;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Ll/ۜܳ᩻;->normalize()Ll/ۜܳ᩻;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Ll/ۜܳ᩻;->getParent()Ll/ۜܳ᩻;
+
+    move-result-object v1
+
+    invoke-static {v1}, Ll/᩸ܳ᩻;->newDirectoryStream(Ll/ۜܳ᩻;)Ljava/nio/file/DirectoryStream;
+
+    move-result-object v5
+    :try_end_d8
+    .catchall {:try_start_50 .. :try_end_d8} :catchall_170
+
+    :try_start_d8
+    invoke-interface {v5}, Ljava/nio/file/DirectoryStream;->iterator()Ljava/util/Iterator;
+
+    move-result-object v6
+
+    :cond_dc
+    :goto_dc
+    invoke-interface {v6}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v7
+
+    if-eqz v7, :cond_108
+
+    invoke-interface {v6}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v7
+
+    check-cast v7, Ll/ۜܳ᩻;
+
+    invoke-interface {v7}, Ll/ۜܳ᩻;->getFileName()Ll/ۜܳ᩻;
+
+    move-result-object v8
+
+    invoke-interface {v8}, Ll/ۜܳ᩻;->toString()Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-interface {p0}, Ll/ۜܳ᩻;->toAbsolutePath()Ll/ۜܳ᩻;
+
+    move-result-object v9
+
+    invoke-interface {v9}, Ll/ۜܳ᩻;->normalize()Ll/ۜܳ᩻;
+
+    move-result-object v9
+
+    invoke-interface {v7, v9}, Ll/ۜܳ᩻;->equals(Ljava/lang/Object;)Z
+
+    move-result v9
+
+    if-nez v9, :cond_104
+
+    invoke-static {v8, p1}, Ll/ۜۖ۟;->֫(Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_dc
+
+    :cond_104
+    invoke-virtual {p2, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :try_end_107
+    .catchall {:try_start_d8 .. :try_end_107} :catchall_164
+
+    goto :goto_dc
+
+    :cond_108
+    :try_start_108
+    invoke-interface {v5}, Ljava/io/Closeable;->close()V
+
+    new-instance p0, Ll/ᩴۛ᩸;
+
+    const/4 p1, 0x1
+
+    invoke-direct {p0, p1}, Ll/ᩴۛ᩸;-><init>(I)V
+
+    invoke-static {p0}, Ll/ۤܶ᩸;->comparing(Ljava/util/function/Function;)Ljava/util/Comparator;
+
+    move-result-object p0
+
+    invoke-static {p2, p0}, Ll/ܶܿ᩸;->sort(Ljava/util/List;Ljava/util/Comparator;)V
+
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string p1, "Live diagnostic copy; no session locks acquired.\nFiles may change while copying; before/after sizes and timestamps follow.\n"
+
+    invoke-direct {p0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p2}, Ljava/util/ArrayList;->isEmpty()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_12a
+
+    const-string p1, "No session files found.\n"
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :cond_12a
+    const/high16 p1, 0x10000
+
+    new-array p1, p1, [B
+
+    invoke-virtual {p2}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object p2
+
+    :goto_132
+    invoke-interface {p2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_142
+
+    invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Ll/ۜܳ᩻;
+
+    invoke-static {v4, v1, v5, p1, p0}, Ll/ۜۖ۟;->֫(Ljava/util/zip/ZipOutputStream;Ll/ۜܳ᩻;Ll/ۜܳ᩻;[BLjava/lang/StringBuilder;)V
+
+    goto :goto_132
+
+    :cond_142
+    const-string p1, "manifest.txt"
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v4, p1, p0}, Ll/ۜۖ۟;->֫(Ljava/util/zip/ZipOutputStream;Ljava/lang/String;Ljava/lang/String;)V
+    :try_end_14b
+    .catchall {:try_start_108 .. :try_end_14b} :catchall_170
+
+    :try_start_14b
+    invoke-virtual {v4}, Ljava/util/zip/ZipOutputStream;->close()V
+
+    invoke-virtual {v0, v3}, Ll/֨᩺ۙ;->֨(Ll/֨᩺ۙ;)Z
+
+    move-result p0
+    :try_end_152
+    .catchall {:try_start_14b .. :try_end_152} :catchall_17a
+
+    if-eqz p0, :cond_15c
+
+    :try_start_154
+    invoke-virtual {v3}, Ll/֨᩺ۙ;->۬֫()Ljava/lang/String;
+
+    move-result-object p0
+    :try_end_158
+    .catchall {:try_start_154 .. :try_end_158} :catchall_159
+
+    return-object p0
+
+    :catchall_159
+    move-exception p0
+
+    const/4 v2, 0x1
+
+    goto :goto_17b
+
+    :cond_15c
+    :try_start_15c
+    new-instance p0, Ljava/io/IOException;
+
+    const-string p1, "Cannot publish session diagnostics archive"
+
+    invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+    :try_end_164
+    .catchall {:try_start_15c .. :try_end_164} :catchall_17a
+
+    :catchall_164
+    move-exception p0
+
+    if-eqz v5, :cond_16f
+
+    :try_start_167
+    invoke-interface {v5}, Ljava/io/Closeable;->close()V
+    :try_end_16a
+    .catchall {:try_start_167 .. :try_end_16a} :catchall_16b
+
+    goto :goto_16f
+
+    :catchall_16b
+    move-exception p1
+
+    :try_start_16c
+    invoke-virtual {p0, p1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :cond_16f
+    :goto_16f
+    throw p0
+    :try_end_170
+    .catchall {:try_start_16c .. :try_end_170} :catchall_170
+
+    :catchall_170
+    move-exception p0
+
+    :try_start_171
+    invoke-virtual {v4}, Ljava/util/zip/ZipOutputStream;->close()V
+    :try_end_174
+    .catchall {:try_start_171 .. :try_end_174} :catchall_175
+
+    goto :goto_179
+
+    :catchall_175
+    move-exception p1
+
+    :try_start_176
+    invoke-virtual {p0, p1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_179
+    throw p0
+    :try_end_17a
+    .catchall {:try_start_176 .. :try_end_17a} :catchall_17a
+
+    :catchall_17a
+    move-exception p0
+
+    :goto_17b
+    if-nez v2, :cond_180
+
+    invoke-virtual {v0}, Ll/֨᩺ۙ;->ۧ()Z
+
+    :cond_180
+    throw p0
+.end method
+
+.method public static ֫(Ljava/util/zip/ZipOutputStream;Ljava/lang/String;Ljava/lang/String;)V
+    .registers 4
+
+    new-instance v0, Ljava/util/zip/ZipEntry;
+
+    invoke-direct {v0, p1}, Ljava/util/zip/ZipEntry;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, v0}, Ljava/util/zip/ZipOutputStream;->putNextEntry(Ljava/util/zip/ZipEntry;)V
+
+    sget-object p1, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    invoke-virtual {p2, p1}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ljava/io/OutputStream;->write([B)V
+
+    invoke-virtual {p0}, Ljava/util/zip/ZipOutputStream;->closeEntry()V
+
+    return-void
+.end method
+
+.method public static ֫(Ljava/util/zip/ZipOutputStream;Ll/ۜܳ᩻;Ll/ۜܳ᩻;[BLjava/lang/StringBuilder;)V
+    .registers 21
+
+    move-object/from16 v0, p0
+
+    move-object/from16 v1, p2
+
+    move-object/from16 v2, p3
+
+    move-object/from16 v3, p4
+
+    const-string v4, " unavailable: "
+
+    const-class v5, Ll/᩷ܳ᩻;
+
+    const-string v6, "session/"
+
+    invoke-interface/range {p1 .. p2}, Ll/ۜܳ᩻;->relativize(Ll/ۜܳ᩻;)Ll/ۜܳ᩻;
+
+    move-result-object v7
+
+    invoke-interface {v7}, Ll/ۜܳ᩻;->toString()Ljava/lang/String;
+
+    move-result-object v7
+
+    const/16 v8, 0x5c
+
+    const/16 v9, 0x2f
+
+    invoke-virtual {v7, v8, v9}, Ljava/lang/String;->replace(CC)Ljava/lang/String;
+
+    move-result-object v7
+
+    :try_start_1e
+    sget-object v8, Ll/ۖܳ᩻;->NOFOLLOW_LINKS:Ll/ۖܳ᩻;
+
+    const/4 v9, 0x1
+
+    new-array v10, v9, [Ll/ۖܳ᩻;
+
+    const/4 v11, 0x0
+
+    aput-object v8, v10, v11
+
+    invoke-static {v1, v5, v10}, Ll/᩸ܳ᩻;->readAttributes(Ll/ۜܳ᩻;Ljava/lang/Class;[Ll/ۖܳ᩻;)Ll/᩷ܳ᩻;
+
+    move-result-object v10
+    :try_end_2a
+    .catch Ljava/io/IOException; {:try_start_1e .. :try_end_2a} :catch_15c
+
+    invoke-interface {v10}, Ll/᩷ܳ᩻;->isDirectory()Z
+
+    move-result v12
+
+    if-eqz v12, :cond_81
+
+    new-instance v4, Ljava/util/ArrayList;
+
+    invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-static/range {p2 .. p2}, Ll/᩸ܳ᩻;->newDirectoryStream(Ll/ۜܳ᩻;)Ljava/nio/file/DirectoryStream;
+
+    move-result-object v1
+
+    :try_start_39
+    invoke-interface {v1}, Ljava/nio/file/DirectoryStream;->iterator()Ljava/util/Iterator;
+
+    move-result-object v5
+
+    :goto_3d
+    invoke-interface {v5}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v6
+
+    if-eqz v6, :cond_4d
+
+    invoke-interface {v5}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, Ll/ۜܳ᩻;
+
+    invoke-virtual {v4, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :try_end_4c
+    .catchall {:try_start_39 .. :try_end_4c} :catchall_73
+
+    goto :goto_3d
+
+    :cond_4d
+    invoke-interface {v1}, Ljava/io/Closeable;->close()V
+
+    new-instance v1, Ll/ᩴۛ᩸;
+
+    invoke-direct {v1, v9}, Ll/ᩴۛ᩸;-><init>(I)V
+
+    invoke-static {v1}, Ll/ۤܶ᩸;->comparing(Ljava/util/function/Function;)Ljava/util/Comparator;
+
+    move-result-object v1
+
+    invoke-static {v4, v1}, Ll/ܶܿ᩸;->sort(Ljava/util/List;Ljava/util/Comparator;)V
+
+    invoke-virtual {v4}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :goto_60
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_72
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ll/ۜܳ᩻;
+
+    move-object/from16 v5, p1
+
+    invoke-static {v0, v5, v4, v2, v3}, Ll/ۜۖ۟;->֫(Ljava/util/zip/ZipOutputStream;Ll/ۜܳ᩻;Ll/ۜܳ᩻;[BLjava/lang/StringBuilder;)V
+
+    goto :goto_60
+
+    :cond_72
+    return-void
+
+    :catchall_73
+    move-exception v0
+
+    move-object v2, v0
+
+    if-eqz v1, :cond_80
+
+    :try_start_77
+    invoke-interface {v1}, Ljava/io/Closeable;->close()V
+    :try_end_7a
+    .catchall {:try_start_77 .. :try_end_7a} :catchall_7b
+
+    goto :goto_80
+
+    :catchall_7b
+    move-exception v0
+
+    move-object v1, v0
+
+    invoke-virtual {v2, v1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :cond_80
+    :goto_80
+    throw v2
+
+    :cond_81
+    invoke-interface {v10}, Ll/᩷ܳ᩻;->isRegularFile()Z
+
+    move-result v12
+
+    if-eqz v12, :cond_153
+
+    :try_start_87
+    new-array v12, v9, [Ll/᩺ܳ᩻;
+
+    aput-object v8, v12, v11
+
+    invoke-static {v1, v12}, Ll/᩸ܳ᩻;->newInputStream(Ll/ۜܳ᩻;[Ll/᩺ܳ᩻;)Ljava/io/InputStream;
+
+    move-result-object v4
+    :try_end_8f
+    .catch Ljava/io/IOException; {:try_start_87 .. :try_end_8f} :catch_143
+
+    :try_start_8f
+    new-instance v8, Ljava/util/zip/ZipEntry;
+
+    new-instance v12, Ljava/lang/StringBuilder;
+
+    invoke-direct {v12, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v12, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v12}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-direct {v8, v6}, Ljava/util/zip/ZipEntry;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v8}, Ljava/util/zip/ZipOutputStream;->putNextEntry(Ljava/util/zip/ZipEntry;)V
+
+    invoke-interface {v10}, Ll/᩷ܳ᩻;->size()J
+
+    move-result-wide v12
+
+    :goto_a7
+    const-wide/16 v14, 0x0
+
+    cmp-long v6, v12, v14
+
+    if-lez v6, :cond_cb
+
+    array-length v6, v2
+
+    int-to-long v14, v6
+
+    invoke-static {v14, v15, v12, v13}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v14
+
+    long-to-int v6, v14
+
+    invoke-virtual {v4, v2, v11, v6}, Ljava/io/InputStream;->read([BII)I
+
+    move-result v6
+
+    if-gez v6, :cond_bb
+
+    goto :goto_cb
+
+    :cond_bb
+    if-eqz v6, :cond_c3
+
+    invoke-virtual {v0, v2, v11, v6}, Ljava/util/zip/ZipOutputStream;->write([BII)V
+
+    int-to-long v14, v6
+
+    sub-long/2addr v12, v14
+
+    goto :goto_a7
+
+    :cond_c3
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Session diagnostic read made no progress"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_cb
+    :goto_cb
+    invoke-virtual/range {p0 .. p0}, Ljava/util/zip/ZipOutputStream;->closeEntry()V
+
+    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, " sizeBefore="
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-interface {v10}, Ll/᩷ܳ᩻;->size()J
+
+    move-result-wide v6
+
+    invoke-virtual {v3, v6, v7}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v0, " copied="
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-interface {v10}, Ll/᩷ܳ᩻;->size()J
+
+    move-result-wide v6
+
+    sub-long/2addr v6, v12
+
+    invoke-virtual {v3, v6, v7}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v0, " modifiedBefore="
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-interface {v10}, Ll/᩷ܳ᩻;->lastModifiedTime()Ll/֨֫᩸;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ll/֨֫᩸;->toMillis()J
+
+    move-result-wide v6
+
+    invoke-virtual {v3, v6, v7}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    :try_end_fa
+    .catchall {:try_start_8f .. :try_end_fa} :catchall_135
+
+    if-eqz v4, :cond_ff
+
+    invoke-virtual {v4}, Ljava/io/InputStream;->close()V
+
+    :cond_ff
+    :try_start_ff
+    new-array v0, v9, [Ll/ۖܳ᩻;
+
+    sget-object v2, Ll/ۖܳ᩻;->NOFOLLOW_LINKS:Ll/ۖܳ᩻;
+
+    aput-object v2, v0, v11
+
+    invoke-static {v1, v5, v0}, Ll/᩸ܳ᩻;->readAttributes(Ll/ۜܳ᩻;Ljava/lang/Class;[Ll/ۖܳ᩻;)Ll/᩷ܳ᩻;
+
+    move-result-object v0
+
+    const-string v1, " sizeAfter="
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-interface {v0}, Ll/᩷ܳ᩻;->size()J
+
+    move-result-wide v1
+
+    invoke-virtual {v3, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v1, " modifiedAfter="
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-interface {v0}, Ll/᩷ܳ᩻;->lastModifiedTime()Ll/֨֫᩸;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ll/֨֫᩸;->toMillis()J
+
+    move-result-wide v0
+
+    invoke-virtual {v3, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    :try_end_125
+    .catch Ljava/io/IOException; {:try_start_ff .. :try_end_125} :catch_126
+
+    goto :goto_12f
+
+    :catch_126
+    move-exception v0
+
+    const-string v1, " afterCopy="
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    :goto_12f
+    const/16 v0, 0xa
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    return-void
+
+    :catchall_135
+    move-exception v0
+
+    move-object v1, v0
+
+    if-eqz v4, :cond_142
+
+    :try_start_139
+    invoke-virtual {v4}, Ljava/io/InputStream;->close()V
+    :try_end_13c
+    .catchall {:try_start_139 .. :try_end_13c} :catchall_13d
+
+    goto :goto_142
+
+    :catchall_13d
+    move-exception v0
+
+    move-object v2, v0
+
+    invoke-virtual {v1, v2}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :cond_142
+    :goto_142
+    throw v1
+
+    :catch_143
+    move-exception v0
+
+    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 v0, 0xa
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    return-void
+
+    :cond_153
+    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, " skipped: not a regular file or directory\n"
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    return-void
+
+    :catch_15c
+    move-exception v0
+
+    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 v0, 0xa
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    return-void
+.end method
+
+.method public static synthetic ֫(Ll/ۜۖ۟;)V
+    .registers 1
+
+    invoke-direct {p0}, Ll/ۜۖ۟;->ۡ()V
+
+    return-void
+.end method
+
+.method public static synthetic ֫(Ll/ۜۖ۟;Ljava/lang/Exception;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ۜۖ۟;->ۡ:Ljava/lang/Exception;
+
+    return-void
+.end method
+
+.method public static synthetic ֫(Ll/ۜۖ۟;Ljava/lang/String;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ۜۖ۟;->֫:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public static ֫(Ljava/lang/String;Ljava/lang/String;)Z
+    .registers 6
+
+    const-string v0, ".dat"
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    if-nez v1, :cond_5f
+
+    const-string v1, ".tat"
+
+    invoke-virtual {p1, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_5f
+
+    const-string v1, ".lit"
+
+    invoke-virtual {p1, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_26
+
+    goto :goto_5f
+
+    :cond_26
+    const-string v1, "-"
+
+    invoke-virtual {p1, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_5d
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_39
+
+    goto :goto_5d
+
+    :cond_39
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    add-int/lit8 v0, v0, -0x4
+
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result p1
+
+    add-int/2addr p1, v2
+
+    if-ne p1, v0, :cond_47
+
+    goto :goto_5d
+
+    :cond_47
+    :goto_47
+    if-ge p1, v0, :cond_5f
+
+    invoke-virtual {p0, p1}, Ljava/lang/String;->charAt(I)C
+
+    move-result v1
+
+    const/16 v3, 0x30
+
+    if-lt v1, v3, :cond_5d
+
+    invoke-virtual {p0, p1}, Ljava/lang/String;->charAt(I)C
+
+    move-result v1
+
+    const/16 v3, 0x39
+
+    if-le v1, v3, :cond_5a
+
+    goto :goto_5d
+
+    :cond_5a
+    add-int/lit8 p1, p1, 0x1
+
+    goto :goto_47
+
+    :cond_5d
+    :goto_5d
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_5f
+    :goto_5f
+    return v2
+.end method
+
+.method public static ۙ()Ljava/lang/String;
+    .registers 8
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    new-instance v1, Ljava/util/ArrayList;
+
+    invoke-static {}, Ljava/lang/Thread;->getAllStackTraces()Ljava/util/Map;
+
+    move-result-object v2
+
+    invoke-interface {v2}, Ljava/util/Map;->entrySet()Ljava/util/Set;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    new-instance v2, Ll/ܽۛ᩸;
+
+    const/4 v3, 0x2
+
+    invoke-direct {v2, v3}, Ll/ܽۛ᩸;-><init>(I)V
+
+    invoke-static {v2}, Ll/ۤܶ᩸;->comparing(Ljava/util/function/Function;)Ljava/util/Comparator;
+
+    move-result-object v2
+
+    invoke-static {v1, v2}, Ll/ܶܿ᩸;->sort(Ljava/util/List;Ljava/util/Comparator;)V
+
+    invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :goto_23
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_7c
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/util/Map$Entry;
+
+    invoke-interface {v2}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ljava/lang/Thread;
+
+    const/16 v4, 0x22
+
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/Thread;->getName()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v4, "\" id="
+
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/Thread;->getId()J
+
+    move-result-wide v4
+
+    invoke-virtual {v0, v4, v5}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v4, " state="
+
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/Thread;->getState()Ljava/lang/Thread$State;
+
+    move-result-object v3
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 v3, 0xa
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-interface {v2}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, [Ljava/lang/StackTraceElement;
+
+    array-length v4, v2
+
+    const/4 v5, 0x0
+
+    :goto_66
+    if-ge v5, v4, :cond_78
+
+    aget-object v6, v2, v5
+
+    const-string v7, "    at "
+
+    invoke-virtual {v0, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    add-int/lit8 v5, v5, 0x1
+
+    goto :goto_66
+
+    :cond_78
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    goto :goto_23
+
+    :cond_7c
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static ۟()Ljava/lang/String;
+    .registers 10
+
+    const/4 v0, 0x0
+
+    :try_start_1
+    new-instance v1, Ljava/lang/ProcessBuilder;
+
+    const-string v2, "logcat"
+
+    const-string v3, "-d"
+
+    const-string v4, "-t"
+
+    const-string v5, "2000"
+
+    const-string v6, "-v"
+
+    const-string v7, "threadtime"
+
+    filled-new-array/range {v2 .. v7}, [Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/lang/ProcessBuilder;-><init>([Ljava/lang/String;)V
+
+    const/4 v2, 0x1
+
+    invoke-virtual {v1, v2}, Ljava/lang/ProcessBuilder;->redirectErrorStream(Z)Ljava/lang/ProcessBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/ProcessBuilder;->start()Ljava/lang/Process;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Process;->getInputStream()Ljava/io/InputStream;
+
+    move-result-object v1
+    :try_end_23
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_23} :catch_9e
+    .catchall {:try_start_1 .. :try_end_23} :catchall_9c
+
+    :try_start_23
+    new-instance v2, Ljava/io/ByteArrayOutputStream;
+
+    invoke-direct {v2}, Ljava/io/ByteArrayOutputStream;-><init>()V
+    :try_end_28
+    .catchall {:try_start_23 .. :try_end_28} :catchall_90
+
+    const/16 v3, 0x2000
+
+    :try_start_2a
+    new-array v4, v3, [B
+
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
+    move-result-wide v5
+
+    const-wide/16 v7, 0xbb8
+
+    add-long/2addr v5, v7
+
+    :goto_33
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
+    move-result-wide v7
+
+    cmp-long v9, v7, v5
+
+    if-gez v9, :cond_63
+
+    invoke-virtual {v2}, Ljava/io/ByteArrayOutputStream;->size()I
+
+    move-result v7
+
+    const/high16 v8, 0x200000
+
+    if-ge v7, v8, :cond_63
+
+    invoke-virtual {v1}, Ljava/io/InputStream;->available()I
+
+    move-result v7
+
+    if-lez v7, :cond_59
+
+    invoke-static {v3, v7}, Ljava/lang/Math;->min(II)I
+
+    move-result v7
+
+    const/4 v8, 0x0
+
+    invoke-virtual {v1, v4, v8, v7}, Ljava/io/InputStream;->read([BII)I
+
+    move-result v7
+
+    if-gez v7, :cond_55
+
+    goto :goto_63
+
+    :cond_55
+    invoke-virtual {v2, v4, v8, v7}, Ljava/io/ByteArrayOutputStream;->write([BII)V
+    :try_end_58
+    .catchall {:try_start_2a .. :try_end_58} :catchall_86
+
+    goto :goto_33
+
+    :cond_59
+    :try_start_59
+    invoke-virtual {v0}, Ljava/lang/Process;->exitValue()I
+    :try_end_5c
+    .catch Ljava/lang/IllegalThreadStateException; {:try_start_59 .. :try_end_5c} :catch_5d
+    .catchall {:try_start_59 .. :try_end_5c} :catchall_86
+
+    goto :goto_63
+
+    :catch_5d
+    const-wide/16 v7, 0x14
+
+    :try_start_5f
+    invoke-static {v7, v8}, Ljava/lang/Thread;->sleep(J)V
+
+    goto :goto_33
+
+    :cond_63
+    :goto_63
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v4, "UTF-8"
+
+    invoke-virtual {v2, v4}, Ljava/io/ByteArrayOutputStream;->toString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v4, "\n[Log capture bounded to 2000 entries, 2 MiB and 3 seconds]\n"
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+    :try_end_7a
+    .catchall {:try_start_5f .. :try_end_7a} :catchall_86
+
+    :try_start_7a
+    invoke-virtual {v2}, Ljava/io/ByteArrayOutputStream;->close()V
+    :try_end_7d
+    .catchall {:try_start_7a .. :try_end_7d} :catchall_90
+
+    if-eqz v1, :cond_82
+
+    :try_start_7f
+    invoke-virtual {v1}, Ljava/io/InputStream;->close()V
+    :try_end_82
+    .catch Ljava/lang/Exception; {:try_start_7f .. :try_end_82} :catch_9e
+    .catchall {:try_start_7f .. :try_end_82} :catchall_9c
+
+    :cond_82
+    invoke-virtual {v0}, Ljava/lang/Process;->destroy()V
+
+    return-object v3
+
+    :catchall_86
+    move-exception v3
+
+    :try_start_87
+    invoke-virtual {v2}, Ljava/io/ByteArrayOutputStream;->close()V
+    :try_end_8a
+    .catchall {:try_start_87 .. :try_end_8a} :catchall_8b
+
+    goto :goto_8f
+
+    :catchall_8b
+    move-exception v2
+
+    :try_start_8c
+    invoke-virtual {v3, v2}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_8f
+    throw v3
+    :try_end_90
+    .catchall {:try_start_8c .. :try_end_90} :catchall_90
+
+    :catchall_90
+    move-exception v2
+
+    if-eqz v1, :cond_9b
+
+    :try_start_93
+    invoke-virtual {v1}, Ljava/io/InputStream;->close()V
+    :try_end_96
+    .catchall {:try_start_93 .. :try_end_96} :catchall_97
+
+    goto :goto_9b
+
+    :catchall_97
+    move-exception v1
+
+    :try_start_98
+    invoke-virtual {v2, v1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :cond_9b
+    :goto_9b
+    throw v2
+    :try_end_9c
+    .catch Ljava/lang/Exception; {:try_start_98 .. :try_end_9c} :catch_9e
+    .catchall {:try_start_98 .. :try_end_9c} :catchall_9c
+
+    :catchall_9c
+    move-exception v1
+
+    goto :goto_c6
+
+    :catch_9e
+    move-exception v1
+
+    :try_start_9f
+    instance-of v2, v1, Ljava/lang/InterruptedException;
+
+    if-eqz v2, :cond_aa
+
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/lang/Thread;->interrupt()V
+
+    :cond_aa
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v3, "Logcat unavailable: "
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, "\n"
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+    :try_end_c0
+    .catchall {:try_start_9f .. :try_end_c0} :catchall_9c
+
+    if-eqz v0, :cond_c5
+
+    invoke-virtual {v0}, Ljava/lang/Process;->destroy()V
+
+    :cond_c5
+    return-object v1
+
+    :goto_c6
+    if-eqz v0, :cond_cb
+
+    invoke-virtual {v0}, Ljava/lang/Process;->destroy()V
+
+    :cond_cb
+    throw v1
+.end method
+
+.method private ۡ()V
+    .registers 9
+
+    iget-boolean v0, p0, Ll/ۜۖ۟;->ܿ:Z
+
+    if-eqz v0, :cond_5
+
+    return-void
+
+    :cond_5
+    iget-object v0, p0, Ll/ۜۖ۟;->۫:Ll/ۧ᩸۟;
+
+    iget-object v1, v0, Ll/ۧ᩸۟;->֫:Ll/۠᩸۟;
+
+    invoke-static {v1}, Ll/۠᩸۟;->᩵(Ll/۠᩸۟;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_e9
+
+    invoke-static {v1}, Ll/۠᩸۟;->۟(Ll/۠᩸۟;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_e9
+
+    invoke-static {v1}, Ll/۠᩸۟;->ܶ(Ll/۠᩸۟;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_e9
+
+    invoke-static {v1}, Ll/۠᩸۟;->ܿ(Ll/۠᩸۟;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_e9
+
+    invoke-static {v1}, Ll/۠᩸۟;->ۙ(Ll/۠᩸۟;)Ll/ܽ᩹۟;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ll/ۨܶ֫;->getActivity()Ll/᩸ܶ֫;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_e9
+
+    invoke-static {v1}, Ll/۠᩸۟;->ۙ(Ll/۠᩸۟;)Ll/ܽ᩹۟;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ll/ۨܶ֫;->requireActivity()Ll/᩸ܶ֫;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Landroid/app/Activity;->isFinishing()Z
+
+    move-result v2
+
+    if-nez v2, :cond_e9
+
+    invoke-static {v1}, Ll/۠᩸۟;->ۙ(Ll/۠᩸۟;)Ll/ܽ᩹۟;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ll/ۨܶ֫;->requireActivity()Ll/᩸ܶ֫;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/app/Activity;->isDestroyed()Z
+
+    move-result v1
+
+    if-nez v1, :cond_e9
+
+    iget-object v1, v0, Ll/ۧ᩸۟;->֫:Ll/۠᩸۟;
+
+    invoke-static {v1}, Ll/۠᩸۟;->ۙ(Ll/۠᩸۟;)Ll/ܽ᩹۟;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ll/ۨܶ֫;->isResumed()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_db
+
+    invoke-static {v1}, Ll/۠᩸۟;->ۙ(Ll/۠᩸۟;)Ll/ܽ᩹۟;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ll/ۨܶ֫;->isVisible()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_db
+
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
+    move-result-wide v1
+
+    iget-wide v3, p0, Ll/ۜۖ۟;->᩵:J
+
+    const-wide/16 v5, 0x0
+
+    cmp-long v7, v3, v5
+
+    if-gez v7, :cond_6b
+
+    iput-wide v1, p0, Ll/ۜۖ۟;->᩵:J
+
+    :cond_6b
+    iget-object v3, p0, Ll/ۜۖ۟;->֫:Ljava/lang/String;
+
+    if-nez v3, :cond_b3
+
+    iget-object v3, p0, Ll/ۜۖ۟;->ۡ:Ljava/lang/Exception;
+
+    if-eqz v3, :cond_74
+
+    goto :goto_b3
+
+    :cond_74
+    iget-boolean v3, p0, Ll/ۜۖ۟;->ۙ:Z
+
+    if-nez v3, :cond_df
+
+    iget-wide v3, p0, Ll/ۜۖ۟;->᩵:J
+
+    sub-long v3, v1, v3
+
+    iget-wide v5, p0, Ll/ۜۖ۟;->ۢ:J
+
+    cmp-long v7, v3, v5
+
+    if-ltz v7, :cond_df
+
+    const/4 v3, 0x1
+
+    iput-boolean v3, p0, Ll/ۜۖ۟;->ۙ:Z
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    const-string v4, "foregroundWaitMs="
+
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-wide v4, p0, Ll/ۜۖ۟;->᩵:J
+
+    sub-long/2addr v1, v4
+
+    invoke-virtual {v3, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v1, "\n"
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v0, v0, Ll/ۧ᩸۟;->֫:Ll/۠᩸۟;
+
+    invoke-static {v0}, Ll/۠᩸۟;->۫(Ll/۠᩸۟;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    :try_start_a4
+    iget-object v1, p0, Ll/ۜۖ۟;->֨:Ll/᩻ۖ۟;
+
+    new-instance v2, Ll/᩸ۖ۟;
+
+    invoke-direct {v2, p0, v0}, Ll/᩸ۖ۟;-><init>(Ll/ۜۖ۟;Ljava/lang/String;)V
+
+    invoke-virtual {v1, v2}, Ll/᩻ۖ۟;->execute(Ljava/lang/Runnable;)V
+    :try_end_ae
+    .catch Ljava/lang/RuntimeException; {:try_start_a4 .. :try_end_ae} :catch_af
+
+    goto :goto_df
+
+    :catch_af
+    move-exception v0
+
+    iput-object v0, p0, Ll/ۜۖ۟;->ۡ:Ljava/lang/Exception;
+
+    goto :goto_df
+
+    :cond_b3
+    :goto_b3
+    invoke-virtual {p0}, Ll/ۜۖ۟;->֨()V
+
+    iget-object v1, p0, Ll/ۜۖ۟;->֫:Ljava/lang/String;
+
+    if-eqz v1, :cond_cd
+
+    iget-object v0, v0, Ll/ۧ᩸۟;->֫:Ll/۠᩸۟;
+
+    invoke-virtual {v0}, Ll/۠᩸۟;->֨()V
+
+    invoke-static {v0}, Ll/۠᩸۟;->ۙ(Ll/۠᩸۟;)Ll/ܽ᩹۟;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ll/ۨܶ֫;->requireActivity()Ll/᩸ܶ֫;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ᩴۚ۟;
+
+    invoke-static {v0, v1}, Lbin/mt/plus/Main;->֫(Landroid/app/Activity;Ljava/lang/String;)V
+
+    return-void
+
+    :cond_cd
+    iget-object v1, p0, Ll/ۜۖ۟;->ۡ:Ljava/lang/Exception;
+
+    iget-object v0, v0, Ll/ۧ᩸۟;->֫:Ll/۠᩸۟;
+
+    invoke-static {v0}, Ll/۠᩸۟;->ۙ(Ll/۠᩸۟;)Ll/ܽ᩹۟;
+
+    move-result-object v0
+
+    iget-object v0, v0, Ll/ᩳ֡۟;->ۘ:Ll/۠᩹۟;
+
+    invoke-virtual {v0, v1}, Ll/۠᩹۟;->֫(Ljava/lang/Throwable;)V
+
+    return-void
+
+    :cond_db
+    const-wide/16 v0, -0x1
+
+    iput-wide v0, p0, Ll/ۜۖ۟;->᩵:J
+
+    :cond_df
+    :goto_df
+    iget-object v0, p0, Ll/ۜۖ۟;->ۨ:Ll/ۚۖ۟;
+
+    const-wide/16 v1, 0x3e8
+
+    iget-object v3, p0, Ll/ۜۖ۟;->ܶ:Landroid/os/Handler;
+
+    invoke-virtual {v3, v0, v1, v2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    return-void
+
+    :cond_e9
+    invoke-virtual {p0}, Ll/ۜۖ۟;->֨()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨()V
+    .registers 3
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ۜۖ۟;->ܿ:Z
+
+    iget-object v0, p0, Ll/ۜۖ۟;->ܶ:Landroid/os/Handler;
+
+    iget-object v1, p0, Ll/ۜۖ۟;->ۨ:Ll/ۚۖ۟;
+
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+
+    return-void
+.end method
+
+.method public final ֫()V
+    .registers 1
+
+    invoke-direct {p0}, Ll/ۜۖ۟;->ۡ()V
+
+    return-void
+.end method

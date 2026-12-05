@@ -1,0 +1,22 @@
+.class public abstract Ll/ۢ᩷ܰ;
+.super Ll/֡᩷ܰ;
+.source "X1WO"
+
+
+# virtual methods
+.method public abstract ֫(Ljava/lang/Object;F)V
+.end method
+
+.method public final ֫(Ljava/lang/Object;Ljava/lang/Object;)V
+    .registers 3
+
+    check-cast p2, Ljava/lang/Float;
+
+    invoke-virtual {p2}, Ljava/lang/Float;->floatValue()F
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Ll/ۢ᩷ܰ;->֫(Ljava/lang/Object;F)V
+
+    return-void
+.end method

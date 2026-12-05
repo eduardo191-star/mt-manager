@@ -39,6 +39,7 @@ import com.google.common.collect.Lists;
 import com.google.common.collect.Maps;
 import com.android.tools.smali.dexlib2.util.SyntheticAccessorResolver;
 import com.android.tools.smali.util.ConsoleUtil;
+import com.android.tools.smali.util.MtStringDecoding;
 import com.android.tools.smali.util.StringWrapper;
 import com.android.tools.smali.util.jcommander.ExtendedParameter;
 import com.android.tools.smali.util.jcommander.ExtendedParameters;
@@ -135,6 +136,10 @@ public class DisassembleCommand extends DexInputCommand {
     @Parameter(names = "--allow-odex-opcodes",
             description = "Allows odex opcodes to be disassembled, even if the result won't be able to be reassembled.")
     private boolean allowOdex = false;
+
+    @Parameter(names = {"--decode-invisible-strings", "--dec-inv"},
+            description = "Decodes strings protected with invisible (zero width) characters.")
+    private boolean decodeInvisibleStrings = false;
 
     @Parameter(names = "--classes",
             description = "A comma separated list of classes. Only disassemble these classes")
@@ -253,6 +258,7 @@ public class DisassembleCommand extends DexInputCommand {
         options.accessorComments = accessorComments;
         options.implicitReferences = implicitReferences;
         options.normalizeVirtualMethods = normalizeVirtualMethods;
+        MtStringDecoding.setEnabled(decodeInvisibleStrings);
 
         options.registerInfo = 0;
 

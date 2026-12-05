@@ -1,0 +1,25 @@
+.class public final Ll/ۤ᩷֨;
+.super Ljava/lang/Object;
+.source "Q69A"
+
+
+# instance fields
+.field public ֨:F
+
+.field public ֫:Ljava/lang/Object;
+
+.field public ۙ:F
+
+.field public ۟:Z
+
+.field public ۡ:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

@@ -1,0 +1,41 @@
+.class public Lcom/alipay/sdk/m/g/l;
+.super Ljava/lang/Object;
+.source "N673"
+
+# interfaces
+.implements Lcom/alipay/sdk/m/g/i;
+.implements Lcom/alipay/sdk/m/g/j;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 2
+
+    return-object p1
+.end method
+
+.method public a(Ljava/lang/Object;Ljava/lang/reflect/Type;)Ljava/lang/Object;
+    .registers 3
+
+    return-object p1
+.end method
+
+.method public a(Ljava/lang/Class;)Z
+    .registers 2
+
+    invoke-static {p1}, Lcom/alipay/sdk/m/h/a;->a(Ljava/lang/Class;)Z
+
+    move-result p1
+
+    return p1
+.end method

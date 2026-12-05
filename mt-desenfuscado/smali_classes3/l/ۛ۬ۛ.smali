@@ -1,0 +1,134 @@
+.class public final synthetic Ll/ۛ۬ۛ;
+.super Ljava/lang/Object;
+.source "K7QT"
+
+# interfaces
+.implements Ljava/util/function/Consumer;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/ᩴ۬ۛ;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/ᩴ۬ۛ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۛ۬ۛ;->᩹:Ll/ᩴ۬ۛ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;)V
+    .registers 10
+
+    check-cast p1, Ljava/lang/String;
+
+    iget-object v0, p0, Ll/ۛ۬ۛ;->᩹:Ll/ᩴ۬ۛ;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/16 v1, 0x3d
+
+    invoke-virtual {p1, v1}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v1
+
+    const/4 v2, 0x0
+
+    invoke-virtual {p1, v2, v1}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v3
+
+    new-instance v4, Ljava/util/ArrayList;
+
+    invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
+
+    add-int/lit8 v1, v1, 0x1
+
+    invoke-virtual {p1, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    sget-object v1, Ljava/io/File;->pathSeparator:Ljava/lang/String;
+
+    invoke-virtual {p1, v1}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object p1
+
+    array-length v1, p1
+
+    const/4 v5, 0x0
+
+    :goto_25
+    if-ge v5, v1, :cond_42
+
+    aget-object v6, p1, v5
+
+    :try_start_29
+    new-array v7, v2, [Ljava/lang/String;
+
+    invoke-static {v6, v7}, Ll/᩹ܳ᩻;->get(Ljava/lang/String;[Ljava/lang/String;)Ll/ۜܳ᩻;
+
+    move-result-object v7
+
+    invoke-virtual {v4, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :try_end_32
+    .catch Ljava/nio/file/InvalidPathException; {:try_start_29 .. :try_end_32} :catch_35
+
+    add-int/lit8 v5, v5, 0x1
+
+    goto :goto_25
+
+    :catch_35
+    move-exception p1
+
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    const-string v1, "invalid path: "
+
+    invoke-static {v1, v6}, Ll/ۢۖ۟;->֫(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw v0
+
+    :cond_42
+    :try_start_42
+    invoke-virtual {v0, v4, v3}, Ll/ᩴ۬ۛ;->֫(Ljava/lang/Iterable;Ljava/lang/String;)V
+    :try_end_45
+    .catch Ljava/io/IOException; {:try_start_42 .. :try_end_45} :catch_46
+
+    return-void
+
+    :catch_46
+    move-exception p1
+
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    const-string v1, "cannot set path for module "
+
+    invoke-static {v1, v3}, Ll/ۢۖ۟;->֫(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw v0
+.end method
+
+.method public synthetic andThen(Ljava/util/function/Consumer;)Ljava/util/function/Consumer;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/᩺ۨ᩸;->$default$andThen(Ljava/util/function/Consumer;Ljava/util/function/Consumer;)Ljava/util/function/Consumer;
+
+    move-result-object p1
+
+    return-object p1
+.end method

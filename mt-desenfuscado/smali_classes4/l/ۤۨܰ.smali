@@ -1,0 +1,29 @@
+.class public Ll/ۤۨܰ;
+.super Ll/֫᩸ܰ;
+.source "J9F5"
+
+
+# virtual methods
+.method public ֨(Ll/ᩳ᩻ܰ;)V
+    .registers 2
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final ֫(Ll/ᩳ᩻ܰ;)V
+    .registers 3
+
+    iput-object p1, p0, Ll/֫᩸ܰ;->֫:Ll/ᩳ᩻ܰ;
+
+    iget-object v0, p0, Ll/֫᩸ܰ;->֨:Ll/ܳ᩻ܰ;
+
+    check-cast v0, Ll/۠ۨܰ;
+
+    invoke-virtual {v0, p1}, Ll/۠ۨܰ;->֨(Ll/ᩳ᩻ܰ;)V
+
+    invoke-virtual {p0, p1}, Ll/ۤۨܰ;->֨(Ll/ᩳ᩻ܰ;)V
+
+    return-void
+.end method

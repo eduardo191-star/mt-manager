@@ -1,0 +1,91 @@
+.class public final Ll/֡ۛܰ;
+.super Ljava/lang/Object;
+.source "N1MQ"
+
+
+# instance fields
+.field public ֨:I
+
+.field public ֫:Ll/۬ۛܰ;
+
+.field public ۟:Ll/۬ۛܰ;
+
+.field public ۡ:I
+
+
+# direct methods
+.method public constructor <init>(I)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Ll/֡ۛܰ;->֨:I
+
+    iput p1, p0, Ll/֡ۛܰ;->ۡ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫()Ll/۬ۛܰ;
+    .registers 2
+
+    iget-object v0, p0, Ll/֡ۛܰ;->֫:Ll/۬ۛܰ;
+
+    return-object v0
+.end method
+
+.method public final ֫(I)V
+    .registers 3
+
+    iget v0, p0, Ll/֡ۛܰ;->֨:I
+
+    add-int/2addr v0, p1
+
+    iput v0, p0, Ll/֡ۛܰ;->֨:I
+
+    iget v0, p0, Ll/֡ۛܰ;->ۡ:I
+
+    add-int/2addr v0, p1
+
+    iput v0, p0, Ll/֡ۛܰ;->ۡ:I
+
+    return-void
+.end method
+
+.method public final ֫(II)V
+    .registers 7
+
+    new-instance v0, Ll/۬ۛܰ;
+
+    iget v1, p0, Ll/֡ۛܰ;->֨:I
+
+    iget v2, p0, Ll/֡ۛܰ;->ۡ:I
+
+    invoke-direct {v0, v1, v2, p1, p2}, Ll/۬ۛܰ;-><init>(IIII)V
+
+    iget-object v3, p0, Ll/֡ۛܰ;->۟:Ll/۬ۛܰ;
+
+    if-eqz v3, :cond_10
+
+    iput-object v0, v3, Ll/۬ۛܰ;->ۙ:Ll/۬ۛܰ;
+
+    goto :goto_12
+
+    :cond_10
+    iput-object v0, p0, Ll/֡ۛܰ;->֫:Ll/۬ۛܰ;
+
+    :goto_12
+    iput-object v0, p0, Ll/֡ۛܰ;->۟:Ll/۬ۛܰ;
+
+    add-int/2addr v1, p1
+
+    iput v1, p0, Ll/֡ۛܰ;->֨:I
+
+    add-int/2addr v2, p2
+
+    iput v2, p0, Ll/֡ۛܰ;->ۡ:I
+
+    return-void
+.end method

@@ -1,0 +1,39 @@
+.class public final synthetic Ll/ᩴ᩻۟;
+.super Ljava/lang/Object;
+.source "J6S5"
+
+# interfaces
+.implements Ll/۫ܰۖ;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/᩻֡ۖ;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/᩻֡ۖ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ᩴ᩻۟;->᩹:Ll/᩻֡ۖ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨(Ljava/lang/Object;Ljava/lang/Throwable;)V
+    .registers 3
+
+    check-cast p1, Ljava/lang/Void;
+
+    if-eqz p2, :cond_9
+
+    iget-object p1, p0, Ll/ᩴ᩻۟;->᩹:Ll/᩻֡ۖ;
+
+    invoke-virtual {p1, p2}, Ll/᩻֡ۖ;->֫(Ljava/lang/Throwable;)V
+
+    :cond_9
+    return-void
+.end method

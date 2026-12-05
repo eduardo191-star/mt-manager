@@ -1,0 +1,532 @@
+.class public Ll/֡ۡۢ;
+.super Landroid/app/Service;
+.source "J1RW"
+
+
+# instance fields
+.field public final ۗ:Landroid/content/BroadcastReceiver;
+
+.field public ܽ:Landroid/net/wifi/WifiManager$WifiLock;
+
+.field public ᩴ:I
+
+.field public ᩶:Landroid/os/PowerManager$WakeLock;
+
+.field public final ᩹:Ll/۬ۡۢ;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Landroid/app/Service;-><init>()V
+
+    new-instance v0, Ll/۬ۡۢ;
+
+    invoke-direct {v0, p0}, Ll/۬ۡۢ;-><init>(Ll/֡ۡۢ;)V
+
+    iput-object v0, p0, Ll/֡ۡۢ;->᩹:Ll/۬ۡۢ;
+
+    new-instance v0, Ll/ۢۡۢ;
+
+    invoke-direct {v0, p0}, Ll/ۢۡۢ;-><init>(Ll/֡ۡۢ;)V
+
+    iput-object v0, p0, Ll/֡ۡۢ;->ۗ:Landroid/content/BroadcastReceiver;
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֨(Ll/֡ۡۢ;)I
+    .registers 1
+
+    iget p0, p0, Ll/֡ۡۢ;->ᩴ:I
+
+    return p0
+.end method
+
+.method private ֨()V
+    .registers 9
+
+    new-instance v0, Landroid/content/Intent;
+
+    const-class v1, Ll/ۚ֨ۢ;
+
+    invoke-direct {v0, p0, v1}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    const/high16 v1, 0x10000000
+
+    invoke-virtual {v0, v1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
+    move-result-object v0
+
+    new-instance v1, Ll/᩸ᩴ;
+
+    const-string v2, "MTerm"
+
+    invoke-direct {v1, p0, v2}, Ll/᩸ᩴ;-><init>(Landroid/content/Context;Ljava/lang/String;)V
+
+    sget-object v2, Ll/ۖ᩹᩵;->᩹֫:Ll/ۖ᩹᩵;
+
+    iget-object v2, v2, Ll/ۖ᩹᩵;->֨:Ll/᩺᩶۫;
+
+    invoke-virtual {v2}, Ll/᩺᩶۫;->֫()Landroid/graphics/Bitmap;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ll/᩸ᩴ;->֫(Landroid/graphics/Bitmap;)V
+
+    invoke-virtual {v1}, Ll/᩸ᩴ;->᩵()V
+
+    const v2, 0x7f120c16
+
+    invoke-virtual {p0, v2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ll/᩸ᩴ;->֫(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v2
+
+    iget-object v3, p0, Ll/֡ۡۢ;->᩹:Ll/۬ۡۢ;
+
+    invoke-static {v3}, Ll/۬ۡۢ;->֫(Ll/۬ۡۢ;)Ljava/util/ArrayList;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Ljava/util/ArrayList;->size()I
+
+    move-result v4
+
+    invoke-static {v3}, Ll/۬ۡۢ;->֫(Ll/۬ۡۢ;)Ljava/util/ArrayList;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Ljava/util/ArrayList;->size()I
+
+    move-result v5
+
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v5
+
+    const/4 v6, 0x1
+
+    new-array v6, v6, [Ljava/lang/Object;
+
+    const/4 v7, 0x0
+
+    aput-object v5, v6, v7
+
+    const v5, 0x7f110013
+
+    invoke-virtual {v2, v5, v4, v6}, Landroid/content/res/Resources;->getQuantityString(II[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ll/᩸ᩴ;->֫(Ljava/lang/CharSequence;)V
+
+    const/high16 v2, 0x4000000
+
+    invoke-static {p0, v7, v0, v2}, Landroid/app/PendingIntent;->getActivity(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Ll/᩸ᩴ;->֫(Landroid/app/PendingIntent;)V
+
+    invoke-virtual {v1}, Ll/᩸ᩴ;->ۡ()V
+
+    invoke-virtual {v1, v7}, Ll/᩸ᩴ;->֫(Z)V
+
+    new-instance v0, Landroid/content/Intent;
+
+    const-class v4, Ll/֡ۡۢ;
+
+    invoke-direct {v0, p0, v4}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    const-string v5, "bin.mt.term.TerminalService.ACTION_EXIT"
+
+    invoke-virtual {v0, v5}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
+
+    move-result-object v0
+
+    const v5, 0x7f12031a
+
+    invoke-virtual {p0, v5}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-static {p0, v7, v0, v2}, Landroid/app/PendingIntent;->getService(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;
+
+    move-result-object v0
+
+    const v6, 0x108001d
+
+    invoke-virtual {v1, v6, v5, v0}, Ll/᩸ᩴ;->֫(ILjava/lang/String;Landroid/app/PendingIntent;)V
+
+    iget-object v0, v3, Ll/۬ۡۢ;->۫:Ll/֡ۡۢ;
+
+    invoke-static {v0}, Ll/֡ۡۢ;->ۡ(Ll/֡ۡۢ;)Landroid/os/PowerManager$WakeLock;
+
+    move-result-object v3
+
+    const v5, 0x108002f
+
+    if-nez v3, :cond_af
+
+    invoke-static {v0}, Ll/֡ۡۢ;->۟(Ll/֡ۡۢ;)Landroid/net/wifi/WifiManager$WifiLock;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_95
+
+    goto :goto_af
+
+    :cond_95
+    new-instance v0, Landroid/content/Intent;
+
+    invoke-direct {v0, p0, v4}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    const-string v3, "bin.mt.term.TerminalService.ACTION_ACQUIRE_LOCK"
+
+    invoke-virtual {v0, v3}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
+
+    move-result-object v0
+
+    const v3, 0x7f120d40
+
+    invoke-virtual {p0, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {p0, v7, v0, v2}, Landroid/app/PendingIntent;->getService(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v5, v3, v0}, Ll/᩸ᩴ;->֫(ILjava/lang/String;Landroid/app/PendingIntent;)V
+
+    goto :goto_c8
+
+    :cond_af
+    :goto_af
+    new-instance v0, Landroid/content/Intent;
+
+    invoke-direct {v0, p0, v4}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    const-string v3, "bin.mt.term.TerminalService.ACTION_RELEASE_LOCK"
+
+    invoke-virtual {v0, v3}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
+
+    move-result-object v0
+
+    const v3, 0x7f120d41
+
+    invoke-virtual {p0, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {p0, v7, v0, v2}, Landroid/app/PendingIntent;->getService(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v5, v3, v0}, Ll/᩸ᩴ;->֫(ILjava/lang/String;Landroid/app/PendingIntent;)V
+
+    :goto_c8
+    invoke-virtual {v1}, Ll/᩸ᩴ;->֫()Landroid/app/Notification;
+
+    move-result-object v0
+
+    const/16 v1, 0x3eb
+
+    invoke-virtual {p0, v1, v0}, Landroid/app/Service;->startForeground(ILandroid/app/Notification;)V
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֫(Ll/֡ۡۢ;)Ll/۬ۡۢ;
+    .registers 1
+
+    iget-object p0, p0, Ll/֡ۡۢ;->᩹:Ll/۬ۡۢ;
+
+    return-object p0
+.end method
+
+.method public static ֫()V
+    .registers 3
+
+    invoke-static {}, Ll/ۗ֨ۨ;->ۙ()Landroid/app/Application;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/ᩳ۬֫;->֫(Landroid/content/ContextWrapper;)Ll/ᩳ۬֫;
+
+    move-result-object v0
+
+    new-instance v1, Landroid/content/Intent;
+
+    const-string v2, "bin.mt.term.TerminalService.ACTION_CLOSE_ALL_SESSIONS"
+
+    invoke-direct {v1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v1}, Ll/ᩳ۬֫;->֨(Landroid/content/Intent;)V
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֫(Ll/֡ۡۢ;I)V
+    .registers 2
+
+    iput p1, p0, Ll/֡ۡۢ;->ᩴ:I
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֫(Ll/֡ۡۢ;Landroid/net/wifi/WifiManager$WifiLock;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/֡ۡۢ;->ܽ:Landroid/net/wifi/WifiManager$WifiLock;
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֫(Ll/֡ۡۢ;Landroid/os/PowerManager$WakeLock;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/֡ۡۢ;->᩶:Landroid/os/PowerManager$WakeLock;
+
+    return-void
+.end method
+
+.method public static bridge synthetic ۙ(Ll/֡ۡۢ;)V
+    .registers 1
+
+    invoke-direct {p0}, Ll/֡ۡۢ;->֨()V
+
+    return-void
+.end method
+
+.method public static bridge synthetic ۟(Ll/֡ۡۢ;)Landroid/net/wifi/WifiManager$WifiLock;
+    .registers 1
+
+    iget-object p0, p0, Ll/֡ۡۢ;->ܽ:Landroid/net/wifi/WifiManager$WifiLock;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic ۡ(Ll/֡ۡۢ;)Landroid/os/PowerManager$WakeLock;
+    .registers 1
+
+    iget-object p0, p0, Ll/֡ۡۢ;->᩶:Landroid/os/PowerManager$WakeLock;
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final onBind(Landroid/content/Intent;)Landroid/os/IBinder;
+    .registers 2
+
+    invoke-direct {p0}, Ll/֡ۡۢ;->֨()V
+
+    iget-object p1, p0, Ll/֡ۡۢ;->᩹:Ll/۬ۡۢ;
+
+    return-object p1
+.end method
+
+.method public final onCreate()V
+    .registers 6
+
+    invoke-super {p0}, Landroid/app/Service;->onCreate()V
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x1a
+
+    if-lt v0, v1, :cond_25
+
+    const-string v0, "notification"
+
+    invoke-virtual {p0, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/app/NotificationManager;
+
+    new-instance v1, Landroid/app/NotificationChannel;
+
+    const v1, 0x7f120c16
+
+    invoke-virtual {p0, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    new-instance v2, Landroid/app/NotificationChannel;
+
+    const-string v3, "MTerm"
+
+    const/4 v4, 0x3
+
+    invoke-direct {v2, v3, v1, v4}, Landroid/app/NotificationChannel;-><init>(Ljava/lang/String;Ljava/lang/CharSequence;I)V
+
+    invoke-virtual {v0, v2}, Landroid/app/NotificationManager;->createNotificationChannel(Landroid/app/NotificationChannel;)V
+
+    :cond_25
+    invoke-direct {p0}, Ll/֡ۡۢ;->֨()V
+
+    invoke-static {p0}, Ll/ᩳ۬֫;->֫(Landroid/content/ContextWrapper;)Ll/ᩳ۬֫;
+
+    move-result-object v0
+
+    new-instance v1, Landroid/content/IntentFilter;
+
+    const-string v2, "bin.mt.term.TerminalService.ACTION_CLOSE_ALL_SESSIONS"
+
+    invoke-direct {v1, v2}, Landroid/content/IntentFilter;-><init>(Ljava/lang/String;)V
+
+    iget-object v2, p0, Ll/֡ۡۢ;->ۗ:Landroid/content/BroadcastReceiver;
+
+    invoke-virtual {v0, v2, v1}, Ll/ᩳ۬֫;->֫(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)V
+
+    return-void
+.end method
+
+.method public final onDestroy()V
+    .registers 3
+
+    invoke-super {p0}, Landroid/app/Service;->onDestroy()V
+
+    iget-object v0, p0, Ll/֡ۡۢ;->᩹:Ll/۬ۡۢ;
+
+    invoke-virtual {v0}, Ll/۬ۡۢ;->֫()V
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Ll/۬ۡۢ;->֨(Z)V
+
+    const/4 v0, 0x1
+
+    invoke-virtual {p0, v0}, Landroid/app/Service;->stopForeground(Z)V
+
+    invoke-static {p0}, Ll/ᩳ۬֫;->֫(Landroid/content/ContextWrapper;)Ll/ᩳ۬֫;
+
+    move-result-object v0
+
+    iget-object v1, p0, Ll/֡ۡۢ;->ۗ:Landroid/content/BroadcastReceiver;
+
+    invoke-virtual {v0, v1}, Ll/ᩳ۬֫;->֫(Landroid/content/BroadcastReceiver;)V
+
+    return-void
+.end method
+
+.method public final onStartCommand(Landroid/content/Intent;II)I
+    .registers 6
+
+    invoke-direct {p0}, Ll/֡ۡۢ;->֨()V
+
+    invoke-virtual {p1}, Landroid/content/Intent;->getAction()Ljava/lang/String;
+
+    move-result-object p1
+
+    if-nez p1, :cond_b
+
+    const-string p1, ""
+
+    :cond_b
+    invoke-virtual {p1}, Ljava/lang/String;->hashCode()I
+
+    move-result p2
+
+    const/4 p3, 0x2
+
+    const/4 v0, 0x0
+
+    const/4 v1, -0x1
+
+    sparse-switch p2, :sswitch_data_48
+
+    goto :goto_36
+
+    :sswitch_16
+    const-string p2, "bin.mt.term.TerminalService.ACTION_RELEASE_LOCK"
+
+    invoke-virtual {p1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_1f
+
+    goto :goto_36
+
+    :cond_1f
+    const/4 v1, 0x2
+
+    goto :goto_36
+
+    :sswitch_21
+    const-string p2, "bin.mt.term.TerminalService.ACTION_EXIT"
+
+    invoke-virtual {p1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_2a
+
+    goto :goto_36
+
+    :cond_2a
+    const/4 v1, 0x1
+
+    goto :goto_36
+
+    :sswitch_2c
+    const-string p2, "bin.mt.term.TerminalService.ACTION_ACQUIRE_LOCK"
+
+    invoke-virtual {p1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_35
+
+    goto :goto_36
+
+    :cond_35
+    const/4 v1, 0x0
+
+    :goto_36
+    iget-object p1, p0, Ll/֡ۡۢ;->᩹:Ll/۬ۡۢ;
+
+    packed-switch v1, :pswitch_data_56
+
+    goto :goto_47
+
+    :pswitch_3c
+    invoke-virtual {p1, v0}, Ll/۬ۡۢ;->֨(Z)V
+
+    goto :goto_47
+
+    :pswitch_40
+    invoke-virtual {p0}, Landroid/app/Service;->stopSelf()V
+
+    goto :goto_47
+
+    :pswitch_44
+    invoke-virtual {p1, v0}, Ll/۬ۡۢ;->֫(Z)V
+
+    :goto_47
+    return p3
+
+    :sswitch_data_48
+    .sparse-switch
+        -0x7ecad4fa -> :sswitch_2c
+        -0x76971cf0 -> :sswitch_21
+        0x19f13a75 -> :sswitch_16
+    .end sparse-switch
+
+    :pswitch_data_56
+    .packed-switch 0x0
+        :pswitch_44
+        :pswitch_40
+        :pswitch_3c
+    .end packed-switch
+.end method

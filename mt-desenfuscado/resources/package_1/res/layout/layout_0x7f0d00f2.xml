@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<FrameLayout android:layout_width="fill_parent"
+             android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android">
+  <l.ۢۧ֨ android:id="@id/id_0x7f0a0303"
+         android:paddingLeft="10.0dp"
+         android:paddingRight="10.0dp"
+         android:clipToPadding="false"
+         android:layout_width="fill_parent"
+         android:layout_height="fill_parent" />
+  <ProgressBar android:layout_gravity="center"
+               android:id="@id/id_0x7f0a04a4"
+               android:visibility="gone"
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:contentDescription="@string/string_0x7f12057b" />
+  <TextView android:textSize="14.0sp"
+            android:textColor="?android:attr/textColorSecondary"
+            android:gravity="center"
+            android:id="@id/id_0x7f0a019e"
+            android:padding="24.0dp"
+            android:visibility="gone"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:text="@string/string_0x7f1208bc" />
+  <View android:layout_gravity="top"
+        android:id="@id/id_0x7f0a051a"
+        android:background="?attr/attr_0x7f0400fd"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0dp" />
+  <View android:layout_gravity="bottom"
+        android:id="@id/id_0x7f0a0519"
+        android:background="?attr/attr_0x7f0400fd"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0dp" />
+</FrameLayout>

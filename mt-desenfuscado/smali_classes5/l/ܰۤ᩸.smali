@@ -1,0 +1,144 @@
+.class public final synthetic Ll/ܰۤ᩸;
+.super Ljava/lang/Object;
+.source "95VI"
+
+# interfaces
+.implements Ljava/util/function/BiConsumer;
+
+
+# instance fields
+.field public final synthetic ۗ:Ljava/util/HashMap;
+
+.field public final synthetic ᩹:Ll/᩸ۤ᩸;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/᩸ۤ᩸;Ljava/util/HashMap;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܰۤ᩸;->᩹:Ll/᩸ۤ᩸;
+
+    iput-object p2, p0, Ll/ܰۤ᩸;->ۗ:Ljava/util/HashMap;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;Ljava/lang/Object;)V
+    .registers 12
+
+    check-cast p1, Ll/۫۠᩸;
+
+    check-cast p2, Ll/۫۠᩸;
+
+    invoke-virtual {p2}, Ll/۫۠᩸;->۫()Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/ۛۨۖ;->֫(Ljava/util/Collection;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_f
+
+    goto :goto_59
+
+    :cond_f
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v1
+
+    iget-object v2, p0, Ll/ܰۤ᩸;->᩹:Ll/᩸ۤ᩸;
+
+    invoke-virtual {v2, p2}, Ll/᩸ۤ᩸;->֫(Ll/۫۠᩸;)Ljava/util/List;
+
+    move-result-object v2
+
+    invoke-interface {v2}, Ljava/util/List;->size()I
+
+    move-result v3
+
+    if-ne v1, v3, :cond_59
+
+    invoke-virtual {p1}, Ll/۫۠᩸;->ۢ()Ljava/lang/String;
+
+    move-result-object p1
+
+    iget-object v3, p0, Ll/ܰۤ᩸;->ۗ:Ljava/util/HashMap;
+
+    invoke-virtual {v3, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/util/Map;
+
+    new-instance v4, Ljava/util/HashMap;
+
+    invoke-direct {v4, v1}, Ljava/util/HashMap;-><init>(I)V
+
+    const/4 v5, 0x0
+
+    :goto_31
+    if-ge v5, v1, :cond_52
+
+    invoke-interface {v0, v5}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, Ll/۫۠᩸;
+
+    if-eqz p1, :cond_42
+
+    invoke-interface {p1, v6}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v7
+
+    check-cast v7, Ll/۫۠᩸;
+
+    goto :goto_43
+
+    :cond_42
+    const/4 v7, 0x0
+
+    :goto_43
+    invoke-interface {v2, v5}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v8
+
+    check-cast v8, Ll/۫۠᩸;
+
+    if-eqz v7, :cond_4c
+
+    move-object v6, v7
+
+    :cond_4c
+    invoke-virtual {v4, v8, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    add-int/lit8 v5, v5, 0x1
+
+    goto :goto_31
+
+    :cond_52
+    invoke-virtual {p2}, Ll/۫۠᩸;->ۢ()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v3, p1, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_59
+    :goto_59
+    return-void
+.end method
+
+.method public synthetic andThen(Ljava/util/function/BiConsumer;)Ljava/util/function/BiConsumer;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/᩻ۨ᩸;->$default$andThen(Ljava/util/function/BiConsumer;Ljava/util/function/BiConsumer;)Ljava/util/function/BiConsumer;
+
+    move-result-object p1
+
+    return-object p1
+.end method

@@ -1,0 +1,37 @@
+.class public final Ll/᩶ᩴ۬;
+.super Ll/᩸ۗ۬;
+.source "6BA2"
+
+
+# instance fields
+.field public final ۙ:I
+
+
+# direct methods
+.method public constructor <init>(Ll/᩹ᩴ۬;IIIJI)V
+    .registers 8
+
+    invoke-direct/range {p0 .. p6}, Ll/᩸ۗ۬;-><init>(Ll/᩹ᩴ۬;IIIJ)V
+
+    iput p7, p0, Ll/᩶ᩴ۬;->ۙ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫()I
+    .registers 2
+
+    iget v0, p0, Ll/᩶ᩴ۬;->ۙ:I
+
+    return v0
+.end method
+
+.method public final ᩻()I
+    .registers 2
+
+    const/4 v0, 0x1
+
+    return v0
+.end method

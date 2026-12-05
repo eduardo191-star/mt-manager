@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<l.ۗۨ android:gravity="center|start|top"
+      android:orientation="vertical"
+      android:id="@id/id_0x7f0a046a"
+      android:layout_width="fill_parent"
+      android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <include layout="@layout/layout_0x7f0d018c" />
+  <FrameLayout android:id="@id/id_0x7f0a011c"
+               android:layout_width="fill_parent"
+               android:layout_height="wrap_content"
+               android:minHeight="48.0dp">
+    <View android:layout_gravity="top"
+          android:id="@id/id_0x7f0a051a"
+          android:background="?attr/attr_0x7f0400fd"
+          android:visibility="gone"
+          android:layout_width="fill_parent"
+          android:layout_height="1.0dp" />
+    <l.᩻֫֫ android:id="@id/id_0x7f0a051b"
+           android:clipToPadding="false"
+           android:layout_width="fill_parent"
+           android:layout_height="wrap_content">
+      <LinearLayout android:orientation="vertical"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content">
+        <android.widget.Space android:id="@id/id_0x7f0a062f"
+                              android:visibility="gone"
+                              android:layout_width="fill_parent"
+                              android:layout_height="@dimen/dimen_0x7f070025" />
+        <TextView android:id="@android:id/message"
+                  android:paddingLeft="?attr/attr_0x7f04018a"
+                  android:paddingRight="?attr/attr_0x7f04018a"
+                  android:layout_width="fill_parent"
+                  android:layout_height="wrap_content"
+                  style="?attr/attr_0x7f040311" />
+        <android.widget.Space android:id="@id/id_0x7f0a062e"
+                              android:visibility="gone"
+                              android:layout_width="fill_parent"
+                              android:layout_height="@dimen/dimen_0x7f070025" />
+      </LinearLayout>
+    </l.᩻֫֫>
+    <View android:layout_gravity="bottom"
+          android:id="@id/id_0x7f0a0519"
+          android:background="?attr/attr_0x7f0400fd"
+          android:visibility="gone"
+          android:layout_width="fill_parent"
+          android:layout_height="1.0dp" />
+  </FrameLayout>
+  <FrameLayout android:id="@id/id_0x7f0a0139"
+               android:layout_width="fill_parent"
+               android:layout_height="wrap_content"
+               android:minHeight="48.0dp">
+    <FrameLayout android:id="@id/id_0x7f0a0129"
+                 android:layout_width="fill_parent"
+                 android:layout_height="wrap_content" />
+  </FrameLayout>
+  <include android:layout_width="fill_parent"
+           android:layout_height="wrap_content"
+           layout="@layout/layout_0x7f0d018b" />
+</l.ۗۨ>

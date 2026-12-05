@@ -1,0 +1,13 @@
+.class public Lcom/amazonaws/services/s3/model/transform/RequestPaymentConfigurationXmlFactory;
+.super Ljava/lang/Object;
+.source "RequestPaymentConfigurationXmlFactory.java"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

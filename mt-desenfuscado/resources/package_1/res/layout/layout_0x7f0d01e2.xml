@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<com.google.android.material.floatingactionbutton.FloatingActionButton android:layout_gravity="bottom|center|end"
+                      android:visibility="invisible"
+                      android:layout_width="wrap_content"
+                      android:layout_height="wrap_content"
+                      android:layout_margin="12.0dp"
+                      bin:attr_0x7f04007d="0.0dp"
+                      bin:attr_0x7f0401ba="3.0dp"
+                      bin:attr_0x7f0401f3="50.0dp"
+                      bin:attr_0x7f040345="20.0dp"
+                      bin:attr_0x7f0403d2="6.0dp"
+                      bin:attr_0x7f040458="@drawable/drawable_0x7f0801d7"
+                      style="@style/style_0x7f13016a" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:bin="http://schemas.android.com/apk/res-auto" />

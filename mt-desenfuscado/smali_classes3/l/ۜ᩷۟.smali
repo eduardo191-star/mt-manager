@@ -1,0 +1,300 @@
+.class public final Ll/ۜ᩷۟;
+.super Ljava/lang/Object;
+.source "X68P"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic ۗ:Ll/᩻֡ۖ;
+
+.field public final synthetic ۧ:I
+
+.field public final synthetic ܽ:Ll/ۧܳ۟;
+
+.field public final synthetic ᩴ:J
+
+.field public final synthetic ᩶:Ll/ܳܺ۟;
+
+.field public final synthetic ᩹:Ll/ۜᩳ۟;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۜᩳ۟;Ll/᩻֡ۖ;Ll/ۧܳ۟;Ll/ܳܺ۟;IJ)V
+    .registers 8
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۜ᩷۟;->᩹:Ll/ۜᩳ۟;
+
+    iput-object p2, p0, Ll/ۜ᩷۟;->ۗ:Ll/᩻֡ۖ;
+
+    iput-object p3, p0, Ll/ۜ᩷۟;->ܽ:Ll/ۧܳ۟;
+
+    iput-object p4, p0, Ll/ۜ᩷۟;->᩶:Ll/ܳܺ۟;
+
+    iput p5, p0, Ll/ۜ᩷۟;->ۧ:I
+
+    iput-wide p6, p0, Ll/ۜ᩷۟;->ᩴ:J
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .registers 16
+
+    move-object v1, p0
+
+    iget-object v0, v1, Ll/ۜ᩷۟;->᩹:Ll/ۜᩳ۟;
+
+    iget-object v2, v0, Ll/ۜᩳ۟;->᩷۟:Ll/۠֡ۙ;
+
+    iget-object v3, v1, Ll/ۜ᩷۟;->ۗ:Ll/᩻֡ۖ;
+
+    invoke-virtual {v3}, Ll/᩻֡ۖ;->isDone()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_e
+
+    return-void
+
+    :cond_e
+    :try_start_e
+    invoke-static {v0}, Ll/ۜᩳ۟;->ܽ(Ll/ۜᩳ۟;)Ll/ۧܳ۟;
+
+    move-result-object v4
+    :try_end_12
+    .catchall {:try_start_e .. :try_end_12} :catchall_d2
+
+    iget-object v5, v1, Ll/ۜ᩷۟;->ܽ:Ll/ۧܳ۟;
+
+    if-ne v4, v5, :cond_ca
+
+    :try_start_16
+    iget-object v4, v0, Ll/ۜᩳ۟;->ᩳ֨:Ll/ܳܺ۟;
+    :try_end_18
+    .catchall {:try_start_16 .. :try_end_18} :catchall_d2
+
+    iget-object v6, v1, Ll/ۜ᩷۟;->᩶:Ll/ܳܺ۟;
+
+    if-ne v4, v6, :cond_ca
+
+    :try_start_1c
+    invoke-interface {v5}, Ll/ܺۗ۟;->ۚ֨()I
+
+    move-result v4
+
+    iget v7, v1, Ll/ۜ᩷۟;->ۧ:I
+
+    if-ne v4, v7, :cond_ca
+
+    invoke-virtual {v0}, Landroid/view/View;->isAttachedToWindow()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_c5
+
+    iget-object v4, v0, Ll/ۜᩳ۟;->ܳ۟:Ll/᩹ۡۙ;
+
+    iget-boolean v4, v4, Ll/᩹ۡۙ;->֫ۡ:Z
+
+    if-eqz v4, :cond_c5
+
+    invoke-virtual {v2}, Ll/۠֡ۙ;->ۨ()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_c5
+
+    invoke-interface {v5}, Ljava/lang/CharSequence;->length()I
+
+    move-result v4
+
+    if-eqz v4, :cond_c5
+
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
+    move-result-wide v7
+    :try_end_40
+    .catchall {:try_start_1c .. :try_end_40} :catchall_d2
+
+    iget-wide v9, v1, Ll/ۜ᩷۟;->ᩴ:J
+
+    cmp-long v4, v7, v9
+
+    if-ltz v4, :cond_48
+
+    goto/16 :goto_c5
+
+    :cond_48
+    :try_start_48
+    invoke-virtual {v0}, Ll/ۜᩳ۟;->۫ۡ()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_b0
+
+    invoke-virtual {v6}, Ll/ܳܺ۟;->֡()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_5a
+
+    invoke-virtual {v0, v6}, Ll/ۜᩳ۟;->ۡ(Ll/ܳܺ۟;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_b0
+
+    :cond_5a
+    invoke-static {v0}, Ll/ۜᩳ۟;->֫֫(Ll/ۜᩳ۟;)Ll/᩻ᩳ۟;
+
+    move-result-object v4
+
+    if-eqz v4, :cond_66
+
+    invoke-virtual {v0, v6}, Ll/ۜᩳ۟;->ۡ(Ll/ܳܺ۟;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_b0
+
+    :cond_66
+    invoke-virtual {v0}, Ll/ۜᩳ۟;->ܰ֫()I
+
+    move-result v4
+
+    const/4 v7, 0x0
+
+    invoke-static {v7, v4}, Ljava/lang/Math;->max(II)I
+
+    move-result v4
+
+    invoke-virtual {v0}, Ll/ۜᩳ۟;->ۨ֫()I
+
+    move-result v0
+
+    const/4 v7, 0x1
+
+    invoke-static {v7, v0}, Ljava/lang/Math;->max(II)I
+
+    move-result v0
+
+    invoke-virtual {v6, v4, v0}, Ll/ܳܺ۟;->ۡ(II)J
+
+    move-result-wide v7
+
+    const-wide/16 v11, 0x0
+
+    cmp-long v13, v7, v11
+
+    if-ltz v13, :cond_b0
+
+    const/16 v13, 0x20
+
+    ushr-long v13, v7, v13
+
+    long-to-int v14, v13
+
+    long-to-int v8, v7
+
+    invoke-virtual {v2, v5, v14, v8}, Ll/۠֡ۙ;->۟(Ll/ܺۗ۟;II)V
+
+    invoke-virtual {v2, v14, v8}, Ll/۠֡ۙ;->᩵(II)Z
+
+    move-result v7
+
+    if-eqz v7, :cond_a4
+
+    move v13, v8
+
+    invoke-virtual {v6, v4, v0}, Ll/ܳܺ۟;->֨(II)J
+
+    move-result-wide v7
+
+    cmp-long v0, v7, v11
+
+    if-eqz v0, :cond_a5
+
+    const/16 v0, 0x20
+
+    ushr-long v11, v7, v0
+
+    long-to-int v0, v11
+
+    long-to-int v4, v7
+
+    invoke-virtual {v2, v5, v0, v4}, Ll/۠֡ۙ;->ۡ(Ll/ܺۗ۟;II)V
+
+    goto :goto_a5
+
+    :cond_a4
+    move v13, v8
+
+    :cond_a5
+    :goto_a5
+    invoke-virtual {v2, v14, v13}, Ll/۠֡ۙ;->ۙ(II)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_b0
+
+    const/4 v0, 0x0
+
+    invoke-virtual {v3, v0}, Ll/᩻֡ۖ;->֫(Ljava/lang/Object;)V
+
+    return-void
+
+    :cond_b0
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
+    move-result-wide v4
+
+    sub-long/2addr v9, v4
+
+    const-wide/16 v4, 0x1
+
+    invoke-static {v4, v5, v9, v10}, Ljava/lang/Math;->max(JJ)J
+
+    move-result-wide v4
+
+    const-wide/16 v6, 0xa
+
+    invoke-static {v6, v7, v4, v5}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v4
+
+    invoke-static {p0, v4, v5}, Ll/ۗ֨ۨ;->֫(Ljava/lang/Runnable;J)V
+
+    return-void
+
+    :cond_c5
+    :goto_c5
+    const/4 v0, 0x0
+
+    invoke-virtual {v3, v0}, Ll/᩻֡ۖ;->֫(Ljava/lang/Object;)V
+
+    return-void
+
+    :cond_ca
+    new-instance v0, Ljava/util/concurrent/CancellationException;
+
+    const-string v2, "Initial highlight preparation was superseded"
+
+    invoke-direct {v0, v2}, Ljava/util/concurrent/CancellationException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+    :try_end_d2
+    .catchall {:try_start_48 .. :try_end_d2} :catchall_d2
+
+    :catchall_d2
+    move-exception v0
+
+    invoke-virtual {v3, v0}, Ll/᩻֡ۖ;->֫(Ljava/lang/Throwable;)V
+
+    return-void
+.end method

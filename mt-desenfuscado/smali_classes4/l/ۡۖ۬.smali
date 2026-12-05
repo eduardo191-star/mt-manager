@@ -1,0 +1,50 @@
+.class public final Ll/ۡۖ۬;
+.super Ll/ܿۖ۬;
+.source "1BDO"
+
+
+# instance fields
+.field public final ֨:Ll/ۘܽ۬;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۘܽ۬;)V
+    .registers 3
+
+    const-string v0, "Signature"
+
+    invoke-direct {p0, v0}, Ll/ܿۖ۬;-><init>(Ljava/lang/String;)V
+
+    if-eqz p1, :cond_a
+
+    iput-object p1, p0, Ll/ۡۖ۬;->֨:Ll/ۘܽ۬;
+
+    return-void
+
+    :cond_a
+    new-instance p1, Ljava/lang/NullPointerException;
+
+    const-string v0, "signature == null"
+
+    invoke-direct {p1, v0}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+
+# virtual methods
+.method public final ֨()Ll/ۘܽ۬;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۡۖ۬;->֨:Ll/ۘܽ۬;
+
+    return-object v0
+.end method
+
+.method public final ֫()I
+    .registers 2
+
+    const/16 v0, 0x8
+
+    return v0
+.end method

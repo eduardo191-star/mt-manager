@@ -6,6 +6,16 @@ Contenido del repositorio:
 - `mt_download.py` — script que descarga la última versión desde la web oficial usando `curl_cffi`.
 - `smali/` — código smali descompilado del APK.
 - `ARSCLib/` — recursos y librería ARSC del proyecto.
+- `mt-tool/` — jar unificado (ARSCLib + smali en uno solo) que analiza, decodifica,
+  reconstruye y firma APKs, descifra la protección de caracteres invisibles de
+  MT Manager y parchea las instrucciones de las `.so` (`libmtprotect.so`) para
+  que el APK reconstruido pueda abrirse. Ver `mt-tool/README.md` y `ANALYSIS.md`.
+- `output/` — resultados sobre el APK real: proyecto decodificado (`MT2.26.11-decoded.zip`),
+  APK reconstruido y firmado (`MT2.26.11-rebuilt-signed.apk`), APK con las .so
+  parcheadas (`MT2.26.11-patched-signed.apk`) y el informe de análisis.
+- `mt-desenfuscado/` — el APK desenfuscado subido directamente al repo: proyecto
+  decodificado extraído (manifest, recursos legibles, 33.489 smali, informe de
+  protección) y el APK reconstruido y firmado. Ver `mt-desenfuscado/README.md`.
 
 ## Uso del descargador
 

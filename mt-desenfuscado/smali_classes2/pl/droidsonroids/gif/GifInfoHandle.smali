@@ -1,0 +1,1156 @@
+.class public final Lpl/droidsonroids/gif/GifInfoHandle;
+.super Ljava/lang/Object;
+.source "GifInfoHandle.java"
+
+
+# static fields
+.field public static final synthetic ֨:I
+
+
+# instance fields
+.field public volatile ֫:J
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 0
+
+    invoke-static {}, Ll/ۙۖۜ;->֫()V
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/res/AssetFileDescriptor;)V
+    .registers 7
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    :try_start_3
+    invoke-virtual {p1}, Landroid/content/res/AssetFileDescriptor;->getFileDescriptor()Ljava/io/FileDescriptor;
+
+    move-result-object v0
+
+    invoke-virtual {p1}, Landroid/content/res/AssetFileDescriptor;->getStartOffset()J
+
+    move-result-wide v1
+
+    sget v3, Landroid/os/Build$VERSION;->SDK_INT:I
+    :try_end_d
+    .catchall {:try_start_3 .. :try_end_d} :catchall_39
+
+    const/16 v4, 0x1b
+
+    if-le v3, v4, :cond_2a
+
+    :try_start_11
+    invoke-static {}, Lpl/droidsonroids/gif/GifInfoHandle;->createTempNativeFileDescriptor()I
+
+    move-result v3
+
+    invoke-static {v0, v3}, Landroid/system/Os;->dup2(Ljava/io/FileDescriptor;I)Ljava/io/FileDescriptor;
+    :try_end_18
+    .catchall {:try_start_11 .. :try_end_18} :catchall_19
+
+    goto :goto_2f
+
+    :catchall_19
+    move-exception v0
+
+    :try_start_1a
+    throw v0
+    :try_end_1b
+    .catch Ljava/lang/Exception; {:try_start_1a .. :try_end_1b} :catch_1b
+    .catchall {:try_start_1a .. :try_end_1b} :catchall_39
+
+    :catch_1b
+    move-exception v0
+
+    :try_start_1c
+    new-instance v1, Lpl/droidsonroids/gif/GifIOException;
+
+    sget-object v2, Ll/᩸᩸ۜ;->ܶ֫:Ll/᩸᩸ۜ;
+
+    iget v2, v2, Ll/᩸᩸ۜ;->ۗ:I
+
+    invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {v1, v2, v0}, Lpl/droidsonroids/gif/GifIOException;-><init>(ILjava/lang/String;)V
+
+    throw v1
+
+    :cond_2a
+    const/4 v3, 0x0
+
+    invoke-static {v0, v3}, Lpl/droidsonroids/gif/GifInfoHandle;->extractNativeFileDescriptor(Ljava/io/FileDescriptor;Z)I
+
+    move-result v3
+
+    :goto_2f
+    invoke-static {v3, v1, v2}, Lpl/droidsonroids/gif/GifInfoHandle;->openNativeFileDescriptor(IJ)J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+    :try_end_35
+    .catchall {:try_start_1c .. :try_end_35} :catchall_39
+
+    :try_start_35
+    invoke-virtual {p1}, Landroid/content/res/AssetFileDescriptor;->close()V
+    :try_end_38
+    .catch Ljava/io/IOException; {:try_start_35 .. :try_end_38} :catch_38
+
+    :catch_38
+    return-void
+
+    :catchall_39
+    move-exception v0
+
+    :try_start_3a
+    invoke-virtual {p1}, Landroid/content/res/AssetFileDescriptor;->close()V
+    :try_end_3d
+    .catch Ljava/io/IOException; {:try_start_3a .. :try_end_3d} :catch_3d
+
+    :catch_3d
+    throw v0
+.end method
+
+.method public constructor <init>(Ljava/io/InputStream;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {p1}, Lpl/droidsonroids/gif/GifInfoHandle;->openStream(Ljava/io/InputStream;)J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {p1}, Lpl/droidsonroids/gif/GifInfoHandle;->openFile(Ljava/lang/String;)J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    return-void
+.end method
+
+.method public constructor <init>([B)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {p1}, Lpl/droidsonroids/gif/GifInfoHandle;->openByteArray([B)J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    return-void
+.end method
+
+.method public static native bindSurface(JLandroid/view/Surface;[J)V
+.end method
+
+.method public static native createTempNativeFileDescriptor()I
+.end method
+
+.method public static native extractNativeFileDescriptor(Ljava/io/FileDescriptor;Z)I
+.end method
+
+.method public static native free(J)V
+.end method
+
+.method public static native getAllocationByteCount(J)J
+.end method
+
+.method public static native getComment(J)Ljava/lang/String;
+.end method
+
+.method public static native getCurrentFrameIndex(J)I
+.end method
+
+.method public static native getCurrentLoop(J)I
+.end method
+
+.method public static native getCurrentPosition(J)I
+.end method
+
+.method public static native getDuration(J)I
+.end method
+
+.method public static native getFrameDuration(JI)I
+.end method
+
+.method public static native getHeight(J)I
+.end method
+
+.method public static native getLoopCount(J)I
+.end method
+
+.method public static native getMetadataByteCount(J)J
+.end method
+
+.method public static native getNativeErrorCode(J)I
+.end method
+
+.method public static native getNumberOfFrames(J)I
+.end method
+
+.method public static native getSavedState(J)[J
+.end method
+
+.method public static native getSourceLength(J)J
+.end method
+
+.method public static native getWidth(J)I
+.end method
+
+.method public static native glTexImage2D(JII)V
+.end method
+
+.method public static native glTexSubImage2D(JII)V
+.end method
+
+.method public static native initTexImageDescriptor(J)V
+.end method
+
+.method public static native isAnimationCompleted(J)Z
+.end method
+
+.method public static native isOpaque(J)Z
+.end method
+
+.method public static native openByteArray([B)J
+.end method
+
+.method public static native openDirectByteBuffer(Ljava/nio/ByteBuffer;)J
+.end method
+
+.method public static native openFile(Ljava/lang/String;)J
+.end method
+
+.method public static native openNativeFileDescriptor(IJ)J
+.end method
+
+.method public static native openStream(Ljava/io/InputStream;)J
+.end method
+
+.method public static native postUnbindSurface(J)V
+.end method
+
+.method public static native renderFrame(JLandroid/graphics/Bitmap;)J
+.end method
+
+.method public static native reset(J)Z
+.end method
+
+.method public static native restoreRemainder(J)J
+.end method
+
+.method public static native restoreSavedState(J[JLandroid/graphics/Bitmap;)I
+.end method
+
+.method public static native saveRemainder(J)V
+.end method
+
+.method public static native seekToFrame(JILandroid/graphics/Bitmap;)V
+.end method
+
+.method public static native seekToFrameGL(JI)V
+.end method
+
+.method public static native seekToTime(JILandroid/graphics/Bitmap;)V
+.end method
+
+.method public static native setLoopCount(JC)V
+.end method
+
+.method public static native setOptions(JCZ)V
+.end method
+
+.method public static native setSpeedFactor(JF)V
+.end method
+
+.method public static native startDecoderThread(J)V
+.end method
+
+.method public static native stopDecoderThread(J)V
+.end method
+
+
+# virtual methods
+.method public final finalize()V
+    .registers 2
+
+    :try_start_0
+    invoke-virtual {p0}, Lpl/droidsonroids/gif/GifInfoHandle;->ۖ()V
+    :try_end_3
+    .catchall {:try_start_0 .. :try_end_3} :catchall_7
+
+    invoke-super {p0}, Ljava/lang/Object;->finalize()V
+
+    return-void
+
+    :catchall_7
+    move-exception v0
+
+    invoke-super {p0}, Ljava/lang/Object;->finalize()V
+
+    throw v0
+.end method
+
+.method public final declared-synchronized ֡()Z
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2}, Lpl/droidsonroids/gif/GifInfoHandle;->isAnimationCompleted(J)Z
+
+    move-result v1
+    :try_end_8
+    .catchall {:try_start_2 .. :try_end_8} :catchall_a
+
+    monitor-exit v0
+
+    return v1
+
+    :catchall_a
+    move-exception v1
+
+    :try_start_b
+    monitor-exit v0
+    :try_end_c
+    .catchall {:try_start_b .. :try_end_c} :catchall_a
+
+    throw v1
+.end method
+
+.method public final declared-synchronized ֨()I
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2}, Lpl/droidsonroids/gif/GifInfoHandle;->getCurrentFrameIndex(J)I
+
+    move-result v1
+    :try_end_8
+    .catchall {:try_start_2 .. :try_end_8} :catchall_a
+
+    monitor-exit v0
+
+    return v1
+
+    :catchall_a
+    move-exception v1
+
+    :try_start_b
+    monitor-exit v0
+    :try_end_c
+    .catchall {:try_start_b .. :try_end_c} :catchall_a
+
+    throw v1
+.end method
+
+.method public final declared-synchronized ֫([JLandroid/graphics/Bitmap;)I
+    .registers 6
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2, p1, p2}, Lpl/droidsonroids/gif/GifInfoHandle;->restoreSavedState(J[JLandroid/graphics/Bitmap;)I
+
+    move-result p1
+    :try_end_8
+    .catchall {:try_start_2 .. :try_end_8} :catchall_a
+
+    monitor-exit v0
+
+    return p1
+
+    :catchall_a
+    move-exception p1
+
+    :try_start_b
+    monitor-exit v0
+    :try_end_c
+    .catchall {:try_start_b .. :try_end_c} :catchall_a
+
+    throw p1
+.end method
+
+.method public final declared-synchronized ֫()J
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2}, Lpl/droidsonroids/gif/GifInfoHandle;->getAllocationByteCount(J)J
+
+    move-result-wide v1
+    :try_end_8
+    .catchall {:try_start_2 .. :try_end_8} :catchall_a
+
+    monitor-exit v0
+
+    return-wide v1
+
+    :catchall_a
+    move-exception v1
+
+    :try_start_b
+    monitor-exit v0
+    :try_end_c
+    .catchall {:try_start_b .. :try_end_c} :catchall_a
+
+    throw v1
+.end method
+
+.method public final declared-synchronized ֫(Landroid/graphics/Bitmap;)J
+    .registers 5
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2, p1}, Lpl/droidsonroids/gif/GifInfoHandle;->renderFrame(JLandroid/graphics/Bitmap;)J
+
+    move-result-wide v1
+    :try_end_8
+    .catchall {:try_start_2 .. :try_end_8} :catchall_a
+
+    monitor-exit v0
+
+    return-wide v1
+
+    :catchall_a
+    move-exception p1
+
+    :try_start_b
+    monitor-exit v0
+    :try_end_c
+    .catchall {:try_start_b .. :try_end_c} :catchall_a
+
+    throw p1
+.end method
+
+.method public final ֫(F)V
+    .registers 5
+
+    const/4 v0, 0x0
+
+    cmpg-float v0, p1, v0
+
+    if-lez v0, :cond_1f
+
+    invoke-static {p1}, Ljava/lang/Float;->isNaN(F)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1f
+
+    const/high16 v0, 0x30000000
+
+    cmpg-float v0, p1, v0
+
+    if-gez v0, :cond_13
+
+    const/high16 p1, 0x30000000
+
+    :cond_13
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_15
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2, p1}, Lpl/droidsonroids/gif/GifInfoHandle;->setSpeedFactor(JF)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_1c
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_1e
+    .catchall {:try_start_15 .. :try_end_1e} :catchall_1c
+
+    throw p1
+
+    :cond_1f
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "Speed factor is not positive"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֫(I)V
+    .registers 5
+
+    if-ltz p1, :cond_14
+
+    const v0, 0xffff
+
+    if-gt p1, v0, :cond_14
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_9
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    int-to-char p1, p1
+
+    invoke-static {v1, v2, p1}, Lpl/droidsonroids/gif/GifInfoHandle;->setLoopCount(JC)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_11
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_13
+    .catchall {:try_start_9 .. :try_end_13} :catchall_11
+
+    throw p1
+
+    :cond_14
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "Loop count of range <0, 65535>"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final declared-synchronized ֫(ILandroid/graphics/Bitmap;)V
+    .registers 6
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2, p1, p2}, Lpl/droidsonroids/gif/GifInfoHandle;->seekToTime(JILandroid/graphics/Bitmap;)V
+    :try_end_7
+    .catchall {:try_start_2 .. :try_end_7} :catchall_9
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_9
+    move-exception p1
+
+    :try_start_a
+    monitor-exit v0
+    :try_end_b
+    .catchall {:try_start_a .. :try_end_b} :catchall_9
+
+    throw p1
+.end method
+
+.method public final ֫(Landroid/view/Surface;[J)V
+    .registers 5
+
+    iget-wide v0, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v0, v1, p1, p2}, Lpl/droidsonroids/gif/GifInfoHandle;->bindSurface(JLandroid/view/Surface;[J)V
+
+    return-void
+.end method
+
+.method public final ֫(ZC)V
+    .registers 5
+
+    iget-wide v0, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v0, v1, p2, p1}, Lpl/droidsonroids/gif/GifInfoHandle;->setOptions(JCZ)V
+
+    return-void
+.end method
+
+.method public final declared-synchronized ۖ()V
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2}, Lpl/droidsonroids/gif/GifInfoHandle;->free(J)V
+
+    const-wide/16 v1, 0x0
+
+    iput-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+    :try_end_b
+    .catchall {:try_start_2 .. :try_end_b} :catchall_d
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_d
+    move-exception v1
+
+    :try_start_e
+    monitor-exit v0
+    :try_end_f
+    .catchall {:try_start_e .. :try_end_f} :catchall_d
+
+    throw v1
+.end method
+
+.method public final declared-synchronized ۙ()I
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2}, Lpl/droidsonroids/gif/GifInfoHandle;->getDuration(J)I
+
+    move-result v1
+    :try_end_8
+    .catchall {:try_start_2 .. :try_end_8} :catchall_a
+
+    monitor-exit v0
+
+    return v1
+
+    :catchall_a
+    move-exception v1
+
+    :try_start_b
+    monitor-exit v0
+    :try_end_c
+    .catchall {:try_start_b .. :try_end_c} :catchall_a
+
+    throw v1
+.end method
+
+.method public final declared-synchronized ۚ()J
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2}, Lpl/droidsonroids/gif/GifInfoHandle;->restoreRemainder(J)J
+
+    move-result-wide v1
+    :try_end_8
+    .catchall {:try_start_2 .. :try_end_8} :catchall_a
+
+    monitor-exit v0
+
+    return-wide v1
+
+    :catchall_a
+    move-exception v1
+
+    :try_start_b
+    monitor-exit v0
+    :try_end_c
+    .catchall {:try_start_b .. :try_end_c} :catchall_a
+
+    throw v1
+.end method
+
+.method public final declared-synchronized ۜ()V
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2}, Lpl/droidsonroids/gif/GifInfoHandle;->saveRemainder(J)V
+    :try_end_7
+    .catchall {:try_start_2 .. :try_end_7} :catchall_9
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_9
+    move-exception v1
+
+    :try_start_a
+    monitor-exit v0
+    :try_end_b
+    .catchall {:try_start_a .. :try_end_b} :catchall_9
+
+    throw v1
+.end method
+
+.method public final declared-synchronized ۟()I
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2}, Lpl/droidsonroids/gif/GifInfoHandle;->getCurrentPosition(J)I
+
+    move-result v1
+    :try_end_8
+    .catchall {:try_start_2 .. :try_end_8} :catchall_a
+
+    monitor-exit v0
+
+    return v1
+
+    :catchall_a
+    move-exception v1
+
+    :try_start_b
+    monitor-exit v0
+    :try_end_c
+    .catchall {:try_start_b .. :try_end_c} :catchall_a
+
+    throw v1
+.end method
+
+.method public final declared-synchronized ۡ()I
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2}, Lpl/droidsonroids/gif/GifInfoHandle;->getCurrentLoop(J)I
+
+    move-result v1
+    :try_end_8
+    .catchall {:try_start_2 .. :try_end_8} :catchall_a
+
+    monitor-exit v0
+
+    return v1
+
+    :catchall_a
+    move-exception v1
+
+    :try_start_b
+    monitor-exit v0
+    :try_end_c
+    .catchall {:try_start_b .. :try_end_c} :catchall_a
+
+    throw v1
+.end method
+
+.method public final declared-synchronized ۢ()[J
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2}, Lpl/droidsonroids/gif/GifInfoHandle;->getSavedState(J)[J
+
+    move-result-object v1
+    :try_end_8
+    .catchall {:try_start_2 .. :try_end_8} :catchall_a
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_a
+    move-exception v1
+
+    :try_start_b
+    monitor-exit v0
+    :try_end_c
+    .catchall {:try_start_b .. :try_end_c} :catchall_a
+
+    throw v1
+.end method
+
+.method public final declared-synchronized ۨ()I
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2}, Lpl/droidsonroids/gif/GifInfoHandle;->getNumberOfFrames(J)I
+
+    move-result v1
+    :try_end_8
+    .catchall {:try_start_2 .. :try_end_8} :catchall_a
+
+    monitor-exit v0
+
+    return v1
+
+    :catchall_a
+    move-exception v1
+
+    :try_start_b
+    monitor-exit v0
+    :try_end_c
+    .catchall {:try_start_b .. :try_end_c} :catchall_a
+
+    throw v1
+.end method
+
+.method public final declared-synchronized ۫()I
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2}, Lpl/droidsonroids/gif/GifInfoHandle;->getNativeErrorCode(J)I
+
+    move-result v1
+    :try_end_8
+    .catchall {:try_start_2 .. :try_end_8} :catchall_a
+
+    monitor-exit v0
+
+    return v1
+
+    :catchall_a
+    move-exception v1
+
+    :try_start_b
+    monitor-exit v0
+    :try_end_c
+    .catchall {:try_start_b .. :try_end_c} :catchall_a
+
+    throw v1
+.end method
+
+.method public final declared-synchronized ۬()I
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2}, Lpl/droidsonroids/gif/GifInfoHandle;->getWidth(J)I
+
+    move-result v1
+    :try_end_8
+    .catchall {:try_start_2 .. :try_end_8} :catchall_a
+
+    monitor-exit v0
+
+    return v1
+
+    :catchall_a
+    move-exception v1
+
+    :try_start_b
+    monitor-exit v0
+    :try_end_c
+    .catchall {:try_start_b .. :try_end_c} :catchall_a
+
+    throw v1
+.end method
+
+.method public final declared-synchronized ܰ()Z
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2}, Lpl/droidsonroids/gif/GifInfoHandle;->isOpaque(J)Z
+
+    move-result v1
+    :try_end_8
+    .catchall {:try_start_2 .. :try_end_8} :catchall_a
+
+    monitor-exit v0
+
+    return v1
+
+    :catchall_a
+    move-exception v1
+
+    :try_start_b
+    monitor-exit v0
+    :try_end_c
+    .catchall {:try_start_b .. :try_end_c} :catchall_a
+
+    throw v1
+.end method
+
+.method public final declared-synchronized ܶ()I
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2}, Lpl/droidsonroids/gif/GifInfoHandle;->getLoopCount(J)I
+
+    move-result v1
+    :try_end_8
+    .catchall {:try_start_2 .. :try_end_8} :catchall_a
+
+    monitor-exit v0
+
+    return v1
+
+    :catchall_a
+    move-exception v1
+
+    :try_start_b
+    monitor-exit v0
+    :try_end_c
+    .catchall {:try_start_b .. :try_end_c} :catchall_a
+
+    throw v1
+.end method
+
+.method public final declared-synchronized ܿ()J
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2}, Lpl/droidsonroids/gif/GifInfoHandle;->getMetadataByteCount(J)J
+
+    move-result-wide v1
+    :try_end_8
+    .catchall {:try_start_2 .. :try_end_8} :catchall_a
+
+    monitor-exit v0
+
+    return-wide v1
+
+    :catchall_a
+    move-exception v1
+
+    :try_start_b
+    monitor-exit v0
+    :try_end_c
+    .catchall {:try_start_b .. :try_end_c} :catchall_a
+
+    throw v1
+.end method
+
+.method public final declared-synchronized ᩵()I
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2}, Lpl/droidsonroids/gif/GifInfoHandle;->getHeight(J)I
+
+    move-result v1
+    :try_end_8
+    .catchall {:try_start_2 .. :try_end_8} :catchall_a
+
+    monitor-exit v0
+
+    return v1
+
+    :catchall_a
+    move-exception v1
+
+    :try_start_b
+    monitor-exit v0
+    :try_end_c
+    .catchall {:try_start_b .. :try_end_c} :catchall_a
+
+    throw v1
+.end method
+
+.method public final declared-synchronized ᩸()V
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2}, Lpl/droidsonroids/gif/GifInfoHandle;->postUnbindSurface(J)V
+    :try_end_7
+    .catchall {:try_start_2 .. :try_end_7} :catchall_9
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_9
+    move-exception v1
+
+    :try_start_a
+    monitor-exit v0
+    :try_end_b
+    .catchall {:try_start_a .. :try_end_b} :catchall_9
+
+    throw v1
+.end method
+
+.method public final declared-synchronized ᩺()Z
+    .registers 4
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+
+    invoke-static {v1, v2}, Lpl/droidsonroids/gif/GifInfoHandle;->reset(J)Z
+
+    move-result v1
+    :try_end_8
+    .catchall {:try_start_2 .. :try_end_8} :catchall_a
+
+    monitor-exit v0
+
+    return v1
+
+    :catchall_a
+    move-exception v1
+
+    :try_start_b
+    monitor-exit v0
+    :try_end_c
+    .catchall {:try_start_b .. :try_end_c} :catchall_a
+
+    throw v1
+.end method
+
+.method public final declared-synchronized ᩻()Z
+    .registers 7
+
+    move-object v0, p0
+
+    monitor-enter v0
+
+    :try_start_2
+    iget-wide v1, p0, Lpl/droidsonroids/gif/GifInfoHandle;->֫:J
+    :try_end_4
+    .catchall {:try_start_2 .. :try_end_4} :catchall_f
+
+    const-wide/16 v3, 0x0
+
+    cmp-long v5, v1, v3
+
+    if-nez v5, :cond_c
+
+    const/4 v1, 0x1
+
+    goto :goto_d
+
+    :cond_c
+    const/4 v1, 0x0
+
+    :goto_d
+    monitor-exit v0
+
+    return v1
+
+    :catchall_f
+    move-exception v1
+
+    :try_start_10
+    monitor-exit v0
+    :try_end_11
+    .catchall {:try_start_10 .. :try_end_11} :catchall_f
+
+    throw v1
+.end method

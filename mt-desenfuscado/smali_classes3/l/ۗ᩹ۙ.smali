@@ -1,0 +1,86 @@
+.class public final synthetic Ll/ۗ᩹ۙ;
+.super Ljava/lang/Object;
+.source "WB05"
+
+# interfaces
+.implements Ll/ܰۢ֫;
+.implements Ll/ۡܺۖ;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/ۜ᩹ۙ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۜ᩹ۙ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۗ᩹ۙ;->᩹:Ll/ۜ᩹ۙ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 3
+
+    instance-of v0, p1, Ll/ܰۢ֫;
+
+    if-eqz v0, :cond_15
+
+    instance-of v0, p1, Ll/ۡܺۖ;
+
+    if-eqz v0, :cond_15
+
+    check-cast p1, Ll/ۡܺۖ;
+
+    invoke-interface {p1}, Ll/ۡܺۖ;->֫()Ll/᩸۠ۖ;
+
+    move-result-object p1
+
+    iget-object v0, p0, Ll/ۗ᩹ۙ;->᩹:Ll/ۜ᩹ۙ;
+
+    invoke-virtual {v0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_15
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final hashCode()I
+    .registers 2
+
+    iget-object v0, p0, Ll/ۗ᩹ۙ;->᩹:Ll/ۜ᩹ۙ;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final ֫()Ll/᩸۠ۖ;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۗ᩹ۙ;->᩹:Ll/ۜ᩹ۙ;
+
+    return-object v0
+.end method
+
+.method public final synthetic ֫(Ljava/lang/Object;)V
+    .registers 3
+
+    iget-object v0, p0, Ll/ۗ᩹ۙ;->᩹:Ll/ۜ᩹ۙ;
+
+    invoke-virtual {v0, p1}, Ll/ۜ᩹ۙ;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method

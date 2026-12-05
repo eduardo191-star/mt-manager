@@ -1,0 +1,55 @@
+.class public final Ll/᩻ܳ᩺;
+.super Ll/ۖܳ᩺;
+.source "P5C2"
+
+
+# instance fields
+.field public final synthetic ۗ:Ll/ۙۨۚ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۗܳ᩺;Ll/ۙۨۚ;)V
+    .registers 3
+
+    iput-object p2, p0, Ll/᩻ܳ᩺;->ۗ:Ll/ۙۨۚ;
+
+    invoke-direct {p0, p1}, Ll/ۖܳ᩺;-><init>(Ll/ۗܳ᩺;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ۘ֨()Ll/ۙۨۚ;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩻ܳ᩺;->ۗ:Ll/ۙۨۚ;
+
+    return-object v0
+.end method
+
+.method public final ۡ֨()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/᩻ܳ᩺;->ۗ:Ll/ۙۨۚ;
+
+    invoke-interface {v0}, Ll/ۙۨۚ;->getType()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ܳ()I
+    .registers 2
+
+    iget-object v0, p0, Ll/ۖܳ᩺;->᩹:Ll/ۗܳ᩺;
+
+    invoke-virtual {v0}, Ll/ۗܳ᩺;->᩵()Ll/ܺܳ᩺;
+
+    move-result-object v0
+
+    iget v0, v0, Ll/ܺܳ᩺;->֫:I
+
+    return v0
+.end method

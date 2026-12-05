@@ -1,0 +1,34 @@
+.class public final Ll/ܿۛ֫;
+.super Ljava/lang/Object;
+.source "E74T"
+
+# interfaces
+.implements Ll/۟ۜ֫;
+
+
+# instance fields
+.field public ֫:Ll/᩵ۛ֫;
+
+
+# virtual methods
+.method public final ֫()Ll/۫ۛ֫;
+    .registers 3
+
+    new-instance v0, Ll/۫ۛ֫;
+
+    iget-object v1, p0, Ll/ܿۛ֫;->֫:Ll/᩵ۛ֫;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-direct {v0, v1}, Ll/۫ۛ֫;-><init>(Ll/᩵ۛ֫;)V
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/᩵ۛ֫;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ܿۛ֫;->֫:Ll/᩵ۛ֫;
+
+    return-void
+.end method

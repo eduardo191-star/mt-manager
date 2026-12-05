@@ -1,0 +1,54 @@
+.class public final synthetic Ll/ۜۚۙ;
+.super Ljava/lang/Object;
+.source "LAQJ"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/ۚۜۙ;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/ۚۜۙ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۜۚۙ;->᩹:Ll/ۚۜۙ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .registers 4
+
+    iget-object p1, p0, Ll/ۜۚۙ;->᩹:Ll/ۚۜۙ;
+
+    :try_start_2
+    new-instance v0, Landroid/content/Intent;
+
+    const-string v1, "android.settings.APPLICATION_DEVELOPMENT_SETTINGS"
+
+    invoke-direct {v0, v1}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+
+    const/high16 v1, 0x10000000
+
+    invoke-virtual {v0, v1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
+    invoke-virtual {p1, v0}, Ll/ۚۜۙ;->֫(Landroid/content/Intent;)V
+    :try_end_11
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_11} :catch_12
+
+    return-void
+
+    :catch_12
+    move-exception v0
+
+    invoke-virtual {p1, v0}, Ll/ۚۜۙ;->֫(Ljava/lang/Exception;)V
+
+    return-void
+.end method

@@ -1,0 +1,897 @@
+.class public abstract Ll/ۜ᩸᩸;
+.super Ll/᩵֡᩸;
+.source "N673"
+
+# interfaces
+.implements Ll/ۖ۬᩸;
+
+
+# virtual methods
+.method public final allMatch(Ljava/util/function/Predicate;)Z
+    .registers 3
+
+    sget-object v0, Ll/֡ۚ᩸;->ALL:Ll/֡ۚ᩸;
+
+    invoke-static {v0, p1}, Ll/ܳ۬᩸;->d0(Ll/֡ۚ᩸;Ljava/util/function/Predicate;)Ll/᩵֨᩸;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ll/᩵֡᩸;->i0(Ll/᩷᩺᩸;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Boolean;
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final anyMatch(Ljava/util/function/Predicate;)Z
+    .registers 3
+
+    sget-object v0, Ll/֡ۚ᩸;->ANY:Ll/֡ۚ᩸;
+
+    invoke-static {v0, p1}, Ll/ܳ۬᩸;->d0(Ll/֡ۚ᩸;Ljava/util/function/Predicate;)Ll/᩵֨᩸;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ll/᩵֡᩸;->i0(Ll/᩷᩺᩸;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Boolean;
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final c0(JLjava/util/function/IntFunction;)Ll/ۛ۬᩸;
+    .registers 4
+
+    invoke-static {p1, p2, p3}, Ll/ܳ۬᩸;->G(JLjava/util/function/IntFunction;)Ll/ۛ۬᩸;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final collect(Ljava/util/function/Supplier;Ljava/util/function/BiConsumer;Ljava/util/function/BiConsumer;)Ljava/lang/Object;
+    .registers 11
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-static {p2}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-static {p3}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v6, Ll/ۛܰ᩸;
+
+    sget-object v1, Ll/ܳ᩻᩸;->REFERENCE:Ll/ܳ᩻᩸;
+
+    const/4 v5, 0x3
+
+    move-object v0, v6
+
+    move-object v2, p3
+
+    move-object v3, p2
+
+    move-object v4, p1
+
+    invoke-direct/range {v0 .. v5}, Ll/ۛܰ᩸;-><init>(Ll/ܳ᩻᩸;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+
+    invoke-virtual {p0, v6}, Ll/᩵֡᩸;->i0(Ll/᩷᩺᩸;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final collect(Ll/ܿ۬᩸;)Ljava/lang/Object;
+    .registers 9
+
+    iget-object v0, p0, Ll/᩵֡᩸;->h:Ll/᩵֡᩸;
+
+    iget-boolean v0, v0, Ll/᩵֡᩸;->r:Z
+
+    if-eqz v0, :cond_3e
+
+    invoke-interface {p1}, Ll/ܿ۬᩸;->characteristics()Ljava/util/Set;
+
+    move-result-object v0
+
+    sget-object v1, Ll/ܶ۬᩸;->CONCURRENT:Ll/ܶ۬᩸;
+
+    invoke-interface {v0, v1}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3e
+
+    sget-object v0, Ll/ۗ᩻᩸;->ORDERED:Ll/ۗ᩻᩸;
+
+    iget v1, p0, Ll/᩵֡᩸;->m:I
+
+    invoke-virtual {v0, v1}, Ll/ۗ᩻᩸;->p(I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_28
+
+    invoke-interface {p1}, Ll/ܿ۬᩸;->characteristics()Ljava/util/Set;
+
+    move-result-object v0
+
+    sget-object v1, Ll/ܶ۬᩸;->UNORDERED:Ll/ܶ۬᩸;
+
+    invoke-interface {v0, v1}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3e
+
+    :cond_28
+    invoke-interface {p1}, Ll/ܿ۬᩸;->supplier()Ljava/util/function/Supplier;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ljava/util/function/Supplier;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-interface {p1}, Ll/ܿ۬᩸;->accumulator()Ljava/util/function/BiConsumer;
+
+    move-result-object v1
+
+    new-instance v2, Ll/᩵֨᩸;
+
+    const/4 v3, 0x7
+
+    invoke-direct {v2, v3, v1, v0}, Ll/᩵֨᩸;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-virtual {p0, v2}, Ll/ۜ᩸᩸;->forEach(Ljava/util/function/Consumer;)V
+
+    goto :goto_5d
+
+    :cond_3e
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ܿ۬᩸;
+
+    invoke-interface {v0}, Ll/ܿ۬᩸;->supplier()Ljava/util/function/Supplier;
+
+    move-result-object v5
+
+    invoke-interface {p1}, Ll/ܿ۬᩸;->accumulator()Ljava/util/function/BiConsumer;
+
+    move-result-object v4
+
+    invoke-interface {p1}, Ll/ܿ۬᩸;->combiner()Ljava/util/function/BinaryOperator;
+
+    move-result-object v3
+
+    new-instance v0, Ll/ܺ᩸᩸;
+
+    sget-object v2, Ll/ܳ᩻᩸;->REFERENCE:Ll/ܳ᩻᩸;
+
+    move-object v1, v0
+
+    move-object v6, p1
+
+    invoke-direct/range {v1 .. v6}, Ll/ܺ᩸᩸;-><init>(Ll/ܳ᩻᩸;Ljava/util/function/BinaryOperator;Ljava/util/function/BiConsumer;Ljava/util/function/Supplier;Ll/ܿ۬᩸;)V
+
+    invoke-virtual {p0, v0}, Ll/᩵֡᩸;->i0(Ll/᩷᩺᩸;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    :goto_5d
+    invoke-interface {p1}, Ll/ܿ۬᩸;->characteristics()Ljava/util/Set;
+
+    move-result-object v1
+
+    sget-object v2, Ll/ܶ۬᩸;->IDENTITY_FINISH:Ll/ܶ۬᩸;
+
+    invoke-interface {v1, v2}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_6a
+
+    return-object v0
+
+    :cond_6a
+    invoke-interface {p1}, Ll/ܿ۬᩸;->finisher()Ljava/util/function/Function;
+
+    move-result-object p1
+
+    invoke-interface {p1, v0}, Ljava/util/function/Function;->apply(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final count()J
+    .registers 3
+
+    new-instance v0, Ll/۫᩻᩸;
+
+    const/4 v1, 0x2
+
+    invoke-direct {v0, v1}, Ll/۫᩻᩸;-><init>(I)V
+
+    invoke-virtual {p0, v0}, Ll/᩵֡᩸;->i0(Ll/᩷᩺᩸;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Long;
+
+    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final distinct()Ll/ۖ۬᩸;
+    .registers 4
+
+    new-instance v0, Ll/۬᩺᩸;
+
+    sget v1, Ll/ۗ᩻᩸;->m:I
+
+    sget v2, Ll/ۗ᩻᩸;->t:I
+
+    or-int/2addr v1, v2
+
+    invoke-direct {v0, p0, v1}, Ll/᩵֡᩸;-><init>(Ll/᩵֡᩸;I)V
+
+    return-object v0
+.end method
+
+.method public final dropWhile(Ljava/util/function/Predicate;)Ll/ۖ۬᩸;
+    .registers 5
+
+    sget v0, Ll/ۤۜ᩸;->a:I
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/ۤۚ᩸;
+
+    sget v1, Ll/ۤۜ᩸;->b:I
+
+    const/4 v2, 0x1
+
+    invoke-direct {v0, p0, v1, p1, v2}, Ll/ۤۚ᩸;-><init>(Ll/ۜ᩸᩸;ILjava/util/function/Predicate;I)V
+
+    return-object v0
+.end method
+
+.method public final filter(Ljava/util/function/Predicate;)Ll/ۖ۬᩸;
+    .registers 5
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/ۢۚ᩸;
+
+    sget v1, Ll/ۗ᩻᩸;->t:I
+
+    const/4 v2, 0x4
+
+    invoke-direct {v0, p0, v1, p1, v2}, Ll/ۢۚ᩸;-><init>(Ll/᩵֡᩸;ILjava/lang/Object;I)V
+
+    return-object v0
+.end method
+
+.method public final findAny()Ll/ܰܿ᩸;
+    .registers 2
+
+    sget-object v0, Ll/۟᩸᩸;->d:Ll/ۘܰ᩸;
+
+    invoke-virtual {p0, v0}, Ll/᩵֡᩸;->i0(Ll/᩷᩺᩸;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ܰܿ᩸;
+
+    return-object v0
+.end method
+
+.method public final findFirst()Ll/ܰܿ᩸;
+    .registers 2
+
+    sget-object v0, Ll/۟᩸᩸;->c:Ll/ۘܰ᩸;
+
+    invoke-virtual {p0, v0}, Ll/᩵֡᩸;->i0(Ll/᩷᩺᩸;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ܰܿ᩸;
+
+    return-object v0
+.end method
+
+.method public final flatMap(Ljava/util/function/Function;)Ll/ۖ۬᩸;
+    .registers 5
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/᩹ܰ᩸;
+
+    sget v1, Ll/ۗ᩻᩸;->p:I
+
+    sget v2, Ll/ۗ᩻᩸;->n:I
+
+    or-int/2addr v1, v2
+
+    sget v2, Ll/ۗ᩻᩸;->t:I
+
+    or-int/2addr v1, v2
+
+    const/4 v2, 0x1
+
+    invoke-direct {v0, p0, v1, p1, v2}, Ll/᩹ܰ᩸;-><init>(Ll/ۜ᩸᩸;ILjava/util/function/Function;I)V
+
+    return-object v0
+.end method
+
+.method public final flatMapToInt(Ljava/util/function/Function;)Ll/֡۬᩸;
+    .registers 5
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/ܳۚ᩸;
+
+    sget v1, Ll/ۗ᩻᩸;->p:I
+
+    sget v2, Ll/ۗ᩻᩸;->n:I
+
+    or-int/2addr v1, v2
+
+    sget v2, Ll/ۗ᩻᩸;->t:I
+
+    or-int/2addr v1, v2
+
+    const/4 v2, 0x5
+
+    invoke-direct {v0, p0, v1, p1, v2}, Ll/ܳۚ᩸;-><init>(Ll/᩵֡᩸;ILjava/lang/Object;I)V
+
+    return-object v0
+.end method
+
+.method public forEach(Ljava/util/function/Consumer;)V
+    .registers 4
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/֡᩺᩸;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p1, v1}, Ll/֡᩺᩸;-><init>(Ljava/util/function/Consumer;Z)V
+
+    invoke-virtual {p0, v0}, Ll/᩵֡᩸;->i0(Ll/᩷᩺᩸;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public forEachOrdered(Ljava/util/function/Consumer;)V
+    .registers 4
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/֡᩺᩸;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, p1, v1}, Ll/֡᩺᩸;-><init>(Ljava/util/function/Consumer;Z)V
+
+    invoke-virtual {p0, v0}, Ll/᩵֡᩸;->i0(Ll/᩷᩺᩸;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final g(Ll/ܰ᩸᩸;)Ll/ۖܰ᩸;
+    .registers 5
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/᩹ۚ᩸;
+
+    sget v1, Ll/ۗ᩻᩸;->p:I
+
+    sget v2, Ll/ۗ᩻᩸;->n:I
+
+    or-int/2addr v1, v2
+
+    sget v2, Ll/ۗ᩻᩸;->t:I
+
+    or-int/2addr v1, v2
+
+    const/4 v2, 0x6
+
+    invoke-direct {v0, p0, v1, p1, v2}, Ll/᩹ۚ᩸;-><init>(Ll/᩵֡᩸;ILjava/lang/Object;I)V
+
+    return-object v0
+.end method
+
+.method public final iterator()Ljava/util/Iterator;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/᩵֡᩸;->spliterator()Ll/᩷ܿ᩸;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/ܳܿ᩸;->iterator(Ll/᩷ܿ᩸;)Ljava/util/Iterator;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final k(Ll/ܰ᩸᩸;)Ll/ܰ۬᩸;
+    .registers 5
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/᩹ۜ᩸;
+
+    sget v1, Ll/ۗ᩻᩸;->p:I
+
+    sget v2, Ll/ۗ᩻᩸;->n:I
+
+    or-int/2addr v1, v2
+
+    sget v2, Ll/ۗ᩻᩸;->t:I
+
+    or-int/2addr v1, v2
+
+    const/4 v2, 0x5
+
+    invoke-direct {v0, p0, v1, p1, v2}, Ll/᩹ۜ᩸;-><init>(Ll/᩵֡᩸;ILjava/lang/Object;I)V
+
+    return-object v0
+.end method
+
+.method public final k0(Ll/᩵֡᩸;Ll/᩷ܿ᩸;ZLjava/util/function/IntFunction;)Ll/ܶ᩻᩸;
+    .registers 5
+
+    invoke-static {p1, p2, p3, p4}, Ll/ܳ۬᩸;->H(Ll/ܳ۬᩸;Ll/᩷ܿ᩸;ZLjava/util/function/IntFunction;)Ll/ܶ᩻᩸;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final l0(Ll/᩷ܿ᩸;Ll/᩵ۚ᩸;)Z
+    .registers 5
+
+    :cond_0
+    invoke-interface {p2}, Ll/᩵ۚ᩸;->f()Z
+
+    move-result v0
+
+    if-nez v0, :cond_c
+
+    invoke-interface {p1, p2}, Ll/᩷ܿ᩸;->tryAdvance(Ljava/util/function/Consumer;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_0
+
+    :cond_c
+    return v0
+.end method
+
+.method public final limit(J)Ll/ۖ۬᩸;
+    .registers 6
+
+    const-wide/16 v0, 0x0
+
+    cmp-long v2, p1, v0
+
+    if-ltz v2, :cond_b
+
+    invoke-static {p0, v0, v1, p1, p2}, Ll/۬ܰ᩸;->h(Ll/ۜ᩸᩸;JJ)Ll/ۘۚ᩸;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_b
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    invoke-static {p1, p2}, Ljava/lang/Long;->toString(J)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final m0()Ll/ܳ᩻᩸;
+    .registers 2
+
+    sget-object v0, Ll/ܳ᩻᩸;->REFERENCE:Ll/ܳ᩻᩸;
+
+    return-object v0
+.end method
+
+.method public final map(Ljava/util/function/Function;)Ll/ۖ۬᩸;
+    .registers 5
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/᩹ܰ᩸;
+
+    sget v1, Ll/ۗ᩻᩸;->p:I
+
+    sget v2, Ll/ۗ᩻᩸;->n:I
+
+    or-int/2addr v1, v2
+
+    const/4 v2, 0x0
+
+    invoke-direct {v0, p0, v1, p1, v2}, Ll/᩹ܰ᩸;-><init>(Ll/ۜ᩸᩸;ILjava/util/function/Function;I)V
+
+    return-object v0
+.end method
+
+.method public final mapToDouble(Ljava/util/function/ToDoubleFunction;)Ll/ۖܰ᩸;
+    .registers 5
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/᩹ۚ᩸;
+
+    sget v1, Ll/ۗ᩻᩸;->p:I
+
+    sget v2, Ll/ۗ᩻᩸;->n:I
+
+    or-int/2addr v1, v2
+
+    const/4 v2, 0x5
+
+    invoke-direct {v0, p0, v1, p1, v2}, Ll/᩹ۚ᩸;-><init>(Ll/᩵֡᩸;ILjava/lang/Object;I)V
+
+    return-object v0
+.end method
+
+.method public final mapToInt(Ljava/util/function/ToIntFunction;)Ll/֡۬᩸;
+    .registers 5
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/ܳۚ᩸;
+
+    sget v1, Ll/ۗ᩻᩸;->p:I
+
+    sget v2, Ll/ۗ᩻᩸;->n:I
+
+    or-int/2addr v1, v2
+
+    const/4 v2, 0x4
+
+    invoke-direct {v0, p0, v1, p1, v2}, Ll/ܳۚ᩸;-><init>(Ll/᩵֡᩸;ILjava/lang/Object;I)V
+
+    return-object v0
+.end method
+
+.method public final mapToLong(Ljava/util/function/ToLongFunction;)Ll/ܰ۬᩸;
+    .registers 5
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/᩹ۜ᩸;
+
+    sget v1, Ll/ۗ᩻᩸;->p:I
+
+    sget v2, Ll/ۗ᩻᩸;->n:I
+
+    or-int/2addr v1, v2
+
+    const/4 v2, 0x6
+
+    invoke-direct {v0, p0, v1, p1, v2}, Ll/᩹ۜ᩸;-><init>(Ll/᩵֡᩸;ILjava/lang/Object;I)V
+
+    return-object v0
+.end method
+
+.method public final max(Ljava/util/Comparator;)Ll/ܰܿ᩸;
+    .registers 4
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/ܺۨ᩸;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p1, v1}, Ll/ܺۨ᩸;-><init>(Ljava/util/Comparator;I)V
+
+    invoke-virtual {p0, v0}, Ll/ۜ᩸᩸;->reduce(Ljava/util/function/BinaryOperator;)Ll/ܰܿ᩸;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final min(Ljava/util/Comparator;)Ll/ܰܿ᩸;
+    .registers 4
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/ܺۨ᩸;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, p1, v1}, Ll/ܺۨ᩸;-><init>(Ljava/util/Comparator;I)V
+
+    invoke-virtual {p0, v0}, Ll/ۜ᩸᩸;->reduce(Ljava/util/function/BinaryOperator;)Ll/ܰܿ᩸;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final noneMatch(Ljava/util/function/Predicate;)Z
+    .registers 3
+
+    sget-object v0, Ll/֡ۚ᩸;->NONE:Ll/֡ۚ᩸;
+
+    invoke-static {v0, p1}, Ll/ܳ۬᩸;->d0(Ll/֡ۚ᩸;Ljava/util/function/Predicate;)Ll/᩵֨᩸;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ll/᩵֡᩸;->i0(Ll/᩷᩺᩸;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Boolean;
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final peek(Ljava/util/function/Consumer;)Ll/ۖ۬᩸;
+    .registers 3
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/ۢۚ᩸;
+
+    invoke-direct {v0, p0, p1}, Ll/ۢۚ᩸;-><init>(Ll/ۜ᩸᩸;Ljava/util/function/Consumer;)V
+
+    return-object v0
+.end method
+
+.method public final reduce(Ljava/lang/Object;Ljava/util/function/BiFunction;Ljava/util/function/BinaryOperator;)Ljava/lang/Object;
+    .registers 11
+
+    invoke-static {p2}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-static {p3}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v6, Ll/ۛܰ᩸;
+
+    sget-object v1, Ll/ܳ᩻᩸;->REFERENCE:Ll/ܳ᩻᩸;
+
+    const/4 v5, 0x2
+
+    move-object v0, v6
+
+    move-object v2, p3
+
+    move-object v3, p2
+
+    move-object v4, p1
+
+    invoke-direct/range {v0 .. v5}, Ll/ۛܰ᩸;-><init>(Ll/ܳ᩻᩸;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+
+    invoke-virtual {p0, v6}, Ll/᩵֡᩸;->i0(Ll/᩷᩺᩸;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final reduce(Ljava/lang/Object;Ljava/util/function/BinaryOperator;)Ljava/lang/Object;
+    .registers 10
+
+    invoke-static {p2}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-static {p2}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v6, Ll/ۛܰ᩸;
+
+    sget-object v1, Ll/ܳ᩻᩸;->REFERENCE:Ll/ܳ᩻᩸;
+
+    const/4 v5, 0x2
+
+    move-object v0, v6
+
+    move-object v2, p2
+
+    move-object v3, p2
+
+    move-object v4, p1
+
+    invoke-direct/range {v0 .. v5}, Ll/ۛܰ᩸;-><init>(Ll/ܳ᩻᩸;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+
+    invoke-virtual {p0, v6}, Ll/᩵֡᩸;->i0(Ll/᩷᩺᩸;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final reduce(Ljava/util/function/BinaryOperator;)Ll/ܰܿ᩸;
+    .registers 5
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/ᩳ֡᩸;
+
+    sget-object v1, Ll/ܳ᩻᩸;->REFERENCE:Ll/ܳ᩻᩸;
+
+    const/4 v2, 0x2
+
+    invoke-direct {v0, v1, p1, v2}, Ll/ᩳ֡᩸;-><init>(Ll/ܳ᩻᩸;Ljava/lang/Object;I)V
+
+    invoke-virtual {p0, v0}, Ll/᩵֡᩸;->i0(Ll/᩷᩺᩸;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ܰܿ᩸;
+
+    return-object p1
+.end method
+
+.method public final skip(J)Ll/ۖ۬᩸;
+    .registers 6
+
+    const-wide/16 v0, 0x0
+
+    cmp-long v2, p1, v0
+
+    if-ltz v2, :cond_10
+
+    if-nez v2, :cond_9
+
+    return-object p0
+
+    :cond_9
+    const-wide/16 v0, -0x1
+
+    invoke-static {p0, p1, p2, v0, v1}, Ll/۬ܰ᩸;->h(Ll/ۜ᩸᩸;JJ)Ll/ۘۚ᩸;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_10
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    invoke-static {p1, p2}, Ljava/lang/Long;->toString(J)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final sorted()Ll/ۖ۬᩸;
+    .registers 2
+
+    new-instance v0, Ll/ۤۖ᩸;
+
+    invoke-direct {v0, p0}, Ll/ۤۖ᩸;-><init>(Ll/ۜ᩸᩸;)V
+
+    return-object v0
+.end method
+
+.method public final sorted(Ljava/util/Comparator;)Ll/ۖ۬᩸;
+    .registers 3
+
+    new-instance v0, Ll/ۤۖ᩸;
+
+    invoke-direct {v0, p0, p1}, Ll/ۤۖ᩸;-><init>(Ll/ۜ᩸᩸;Ljava/util/Comparator;)V
+
+    return-object v0
+.end method
+
+.method public final t0(Ll/᩵֡᩸;Ljava/util/function/Supplier;Z)Ll/᩷ܿ᩸;
+    .registers 5
+
+    new-instance v0, Ll/ܳ᩸᩸;
+
+    invoke-direct {v0, p1, p2, p3}, Ll/ۢ᩸᩸;-><init>(Ll/᩵֡᩸;Ljava/util/function/Supplier;Z)V
+
+    return-object v0
+.end method
+
+.method public final takeWhile(Ljava/util/function/Predicate;)Ll/ۖ۬᩸;
+    .registers 5
+
+    sget v0, Ll/ۤۜ᩸;->a:I
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/ۤۚ᩸;
+
+    sget v1, Ll/ۤۜ᩸;->a:I
+
+    const/4 v2, 0x0
+
+    invoke-direct {v0, p0, v1, p1, v2}, Ll/ۤۚ᩸;-><init>(Ll/ۜ᩸᩸;ILjava/util/function/Predicate;I)V
+
+    return-object v0
+.end method
+
+.method public final toArray()[Ljava/lang/Object;
+    .registers 3
+
+    new-instance v0, Ll/ܶܰ᩸;
+
+    const/16 v1, 0x13
+
+    invoke-direct {v0, v1}, Ll/ܶܰ᩸;-><init>(I)V
+
+    invoke-virtual {p0, v0}, Ll/ۜ᩸᩸;->toArray(Ljava/util/function/IntFunction;)[Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final toArray(Ljava/util/function/IntFunction;)[Ljava/lang/Object;
+    .registers 3
+
+    invoke-virtual {p0, p1}, Ll/᩵֡᩸;->j0(Ljava/util/function/IntFunction;)Ll/ܶ᩻᩸;
+
+    move-result-object v0
+
+    invoke-static {v0, p1}, Ll/ܳ۬᩸;->S(Ll/ܶ᩻᩸;Ljava/util/function/IntFunction;)Ll/ܶ᩻᩸;
+
+    move-result-object v0
+
+    invoke-interface {v0, p1}, Ll/ܶ᩻᩸;->m(Ljava/util/function/IntFunction;)[Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final toList()Ljava/util/List;
+    .registers 3
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-virtual {p0}, Ll/ۜ᩸᩸;->toArray()[Ljava/lang/Object;
+
+    move-result-object v1
+
+    invoke-static {v1}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    invoke-static {v0}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
+
+    move-result-object v0
+
+    return-object v0
+.end method

@@ -1,0 +1,104 @@
+.class public final synthetic Ll/۫۫ۛ;
+.super Ljava/lang/Object;
+.source "A451"
+
+# interfaces
+.implements Ljava/util/function/BiPredicate;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/ۢ۫ۛ;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/ۢ۫ۛ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/۫۫ۛ;->᩹:Ll/ۢ۫ۛ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public synthetic and(Ljava/util/function/BiPredicate;)Ljava/util/function/BiPredicate;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۖۨ᩸;->$default$and(Ljava/util/function/BiPredicate;Ljava/util/function/BiPredicate;)Ljava/util/function/BiPredicate;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public synthetic negate()Ljava/util/function/BiPredicate;
+    .registers 2
+
+    invoke-static {p0}, Ll/ۖۨ᩸;->$default$negate(Ljava/util/function/BiPredicate;)Ljava/util/function/BiPredicate;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public synthetic or(Ljava/util/function/BiPredicate;)Ljava/util/function/BiPredicate;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۖۨ᩸;->$default$or(Ljava/util/function/BiPredicate;Ljava/util/function/BiPredicate;)Ljava/util/function/BiPredicate;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final test(Ljava/lang/Object;Ljava/lang/Object;)Z
+    .registers 5
+
+    check-cast p2, Ll/᩹ۧۛ;
+
+    instance-of v0, p1, Ll/۟ܽۜ;
+
+    if-eqz v0, :cond_d
+
+    check-cast p1, Ll/۟ܽۜ;
+
+    invoke-virtual {p1, p2}, Ll/۟ܽۜ;->֨(Ll/᩹ۧۛ;)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_d
+    instance-of v0, p1, Ll/۬ۧۛ;
+
+    if-eqz v0, :cond_27
+
+    check-cast p1, Ll/۬ۧۛ;
+
+    invoke-virtual {p1}, Ll/۬ۧۛ;->ۡ()[Ljava/lang/Object;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ll/᩻۬᩸;->of([Ljava/lang/Object;)Ll/ۖ۬᩸;
+
+    move-result-object p1
+
+    new-instance v0, Ll/ۨ۫ۛ;
+
+    iget-object v1, p0, Ll/۫۫ۛ;->᩹:Ll/ۢ۫ۛ;
+
+    invoke-direct {v0, v1, p2}, Ll/ۨ۫ۛ;-><init>(Ll/ۢ۫ۛ;Ll/᩹ۧۛ;)V
+
+    invoke-interface {p1, v0}, Ll/ۖ۬᩸;->anyMatch(Ljava/util/function/Predicate;)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_27
+    const/4 p1, 0x0
+
+    return p1
+.end method

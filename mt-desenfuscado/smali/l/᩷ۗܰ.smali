@@ -1,0 +1,123 @@
+.class public final Ll/᩷ۗܰ;
+.super Ljava/lang/Object;
+.source "Z7Y5"
+
+
+# instance fields
+.field public ֨:Ljava/io/OutputStream;
+
+.field public ֫:Ljava/io/InputStream;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨()I
+    .registers 2
+
+    iget-object v0, p0, Ll/᩷ۗܰ;->֫:Ljava/io/InputStream;
+
+    invoke-virtual {v0}, Ljava/io/InputStream;->read()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final ֫()V
+    .registers 2
+
+    :try_start_0
+    iget-object v0, p0, Ll/᩷ۗܰ;->֫:Ljava/io/InputStream;
+
+    if-eqz v0, :cond_7
+
+    invoke-virtual {v0}, Ljava/io/InputStream;->close()V
+
+    :cond_7
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Ll/᩷ۗܰ;->֫:Ljava/io/InputStream;
+    :try_end_a
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_a} :catch_a
+
+    :catch_a
+    invoke-virtual {p0}, Ll/᩷ۗܰ;->ۡ()V
+
+    return-void
+.end method
+
+.method public final ֫(II[B)V
+    .registers 5
+
+    :cond_0
+    iget-object v0, p0, Ll/᩷ۗܰ;->֫:Ljava/io/InputStream;
+
+    invoke-virtual {v0, p3, p1, p2}, Ljava/io/InputStream;->read([BII)I
+
+    move-result v0
+
+    if-ltz v0, :cond_d
+
+    add-int/2addr p1, v0
+
+    sub-int/2addr p2, v0
+
+    if-gtz p2, :cond_0
+
+    return-void
+
+    :cond_d
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "End of IO Stream Read"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֫(Ljava/io/InputStream;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/᩷ۗܰ;->֫:Ljava/io/InputStream;
+
+    return-void
+.end method
+
+.method public final ֫(Ljava/io/OutputStream;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/᩷ۗܰ;->֨:Ljava/io/OutputStream;
+
+    return-void
+.end method
+
+.method public final ۡ()V
+    .registers 2
+
+    :try_start_0
+    iget-object v0, p0, Ll/᩷ۗܰ;->֨:Ljava/io/OutputStream;
+
+    if-eqz v0, :cond_7
+
+    invoke-virtual {v0}, Ljava/io/OutputStream;->close()V
+
+    :cond_7
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Ll/᩷ۗܰ;->֨:Ljava/io/OutputStream;
+    :try_end_a
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_a} :catch_a
+
+    :catch_a
+    return-void
+.end method

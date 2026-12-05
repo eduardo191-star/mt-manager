@@ -1,0 +1,97 @@
+.class public final Ll/ۗᩴܰ;
+.super Ll/᩶ᩴܰ;
+.source "E7WQ"
+
+
+# direct methods
+.method public constructor <init>(Ll/۟ᩴܰ;)V
+    .registers 3
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, p1, v0, v0}, Ll/᩶ᩴܰ;-><init>(Ll/۟ᩴܰ;[B[B)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/۟ᩴܰ;[B)V
+    .registers 4
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, p1, p2, v0}, Ll/᩶ᩴܰ;-><init>(Ll/۟ᩴܰ;[B[B)V
+
+    return-void
+.end method
+
+.method public static ֫(Ll/۟ᩴܰ;Ll/ۘۛܰ;)Ll/ۚᩴܰ;
+    .registers 5
+
+    const/4 v0, 0x4
+
+    const-string v1, "invalid key format"
+
+    invoke-virtual {p1, v0, v1}, Ll/ۘۛܰ;->֫(ILjava/lang/String;)[[B
+
+    move-result-object p1
+
+    const/4 v0, 0x1
+
+    aget-object v0, p1, v0
+
+    const/4 v1, 0x2
+
+    aget-object v1, p1, v1
+
+    const/16 v2, 0x20
+
+    invoke-static {v1, v2}, Ljava/util/Arrays;->copyOf([BI)[B
+
+    move-result-object v1
+
+    new-instance v2, Ll/ۗᩴܰ;
+
+    invoke-direct {v2, p0, v0, v1}, Ll/᩶ᩴܰ;-><init>(Ll/۟ᩴܰ;[B[B)V
+
+    const/4 p0, 0x3
+
+    aget-object p0, p1, p0
+
+    invoke-static {p0}, Ll/ܺ᩶ܰ;->֫([B)Ljava/lang/String;
+
+    move-result-object p0
+
+    iput-object p0, v2, Ll/ۚᩴܰ;->ܿ:Ljava/lang/String;
+
+    const/4 p0, 0x0
+
+    iput p0, v2, Ll/ۚᩴܰ;->ۢ:I
+
+    return-object v2
+.end method
+
+
+# virtual methods
+.method public final ۡ()I
+    .registers 2
+
+    const/16 v0, 0x20
+
+    return v0
+.end method
+
+.method public final ܶ()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "ssh-ed25519"
+
+    return-object v0
+.end method
+
+.method public final ᩵()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "Ed25519"
+
+    return-object v0
+.end method

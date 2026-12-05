@@ -1,0 +1,203 @@
+.class public final Ll/ܿܽ֨;
+.super Landroid/database/Observable;
+.source "Y6A7"
+
+
+# virtual methods
+.method public final ֨()V
+    .registers 3
+
+    iget-object v0, p0, Landroid/database/Observable;->mObservers:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    :goto_6
+    add-int/lit8 v0, v0, -0x1
+
+    if-ltz v0, :cond_16
+
+    iget-object v1, p0, Landroid/database/Observable;->mObservers:Ljava/util/ArrayList;
+
+    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/۫ܽ֨;
+
+    invoke-virtual {v1}, Ll/۫ܽ֨;->onChanged()V
+
+    goto :goto_6
+
+    :cond_16
+    return-void
+.end method
+
+.method public final ֨(II)V
+    .registers 5
+
+    iget-object v0, p0, Landroid/database/Observable;->mObservers:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    :goto_6
+    add-int/lit8 v0, v0, -0x1
+
+    if-ltz v0, :cond_16
+
+    iget-object v1, p0, Landroid/database/Observable;->mObservers:Ljava/util/ArrayList;
+
+    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/۫ܽ֨;
+
+    invoke-virtual {v1, p1, p2}, Ll/۫ܽ֨;->onItemRangeInserted(II)V
+
+    goto :goto_6
+
+    :cond_16
+    return-void
+.end method
+
+.method public final ֫(II)V
+    .registers 6
+
+    iget-object v0, p0, Landroid/database/Observable;->mObservers:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    sub-int/2addr v0, v1
+
+    :goto_8
+    if-ltz v0, :cond_18
+
+    iget-object v2, p0, Landroid/database/Observable;->mObservers:Ljava/util/ArrayList;
+
+    invoke-virtual {v2, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ll/۫ܽ֨;
+
+    invoke-virtual {v2, p1, p2, v1}, Ll/۫ܽ֨;->onItemRangeMoved(III)V
+
+    add-int/lit8 v0, v0, -0x1
+
+    goto :goto_8
+
+    :cond_18
+    return-void
+.end method
+
+.method public final ֫(IILjava/lang/Object;)V
+    .registers 6
+
+    iget-object v0, p0, Landroid/database/Observable;->mObservers:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    :goto_6
+    add-int/lit8 v0, v0, -0x1
+
+    if-ltz v0, :cond_16
+
+    iget-object v1, p0, Landroid/database/Observable;->mObservers:Ljava/util/ArrayList;
+
+    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/۫ܽ֨;
+
+    invoke-virtual {v1, p1, p2, p3}, Ll/۫ܽ֨;->onItemRangeChanged(IILjava/lang/Object;)V
+
+    goto :goto_6
+
+    :cond_16
+    return-void
+.end method
+
+.method public final ֫()Z
+    .registers 2
+
+    iget-object v0, p0, Landroid/database/Observable;->mObservers:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
+
+    move-result v0
+
+    xor-int/lit8 v0, v0, 0x1
+
+    return v0
+.end method
+
+.method public final ۡ()V
+    .registers 3
+
+    iget-object v0, p0, Landroid/database/Observable;->mObservers:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    :goto_6
+    add-int/lit8 v0, v0, -0x1
+
+    if-ltz v0, :cond_16
+
+    iget-object v1, p0, Landroid/database/Observable;->mObservers:Ljava/util/ArrayList;
+
+    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/۫ܽ֨;
+
+    invoke-virtual {v1}, Ll/۫ܽ֨;->onStateRestorationPolicyChanged()V
+
+    goto :goto_6
+
+    :cond_16
+    return-void
+.end method
+
+.method public final ۡ(II)V
+    .registers 5
+
+    iget-object v0, p0, Landroid/database/Observable;->mObservers:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    :goto_6
+    add-int/lit8 v0, v0, -0x1
+
+    if-ltz v0, :cond_16
+
+    iget-object v1, p0, Landroid/database/Observable;->mObservers:Ljava/util/ArrayList;
+
+    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/۫ܽ֨;
+
+    invoke-virtual {v1, p1, p2}, Ll/۫ܽ֨;->onItemRangeRemoved(II)V
+
+    goto :goto_6
+
+    :cond_16
+    return-void
+.end method

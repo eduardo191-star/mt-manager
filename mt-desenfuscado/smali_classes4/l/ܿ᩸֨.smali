@@ -1,0 +1,841 @@
+.class public final Ll/ܿ᩸֨;
+.super Ljava/lang/Object;
+.source "97TY"
+
+
+# instance fields
+.field public final ֨:[I
+
+.field public ֫:Landroid/graphics/Rect;
+
+.field public ۙ:Z
+
+.field public ۟:I
+
+.field public ۡ:I
+
+.field public ۫:I
+
+.field public ܶ:[I
+
+.field public ܿ:I
+
+.field public ᩵:Z
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x4
+
+    new-array v0, v0, [I
+
+    iput-object v0, p0, Ll/ܿ᩸֨;->֨:[I
+
+    const/4 v0, -0x1
+
+    iput v0, p0, Ll/ܿ᩸֨;->ۡ:I
+
+    iput v0, p0, Ll/ܿ᩸֨;->۟:I
+
+    return-void
+.end method
+
+.method public static ֫(II)I
+    .registers 3
+
+    const v0, 0xffffff
+
+    and-int/2addr p0, v0
+
+    mul-int/lit8 p1, p1, 0x11
+
+    shl-int/lit8 p1, p1, 0x18
+
+    or-int/2addr p0, p1
+
+    return p0
+.end method
+
+.method public static ֫(I[I)I
+    .registers 3
+
+    if-ltz p0, :cond_8
+
+    array-length v0, p1
+
+    if-ge p0, v0, :cond_8
+
+    aget p0, p1, p0
+
+    return p0
+
+    :cond_8
+    const/4 p0, 0x0
+
+    aget p0, p1, p0
+
+    return p0
+.end method
+
+.method private ֫(Ll/᩹᩺֫;ZLandroid/graphics/Rect;[I)V
+    .registers 12
+
+    invoke-virtual {p3}, Landroid/graphics/Rect;->width()I
+
+    move-result v0
+
+    invoke-virtual {p3}, Landroid/graphics/Rect;->height()I
+
+    move-result p3
+
+    xor-int/lit8 p2, p2, 0x1
+
+    mul-int v1, p2, v0
+
+    :goto_c
+    const/4 v2, 0x0
+
+    :cond_d
+    const/4 v3, 0x0
+
+    const/4 v4, 0x1
+
+    :goto_f
+    const/4 v5, 0x4
+
+    if-ge v3, v4, :cond_29
+
+    const/16 v6, 0x40
+
+    if-gt v4, v6, :cond_29
+
+    invoke-virtual {p1}, Ll/᩹᩺֫;->֫()I
+
+    move-result v6
+
+    if-ge v6, v5, :cond_1f
+
+    const/4 v3, 0x0
+
+    const/4 v4, -0x1
+
+    goto :goto_31
+
+    :cond_1f
+    shl-int/lit8 v3, v3, 0x4
+
+    invoke-virtual {p1, v5}, Ll/᩹᩺֫;->֨(I)I
+
+    move-result v5
+
+    or-int/2addr v3, v5
+
+    shl-int/lit8 v4, v4, 0x2
+
+    goto :goto_f
+
+    :cond_29
+    and-int/lit8 v4, v3, 0x3
+
+    if-ge v3, v5, :cond_2f
+
+    move v3, v0
+
+    goto :goto_31
+
+    :cond_2f
+    shr-int/lit8 v3, v3, 0x2
+
+    :goto_31
+    sub-int v5, v0, v2
+
+    invoke-static {v3, v5}, Ljava/lang/Math;->min(II)I
+
+    move-result v3
+
+    if-lez v3, :cond_44
+
+    add-int v5, v1, v3
+
+    iget-object v6, p0, Ll/ܿ᩸֨;->֨:[I
+
+    aget v4, v6, v4
+
+    invoke-static {p4, v1, v5, v4}, Ljava/util/Arrays;->fill([IIII)V
+
+    add-int/2addr v2, v3
+
+    move v1, v5
+
+    :cond_44
+    if-lt v2, v0, :cond_d
+
+    add-int/lit8 p2, p2, 0x2
+
+    if-lt p2, p3, :cond_4b
+
+    return-void
+
+    :cond_4b
+    mul-int v1, p2, v0
+
+    invoke-virtual {p1}, Ll/᩹᩺֫;->֨()V
+
+    goto :goto_c
+.end method
+
+
+# virtual methods
+.method public final ֨(Ll/ۗ᩺֫;)V
+    .registers 13
+
+    iget-object v0, p0, Ll/ܿ᩸֨;->ܶ:[I
+
+    if-eqz v0, :cond_f4
+
+    iget-boolean v1, p0, Ll/ܿ᩸֨;->᩵:Z
+
+    if-nez v1, :cond_a
+
+    goto/16 :goto_f4
+
+    :cond_a
+    invoke-virtual {p1}, Ll/ۗ᩺֫;->ܽ()I
+
+    move-result v1
+
+    const/4 v2, 0x2
+
+    sub-int/2addr v1, v2
+
+    invoke-virtual {p1, v1}, Ll/ۗ᩺֫;->᩵(I)V
+
+    invoke-virtual {p1}, Ll/ۗ᩺֫;->ܽ()I
+
+    move-result v1
+
+    :goto_17
+    :pswitch_17
+    invoke-virtual {p1}, Ll/ۗ᩺֫;->۟()I
+
+    move-result v3
+
+    if-ge v3, v1, :cond_f4
+
+    invoke-virtual {p1}, Ll/ۗ᩺֫;->֫()I
+
+    move-result v3
+
+    if-lez v3, :cond_f4
+
+    invoke-virtual {p1}, Ll/ۗ᩺֫;->ۚ()I
+
+    move-result v3
+
+    iget-object v4, p0, Ll/ܿ᩸֨;->֨:[I
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x3
+
+    const/4 v7, 0x1
+
+    const/4 v8, 0x4
+
+    packed-switch v3, :pswitch_data_f6
+
+    goto/16 :goto_f4
+
+    :pswitch_32
+    invoke-virtual {p1}, Ll/ۗ᩺֫;->֫()I
+
+    move-result v3
+
+    if-ge v3, v8, :cond_3a
+
+    goto/16 :goto_f4
+
+    :cond_3a
+    invoke-virtual {p1}, Ll/ۗ᩺֫;->ܽ()I
+
+    move-result v3
+
+    iput v3, p0, Ll/ܿ᩸֨;->ۡ:I
+
+    invoke-virtual {p1}, Ll/ۗ᩺֫;->ܽ()I
+
+    move-result v3
+
+    iput v3, p0, Ll/ܿ᩸֨;->۟:I
+
+    goto :goto_17
+
+    :pswitch_47
+    invoke-virtual {p1}, Ll/ۗ᩺֫;->֫()I
+
+    move-result v3
+
+    const/4 v4, 0x6
+
+    if-ge v3, v4, :cond_50
+
+    goto/16 :goto_f4
+
+    :cond_50
+    invoke-virtual {p1}, Ll/ۗ᩺֫;->ۚ()I
+
+    move-result v3
+
+    invoke-virtual {p1}, Ll/ۗ᩺֫;->ۚ()I
+
+    move-result v4
+
+    invoke-virtual {p1}, Ll/ۗ᩺֫;->ۚ()I
+
+    move-result v5
+
+    shl-int/2addr v3, v8
+
+    shr-int/lit8 v6, v4, 0x4
+
+    or-int/2addr v3, v6
+
+    and-int/lit8 v4, v4, 0xf
+
+    shl-int/lit8 v4, v4, 0x8
+
+    or-int/2addr v4, v5
+
+    invoke-virtual {p1}, Ll/ۗ᩺֫;->ۚ()I
+
+    move-result v5
+
+    invoke-virtual {p1}, Ll/ۗ᩺֫;->ۚ()I
+
+    move-result v6
+
+    invoke-virtual {p1}, Ll/ۗ᩺֫;->ۚ()I
+
+    move-result v9
+
+    shl-int/2addr v5, v8
+
+    shr-int/lit8 v8, v6, 0x4
+
+    or-int/2addr v5, v8
+
+    and-int/lit8 v6, v6, 0xf
+
+    shl-int/lit8 v6, v6, 0x8
+
+    or-int/2addr v6, v9
+
+    new-instance v8, Landroid/graphics/Rect;
+
+    add-int/2addr v4, v7
+
+    add-int/2addr v6, v7
+
+    invoke-direct {v8, v3, v5, v4, v6}, Landroid/graphics/Rect;-><init>(IIII)V
+
+    iput-object v8, p0, Ll/ܿ᩸֨;->֫:Landroid/graphics/Rect;
+
+    goto :goto_17
+
+    :pswitch_84
+    invoke-virtual {p1}, Ll/ۗ᩺֫;->֫()I
+
+    move-result v3
+
+    if-lt v3, v2, :cond_f4
+
+    iget-boolean v3, p0, Ll/ܿ᩸֨;->ۙ:Z
+
+    if-nez v3, :cond_8f
+
+    goto :goto_f4
+
+    :cond_8f
+    invoke-virtual {p1}, Ll/ۗ᩺֫;->ۚ()I
+
+    move-result v3
+
+    invoke-virtual {p1}, Ll/ۗ᩺֫;->ۚ()I
+
+    move-result v8
+
+    aget v9, v4, v6
+
+    shr-int/lit8 v10, v3, 0x4
+
+    invoke-static {v9, v10}, Ll/ܿ᩸֨;->֫(II)I
+
+    move-result v9
+
+    aput v9, v4, v6
+
+    aget v6, v4, v2
+
+    and-int/lit8 v3, v3, 0xf
+
+    invoke-static {v6, v3}, Ll/ܿ᩸֨;->֫(II)I
+
+    move-result v3
+
+    aput v3, v4, v2
+
+    aget v3, v4, v7
+
+    shr-int/lit8 v6, v8, 0x4
+
+    invoke-static {v3, v6}, Ll/ܿ᩸֨;->֫(II)I
+
+    move-result v3
+
+    aput v3, v4, v7
+
+    aget v3, v4, v5
+
+    and-int/lit8 v6, v8, 0xf
+
+    invoke-static {v3, v6}, Ll/ܿ᩸֨;->֫(II)I
+
+    move-result v3
+
+    aput v3, v4, v5
+
+    goto/16 :goto_17
+
+    :pswitch_c1
+    invoke-virtual {p1}, Ll/ۗ᩺֫;->֫()I
+
+    move-result v3
+
+    if-ge v3, v2, :cond_c8
+
+    goto :goto_f4
+
+    :cond_c8
+    invoke-virtual {p1}, Ll/ۗ᩺֫;->ۚ()I
+
+    move-result v3
+
+    invoke-virtual {p1}, Ll/ۗ᩺֫;->ۚ()I
+
+    move-result v8
+
+    shr-int/lit8 v9, v3, 0x4
+
+    invoke-static {v9, v0}, Ll/ܿ᩸֨;->֫(I[I)I
+
+    move-result v9
+
+    aput v9, v4, v6
+
+    and-int/lit8 v3, v3, 0xf
+
+    invoke-static {v3, v0}, Ll/ܿ᩸֨;->֫(I[I)I
+
+    move-result v3
+
+    aput v3, v4, v2
+
+    shr-int/lit8 v3, v8, 0x4
+
+    invoke-static {v3, v0}, Ll/ܿ᩸֨;->֫(I[I)I
+
+    move-result v3
+
+    aput v3, v4, v7
+
+    and-int/lit8 v3, v8, 0xf
+
+    invoke-static {v3, v0}, Ll/ܿ᩸֨;->֫(I[I)I
+
+    move-result v3
+
+    aput v3, v4, v5
+
+    iput-boolean v7, p0, Ll/ܿ᩸֨;->ۙ:Z
+
+    goto/16 :goto_17
+
+    :cond_f4
+    :goto_f4
+    return-void
+
+    nop
+
+    :pswitch_data_f6
+    .packed-switch 0x0
+        :pswitch_17
+        :pswitch_17
+        :pswitch_17
+        :pswitch_c1
+        :pswitch_84
+        :pswitch_47
+        :pswitch_32
+    .end packed-switch
+.end method
+
+.method public final ֫(Ll/ۗ᩺֫;)Ll/۫ۖ֫;
+    .registers 7
+
+    iget-object v0, p0, Ll/ܿ᩸֨;->ܶ:[I
+
+    if-eqz v0, :cond_a1
+
+    iget-boolean v0, p0, Ll/ܿ᩸֨;->᩵:Z
+
+    if-eqz v0, :cond_a1
+
+    iget-boolean v0, p0, Ll/ܿ᩸֨;->ۙ:Z
+
+    if-eqz v0, :cond_a1
+
+    iget-object v0, p0, Ll/ܿ᩸֨;->֫:Landroid/graphics/Rect;
+
+    if-eqz v0, :cond_a1
+
+    iget v1, p0, Ll/ܿ᩸֨;->ۡ:I
+
+    const/4 v2, -0x1
+
+    if-eq v1, v2, :cond_a1
+
+    iget v1, p0, Ll/ܿ᩸֨;->۟:I
+
+    if-eq v1, v2, :cond_a1
+
+    invoke-virtual {v0}, Landroid/graphics/Rect;->width()I
+
+    move-result v0
+
+    const/4 v1, 0x2
+
+    if-lt v0, v1, :cond_a1
+
+    iget-object v0, p0, Ll/ܿ᩸֨;->֫:Landroid/graphics/Rect;
+
+    invoke-virtual {v0}, Landroid/graphics/Rect;->height()I
+
+    move-result v0
+
+    if-ge v0, v1, :cond_29
+
+    goto :goto_a1
+
+    :cond_29
+    iget-object v0, p0, Ll/ܿ᩸֨;->֫:Landroid/graphics/Rect;
+
+    invoke-virtual {v0}, Landroid/graphics/Rect;->width()I
+
+    move-result v1
+
+    invoke-virtual {v0}, Landroid/graphics/Rect;->height()I
+
+    move-result v2
+
+    mul-int v2, v2, v1
+
+    new-array v1, v2, [I
+
+    new-instance v2, Ll/᩹᩺֫;
+
+    invoke-direct {v2}, Ll/᩹᩺֫;-><init>()V
+
+    iget v3, p0, Ll/ܿ᩸֨;->ۡ:I
+
+    invoke-virtual {p1, v3}, Ll/ۗ᩺֫;->ۙ(I)V
+
+    invoke-virtual {v2, p1}, Ll/᩹᩺֫;->֫(Ll/ۗ᩺֫;)V
+
+    const/4 v3, 0x1
+
+    invoke-direct {p0, v2, v3, v0, v1}, Ll/ܿ᩸֨;->֫(Ll/᩹᩺֫;ZLandroid/graphics/Rect;[I)V
+
+    iget v3, p0, Ll/ܿ᩸֨;->۟:I
+
+    invoke-virtual {p1, v3}, Ll/ۗ᩺֫;->ۙ(I)V
+
+    invoke-virtual {v2, p1}, Ll/᩹᩺֫;->֫(Ll/ۗ᩺֫;)V
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, v2, p1, v0, v1}, Ll/ܿ᩸֨;->֫(Ll/᩹᩺֫;ZLandroid/graphics/Rect;[I)V
+
+    invoke-virtual {v0}, Landroid/graphics/Rect;->width()I
+
+    move-result v2
+
+    invoke-virtual {v0}, Landroid/graphics/Rect;->height()I
+
+    move-result v3
+
+    sget-object v4, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
+
+    invoke-static {v1, v2, v3, v4}, Landroid/graphics/Bitmap;->createBitmap([IIILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
+
+    move-result-object v1
+
+    new-instance v2, Ll/ܿۖ֫;
+
+    invoke-direct {v2}, Ll/ܿۖ֫;-><init>()V
+
+    invoke-virtual {v2, v1}, Ll/ܿۖ֫;->֫(Landroid/graphics/Bitmap;)V
+
+    iget v1, v0, Landroid/graphics/Rect;->left:I
+
+    int-to-float v1, v1
+
+    iget v3, p0, Ll/ܿ᩸֨;->۫:I
+
+    int-to-float v3, v3
+
+    div-float/2addr v1, v3
+
+    invoke-virtual {v2, v1}, Ll/ܿۖ֫;->֨(F)V
+
+    invoke-virtual {v2, p1}, Ll/ܿۖ֫;->֨(I)V
+
+    iget v1, v0, Landroid/graphics/Rect;->top:I
+
+    int-to-float v1, v1
+
+    iget v3, p0, Ll/ܿ᩸֨;->ܿ:I
+
+    int-to-float v3, v3
+
+    div-float/2addr v1, v3
+
+    invoke-virtual {v2, v1, p1}, Ll/ܿۖ֫;->֫(FI)V
+
+    invoke-virtual {v2, p1}, Ll/ܿۖ֫;->֫(I)V
+
+    invoke-virtual {v0}, Landroid/graphics/Rect;->width()I
+
+    move-result p1
+
+    int-to-float p1, p1
+
+    iget v1, p0, Ll/ܿ᩸֨;->۫:I
+
+    int-to-float v1, v1
+
+    div-float/2addr p1, v1
+
+    invoke-virtual {v2, p1}, Ll/ܿۖ֫;->۟(F)V
+
+    invoke-virtual {v0}, Landroid/graphics/Rect;->height()I
+
+    move-result p1
+
+    int-to-float p1, p1
+
+    iget v0, p0, Ll/ܿ᩸֨;->ܿ:I
+
+    int-to-float v0, v0
+
+    div-float/2addr p1, v0
+
+    invoke-virtual {v2, p1}, Ll/ܿۖ֫;->֫(F)V
+
+    invoke-virtual {v2}, Ll/ܿۖ֫;->֫()Ll/۫ۖ֫;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_a1
+    :goto_a1
+    const/4 p1, 0x0
+
+    return-object p1
+.end method
+
+.method public final ֫()V
+    .registers 2
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Ll/ܿ᩸֨;->ۙ:Z
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Ll/ܿ᩸֨;->֫:Landroid/graphics/Rect;
+
+    const/4 v0, -0x1
+
+    iput v0, p0, Ll/ܿ᩸֨;->ۡ:I
+
+    iput v0, p0, Ll/ܿ᩸֨;->۟:I
+
+    return-void
+.end method
+
+.method public final ֫(Ljava/lang/String;)V
+    .registers 11
+
+    invoke-virtual {p1}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p1
+
+    sget-object v0, Ll/ᩳ᩺֫;->۟:Ljava/lang/String;
+
+    const-string v0, "\\r?\\n"
+
+    const/4 v1, -0x1
+
+    invoke-virtual {p1, v0, v1}, Ljava/lang/String;->split(Ljava/lang/String;I)[Ljava/lang/String;
+
+    move-result-object p1
+
+    array-length v0, p1
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    :goto_10
+    if-ge v3, v0, :cond_7e
+
+    aget-object v4, p1, v3
+
+    const-string v5, "palette: "
+
+    invoke-virtual {v4, v5}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_46
+
+    const/16 v5, 0x9
+
+    invoke-virtual {v4, v5}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v4
+
+    const-string v5, ","
+
+    invoke-virtual {v4, v5, v1}, Ljava/lang/String;->split(Ljava/lang/String;I)[Ljava/lang/String;
+
+    move-result-object v4
+
+    array-length v5, v4
+
+    new-array v5, v5, [I
+
+    iput-object v5, p0, Ll/ܿ᩸֨;->ܶ:[I
+
+    const/4 v5, 0x0
+
+    :goto_2e
+    array-length v6, v4
+
+    if-ge v5, v6, :cond_7b
+
+    iget-object v6, p0, Ll/ܿ᩸֨;->ܶ:[I
+
+    aget-object v7, v4, v5
+
+    invoke-virtual {v7}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v7
+
+    const/16 v8, 0x10
+
+    :try_start_3b
+    invoke-static {v7, v8}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;I)I
+
+    move-result v7
+    :try_end_3f
+    .catch Ljava/lang/RuntimeException; {:try_start_3b .. :try_end_3f} :catch_40
+
+    goto :goto_41
+
+    :catch_40
+    const/4 v7, 0x0
+
+    :goto_41
+    aput v7, v6, v5
+
+    add-int/lit8 v5, v5, 0x1
+
+    goto :goto_2e
+
+    :cond_46
+    const-string v5, "size: "
+
+    invoke-virtual {v4, v5}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_7b
+
+    const/4 v5, 0x6
+
+    invoke-virtual {v4, v5}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v4
+
+    const-string v5, "x"
+
+    invoke-virtual {v4, v5, v1}, Ljava/lang/String;->split(Ljava/lang/String;I)[Ljava/lang/String;
+
+    move-result-object v4
+
+    array-length v5, v4
+
+    const/4 v6, 0x2
+
+    if-ne v5, v6, :cond_7b
+
+    :try_start_61
+    aget-object v5, v4, v2
+
+    invoke-static {v5}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result v5
+
+    iput v5, p0, Ll/ܿ᩸֨;->۫:I
+
+    const/4 v5, 0x1
+
+    aget-object v4, v4, v5
+
+    invoke-static {v4}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result v4
+
+    iput v4, p0, Ll/ܿ᩸֨;->ܿ:I
+
+    iput-boolean v5, p0, Ll/ܿ᩸֨;->᩵:Z
+    :try_end_74
+    .catch Ljava/lang/RuntimeException; {:try_start_61 .. :try_end_74} :catch_75
+
+    goto :goto_7b
+
+    :catch_75
+    move-exception v4
+
+    const-string v5, "Parsing IDX failed"
+
+    invoke-static {v5, v4}, Ll/۫᩺֫;->ۡ(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    :cond_7b
+    :goto_7b
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_10
+
+    :cond_7e
+    return-void
+.end method

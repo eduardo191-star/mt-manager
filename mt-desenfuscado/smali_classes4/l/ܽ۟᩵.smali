@@ -1,0 +1,74 @@
+.class public final Ll/ܽ۟᩵;
+.super Ljava/lang/Object;
+.source "J57U"
+
+
+# instance fields
+.field public final ֨:I
+
+.field public final ֫:Ll/ۧ᩵᩵;
+
+.field public final ۟:I
+
+.field public final ۡ:J
+
+
+# direct methods
+.method public constructor <init>(Ll/ۧ᩵᩵;JII)V
+    .registers 7
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const-string v0, "document"
+
+    invoke-static {p1, v0}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    iput-object p1, p0, Ll/ܽ۟᩵;->֫:Ll/ۧ᩵᩵;
+
+    iput-wide p2, p0, Ll/ܽ۟᩵;->ۡ:J
+
+    iput p4, p0, Ll/ܽ۟᩵;->۟:I
+
+    iput p5, p0, Ll/ܽ۟᩵;->֨:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ll/ۧ᩵᩵;IIZ)Z
+    .registers 9
+
+    if-eqz p4, :cond_1a
+
+    iget-object p4, p0, Ll/ܽ۟᩵;->֫:Ll/ۧ᩵᩵;
+
+    if-ne p4, p1, :cond_1a
+
+    iget-wide v0, p0, Ll/ܽ۟᩵;->ۡ:J
+
+    invoke-virtual {p1}, Ll/ۧ᩵᩵;->֡()J
+
+    move-result-wide v2
+
+    cmp-long p1, v0, v2
+
+    if-nez p1, :cond_1a
+
+    iget p1, p0, Ll/ܽ۟᩵;->۟:I
+
+    if-ne p1, p2, :cond_1a
+
+    iget p1, p0, Ll/ܽ۟᩵;->֨:I
+
+    if-ne p1, p3, :cond_1a
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_1a
+    const/4 p1, 0x0
+
+    return p1
+.end method

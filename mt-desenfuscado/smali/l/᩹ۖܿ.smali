@@ -1,0 +1,228 @@
+.class public final Ll/᩹ۖܿ;
+.super Ljava/lang/Object;
+.source "577G"
+
+
+# direct methods
+.method public static ֫(Lbin/mt/json/JSONArray;)Lbin/mt/json/JSONArray;
+    .registers 11
+
+    invoke-static {}, Lbin/mt/json/JSON;->array()Lbin/mt/json/JSONArray;
+
+    move-result-object v0
+
+    if-nez p0, :cond_8
+
+    goto/16 :goto_8a
+
+    :cond_8
+    invoke-virtual {p0}, Lbin/mt/json/JSONArray;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :goto_c
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_8a
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lbin/mt/json/JSONValue;
+
+    invoke-virtual {v1}, Lbin/mt/json/JSONValue;->asObject()Lbin/mt/json/JSONObject;
+
+    move-result-object v1
+
+    const-string v2, "line"
+
+    invoke-virtual {v1, v2}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v3
+
+    const-string v4, "column"
+
+    invoke-virtual {v1, v4}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v5
+
+    invoke-static {}, Lbin/mt/json/JSON;->object()Lbin/mt/json/JSONObject;
+
+    move-result-object v6
+
+    const-string v7, "locator"
+
+    invoke-static {v1}, Ll/᩹ۖܿ;->֫(Lbin/mt/json/JSONObject;)Lbin/mt/json/JSONValue;
+
+    move-result-object v8
+
+    invoke-virtual {v6, v7, v8}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v6
+
+    const-string v7, "className"
+
+    const/4 v8, 0x0
+
+    invoke-virtual {v1, v7, v8}, Lbin/mt/json/JSONObject;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-virtual {v6, v7, v9}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v6
+
+    const-string v7, "errorCode"
+
+    invoke-virtual {v1, v7, v8}, Lbin/mt/json/JSONObject;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-virtual {v6, v7, v9}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v6
+
+    const-string v7, "message"
+
+    invoke-virtual {v1, v7, v8}, Lbin/mt/json/JSONObject;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-virtual {v6, v7, v8}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v6
+
+    const/4 v7, -0x1
+
+    if-eqz v3, :cond_68
+
+    invoke-virtual {v3}, Lbin/mt/json/JSONValue;->isNull()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_5f
+
+    goto :goto_68
+
+    :cond_5f
+    invoke-virtual {v1, v2, v7}, Lbin/mt/json/JSONObject;->getInt(Ljava/lang/String;I)I
+
+    move-result v3
+
+    invoke-static {v3}, Lbin/mt/json/JSON;->value(I)Lbin/mt/json/JSONValue;
+
+    move-result-object v3
+
+    goto :goto_6a
+
+    :cond_68
+    :goto_68
+    sget-object v3, Lbin/mt/json/JSON;->NULL:Lbin/mt/json/JSONValue;
+
+    :goto_6a
+    invoke-virtual {v6, v2, v3}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    if-eqz v5, :cond_80
+
+    invoke-virtual {v5}, Lbin/mt/json/JSONValue;->isNull()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_77
+
+    goto :goto_80
+
+    :cond_77
+    invoke-virtual {v1, v4, v7}, Lbin/mt/json/JSONObject;->getInt(Ljava/lang/String;I)I
+
+    move-result v1
+
+    invoke-static {v1}, Lbin/mt/json/JSON;->value(I)Lbin/mt/json/JSONValue;
+
+    move-result-object v1
+
+    goto :goto_82
+
+    :cond_80
+    :goto_80
+    sget-object v1, Lbin/mt/json/JSON;->NULL:Lbin/mt/json/JSONValue;
+
+    :goto_82
+    invoke-virtual {v2, v4, v1}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lbin/mt/json/JSONArray;->add(Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONArray;
+
+    goto :goto_c
+
+    :cond_8a
+    :goto_8a
+    return-object v0
+.end method
+
+.method public static ֫()Lbin/mt/json/JSONObject;
+    .registers 2
+
+    const-string v0, "No tool-specific diagnostics."
+
+    invoke-static {}, Lbin/mt/json/JSON;->object()Lbin/mt/json/JSONObject;
+
+    move-result-object v1
+
+    invoke-static {v1, v0}, Ll/ۡ᩵ܿ;->֫(Lbin/mt/json/JSONObject;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static ֫(Lbin/mt/json/JSONObject;)Lbin/mt/json/JSONValue;
+    .registers 4
+
+    const-string v0, "locator"
+
+    invoke-virtual {p0, v0}, Lbin/mt/json/JSONObject;->get(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_13
+
+    invoke-virtual {v0}, Lbin/mt/json/JSONValue;->isNull()Z
+
+    move-result v1
+
+    if-nez v1, :cond_13
+
+    invoke-static {v0}, Ll/᩺ۙܿ;->ۡ(Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONValue;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_13
+    const-string v0, "targetType"
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p0, v0, v1}, Lbin/mt/json/JSONObject;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v2, "target"
+
+    invoke-virtual {p0, v2, v1}, Lbin/mt/json/JSONObject;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v0, p0}, Ll/ۛۖܿ;->֨(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object p0
+
+    return-object p0
+.end method

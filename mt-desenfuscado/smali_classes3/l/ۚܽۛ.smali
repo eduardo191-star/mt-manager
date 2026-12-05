@@ -1,0 +1,98 @@
+.class public abstract Ll/ۚܽۛ;
+.super Ljava/lang/Object;
+.source "37P4"
+
+# interfaces
+.implements Ll/ۗܽۛ;
+
+
+# instance fields
+.field public final ᩹:Ljava/lang/Object;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Object;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۚܽۛ;->᩹:Ljava/lang/Object;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public toString()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۚܽۛ;->᩹:Ljava/lang/Object;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public abstract ֫(Ll/ۜܽۛ;)Ljava/util/Collection;
+.end method
+
+.method public final ֫(Ll/ᩴܽۛ;Ljava/lang/Object;)V
+    .registers 9
+
+    invoke-virtual {p1, p0, p2}, Ll/ᩴܽۛ;->֫(Ll/ۚܽۛ;Ljava/lang/Object;)V
+
+    invoke-virtual {p0}, Ll/ۚܽۛ;->۟()[Ll/ۜܽۛ;
+
+    move-result-object v0
+
+    array-length v1, v0
+
+    const/4 v2, 0x0
+
+    :goto_9
+    if-ge v2, v1, :cond_2d
+
+    aget-object v3, v0, v2
+
+    new-instance v4, Ljava/util/ArrayList;
+
+    invoke-virtual {p0, v3}, Ll/ۚܽۛ;->֫(Ll/ۜܽۛ;)Ljava/util/Collection;
+
+    move-result-object v5
+
+    invoke-direct {v4, v5}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    invoke-virtual {v4}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v4
+
+    :goto_1a
+    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_2a
+
+    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Ll/ۚܽۛ;
+
+    invoke-virtual {p1, v3, p0, v5, p2}, Ll/ᩴܽۛ;->֫(Ll/ۜܽۛ;Ll/ۚܽۛ;Ll/ۚܽۛ;Ljava/lang/Object;)V
+
+    goto :goto_1a
+
+    :cond_2a
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_9
+
+    :cond_2d
+    return-void
+.end method
+
+.method public abstract ۟()[Ll/ۜܽۛ;
+.end method

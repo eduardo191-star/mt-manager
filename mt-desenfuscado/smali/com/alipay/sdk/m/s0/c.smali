@@ -1,0 +1,250 @@
+.class public Lcom/alipay/sdk/m/s0/c;
+.super Ljava/lang/Object;
+.source "N673"
+
+
+# static fields
+.field public static a:Lcom/alipay/sdk/m/s0/b;
+
+.field public static final b:Ljava/lang/Object;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Ljava/lang/Object;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lcom/alipay/sdk/m/s0/c;->b:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public static a(Lcom/alipay/sdk/m/s0/b;)J
+    .registers 7
+
+    if-eqz p0, :cond_48
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/s0/b;->c()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/s0/b;->d()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/s0/b;->a()J
+
+    move-result-wide v2
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/s0/b;->e()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {p0}, Lcom/alipay/sdk/m/s0/b;->b()Ljava/lang/String;
+
+    move-result-object p0
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/alipay/sdk/m/q0/f;->b(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_48
+
+    new-instance v0, Ljava/util/zip/Adler32;
+
+    invoke-direct {v0}, Ljava/util/zip/Adler32;-><init>()V
+
+    invoke-virtual {v0}, Ljava/util/zip/Adler32;->reset()V
+
+    invoke-virtual {p0}, Ljava/lang/String;->getBytes()[B
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/util/zip/Adler32;->update([B)V
+
+    invoke-virtual {v0}, Ljava/util/zip/Adler32;->getValue()J
+
+    move-result-wide v0
+
+    return-wide v0
+
+    :cond_48
+    const-wide/16 v0, 0x0
+
+    return-wide v0
+.end method
+
+.method public static a(Landroid/content/Context;)Lcom/alipay/sdk/m/s0/b;
+    .registers 7
+
+    if-eqz p0, :cond_54
+
+    sget-object v0, Lcom/alipay/sdk/m/s0/c;->b:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    :try_start_5
+    invoke-static {p0}, Lcom/alipay/sdk/m/s0/d;->a(Landroid/content/Context;)Lcom/alipay/sdk/m/s0/d;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lcom/alipay/sdk/m/s0/d;->e()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lcom/alipay/sdk/m/q0/f;->b(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_4f
+
+    const-string v2, "\n"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_26
+
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    add-int/lit8 v2, v2, -0x1
+
+    const/4 v3, 0x0
+
+    invoke-virtual {v1, v3, v2}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v1
+
+    :cond_26
+    new-instance v2, Lcom/alipay/sdk/m/s0/b;
+
+    invoke-direct {v2}, Lcom/alipay/sdk/m/s0/b;-><init>()V
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v3
+
+    invoke-static {p0}, Lcom/alipay/sdk/m/q0/d;->a(Landroid/content/Context;)Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-static {p0}, Lcom/alipay/sdk/m/q0/d;->b(Landroid/content/Context;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v2, v5}, Lcom/alipay/sdk/m/s0/b;->c(Ljava/lang/String;)V
+
+    invoke-virtual {v2, v5}, Lcom/alipay/sdk/m/s0/b;->a(Ljava/lang/String;)V
+
+    invoke-virtual {v2, v3, v4}, Lcom/alipay/sdk/m/s0/b;->b(J)V
+
+    invoke-virtual {v2, p0}, Lcom/alipay/sdk/m/s0/b;->b(Ljava/lang/String;)V
+
+    invoke-virtual {v2, v1}, Lcom/alipay/sdk/m/s0/b;->d(Ljava/lang/String;)V
+
+    invoke-static {v2}, Lcom/alipay/sdk/m/s0/c;->a(Lcom/alipay/sdk/m/s0/b;)J
+
+    move-result-wide v3
+
+    invoke-virtual {v2, v3, v4}, Lcom/alipay/sdk/m/s0/b;->a(J)V
+
+    monitor-exit v0
+
+    return-object v2
+
+    :cond_4f
+    monitor-exit v0
+
+    goto :goto_54
+
+    :catchall_51
+    move-exception p0
+
+    monitor-exit v0
+    :try_end_53
+    .catchall {:try_start_5 .. :try_end_53} :catchall_51
+
+    throw p0
+
+    :cond_54
+    :goto_54
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public static declared-synchronized b(Landroid/content/Context;)Lcom/alipay/sdk/m/s0/b;
+    .registers 3
+
+    const-class v0, Lcom/alipay/sdk/m/s0/c;
+
+    monitor-enter v0
+
+    :try_start_3
+    sget-object v1, Lcom/alipay/sdk/m/s0/c;->a:Lcom/alipay/sdk/m/s0/b;
+    :try_end_5
+    .catchall {:try_start_3 .. :try_end_5} :catchall_16
+
+    if-eqz v1, :cond_9
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_9
+    if-eqz p0, :cond_13
+
+    :try_start_b
+    invoke-static {p0}, Lcom/alipay/sdk/m/s0/c;->a(Landroid/content/Context;)Lcom/alipay/sdk/m/s0/b;
+
+    move-result-object p0
+
+    sput-object p0, Lcom/alipay/sdk/m/s0/c;->a:Lcom/alipay/sdk/m/s0/b;
+    :try_end_11
+    .catchall {:try_start_b .. :try_end_11} :catchall_16
+
+    monitor-exit v0
+
+    return-object p0
+
+    :cond_13
+    monitor-exit v0
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :catchall_16
+    move-exception p0
+
+    :try_start_17
+    monitor-exit v0
+    :try_end_18
+    .catchall {:try_start_17 .. :try_end_18} :catchall_16
+
+    throw p0
+.end method

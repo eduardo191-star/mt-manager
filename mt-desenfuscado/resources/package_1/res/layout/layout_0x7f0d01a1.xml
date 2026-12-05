@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<merge android:layout_width="fill_parent"
+       android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <LinearLayout android:layout_gravity="top"
+                android:orientation="horizontal"
+                android:id="@id/id_0x7f0a040b"
+                android:paddingLeft="@dimen/dimen_0x7f0702b6"
+                android:paddingRight="@dimen/dimen_0x7f0702b6"
+                android:baselineAligned="false"
+                android:paddingStart="@dimen/dimen_0x7f0702b6"
+                android:paddingEnd="@dimen/dimen_0x7f0702b6"
+                style="?attr/attr_0x7f040320">
+    <FrameLayout android:id="@id/id_0x7f0a040d"
+                 android:paddingLeft="@dimen/dimen_0x7f0702bc"
+                 android:focusable="true"
+                 android:focusableInTouchMode="true"
+                 android:layout_width="0.0dp"
+                 android:layout_height="fill_parent"
+                 android:layout_weight="1.0"
+                 android:paddingStart="@dimen/dimen_0x7f0702bc">
+      <include layout="@layout/layout_0x7f0d01a4" />
+      <include layout="@layout/layout_0x7f0d01a3" />
+    </FrameLayout>
+    <include layout="@layout/layout_0x7f0d01a5" />
+  </LinearLayout>
+  <View android:layout_gravity="bottom"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dimen_0x7f0702b8"
+        style="?attr/attr_0x7f04031f" />
+</merge>

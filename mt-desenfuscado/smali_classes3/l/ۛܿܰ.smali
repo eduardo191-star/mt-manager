@@ -1,0 +1,82 @@
+.class public final Ll/ۛܿܰ;
+.super Ll/֫ܿܰ;
+.source "R9DK"
+
+# interfaces
+.implements Ljava/lang/Iterable;
+
+
+# instance fields
+.field public ۗ:[B
+
+.field public final ᩴ:Ljava/util/HashSet;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    const/4 v0, 0x0
+
+    throw v0
+.end method
+
+.method public constructor <init>(Ljava/util/HashSet;[B)V
+    .registers 4
+
+    sget-object v0, Ll/ܰܿܰ;->۬:Ll/ܰܿܰ;
+
+    invoke-direct {p0, v0}, Ll/֫ܿܰ;-><init>(Ll/ܰܿܰ;)V
+
+    iput-object p1, p0, Ll/ۛܿܰ;->ᩴ:Ljava/util/HashSet;
+
+    iput-object p2, p0, Ll/ۛܿܰ;->ۗ:[B
+
+    return-void
+.end method
+
+.method public static synthetic ֫(Ll/ۛܿܰ;[B)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ۛܿܰ;->ۗ:[B
+
+    return-void
+.end method
+
+.method public static synthetic ֫(Ll/ۛܿܰ;)[B
+    .registers 1
+
+    iget-object p0, p0, Ll/ۛܿܰ;->ۗ:[B
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final getValue()Ljava/lang/Object;
+    .registers 3
+
+    new-instance v0, Ljava/util/HashSet;
+
+    iget-object v1, p0, Ll/ۛܿܰ;->ᩴ:Ljava/util/HashSet;
+
+    invoke-direct {v0, v1}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
+
+    return-object v0
+.end method
+
+.method public final iterator()Ljava/util/Iterator;
+    .registers 3
+
+    new-instance v0, Ljava/util/HashSet;
+
+    iget-object v1, p0, Ll/ۛܿܰ;->ᩴ:Ljava/util/HashSet;
+
+    invoke-direct {v0, v1}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
+
+    invoke-virtual {v0}, Ljava/util/HashSet;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    return-object v0
+.end method

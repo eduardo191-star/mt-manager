@@ -1,0 +1,100 @@
+.class public final Ll/ۚܳܿ;
+.super Ljava/lang/Object;
+.source "H74N"
+
+# interfaces
+.implements Ll/۠۬۫;
+
+
+# instance fields
+.field public final ۗ:Ll/ۖܳܿ;
+
+.field public final ᩹:Ll/۠۬۫;
+
+
+# direct methods
+.method public constructor <init>(Ll/۠۬۫;Ll/ۖܳܿ;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۚܳܿ;->᩹:Ll/۠۬۫;
+
+    iput-object p2, p0, Ll/ۚܳܿ;->ۗ:Ll/ۖܳܿ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 2
+
+    iget-object v0, p0, Ll/ۚܳܿ;->᩹:Ll/۠۬۫;
+
+    invoke-interface {v0}, Ljava/io/Closeable;->close()V
+
+    return-void
+.end method
+
+.method public final length()J
+    .registers 3
+
+    :try_start_0
+    iget-object v0, p0, Ll/ۚܳܿ;->᩹:Ll/۠۬۫;
+
+    invoke-interface {v0}, Ll/۠۬۫;->length()J
+
+    move-result-wide v0
+    :try_end_6
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_6} :catch_7
+
+    return-wide v0
+
+    :catch_7
+    move-exception v0
+
+    iget-object v1, p0, Ll/ۚܳܿ;->ۗ:Ll/ۖܳܿ;
+
+    invoke-static {v1}, Ll/ۖܳܿ;->֨(Ll/ۖܳܿ;)V
+
+    new-instance v1, Ll/᩺ܳܿ;
+
+    invoke-direct {v1, v0}, Ll/᩺ܳܿ;-><init>(Ljava/io/IOException;)V
+
+    throw v1
+.end method
+
+.method public final ֨(J[BII)V
+    .registers 12
+
+    :try_start_0
+    iget-object v0, p0, Ll/ۚܳܿ;->᩹:Ll/۠۬۫;
+
+    move-wide v1, p1
+
+    move-object v3, p3
+
+    move v4, p4
+
+    move v5, p5
+
+    invoke-interface/range {v0 .. v5}, Ll/۠۬۫;->֨(J[BII)V
+    :try_end_9
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_9} :catch_a
+
+    return-void
+
+    :catch_a
+    move-exception p1
+
+    iget-object p2, p0, Ll/ۚܳܿ;->ۗ:Ll/ۖܳܿ;
+
+    invoke-static {p2}, Ll/ۖܳܿ;->֨(Ll/ۖܳܿ;)V
+
+    new-instance p2, Ll/᩺ܳܿ;
+
+    invoke-direct {p2, p1}, Ll/᩺ܳܿ;-><init>(Ljava/io/IOException;)V
+
+    throw p2
+.end method

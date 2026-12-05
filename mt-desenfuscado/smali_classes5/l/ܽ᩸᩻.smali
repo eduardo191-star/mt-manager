@@ -1,0 +1,277 @@
+.class public final Ll/ܽ᩸᩻;
+.super Ljava/lang/Object;
+.source "TCH0"
+
+# interfaces
+.implements Ll/᩷᩸᩻;
+.implements Ll/ۙܿ᩸;
+
+
+# instance fields
+.field public ۗ:I
+
+.field public final ᩴ:I
+
+.field public final ᩹:[C
+
+
+# direct methods
+.method public constructor <init>([CI)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܽ᩸᩻;->᩹:[C
+
+    iput p2, p0, Ll/ܽ᩸᩻;->ᩴ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic add(Ljava/lang/Object;)V
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۤ᩸᩻;->֫(Ll/᩷᩸᩻;Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public final bridge synthetic forEachRemaining(Ljava/lang/Object;)V
+    .registers 2
+
+    check-cast p1, Ll/᩺᩸᩻;
+
+    invoke-virtual {p0, p1}, Ll/ܽ᩸᩻;->֨(Ll/᩺᩸᩻;)V
+
+    return-void
+.end method
+
+.method public final synthetic forEachRemaining(Ljava/util/function/Consumer;)V
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/᩹᩸᩻;->֫(Ll/ۗ᩸᩻;Ljava/util/function/Consumer;)V
+
+    return-void
+.end method
+
+.method public final hasNext()Z
+    .registers 3
+
+    iget v0, p0, Ll/ܽ᩸᩻;->ۗ:I
+
+    iget v1, p0, Ll/ܽ᩸᩻;->ᩴ:I
+
+    if-ge v0, v1, :cond_8
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_8
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final hasPrevious()Z
+    .registers 2
+
+    iget v0, p0, Ll/ܽ᩸᩻;->ۗ:I
+
+    if-lez v0, :cond_6
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_6
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final next()Ljava/lang/Object;
+    .registers 2
+
+    invoke-static {p0}, Ll/᩹᩸᩻;->֫(Ll/᩷᩸᩻;)Ljava/lang/Character;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final nextIndex()I
+    .registers 2
+
+    iget v0, p0, Ll/ܽ᩸᩻;->ۗ:I
+
+    return v0
+.end method
+
+.method public final previous()Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/ܽ᩸᩻;->᩷֫()C
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Character;->valueOf(C)Ljava/lang/Character;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final previousIndex()I
+    .registers 2
+
+    iget v0, p0, Ll/ܽ᩸᩻;->ۗ:I
+
+    add-int/lit8 v0, v0, -0x1
+
+    return v0
+.end method
+
+.method public final remove()V
+    .registers 2
+
+    new-instance v0, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {v0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    throw v0
+.end method
+
+.method public final bridge synthetic set(Ljava/lang/Object;)V
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۤ᩸᩻;->֨(Ll/᩷᩸᩻;Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public final ֨(Ll/᩺᩸᩻;)V
+    .registers 4
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    :goto_3
+    iget v0, p0, Ll/ܽ᩸᩻;->ۗ:I
+
+    iget v1, p0, Ll/ܽ᩸᩻;->ᩴ:I
+
+    if-ge v0, v1, :cond_17
+
+    iget-object v1, p0, Ll/ܽ᩸᩻;->᩹:[C
+
+    aget-char v0, v1, v0
+
+    invoke-interface {p1, v0}, Ll/᩺᩸᩻;->ۡ(C)V
+
+    iget v0, p0, Ll/ܽ᩸᩻;->ۗ:I
+
+    add-int/lit8 v0, v0, 0x1
+
+    iput v0, p0, Ll/ܽ᩸᩻;->ۗ:I
+
+    goto :goto_3
+
+    :cond_17
+    return-void
+.end method
+
+.method public final ֫(C)V
+    .registers 2
+
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {p1}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    throw p1
+.end method
+
+.method public final synthetic ֫(Ljava/lang/Character;)V
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۤ᩸᩻;->֫(Ll/᩷᩸᩻;Ljava/lang/Character;)V
+
+    return-void
+.end method
+
+.method public final ۖ֨()C
+    .registers 3
+
+    invoke-virtual {p0}, Ll/ܽ᩸᩻;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_11
+
+    iget v0, p0, Ll/ܽ᩸᩻;->ۗ:I
+
+    add-int/lit8 v1, v0, 0x1
+
+    iput v1, p0, Ll/ܽ᩸᩻;->ۗ:I
+
+    iget-object v1, p0, Ll/ܽ᩸᩻;->᩹:[C
+
+    aget-char v0, v1, v0
+
+    return v0
+
+    :cond_11
+    new-instance v0, Ljava/util/NoSuchElementException;
+
+    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
+
+    throw v0
+.end method
+
+.method public final ۟(C)V
+    .registers 2
+
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {p1}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    throw p1
+.end method
+
+.method public final synthetic ۡ(Ljava/lang/Character;)V
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۤ᩸᩻;->֨(Ll/᩷᩸᩻;Ljava/lang/Character;)V
+
+    return-void
+.end method
+
+.method public final ᩷֫()C
+    .registers 3
+
+    invoke-virtual {p0}, Ll/ܽ᩸᩻;->hasPrevious()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_11
+
+    iget v0, p0, Ll/ܽ᩸᩻;->ۗ:I
+
+    add-int/lit8 v0, v0, -0x1
+
+    iput v0, p0, Ll/ܽ᩸᩻;->ۗ:I
+
+    iget-object v1, p0, Ll/ܽ᩸᩻;->᩹:[C
+
+    aget-char v0, v1, v0
+
+    return v0
+
+    :cond_11
+    new-instance v0, Ljava/util/NoSuchElementException;
+
+    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
+
+    throw v0
+.end method

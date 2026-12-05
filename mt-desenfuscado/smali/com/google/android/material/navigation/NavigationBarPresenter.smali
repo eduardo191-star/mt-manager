@@ -1,0 +1,219 @@
+.class public Lcom/google/android/material/navigation/NavigationBarPresenter;
+.super Ljava/lang/Object;
+.source "NavigationBarPresenter.java"
+
+# interfaces
+.implements Ll/ܿ۫;
+
+
+# instance fields
+.field public id:I
+
+.field public menu:Ll/ۘܿ;
+
+.field public menuView:Lcom/google/android/material/navigation/NavigationBarMenuView;
+
+.field public updateSuspended:Z
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Lcom/google/android/material/navigation/NavigationBarPresenter;->updateSuspended:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public collapseItemActionView(Ll/ۘܿ;Ll/᩷ܿ;)Z
+    .registers 3
+
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public expandItemActionView(Ll/ۘܿ;Ll/᩷ܿ;)Z
+    .registers 3
+
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public flagActionItems()Z
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public getId()I
+    .registers 2
+
+    iget v0, p0, Lcom/google/android/material/navigation/NavigationBarPresenter;->id:I
+
+    return v0
+.end method
+
+.method public getMenuView(Landroid/view/ViewGroup;)Ll/ۨ۫;
+    .registers 2
+
+    iget-object p1, p0, Lcom/google/android/material/navigation/NavigationBarPresenter;->menuView:Lcom/google/android/material/navigation/NavigationBarMenuView;
+
+    return-object p1
+.end method
+
+.method public initForMenu(Landroid/content/Context;Ll/ۘܿ;)V
+    .registers 3
+
+    iput-object p2, p0, Lcom/google/android/material/navigation/NavigationBarPresenter;->menu:Ll/ۘܿ;
+
+    iget-object p1, p0, Lcom/google/android/material/navigation/NavigationBarPresenter;->menuView:Lcom/google/android/material/navigation/NavigationBarMenuView;
+
+    invoke-virtual {p1, p2}, Lcom/google/android/material/navigation/NavigationBarMenuView;->initialize(Ll/ۘܿ;)V
+
+    return-void
+.end method
+
+.method public onCloseMenu(Ll/ۘܿ;Z)V
+    .registers 3
+
+    return-void
+.end method
+
+.method public onRestoreInstanceState(Landroid/os/Parcelable;)V
+    .registers 4
+
+    instance-of v0, p1, Lcom/google/android/material/navigation/NavigationBarPresenter$SavedState;
+
+    if-eqz v0, :cond_1e
+
+    iget-object v0, p0, Lcom/google/android/material/navigation/NavigationBarPresenter;->menuView:Lcom/google/android/material/navigation/NavigationBarMenuView;
+
+    check-cast p1, Lcom/google/android/material/navigation/NavigationBarPresenter$SavedState;
+
+    iget v1, p1, Lcom/google/android/material/navigation/NavigationBarPresenter$SavedState;->selectedItemId:I
+
+    invoke-virtual {v0, v1}, Lcom/google/android/material/navigation/NavigationBarMenuView;->tryRestoreSelectedItemId(I)V
+
+    iget-object v0, p0, Lcom/google/android/material/navigation/NavigationBarPresenter;->menuView:Lcom/google/android/material/navigation/NavigationBarMenuView;
+
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    iget-object p1, p1, Lcom/google/android/material/navigation/NavigationBarPresenter$SavedState;->badgeSavedStates:Lcom/google/android/material/internal/ParcelableSparseArray;
+
+    invoke-static {v0, p1}, Lcom/google/android/material/badge/BadgeUtils;->createBadgeDrawablesFromSavedStates(Landroid/content/Context;Lcom/google/android/material/internal/ParcelableSparseArray;)Landroid/util/SparseArray;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lcom/google/android/material/navigation/NavigationBarPresenter;->menuView:Lcom/google/android/material/navigation/NavigationBarMenuView;
+
+    invoke-virtual {v0, p1}, Lcom/google/android/material/navigation/NavigationBarMenuView;->restoreBadgeDrawables(Landroid/util/SparseArray;)V
+
+    :cond_1e
+    return-void
+.end method
+
+.method public onSaveInstanceState()Landroid/os/Parcelable;
+    .registers 3
+
+    new-instance v0, Lcom/google/android/material/navigation/NavigationBarPresenter$SavedState;
+
+    invoke-direct {v0}, Lcom/google/android/material/navigation/NavigationBarPresenter$SavedState;-><init>()V
+
+    iget-object v1, p0, Lcom/google/android/material/navigation/NavigationBarPresenter;->menuView:Lcom/google/android/material/navigation/NavigationBarMenuView;
+
+    invoke-virtual {v1}, Lcom/google/android/material/navigation/NavigationBarMenuView;->getSelectedItemId()I
+
+    move-result v1
+
+    iput v1, v0, Lcom/google/android/material/navigation/NavigationBarPresenter$SavedState;->selectedItemId:I
+
+    iget-object v1, p0, Lcom/google/android/material/navigation/NavigationBarPresenter;->menuView:Lcom/google/android/material/navigation/NavigationBarMenuView;
+
+    invoke-virtual {v1}, Lcom/google/android/material/navigation/NavigationBarMenuView;->getBadgeDrawables()Landroid/util/SparseArray;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lcom/google/android/material/badge/BadgeUtils;->createParcelableBadgeStates(Landroid/util/SparseArray;)Lcom/google/android/material/internal/ParcelableSparseArray;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lcom/google/android/material/navigation/NavigationBarPresenter$SavedState;->badgeSavedStates:Lcom/google/android/material/internal/ParcelableSparseArray;
+
+    return-object v0
+.end method
+
+.method public onSubMenuSelected(Ll/᩺۫;)Z
+    .registers 2
+
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public setCallback(Ll/ܶ۫;)V
+    .registers 2
+
+    return-void
+.end method
+
+.method public setId(I)V
+    .registers 2
+
+    iput p1, p0, Lcom/google/android/material/navigation/NavigationBarPresenter;->id:I
+
+    return-void
+.end method
+
+.method public setMenuView(Lcom/google/android/material/navigation/NavigationBarMenuView;)V
+    .registers 2
+
+    iput-object p1, p0, Lcom/google/android/material/navigation/NavigationBarPresenter;->menuView:Lcom/google/android/material/navigation/NavigationBarMenuView;
+
+    return-void
+.end method
+
+.method public setUpdateSuspended(Z)V
+    .registers 2
+
+    iput-boolean p1, p0, Lcom/google/android/material/navigation/NavigationBarPresenter;->updateSuspended:Z
+
+    return-void
+.end method
+
+.method public updateMenuView(Z)V
+    .registers 3
+
+    iget-boolean v0, p0, Lcom/google/android/material/navigation/NavigationBarPresenter;->updateSuspended:Z
+
+    if-eqz v0, :cond_5
+
+    return-void
+
+    :cond_5
+    if-eqz p1, :cond_d
+
+    iget-object p1, p0, Lcom/google/android/material/navigation/NavigationBarPresenter;->menuView:Lcom/google/android/material/navigation/NavigationBarMenuView;
+
+    invoke-virtual {p1}, Lcom/google/android/material/navigation/NavigationBarMenuView;->buildMenuView()V
+
+    return-void
+
+    :cond_d
+    iget-object p1, p0, Lcom/google/android/material/navigation/NavigationBarPresenter;->menuView:Lcom/google/android/material/navigation/NavigationBarMenuView;
+
+    invoke-virtual {p1}, Lcom/google/android/material/navigation/NavigationBarMenuView;->updateMenuView()V
+
+    return-void
+.end method

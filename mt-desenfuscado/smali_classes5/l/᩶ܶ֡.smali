@@ -1,0 +1,93 @@
+.class public final Ll/᩶ܶ֡;
+.super Ljava/lang/Object;
+.source "V5XH"
+
+# interfaces
+.implements Ljava/io/Serializable;
+
+
+# static fields
+.field public static final serialVersionUID:J
+
+
+# instance fields
+.field public final ᩹:Ll/֡ܶ֡;
+
+
+# direct methods
+.method public constructor <init>(Ll/֡ܶ֡;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩶ܶ֡;->᩹:Ll/֡ܶ֡;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public readResolve()Ljava/lang/Object;
+    .registers 5
+
+    iget-object v0, p0, Ll/᩶ܶ֡;->᩹:Ll/֡ܶ֡;
+
+    invoke-virtual {v0}, Ll/֡ܶ֡;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_d
+
+    invoke-static {}, Ll/ܽܶ֡;->֨()Ll/ܽܶ֡;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_d
+    new-instance v1, Ll/ᩴܶ֡;
+
+    invoke-direct {v1}, Ll/ᩴܶ֡;-><init>()V
+
+    invoke-virtual {v0}, Ll/֡ܶ֡;->entrySet()Ll/᩷ܶ֡;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ll/֫ܶ֡;->iterator()Ll/ۛۢ֡;
+
+    move-result-object v0
+
+    :goto_1a
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_34
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/util/Map$Entry;
+
+    invoke-interface {v2}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ll/ۤ۫֡;
+
+    invoke-interface {v2}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v3, v2}, Ll/ᩴܶ֡;->֫(Ll/ۤ۫֡;Ljava/lang/Object;)V
+
+    goto :goto_1a
+
+    :cond_34
+    invoke-virtual {v1}, Ll/ᩴܶ֡;->֫()Ll/ܽܶ֡;
+
+    move-result-object v0
+
+    return-object v0
+.end method

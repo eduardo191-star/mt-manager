@@ -1,0 +1,19 @@
+.class public final synthetic Ll/᩺ۨ᩸;
+.super Ljava/lang/Object;
+.source "N673"
+
+
+# direct methods
+.method public static $default$andThen(Ljava/util/function/Consumer;Ljava/util/function/Consumer;)Ljava/util/function/Consumer;
+    .registers 4
+
+    invoke-static {p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v0, Ll/᩵֨᩸;
+
+    const/4 v1, 0x4
+
+    invoke-direct {v0, v1, p0, p1}, Ll/᩵֨᩸;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    return-object v0
+.end method

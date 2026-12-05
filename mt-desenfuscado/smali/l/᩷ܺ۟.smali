@@ -1,0 +1,190 @@
+.class public final Ll/᩷ܺ۟;
+.super Ljava/lang/Object;
+.source "UAZD"
+
+# interfaces
+.implements Ll/ܽۡۙ;
+
+
+# instance fields
+.field public ֨:Z
+
+.field public ֫:Ll/۠֡ۙ;
+
+.field public ۙ:Ll/ۙܿ۬;
+
+.field public ۟:I
+
+.field public ۡ:I
+
+.field public final synthetic ܶ:Ll/ܳܺ۟;
+
+.field public ᩵:Ljava/lang/CharSequence;
+
+
+# direct methods
+.method public constructor <init>(Ll/ܳܺ۟;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩷ܺ۟;->ܶ:Ll/ܳܺ۟;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(IFI)F
+    .registers 14
+
+    iget-object v0, p0, Ll/᩷ܺ۟;->ܶ:Ll/ܳܺ۟;
+
+    iget-object v1, v0, Ll/ܳܺ۟;->ܿ֫:Ll/᩹ۡۙ;
+
+    if-ne p1, p3, :cond_8
+
+    const/4 p1, 0x0
+
+    return p1
+
+    :cond_8
+    iget-boolean v2, p0, Ll/᩷ܺ۟;->֨:Z
+
+    if-eqz v2, :cond_13
+
+    iget-object v0, v0, Ll/ܳܺ۟;->ۜ:Ljava/lang/String;
+
+    invoke-virtual {v1, v0, p1, p3, p2}, Ll/ܿܿ۬;->֨(Ljava/lang/CharSequence;IIF)F
+
+    move-result p1
+
+    return p1
+
+    :cond_13
+    iget-object v2, p0, Ll/᩷ܺ۟;->ۙ:Ll/ۙܿ۬;
+
+    if-eqz v2, :cond_1f
+
+    iget v2, p0, Ll/᩷ܺ۟;->۟:I
+
+    if-lt p1, v2, :cond_1f
+
+    iget v2, p0, Ll/᩷ܺ۟;->ۡ:I
+
+    if-le p3, v2, :cond_4f
+
+    :cond_1f
+    iget-object v2, v0, Ll/ܳܺ۟;->ܽ:Ll/ᩳ֫ۙ;
+
+    const/4 v3, 0x1
+
+    invoke-virtual {v0, p1, v3}, Ll/ܳܺ۟;->֫(IZ)I
+
+    move-result v3
+
+    invoke-virtual {v2, v3}, Ll/ᩳ֫ۙ;->get(I)Ll/᩹֫ۙ;
+
+    move-result-object v2
+
+    iget v3, v2, Ll/᩹֫ۙ;->ᩴ:I
+
+    iput v3, p0, Ll/᩷ܺ۟;->۟:I
+
+    invoke-virtual {v2}, Ll/᩹֫ۙ;->֫()I
+
+    move-result v7
+
+    iput v7, p0, Ll/᩷ܺ۟;->ۡ:I
+
+    iget-object v2, p0, Ll/᩷ܺ۟;->֫:Ll/۠֡ۙ;
+
+    if-nez v2, :cond_45
+
+    iget-object v4, v0, Ll/ܳܺ۟;->ܿ֫:Ll/᩹ۡۙ;
+
+    iget-object v5, p0, Ll/᩷ܺ۟;->᩵:Ljava/lang/CharSequence;
+
+    iget v6, p0, Ll/᩷ܺ۟;->۟:I
+
+    const/4 v8, 0x0
+
+    const/4 v9, 0x0
+
+    invoke-virtual/range {v4 .. v9}, Ll/ܿܿ۬;->֫(Ljava/lang/CharSequence;IIFLl/᩶֡ۙ;)Ll/ۙܿ۬;
+
+    move-result-object v2
+
+    goto :goto_4d
+
+    :cond_45
+    iget-object v3, p0, Ll/᩷ܺ۟;->᩵:Ljava/lang/CharSequence;
+
+    iget v4, p0, Ll/᩷ܺ۟;->۟:I
+
+    invoke-virtual {v2, v4, v7, v1, v3}, Ll/۠֡ۙ;->֫(IILl/ܿܿ۬;Ljava/lang/CharSequence;)Ll/ۙܿ۬;
+
+    move-result-object v2
+
+    :goto_4d
+    iput-object v2, p0, Ll/᩷ܺ۟;->ۙ:Ll/ۙܿ۬;
+
+    :cond_4f
+    iget v2, p0, Ll/᩷ܺ۟;->۟:I
+
+    if-lt p1, v2, :cond_67
+
+    iget v2, p0, Ll/᩷ܺ۟;->ۡ:I
+
+    if-gt p3, v2, :cond_67
+
+    iget-object p2, p0, Ll/᩷ܺ۟;->ۙ:Ll/ۙܿ۬;
+
+    const/high16 v0, 0x7f800000    # Float.POSITIVE_INFINITY
+
+    invoke-virtual {p2, v0, p1}, Ll/ۙܿ۬;->֫(FI)F
+
+    move-result p1
+
+    iget-object p2, p0, Ll/᩷ܺ۟;->ۙ:Ll/ۙܿ۬;
+
+    invoke-virtual {p2, v0, p3}, Ll/ۙܿ۬;->֫(FI)F
+
+    move-result p2
+
+    sub-float/2addr p2, p1
+
+    return p2
+
+    :cond_67
+    iget-object v2, p0, Ll/᩷ܺ۟;->֫:Ll/۠֡ۙ;
+
+    if-nez v2, :cond_72
+
+    iget-object v0, p0, Ll/᩷ܺ۟;->᩵:Ljava/lang/CharSequence;
+
+    invoke-virtual {v1, v0, p1, p3, p2}, Ll/ܿܿ۬;->ۡ(Ljava/lang/CharSequence;IIF)F
+
+    move-result p1
+
+    return p1
+
+    :cond_72
+    iget-object v1, p0, Ll/᩷ܺ۟;->᩵:Ljava/lang/CharSequence;
+
+    iget-object v5, v0, Ll/ܳܺ۟;->ܿ֫:Ll/᩹ۡۙ;
+
+    move-object v0, v2
+
+    move v2, p1
+
+    move v3, p3
+
+    move v4, p2
+
+    invoke-virtual/range {v0 .. v5}, Ll/۠֡ۙ;->֫(Ljava/lang/CharSequence;IIFLl/ܿܿ۬;)F
+
+    move-result p1
+
+    return p1
+.end method

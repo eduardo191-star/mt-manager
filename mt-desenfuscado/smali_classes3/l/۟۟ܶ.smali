@@ -1,0 +1,65 @@
+.class public final Ll/۟۟ܶ;
+.super Landroid/os/Handler;
+.source "3AN5"
+
+
+# virtual methods
+.method public final handleMessage(Landroid/os/Message;)V
+    .registers 4
+
+    const-class p1, Ll/ۙ۟ܶ;
+
+    move-object v0, p1
+
+    monitor-enter v0
+
+    :try_start_4
+    invoke-static {}, Ll/ۙ۟ܶ;->֫()Ll/۬᩷᩻;
+
+    move-result-object p1
+
+    const/4 v1, 0x0
+
+    new-array v1, v1, [Ljava/lang/String;
+
+    invoke-virtual {p1, v1}, Ljava/util/AbstractCollection;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, [Ljava/lang/String;
+
+    invoke-static {}, Ll/ۙ۟ܶ;->֫()Ll/۬᩷᩻;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ll/۬᩷᩻;->clear()V
+
+    monitor-exit v0
+    :try_end_19
+    .catchall {:try_start_4 .. :try_end_19} :catchall_25
+
+    array-length v0, p1
+
+    if-lez v0, :cond_24
+
+    invoke-static {}, Ll/ۗ֨ۨ;->ۙ()Landroid/app/Application;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    invoke-static {v0, p1, v1, v1}, Landroid/media/MediaScannerConnection;->scanFile(Landroid/content/Context;[Ljava/lang/String;[Ljava/lang/String;Landroid/media/MediaScannerConnection$OnScanCompletedListener;)V
+
+    :cond_24
+    return-void
+
+    :catchall_25
+    move-exception p1
+
+    :try_start_26
+    monitor-exit v0
+    :try_end_27
+    .catchall {:try_start_26 .. :try_end_27} :catchall_25
+
+    throw p1
+.end method

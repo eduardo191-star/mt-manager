@@ -1,0 +1,159 @@
+.class public final Ll/᩹ۤۖ;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ll/ܳ۫ܰ;
+
+
+# direct methods
+.method public static ֫(I)Ljava/lang/String;
+    .registers 7
+
+    const/4 v0, 0x2
+
+    new-array v1, v0, [C
+
+    const/4 v2, 0x0
+
+    :goto_4
+    if-ge v2, v0, :cond_17
+
+    rsub-int/lit8 v3, v2, 0x1
+
+    and-int/lit8 v4, p0, 0xf
+
+    const/16 v5, 0x10
+
+    invoke-static {v4, v5}, Ljava/lang/Character;->forDigit(II)C
+
+    move-result v4
+
+    aput-char v4, v1, v3
+
+    shr-int/lit8 p0, p0, 0x4
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_4
+
+    :cond_17
+    new-instance p0, Ljava/lang/String;
+
+    invoke-direct {p0, v1}, Ljava/lang/String;-><init>([C)V
+
+    return-object p0
+.end method
+
+.method public static ֫(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .registers 3
+
+    sget-object v0, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, ":"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ll/۬ۨ᩺;->۟(Ljava/lang/String;)Ll/۬ۨ᩺;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ll/۬ۨ᩺;->֫()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string p1, "Basic "
+
+    invoke-virtual {p1, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static final ֫(C)Z
+    .registers 2
+
+    invoke-static {p0}, Ljava/lang/Character;->isWhitespace(C)Z
+
+    move-result v0
+
+    if-nez v0, :cond_f
+
+    invoke-static {p0}, Ljava/lang/Character;->isSpaceChar(C)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_d
+
+    goto :goto_f
+
+    :cond_d
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_f
+    :goto_f
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public static final ֫(CCZ)Z
+    .registers 5
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_4
+
+    return v0
+
+    :cond_4
+    const/4 v1, 0x0
+
+    if-nez p2, :cond_8
+
+    return v1
+
+    :cond_8
+    invoke-static {p0}, Ljava/lang/Character;->toUpperCase(C)C
+
+    move-result p0
+
+    invoke-static {p1}, Ljava/lang/Character;->toUpperCase(C)C
+
+    move-result p1
+
+    if-eq p0, p1, :cond_1e
+
+    invoke-static {p0}, Ljava/lang/Character;->toLowerCase(C)C
+
+    move-result p0
+
+    invoke-static {p1}, Ljava/lang/Character;->toLowerCase(C)C
+
+    move-result p1
+
+    if-ne p0, p1, :cond_1d
+
+    goto :goto_1e
+
+    :cond_1d
+    return v1
+
+    :cond_1e
+    :goto_1e
+    return v0
+.end method

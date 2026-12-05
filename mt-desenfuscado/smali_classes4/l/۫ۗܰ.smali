@@ -1,0 +1,23 @@
+.class public final Ll/۫ۗܰ;
+.super Ll/ۢۗܰ;
+.source "P7Y1"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ll/᩺ᩴܰ;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ᩵()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "sha-384"
+
+    return-object v0
+.end method

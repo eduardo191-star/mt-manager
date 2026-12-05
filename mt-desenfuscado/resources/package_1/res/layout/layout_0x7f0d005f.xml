@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<FrameLayout android:id="@id/id_0x7f0a0116"
+             android:fitsSystemWindows="true"
+             android:layout_width="fill_parent"
+             android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <l.ۢۗ android:id="@id/id_0x7f0a0120"
+        android:fitsSystemWindows="true"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+    <View android:id="@id/id_0x7f0a0693"
+          android:focusable="false"
+          android:layout_width="fill_parent"
+          android:layout_height="fill_parent"
+          android:soundEffectsEnabled="false"
+          android:importantForAccessibility="no" />
+    <FrameLayout android:layout_gravity="center|top"
+                 android:id="@id/id_0x7f0a0148"
+                 android:layout_width="fill_parent"
+                 android:layout_height="wrap_content"
+                 app:attr_0x7f0402b6="@string/string_0x7f120131"
+                 style="?attr/attr_0x7f040089" />
+  </l.ۢۗ>
+</FrameLayout>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<view android:layout_gravity="start"
+      android:id="@id/id_0x7f0a054f"
+      android:scrollbars="vertical"
+      android:fadingEdge="none"
+      android:clipToPadding="false"
+      android:layout_width="fill_parent"
+      android:layout_height="fill_parent"
+      android:cacheColorHint="@null"
+      android:divider="?attr/attr_0x7f0402fc"
+      android:overScrollMode="ifContentScrolls"
+      android:textAlignment="viewStart"
+      app:attr_0x7f04039a="@dimen/dimen_0x7f070020"
+      app:attr_0x7f0403a1="@dimen/dimen_0x7f070021"
+      class="l.᩻ۙ"
+      style="@style/style_0x7f13039a" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

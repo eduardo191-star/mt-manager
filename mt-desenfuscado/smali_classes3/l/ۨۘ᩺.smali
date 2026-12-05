@@ -1,0 +1,63 @@
+.class public final Ll/ۨۘ᩺;
+.super Ljava/lang/Object;
+.source "C5R9"
+
+
+# direct methods
+.method public static ֫(Ll/۫ۗۚ;J)V
+    .registers 8
+
+    const-wide/16 v0, 0x0
+
+    const/16 v2, 0x4c
+
+    const/4 v3, 0x0
+
+    cmp-long v4, p1, v0
+
+    if-gez v4, :cond_21
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/4 v0, 0x3
+
+    const-string v1, "-0x"
+
+    invoke-virtual {p0, v1, v3, v0}, Ll/۫ۗۚ;->write(Ljava/lang/String;II)V
+
+    neg-long v0, p1
+
+    invoke-virtual {p0, v0, v1}, Ll/۫ۗۚ;->֨(J)V
+
+    const-wide/32 v0, -0x80000000
+
+    cmp-long v3, p1, v0
+
+    if-gez v3, :cond_37
+
+    invoke-virtual {p0, v2}, Ll/۫ۗۚ;->write(I)V
+
+    return-void
+
+    :cond_21
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/4 v0, 0x2
+
+    const-string v1, "0x"
+
+    invoke-virtual {p0, v1, v3, v0}, Ll/۫ۗۚ;->write(Ljava/lang/String;II)V
+
+    invoke-virtual {p0, p1, p2}, Ll/۫ۗۚ;->֨(J)V
+
+    const-wide/32 v0, 0x7fffffff
+
+    cmp-long v3, p1, v0
+
+    if-lez v3, :cond_37
+
+    invoke-virtual {p0, v2}, Ll/۫ۗۚ;->write(I)V
+
+    :cond_37
+    return-void
+.end method

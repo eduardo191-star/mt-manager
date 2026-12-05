@@ -1,0 +1,275 @@
+.class public Lcom/alipay/sdk/m/y/g;
+.super Ljava/lang/Object;
+.source "N673"
+
+
+# static fields
+.field public static a:Lcom/alipay/sdk/interior/Log$ISdkLogCallback; = null
+
+.field public static final b:Ljava/lang/String; = "alipaysdk"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static a(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .registers 6
+
+    const-string v0, ""
+
+    if-nez p0, :cond_5
+
+    move-object p0, v0
+
+    :cond_5
+    if-nez p1, :cond_8
+
+    move-object p1, v0
+
+    :cond_8
+    invoke-static {}, Lcom/alipay/sdk/m/o/b;->i()Lcom/alipay/sdk/m/o/b;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Lcom/alipay/sdk/m/o/b;->g(Lcom/alipay/sdk/m/w/a;)Z
+
+    move-result v0
+
+    const-string v1, "]"
+
+    const-string v2, "]["
+
+    const-string v3, "["
+
+    if-nez v0, :cond_1e
+
+    invoke-static {v3, p0, v2, p1, v1}, Ll/᩸ܿ۫;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_1e
+    invoke-static {v3, p0, v2, p1, v1}, Ll/᩸ܿ۫;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static a(Lcom/alipay/sdk/interior/Log$ISdkLogCallback;)V
+    .registers 1
+
+    sput-object p0, Lcom/alipay/sdk/m/y/g;->a:Lcom/alipay/sdk/interior/Log$ISdkLogCallback;
+
+    return-void
+.end method
+
+.method public static a(Ljava/lang/String;)V
+    .registers 6
+
+    :try_start_0
+    sget-object v0, Lcom/alipay/sdk/m/y/g;->a:Lcom/alipay/sdk/interior/Log$ISdkLogCallback;
+
+    if-eqz v0, :cond_4c
+
+    invoke-static {}, Lcom/alipay/sdk/m/o/b;->i()Lcom/alipay/sdk/m/o/b;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v1, v2}, Lcom/alipay/sdk/m/o/b;->g(Lcom/alipay/sdk/m/w/a;)Z
+
+    move-result v1
+    :try_end_d
+    .catchall {:try_start_0 .. :try_end_d} :catchall_4c
+
+    const-string v2, "[AlipaySDK] "
+
+    if-nez v1, :cond_3d
+
+    :try_start_11
+    new-instance v1, Ljava/text/SimpleDateFormat;
+
+    const-string v3, "hh:mm:ss.SSS"
+
+    invoke-static {}, Ljava/util/Locale;->getDefault()Ljava/util/Locale;
+
+    move-result-object v4
+
+    invoke-direct {v1, v3, v4}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;Ljava/util/Locale;)V
+
+    new-instance v3, Ljava/util/Date;
+
+    invoke-direct {v3}, Ljava/util/Date;-><init>()V
+
+    invoke-virtual {v1, v3}, Ljava/text/DateFormat;->format(Ljava/util/Date;)Ljava/lang/String;
+
+    move-result-object v1
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, " "
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-interface {v0, p0}, Lcom/alipay/sdk/interior/Log$ISdkLogCallback;->onLogLine(Ljava/lang/String;)V
+
+    return-void
+
+    :cond_3d
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-interface {v0, p0}, Lcom/alipay/sdk/interior/Log$ISdkLogCallback;->onLogLine(Ljava/lang/String;)V
+    :try_end_4c
+    .catchall {:try_start_11 .. :try_end_4c} :catchall_4c
+
+    :catchall_4c
+    :cond_4c
+    return-void
+.end method
+
+.method public static a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    .registers 3
+
+    invoke-static {p0, p1}, Lcom/alipay/sdk/m/y/g;->a(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string p1, " "
+
+    invoke-static {p0, p1}, Ll/᩸ܿ۫;->֫(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p0
+
+    invoke-static {p2}, Lcom/alipay/sdk/m/y/g;->b(Ljava/lang/Throwable;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/alipay/sdk/m/y/g;->a(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public static a(Ljava/lang/Throwable;)V
+    .registers 1
+
+    if-nez p0, :cond_3
+
+    goto :goto_a
+
+    :cond_3
+    :try_start_3
+    invoke-static {p0}, Lcom/alipay/sdk/m/y/g;->b(Ljava/lang/Throwable;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/alipay/sdk/m/y/g;->a(Ljava/lang/String;)V
+    :try_end_a
+    .catchall {:try_start_3 .. :try_end_a} :catchall_a
+
+    :catchall_a
+    :goto_a
+    return-void
+.end method
+
+.method public static b(Ljava/lang/Throwable;)Ljava/lang/String;
+    .registers 3
+
+    new-instance v0, Ljava/io/StringWriter;
+
+    invoke-direct {v0}, Ljava/io/StringWriter;-><init>()V
+
+    new-instance v1, Ljava/io/PrintWriter;
+
+    invoke-direct {v1, v0}, Ljava/io/PrintWriter;-><init>(Ljava/io/Writer;)V
+
+    invoke-virtual {p0, v1}, Ljava/lang/Throwable;->printStackTrace(Ljava/io/PrintWriter;)V
+
+    invoke-virtual {v0}, Ljava/io/StringWriter;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static b(Ljava/lang/String;Ljava/lang/String;)V
+    .registers 2
+
+    invoke-static {p0, p1}, Lcom/alipay/sdk/m/y/g;->a(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/alipay/sdk/m/y/g;->a(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public static c(Ljava/lang/String;Ljava/lang/String;)V
+    .registers 2
+
+    invoke-static {p0, p1}, Lcom/alipay/sdk/m/y/g;->a(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/alipay/sdk/m/y/g;->a(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public static d(Ljava/lang/String;Ljava/lang/String;)V
+    .registers 2
+
+    invoke-static {p0, p1}, Lcom/alipay/sdk/m/y/g;->a(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/alipay/sdk/m/y/g;->a(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public static e(Ljava/lang/String;Ljava/lang/String;)V
+    .registers 2
+
+    invoke-static {p0, p1}, Lcom/alipay/sdk/m/y/g;->a(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/alipay/sdk/m/y/g;->a(Ljava/lang/String;)V
+
+    return-void
+.end method

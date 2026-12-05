@@ -1,0 +1,287 @@
+.class public final Ll/᩸ܶܶ;
+.super Ll/ۘ᩸᩵;
+.source "K7BU"
+
+# interfaces
+.implements Ljava/util/function/Function;
+
+
+# instance fields
+.field public ۘ:Ljava/lang/String;
+
+.field public ۧ:Ljava/lang/String;
+
+.field public ܽ:Ljava/util/List;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 3
+
+    const v0, 0x7f12077f
+
+    const v1, 0x7f0801ff
+
+    invoke-direct {p0, v0, v1}, Ll/ۘ᩸᩵;-><init>(II)V
+
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+
+    iput-object v0, p0, Ll/᩸ܶܶ;->ܽ:Ljava/util/List;
+
+    return-void
+.end method
+
+.method public static ֫(Ljava/util/List;Ll/᩷᩺᩵;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/᩷ᩳۨ;
+    .registers 8
+
+    sget v0, Ll/ܳᩳۨ;->֫:I
+
+    new-instance v0, Ll/᩷ᩳۨ;
+
+    const-class v1, Ll/᩻ܶܶ;
+
+    invoke-direct {v0, v1}, Ll/᩷ᩳۨ;-><init>(Ljava/lang/Class;)V
+
+    invoke-virtual {v0, p0}, Ll/᩷ᩳۨ;->֨(Ljava/util/List;)V
+
+    invoke-virtual {v0, p1}, Ll/᩷ᩳۨ;->֫(Ll/᩷᩺᩵;)V
+
+    const-string p0, "ARG_MSG_FROM"
+
+    invoke-virtual {v0, p0, p2}, Ll/᩷ᩳۨ;->֫(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string p0, "targetPath"
+
+    invoke-virtual {v0, p0, p4}, Ll/᩷ᩳۨ;->֫(Ljava/lang/String;Ljava/lang/String;)V
+
+    if-eqz p3, :cond_20
+
+    const-string p0, "ARG_MSG_TO"
+
+    invoke-virtual {v0, p0, p3}, Ll/᩷ᩳۨ;->֫(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_20
+    if-eqz p5, :cond_27
+
+    const-string p0, "replacedName"
+
+    invoke-virtual {v0, p0, p5}, Ll/᩷ᩳۨ;->֫(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_27
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public synthetic andThen(Ljava/util/function/Function;)Ljava/util/function/Function;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۜۨ᩸;->$default$andThen(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/function/Function;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 8
+
+    move-object v1, p1
+
+    check-cast v1, Ll/᩷᩺᩵;
+
+    const-string p1, "local"
+
+    invoke-virtual {v1, p1}, Ll/᩷᩺᩵;->֨(Ljava/lang/String;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_63
+
+    invoke-virtual {v1}, Ll/᩷᩺᩵;->ۘ()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_12
+
+    goto :goto_63
+
+    :cond_12
+    invoke-virtual {v1}, Ll/᩷᩺᩵;->ۚ()Ljava/lang/String;
+
+    move-result-object p1
+
+    iget-object v0, p0, Ll/᩸ܶܶ;->ۘ:Ljava/lang/String;
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_4c
+
+    iget-object p1, p0, Ll/᩸ܶܶ;->ܽ:Ljava/util/List;
+
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
+    move-result p1
+
+    const/4 v0, 0x1
+
+    if-eq p1, v0, :cond_30
+
+    const p1, 0x7f120c72
+
+    invoke-static {p1}, Ll/۟᩷ۨ;->֫(I)Ll/۟᩷ۨ;
+
+    sget-object p1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    return-object p1
+
+    :cond_30
+    iget-object p1, p0, Ll/᩸ܶܶ;->ܽ:Ljava/util/List;
+
+    const/4 v0, 0x0
+
+    invoke-interface {p1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ۤ᩸᩵;
+
+    invoke-virtual {v1}, Ll/᩷᩺᩵;->᩻()Lbin/mt/plus/Main;
+
+    move-result-object v0
+
+    invoke-virtual {v1}, Ll/᩷᩺᩵;->᩸()Ljava/lang/String;
+
+    move-result-object v2
+
+    new-instance v3, Ll/ܰܶܶ;
+
+    invoke-direct {v3, p1, v1}, Ll/ܰܶܶ;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-static {v0, p1, v2, v3}, Ll/֡ܶܶ;->֫(Lbin/mt/plus/Main;Ll/ۤ᩸᩵;Ljava/lang/String;Ll/۬ܶܶ;)V
+
+    sget-object p1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    return-object p1
+
+    :cond_4c
+    iget-object v0, p0, Ll/᩸ܶܶ;->ܽ:Ljava/util/List;
+
+    iget-object v2, p0, Ll/᩸ܶܶ;->ۧ:Ljava/lang/String;
+
+    invoke-virtual {v1}, Ll/᩷᩺᩵;->ۖ()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v1}, Ll/᩷᩺᩵;->᩸()Ljava/lang/String;
+
+    move-result-object v4
+
+    const/4 v5, 0x0
+
+    invoke-static/range {v0 .. v5}, Ll/᩸ܶܶ;->֫(Ljava/util/List;Ll/᩷᩺᩵;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/᩷ᩳۨ;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ll/᩷ᩳۨ;->֫()I
+
+    sget-object p1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    return-object p1
+
+    :cond_63
+    :goto_63
+    sget-object p1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    return-object p1
+.end method
+
+.method public synthetic compose(Ljava/util/function/Function;)Ljava/util/function/Function;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۜۨ᩸;->$default$compose(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/function/Function;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ۟(Ll/ܶۚ᩵;)Z
+    .registers 3
+
+    const-string v0, "local"
+
+    invoke-virtual {p1, v0}, Ll/ܶۚ᩵;->֨(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_10
+
+    invoke-virtual {p1}, Ll/ܶۚ᩵;->᩻()Z
+
+    move-result p1
+
+    if-nez p1, :cond_10
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_10
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final ۡ(Ll/ܶۚ᩵;)V
+    .registers 3
+
+    const-string v0, "local"
+
+    invoke-virtual {p1, v0}, Ll/ܶۚ᩵;->֫(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ll/ܶۚ᩵;->᩻()Z
+
+    move-result v0
+
+    if-nez v0, :cond_28
+
+    invoke-virtual {p1}, Ll/ܶۚ᩵;->֡()Ljava/util/List;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/᩸ܶܶ;->ܽ:Ljava/util/List;
+
+    invoke-virtual {p1}, Ll/ܶۚ᩵;->ۨ()Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/᩸ܶܶ;->ۘ:Ljava/lang/String;
+
+    invoke-virtual {p1}, Ll/ܶۚ᩵;->ܿ()Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/᩸ܶܶ;->ۧ:Ljava/lang/String;
+
+    invoke-virtual {p1}, Ll/ܶۚ᩵;->ۙ()Ll/᩷᩺᩵;
+
+    move-result-object p1
+
+    const v0, 0x7f120ae7
+
+    invoke-virtual {p1, v0, p0}, Ll/᩷᩺᩵;->֫(ILjava/util/function/Function;)V
+
+    return-void
+
+    :cond_28
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "Search results do not support single-window copy."
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method

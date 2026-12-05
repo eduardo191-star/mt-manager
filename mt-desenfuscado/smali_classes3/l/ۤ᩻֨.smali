@@ -1,0 +1,13 @@
+.class public final Ll/ۤ᩻֨;
+.super Ljava/lang/Object;
+.source "88HQ"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

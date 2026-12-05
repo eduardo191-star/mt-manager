@@ -1,0 +1,223 @@
+.class public Lcom/umeng/analytics/pro/ab;
+.super Ljava/lang/Object;
+.source "UAPE"
+
+# interfaces
+.implements Lcom/umeng/analytics/pro/z;
+
+
+# static fields
+.field public static final a:Ljava/lang/String; = "Coolpad"
+
+.field public static final b:Ljava/lang/String; = "com.coolpad.deviceidsupport"
+
+.field public static final c:Ljava/lang/String; = "com.coolpad.deviceidsupport.DeviceIdService"
+
+.field public static d:Lcom/umeng/analytics/pro/a;
+
+
+# instance fields
+.field public e:Ljava/lang/String;
+
+.field public f:Ljava/util/concurrent/CountDownLatch;
+
+.field public g:Landroid/content/Context;
+
+.field public final h:Landroid/content/ServiceConnection;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const-string v0, ""
+
+    iput-object v0, p0, Lcom/umeng/analytics/pro/ab;->e:Ljava/lang/String;
+
+    new-instance v0, Lcom/umeng/analytics/pro/ab$1;
+
+    invoke-direct {v0, p0}, Lcom/umeng/analytics/pro/ab$1;-><init>(Lcom/umeng/analytics/pro/ab;)V
+
+    iput-object v0, p0, Lcom/umeng/analytics/pro/ab;->h:Landroid/content/ServiceConnection;
+
+    return-void
+.end method
+
+.method public static synthetic a(Lcom/umeng/analytics/pro/ab;)Landroid/content/Context;
+    .registers 1
+
+    iget-object p0, p0, Lcom/umeng/analytics/pro/ab;->g:Landroid/content/Context;
+
+    return-object p0
+.end method
+
+.method public static synthetic a()Lcom/umeng/analytics/pro/a;
+    .registers 1
+
+    sget-object v0, Lcom/umeng/analytics/pro/ab;->d:Lcom/umeng/analytics/pro/a;
+
+    return-object v0
+.end method
+
+.method public static synthetic a(Lcom/umeng/analytics/pro/a;)Lcom/umeng/analytics/pro/a;
+    .registers 1
+
+    sput-object p0, Lcom/umeng/analytics/pro/ab;->d:Lcom/umeng/analytics/pro/a;
+
+    return-object p0
+.end method
+
+.method public static synthetic a(Lcom/umeng/analytics/pro/ab;Ljava/lang/String;)Ljava/lang/String;
+    .registers 2
+
+    iput-object p1, p0, Lcom/umeng/analytics/pro/ab;->e:Ljava/lang/String;
+
+    return-object p1
+.end method
+
+.method public static synthetic b(Lcom/umeng/analytics/pro/ab;)Ljava/lang/String;
+    .registers 1
+
+    iget-object p0, p0, Lcom/umeng/analytics/pro/ab;->e:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method private b(Landroid/content/Context;)V
+    .registers 6
+
+    :try_start_0
+    new-instance v0, Landroid/content/Intent;
+
+    invoke-direct {v0}, Landroid/content/Intent;-><init>()V
+
+    new-instance v1, Landroid/content/ComponentName;
+
+    const-string v2, "com.coolpad.deviceidsupport"
+
+    const-string v3, "com.coolpad.deviceidsupport.DeviceIdService"
+
+    invoke-direct {v1, v2, v3}, Landroid/content/ComponentName;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v0, v1}, Landroid/content/Intent;->setComponent(Landroid/content/ComponentName;)Landroid/content/Intent;
+
+    iget-object v1, p0, Lcom/umeng/analytics/pro/ab;->h:Landroid/content/ServiceConnection;
+
+    const/4 v2, 0x1
+
+    invoke-virtual {p1, v0, v1, v2}, Landroid/content/Context;->bindService(Landroid/content/Intent;Landroid/content/ServiceConnection;I)Z
+    :try_end_17
+    .catchall {:try_start_0 .. :try_end_17} :catchall_18
+
+    return-void
+
+    :catchall_18
+    move-exception p1
+
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    iget-object p1, p0, Lcom/umeng/analytics/pro/ab;->f:Ljava/util/concurrent/CountDownLatch;
+
+    invoke-virtual {p1}, Ljava/util/concurrent/CountDownLatch;->countDown()V
+
+    return-void
+.end method
+
+.method public static synthetic c(Lcom/umeng/analytics/pro/ab;)Ljava/util/concurrent/CountDownLatch;
+    .registers 1
+
+    iget-object p0, p0, Lcom/umeng/analytics/pro/ab;->f:Ljava/util/concurrent/CountDownLatch;
+
+    return-object p0
+.end method
+
+.method private c(Landroid/content/Context;)V
+    .registers 3
+
+    :try_start_0
+    iget-object v0, p0, Lcom/umeng/analytics/pro/ab;->h:Landroid/content/ServiceConnection;
+
+    invoke-virtual {p1, v0}, Landroid/content/Context;->unbindService(Landroid/content/ServiceConnection;)V
+    :try_end_5
+    .catchall {:try_start_0 .. :try_end_5} :catchall_6
+
+    return-void
+
+    :catchall_6
+    move-exception p1
+
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Landroid/content/Context;)Ljava/lang/String;
+    .registers 7
+
+    const/4 v0, 0x0
+
+    if-nez p1, :cond_4
+
+    return-object v0
+
+    :cond_4
+    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    iput-object v1, p0, Lcom/umeng/analytics/pro/ab;->g:Landroid/content/Context;
+
+    new-instance v1, Ljava/util/concurrent/CountDownLatch;
+
+    const/4 v2, 0x1
+
+    invoke-direct {v1, v2}, Ljava/util/concurrent/CountDownLatch;-><init>(I)V
+
+    iput-object v1, p0, Lcom/umeng/analytics/pro/ab;->f:Ljava/util/concurrent/CountDownLatch;
+
+    :try_start_12
+    invoke-direct {p0, p1}, Lcom/umeng/analytics/pro/ab;->b(Landroid/content/Context;)V
+
+    iget-object v1, p0, Lcom/umeng/analytics/pro/ab;->f:Ljava/util/concurrent/CountDownLatch;
+
+    sget-object v2, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
+
+    const-wide/16 v3, 0x1f4
+
+    invoke-virtual {v1, v3, v4, v2}, Ljava/util/concurrent/CountDownLatch;->await(JLjava/util/concurrent/TimeUnit;)Z
+
+    iget-object v0, p0, Lcom/umeng/analytics/pro/ab;->e:Ljava/lang/String;
+    :try_end_20
+    .catch Ljava/lang/InterruptedException; {:try_start_12 .. :try_end_20} :catch_26
+    .catchall {:try_start_12 .. :try_end_20} :catchall_24
+
+    invoke-direct {p0, p1}, Lcom/umeng/analytics/pro/ab;->c(Landroid/content/Context;)V
+
+    return-object v0
+
+    :catchall_24
+    move-exception v0
+
+    goto :goto_2e
+
+    :catch_26
+    move-exception v1
+
+    :try_start_27
+    invoke-virtual {v1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+    :try_end_2a
+    .catchall {:try_start_27 .. :try_end_2a} :catchall_24
+
+    invoke-direct {p0, p1}, Lcom/umeng/analytics/pro/ab;->c(Landroid/content/Context;)V
+
+    return-object v0
+
+    :goto_2e
+    invoke-direct {p0, p1}, Lcom/umeng/analytics/pro/ab;->c(Landroid/content/Context;)V
+
+    throw v0
+.end method

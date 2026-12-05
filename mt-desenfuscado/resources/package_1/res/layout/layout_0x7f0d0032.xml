@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<FrameLayout android:id="@id/id_0x7f0a0329"
+             android:layout_width="fill_parent"
+             android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <l.۟۬۫ android:id="@id/id_0x7f0a0236"
+         android:layout_width="fill_parent"
+         android:layout_height="fill_parent" />
+  <l.ܰ᩻ android:theme="@style/style_0x7f1302f7"
+        android:id="@id/id_0x7f0a068a"
+        android:background="#66000000"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:attr_0x7f04047a="#e0e0e0"
+        app:attr_0x7f040513="#f0f0f0" />
+  <FrameLayout android:layout_gravity="bottom"
+               android:id="@id/id_0x7f0a009a"
+               android:background="#66000000"
+               android:layout_width="fill_parent"
+               android:layout_height="wrap_content">
+    <View android:visibility="invisible"
+          android:layout_width="1.0px"
+          android:layout_height="?attr/attr_0x7f040003" />
+    <l.᩻ᩳܿ android:textColor="#f0f0f0"
+           android:gravity="center"
+           android:layout_gravity="start"
+           android:id="@id/id_0x7f0a00e2"
+           android:background="@null"
+           android:layout_width="wrap_content"
+           android:layout_height="fill_parent"
+           android:layout_marginLeft="12.0dp"
+           android:layout_marginRight="12.0dp"
+           android:buttonTint="@color/color_0x7f06005f" />
+    <TextView android:textSize="18.0sp"
+              android:textColor="#f0f0f0"
+              android:gravity="center"
+              android:layout_gravity="center_horizontal"
+              android:id="@id/id_0x7f0a02b2"
+              android:layout_width="wrap_content"
+              android:layout_height="fill_parent"
+              android:singleLine="true" />
+    <ImageButton android:layout_gravity="end"
+                 android:id="@id/id_0x7f0a0433"
+                 android:layout_width="wrap_content"
+                 android:layout_height="fill_parent"
+                 android:contentDescription="@string/string_0x7f1207c3"
+                 app:attr_0x7f040458="@drawable/drawable_0x7f080156"
+                 app:attr_0x7f040504="#f0f0f0"
+                 style="?attr/attr_0x7f040518" />
+  </FrameLayout>
+</FrameLayout>

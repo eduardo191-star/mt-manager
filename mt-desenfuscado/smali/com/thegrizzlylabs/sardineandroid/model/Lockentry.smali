@@ -1,0 +1,146 @@
+.class public Lcom/thegrizzlylabs/sardineandroid/model/Lockentry;
+.super Ljava/lang/Object;
+.source "Lockentry.java"
+
+
+# annotations
+.annotation runtime Lorg/simpleframework/xml/Namespace;
+    prefix = "D"
+    reference = "DAV:"
+.end annotation
+
+.annotation runtime Lorg/simpleframework/xml/Root;
+.end annotation
+
+
+# instance fields
+.field public exclusive:Lcom/thegrizzlylabs/sardineandroid/model/Exclusive;
+    .annotation runtime Lorg/simpleframework/xml/Element;
+        required = false
+    .end annotation
+.end field
+
+.field public lockscope:Lcom/thegrizzlylabs/sardineandroid/model/Lockscope;
+    .annotation runtime Lorg/simpleframework/xml/Element;
+        required = false
+    .end annotation
+.end field
+
+.field public locktype:Lcom/thegrizzlylabs/sardineandroid/model/Locktype;
+    .annotation runtime Lorg/simpleframework/xml/Element;
+        required = false
+    .end annotation
+.end field
+
+.field public shared:Lcom/thegrizzlylabs/sardineandroid/model/Shared;
+    .annotation runtime Lorg/simpleframework/xml/Element;
+        required = false
+    .end annotation
+.end field
+
+.field public write:Lcom/thegrizzlylabs/sardineandroid/model/Write;
+    .annotation runtime Lorg/simpleframework/xml/Element;
+        required = false
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getLockscope()Lcom/thegrizzlylabs/sardineandroid/model/Lockscope;
+    .registers 3
+
+    iget-object v0, p0, Lcom/thegrizzlylabs/sardineandroid/model/Lockentry;->lockscope:Lcom/thegrizzlylabs/sardineandroid/model/Lockscope;
+
+    if-nez v0, :cond_1e
+
+    iget-object v0, p0, Lcom/thegrizzlylabs/sardineandroid/model/Lockentry;->exclusive:Lcom/thegrizzlylabs/sardineandroid/model/Exclusive;
+
+    if-nez v0, :cond_c
+
+    iget-object v0, p0, Lcom/thegrizzlylabs/sardineandroid/model/Lockentry;->shared:Lcom/thegrizzlylabs/sardineandroid/model/Shared;
+
+    if-eqz v0, :cond_1e
+
+    :cond_c
+    new-instance v0, Lcom/thegrizzlylabs/sardineandroid/model/Lockscope;
+
+    invoke-direct {v0}, Lcom/thegrizzlylabs/sardineandroid/model/Lockscope;-><init>()V
+
+    iget-object v1, p0, Lcom/thegrizzlylabs/sardineandroid/model/Lockentry;->exclusive:Lcom/thegrizzlylabs/sardineandroid/model/Exclusive;
+
+    invoke-virtual {v0, v1}, Lcom/thegrizzlylabs/sardineandroid/model/Lockscope;->setExclusive(Lcom/thegrizzlylabs/sardineandroid/model/Exclusive;)V
+
+    iget-object v1, p0, Lcom/thegrizzlylabs/sardineandroid/model/Lockentry;->shared:Lcom/thegrizzlylabs/sardineandroid/model/Shared;
+
+    invoke-virtual {v0, v1}, Lcom/thegrizzlylabs/sardineandroid/model/Lockscope;->setShared(Lcom/thegrizzlylabs/sardineandroid/model/Shared;)V
+
+    invoke-virtual {p0, v0}, Lcom/thegrizzlylabs/sardineandroid/model/Lockentry;->setLockscope(Lcom/thegrizzlylabs/sardineandroid/model/Lockscope;)V
+
+    :cond_1e
+    iget-object v0, p0, Lcom/thegrizzlylabs/sardineandroid/model/Lockentry;->lockscope:Lcom/thegrizzlylabs/sardineandroid/model/Lockscope;
+
+    return-object v0
+.end method
+
+.method public getLocktype()Lcom/thegrizzlylabs/sardineandroid/model/Locktype;
+    .registers 3
+
+    iget-object v0, p0, Lcom/thegrizzlylabs/sardineandroid/model/Lockentry;->locktype:Lcom/thegrizzlylabs/sardineandroid/model/Locktype;
+
+    if-nez v0, :cond_15
+
+    iget-object v0, p0, Lcom/thegrizzlylabs/sardineandroid/model/Lockentry;->write:Lcom/thegrizzlylabs/sardineandroid/model/Write;
+
+    if-eqz v0, :cond_15
+
+    new-instance v0, Lcom/thegrizzlylabs/sardineandroid/model/Locktype;
+
+    invoke-direct {v0}, Lcom/thegrizzlylabs/sardineandroid/model/Locktype;-><init>()V
+
+    iget-object v1, p0, Lcom/thegrizzlylabs/sardineandroid/model/Lockentry;->write:Lcom/thegrizzlylabs/sardineandroid/model/Write;
+
+    invoke-virtual {v0, v1}, Lcom/thegrizzlylabs/sardineandroid/model/Locktype;->setWrite(Lcom/thegrizzlylabs/sardineandroid/model/Write;)V
+
+    invoke-virtual {p0, v0}, Lcom/thegrizzlylabs/sardineandroid/model/Lockentry;->setLocktype(Lcom/thegrizzlylabs/sardineandroid/model/Locktype;)V
+
+    :cond_15
+    iget-object v0, p0, Lcom/thegrizzlylabs/sardineandroid/model/Lockentry;->locktype:Lcom/thegrizzlylabs/sardineandroid/model/Locktype;
+
+    return-object v0
+.end method
+
+.method public setLockscope(Lcom/thegrizzlylabs/sardineandroid/model/Lockscope;)V
+    .registers 2
+
+    iput-object p1, p0, Lcom/thegrizzlylabs/sardineandroid/model/Lockentry;->lockscope:Lcom/thegrizzlylabs/sardineandroid/model/Lockscope;
+
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Lcom/thegrizzlylabs/sardineandroid/model/Lockentry;->exclusive:Lcom/thegrizzlylabs/sardineandroid/model/Exclusive;
+
+    iput-object p1, p0, Lcom/thegrizzlylabs/sardineandroid/model/Lockentry;->shared:Lcom/thegrizzlylabs/sardineandroid/model/Shared;
+
+    return-void
+.end method
+
+.method public setLocktype(Lcom/thegrizzlylabs/sardineandroid/model/Locktype;)V
+    .registers 2
+
+    iput-object p1, p0, Lcom/thegrizzlylabs/sardineandroid/model/Lockentry;->locktype:Lcom/thegrizzlylabs/sardineandroid/model/Locktype;
+
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Lcom/thegrizzlylabs/sardineandroid/model/Lockentry;->write:Lcom/thegrizzlylabs/sardineandroid/model/Write;
+
+    return-void
+.end method

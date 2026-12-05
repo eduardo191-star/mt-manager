@@ -1,0 +1,106 @@
+.class public final Ll/ܶۡ۫;
+.super Ljava/lang/Object;
+.source "V743"
+
+# interfaces
+.implements Ljava/lang/AutoCloseable;
+
+
+# instance fields
+.field public final ۗ:Ll/ܿۡ۫;
+
+.field public ᩴ:I
+
+.field public ᩹:Z
+
+
+# direct methods
+.method public constructor <init>(Ll/ܿۡ۫;I)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܶۡ۫;->ۗ:Ll/ܿۡ۫;
+
+    iput p2, p0, Ll/ܶۡ۫;->ᩴ:I
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֨(Ll/ܶۡ۫;)V
+    .registers 2
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Ll/ܶۡ۫;->ᩴ:I
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֫(Ll/ܶۡ۫;)I
+    .registers 1
+
+    iget p0, p0, Ll/ܶۡ۫;->ᩴ:I
+
+    return p0
+.end method
+
+.method public static ֫(Ll/ܶۡ۫;I)V
+    .registers 3
+
+    iget-boolean v0, p0, Ll/ܶۡ۫;->᩹:Z
+
+    if-nez v0, :cond_18
+
+    if-ltz p1, :cond_18
+
+    iget v0, p0, Ll/ܶۡ۫;->ᩴ:I
+
+    if-gt p1, v0, :cond_18
+
+    sub-int/2addr v0, p1
+
+    iput v0, p0, Ll/ܶۡ۫;->ᩴ:I
+
+    iget-object p0, p0, Ll/ܶۡ۫;->ۗ:Ll/ܿۡ۫;
+
+    invoke-static {p0}, Ll/ܿۡ۫;->֫(Ll/ܿۡ۫;)I
+
+    move-result v0
+
+    sub-int/2addr v0, p1
+
+    invoke-static {p0, v0}, Ll/ܿۡ۫;->֫(Ll/ܿۡ۫;I)V
+
+    return-void
+
+    :cond_18
+    new-instance p0, Ljava/lang/IllegalStateException;
+
+    const-string p1, "Preview memory reservation is invalid"
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 2
+
+    iget-boolean v0, p0, Ll/ܶۡ۫;->᩹:Z
+
+    if-nez v0, :cond_c
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ܶۡ۫;->᩹:Z
+
+    iget-object v0, p0, Ll/ܶۡ۫;->ۗ:Ll/ܿۡ۫;
+
+    invoke-static {v0, p0}, Ll/ܿۡ۫;->֫(Ll/ܿۡ۫;Ll/ܶۡ۫;)V
+
+    :cond_c
+    return-void
+.end method

@@ -1,0 +1,241 @@
+.class public final Ll/ᩴܳۨ;
+.super Ljava/lang/Object;
+.source "998H"
+
+
+# instance fields
+.field public ֨:Ll/ۙܳۨ;
+
+.field public final ֫:Lbin/mt/plus/Main;
+
+.field public ۟:Ljava/util/ArrayList;
+
+.field public final ۡ:Landroid/widget/TextView;
+
+
+# direct methods
+.method public constructor <init>(Lbin/mt/plus/Main;Ll/ۢۧ֨;)V
+    .registers 6
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v0, p0, Ll/ᩴܳۨ;->۟:Ljava/util/ArrayList;
+
+    iput-object p1, p0, Ll/ᩴܳۨ;->֫:Lbin/mt/plus/Main;
+
+    invoke-virtual {p2}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/view/View;
+
+    const v1, 0x7f0a019d
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/widget/TextView;
+
+    invoke-static {v0}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    iput-object v0, p0, Ll/ᩴܳۨ;->ۡ:Landroid/widget/TextView;
+
+    const v1, 0x7f1208b4
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(I)V
+
+    new-instance v0, Ll/᩶᩶֨;
+
+    invoke-direct {v0, p1}, Ll/᩶᩶֨;-><init>(Landroid/content/Context;)V
+
+    invoke-virtual {p2, v0}, Ll/ۢۧ֨;->setLayoutManager(Ll/ۗܽ֨;)V
+
+    invoke-virtual {p2}, Ll/ۢۧ֨;->getItemAnimator()Ll/᩸ܽ֨;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_42
+
+    const-wide/16 v1, 0xc8
+
+    invoke-virtual {v0, v1, v2}, Ll/᩸ܽ֨;->֫(J)V
+
+    invoke-virtual {v0, v1, v2}, Ll/᩸ܽ֨;->۟(J)V
+
+    invoke-virtual {v0, v1, v2}, Ll/᩸ܽ֨;->ۡ(J)V
+
+    invoke-virtual {v0, v1, v2}, Ll/᩸ܽ֨;->֨(J)V
+
+    :cond_42
+    new-instance v0, Ll/᩺᩶֨;
+
+    new-instance v1, Ll/ۡܳۨ;
+
+    invoke-direct {v1, p0}, Ll/ۡܳۨ;-><init>(Ll/ᩴܳۨ;)V
+
+    invoke-direct {v0, v1}, Ll/᩺᩶֨;-><init>(Ll/۬᩶֨;)V
+
+    invoke-virtual {v0, p2}, Ll/᩺᩶֨;->֫(Ll/ۢۧ֨;)V
+
+    new-instance v0, Ll/ۙܳۨ;
+
+    invoke-direct {v0, p0}, Ll/ۙܳۨ;-><init>(Ll/ᩴܳۨ;)V
+
+    iput-object v0, p0, Ll/ᩴܳۨ;->֨:Ll/ۙܳۨ;
+
+    invoke-virtual {p2, v0}, Ll/ۢۧ֨;->setAdapter(Ll/ܶܽ֨;)V
+
+    invoke-static {}, Ll/ܳᩳۨ;->ۨ()Ll/֡ۢ֫;
+
+    move-result-object v0
+
+    new-instance v1, Ll/֫ܳۨ;
+
+    invoke-direct {v1, p0}, Ll/֫ܳۨ;-><init>(Ll/ᩴܳۨ;)V
+
+    invoke-virtual {v0, p1, v1}, Ll/۬ۢ֫;->֫(Ll/ۡۢ֫;Ll/ܰۢ֫;)V
+
+    new-instance v0, Ll/֨ܳۨ;
+
+    invoke-direct {v0, p0, p2}, Ll/֨ܳۨ;-><init>(Ll/ᩴܳۨ;Ll/ۢۧ֨;)V
+
+    invoke-virtual {p1, v0}, Lbin/mt/plus/Main;->֨(Ljava/lang/Runnable;)V
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֨(Ll/ᩴܳۨ;)Ll/ۙܳۨ;
+    .registers 1
+
+    iget-object p0, p0, Ll/ᩴܳۨ;->֨:Ll/ۙܳۨ;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic ֫(Ll/ᩴܳۨ;)Lbin/mt/plus/Main;
+    .registers 1
+
+    iget-object p0, p0, Ll/ᩴܳۨ;->֫:Lbin/mt/plus/Main;
+
+    return-object p0
+.end method
+
+.method public static ֫(Ll/ᩴܳۨ;Ljava/lang/Iterable;)V
+    .registers 7
+
+    iget-object v0, p0, Ll/ᩴܳۨ;->ۡ:Landroid/widget/TextView;
+
+    new-instance v1, Ljava/util/ArrayList;
+
+    iget-object v2, p0, Ll/ᩴܳۨ;->۟:Ljava/util/ArrayList;
+
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+
+    move-result v2
+
+    const/4 v3, 0x1
+
+    add-int/2addr v2, v3
+
+    invoke-direct {v1, v2}, Ljava/util/ArrayList;-><init>(I)V
+
+    iget-object v2, p0, Ll/ᩴܳۨ;->۟:Ljava/util/ArrayList;
+
+    invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :goto_15
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_25
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ll/ۧᩳۨ;
+
+    invoke-virtual {v1, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_15
+
+    :cond_25
+    iput-object v1, p0, Ll/ᩴܳۨ;->۟:Ljava/util/ArrayList;
+
+    new-instance p1, Ll/۟ܳۨ;
+
+    invoke-direct {p1, v2, v1}, Ll/۟ܳۨ;-><init>(Ljava/util/ArrayList;Ljava/util/ArrayList;)V
+
+    invoke-static {p1, v3}, Ll/ܽᩴ֨;->֫(Ll/ۚᩴ֨;Z)Ll/᩹ᩴ֨;
+
+    move-result-object p1
+
+    iget-object v1, p0, Ll/ᩴܳۨ;->֨:Ll/ۙܳۨ;
+
+    invoke-virtual {p1, v1}, Ll/᩹ᩴ֨;->֫(Ll/ܶܽ֨;)V
+
+    iget-object p0, p0, Ll/ᩴܳۨ;->֨:Ll/ۙܳۨ;
+
+    invoke-virtual {p0}, Ll/ۙܳۨ;->getItemCount()I
+
+    move-result p0
+
+    if-nez p0, :cond_42
+
+    const/4 p0, 0x0
+
+    invoke-virtual {v0, p0}, Landroid/view/View;->setVisibility(I)V
+
+    return-void
+
+    :cond_42
+    const/16 p0, 0x8
+
+    invoke-virtual {v0, p0}, Landroid/view/View;->setVisibility(I)V
+
+    return-void
+.end method
+
+.method public static synthetic ֫(Ll/ᩴܳۨ;Ll/ۢۧ֨;)V
+    .registers 4
+
+    iget-object v0, p0, Ll/ᩴܳۨ;->ۡ:Landroid/widget/TextView;
+
+    sget-object v1, Ll/᩸ܺ۫;->ۢ֫:Landroid/content/res/ColorStateList;
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(Landroid/content/res/ColorStateList;)V
+
+    new-instance v0, Ll/ۙܳۨ;
+
+    invoke-direct {v0, p0}, Ll/ۙܳۨ;-><init>(Ll/ᩴܳۨ;)V
+
+    iput-object v0, p0, Ll/ᩴܳۨ;->֨:Ll/ۙܳۨ;
+
+    invoke-virtual {p1, v0}, Ll/ۢۧ֨;->setAdapter(Ll/ܶܽ֨;)V
+
+    return-void
+.end method
+
+.method public static bridge synthetic ۟(Ll/ᩴܳۨ;)Ljava/util/List;
+    .registers 1
+
+    iget-object p0, p0, Ll/ᩴܳۨ;->۟:Ljava/util/ArrayList;
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic ۡ(Ll/ᩴܳۨ;)Landroid/widget/TextView;
+    .registers 1
+
+    iget-object p0, p0, Ll/ᩴܳۨ;->ۡ:Landroid/widget/TextView;
+
+    return-object p0
+.end method

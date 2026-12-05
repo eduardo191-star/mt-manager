@@ -1,0 +1,323 @@
+.class public final Ll/ۡۗܶ;
+.super Ljava/lang/Object;
+.source "F7U3"
+
+
+# instance fields
+.field public final ֨:Ljava/lang/String;
+
+.field public final ֫:Ljava/lang/String;
+
+.field public final ۙ:Z
+
+.field public final ۟:Ljava/lang/String;
+
+.field public final ۡ:Ljava/lang/String;
+
+.field public final ܶ:Ljava/lang/String;
+
+.field public final ܿ:I
+
+.field public final ᩵:Z
+
+
+# direct methods
+.method public constructor <init>(ILl/ܺ᩹ܶ;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Ll/ۡۗܶ;->ܿ:I
+
+    iget-object p1, p2, Ll/ܺ᩹ܶ;->֫֫:Ljava/lang/String;
+
+    iput-object p1, p0, Ll/ۡۗܶ;->֫:Ljava/lang/String;
+
+    iget-object p1, p2, Ll/ܺ᩹ܶ;->᩵֫:Ljava/lang/String;
+
+    iput-object p1, p0, Ll/ۡۗܶ;->ܶ:Ljava/lang/String;
+
+    iget-object p1, p2, Ll/ܺ᩹ܶ;->۟֫:Ljava/lang/String;
+
+    iput-object p1, p0, Ll/ۡۗܶ;->۟:Ljava/lang/String;
+
+    iget-object p1, p2, Ll/ܺ᩹ܶ;->֨֫:Ljava/lang/String;
+
+    iput-object p1, p0, Ll/ۡۗܶ;->֨:Ljava/lang/String;
+
+    iget-object p1, p2, Ll/ܺ᩹ܶ;->ۡ֫:Ljava/lang/String;
+
+    iput-object p1, p0, Ll/ۡۗܶ;->ۡ:Ljava/lang/String;
+
+    iget-boolean p1, p2, Ll/ܺ᩹ܶ;->ۙ֫:Z
+
+    iput-boolean p1, p0, Ll/ۡۗܶ;->᩵:Z
+
+    iget p1, p2, Ll/ܺ᩹ܶ;->ܶ֫:I
+
+    const/4 p2, 0x5
+
+    if-ne p1, p2, :cond_24
+
+    const/4 p1, 0x1
+
+    goto :goto_25
+
+    :cond_24
+    const/4 p1, 0x0
+
+    :goto_25
+    iput-boolean p1, p0, Ll/ۡۗܶ;->ۙ:Z
+
+    return-void
+.end method
+
+.method public static ֫(ILl/᩶᩸ܶ;)Ll/ۡۗܶ;
+    .registers 3
+
+    instance-of v0, p1, Ll/ܺ᩹ܶ;
+
+    if-eqz v0, :cond_c
+
+    check-cast p1, Ll/ܺ᩹ܶ;
+
+    new-instance v0, Ll/ۡۗܶ;
+
+    invoke-direct {v0, p0, p1}, Ll/ۡۗܶ;-><init>(ILl/ܺ᩹ܶ;)V
+
+    return-object v0
+
+    :cond_c
+    new-instance p0, Ljava/lang/RuntimeException;
+
+    invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
+
+    throw p0
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 6
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_4
+
+    return v0
+
+    :cond_4
+    const/4 v1, 0x0
+
+    if-eqz p1, :cond_57
+
+    const-class v2, Ll/ۡۗܶ;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v3
+
+    if-eq v2, v3, :cond_10
+
+    goto :goto_57
+
+    :cond_10
+    check-cast p1, Ll/ۡۗܶ;
+
+    iget v2, p0, Ll/ۡۗܶ;->ܿ:I
+
+    iget v3, p1, Ll/ۡۗܶ;->ܿ:I
+
+    if-ne v2, v3, :cond_57
+
+    iget-object v2, p0, Ll/ۡۗܶ;->֫:Ljava/lang/String;
+
+    iget-object v3, p1, Ll/ۡۗܶ;->֫:Ljava/lang/String;
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_57
+
+    iget-object v2, p0, Ll/ۡۗܶ;->ܶ:Ljava/lang/String;
+
+    iget-object v3, p1, Ll/ۡۗܶ;->ܶ:Ljava/lang/String;
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_57
+
+    iget-object v2, p0, Ll/ۡۗܶ;->۟:Ljava/lang/String;
+
+    iget-object v3, p1, Ll/ۡۗܶ;->۟:Ljava/lang/String;
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_57
+
+    iget-object v2, p0, Ll/ۡۗܶ;->֨:Ljava/lang/String;
+
+    iget-object v3, p1, Ll/ۡۗܶ;->֨:Ljava/lang/String;
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_57
+
+    iget-object v2, p0, Ll/ۡۗܶ;->ۡ:Ljava/lang/String;
+
+    iget-object v3, p1, Ll/ۡۗܶ;->ۡ:Ljava/lang/String;
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_57
+
+    iget-boolean v2, p0, Ll/ۡۗܶ;->᩵:Z
+
+    iget-boolean v3, p1, Ll/ۡۗܶ;->᩵:Z
+
+    if-ne v2, v3, :cond_57
+
+    iget-boolean v2, p0, Ll/ۡۗܶ;->ۙ:Z
+
+    iget-boolean p1, p1, Ll/ۡۗܶ;->ۙ:Z
+
+    if-ne v2, p1, :cond_57
+
+    return v0
+
+    :cond_57
+    :goto_57
+    return v1
+.end method
+
+.method public final hashCode()I
+    .registers 4
+
+    iget v0, p0, Ll/ۡۗܶ;->ܿ:I
+
+    const/16 v1, 0x1f
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-object v2, p0, Ll/ۡۗܶ;->֫:Ljava/lang/String;
+
+    invoke-static {v0, v1, v2}, Ll/᩺᩺᩻;->֫(IILjava/lang/String;)I
+
+    move-result v0
+
+    iget-object v2, p0, Ll/ۡۗܶ;->ܶ:Ljava/lang/String;
+
+    invoke-static {v0, v1, v2}, Ll/᩺᩺᩻;->֫(IILjava/lang/String;)I
+
+    move-result v0
+
+    iget-object v2, p0, Ll/ۡۗܶ;->۟:Ljava/lang/String;
+
+    invoke-static {v0, v1, v2}, Ll/᩺᩺᩻;->֫(IILjava/lang/String;)I
+
+    move-result v0
+
+    iget-object v2, p0, Ll/ۡۗܶ;->֨:Ljava/lang/String;
+
+    invoke-static {v0, v1, v2}, Ll/᩺᩺᩻;->֫(IILjava/lang/String;)I
+
+    move-result v0
+
+    iget-object v2, p0, Ll/ۡۗܶ;->ۡ:Ljava/lang/String;
+
+    invoke-static {v0, v1, v2}, Ll/᩺᩺᩻;->֫(IILjava/lang/String;)I
+
+    move-result v0
+
+    iget-boolean v1, p0, Ll/ۡۗܶ;->᩵:Z
+
+    const/16 v2, 0x4d5
+
+    if-eqz v1, :cond_2d
+
+    const/16 v1, 0x4cf
+
+    goto :goto_2f
+
+    :cond_2d
+    const/16 v1, 0x4d5
+
+    :goto_2f
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-boolean v1, p0, Ll/ۡۗܶ;->ۙ:Z
+
+    if-eqz v1, :cond_38
+
+    const/16 v2, 0x4cf
+
+    :cond_38
+    add-int/2addr v0, v2
+
+    return v0
+.end method
+
+.method public final ֫()Ljava/net/URI;
+    .registers 5
+
+    iget-object v0, p0, Ll/ۡۗܶ;->ۡ:Ljava/lang/String;
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    const/4 v2, 0x0
+
+    if-eqz v1, :cond_a
+
+    return-object v2
+
+    :cond_a
+    invoke-virtual {v0}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v3, "http://"
+
+    invoke-virtual {v1, v3}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_22
+
+    const-string v3, "https://"
+
+    invoke-virtual {v1, v3}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_22
+
+    invoke-virtual {v3, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    :cond_22
+    :try_start_22
+    new-instance v1, Ljava/net/URI;
+
+    invoke-direct {v1, v0}, Ljava/net/URI;-><init>(Ljava/lang/String;)V
+    :try_end_27
+    .catch Ljava/net/URISyntaxException; {:try_start_22 .. :try_end_27} :catch_28
+
+    return-object v1
+
+    :catch_28
+    return-object v2
+.end method

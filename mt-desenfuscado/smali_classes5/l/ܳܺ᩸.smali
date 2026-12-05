@@ -1,0 +1,66 @@
+.class public final synthetic Ll/ܳܺ᩸;
+.super Ljava/lang/Object;
+.source "36DM"
+
+# interfaces
+.implements Ljava/util/function/ToIntFunction;
+
+
+# instance fields
+.field public final synthetic ᩹:I
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .registers 2
+
+    iput p1, p0, Ll/ܳܺ᩸;->᩹:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final applyAsInt(Ljava/lang/Object;)I
+    .registers 3
+
+    iget v0, p0, Ll/ܳܺ᩸;->᩹:I
+
+    packed-switch v0, :pswitch_data_1e
+
+    check-cast p1, Ll/֨ܺ᩸;
+
+    invoke-virtual {p1}, Ll/֨ܺ᩸;->֫()Ljava/util/List;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/util/ArrayList;
+
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
+
+    move-result p1
+
+    return p1
+
+    :pswitch_12
+    check-cast p1, Ll/ۢܺ᩸;
+
+    invoke-virtual {p1}, Ll/ۢܺ᩸;->getMethods()Ljava/util/List;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
+    move-result p1
+
+    return p1
+
+    nop
+
+    :pswitch_data_1e
+    .packed-switch 0x0
+        :pswitch_12
+    .end packed-switch
+.end method

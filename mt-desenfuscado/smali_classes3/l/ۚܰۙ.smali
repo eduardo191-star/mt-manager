@@ -1,0 +1,243 @@
+.class public final Ll/ۚܰۙ;
+.super Ljava/lang/Object;
+.source "T70E"
+
+# interfaces
+.implements Ll/۠ܶ۬;
+
+
+# instance fields
+.field public final synthetic ۗ:Ll/ۜܰۙ;
+
+.field public final ᩹:Ljava/lang/CharSequence;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۜܰۙ;Ljava/lang/CharSequence;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۚܰۙ;->ۗ:Ll/ۜܰۙ;
+
+    iput-object p2, p0, Ll/ۚܰۙ;->᩹:Ljava/lang/CharSequence;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final charAt(I)C
+    .registers 5
+
+    iget-object v0, p0, Ll/ۚܰۙ;->᩹:Ljava/lang/CharSequence;
+
+    invoke-interface {v0, p1}, Ljava/lang/CharSequence;->charAt(I)C
+
+    move-result v0
+
+    add-int/lit8 v1, p1, 0x1
+
+    iget-object v2, p0, Ll/ۚܰۙ;->ۗ:Ll/ۜܰۙ;
+
+    invoke-static {v2, p1, v1}, Ll/ۜܰۙ;->֫(Ll/ۜܰۙ;II)V
+
+    return v0
+.end method
+
+.method public final indexOf(CII)I
+    .registers 9
+
+    const/4 v0, 0x0
+
+    invoke-static {v0, p2}, Ljava/lang/Math;->max(II)I
+
+    move-result p2
+
+    iget-object v0, p0, Ll/ۚܰۙ;->ۗ:Ll/ۜܰۙ;
+
+    invoke-static {v0}, Ll/ۜܰۙ;->֫(Ll/ۜܰۙ;)I
+
+    move-result v1
+
+    invoke-static {v1, p3}, Ljava/lang/Math;->min(II)I
+
+    move-result p3
+
+    const/4 v1, -0x1
+
+    if-lt p2, p3, :cond_13
+
+    return v1
+
+    :cond_13
+    iget-object v2, p0, Ll/ۚܰۙ;->᩹:Ljava/lang/CharSequence;
+
+    instance-of v3, v2, Ll/۠ܶ۬;
+
+    if-eqz v3, :cond_31
+
+    check-cast v2, Ll/۠ܶ۬;
+
+    invoke-interface {v2, p1, p2, p3}, Ll/۠ܶ۬;->indexOf(CII)I
+
+    move-result p1
+
+    if-lt p1, v1, :cond_29
+
+    if-ltz p1, :cond_27
+
+    if-lt p1, p2, :cond_29
+
+    if-ge p1, p3, :cond_29
+
+    :cond_27
+    move v1, p1
+
+    goto :goto_3f
+
+    :cond_29
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string p2, "Searchable syntax text returned an invalid index"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_31
+    move v3, p2
+
+    :goto_32
+    if-ge v3, p3, :cond_3f
+
+    invoke-interface {v2, v3}, Ljava/lang/CharSequence;->charAt(I)C
+
+    move-result v4
+
+    if-ne v4, p1, :cond_3c
+
+    move v1, v3
+
+    goto :goto_3f
+
+    :cond_3c
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_32
+
+    :cond_3f
+    :goto_3f
+    if-gez v1, :cond_42
+
+    goto :goto_44
+
+    :cond_42
+    add-int/lit8 p3, v1, 0x1
+
+    :goto_44
+    invoke-static {v0, p2, p3}, Ll/ۜܰۙ;->֫(Ll/ۜܰۙ;II)V
+
+    return v1
+.end method
+
+.method public final lastIndexOf(CII)I
+    .registers 5
+
+    const/4 p1, 0x0
+
+    invoke-static {p1, p2}, Ljava/lang/Math;->max(II)I
+
+    move-result p1
+
+    iget-object p2, p0, Ll/ۚܰۙ;->ۗ:Ll/ۜܰۙ;
+
+    invoke-static {p2}, Ll/ۜܰۙ;->֫(Ll/ۜܰۙ;)I
+
+    move-result p2
+
+    invoke-static {p2, p3}, Ljava/lang/Math;->min(II)I
+
+    move-result p2
+
+    :cond_f
+    if-le p2, p1, :cond_1c
+
+    add-int/lit8 p2, p2, -0x1
+
+    invoke-virtual {p0, p2}, Ll/ۚܰۙ;->charAt(I)C
+
+    move-result p3
+
+    const/16 v0, 0xa
+
+    if-ne p3, v0, :cond_f
+
+    return p2
+
+    :cond_1c
+    const/4 p1, -0x1
+
+    return p1
+.end method
+
+.method public final length()I
+    .registers 2
+
+    iget-object v0, p0, Ll/ۚܰۙ;->ۗ:Ll/ۜܰۙ;
+
+    invoke-static {v0}, Ll/ۜܰۙ;->֫(Ll/ۜܰۙ;)I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final subSequence(II)Ljava/lang/CharSequence;
+    .registers 4
+
+    new-instance v0, Ll/ᩴܶ۬;
+
+    invoke-direct {v0, p1, p2, p0}, Ll/ᩴܶ۬;-><init>(IILjava/lang/CharSequence;)V
+
+    return-object v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 5
+
+    iget-object v0, p0, Ll/ۚܰۙ;->᩹:Ljava/lang/CharSequence;
+
+    instance-of v1, v0, Ljava/lang/String;
+
+    const/4 v2, 0x0
+
+    iget-object v3, p0, Ll/ۚܰۙ;->ۗ:Ll/ۜܰۙ;
+
+    if-eqz v1, :cond_13
+
+    check-cast v0, Ljava/lang/String;
+
+    invoke-static {v3}, Ll/ۜܰۙ;->֫(Ll/ۜܰۙ;)I
+
+    move-result v1
+
+    invoke-static {v3, v2, v1}, Ll/ۜܰۙ;->֫(Ll/ۜܰۙ;II)V
+
+    return-object v0
+
+    :cond_13
+    new-instance v0, Ll/ᩴܶ۬;
+
+    invoke-static {v3}, Ll/ۜܰۙ;->֫(Ll/ۜܰۙ;)I
+
+    move-result v1
+
+    invoke-direct {v0, v2, v1, p0}, Ll/ᩴܶ۬;-><init>(IILjava/lang/CharSequence;)V
+
+    invoke-virtual {v0}, Ll/ᩴܶ۬;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

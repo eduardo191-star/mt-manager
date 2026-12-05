@@ -1,0 +1,77 @@
+.class public final Ll/ܽۡ;
+.super Ljava/lang/Object;
+.source "K234"
+
+
+# static fields
+.field public static final ֫:Ll/ܽۡ;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Ll/ܽۡ;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Ll/ܽۡ;->֫:Ll/ܽۡ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ll/ۙ۠ۖ;)Landroid/window/OnBackInvokedCallback;
+    .registers 3
+
+    const-string v0, "onBackInvoked"
+
+    invoke-static {p1, v0}, Ll/᩵ܺۖ;->ۡ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance v0, Ll/᩶ۡ;
+
+    invoke-direct {v0, p1}, Ll/᩶ۡ;-><init>(Ll/ۙ۠ۖ;)V
+
+    return-object v0
+.end method
+
+.method public final ֫(Ljava/lang/Object;ILjava/lang/Object;)V
+    .registers 5
+
+    const-string v0, "dispatcher"
+
+    invoke-static {p1, v0}, Ll/᩵ܺۖ;->ۡ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "callback"
+
+    invoke-static {p3, v0}, Ll/᩵ܺۖ;->ۡ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast p1, Landroid/window/OnBackInvokedDispatcher;
+
+    check-cast p3, Landroid/window/OnBackInvokedCallback;
+
+    invoke-interface {p1, p2, p3}, Landroid/window/OnBackInvokedDispatcher;->registerOnBackInvokedCallback(ILandroid/window/OnBackInvokedCallback;)V
+
+    return-void
+.end method
+
+.method public final ֫(Ljava/lang/Object;Ljava/lang/Object;)V
+    .registers 4
+
+    const-string v0, "dispatcher"
+
+    invoke-static {p1, v0}, Ll/᩵ܺۖ;->ۡ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "callback"
+
+    invoke-static {p2, v0}, Ll/᩵ܺۖ;->ۡ(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast p1, Landroid/window/OnBackInvokedDispatcher;
+
+    check-cast p2, Landroid/window/OnBackInvokedCallback;
+
+    invoke-interface {p1, p2}, Landroid/window/OnBackInvokedDispatcher;->unregisterOnBackInvokedCallback(Landroid/window/OnBackInvokedCallback;)V
+
+    return-void
+.end method

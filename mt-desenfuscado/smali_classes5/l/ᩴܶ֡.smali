@@ -1,0 +1,208 @@
+.class public final Ll/ᩴܶ֡;
+.super Ljava/lang/Object;
+.source "V5XH"
+
+
+# instance fields
+.field public final ֫:Ljava/util/ArrayList;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v0, p0, Ll/ᩴܶ֡;->֫:Ljava/util/ArrayList;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫()Ll/ܽܶ֡;
+    .registers 8
+
+    sget v0, Ll/ۤ۫֡;->ᩴ:I
+
+    sget-object v0, Ll/ܺ۫֡;->᩹:Ll/ۧ۫֡;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance v1, Ll/֫ܺ֫;
+
+    const/16 v2, 0x9
+
+    invoke-direct {v1, v2}, Ll/֫ܺ֫;-><init>(I)V
+
+    new-instance v2, Ll/ۖۙ֡;
+
+    invoke-direct {v2, v1, v0}, Ll/ۖۙ֡;-><init>(Ll/ܿ֫֡;Ll/ۧ۫֡;)V
+
+    iget-object v0, p0, Ll/ᩴܶ֡;->֫:Ljava/util/ArrayList;
+
+    invoke-static {v0, v2}, Ljava/util/Collections;->sort(Ljava/util/List;Ljava/util/Comparator;)V
+
+    new-instance v1, Ll/۟ܶ֡;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v2
+
+    invoke-direct {v1, v2}, Ll/ᩳ᩵֡;-><init>(I)V
+
+    new-instance v2, Ll/۟ܶ֡;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v3
+
+    invoke-direct {v2, v3}, Ll/ᩳ᩵֡;-><init>(I)V
+
+    const/4 v3, 0x0
+
+    :goto_2b
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v4
+
+    if-ge v3, v4, :cond_8d
+
+    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ljava/util/Map$Entry;
+
+    invoke-interface {v4}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ll/ۤ۫֡;
+
+    if-lez v3, :cond_7a
+
+    add-int/lit8 v5, v3, -0x1
+
+    invoke-virtual {v0, v5}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Ljava/util/Map$Entry;
+
+    invoke-interface {v5}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Ll/ۤ۫֡;
+
+    invoke-virtual {v4, v5}, Ll/ۤ۫֡;->ۡ(Ll/ۤ۫֡;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_7a
+
+    invoke-virtual {v4, v5}, Ll/ۤ۫֡;->֨(Ll/ۤ۫֡;)Ll/ۤ۫֡;
+
+    move-result-object v6
+
+    invoke-virtual {v6}, Ll/ۤ۫֡;->֫()Z
+
+    move-result v6
+
+    if-eqz v6, :cond_5e
+
+    goto :goto_7a
+
+    :cond_5e
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "Overlapping ranges: range "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v2, " overlaps with entry "
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_7a
+    :goto_7a
+    invoke-virtual {v1, v4}, Ll/ᩳ᩵֡;->֫(Ljava/lang/Object;)V
+
+    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ljava/util/Map$Entry;
+
+    invoke-interface {v4}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v4
+
+    invoke-virtual {v2, v4}, Ll/ᩳ᩵֡;->֫(Ljava/lang/Object;)V
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_2b
+
+    :cond_8d
+    new-instance v0, Ll/ܽܶ֡;
+
+    invoke-virtual {v1}, Ll/۟ܶ֡;->֫()Ll/۫ܶ֡;
+
+    move-result-object v1
+
+    invoke-virtual {v2}, Ll/۟ܶ֡;->֫()Ll/۫ܶ֡;
+
+    move-result-object v2
+
+    invoke-direct {v0, v1, v2}, Ll/ܽܶ֡;-><init>(Ll/۫ܶ֡;Ll/۫ܶ֡;)V
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/ۤ۫֡;Ljava/lang/Object;)V
+    .registers 5
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p1}, Ll/ۤ۫֡;->֫()Z
+
+    move-result v0
+
+    xor-int/lit8 v0, v0, 0x1
+
+    const-string v1, "Range must not be empty, but was %s"
+
+    invoke-static {p1, v1, v0}, Ll/᩺֫֡;->֫(Ljava/lang/Object;Ljava/lang/String;Z)V
+
+    new-instance v0, Ljava/util/AbstractMap$SimpleImmutableEntry;
+
+    invoke-direct {v0, p1, p2}, Ljava/util/AbstractMap$SimpleImmutableEntry;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    iget-object p1, p0, Ll/ᩴܶ֡;->֫:Ljava/util/ArrayList;
+
+    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    return-void
+.end method

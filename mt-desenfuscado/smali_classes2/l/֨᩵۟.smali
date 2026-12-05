@@ -1,0 +1,45 @@
+.class public Ll/֨᩵۟;
+.super Ljava/lang/Object;
+.source "Y1X2"
+
+
+# annotations
+.annotation runtime Ll/ۖ۟۟;
+    type = .enum Ll/ܺ۟۟;->ܽ:Ll/ܺ۟۟;
+.end annotation
+
+
+# instance fields
+.field public ֨:Ljava/nio/ByteBuffer;
+    .annotation runtime Ll/ܽ۟۟;
+        tagNumber = 0x0
+        tagging = .enum Ll/۠۟۟;->ᩴ:Ll/۠۟۟;
+        type = .enum Ll/ܺ۟۟;->ܺ:Ll/ܺ۟۟;
+    .end annotation
+.end field
+
+.field public ֫:Ll/۠ۙ۟;
+    .annotation runtime Ll/ܽ۟۟;
+        type = .enum Ll/ܺ۟۟;->ۤ:Ll/ܺ۟۟;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/۠ۙ۟;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/֨᩵۟;->֫:Ll/۠ۙ۟;
+
+    return-void
+.end method

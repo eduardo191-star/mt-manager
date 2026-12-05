@@ -1,0 +1,139 @@
+.class public Lcom/alipay/apmobilesecuritysdk/b/a;
+.super Ljava/lang/Object;
+.source "N673"
+
+
+# static fields
+.field public static b:Lcom/alipay/apmobilesecuritysdk/b/a;
+
+
+# instance fields
+.field public a:I
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Lcom/alipay/apmobilesecuritysdk/b/a;
+
+    invoke-direct {v0}, Lcom/alipay/apmobilesecuritysdk/b/a;-><init>()V
+
+    sput-object v0, Lcom/alipay/apmobilesecuritysdk/b/a;->b:Lcom/alipay/apmobilesecuritysdk/b/a;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Lcom/alipay/apmobilesecuritysdk/b/a;->a:I
+
+    return-void
+.end method
+
+.method public static a()Lcom/alipay/apmobilesecuritysdk/b/a;
+    .registers 1
+
+    sget-object v0, Lcom/alipay/apmobilesecuritysdk/b/a;->b:Lcom/alipay/apmobilesecuritysdk/b/a;
+
+    return-object v0
+.end method
+
+.method private a(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .registers 3
+
+    invoke-static {p1, p2}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+
+# virtual methods
+.method public a(I)V
+    .registers 2
+
+    iput p1, p0, Lcom/alipay/apmobilesecuritysdk/b/a;->a:I
+
+    return-void
+.end method
+
+.method public b()I
+    .registers 2
+
+    iget v0, p0, Lcom/alipay/apmobilesecuritysdk/b/a;->a:I
+
+    return v0
+.end method
+
+.method public c()Ljava/lang/String;
+    .registers 4
+
+    invoke-static {}, Lcom/alipay/sdk/m/i0/d;->a()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/alipay/sdk/m/d0/a;->b(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_b
+
+    return-object v0
+
+    :cond_b
+    iget v0, p0, Lcom/alipay/apmobilesecuritysdk/b/a;->a:I
+
+    const/4 v1, 0x1
+
+    const-string v2, "http"
+
+    if-eq v0, v1, :cond_27
+
+    const/4 v1, 0x2
+
+    if-eq v0, v1, :cond_24
+
+    const/4 v1, 0x3
+
+    if-eq v0, v1, :cond_21
+
+    const/4 v1, 0x4
+
+    if-eq v0, v1, :cond_1e
+
+    const-string v0, "https://mobilegw.alipay.com/mgw.htm"
+
+    return-object v0
+
+    :cond_1e
+    const-string v0, "://mobilegw.aaa.alipay.net/mgw.htm"
+
+    goto :goto_29
+
+    :cond_21
+    const-string v0, "://mobilegw-1-64.test.alipay.net/mgw.htm"
+
+    goto :goto_29
+
+    :cond_24
+    const-string v0, "https://mobilegwpre.alipay.com/mgw.htm"
+
+    return-object v0
+
+    :cond_27
+    const-string v0, "://mobilegw.stable.alipay.net/mgw.htm"
+
+    :goto_29
+    invoke-direct {p0, v2, v0}, Lcom/alipay/apmobilesecuritysdk/b/a;->a(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

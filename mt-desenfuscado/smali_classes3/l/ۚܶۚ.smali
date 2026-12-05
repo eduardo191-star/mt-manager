@@ -1,0 +1,45 @@
+.class public final Ll/ۚܶۚ;
+.super Ll/֡ܳ᩺;
+.source "U5BO"
+
+
+# instance fields
+.field public final ۗ:I
+
+.field public final ᩹:Ll/ۢۡۚ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۢۡۚ;Ll/᩷ۡۚ;I)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۚܶۚ;->᩹:Ll/ۢۡۚ;
+
+    add-int/lit8 p3, p3, 0x1
+
+    invoke-virtual {p2, p3}, Ll/᩷ۡۚ;->ܶ(I)I
+
+    move-result p1
+
+    iput p1, p0, Ll/ۚܶۚ;->ۗ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getValue()Ljava/lang/String;
+    .registers 3
+
+    iget-object v0, p0, Ll/ۚܶۚ;->᩹:Ll/ۢۡۚ;
+
+    iget v1, p0, Ll/ۚܶۚ;->ۗ:I
+
+    invoke-virtual {v0, v1}, Ll/ۢۡۚ;->ۢ(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

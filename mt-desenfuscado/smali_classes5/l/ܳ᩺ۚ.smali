@@ -1,0 +1,57 @@
+.class public final Ll/ܳ᩺ۚ;
+.super Ll/۫ۢ᩺;
+.source "S6B2"
+
+
+# direct methods
+.method public constructor <init>(Ll/᩸᩹ۚ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/۫ۢ᩺;->ܶ:Ll/᩸᩹ۚ;
+
+    const/16 p1, 0x1f
+
+    iput p1, p0, Ll/۫ۢ᩺;->֨:I
+
+    sget-object p1, Ll/᩸᩹ۚ;->ܰ:[S
+
+    iput-object p1, p0, Ll/۫ۢ᩺;->۟:[S
+
+    sget-object p1, Ll/᩸᩹ۚ;->֡:[S
+
+    iput-object p1, p0, Ll/۫ۢ᩺;->ۡ:[S
+
+    sget-object p1, Ll/᩸᩹ۚ;->᩸:[C
+
+    iput-object p1, p0, Ll/۫ۢ᩺;->᩵:[C
+
+    sget-object p1, Ll/᩸᩹ۚ;->᩻:[C
+
+    iput-object p1, p0, Ll/۫ۢ᩺;->ۙ:[C
+
+    sget-object p1, Ll/᩸᩹ۚ;->۬:[S
+
+    iput-object p1, p0, Ll/۫ۢ᩺;->֫:[S
+
+    sget-object p1, Ll/᩸᩹ۚ;->ۖ:[S
+
+    iput-object p1, p0, Ll/۫ۢ᩺;->ܿ:[S
+
+    sget-object p1, Ll/᩸᩹ۚ;->᩺:[[S
+
+    iput-object p1, p0, Ll/۫ۢ᩺;->۫:[[S
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "725:7: ( member_name COLON nonvoid_type_descriptor -> ^( I_ENCODED_FIELD ( reference_type_descriptor )? member_name nonvoid_type_descriptor ) | member_name method_prototype -> ^( I_ENCODED_METHOD ( reference_type_descriptor )? member_name method_prototype ) )"
+
+    return-object v0
+.end method

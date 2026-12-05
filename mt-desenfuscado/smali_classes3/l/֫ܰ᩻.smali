@@ -1,0 +1,340 @@
+.class public final Ll/֫ܰ᩻;
+.super Ll/᩸۠᩻;
+.source "YCK3"
+
+# interfaces
+.implements Ll/᩸ܰ᩻;
+.implements Ll/᩹ܿ᩸;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/۫ܰ᩻;
+
+
+# direct methods
+.method public constructor <init>(Ll/۫ܰ᩻;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/֫ܰ᩻;->᩹:Ll/۫ܰ᩻;
+
+    invoke-direct {p0}, Ljava/util/AbstractCollection;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final contains(Ljava/lang/Object;)Z
+    .registers 6
+
+    instance-of v0, p1, Ljava/util/Map$Entry;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_6
+
+    return v1
+
+    :cond_6
+    check-cast p1, Ljava/util/Map$Entry;
+
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_4a
+
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    instance-of v0, v0, Ljava/lang/Character;
+
+    if-nez v0, :cond_17
+
+    goto :goto_4a
+
+    :cond_17
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_4a
+
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    instance-of v0, v0, Ljava/lang/Character;
+
+    if-nez v0, :cond_26
+
+    goto :goto_4a
+
+    :cond_26
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Character;
+
+    invoke-virtual {v0}, Ljava/lang/Character;->charValue()C
+
+    move-result v0
+
+    iget-object v2, p0, Ll/֫ܰ᩻;->᩹:Ll/۫ܰ᩻;
+
+    invoke-virtual {v2, v0}, Ll/۫ܰ᩻;->֫(C)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_4a
+
+    invoke-virtual {v2, v0}, Ll/۫ܰ᩻;->֨(C)C
+
+    move-result v0
+
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Character;
+
+    invoke-virtual {p1}, Ljava/lang/Character;->charValue()C
+
+    move-result p1
+
+    if-ne v0, p1, :cond_4a
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_4a
+    :goto_4a
+    return v1
+.end method
+
+.method public final forEach(Ljava/util/function/Consumer;)V
+    .registers 6
+
+    iget-object v0, p0, Ll/֫ܰ᩻;->᩹:Ll/۫ܰ᩻;
+
+    iget v1, v0, Ll/۫ܰ᩻;->᩶:I
+
+    const/4 v2, 0x0
+
+    :goto_5
+    if-ge v2, v1, :cond_12
+
+    new-instance v3, Ll/ۙܰ᩻;
+
+    invoke-direct {v3, v0, v2}, Ll/ۙܰ᩻;-><init>(Ll/۫ܰ᩻;I)V
+
+    invoke-interface {p1, v3}, Ljava/util/function/Consumer;->accept(Ljava/lang/Object;)V
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_5
+
+    :cond_12
+    return-void
+.end method
+
+.method public final iterator()Ljava/util/Iterator;
+    .registers 2
+
+    new-instance v0, Ll/᩷֡᩻;
+
+    invoke-direct {v0, p0}, Ll/᩷֡᩻;-><init>(Ll/֫ܰ᩻;)V
+
+    return-object v0
+.end method
+
+.method public final iterator()Ll/᩵᩷᩻;
+    .registers 2
+
+    new-instance v0, Ll/᩷֡᩻;
+
+    invoke-direct {v0, p0}, Ll/᩷֡᩻;-><init>(Ll/֫ܰ᩻;)V
+
+    return-object v0
+.end method
+
+.method public final remove(Ljava/lang/Object;)Z
+    .registers 7
+
+    instance-of v0, p1, Ljava/util/Map$Entry;
+
+    if-nez v0, :cond_5
+
+    goto :goto_60
+
+    :cond_5
+    check-cast p1, Ljava/util/Map$Entry;
+
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_60
+
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    instance-of v0, v0, Ljava/lang/Character;
+
+    if-nez v0, :cond_16
+
+    goto :goto_60
+
+    :cond_16
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_60
+
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    instance-of v0, v0, Ljava/lang/Character;
+
+    if-nez v0, :cond_25
+
+    goto :goto_60
+
+    :cond_25
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Character;
+
+    invoke-virtual {v0}, Ljava/lang/Character;->charValue()C
+
+    move-result v0
+
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Character;
+
+    invoke-virtual {p1}, Ljava/lang/Character;->charValue()C
+
+    move-result p1
+
+    iget-object v1, p0, Ll/֫ܰ᩻;->᩹:Ll/۫ܰ᩻;
+
+    invoke-static {v1, v0}, Ll/۫ܰ᩻;->֫(Ll/۫ܰ᩻;C)I
+
+    move-result v0
+
+    const/4 v2, -0x1
+
+    if-eq v0, v2, :cond_60
+
+    iget-object v2, v1, Ll/۫ܰ᩻;->ܽ:[C
+
+    aget-char v2, v2, v0
+
+    if-eq p1, v2, :cond_49
+
+    goto :goto_60
+
+    :cond_49
+    iget p1, v1, Ll/۫ܰ᩻;->᩶:I
+
+    sub-int/2addr p1, v0
+
+    const/4 v2, 0x1
+
+    sub-int/2addr p1, v2
+
+    iget-object v3, v1, Ll/۫ܰ᩻;->ۗ:[C
+
+    add-int/lit8 v4, v0, 0x1
+
+    invoke-static {v3, v4, v3, v0, p1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    iget-object v3, v1, Ll/۫ܰ᩻;->ܽ:[C
+
+    invoke-static {v3, v4, v3, v0, p1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    iget p1, v1, Ll/۫ܰ᩻;->᩶:I
+
+    sub-int/2addr p1, v2
+
+    iput p1, v1, Ll/۫ܰ᩻;->᩶:I
+
+    return v2
+
+    :cond_60
+    :goto_60
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final size()I
+    .registers 2
+
+    iget-object v0, p0, Ll/֫ܰ᩻;->᩹:Ll/۫ܰ᩻;
+
+    iget v0, v0, Ll/۫ܰ᩻;->᩶:I
+
+    return v0
+.end method
+
+.method public synthetic spliterator()Ljava/util/Spliterator;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/֫ܰ᩻;->spliterator()Ll/᩷ܿ᩸;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/ۤܿ᩸;->convert(Ll/᩷ܿ᩸;)Ljava/util/Spliterator;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final spliterator()Ll/ۤ᩷᩻;
+    .registers 4
+
+    new-instance v0, Ll/ܳ֡᩻;
+
+    iget-object v1, p0, Ll/֫ܰ᩻;->᩹:Ll/۫ܰ᩻;
+
+    iget v1, v1, Ll/۫ܰ᩻;->᩶:I
+
+    const/4 v2, 0x0
+
+    invoke-direct {v0, p0, v2, v1}, Ll/ܳ֡᩻;-><init>(Ll/֫ܰ᩻;II)V
+
+    return-object v0
+.end method
+
+.method public final bridge synthetic spliterator()Ll/᩷ܿ᩸;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/֫ܰ᩻;->spliterator()Ll/ۤ᩷᩻;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֫()Ll/᩵᩷᩻;
+    .registers 2
+
+    new-instance v0, Ll/ᩳ֡᩻;
+
+    invoke-direct {v0, p0}, Ll/ᩳ֡᩻;-><init>(Ll/֫ܰ᩻;)V
+
+    return-object v0
+.end method

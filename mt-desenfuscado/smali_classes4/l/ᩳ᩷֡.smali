@@ -1,0 +1,18 @@
+.class public final Ll/ᩳ᩷֡;
+.super Ljava/lang/Object;
+.source "V9PU"
+
+# interfaces
+.implements Ljava/lang/Iterable;
+
+
+# virtual methods
+.method public final iterator()Ljava/util/Iterator;
+    .registers 2
+
+    invoke-static {}, Ll/ܳ᩷֡;->֫()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    return-object v0
+.end method

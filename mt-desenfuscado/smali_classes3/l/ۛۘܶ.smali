@@ -1,0 +1,110 @@
+.class public final Ll/ۛۘܶ;
+.super Ljava/lang/Object;
+.source "Z9MW"
+
+# interfaces
+.implements Ll/ۢۘܶ;
+
+
+# instance fields
+.field public final synthetic ֨:Ll/᩹ۘܶ;
+
+.field public ֫:J
+
+.field public ۟:Z
+
+.field public ۡ:J
+
+
+# direct methods
+.method public constructor <init>(Ll/᩹ۘܶ;Ll/֫ۘܶ;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۛۘܶ;->֨:Ll/᩹ۘܶ;
+
+    invoke-virtual {p2}, Ll/֫ۘܶ;->ۡ()J
+
+    move-result-wide p1
+
+    iput-wide p1, p0, Ll/ۛۘܶ;->ۡ:J
+
+    const-wide/16 p1, 0x0
+
+    iput-wide p1, p0, Ll/ۛۘܶ;->֫:J
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨(I)V
+    .registers 5
+
+    iget-boolean v0, p0, Ll/ۛۘܶ;->۟:Z
+
+    iget-object v1, p0, Ll/ۛۘܶ;->֨:Ll/᩹ۘܶ;
+
+    if-nez v0, :cond_11
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ۛۘܶ;->۟:Z
+
+    iget-object v0, v1, Ll/᩹ۘܶ;->᩵:Ll/ۘۘۙ;
+
+    const v2, 0x7f120d12
+
+    invoke-virtual {v0, v2}, Ll/ۘۘۙ;->ܶ(I)V
+
+    :cond_11
+    iget-object v0, v1, Ll/᩹ۘܶ;->᩵:Ll/ۘۘۙ;
+
+    invoke-virtual {v0, p1}, Ll/ۘۘۙ;->ۙ(I)V
+
+    return-void
+.end method
+
+.method public final ֫(I)V
+    .registers 8
+
+    iget-wide v0, p0, Ll/ۛۘܶ;->֫:J
+
+    int-to-long v2, p1
+
+    add-long/2addr v0, v2
+
+    iput-wide v0, p0, Ll/ۛۘܶ;->֫:J
+
+    const-wide/16 v2, 0x0
+
+    iget-wide v4, p0, Ll/ۛۘܶ;->ۡ:J
+
+    cmp-long p1, v4, v2
+
+    if-lez p1, :cond_15
+
+    iget-object p1, p0, Ll/ۛۘܶ;->֨:Ll/᩹ۘܶ;
+
+    iget-object p1, p1, Ll/᩹ۘܶ;->᩵:Ll/ۘۘۙ;
+
+    invoke-virtual {p1, v0, v1, v4, v5}, Ll/ۘۘۙ;->֨(JJ)V
+
+    :cond_15
+    return-void
+.end method
+
+.method public final ܶ()Z
+    .registers 2
+
+    iget-object v0, p0, Ll/ۛۘܶ;->֨:Ll/᩹ۘܶ;
+
+    iget-object v0, v0, Ll/᩹ۘܶ;->᩵:Ll/ۘۘۙ;
+
+    invoke-virtual {v0}, Ll/ۡ᩷ۙ;->ܶ()Z
+
+    move-result v0
+
+    return v0
+.end method

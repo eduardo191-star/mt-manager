@@ -1,0 +1,87 @@
+.class public final Ll/᩺ܶۚ;
+.super Ll/۬ܳ᩺;
+.source "465J"
+
+
+# instance fields
+.field public final ۗ:I
+
+.field public final ᩹:Ll/ۢۡۚ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۢۡۚ;Ll/᩷ۡۚ;I)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩺ܶۚ;->᩹:Ll/ۢۡۚ;
+
+    add-int/lit8 p3, p3, 0x1
+
+    invoke-virtual {p2, p3}, Ll/᩷ۡۚ;->ܶ(I)I
+
+    move-result p1
+
+    iput p1, p0, Ll/᩺ܶۚ;->ۗ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getValue()Ljava/lang/String;
+    .registers 3
+
+    iget-object v0, p0, Ll/᩺ܶۚ;->᩹:Ll/ۢۡۚ;
+
+    iget v1, p0, Ll/᩺ܶۚ;->ۗ:I
+
+    invoke-virtual {v0, v1}, Ll/ۢۡۚ;->۫(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֫()I
+    .registers 2
+
+    iget v0, p0, Ll/᩺ܶۚ;->ۗ:I
+
+    return v0
+.end method
+
+.method public final ֫(Ll/۫ۗۚ;)V
+    .registers 6
+
+    const/16 v0, 0x22
+
+    invoke-virtual {p1, v0}, Ll/۫ۗۚ;->write(I)V
+
+    iget v1, p0, Ll/᩺ܶۚ;->ۗ:I
+
+    const/4 v2, 0x1
+
+    iget-object v3, p0, Ll/᩺ܶۚ;->᩹:Ll/ۢۡۚ;
+
+    invoke-virtual {v3, v1, p1, v2}, Ll/ۢۡۚ;->֨(ILjava/io/Writer;Z)V
+
+    invoke-virtual {p1, v0}, Ll/۫ۗۚ;->write(I)V
+
+    return-void
+.end method
+
+.method public final ֫(Ll/᩶֡ۡ;)V
+    .registers 5
+
+    iget v0, p0, Ll/᩺ܶۚ;->ۗ:I
+
+    const/4 v1, 0x0
+
+    iget-object v2, p0, Ll/᩺ܶۚ;->᩹:Ll/ۢۡۚ;
+
+    invoke-virtual {v2, v0, p1, v1}, Ll/ۢۡۚ;->֫(ILjava/io/Writer;Z)V
+
+    return-void
+.end method

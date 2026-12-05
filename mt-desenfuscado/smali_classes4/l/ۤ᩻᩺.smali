@@ -1,0 +1,137 @@
+.class public abstract Ll/ۤ᩻᩺;
+.super Ljava/io/FilterInputStream;
+.source "E8EY"
+
+# interfaces
+.implements Ll/᩷ᩳ᩻;
+
+
+# instance fields
+.field public final ۗ:[B
+
+.field public ᩹:J
+
+
+# direct methods
+.method public constructor <init>(Ljava/io/InputStream;Ljava/lang/String;)V
+    .registers 4
+
+    sget v0, Ll/ᩴ᩸᩺;->֫:I
+
+    invoke-static {}, Ljava/nio/charset/Charset;->defaultCharset()Ljava/nio/charset/Charset;
+
+    move-result-object v0
+
+    if-nez p2, :cond_9
+
+    goto :goto_d
+
+    :cond_9
+    invoke-static {p2}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
+
+    move-result-object v0
+
+    :goto_d
+    invoke-direct {p0, p1}, Ljava/io/FilterInputStream;-><init>(Ljava/io/InputStream;)V
+
+    const/4 p1, 0x1
+
+    new-array p1, p1, [B
+
+    iput-object p1, p0, Ll/ۤ᩻᩺;->ۗ:[B
+
+    if-nez v0, :cond_1a
+
+    invoke-static {}, Ljava/nio/charset/Charset;->defaultCharset()Ljava/nio/charset/Charset;
+
+    :cond_1a
+    return-void
+.end method
+
+
+# virtual methods
+.method public final read()I
+    .registers 5
+
+    const/4 v0, 0x1
+
+    iget-object v1, p0, Ll/ۤ᩻᩺;->ۗ:[B
+
+    const/4 v2, 0x0
+
+    invoke-virtual {p0, v1, v2, v0}, Ljava/io/InputStream;->read([BII)I
+
+    move-result v0
+
+    const/4 v3, -0x1
+
+    if-ne v0, v3, :cond_c
+
+    return v3
+
+    :cond_c
+    aget-byte v0, v1, v2
+
+    and-int/lit16 v0, v0, 0xff
+
+    return v0
+.end method
+
+.method public synthetic transferTo(Ljava/io/OutputStream;)J
+    .registers 4
+
+    invoke-static {p0, p1}, Ll/ܺᩳ᩻;->transferTo(Ljava/io/InputStream;Ljava/io/OutputStream;)J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final ֨(J)V
+    .registers 6
+
+    const-wide/16 v0, -0x1
+
+    cmp-long v2, p1, v0
+
+    if-eqz v2, :cond_b
+
+    iget-wide v0, p0, Ll/ۤ᩻᩺;->᩹:J
+
+    add-long/2addr v0, p1
+
+    iput-wide v0, p0, Ll/ۤ᩻᩺;->᩹:J
+
+    :cond_b
+    return-void
+.end method
+
+.method public final ֫()J
+    .registers 3
+
+    iget-wide v0, p0, Ll/ۤ᩻᩺;->᩹:J
+
+    return-wide v0
+.end method
+
+.method public final ֫(I)V
+    .registers 4
+
+    int-to-long v0, p1
+
+    invoke-virtual {p0, v0, v1}, Ll/ۤ᩻᩺;->֨(J)V
+
+    return-void
+.end method
+
+.method public final ۟(J)V
+    .registers 5
+
+    iget-wide v0, p0, Ll/ۤ᩻᩺;->᩹:J
+
+    sub-long/2addr v0, p1
+
+    iput-wide v0, p0, Ll/ۤ᩻᩺;->᩹:J
+
+    return-void
+.end method

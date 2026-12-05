@@ -1,0 +1,21 @@
+.class public final Ll/۬ܿ᩻;
+.super Ll/ۨۘۨ;
+.source "R8XP"
+
+
+# virtual methods
+.method public final ֫(Ljava/lang/String;)Ll/֡ܿ᩻;
+    .registers 2
+
+    const/4 p1, 0x0
+
+    return-object p1
+.end method
+
+.method public final ֫(Ll/ۙۙ᩻;Ll/ܶܿ᩻;)V
+    .registers 3
+
+    invoke-virtual {p2}, Ll/ܶܿ᩻;->֫()V
+
+    return-void
+.end method

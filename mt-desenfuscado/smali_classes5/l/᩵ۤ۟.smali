@@ -1,0 +1,86 @@
+.class public final Ll/᩵ۤ۟;
+.super Ljava/lang/Object;
+.source "T6J6"
+
+# interfaces
+.implements Landroid/view/ViewGroup$OnHierarchyChangeListener;
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/۫ۤ۟;
+
+
+# direct methods
+.method public constructor <init>(Ll/۫ۤ۟;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩵ۤ۟;->᩹:Ll/۫ۤ۟;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onChildViewAdded(Landroid/view/View;Landroid/view/View;)V
+    .registers 5
+
+    instance-of v0, p2, Ll/᩻ۤ۟;
+
+    iget-object v1, p0, Ll/᩵ۤ۟;->᩹:Ll/۫ۤ۟;
+
+    if-eqz v0, :cond_c
+
+    move-object v0, p2
+
+    check-cast v0, Ll/᩻ۤ۟;
+
+    invoke-static {v1, v0}, Ll/۫ۤ۟;->֫(Ll/۫ۤ۟;Ll/᩻ۤ۟;)V
+
+    :cond_c
+    invoke-static {v1}, Ll/۫ۤ۟;->᩵(Ll/۫ۤ۟;)Landroid/view/ViewGroup$OnHierarchyChangeListener;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_19
+
+    invoke-static {v1}, Ll/۫ۤ۟;->᩵(Ll/۫ۤ۟;)Landroid/view/ViewGroup$OnHierarchyChangeListener;
+
+    move-result-object v0
+
+    invoke-interface {v0, p1, p2}, Landroid/view/ViewGroup$OnHierarchyChangeListener;->onChildViewAdded(Landroid/view/View;Landroid/view/View;)V
+
+    :cond_19
+    return-void
+.end method
+
+.method public final onChildViewRemoved(Landroid/view/View;Landroid/view/View;)V
+    .registers 5
+
+    iget-object v0, p0, Ll/᩵ۤ۟;->᩹:Ll/۫ۤ۟;
+
+    invoke-static {v0}, Ll/۫ۤ۟;->֨(Ll/۫ۤ۟;)Ll/᩻ۤ۟;
+
+    move-result-object v1
+
+    if-ne p2, v1, :cond_b
+
+    invoke-static {v0}, Ll/۫ۤ۟;->ۨ(Ll/۫ۤ۟;)V
+
+    :cond_b
+    invoke-static {v0}, Ll/۫ۤ۟;->᩵(Ll/۫ۤ۟;)Landroid/view/ViewGroup$OnHierarchyChangeListener;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_18
+
+    invoke-static {v0}, Ll/۫ۤ۟;->᩵(Ll/۫ۤ۟;)Landroid/view/ViewGroup$OnHierarchyChangeListener;
+
+    move-result-object v0
+
+    invoke-interface {v0, p1, p2}, Landroid/view/ViewGroup$OnHierarchyChangeListener;->onChildViewRemoved(Landroid/view/View;Landroid/view/View;)V
+
+    :cond_18
+    return-void
+.end method

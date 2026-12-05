@@ -1,0 +1,987 @@
+.class public final Ll/۬᩶۟;
+.super Ljava/lang/Object;
+.source "56SO"
+
+# interfaces
+.implements Ljava/lang/AutoCloseable;
+
+
+# instance fields
+.field public final ۗ:Ll/ۖܿۡ;
+
+.field public final ܽ:Ljava/io/InputStream;
+
+.field public final ᩴ:[B
+
+.field public ᩶:J
+
+.field public ᩹:Z
+
+
+# direct methods
+.method public constructor <init>(JLjava/io/InputStream;)V
+    .registers 7
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/16 v0, 0x8
+
+    new-array v0, v0, [B
+
+    iput-object v0, p0, Ll/۬᩶۟;->ᩴ:[B
+
+    new-instance v1, Ll/ۖܿۡ;
+
+    invoke-direct {v1, v0}, Ll/ۖܿۡ;-><init>([B)V
+
+    iput-object v1, p0, Ll/۬᩶۟;->ۗ:Ll/ۖܿۡ;
+
+    const-wide/16 v0, 0x0
+
+    cmp-long v2, p1, v0
+
+    if-ltz v2, :cond_1b
+
+    iput-object p3, p0, Ll/۬᩶۟;->ܽ:Ljava/io/InputStream;
+
+    iput-wide p1, p0, Ll/۬᩶۟;->᩶:J
+
+    return-void
+
+    :cond_1b
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string p2, "Invalid legacy record length"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method private read([BII)I
+    .registers 10
+
+    invoke-direct {p0}, Ll/۬᩶۟;->ܶ()V
+
+    if-nez p3, :cond_7
+
+    const/4 p1, 0x0
+
+    return p1
+
+    :cond_7
+    iget-wide v0, p0, Ll/۬᩶۟;->᩶:J
+
+    const-wide/16 v2, 0x0
+
+    const/4 v4, -0x1
+
+    cmp-long v5, v0, v2
+
+    if-nez v5, :cond_11
+
+    return v4
+
+    :cond_11
+    int-to-long v2, p3
+
+    invoke-static {v2, v3, v0, v1}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v0
+
+    long-to-int p3, v0
+
+    iget-object v0, p0, Ll/۬᩶۟;->ܽ:Ljava/io/InputStream;
+
+    invoke-virtual {v0, p1, p2, p3}, Ljava/io/InputStream;->read([BII)I
+
+    move-result p1
+
+    if-eq p1, v4, :cond_32
+
+    if-lez p1, :cond_2a
+
+    if-gt p1, p3, :cond_2a
+
+    iget-wide p2, p0, Ll/۬᩶۟;->᩶:J
+
+    int-to-long v0, p1
+
+    sub-long/2addr p2, v0
+
+    iput-wide p2, p0, Ll/۬᩶۟;->᩶:J
+
+    return p1
+
+    :cond_2a
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "Legacy record read made invalid progress"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_32
+    new-instance p1, Ljava/io/EOFException;
+
+    const-string p2, "Truncated legacy record"
+
+    invoke-direct {p1, p2}, Ljava/io/EOFException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public static bridge synthetic ֫(Ll/۬᩶۟;[BII)I
+    .registers 4
+
+    invoke-direct {p0, p1, p2, p3}, Ll/۬᩶۟;->read([BII)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method private ֫(ILl/ۘۘ۟;Ljava/lang/Integer;)Ll/֨᩶۟;
+    .registers 6
+
+    invoke-direct {p0, p1}, Ll/۬᩶۟;->۟(I)V
+
+    new-instance v0, Ll/ۘ᩶۟;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v1, Ll/ۢ᩶۟;
+
+    invoke-direct {v1, p0, p1}, Ll/ۢ᩶۟;-><init>(Ll/۬᩶۟;I)V
+
+    iget-object p1, p2, Ll/ۘۘ۟;->᩶:Ll/᩶ۘ۟;
+
+    invoke-static {v1, p1}, Ll/֨ܽ۟;->֫(Ljava/io/InputStream;Ll/᩶ۘ۟;)Ll/֨ܽ۟;
+
+    move-result-object p1
+
+    const v1, 0x7fffffff
+
+    :try_start_16
+    invoke-static {p1, p2, v1, v0}, Ll/۠᩶۟;->֫(Ljava/io/Reader;Ll/ۘۘ۟;ILl/ۘ᩶۟;)Ll/֨᩶۟;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Ll/֨᩶۟;->֨()I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Ll/ۘ᩶۟;->֫(I)I
+
+    move-result v0
+
+    invoke-virtual {p3}, Ljava/lang/Integer;->intValue()I
+
+    move-result p3
+    :try_end_26
+    .catchall {:try_start_16 .. :try_end_26} :catchall_34
+
+    if-ne p3, v0, :cond_2c
+
+    invoke-virtual {p1}, Ll/֨ܽ۟;->close()V
+
+    return-object p2
+
+    :cond_2c
+    :try_start_2c
+    new-instance p2, Ll/ܺ᩶۟;
+
+    const-string p3, "Legacy text fast hash changed since state was saved"
+
+    invoke-direct {p2, p3}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p2
+    :try_end_34
+    .catchall {:try_start_2c .. :try_end_34} :catchall_34
+
+    :catchall_34
+    move-exception p2
+
+    :try_start_35
+    invoke-virtual {p1}, Ll/֨ܽ۟;->close()V
+    :try_end_38
+    .catchall {:try_start_35 .. :try_end_38} :catchall_39
+
+    goto :goto_3d
+
+    :catchall_39
+    move-exception p1
+
+    invoke-virtual {p2, p1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_3d
+    throw p2
+.end method
+
+.method public static ֫(JLjava/io/InputStream;)Ll/۬᩶۟;
+    .registers 4
+
+    :try_start_0
+    new-instance v0, Ll/۬᩶۟;
+
+    invoke-direct {v0, p0, p1, p2}, Ll/۬᩶۟;-><init>(JLjava/io/InputStream;)V
+    :try_end_5
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_5} :catch_8
+    .catch Ljava/lang/Error; {:try_start_0 .. :try_end_5} :catch_6
+
+    return-object v0
+
+    :catch_6
+    move-exception p0
+
+    goto :goto_9
+
+    :catch_8
+    move-exception p0
+
+    :goto_9
+    :try_start_9
+    invoke-virtual {p2}, Ljava/io/InputStream;->close()V
+    :try_end_c
+    .catch Ljava/io/IOException; {:try_start_9 .. :try_end_c} :catch_d
+
+    goto :goto_11
+
+    :catch_d
+    move-exception p1
+
+    invoke-virtual {p0, p1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_11
+    throw p0
+.end method
+
+.method private ֫(I[B)V
+    .registers 5
+
+    invoke-direct {p0, p1}, Ll/۬᩶۟;->۟(I)V
+
+    const/4 v0, 0x0
+
+    :goto_4
+    if-ge v0, p1, :cond_e
+
+    sub-int v1, p1, v0
+
+    invoke-direct {p0, p2, v0, v1}, Ll/۬᩶۟;->read([BII)I
+
+    move-result v1
+
+    add-int/2addr v0, v1
+
+    goto :goto_4
+
+    :cond_e
+    return-void
+.end method
+
+.method private ۟(I)V
+    .registers 6
+
+    invoke-direct {p0}, Ll/۬᩶۟;->ܶ()V
+
+    if-ltz p1, :cond_d
+
+    int-to-long v0, p1
+
+    iget-wide v2, p0, Ll/۬᩶۟;->᩶:J
+
+    cmp-long p1, v0, v2
+
+    if-gtz p1, :cond_d
+
+    return-void
+
+    :cond_d
+    new-instance p1, Ljava/io/EOFException;
+
+    const-string v0, "Invalid or truncated legacy field length"
+
+    invoke-direct {p1, v0}, Ljava/io/EOFException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method private ܶ()V
+    .registers 3
+
+    iget-boolean v0, p0, Ll/۬᩶۟;->᩹:Z
+
+    if-nez v0, :cond_5
+
+    return-void
+
+    :cond_5
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Legacy record reader is closed"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 2
+
+    iget-boolean v0, p0, Ll/۬᩶۟;->᩹:Z
+
+    if-eqz v0, :cond_5
+
+    return-void
+
+    :cond_5
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/۬᩶۟;->᩹:Z
+
+    iget-object v0, p0, Ll/۬᩶۟;->ܽ:Ljava/io/InputStream;
+
+    invoke-virtual {v0}, Ljava/io/InputStream;->close()V
+
+    return-void
+.end method
+
+.method public final readByte()I
+    .registers 3
+
+    const/4 v0, 0x1
+
+    iget-object v1, p0, Ll/۬᩶۟;->ᩴ:[B
+
+    invoke-direct {p0, v0, v1}, Ll/۬᩶۟;->֫(I[B)V
+
+    const/4 v0, 0x0
+
+    aget-byte v0, v1, v0
+
+    and-int/lit16 v0, v0, 0xff
+
+    return v0
+.end method
+
+.method public final readInt()I
+    .registers 4
+
+    iget-object v0, p0, Ll/۬᩶۟;->ᩴ:[B
+
+    const/4 v1, 0x4
+
+    invoke-direct {p0, v1, v0}, Ll/۬᩶۟;->֫(I[B)V
+
+    const-wide/16 v0, 0x0
+
+    iget-object v2, p0, Ll/۬᩶۟;->ۗ:Ll/ۖܿۡ;
+
+    invoke-virtual {v2, v0, v1}, Ll/ۖܿۡ;->seek(J)V
+
+    invoke-virtual {v2}, Ll/ۖܿۡ;->readInt()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final readLong()J
+    .registers 4
+
+    iget-object v0, p0, Ll/۬᩶۟;->ᩴ:[B
+
+    const/16 v1, 0x8
+
+    invoke-direct {p0, v1, v0}, Ll/۬᩶۟;->֫(I[B)V
+
+    const-wide/16 v0, 0x0
+
+    iget-object v2, p0, Ll/۬᩶۟;->ۗ:Ll/ۖܿۡ;
+
+    invoke-virtual {v2, v0, v1}, Ll/ۖܿۡ;->seek(J)V
+
+    invoke-virtual {v2}, Ll/ۖܿۡ;->readLong()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final ֨()J
+    .registers 3
+
+    iget-wide v0, p0, Ll/۬᩶۟;->᩶:J
+
+    return-wide v0
+.end method
+
+.method public final ֨(I)Ljava/lang/String;
+    .registers 6
+
+    if-ltz p1, :cond_36
+
+    new-instance v0, Ll/ۚܿۡ;
+
+    const/16 v1, 0x80
+
+    invoke-static {v1, p1}, Ljava/lang/Math;->min(II)I
+
+    move-result v1
+
+    invoke-direct {v0, v1}, Ll/ۚܿۡ;-><init>(I)V
+
+    :goto_d
+    invoke-virtual {p0}, Ll/۬᩶۟;->readByte()I
+
+    move-result v1
+
+    if-nez v1, :cond_24
+
+    new-instance p1, Ljava/lang/String;
+
+    invoke-virtual {v0}, Ll/ۚܿۡ;->֨()[B
+
+    move-result-object v1
+
+    invoke-virtual {v0}, Ll/ۚܿۡ;->size()I
+
+    move-result v0
+
+    sget-object v2, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    const/4 v3, 0x0
+
+    invoke-direct {p1, v1, v3, v0, v2}, Ljava/lang/String;-><init>([BIILjava/nio/charset/Charset;)V
+
+    return-object p1
+
+    :cond_24
+    invoke-virtual {v0}, Ll/ۚܿۡ;->size()I
+
+    move-result v2
+
+    if-eq v2, p1, :cond_2e
+
+    invoke-virtual {v0, v1}, Ll/ۚܿۡ;->writeByte(I)V
+
+    goto :goto_d
+
+    :cond_2e
+    new-instance p1, Ljava/io/IOException;
+
+    const-string v0, "Legacy app string exceeds limit"
+
+    invoke-direct {p1, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_36
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "Invalid legacy string limit"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֨(J)V
+    .registers 9
+
+    invoke-direct {p0}, Ll/۬᩶۟;->ܶ()V
+
+    const-wide/16 v0, 0x0
+
+    cmp-long v2, p1, v0
+
+    if-ltz v2, :cond_2b
+
+    iget-wide v2, p0, Ll/۬᩶۟;->᩶:J
+
+    cmp-long v4, p1, v2
+
+    if-gtz v4, :cond_2b
+
+    const-wide/16 v2, 0x2000
+
+    invoke-static {v2, v3, p1, p2}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v2
+
+    long-to-int v3, v2
+
+    new-array v2, v3, [B
+
+    :goto_18
+    cmp-long v4, p1, v0
+
+    if-eqz v4, :cond_2a
+
+    int-to-long v4, v3
+
+    invoke-static {p1, p2, v4, v5}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v4
+
+    long-to-int v5, v4
+
+    const/4 v4, 0x0
+
+    invoke-direct {p0, v2, v4, v5}, Ll/۬᩶۟;->read([BII)I
+
+    move-result v4
+
+    int-to-long v4, v4
+
+    sub-long/2addr p1, v4
+
+    goto :goto_18
+
+    :cond_2a
+    return-void
+
+    :cond_2b
+    new-instance p1, Ljava/io/EOFException;
+
+    const-string p2, "Invalid or truncated legacy field length"
+
+    invoke-direct {p1, p2}, Ljava/io/EOFException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֫(I)Ljava/lang/String;
+    .registers 11
+
+    invoke-virtual {p0}, Ll/۬᩶۟;->readInt()I
+
+    move-result v0
+
+    const-wide/16 v1, 0x2
+
+    int-to-long v3, v0
+
+    mul-long v3, v3, v1
+
+    if-ltz v0, :cond_55
+
+    if-ltz p1, :cond_55
+
+    int-to-long v1, p1
+
+    cmp-long p1, v3, v1
+
+    if-gtz p1, :cond_55
+
+    iget-wide v1, p0, Ll/۬᩶۟;->᩶:J
+
+    cmp-long p1, v3, v1
+
+    if-gtz p1, :cond_55
+
+    new-array p1, v0, [C
+
+    const-wide/16 v1, 0x2000
+
+    invoke-static {v1, v2, v3, v4}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v1
+
+    long-to-int v2, v1
+
+    new-array v1, v2, [B
+
+    const/4 v3, 0x0
+
+    :goto_24
+    if-ge v3, v0, :cond_4f
+
+    div-int/lit8 v4, v2, 0x2
+
+    sub-int v5, v0, v3
+
+    invoke-static {v4, v5}, Ljava/lang/Math;->min(II)I
+
+    move-result v4
+
+    mul-int/lit8 v5, v4, 0x2
+
+    invoke-direct {p0, v5, v1}, Ll/۬᩶۟;->֫(I[B)V
+
+    const/4 v5, 0x0
+
+    :goto_34
+    if-ge v5, v4, :cond_4d
+
+    add-int v6, v3, v5
+
+    mul-int/lit8 v7, v5, 0x2
+
+    aget-byte v8, v1, v7
+
+    and-int/lit16 v8, v8, 0xff
+
+    add-int/lit8 v7, v7, 0x1
+
+    aget-byte v7, v1, v7
+
+    and-int/lit16 v7, v7, 0xff
+
+    shl-int/lit8 v7, v7, 0x8
+
+    or-int/2addr v7, v8
+
+    int-to-char v7, v7
+
+    aput-char v7, p1, v6
+
+    add-int/lit8 v5, v5, 0x1
+
+    goto :goto_34
+
+    :cond_4d
+    add-int/2addr v3, v4
+
+    goto :goto_24
+
+    :cond_4f
+    new-instance v0, Ljava/lang/String;
+
+    invoke-direct {v0, p1}, Ljava/lang/String;-><init>([C)V
+
+    return-object v0
+
+    :cond_55
+    new-instance p1, Ljava/io/IOException;
+
+    const-string v0, "Invalid raw UTF-16 app string length"
+
+    invoke-direct {p1, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֫(II)Ljava/lang/String;
+    .registers 4
+
+    invoke-direct {p0, p1}, Ll/۬᩶۟;->۟(I)V
+
+    if-ltz p2, :cond_14
+
+    if-gt p1, p2, :cond_14
+
+    new-array p2, p1, [B
+
+    invoke-direct {p0, p1, p2}, Ll/۬᩶۟;->֫(I[B)V
+
+    new-instance p1, Ljava/lang/String;
+
+    sget-object v0, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    invoke-direct {p1, p2, v0}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
+
+    return-object p1
+
+    :cond_14
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "Legacy app string exceeds limit"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֫(Ll/ۘۘ۟;Ll/ۨܿۨ;Ljava/lang/Integer;)Ll/֨᩶۟;
+    .registers 10
+
+    invoke-virtual {p0}, Ll/۬᩶۟;->readInt()I
+
+    move-result v0
+
+    const v1, -0x7d8c8e8
+
+    if-eq v0, v1, :cond_e
+
+    invoke-direct {p0, v0, p1, p3}, Ll/۬᩶۟;->֫(ILl/ۘۘ۟;Ljava/lang/Integer;)Ll/֨᩶۟;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_e
+    invoke-virtual {p0}, Ll/۬᩶۟;->readByte()I
+
+    move-result v0
+
+    if-nez v0, :cond_1d
+
+    invoke-virtual {p0}, Ll/۬᩶۟;->readInt()I
+
+    move-result p2
+
+    invoke-direct {p0, p2, p1, p3}, Ll/۬᩶۟;->֫(ILl/ۘۘ۟;Ljava/lang/Integer;)Ll/֨᩶۟;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_1d
+    iget-object v0, p1, Ll/ۘۘ۟;->᩶:Ll/᩶ۘ۟;
+
+    invoke-virtual {p0}, Ll/۬᩶۟;->readInt()I
+
+    move-result v1
+
+    invoke-direct {p0, v1}, Ll/۬᩶۟;->۟(I)V
+
+    const/16 v2, 0x2000
+
+    if-gt v1, v2, :cond_9d
+
+    int-to-long v2, v1
+
+    const-wide/16 v4, 0x3
+
+    mul-long v2, v2, v4
+
+    const-wide/16 v4, 0x80
+
+    add-long/2addr v2, v4
+
+    invoke-virtual {v0, v2, v3}, Ll/᩶ۘ۟;->֫(J)Ll/ᩴۘ۟;
+
+    move-result-object v0
+
+    :try_start_36
+    new-array v2, v1, [B
+
+    invoke-direct {p0, v1, v2}, Ll/۬᩶۟;->֫(I[B)V
+
+    new-instance v1, Ljava/lang/String;
+
+    sget-object v3, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    invoke-direct {v1, v2, v3}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
+    :try_end_42
+    .catchall {:try_start_36 .. :try_end_42} :catchall_93
+
+    invoke-virtual {v0}, Ll/ᩴۘ۟;->close()V
+
+    if-eqz p2, :cond_8b
+
+    iget-object p2, p2, Ll/ۨܿۨ;->ۗ:Ljava/lang/Object;
+
+    check-cast p2, Ll/ᩴܰ۟;
+
+    invoke-virtual {p2, v1}, Ll/ᩴܰ۟;->֫(Ljava/lang/String;)Ll/ۜܳ᩻;
+
+    move-result-object p2
+
+    iget-object v0, p1, Ll/ۘۘ۟;->᩶:Ll/᩶ۘ۟;
+
+    invoke-static {p2, v0}, Ll/ۖ᩶۟;->֫(Ll/ۜܳ᩻;Ll/᩶ۘ۟;)Ll/ۖ᩶۟;
+
+    move-result-object p2
+
+    :try_start_55
+    invoke-virtual {p2}, Ll/ۖ᩶۟;->length()I
+
+    move-result v0
+
+    const v1, 0x7fffffff
+
+    if-gt v0, v1, :cond_79
+
+    invoke-virtual {p2}, Ll/ۖ᩶۟;->֫()I
+
+    move-result v0
+
+    invoke-virtual {p3}, Ljava/lang/Integer;->intValue()I
+
+    move-result p3
+
+    if-ne p3, v0, :cond_71
+
+    const/4 p3, 0x0
+
+    invoke-static {p2, p1, v1, p3}, Ll/۠᩶۟;->֫(Ljava/io/Reader;Ll/ۘۘ۟;ILl/ۘ᩶۟;)Ll/֨᩶۟;
+
+    move-result-object p1
+    :try_end_6d
+    .catchall {:try_start_55 .. :try_end_6d} :catchall_81
+
+    invoke-virtual {p2}, Ll/ۖ᩶۟;->close()V
+
+    return-object p1
+
+    :cond_71
+    :try_start_71
+    new-instance p1, Ll/ܺ᩶۟;
+
+    const-string p3, "Legacy text fast hash changed since state was saved"
+
+    invoke-direct {p1, p3}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_79
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p3, "Legacy file exceeds migration coordinate limit"
+
+    invoke-direct {p1, p3}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+    :try_end_81
+    .catchall {:try_start_71 .. :try_end_81} :catchall_81
+
+    :catchall_81
+    move-exception p1
+
+    :try_start_82
+    invoke-virtual {p2}, Ll/ۖ᩶۟;->close()V
+    :try_end_85
+    .catchall {:try_start_82 .. :try_end_85} :catchall_86
+
+    goto :goto_8a
+
+    :catchall_86
+    move-exception p2
+
+    invoke-virtual {p1, p2}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_8a
+    throw p1
+
+    :cond_8b
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "Legacy file path resolver is required"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :catchall_93
+    move-exception p1
+
+    :try_start_94
+    invoke-virtual {v0}, Ll/ᩴۘ۟;->close()V
+    :try_end_97
+    .catchall {:try_start_94 .. :try_end_97} :catchall_98
+
+    goto :goto_9c
+
+    :catchall_98
+    move-exception p2
+
+    invoke-virtual {p1, p2}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_9c
+    throw p1
+
+    :cond_9d
+    new-instance p1, Ljava/io/IOException;
+
+    const-string p2, "Legacy path field exceeds limit"
+
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֫()Z
+    .registers 2
+
+    invoke-virtual {p0}, Ll/۬᩶۟;->readByte()I
+
+    move-result v0
+
+    if-eqz v0, :cond_8
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_8
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ۡ(I)Ljava/lang/String;
+    .registers 3
+
+    invoke-virtual {p0}, Ll/۬᩶۟;->readInt()I
+
+    move-result v0
+
+    invoke-virtual {p0, v0, p1}, Ll/۬᩶۟;->֫(II)Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ۡ()V
+    .registers 6
+
+    invoke-direct {p0}, Ll/۬᩶۟;->ܶ()V
+
+    iget-wide v0, p0, Ll/۬᩶۟;->᩶:J
+
+    const-wide/16 v2, 0x0
+
+    cmp-long v4, v0, v2
+
+    if-nez v4, :cond_c
+
+    return-void
+
+    :cond_c
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Trailing bytes in legacy record"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final ܺ֨()I
+    .registers 4
+
+    iget-object v0, p0, Ll/۬᩶۟;->ᩴ:[B
+
+    const/4 v1, 0x2
+
+    invoke-direct {p0, v1, v0}, Ll/۬᩶۟;->֫(I[B)V
+
+    const-wide/16 v0, 0x0
+
+    iget-object v2, p0, Ll/۬᩶۟;->ۗ:Ll/ۖܿۡ;
+
+    invoke-virtual {v2, v0, v1}, Ll/ۖܿۡ;->seek(J)V
+
+    invoke-virtual {v2}, Ll/ۖܿۡ;->ܺ֨()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final ᩵()V
+    .registers 3
+
+    iget-wide v0, p0, Ll/۬᩶۟;->᩶:J
+
+    invoke-virtual {p0, v0, v1}, Ll/۬᩶۟;->֨(J)V
+
+    return-void
+.end method

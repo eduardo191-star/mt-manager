@@ -1,0 +1,825 @@
+.class public final Ll/ܶ᩸֨;
+.super Ljava/lang/Object;
+.source "78HI"
+
+# interfaces
+.implements Ll/ۤܰ֨;
+
+
+# instance fields
+.field public final ֨:Z
+
+.field public final ֫:I
+
+.field public final ۙ:Ljava/lang/String;
+
+.field public final ۟:I
+
+.field public final ۡ:I
+
+.field public final ܶ:Ll/ۗ᩺֫;
+
+.field public final ᩵:F
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/List;)V
+    .registers 9
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ll/ۗ᩺֫;
+
+    invoke-direct {v0}, Ll/ۗ᩺֫;-><init>()V
+
+    iput-object v0, p0, Ll/ܶ᩸֨;->ܶ:Ll/ۗ᩺֫;
+
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    const v1, 0x3f59999a    # 0.85f
+
+    const-string v2, "sans-serif"
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x1
+
+    if-ne v0, v4, :cond_a8
+
+    invoke-interface {p1, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [B
+
+    array-length v0, v0
+
+    const/16 v4, 0x30
+
+    if-eq v0, v4, :cond_2d
+
+    invoke-interface {p1, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [B
+
+    array-length v0, v0
+
+    const/16 v4, 0x35
+
+    if-ne v0, v4, :cond_a8
+
+    :cond_2d
+    invoke-interface {p1, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, [B
+
+    const/16 v0, 0x18
+
+    aget-byte v0, p1, v0
+
+    iput v0, p0, Ll/ܶ᩸֨;->۟:I
+
+    const/16 v0, 0x1a
+
+    aget-byte v0, p1, v0
+
+    and-int/lit16 v0, v0, 0xff
+
+    shl-int/lit8 v0, v0, 0x18
+
+    const/16 v4, 0x1b
+
+    aget-byte v4, p1, v4
+
+    and-int/lit16 v4, v4, 0xff
+
+    shl-int/lit8 v4, v4, 0x10
+
+    or-int/2addr v0, v4
+
+    const/16 v4, 0x1c
+
+    aget-byte v4, p1, v4
+
+    and-int/lit16 v4, v4, 0xff
+
+    shl-int/lit8 v4, v4, 0x8
+
+    or-int/2addr v0, v4
+
+    const/16 v4, 0x1d
+
+    aget-byte v4, p1, v4
+
+    and-int/lit16 v4, v4, 0xff
+
+    or-int/2addr v0, v4
+
+    iput v0, p0, Ll/ܶ᩸֨;->ۡ:I
+
+    array-length v0, p1
+
+    const/16 v4, 0x2b
+
+    sub-int/2addr v0, v4
+
+    sget-object v5, Ll/ᩳ᩺֫;->۟:Ljava/lang/String;
+
+    new-instance v5, Ljava/lang/String;
+
+    sget-object v6, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    invoke-direct {v5, p1, v4, v0, v6}, Ljava/lang/String;-><init>([BIILjava/nio/charset/Charset;)V
+
+    const-string v0, "Serif"
+
+    invoke-virtual {v0, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_73
+
+    const-string v2, "serif"
+
+    :cond_73
+    iput-object v2, p0, Ll/ܶ᩸֨;->ۙ:Ljava/lang/String;
+
+    const/16 v0, 0x19
+
+    aget-byte v0, p1, v0
+
+    mul-int/lit8 v0, v0, 0x14
+
+    iput v0, p0, Ll/ܶ᩸֨;->֫:I
+
+    aget-byte v2, p1, v3
+
+    and-int/lit8 v2, v2, 0x20
+
+    if-eqz v2, :cond_84
+
+    const/4 v3, 0x1
+
+    :cond_84
+    iput-boolean v3, p0, Ll/ܶ᩸֨;->֨:Z
+
+    if-eqz v3, :cond_a5
+
+    const/16 v1, 0xa
+
+    aget-byte v1, p1, v1
+
+    and-int/lit16 v1, v1, 0xff
+
+    shl-int/lit8 v1, v1, 0x8
+
+    const/16 v2, 0xb
+
+    aget-byte p1, p1, v2
+
+    and-int/lit16 p1, p1, 0xff
+
+    or-int/2addr p1, v1
+
+    int-to-float p1, p1
+
+    int-to-float v0, v0
+
+    div-float/2addr p1, v0
+
+    const/4 v0, 0x0
+
+    const v1, 0x3f733333    # 0.95f
+
+    invoke-static {p1, v0, v1}, Ll/ᩳ᩺֫;->֫(FFF)F
+
+    move-result p1
+
+    iput p1, p0, Ll/ܶ᩸֨;->᩵:F
+
+    return-void
+
+    :cond_a5
+    iput v1, p0, Ll/ܶ᩸֨;->᩵:F
+
+    return-void
+
+    :cond_a8
+    iput v3, p0, Ll/ܶ᩸֨;->۟:I
+
+    const/4 p1, -0x1
+
+    iput p1, p0, Ll/ܶ᩸֨;->ۡ:I
+
+    iput-object v2, p0, Ll/ܶ᩸֨;->ۙ:Ljava/lang/String;
+
+    iput-boolean v3, p0, Ll/ܶ᩸֨;->֨:Z
+
+    iput v1, p0, Ll/ܶ᩸֨;->᩵:F
+
+    iput p1, p0, Ll/ܶ᩸֨;->֫:I
+
+    return-void
+.end method
+
+.method public static ֨(Landroid/text/SpannableStringBuilder;IIIII)V
+    .registers 11
+
+    if-eq p1, p2, :cond_54
+
+    or-int/lit8 p2, p5, 0x21
+
+    and-int/lit8 p5, p1, 0x1
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x1
+
+    if-eqz p5, :cond_c
+
+    const/4 p5, 0x1
+
+    goto :goto_d
+
+    :cond_c
+    const/4 p5, 0x0
+
+    :goto_d
+    and-int/lit8 v2, p1, 0x2
+
+    if-eqz v2, :cond_13
+
+    const/4 v2, 0x1
+
+    goto :goto_14
+
+    :cond_13
+    const/4 v2, 0x0
+
+    :goto_14
+    if-eqz p5, :cond_2b
+
+    if-eqz v2, :cond_22
+
+    new-instance v3, Landroid/text/style/StyleSpan;
+
+    const/4 v4, 0x3
+
+    invoke-direct {v3, v4}, Landroid/text/style/StyleSpan;-><init>(I)V
+
+    invoke-virtual {p0, v3, p3, p4, p2}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    goto :goto_36
+
+    :cond_22
+    new-instance v3, Landroid/text/style/StyleSpan;
+
+    invoke-direct {v3, v1}, Landroid/text/style/StyleSpan;-><init>(I)V
+
+    invoke-virtual {p0, v3, p3, p4, p2}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    goto :goto_36
+
+    :cond_2b
+    if-eqz v2, :cond_36
+
+    new-instance v3, Landroid/text/style/StyleSpan;
+
+    const/4 v4, 0x2
+
+    invoke-direct {v3, v4}, Landroid/text/style/StyleSpan;-><init>(I)V
+
+    invoke-virtual {p0, v3, p3, p4, p2}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    :cond_36
+    :goto_36
+    and-int/lit8 p1, p1, 0x4
+
+    if-eqz p1, :cond_3b
+
+    goto :goto_3c
+
+    :cond_3b
+    const/4 v1, 0x0
+
+    :goto_3c
+    if-eqz v1, :cond_46
+
+    new-instance p1, Landroid/text/style/UnderlineSpan;
+
+    invoke-direct {p1}, Landroid/text/style/UnderlineSpan;-><init>()V
+
+    invoke-virtual {p0, p1, p3, p4, p2}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    :cond_46
+    if-nez v1, :cond_54
+
+    if-nez p5, :cond_54
+
+    if-nez v2, :cond_54
+
+    new-instance p1, Landroid/text/style/StyleSpan;
+
+    invoke-direct {p1, v0}, Landroid/text/style/StyleSpan;-><init>(I)V
+
+    invoke-virtual {p0, p1, p3, p4, p2}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    :cond_54
+    return-void
+.end method
+
+.method public static ֫(Landroid/text/SpannableStringBuilder;IIIII)V
+    .registers 6
+
+    if-eq p1, p2, :cond_13
+
+    and-int/lit16 p2, p1, 0xff
+
+    shl-int/lit8 p2, p2, 0x18
+
+    ushr-int/lit8 p1, p1, 0x8
+
+    or-int/2addr p1, p2
+
+    new-instance p2, Landroid/text/style/ForegroundColorSpan;
+
+    invoke-direct {p2, p1}, Landroid/text/style/ForegroundColorSpan;-><init>(I)V
+
+    or-int/lit8 p1, p5, 0x21
+
+    invoke-virtual {p0, p2, p3, p4, p1}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    :cond_13
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic reset()V
+    .registers 1
+
+    return-void
+.end method
+
+.method public final synthetic ֫(II[B)Ll/ۜܰ֨;
+    .registers 4
+
+    invoke-static {p0, p3, p2}, Ll/ۧܰ֨;->֫(Ll/ۤܰ֨;[BI)Ll/ۜܰ֨;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final ֫([BIILl/ܺܰ֨;Ll/ܽۖ֫;)V
+    .registers 26
+
+    move-object/from16 v0, p0
+
+    move/from16 v1, p2
+
+    move-object/from16 v2, p5
+
+    add-int v3, v1, p3
+
+    iget-object v4, v0, Ll/ܶ᩸֨;->ܶ:Ll/ۗ᩺֫;
+
+    move-object/from16 v5, p1
+
+    invoke-virtual {v4, v3, v5}, Ll/ۗ᩺֫;->֫(I[B)V
+
+    invoke-virtual {v4, v1}, Ll/ۗ᩺֫;->ۙ(I)V
+
+    invoke-virtual {v4}, Ll/ۗ᩺֫;->֫()I
+
+    move-result v1
+
+    const/4 v3, 0x1
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x2
+
+    if-lt v1, v6, :cond_1d
+
+    const/4 v1, 0x1
+
+    goto :goto_1e
+
+    :cond_1d
+    const/4 v1, 0x0
+
+    :goto_1e
+    invoke-static {v1}, Ll/ۖۖ֫;->֫(Z)V
+
+    invoke-virtual {v4}, Ll/ۗ᩺֫;->ܽ()I
+
+    move-result v1
+
+    if-nez v1, :cond_2a
+
+    const-string v1, ""
+
+    goto :goto_41
+
+    :cond_2a
+    invoke-virtual {v4}, Ll/ۗ᩺֫;->۟()I
+
+    move-result v7
+
+    invoke-virtual {v4}, Ll/ۗ᩺֫;->ۘ()Ljava/nio/charset/Charset;
+
+    move-result-object v8
+
+    invoke-virtual {v4}, Ll/ۗ᩺֫;->۟()I
+
+    move-result v9
+
+    sub-int/2addr v9, v7
+
+    sub-int/2addr v1, v9
+
+    if-eqz v8, :cond_3b
+
+    goto :goto_3d
+
+    :cond_3b
+    sget-object v8, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    :goto_3d
+    invoke-virtual {v4, v1, v8}, Ll/ۗ᩺֫;->֫(ILjava/nio/charset/Charset;)Ljava/lang/String;
+
+    move-result-object v1
+
+    :goto_41
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v7
+
+    if-eqz v7, :cond_5f
+
+    new-instance v1, Ll/ܰܰ֨;
+
+    invoke-static {}, Ll/۫ܶ֡;->of()Ll/۫ܶ֡;
+
+    move-result-object v13
+
+    const-wide v9, -0x7fffffffffffffffL    # -4.9E-324
+
+    const-wide v11, -0x7fffffffffffffffL    # -4.9E-324
+
+    move-object v8, v1
+
+    invoke-direct/range {v8 .. v13}, Ll/ܰܰ֨;-><init>(JJLjava/util/List;)V
+
+    invoke-interface {v2, v1}, Ll/ܽۖ֫;->accept(Ljava/lang/Object;)V
+
+    return-void
+
+    :cond_5f
+    new-instance v7, Landroid/text/SpannableStringBuilder;
+
+    invoke-direct {v7, v1}, Landroid/text/SpannableStringBuilder;-><init>(Ljava/lang/CharSequence;)V
+
+    invoke-virtual {v7}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result v18
+
+    const/high16 v1, 0xff0000
+
+    iget v15, v0, Ll/ܶ᩸֨;->۟:I
+
+    const/16 v16, 0x0
+
+    const/4 v8, 0x0
+
+    move-object v14, v7
+
+    move/from16 v17, v8
+
+    move/from16 v19, v1
+
+    invoke-static/range {v14 .. v19}, Ll/ܶ᩸֨;->֨(Landroid/text/SpannableStringBuilder;IIIII)V
+
+    invoke-virtual {v7}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result v18
+
+    iget v15, v0, Ll/ܶ᩸֨;->ۡ:I
+
+    const/16 v16, -0x1
+
+    invoke-static/range {v14 .. v19}, Ll/ܶ᩸֨;->֫(Landroid/text/SpannableStringBuilder;IIIII)V
+
+    invoke-virtual {v7}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result v1
+
+    const-string v8, "sans-serif"
+
+    iget-object v9, v0, Ll/ܶ᩸֨;->ۙ:Ljava/lang/String;
+
+    if-eq v9, v8, :cond_97
+
+    new-instance v8, Landroid/text/style/TypefaceSpan;
+
+    invoke-direct {v8, v9}, Landroid/text/style/TypefaceSpan;-><init>(Ljava/lang/String;)V
+
+    const v9, 0xff0021
+
+    invoke-virtual {v7, v8, v5, v1, v9}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    :cond_97
+    iget v1, v0, Ll/ܶ᩸֨;->᩵:F
+
+    :goto_99
+    invoke-virtual {v4}, Ll/ۗ᩺֫;->֫()I
+
+    move-result v5
+
+    const/16 v8, 0x8
+
+    if-lt v5, v8, :cond_17d
+
+    invoke-virtual {v4}, Ll/ۗ᩺֫;->۟()I
+
+    move-result v5
+
+    invoke-virtual {v4}, Ll/ۗ᩺֫;->ܶ()I
+
+    move-result v8
+
+    invoke-virtual {v4}, Ll/ۗ᩺֫;->ܶ()I
+
+    move-result v9
+
+    const v10, 0x7374796c
+
+    if-ne v9, v10, :cond_14b
+
+    invoke-virtual {v4}, Ll/ۗ᩺֫;->֫()I
+
+    move-result v9
+
+    if-lt v9, v6, :cond_ba
+
+    const/4 v9, 0x1
+
+    goto :goto_bb
+
+    :cond_ba
+    const/4 v9, 0x0
+
+    :goto_bb
+    invoke-static {v9}, Ll/ۖۖ֫;->֫(Z)V
+
+    invoke-virtual {v4}, Ll/ۗ᩺֫;->ܽ()I
+
+    move-result v9
+
+    const/4 v10, 0x0
+
+    :goto_c3
+    if-ge v10, v9, :cond_173
+
+    invoke-virtual {v4}, Ll/ۗ᩺֫;->֫()I
+
+    move-result v11
+
+    const/16 v12, 0xc
+
+    if-lt v11, v12, :cond_cf
+
+    const/4 v11, 0x1
+
+    goto :goto_d0
+
+    :cond_cf
+    const/4 v11, 0x0
+
+    :goto_d0
+    invoke-static {v11}, Ll/ۖۖ֫;->֫(Z)V
+
+    invoke-virtual {v4}, Ll/ۗ᩺֫;->ܽ()I
+
+    move-result v11
+
+    invoke-virtual {v4}, Ll/ۗ᩺֫;->ܽ()I
+
+    move-result v12
+
+    invoke-virtual {v4, v6}, Ll/ۗ᩺֫;->᩵(I)V
+
+    invoke-virtual {v4}, Ll/ۗ᩺֫;->ۚ()I
+
+    move-result v15
+
+    invoke-virtual {v4, v3}, Ll/ۗ᩺֫;->᩵(I)V
+
+    invoke-virtual {v4}, Ll/ۗ᩺֫;->ܶ()I
+
+    move-result v3
+
+    invoke-virtual {v7}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result v13
+
+    const-string v14, ")."
+
+    if-le v12, v13, :cond_10f
+
+    const-string v13, "Truncating styl end ("
+
+    const-string v6, ") to cueText.length() ("
+
+    invoke-static {v12, v13, v6}, Ll/᩸ۢ۬;->֫(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v6
+
+    invoke-virtual {v7}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result v12
+
+    invoke-virtual {v6, v12}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v6, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-static {v6}, Ll/۫᩺֫;->۟(Ljava/lang/String;)V
+
+    invoke-virtual {v7}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result v6
+
+    move v12, v6
+
+    :cond_10f
+    if-lt v11, v12, :cond_12e
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    const-string v6, "Ignoring styl with start ("
+
+    invoke-direct {v3, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v11}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v6, ") >= end ("
+
+    invoke-virtual {v3, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v12}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {v3}, Ll/۫᩺֫;->۟(Ljava/lang/String;)V
+
+    goto :goto_145
+
+    :cond_12e
+    iget v6, v0, Ll/ܶ᩸֨;->۟:I
+
+    const/4 v13, 0x0
+
+    move-object v14, v7
+
+    move/from16 v16, v6
+
+    move/from16 v17, v11
+
+    move/from16 v18, v12
+
+    move/from16 v19, v13
+
+    invoke-static/range {v14 .. v19}, Ll/ܶ᩸֨;->֨(Landroid/text/SpannableStringBuilder;IIIII)V
+
+    iget v6, v0, Ll/ܶ᩸֨;->ۡ:I
+
+    move v15, v3
+
+    move/from16 v16, v6
+
+    invoke-static/range {v14 .. v19}, Ll/ܶ᩸֨;->֫(Landroid/text/SpannableStringBuilder;IIIII)V
+
+    :goto_145
+    add-int/lit8 v10, v10, 0x1
+
+    const/4 v3, 0x1
+
+    const/4 v6, 0x2
+
+    goto/16 :goto_c3
+
+    :cond_14b
+    const v3, 0x74626f78
+
+    if-ne v9, v3, :cond_173
+
+    iget-boolean v3, v0, Ll/ܶ᩸֨;->֨:Z
+
+    if-eqz v3, :cond_173
+
+    invoke-virtual {v4}, Ll/ۗ᩺֫;->֫()I
+
+    move-result v1
+
+    const/4 v3, 0x2
+
+    if-lt v1, v3, :cond_15d
+
+    const/4 v1, 0x1
+
+    goto :goto_15e
+
+    :cond_15d
+    const/4 v1, 0x0
+
+    :goto_15e
+    invoke-static {v1}, Ll/ۖۖ֫;->֫(Z)V
+
+    invoke-virtual {v4}, Ll/ۗ᩺֫;->ܽ()I
+
+    move-result v1
+
+    int-to-float v1, v1
+
+    iget v6, v0, Ll/ܶ᩸֨;->֫:I
+
+    int-to-float v6, v6
+
+    div-float/2addr v1, v6
+
+    const/4 v6, 0x0
+
+    const v9, 0x3f733333    # 0.95f
+
+    invoke-static {v1, v6, v9}, Ll/ᩳ᩺֫;->֫(FFF)F
+
+    move-result v1
+
+    goto :goto_174
+
+    :cond_173
+    const/4 v3, 0x2
+
+    :goto_174
+    add-int/2addr v5, v8
+
+    invoke-virtual {v4, v5}, Ll/ۗ᩺֫;->ۙ(I)V
+
+    const/4 v5, 0x1
+
+    const/4 v3, 0x1
+
+    const/4 v6, 0x2
+
+    goto/16 :goto_99
+
+    :cond_17d
+    new-instance v3, Ll/ܿۖ֫;
+
+    invoke-direct {v3}, Ll/ܿۖ֫;-><init>()V
+
+    invoke-virtual {v3, v7}, Ll/ܿۖ֫;->֫(Ljava/lang/CharSequence;)V
+
+    const/4 v4, 0x0
+
+    invoke-virtual {v3, v1, v4}, Ll/ܿۖ֫;->֫(FI)V
+
+    invoke-virtual {v3, v4}, Ll/ܿۖ֫;->֫(I)V
+
+    invoke-virtual {v3}, Ll/ܿۖ֫;->֫()Ll/۫ۖ֫;
+
+    move-result-object v1
+
+    new-instance v9, Ll/ܰܰ֨;
+
+    invoke-static {v1}, Ll/۫ܶ֡;->of(Ljava/lang/Object;)Ll/۫ܶ֡;
+
+    move-result-object v8
+
+    const-wide v4, -0x7fffffffffffffffL    # -4.9E-324
+
+    const-wide v6, -0x7fffffffffffffffL    # -4.9E-324
+
+    move-object v3, v9
+
+    invoke-direct/range {v3 .. v8}, Ll/ܰܰ֨;-><init>(JJLjava/util/List;)V
+
+    invoke-interface {v2, v9}, Ll/ܽۖ֫;->accept(Ljava/lang/Object;)V
+
+    return-void
+.end method

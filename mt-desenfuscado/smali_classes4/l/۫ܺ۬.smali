@@ -1,0 +1,36 @@
+.class public abstract Ll/۫ܺ۬;
+.super Ljava/lang/Object;
+.source "AB81"
+
+
+# instance fields
+.field public final ֫:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/۫ܺ۬;->֫:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract equals(Ljava/lang/Object;)Z
+.end method
+
+.method public abstract hashCode()I
+.end method
+
+.method public abstract toString()Ljava/lang/String;
+.end method
+
+.method public abstract ֫(Ljava/lang/String;)Ll/۫ܺ۬;
+.end method
+
+.method public abstract ֫()Ll/ܿܺ۬;
+.end method

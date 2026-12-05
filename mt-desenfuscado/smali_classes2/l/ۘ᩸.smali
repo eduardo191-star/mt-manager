@@ -1,0 +1,29 @@
+.class public final Ll/ۘ᩸;
+.super Ljava/lang/Object;
+.source "75UL"
+
+
+# static fields
+.field public static final ֫:Ljava/lang/Object;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Ljava/lang/Object;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Ll/ۘ᩸;->֫:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public static final synthetic ֫()Ljava/lang/Object;
+    .registers 1
+
+    sget-object v0, Ll/ۘ᩸;->֫:Ljava/lang/Object;
+
+    return-object v0
+.end method

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:paddingLeft="?attr/attr_0x7f04018a"
+              android:paddingRight="?attr/attr_0x7f04018a"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <TextView android:textSize="15.0sp"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10.0dp"
+            android:text="@string/string_0x7f1205e5" />
+  <TextView android:textSize="13.0sp"
+            android:textColor="?android:attr/textColorSecondary"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6.0dp"
+            android:text="@string/string_0x7f1205ea" />
+  <TextView android:textSize="15.0sp"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8.0dp"
+            android:text="@string/string_0x7f1205eb" />
+  <TextView android:textSize="13.0sp"
+            android:textColor="?android:attr/textColorSecondary"
+            android:id="@id/id_0x7f0a0011"
+            android:paddingTop="6.0dp"
+            android:paddingBottom="6.0dp"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content" />
+</LinearLayout>

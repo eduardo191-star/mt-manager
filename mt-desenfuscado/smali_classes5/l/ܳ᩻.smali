@@ -1,0 +1,21 @@
+.class public final Ll/ܳ᩻;
+.super Ll/۟᩸;
+.source "N5Q6"
+
+
+# virtual methods
+.method public final ֨(Ll/֨᩸;)Ll/֨᩸;
+    .registers 2
+
+    iget-object p1, p1, Ll/֨᩸;->ᩴ:Ll/֨᩸;
+
+    return-object p1
+.end method
+
+.method public final ۡ(Ll/֨᩸;)Ll/֨᩸;
+    .registers 2
+
+    iget-object p1, p1, Ll/֨᩸;->ۗ:Ll/֨᩸;
+
+    return-object p1
+.end method

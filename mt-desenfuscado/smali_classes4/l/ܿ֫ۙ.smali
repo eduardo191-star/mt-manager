@@ -1,0 +1,135 @@
+.class public final Ll/ܿ֫ۙ;
+.super Ljava/lang/Object;
+.source "XAZX"
+
+# interfaces
+.implements Ljava/util/Iterator;
+
+
+# instance fields
+.field public final synthetic ۗ:Ll/֡֫ۙ;
+
+.field public ᩹:I
+
+
+# direct methods
+.method public constructor <init>(Ll/֡֫ۙ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܿ֫ۙ;->ۗ:Ll/֡֫ۙ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final hasNext()Z
+    .registers 3
+
+    iget v0, p0, Ll/ܿ֫ۙ;->᩹:I
+
+    iget-object v1, p0, Ll/ܿ֫ۙ;->ۗ:Ll/֡֫ۙ;
+
+    invoke-static {v1}, Ll/֡֫ۙ;->֨(Ll/֡֫ۙ;)I
+
+    move-result v1
+
+    if-ge v0, v1, :cond_c
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_c
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final next()Ljava/lang/Object;
+    .registers 6
+
+    invoke-virtual {p0}, Ll/ܿ֫ۙ;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_47
+
+    iget v0, p0, Ll/ܿ֫ۙ;->᩹:I
+
+    add-int/lit8 v1, v0, 0x1
+
+    iput v1, p0, Ll/ܿ֫ۙ;->᩹:I
+
+    new-instance v1, Ll/ۨ֫ۙ;
+
+    iget-object v2, p0, Ll/ܿ֫ۙ;->ۗ:Ll/֡֫ۙ;
+
+    invoke-direct {v1, v2}, Ll/ۨ֫ۙ;-><init>(Ll/֡֫ۙ;)V
+
+    invoke-virtual {v1, v0}, Ll/ۨ֫ۙ;->ۡ(I)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1b
+
+    const/4 v0, 0x0
+
+    return-object v0
+
+    :cond_1b
+    new-instance v0, Ll/ܶ֫ۙ;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v2, Ll/᩹ᩴ᩻;
+
+    invoke-direct {v2}, Ll/᩹ᩴ᩻;-><init>()V
+
+    iput-object v2, v0, Ll/ܶ֫ۙ;->֨:Ll/᩹ᩴ᩻;
+
+    invoke-virtual {v1}, Ll/ۨ֫ۙ;->ۡ()I
+
+    move-result v2
+
+    iput v2, v0, Ll/ܶ֫ۙ;->ۡ:I
+
+    invoke-virtual {v1}, Ll/ۨ֫ۙ;->֫()C
+
+    move-result v2
+
+    iput-char v2, v0, Ll/ܶ֫ۙ;->֫:C
+
+    const/4 v2, 0x0
+
+    :goto_34
+    invoke-virtual {v1}, Ll/ۨ֫ۙ;->֨()I
+
+    move-result v3
+
+    if-ge v2, v3, :cond_46
+
+    iget-object v3, v0, Ll/ܶ֫ۙ;->֨:Ll/᩹ᩴ᩻;
+
+    invoke-virtual {v1, v2}, Ll/ۨ֫ۙ;->֨(I)I
+
+    move-result v4
+
+    invoke-virtual {v3, v4}, Ll/᩹ᩴ᩻;->add(I)Z
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_34
+
+    :cond_46
+    return-object v0
+
+    :cond_47
+    new-instance v0, Ljava/util/NoSuchElementException;
+
+    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
+
+    throw v0
+.end method

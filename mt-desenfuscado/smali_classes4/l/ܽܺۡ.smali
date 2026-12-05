@@ -1,0 +1,76 @@
+.class public final synthetic Ll/ܽܺۡ;
+.super Ljava/lang/Object;
+.source "H5BW"
+
+# interfaces
+.implements Ljava/util/Comparator;
+
+
+# instance fields
+.field public final synthetic ᩹:I
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .registers 2
+
+    iput p1, p0, Ll/ܽܺۡ;->᩹:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .registers 4
+
+    iget v0, p0, Ll/ܽܺۡ;->᩹:I
+
+    packed-switch v0, :pswitch_data_28
+
+    check-cast p1, Ll/ܿۗ᩻;
+
+    check-cast p2, Ll/ܿۗ᩻;
+
+    invoke-interface {p1}, Ll/ܿۗ᩻;->֫()I
+
+    move-result p1
+
+    invoke-interface {p2}, Ll/ܿۗ᩻;->֫()I
+
+    move-result p2
+
+    invoke-static {p1, p2}, Ljava/lang/Integer;->compare(II)I
+
+    move-result p1
+
+    return p1
+
+    :pswitch_16
+    check-cast p1, Ll/֨᩺ۙ;
+
+    check-cast p2, Ll/֨᩺ۙ;
+
+    invoke-virtual {p1}, Ll/֨᩺ۙ;->֨֫()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p2}, Ll/֨᩺ۙ;->֨֫()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Ljava/lang/String;->compareToIgnoreCase(Ljava/lang/String;)I
+
+    move-result p1
+
+    return p1
+
+    nop
+
+    :pswitch_data_28
+    .packed-switch 0x0
+        :pswitch_16
+    .end packed-switch
+.end method

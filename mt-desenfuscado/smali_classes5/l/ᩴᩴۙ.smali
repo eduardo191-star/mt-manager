@@ -1,0 +1,130 @@
+.class public final Ll/ᩴᩴۙ;
+.super Ljava/lang/Object;
+.source "D99I"
+
+# interfaces
+.implements Ll/᩹ᩴۙ;
+
+
+# instance fields
+.field public final ᩹:Ljava/net/Socket;
+
+
+# direct methods
+.method public constructor <init>(Ljava/net/Socket;)V
+    .registers 5
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ᩴᩴۙ;->᩹:Ljava/net/Socket;
+
+    const/4 v0, 0x1
+
+    :try_start_6
+    invoke-virtual {p1, v0}, Ljava/net/Socket;->setTcpNoDelay(Z)V
+    :try_end_9
+    .catch Ljava/net/SocketException; {:try_start_6 .. :try_end_9} :catch_9
+
+    :catch_9
+    :try_start_9
+    invoke-virtual {p1}, Ljava/net/Socket;->getSendBufferSize()I
+
+    move-result v0
+
+    const/16 v1, 0x400
+
+    const/high16 v2, 0x40000
+
+    if-lt v0, v1, :cond_15
+
+    if-le v0, v2, :cond_18
+
+    :cond_15
+    invoke-virtual {p1, v2}, Ljava/net/Socket;->setSendBufferSize(I)V
+    :try_end_18
+    .catch Ljava/lang/Exception; {:try_start_9 .. :try_end_18} :catch_18
+
+    :catch_18
+    :cond_18
+    return-void
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .registers 2
+
+    iget-object v0, p0, Ll/ᩴᩴۙ;->᩹:Ljava/net/Socket;
+
+    invoke-virtual {v0}, Ljava/net/Socket;->close()V
+
+    return-void
+.end method
+
+.method public final getInputStream()Ljava/io/InputStream;
+    .registers 2
+
+    iget-object v0, p0, Ll/ᩴᩴۙ;->᩹:Ljava/net/Socket;
+
+    invoke-virtual {v0}, Ljava/net/Socket;->getInputStream()Ljava/io/InputStream;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final getOutputStream()Ljava/io/OutputStream;
+    .registers 2
+
+    iget-object v0, p0, Ll/ᩴᩴۙ;->᩹:Ljava/net/Socket;
+
+    invoke-virtual {v0}, Ljava/net/Socket;->getOutputStream()Ljava/io/OutputStream;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final getSendBufferSize()I
+    .registers 3
+
+    iget-object v0, p0, Ll/ᩴᩴۙ;->᩹:Ljava/net/Socket;
+
+    invoke-virtual {v0}, Ljava/net/Socket;->getSendBufferSize()I
+
+    move-result v0
+
+    const/high16 v1, 0x40000
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->min(II)I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final ۜ()Z
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ۤ֨()Z
+    .registers 2
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final ᩻֫()I
+    .registers 2
+
+    new-instance v0, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {v0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    throw v0
+.end method

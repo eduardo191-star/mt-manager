@@ -1,0 +1,141 @@
+.class public final Ll/᩺᩵ܿ;
+.super Ljava/lang/Object;
+.source "A6XJ"
+
+
+# instance fields
+.field public final ֨:J
+
+.field public final ֫:Z
+
+.field public final ۙ:I
+
+.field public final ۟:Z
+
+.field public final ۡ:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(ZZIJLjava/lang/String;)V
+    .registers 7
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-boolean p1, p0, Ll/᩺᩵ܿ;->֫:Z
+
+    iput-boolean p2, p0, Ll/᩺᩵ܿ;->۟:Z
+
+    iput p3, p0, Ll/᩺᩵ܿ;->ۙ:I
+
+    iput-wide p4, p0, Ll/᩺᩵ܿ;->֨:J
+
+    iput-object p6, p0, Ll/᩺᩵ܿ;->ۡ:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public static bridge synthetic ֨(Ll/᩺᩵ܿ;)J
+    .registers 3
+
+    iget-wide v0, p0, Ll/᩺᩵ܿ;->֨:J
+
+    return-wide v0
+.end method
+
+.method public static ֫()Ll/᩺᩵ܿ;
+    .registers 8
+
+    new-instance v7, Ll/᩺᩵ܿ;
+
+    const-wide/16 v4, -0x1
+
+    const-string v6, "skipped"
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v3, -0x1
+
+    move-object v0, v7
+
+    invoke-direct/range {v0 .. v6}, Ll/᩺᩵ܿ;-><init>(ZZIJLjava/lang/String;)V
+
+    return-object v7
+.end method
+
+.method public static ֫(IJ)Ll/᩺᩵ܿ;
+    .registers 11
+
+    new-instance v7, Ll/᩺᩵ܿ;
+
+    const/4 v2, 0x1
+
+    const-string v6, "none"
+
+    const/4 v1, 0x1
+
+    move-object v0, v7
+
+    move v3, p0
+
+    move-wide v4, p1
+
+    invoke-direct/range {v0 .. v6}, Ll/᩺᩵ܿ;-><init>(ZZIJLjava/lang/String;)V
+
+    return-object v7
+.end method
+
+.method public static ֫(JLjava/lang/String;)Ll/᩺᩵ܿ;
+    .registers 11
+
+    new-instance v7, Ll/᩺᩵ܿ;
+
+    const/4 v2, 0x0
+
+    const/4 v3, -0x1
+
+    const/4 v1, 0x1
+
+    move-object v0, v7
+
+    move-wide v4, p0
+
+    move-object v6, p2
+
+    invoke-direct/range {v0 .. v6}, Ll/᩺᩵ܿ;-><init>(ZZIJLjava/lang/String;)V
+
+    return-object v7
+.end method
+
+.method public static bridge synthetic ֫(Ll/᩺᩵ܿ;)Z
+    .registers 1
+
+    iget-boolean p0, p0, Ll/᩺᩵ܿ;->֫:Z
+
+    return p0
+.end method
+
+.method public static bridge synthetic ۙ(Ll/᩺᩵ܿ;)I
+    .registers 1
+
+    iget p0, p0, Ll/᩺᩵ܿ;->ۙ:I
+
+    return p0
+.end method
+
+.method public static bridge synthetic ۟(Ll/᩺᩵ܿ;)Z
+    .registers 1
+
+    iget-boolean p0, p0, Ll/᩺᩵ܿ;->۟:Z
+
+    return p0
+.end method
+
+.method public static bridge synthetic ۡ(Ll/᩺᩵ܿ;)Ljava/lang/String;
+    .registers 1
+
+    iget-object p0, p0, Ll/᩺᩵ܿ;->ۡ:Ljava/lang/String;
+
+    return-object p0
+.end method

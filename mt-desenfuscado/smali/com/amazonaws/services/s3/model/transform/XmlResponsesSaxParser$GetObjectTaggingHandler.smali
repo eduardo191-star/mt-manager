@@ -1,0 +1,166 @@
+.class public Lcom/amazonaws/services/s3/model/transform/XmlResponsesSaxParser$GetObjectTaggingHandler;
+.super Lcom/amazonaws/services/s3/model/transform/AbstractHandler;
+.source "XmlResponsesSaxParser.java"
+
+
+# instance fields
+.field public ܽ:Ljava/util/ArrayList;
+
+.field public ᩴ:Ljava/lang/String;
+
+.field public ᩶:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Lcom/amazonaws/services/s3/model/transform/AbstractHandler;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ljava/lang/String;Lorg/xml/sax/Attributes;)V
+    .registers 3
+
+    const-string p2, "Tagging"
+
+    filled-new-array {p2}, [Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p2}, Lcom/amazonaws/services/s3/model/transform/AbstractHandler;->֫([Ljava/lang/String;)Z
+
+    move-result p2
+
+    if-eqz p2, :cond_1b
+
+    const-string p2, "TagSet"
+
+    invoke-virtual {p1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1b
+
+    new-instance p1, Ljava/util/ArrayList;
+
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object p1, p0, Lcom/amazonaws/services/s3/model/transform/XmlResponsesSaxParser$GetObjectTaggingHandler;->ܽ:Ljava/util/ArrayList;
+
+    :cond_1b
+    return-void
+.end method
+
+.method public final ᩵(Ljava/lang/String;)V
+    .registers 7
+
+    const-string v0, "Tagging"
+
+    filled-new-array {v0}, [Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v1}, Lcom/amazonaws/services/s3/model/transform/AbstractHandler;->֫([Ljava/lang/String;)Z
+
+    move-result v1
+
+    const/4 v2, 0x0
+
+    const-string v3, "TagSet"
+
+    if-eqz v1, :cond_17
+
+    invoke-virtual {p1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_17
+
+    iput-object v2, p0, Lcom/amazonaws/services/s3/model/transform/XmlResponsesSaxParser$GetObjectTaggingHandler;->ܽ:Ljava/util/ArrayList;
+
+    :cond_17
+    filled-new-array {v0, v3}, [Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v1}, Lcom/amazonaws/services/s3/model/transform/AbstractHandler;->֫([Ljava/lang/String;)Z
+
+    move-result v1
+
+    const-string v4, "Tag"
+
+    if-eqz v1, :cond_3c
+
+    invoke-virtual {p1, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_63
+
+    iget-object p1, p0, Lcom/amazonaws/services/s3/model/transform/XmlResponsesSaxParser$GetObjectTaggingHandler;->ܽ:Ljava/util/ArrayList;
+
+    new-instance v0, Lcom/amazonaws/services/s3/model/Tag;
+
+    iget-object v1, p0, Lcom/amazonaws/services/s3/model/transform/XmlResponsesSaxParser$GetObjectTaggingHandler;->ᩴ:Ljava/lang/String;
+
+    iget-object v3, p0, Lcom/amazonaws/services/s3/model/transform/XmlResponsesSaxParser$GetObjectTaggingHandler;->᩶:Ljava/lang/String;
+
+    invoke-direct {v0, v1, v3}, Lcom/amazonaws/services/s3/model/Tag;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    iput-object v2, p0, Lcom/amazonaws/services/s3/model/transform/XmlResponsesSaxParser$GetObjectTaggingHandler;->ᩴ:Ljava/lang/String;
+
+    iput-object v2, p0, Lcom/amazonaws/services/s3/model/transform/XmlResponsesSaxParser$GetObjectTaggingHandler;->᩶:Ljava/lang/String;
+
+    return-void
+
+    :cond_3c
+    filled-new-array {v0, v3, v4}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Lcom/amazonaws/services/s3/model/transform/AbstractHandler;->֫([Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_63
+
+    const-string v0, "Key"
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_55
+
+    invoke-virtual {p0}, Lcom/amazonaws/services/s3/model/transform/AbstractHandler;->֨()Ljava/lang/String;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/amazonaws/services/s3/model/transform/XmlResponsesSaxParser$GetObjectTaggingHandler;->ᩴ:Ljava/lang/String;
+
+    return-void
+
+    :cond_55
+    const-string v0, "Value"
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_63
+
+    invoke-virtual {p0}, Lcom/amazonaws/services/s3/model/transform/AbstractHandler;->֨()Ljava/lang/String;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/amazonaws/services/s3/model/transform/XmlResponsesSaxParser$GetObjectTaggingHandler;->᩶:Ljava/lang/String;
+
+    :cond_63
+    return-void
+.end method

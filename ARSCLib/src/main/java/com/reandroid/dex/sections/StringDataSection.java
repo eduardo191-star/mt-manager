@@ -20,6 +20,9 @@ import com.reandroid.dex.common.SectionItem;
 import com.reandroid.dex.data.StringData;
 import com.reandroid.dex.key.Key;
 import com.reandroid.dex.pool.StringDataPool;
+import com.reandroid.utils.InvisibleCharCodec;
+
+import java.util.Iterator;
 
 public class StringDataSection extends DataSection<StringData> {
 
@@ -49,5 +52,21 @@ public class StringDataSection extends DataSection<StringData> {
     @Override
     StringDataPool createPool() {
         return new StringDataPool(this);
+    }
+
+    /**
+     * Decodes / strips strings protected with invisible characters.
+     * Returns the number of changed strings.
+     */
+    public int decryptInvisibleStrings() {
+        int count = 0;
+        Iterator<StringData> iterator = iterator();
+        while (iterator.hasNext()) {
+            InvisibleCharCodec.Result result = iterator.next().decodeInvisibleChars();
+            if (result != null) {
+                count++;
+            }
+        }
+        return count;
     }
 }

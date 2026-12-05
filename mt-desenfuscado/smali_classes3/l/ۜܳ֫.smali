@@ -1,0 +1,164 @@
+.class public final Ll/ۜܳ֫;
+.super Ljava/lang/Object;
+.source "58LL"
+
+# interfaces
+.implements Landroid/os/Parcelable;
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+
+
+# instance fields
+.field public final ۗ:J
+
+.field public final ᩹:J
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Ll/ۚܳ֫;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Ll/ۜܳ֫;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/os/Parcel;)V
+    .registers 9
+
+    invoke-virtual {p1}, Landroid/os/Parcel;->readLong()J
+
+    move-result-wide v0
+
+    invoke-virtual {p1}, Landroid/os/Parcel;->readLong()J
+
+    move-result-wide v2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 p1, 0x0
+
+    const-wide/16 v4, 0x0
+
+    cmp-long v6, v0, v4
+
+    if-ltz v6, :cond_14
+
+    const/4 v6, 0x1
+
+    goto :goto_15
+
+    :cond_14
+    const/4 v6, 0x0
+
+    :goto_15
+    invoke-static {v6}, Ll/ۖۖ֫;->֫(Z)V
+
+    cmp-long v6, v2, v4
+
+    if-gez v6, :cond_22
+
+    const-wide/16 v4, -0x1
+
+    cmp-long v6, v2, v4
+
+    if-nez v6, :cond_23
+
+    :cond_22
+    const/4 p1, 0x1
+
+    :cond_23
+    invoke-static {p1}, Ll/ۖۖ֫;->֫(Z)V
+
+    iput-wide v0, p0, Ll/ۜܳ֫;->ۗ:J
+
+    iput-wide v2, p0, Ll/ۜܳ֫;->᩹:J
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final describeContents()I
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 8
+
+    instance-of v0, p1, Ll/ۜܳ֫;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_6
+
+    return v1
+
+    :cond_6
+    check-cast p1, Ll/ۜܳ֫;
+
+    iget-wide v2, p0, Ll/ۜܳ֫;->ۗ:J
+
+    iget-wide v4, p1, Ll/ۜܳ֫;->ۗ:J
+
+    cmp-long v0, v2, v4
+
+    if-nez v0, :cond_1a
+
+    iget-wide v2, p0, Ll/ۜܳ֫;->᩹:J
+
+    iget-wide v4, p1, Ll/ۜܳ֫;->᩹:J
+
+    cmp-long p1, v2, v4
+
+    if-nez p1, :cond_1a
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_1a
+    return v1
+.end method
+
+.method public final hashCode()I
+    .registers 5
+
+    iget-wide v0, p0, Ll/ۜܳ֫;->ۗ:J
+
+    long-to-int v1, v0
+
+    mul-int/lit16 v1, v1, 0x3c1
+
+    iget-wide v2, p0, Ll/ۜܳ֫;->᩹:J
+
+    long-to-int v0, v2
+
+    add-int/2addr v1, v0
+
+    return v1
+.end method
+
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .registers 5
+
+    iget-wide v0, p0, Ll/ۜܳ֫;->ۗ:J
+
+    invoke-virtual {p1, v0, v1}, Landroid/os/Parcel;->writeLong(J)V
+
+    iget-wide v0, p0, Ll/ۜܳ֫;->᩹:J
+
+    invoke-virtual {p1, v0, v1}, Landroid/os/Parcel;->writeLong(J)V
+
+    return-void
+.end method

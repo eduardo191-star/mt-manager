@@ -1,0 +1,95 @@
+.class public final Ll/ۧ۬֡;
+.super Ljava/lang/Object;
+.source "365A"
+
+
+# direct methods
+.method public static ֫(J)I
+    .registers 4
+
+    const/16 v0, 0x20
+
+    ushr-long v0, p0, v0
+
+    xor-long/2addr p0, v0
+
+    long-to-int p1, p0
+
+    return p1
+.end method
+
+.method public static varargs ֫([[J)[J
+    .registers 8
+
+    array-length v0, p0
+
+    const-wide/16 v1, 0x0
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    :goto_5
+    if-ge v4, v0, :cond_f
+
+    aget-object v5, p0, v4
+
+    array-length v5, v5
+
+    int-to-long v5, v5
+
+    add-long/2addr v1, v5
+
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_5
+
+    :cond_f
+    long-to-int v0, v1
+
+    int-to-long v4, v0
+
+    cmp-long v6, v1, v4
+
+    if-nez v6, :cond_17
+
+    const/4 v4, 0x1
+
+    goto :goto_18
+
+    :cond_17
+    const/4 v4, 0x0
+
+    :goto_18
+    const-string v5, "the total number of elements (%s) in the arrays must fit in an int"
+
+    invoke-static {v1, v2, v5, v4}, Ll/᩺֫֡;->֫(JLjava/lang/String;Z)V
+
+    new-array v0, v0, [J
+
+    array-length v1, p0
+
+    const/4 v2, 0x0
+
+    const/4 v4, 0x0
+
+    :goto_22
+    if-ge v2, v1, :cond_2f
+
+    aget-object v5, p0, v2
+
+    array-length v6, v5
+
+    invoke-static {v5, v3, v0, v4, v6}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    array-length v5, v5
+
+    add-int/2addr v4, v5
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_22
+
+    :cond_2f
+    return-object v0
+.end method

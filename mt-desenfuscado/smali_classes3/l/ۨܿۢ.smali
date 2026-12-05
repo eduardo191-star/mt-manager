@@ -1,0 +1,2931 @@
+.class public final Ll/ۨܿۢ;
+.super Ljava/lang/Object;
+.source "F6OC"
+
+
+# static fields
+.field public static final ֨:Ljava/util/Set;
+
+.field public static final ۙ:Ljava/util/Set;
+
+.field public static final ۟:Ljava/util/Set;
+
+.field public static final ۡ:Ljava/util/Set;
+
+.field public static final ۫:Ljava/util/Set;
+
+.field public static final ܶ:Ljava/util/Set;
+
+.field public static final ܿ:Ljava/util/Set;
+
+.field public static final ᩵:Ljava/util/Set;
+
+
+# instance fields
+.field public final ֫:Ljava/util/ArrayList;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 92
+
+    const-string v12, "track"
+
+    const-string v13, "wbr"
+
+    const-string v0, "area"
+
+    const-string v1, "base"
+
+    const-string v2, "br"
+
+    const-string v3, "col"
+
+    const-string v4, "embed"
+
+    const-string v5, "hr"
+
+    const-string v6, "img"
+
+    const-string v7, "input"
+
+    const-string v8, "link"
+
+    const-string v9, "meta"
+
+    const-string v10, "param"
+
+    const-string v11, "source"
+
+    filled-new-array/range {v0 .. v13}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v1, Ljava/util/HashSet;
+
+    const/16 v2, 0xe
+
+    invoke-direct {v1, v2}, Ljava/util/HashSet;-><init>(I)V
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    :goto_29
+    const-string v5, "duplicate element: "
+
+    if-ge v4, v2, :cond_4d
+
+    aget-object v6, v0, v4
+
+    invoke-static {v6}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v1, v6}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v7
+
+    if-eqz v7, :cond_3b
+
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_29
+
+    :cond_3b
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_4d
+    invoke-static {v1}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ۨܿۢ;->۫:Ljava/util/Set;
+
+    const/16 v0, 0x9
+
+    new-array v1, v0, [Ljava/lang/Object;
+
+    const-string v2, "pre"
+
+    aput-object v2, v1, v3
+
+    const-string v2, "textarea"
+
+    const/4 v4, 0x1
+
+    aput-object v2, v1, v4
+
+    const-string v2, "title"
+
+    const/4 v6, 0x2
+
+    aput-object v2, v1, v6
+
+    const-string v2, "xmp"
+
+    const/4 v7, 0x3
+
+    aput-object v2, v1, v7
+
+    const-string v2, "iframe"
+
+    const/4 v8, 0x4
+
+    aput-object v2, v1, v8
+
+    const-string v2, "noembed"
+
+    const/4 v9, 0x5
+
+    aput-object v2, v1, v9
+
+    const-string v2, "noframes"
+
+    const/4 v10, 0x6
+
+    aput-object v2, v1, v10
+
+    const-string v2, "noscript"
+
+    const/4 v11, 0x7
+
+    aput-object v2, v1, v11
+
+    const-string v2, "plaintext"
+
+    const/16 v12, 0x8
+
+    aput-object v2, v1, v12
+
+    new-instance v2, Ljava/util/HashSet;
+
+    invoke-direct {v2, v0}, Ljava/util/HashSet;-><init>(I)V
+
+    const/4 v13, 0x0
+
+    :goto_8a
+    if-ge v13, v0, :cond_a4
+
+    aget-object v14, v1, v13
+
+    invoke-static {v14}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v2, v14}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v15
+
+    if-eqz v15, :cond_9a
+
+    add-int/lit8 v13, v13, 0x1
+
+    goto :goto_8a
+
+    :cond_9a
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    invoke-static {v5, v14}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_a4
+    invoke-static {v2}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v1
+
+    sput-object v1, Ll/ۨܿۢ;->۟:Ljava/util/Set;
+
+    const-string v55, "ul"
+
+    const-string v56, "var"
+
+    const-string v13, "b"
+
+    const-string v14, "big"
+
+    const-string v15, "blockquote"
+
+    const-string v16, "body"
+
+    const-string v17, "br"
+
+    const-string v18, "center"
+
+    const-string v19, "code"
+
+    const-string v20, "dd"
+
+    const-string v21, "div"
+
+    const-string v22, "dl"
+
+    const-string v23, "dt"
+
+    const-string v24, "em"
+
+    const-string v25, "embed"
+
+    const-string v26, "h1"
+
+    const-string v27, "h2"
+
+    const-string v28, "h3"
+
+    const-string v29, "h4"
+
+    const-string v30, "h5"
+
+    const-string v31, "h6"
+
+    const-string v32, "head"
+
+    const-string v33, "hr"
+
+    const-string v34, "i"
+
+    const-string v35, "img"
+
+    const-string v36, "li"
+
+    const-string v37, "listing"
+
+    const-string v38, "menu"
+
+    const-string v39, "meta"
+
+    const-string v40, "nobr"
+
+    const-string v41, "ol"
+
+    const-string v42, "p"
+
+    const-string v43, "pre"
+
+    const-string v44, "ruby"
+
+    const-string v45, "s"
+
+    const-string v46, "small"
+
+    const-string v47, "span"
+
+    const-string v48, "strong"
+
+    const-string v49, "strike"
+
+    const-string v50, "sub"
+
+    const-string v51, "sup"
+
+    const-string v52, "table"
+
+    const-string v53, "tt"
+
+    const-string v54, "u"
+
+    filled-new-array/range {v13 .. v56}, [Ljava/lang/String;
+
+    move-result-object v1
+
+    new-instance v2, Ljava/util/HashSet;
+
+    const/16 v13, 0x2c
+
+    invoke-direct {v2, v13}, Ljava/util/HashSet;-><init>(I)V
+
+    const/4 v14, 0x0
+
+    :goto_10e
+    if-ge v14, v13, :cond_130
+
+    aget-object v15, v1, v14
+
+    invoke-static {v15}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v2, v15}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v16
+
+    if-eqz v16, :cond_11e
+
+    add-int/lit8 v14, v14, 0x1
+
+    goto :goto_10e
+
+    :cond_11e
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_130
+    invoke-static {v2}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v1
+
+    sput-object v1, Ll/ۨܿۢ;->֨:Ljava/util/Set;
+
+    const-string v52, "ul"
+
+    const-string v53, "xmp"
+
+    const-string v13, "address"
+
+    const-string v14, "article"
+
+    const-string v15, "aside"
+
+    const-string v16, "blockquote"
+
+    const-string v17, "center"
+
+    const-string v18, "details"
+
+    const-string v19, "dialog"
+
+    const-string v20, "dir"
+
+    const-string v21, "div"
+
+    const-string v22, "dl"
+
+    const-string v23, "dt"
+
+    const-string v24, "dd"
+
+    const-string v25, "fieldset"
+
+    const-string v26, "figcaption"
+
+    const-string v27, "figure"
+
+    const-string v28, "footer"
+
+    const-string v29, "form"
+
+    const-string v30, "h1"
+
+    const-string v31, "h2"
+
+    const-string v32, "h3"
+
+    const-string v33, "h4"
+
+    const-string v34, "h5"
+
+    const-string v35, "h6"
+
+    const-string v36, "header"
+
+    const-string v37, "hgroup"
+
+    const-string v38, "hr"
+
+    const-string v39, "li"
+
+    const-string v40, "listing"
+
+    const-string v41, "main"
+
+    const-string v42, "menu"
+
+    const-string v43, "nav"
+
+    const-string v44, "ol"
+
+    const-string v45, "p"
+
+    const-string v46, "plaintext"
+
+    const-string v47, "pre"
+
+    const-string v48, "search"
+
+    const-string v49, "section"
+
+    const-string v50, "summary"
+
+    const-string v51, "table"
+
+    filled-new-array/range {v13 .. v53}, [Ljava/lang/String;
+
+    move-result-object v1
+
+    new-instance v2, Ljava/util/HashSet;
+
+    const/16 v13, 0x29
+
+    invoke-direct {v2, v13}, Ljava/util/HashSet;-><init>(I)V
+
+    const/4 v14, 0x0
+
+    :goto_194
+    if-ge v14, v13, :cond_1b6
+
+    aget-object v15, v1, v14
+
+    invoke-static {v15}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v2, v15}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v16
+
+    if-eqz v16, :cond_1a4
+
+    add-int/lit8 v14, v14, 0x1
+
+    goto :goto_194
+
+    :cond_1a4
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_1b6
+    invoke-static {v2}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v1
+
+    sput-object v1, Ll/ۨܿۢ;->ۙ:Ljava/util/Set;
+
+    new-array v1, v0, [Ljava/lang/Object;
+
+    const-string v2, "applet"
+
+    aput-object v2, v1, v3
+
+    const-string v2, "caption"
+
+    aput-object v2, v1, v4
+
+    const-string v2, "html"
+
+    aput-object v2, v1, v6
+
+    const-string v2, "table"
+
+    aput-object v2, v1, v7
+
+    const-string v2, "td"
+
+    aput-object v2, v1, v8
+
+    const-string v8, "th"
+
+    aput-object v8, v1, v9
+
+    const-string v9, "marquee"
+
+    aput-object v9, v1, v10
+
+    const-string v9, "object"
+
+    aput-object v9, v1, v11
+
+    const-string v9, "template"
+
+    aput-object v9, v1, v12
+
+    new-instance v9, Ljava/util/HashSet;
+
+    invoke-direct {v9, v0}, Ljava/util/HashSet;-><init>(I)V
+
+    const/4 v10, 0x0
+
+    :goto_1e8
+    if-ge v10, v0, :cond_202
+
+    aget-object v11, v1, v10
+
+    invoke-static {v11}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v9, v11}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v12
+
+    if-eqz v12, :cond_1f8
+
+    add-int/lit8 v10, v10, 0x1
+
+    goto :goto_1e8
+
+    :cond_1f8
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    invoke-static {v5, v11}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_202
+    invoke-static {v9}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ۨܿۢ;->᩵:Ljava/util/Set;
+
+    const-string v90, "wbr"
+
+    const-string v91, "xmp"
+
+    const-string v9, "address"
+
+    const-string v10, "applet"
+
+    const-string v11, "area"
+
+    const-string v12, "article"
+
+    const-string v13, "aside"
+
+    const-string v14, "base"
+
+    const-string v15, "basefont"
+
+    const-string v16, "bgsound"
+
+    const-string v17, "blockquote"
+
+    const-string v18, "body"
+
+    const-string v19, "br"
+
+    const-string v20, "button"
+
+    const-string v21, "caption"
+
+    const-string v22, "center"
+
+    const-string v23, "col"
+
+    const-string v24, "colgroup"
+
+    const-string v25, "dd"
+
+    const-string v26, "details"
+
+    const-string v27, "dir"
+
+    const-string v28, "div"
+
+    const-string v29, "dl"
+
+    const-string v30, "dt"
+
+    const-string v31, "embed"
+
+    const-string v32, "fieldset"
+
+    const-string v33, "figcaption"
+
+    const-string v34, "figure"
+
+    const-string v35, "footer"
+
+    const-string v36, "form"
+
+    const-string v37, "frame"
+
+    const-string v38, "frameset"
+
+    const-string v39, "h1"
+
+    const-string v40, "h2"
+
+    const-string v41, "h3"
+
+    const-string v42, "h4"
+
+    const-string v43, "h5"
+
+    const-string v44, "h6"
+
+    const-string v45, "head"
+
+    const-string v46, "header"
+
+    const-string v47, "hgroup"
+
+    const-string v48, "hr"
+
+    const-string v49, "html"
+
+    const-string v50, "iframe"
+
+    const-string v51, "img"
+
+    const-string v52, "input"
+
+    const-string v53, "keygen"
+
+    const-string v54, "li"
+
+    const-string v55, "link"
+
+    const-string v56, "listing"
+
+    const-string v57, "main"
+
+    const-string v58, "marquee"
+
+    const-string v59, "menu"
+
+    const-string v60, "meta"
+
+    const-string v61, "nav"
+
+    const-string v62, "noembed"
+
+    const-string v63, "noframes"
+
+    const-string v64, "noscript"
+
+    const-string v65, "object"
+
+    const-string v66, "ol"
+
+    const-string v67, "p"
+
+    const-string v68, "param"
+
+    const-string v69, "plaintext"
+
+    const-string v70, "pre"
+
+    const-string v71, "script"
+
+    const-string v72, "search"
+
+    const-string v73, "section"
+
+    const-string v74, "select"
+
+    const-string v75, "source"
+
+    const-string v76, "style"
+
+    const-string v77, "summary"
+
+    const-string v78, "table"
+
+    const-string v79, "tbody"
+
+    const-string v80, "td"
+
+    const-string v81, "template"
+
+    const-string v82, "textarea"
+
+    const-string v83, "tfoot"
+
+    const-string v84, "th"
+
+    const-string v85, "thead"
+
+    const-string v86, "title"
+
+    const-string v87, "tr"
+
+    const-string v88, "track"
+
+    const-string v89, "ul"
+
+    filled-new-array/range {v9 .. v91}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v1, Ljava/util/HashSet;
+
+    const/16 v9, 0x53
+
+    invoke-direct {v1, v9}, Ljava/util/HashSet;-><init>(I)V
+
+    const/4 v9, 0x0
+
+    :goto_2ba
+    const/16 v10, 0x53
+
+    if-ge v9, v10, :cond_2de
+
+    aget-object v10, v0, v9
+
+    invoke-static {v10}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v1, v10}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v11
+
+    if-eqz v11, :cond_2cc
+
+    add-int/lit8 v9, v9, 0x1
+
+    goto :goto_2ba
+
+    :cond_2cc
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_2de
+    invoke-static {v1}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ۨܿۢ;->ܿ:Ljava/util/Set;
+
+    new-array v0, v6, [Ljava/lang/Object;
+
+    aput-object v2, v0, v3
+
+    aput-object v8, v0, v4
+
+    new-instance v1, Ljava/util/HashSet;
+
+    invoke-direct {v1, v6}, Ljava/util/HashSet;-><init>(I)V
+
+    const/4 v2, 0x0
+
+    :goto_2f0
+    if-ge v2, v6, :cond_30a
+
+    aget-object v8, v0, v2
+
+    invoke-static {v8}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v1, v8}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_300
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_2f0
+
+    :cond_300
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    invoke-static {v5, v8}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_30a
+    invoke-static {v1}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ۨܿۢ;->ۡ:Ljava/util/Set;
+
+    new-array v0, v7, [Ljava/lang/Object;
+
+    const-string v1, "thead"
+
+    aput-object v1, v0, v3
+
+    const-string v1, "tbody"
+
+    aput-object v1, v0, v4
+
+    const-string v1, "tfoot"
+
+    aput-object v1, v0, v6
+
+    new-instance v1, Ljava/util/HashSet;
+
+    invoke-direct {v1, v7}, Ljava/util/HashSet;-><init>(I)V
+
+    :goto_323
+    if-ge v3, v7, :cond_33d
+
+    aget-object v2, v0, v3
+
+    invoke-static {v2}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v1, v2}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_333
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_323
+
+    :cond_333
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    invoke-static {v5, v2}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_33d
+    invoke-static {v1}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v0
+
+    sput-object v0, Ll/ۨܿۢ;->ܶ:Ljava/util/Set;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v0, p0, Ll/ۨܿۢ;->֫:Ljava/util/ArrayList;
+
+    return-void
+.end method
+
+.method private ֫(I)Ll/۫ܿۢ;
+    .registers 5
+
+    iget-object v0, p0, Ll/ۨܿۢ;->֫:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/۫ܿۢ;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v2
+
+    invoke-virtual {v0, p1, v2}, Ljava/util/ArrayList;->subList(II)Ljava/util/List;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Ljava/util/List;->clear()V
+
+    return-object v1
+.end method
+
+.method private ֫(ILjava/util/Set;)V
+    .registers 16
+
+    iget-object v0, p0, Ll/ۨܿۢ;->֫:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    sub-int/2addr v1, v2
+
+    :goto_8
+    if-ltz v1, :cond_130
+
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ll/۫ܿۢ;
+
+    iget v4, v3, Ll/۫ܿۢ;->ۙ:I
+
+    if-eqz v4, :cond_16
+
+    goto/16 :goto_130
+
+    :cond_16
+    iget-object v3, v3, Ll/۫ܿۢ;->۟:Ljava/lang/String;
+
+    invoke-interface {p2, v3}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_22
+
+    invoke-direct {p0, v1}, Ll/ۨܿۢ;->֫(I)Ll/۫ܿۢ;
+
+    return-void
+
+    :cond_22
+    const/4 v4, 0x0
+
+    if-eqz p1, :cond_118
+
+    const/4 v5, 0x2
+
+    const/4 v6, 0x3
+
+    const-string v7, "duplicate element: "
+
+    if-eq p1, v2, :cond_d7
+
+    const-string v8, "table"
+
+    const-string v9, "template"
+
+    const-string v10, "html"
+
+    if-eq p1, v5, :cond_a7
+
+    const/4 v11, 0x4
+
+    if-eq p1, v6, :cond_72
+
+    const/4 v8, 0x5
+
+    new-array v12, v8, [Ljava/lang/Object;
+
+    aput-object v10, v12, v4
+
+    const-string v10, "select"
+
+    aput-object v10, v12, v2
+
+    const-string v10, "datalist"
+
+    aput-object v10, v12, v5
+
+    aput-object v9, v12, v6
+
+    const-string v5, "optgroup"
+
+    aput-object v5, v12, v11
+
+    new-instance v5, Ljava/util/HashSet;
+
+    invoke-direct {v5, v8}, Ljava/util/HashSet;-><init>(I)V
+
+    :goto_4e
+    if-ge v4, v8, :cond_68
+
+    aget-object v6, v12, v4
+
+    invoke-static {v6}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v5, v6}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_5e
+
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_4e
+
+    :cond_5e
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    invoke-static {v7, v6}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_68
+    invoke-static {v5}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v4
+
+    invoke-interface {v4, v3}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    goto/16 :goto_129
+
+    :cond_72
+    new-array v12, v11, [Ljava/lang/Object;
+
+    aput-object v10, v12, v4
+
+    aput-object v8, v12, v2
+
+    aput-object v9, v12, v5
+
+    const-string v5, "tr"
+
+    aput-object v5, v12, v6
+
+    new-instance v5, Ljava/util/HashSet;
+
+    invoke-direct {v5, v11}, Ljava/util/HashSet;-><init>(I)V
+
+    :goto_83
+    if-ge v4, v11, :cond_9d
+
+    aget-object v6, v12, v4
+
+    invoke-static {v6}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v5, v6}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_93
+
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_83
+
+    :cond_93
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    invoke-static {v7, v6}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_9d
+    invoke-static {v5}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v4
+
+    invoke-interface {v4, v3}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    goto/16 :goto_129
+
+    :cond_a7
+    new-array v11, v6, [Ljava/lang/Object;
+
+    aput-object v10, v11, v4
+
+    aput-object v8, v11, v2
+
+    aput-object v9, v11, v5
+
+    new-instance v5, Ljava/util/HashSet;
+
+    invoke-direct {v5, v6}, Ljava/util/HashSet;-><init>(I)V
+
+    :goto_b4
+    if-ge v4, v6, :cond_ce
+
+    aget-object v8, v11, v4
+
+    invoke-static {v8}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v5, v8}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_c4
+
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_b4
+
+    :cond_c4
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    invoke-static {v7, v8}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_ce
+    invoke-static {v5}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v4
+
+    invoke-interface {v4, v3}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    goto :goto_129
+
+    :cond_d7
+    sget-object v8, Ll/ۨܿۢ;->ܿ:Ljava/util/Set;
+
+    invoke-interface {v8, v3}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_129
+
+    new-array v8, v6, [Ljava/lang/Object;
+
+    const-string v9, "address"
+
+    aput-object v9, v8, v4
+
+    const-string v9, "div"
+
+    aput-object v9, v8, v2
+
+    const-string v9, "p"
+
+    aput-object v9, v8, v5
+
+    new-instance v5, Ljava/util/HashSet;
+
+    invoke-direct {v5, v6}, Ljava/util/HashSet;-><init>(I)V
+
+    const/4 v9, 0x0
+
+    :goto_f3
+    if-ge v9, v6, :cond_10d
+
+    aget-object v10, v8, v9
+
+    invoke-static {v10}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v5, v10}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v11
+
+    if-eqz v11, :cond_103
+
+    add-int/lit8 v9, v9, 0x1
+
+    goto :goto_f3
+
+    :cond_103
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    invoke-static {v7, v10}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_10d
+    invoke-static {v5}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v5
+
+    invoke-interface {v5, v3}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_129
+
+    goto :goto_128
+
+    :cond_118
+    sget-object v5, Ll/ۨܿۢ;->᩵:Ljava/util/Set;
+
+    invoke-interface {v5, v3}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_128
+
+    const-string v5, "button"
+
+    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_129
+
+    :cond_128
+    :goto_128
+    const/4 v4, 0x1
+
+    :cond_129
+    :goto_129
+    if-eqz v4, :cond_12c
+
+    goto :goto_130
+
+    :cond_12c
+    add-int/lit8 v1, v1, -0x1
+
+    goto/16 :goto_8
+
+    :cond_130
+    :goto_130
+    return-void
+.end method
+
+.method private ۡ()V
+    .registers 3
+
+    :goto_0
+    invoke-virtual {p0}, Ll/ۨܿۢ;->֫()Ll/۫ܿۢ;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1e
+
+    invoke-virtual {p0}, Ll/ۨܿۢ;->֫()Ll/۫ܿۢ;
+
+    move-result-object v0
+
+    iget v1, v0, Ll/۫ܿۢ;->ۙ:I
+
+    if-eqz v1, :cond_1e
+
+    iget-boolean v1, v0, Ll/۫ܿۢ;->֨:Z
+
+    if-nez v1, :cond_1e
+
+    iget-boolean v0, v0, Ll/۫ܿۢ;->ۡ:Z
+
+    if-eqz v0, :cond_17
+
+    goto :goto_1e
+
+    :cond_17
+    iget-object v0, p0, Ll/ۨܿۢ;->֫:Ljava/util/ArrayList;
+
+    const/4 v1, 0x1
+
+    invoke-static {v0, v1}, Ll/ۤܰ۟;->֫(Ljava/util/ArrayList;I)V
+
+    goto :goto_0
+
+    :cond_1e
+    :goto_1e
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨()I
+    .registers 2
+
+    iget-object v0, p0, Ll/ۨܿۢ;->֫:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final ֫()Ll/۫ܿۢ;
+    .registers 3
+
+    iget-object v0, p0, Ll/ۨܿۢ;->֫:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_a
+
+    const/4 v0, 0x0
+
+    return-object v0
+
+    :cond_a
+    const/4 v1, 0x1
+
+    invoke-static {v0, v1}, Lcom/umeng/analytics/pro/j$$ExternalSyntheticOutline0;->m(Ljava/util/ArrayList;I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/۫ܿۢ;
+
+    return-object v0
+.end method
+
+.method public final ֫(Ljava/lang/String;)Ll/۫ܿۢ;
+    .registers 19
+
+    move-object/from16 v0, p0
+
+    move-object/from16 v1, p1
+
+    invoke-virtual/range {p0 .. p0}, Ll/ۨܿۢ;->֫()Ll/۫ܿۢ;
+
+    move-result-object v2
+
+    iget-object v3, v0, Ll/ۨܿۢ;->֫:Ljava/util/ArrayList;
+
+    const/4 v4, 0x1
+
+    if-eqz v2, :cond_47
+
+    iget v2, v2, Ll/۫ܿۢ;->ۙ:I
+
+    if-eqz v2, :cond_47
+
+    const-string v2, "p"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_44
+
+    const-string v2, "br"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_22
+
+    goto :goto_44
+
+    :cond_22
+    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
+
+    move-result v2
+
+    sub-int/2addr v2, v4
+
+    :goto_27
+    if-ltz v2, :cond_47
+
+    invoke-virtual {v3, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Ll/۫ܿۢ;
+
+    iget v6, v5, Ll/۫ܿۢ;->ۙ:I
+
+    if-nez v6, :cond_34
+
+    goto :goto_47
+
+    :cond_34
+    iget-object v5, v5, Ll/۫ܿۢ;->۟:Ljava/lang/String;
+
+    invoke-virtual {v5, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_41
+
+    invoke-direct {v0, v2}, Ll/ۨܿۢ;->֫(I)Ll/۫ܿۢ;
+
+    move-result-object v1
+
+    return-object v1
+
+    :cond_41
+    add-int/lit8 v2, v2, -0x1
+
+    goto :goto_27
+
+    :cond_44
+    :goto_44
+    invoke-direct/range {p0 .. p0}, Ll/ۨܿۢ;->ۡ()V
+
+    :cond_47
+    :goto_47
+    const-string v2, "table"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    const/4 v6, 0x0
+
+    if-nez v5, :cond_6b
+
+    const-string v5, "tr"
+
+    invoke-virtual {v1, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_6b
+
+    sget-object v5, Ll/ۨܿۢ;->ۡ:Ljava/util/Set;
+
+    invoke-interface {v5, v1}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_6b
+
+    sget-object v5, Ll/ۨܿۢ;->ܶ:Ljava/util/Set;
+
+    invoke-interface {v5, v1}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_69
+
+    goto :goto_6b
+
+    :cond_69
+    const/4 v5, 0x0
+
+    goto :goto_6c
+
+    :cond_6b
+    :goto_6b
+    const/4 v5, 0x1
+
+    :goto_6c
+    const/4 v7, 0x3
+
+    const/4 v8, 0x2
+
+    const-string v9, "template"
+
+    const-string v10, "duplicate element: "
+
+    if-nez v5, :cond_bf
+
+    sget-object v11, Ll/ۨܿۢ;->ۙ:Ljava/util/Set;
+
+    invoke-interface {v11, v1}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v11
+
+    if-nez v11, :cond_bf
+
+    const/4 v11, 0x5
+
+    new-array v12, v11, [Ljava/lang/Object;
+
+    const-string v13, "button"
+
+    aput-object v13, v12, v6
+
+    const-string v13, "applet"
+
+    aput-object v13, v12, v4
+
+    const-string v13, "object"
+
+    aput-object v13, v12, v8
+
+    const-string v13, "marquee"
+
+    aput-object v13, v12, v7
+
+    const/4 v13, 0x4
+
+    aput-object v9, v12, v13
+
+    new-instance v13, Ljava/util/HashSet;
+
+    invoke-direct {v13, v11}, Ljava/util/HashSet;-><init>(I)V
+
+    const/4 v14, 0x0
+
+    :goto_98
+    if-ge v14, v11, :cond_b2
+
+    aget-object v15, v12, v14
+
+    invoke-static {v15}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v13, v15}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v16
+
+    if-eqz v16, :cond_a8
+
+    add-int/lit8 v14, v14, 0x1
+
+    goto :goto_98
+
+    :cond_a8
+    new-instance v1, Ljava/lang/IllegalArgumentException;
+
+    invoke-static {v10, v15}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_b2
+    invoke-static {v13}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v11
+
+    invoke-interface {v11, v1}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v11
+
+    if-eqz v11, :cond_bd
+
+    goto :goto_bf
+
+    :cond_bd
+    const/4 v11, 0x0
+
+    goto :goto_c0
+
+    :cond_bf
+    :goto_bf
+    const/4 v11, 0x1
+
+    :goto_c0
+    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
+
+    move-result v12
+
+    sub-int/2addr v12, v4
+
+    :goto_c5
+    if-ltz v12, :cond_182
+
+    invoke-virtual {v3, v12}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v13
+
+    check-cast v13, Ll/۫ܿۢ;
+
+    iget v14, v13, Ll/۫ܿۢ;->ۙ:I
+
+    iget-object v15, v13, Ll/۫ܿۢ;->۟:Ljava/lang/String;
+
+    if-nez v14, :cond_de
+
+    invoke-virtual {v15, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v14
+
+    if-eqz v14, :cond_de
+
+    invoke-direct {v0, v12}, Ll/ۨܿۢ;->֫(I)Ll/۫ܿۢ;
+
+    move-result-object v1
+
+    return-object v1
+
+    :cond_de
+    iget v14, v13, Ll/۫ܿۢ;->ۙ:I
+
+    if-eqz v14, :cond_ec
+
+    iget-boolean v4, v13, Ll/۫ܿۢ;->֨:Z
+
+    if-nez v4, :cond_182
+
+    iget-boolean v4, v13, Ll/۫ܿۢ;->ۡ:Z
+
+    if-eqz v4, :cond_17b
+
+    goto/16 :goto_182
+
+    :cond_ec
+    if-eqz v11, :cond_172
+
+    if-eqz v5, :cond_129
+
+    new-array v13, v7, [Ljava/lang/Object;
+
+    const-string v14, "html"
+
+    aput-object v14, v13, v6
+
+    aput-object v2, v13, v4
+
+    aput-object v9, v13, v8
+
+    new-instance v4, Ljava/util/HashSet;
+
+    invoke-direct {v4, v7}, Ljava/util/HashSet;-><init>(I)V
+
+    const/4 v6, 0x0
+
+    const/4 v14, 0x1
+
+    :goto_101
+    const/16 v16, 0x0
+
+    if-ge v6, v7, :cond_11e
+
+    aget-object v7, v13, v6
+
+    invoke-static {v7}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v4, v7}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v16
+
+    if-eqz v16, :cond_114
+
+    add-int/lit8 v6, v6, 0x1
+
+    const/4 v7, 0x3
+
+    goto :goto_101
+
+    :cond_114
+    new-instance v1, Ljava/lang/IllegalArgumentException;
+
+    invoke-static {v10, v7}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_11e
+    invoke-static {v4}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v4
+
+    invoke-interface {v4, v15}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_135
+
+    goto :goto_182
+
+    :cond_129
+    const/4 v14, 0x1
+
+    const/16 v16, 0x0
+
+    sget-object v4, Ll/ۨܿۢ;->᩵:Ljava/util/Set;
+
+    invoke-interface {v4, v15}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_135
+
+    goto :goto_182
+
+    :cond_135
+    const-string v4, "li"
+
+    invoke-virtual {v1, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_17b
+
+    new-array v4, v8, [Ljava/lang/Object;
+
+    const-string v6, "ul"
+
+    aput-object v6, v4, v16
+
+    const-string v6, "ol"
+
+    aput-object v6, v4, v14
+
+    new-instance v6, Ljava/util/HashSet;
+
+    invoke-direct {v6, v8}, Ljava/util/HashSet;-><init>(I)V
+
+    const/4 v7, 0x0
+
+    :goto_14d
+    if-ge v7, v8, :cond_167
+
+    aget-object v13, v4, v7
+
+    invoke-static {v13}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v6, v13}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v14
+
+    if-eqz v14, :cond_15d
+
+    add-int/lit8 v7, v7, 0x1
+
+    goto :goto_14d
+
+    :cond_15d
+    new-instance v1, Ljava/lang/IllegalArgumentException;
+
+    invoke-static {v10, v13}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_167
+    invoke-static {v6}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v4
+
+    invoke-interface {v4, v15}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_17b
+
+    goto :goto_182
+
+    :cond_172
+    sget-object v4, Ll/ۨܿۢ;->ܿ:Ljava/util/Set;
+
+    invoke-interface {v4, v15}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_17b
+
+    goto :goto_182
+
+    :cond_17b
+    add-int/lit8 v12, v12, -0x1
+
+    const/4 v4, 0x1
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x3
+
+    goto/16 :goto_c5
+
+    :cond_182
+    :goto_182
+    const/4 v1, 0x0
+
+    return-object v1
+.end method
+
+.method public final ֫(Ljava/lang/String;Ljava/util/Map;ZLjava/lang/Object;)Ll/۫ܿۢ;
+    .registers 21
+
+    move-object/from16 v0, p0
+
+    move-object/from16 v10, p1
+
+    move-object/from16 v1, p2
+
+    invoke-virtual/range {p0 .. p0}, Ll/ۨܿۢ;->֫()Ll/۫ܿۢ;
+
+    move-result-object v2
+
+    const-string v3, "svg"
+
+    const-string v4, "annotation-xml"
+
+    const/4 v5, 0x2
+
+    const/4 v6, 0x0
+
+    if-eqz v2, :cond_3e
+
+    iget v7, v2, Ll/۫ܿۢ;->ۙ:I
+
+    if-eqz v7, :cond_3e
+
+    iget-boolean v8, v2, Ll/۫ܿۢ;->֨:Z
+
+    if-nez v8, :cond_3e
+
+    iget-boolean v8, v2, Ll/۫ܿۢ;->ۡ:Z
+
+    if-eqz v8, :cond_2e
+
+    const-string v8, "mglyph"
+
+    invoke-virtual {v10, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v8
+
+    if-nez v8, :cond_2e
+
+    const-string v8, "malignmark"
+
+    invoke-virtual {v10, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_3e
+
+    :cond_2e
+    if-ne v7, v5, :cond_3f
+
+    iget-object v2, v2, Ll/۫ܿۢ;->۟:Ljava/lang/String;
+
+    invoke-virtual {v2, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_3f
+
+    invoke-virtual {v10, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_3f
+
+    :cond_3e
+    const/4 v7, 0x0
+
+    :cond_3f
+    if-eqz v7, :cond_6d
+
+    sget-object v2, Ll/ۨܿۢ;->֨:Ljava/util/Set;
+
+    invoke-interface {v2, v10}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_69
+
+    const-string v2, "font"
+
+    invoke-virtual {v10, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_6d
+
+    const-string v2, "color"
+
+    invoke-interface {v1, v2}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_69
+
+    const-string v2, "face"
+
+    invoke-interface {v1, v2}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_69
+
+    const-string v2, "size"
+
+    invoke-interface {v1, v2}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_6d
+
+    :cond_69
+    invoke-direct/range {p0 .. p0}, Ll/ۨܿۢ;->ۡ()V
+
+    const/4 v7, 0x0
+
+    :cond_6d
+    const/4 v2, 0x4
+
+    const/4 v8, 0x3
+
+    const-string v9, "duplicate element: "
+
+    const/4 v11, 0x1
+
+    if-nez v7, :cond_1d2
+
+    sget-object v12, Ll/ۨܿۢ;->ۙ:Ljava/util/Set;
+
+    invoke-interface {v12, v10}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v12
+
+    if-eqz v12, :cond_a4
+
+    new-array v12, v11, [Ljava/lang/Object;
+
+    const-string v13, "p"
+
+    aput-object v13, v12, v6
+
+    new-instance v13, Ljava/util/HashSet;
+
+    invoke-direct {v13, v11}, Ljava/util/HashSet;-><init>(I)V
+
+    aget-object v12, v12, v6
+
+    invoke-static {v12}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v13, v12}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v14
+
+    if-eqz v14, :cond_9a
+
+    invoke-static {v13}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v12
+
+    invoke-direct {v0, v6, v12}, Ll/ۨܿۢ;->֫(ILjava/util/Set;)V
+
+    goto :goto_a4
+
+    :cond_9a
+    new-instance v1, Ljava/lang/IllegalArgumentException;
+
+    invoke-static {v9, v12}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_a4
+    :goto_a4
+    const-string v12, "li"
+
+    invoke-virtual {v10, v12}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v13
+
+    if-eqz v13, :cond_d3
+
+    new-array v2, v11, [Ljava/lang/Object;
+
+    aput-object v12, v2, v6
+
+    new-instance v12, Ljava/util/HashSet;
+
+    invoke-direct {v12, v11}, Ljava/util/HashSet;-><init>(I)V
+
+    aget-object v2, v2, v6
+
+    invoke-static {v2}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v12, v2}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_c9
+
+    invoke-static {v12}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v2
+
+    invoke-direct {v0, v11, v2}, Ll/ۨܿۢ;->֫(ILjava/util/Set;)V
+
+    goto/16 :goto_1bc
+
+    :cond_c9
+    new-instance v1, Ljava/lang/IllegalArgumentException;
+
+    invoke-static {v9, v2}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_d3
+    const-string v12, "dt"
+
+    invoke-virtual {v10, v12}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v13
+
+    const-string v14, "dd"
+
+    if-nez v13, :cond_18f
+
+    invoke-virtual {v10, v14}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v13
+
+    if-eqz v13, :cond_e5
+
+    goto/16 :goto_18f
+
+    :cond_e5
+    const-string v12, "tr"
+
+    invoke-virtual {v10, v12}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v13
+
+    if-eqz v13, :cond_114
+
+    new-array v2, v11, [Ljava/lang/Object;
+
+    aput-object v12, v2, v6
+
+    new-instance v12, Ljava/util/HashSet;
+
+    invoke-direct {v12, v11}, Ljava/util/HashSet;-><init>(I)V
+
+    aget-object v2, v2, v6
+
+    invoke-static {v2}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v12, v2}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_10a
+
+    invoke-static {v12}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v2
+
+    invoke-direct {v0, v5, v2}, Ll/ۨܿۢ;->֫(ILjava/util/Set;)V
+
+    goto/16 :goto_1bc
+
+    :cond_10a
+    new-instance v1, Ljava/lang/IllegalArgumentException;
+
+    invoke-static {v9, v2}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_114
+    sget-object v12, Ll/ۨܿۢ;->ۡ:Ljava/util/Set;
+
+    invoke-interface {v12, v10}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v13
+
+    if-eqz v13, :cond_121
+
+    invoke-direct {v0, v8, v12}, Ll/ۨܿۢ;->֫(ILjava/util/Set;)V
+
+    goto/16 :goto_1bc
+
+    :cond_121
+    sget-object v12, Ll/ۨܿۢ;->ܶ:Ljava/util/Set;
+
+    invoke-interface {v12, v10}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v13
+
+    if-eqz v13, :cond_12e
+
+    invoke-direct {v0, v5, v12}, Ll/ۨܿۢ;->֫(ILjava/util/Set;)V
+
+    goto/16 :goto_1bc
+
+    :cond_12e
+    const-string v12, "option"
+
+    invoke-virtual {v10, v12}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v13
+
+    const-string v14, "optgroup"
+
+    if-nez v13, :cond_13e
+
+    invoke-virtual {v10, v14}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v13
+
+    if-eqz v13, :cond_1bc
+
+    :cond_13e
+    new-array v13, v11, [Ljava/lang/Object;
+
+    aput-object v12, v13, v6
+
+    new-instance v12, Ljava/util/HashSet;
+
+    invoke-direct {v12, v11}, Ljava/util/HashSet;-><init>(I)V
+
+    aget-object v13, v13, v6
+
+    invoke-static {v13}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v12, v13}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v15
+
+    if-eqz v15, :cond_185
+
+    invoke-static {v12}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v12
+
+    invoke-direct {v0, v2, v12}, Ll/ۨܿۢ;->֫(ILjava/util/Set;)V
+
+    invoke-virtual {v10, v14}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v12
+
+    if-eqz v12, :cond_1bc
+
+    new-array v12, v11, [Ljava/lang/Object;
+
+    aput-object v14, v12, v6
+
+    new-instance v13, Ljava/util/HashSet;
+
+    invoke-direct {v13, v11}, Ljava/util/HashSet;-><init>(I)V
+
+    aget-object v6, v12, v6
+
+    invoke-static {v6}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v13, v6}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v12
+
+    if-eqz v12, :cond_17b
+
+    invoke-static {v13}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v6
+
+    invoke-direct {v0, v2, v6}, Ll/ۨܿۢ;->֫(ILjava/util/Set;)V
+
+    goto :goto_1bc
+
+    :cond_17b
+    new-instance v1, Ljava/lang/IllegalArgumentException;
+
+    invoke-static {v9, v6}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_185
+    new-instance v1, Ljava/lang/IllegalArgumentException;
+
+    invoke-static {v9, v13}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_18f
+    :goto_18f
+    new-array v2, v5, [Ljava/lang/Object;
+
+    aput-object v12, v2, v6
+
+    aput-object v14, v2, v11
+
+    new-instance v6, Ljava/util/HashSet;
+
+    invoke-direct {v6, v5}, Ljava/util/HashSet;-><init>(I)V
+
+    const/4 v12, 0x0
+
+    :goto_19b
+    if-ge v12, v5, :cond_1b5
+
+    aget-object v13, v2, v12
+
+    invoke-static {v13}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v6, v13}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v14
+
+    if-eqz v14, :cond_1ab
+
+    add-int/lit8 v12, v12, 0x1
+
+    goto :goto_19b
+
+    :cond_1ab
+    new-instance v1, Ljava/lang/IllegalArgumentException;
+
+    invoke-static {v9, v13}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_1b5
+    invoke-static {v6}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v2
+
+    invoke-direct {v0, v11, v2}, Ll/ۨܿۢ;->֫(ILjava/util/Set;)V
+
+    :cond_1bc
+    :goto_1bc
+    invoke-virtual {v10, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1c6
+
+    const/4 v2, 0x0
+
+    const/4 v7, 0x1
+
+    const/4 v12, 0x1
+
+    goto :goto_1d4
+
+    :cond_1c6
+    const-string v2, "math"
+
+    invoke-virtual {v10, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1d2
+
+    const/4 v2, 0x0
+
+    const/4 v7, 0x2
+
+    const/4 v12, 0x2
+
+    goto :goto_1d4
+
+    :cond_1d2
+    const/4 v2, 0x0
+
+    move v12, v7
+
+    :goto_1d4
+    invoke-virtual/range {p0 .. p0}, Ll/ۨܿۢ;->֫()Ll/۫ܿۢ;
+
+    move-result-object v7
+
+    if-ne v12, v11, :cond_214
+
+    new-array v3, v8, [Ljava/lang/Object;
+
+    const-string v6, "foreignobject"
+
+    aput-object v6, v3, v2
+
+    const-string v2, "desc"
+
+    aput-object v2, v3, v11
+
+    const-string v2, "title"
+
+    aput-object v2, v3, v5
+
+    new-instance v2, Ljava/util/HashSet;
+
+    invoke-direct {v2, v8}, Ljava/util/HashSet;-><init>(I)V
+
+    const/4 v6, 0x0
+
+    :goto_1ee
+    if-ge v6, v8, :cond_208
+
+    aget-object v11, v3, v6
+
+    invoke-static {v11}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v2, v11}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v13
+
+    if-eqz v13, :cond_1fe
+
+    add-int/lit8 v6, v6, 0x1
+
+    goto :goto_1ee
+
+    :cond_1fe
+    new-instance v1, Ljava/lang/IllegalArgumentException;
+
+    invoke-static {v9, v11}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_208
+    invoke-static {v2}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v2
+
+    invoke-interface {v2, v10}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_214
+
+    const/4 v2, 0x1
+
+    goto :goto_215
+
+    :cond_214
+    const/4 v2, 0x0
+
+    :goto_215
+    const/16 v3, 0x26
+
+    if-ne v12, v5, :cond_30b
+
+    invoke-virtual {v10, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_30b
+
+    const-string v2, "encoding"
+
+    const-string v4, ""
+
+    invoke-static {v1, v2, v4}, Ll/ۨܿ᩸;->getOrDefault(Ljava/util/Map;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/String;
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/String;->length()I
+
+    move-result v6
+
+    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(I)V
+
+    const/4 v6, 0x0
+
+    :goto_233
+    invoke-virtual {v2}, Ljava/lang/String;->length()I
+
+    move-result v11
+
+    if-ge v6, v11, :cond_2e7
+
+    and-int/lit16 v11, v6, 0x3ff
+
+    if-nez v11, :cond_240
+
+    invoke-static {}, Ll/ۧܿۢ;->۟()V
+
+    :cond_240
+    invoke-virtual {v2, v6}, Ljava/lang/String;->charAt(I)C
+
+    move-result v11
+
+    if-eq v11, v3, :cond_24b
+
+    invoke-virtual {v5, v11}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    goto/16 :goto_2e1
+
+    :cond_24b
+    const-string v11, "&sol;"
+
+    invoke-virtual {v2, v11, v6}, Ljava/lang/String;->startsWith(Ljava/lang/String;I)Z
+
+    move-result v11
+
+    if-eqz v11, :cond_25c
+
+    const/16 v11, 0x2f
+
+    invoke-virtual {v5, v11}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    add-int/lit8 v6, v6, 0x4
+
+    goto/16 :goto_2e1
+
+    :cond_25c
+    const-string v11, "&plus;"
+
+    invoke-virtual {v2, v11, v6}, Ljava/lang/String;->startsWith(Ljava/lang/String;I)Z
+
+    move-result v11
+
+    if-eqz v11, :cond_26d
+
+    const/16 v11, 0x2b
+
+    invoke-virtual {v5, v11}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    add-int/lit8 v6, v6, 0x5
+
+    goto/16 :goto_2e1
+
+    :cond_26d
+    const-string v11, "&#"
+
+    invoke-virtual {v2, v11, v6}, Ljava/lang/String;->startsWith(Ljava/lang/String;I)Z
+
+    move-result v11
+
+    if-nez v11, :cond_27a
+
+    const/4 v2, 0x0
+
+    const/4 v5, 0x3
+
+    :goto_277
+    const/4 v6, 0x1
+
+    goto/16 :goto_2f3
+
+    :cond_27a
+    add-int/lit8 v11, v6, 0x2
+
+    invoke-virtual {v2}, Ljava/lang/String;->length()I
+
+    move-result v14
+
+    if-ge v11, v14, :cond_298
+
+    invoke-virtual {v2, v11}, Ljava/lang/String;->charAt(I)C
+
+    move-result v14
+
+    const/4 v15, 0x3
+
+    const/16 v8, 0x78
+
+    if-eq v14, v8, :cond_293
+
+    invoke-virtual {v2, v11}, Ljava/lang/String;->charAt(I)C
+
+    move-result v8
+
+    const/16 v14, 0x58
+
+    if-ne v8, v14, :cond_299
+
+    :cond_293
+    add-int/lit8 v11, v6, 0x3
+
+    const/16 v6, 0x10
+
+    goto :goto_29b
+
+    :cond_298
+    const/4 v15, 0x3
+
+    :cond_299
+    const/16 v6, 0xa
+
+    :goto_29b
+    const/4 v8, 0x0
+
+    move v13, v11
+
+    :goto_29d
+    invoke-virtual {v2}, Ljava/lang/String;->length()I
+
+    move-result v14
+
+    if-ge v13, v14, :cond_2c6
+
+    and-int/lit16 v14, v13, 0x3ff
+
+    if-nez v14, :cond_2aa
+
+    invoke-static {}, Ll/ۧܿۢ;->۟()V
+
+    :cond_2aa
+    invoke-virtual {v2, v13}, Ljava/lang/String;->charAt(I)C
+
+    move-result v14
+
+    const/16 v3, 0x7f
+
+    if-gt v14, v3, :cond_2b7
+
+    invoke-static {v14, v6}, Ljava/lang/Character;->digit(CI)I
+
+    move-result v14
+
+    goto :goto_2b8
+
+    :cond_2b7
+    const/4 v14, -0x1
+
+    :goto_2b8
+    if-gez v14, :cond_2bb
+
+    goto :goto_2c6
+
+    :cond_2bb
+    mul-int v8, v8, v6
+
+    add-int/2addr v8, v14
+
+    if-le v8, v3, :cond_2c1
+
+    goto :goto_2c8
+
+    :cond_2c1
+    add-int/lit8 v13, v13, 0x1
+
+    const/16 v3, 0x26
+
+    goto :goto_29d
+
+    :cond_2c6
+    :goto_2c6
+    if-ne v13, v11, :cond_2cb
+
+    :goto_2c8
+    move v5, v15
+
+    const/4 v2, 0x0
+
+    goto :goto_277
+
+    :cond_2cb
+    int-to-char v3, v8
+
+    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/String;->length()I
+
+    move-result v3
+
+    if-ge v13, v3, :cond_2df
+
+    invoke-virtual {v2, v13}, Ljava/lang/String;->charAt(I)C
+
+    move-result v3
+
+    const/16 v6, 0x3b
+
+    if-ne v3, v6, :cond_2df
+
+    add-int/lit8 v13, v13, 0x1
+
+    :cond_2df
+    add-int/lit8 v6, v13, -0x1
+
+    :goto_2e1
+    add-int/lit8 v6, v6, 0x1
+
+    const/16 v3, 0x26
+
+    goto/16 :goto_233
+
+    :cond_2e7
+    const/4 v2, 0x0
+
+    const/4 v3, 0x3
+
+    const/4 v6, 0x1
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v4}, Ll/۬ܿۢ;->֫(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    const/4 v5, 0x3
+
+    :goto_2f3
+    const-string v3, "text/html"
+
+    invoke-virtual {v4, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_307
+
+    const-string v3, "application/xhtml+xml"
+
+    invoke-virtual {v4, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_304
+
+    goto :goto_307
+
+    :cond_304
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    goto :goto_309
+
+    :cond_307
+    :goto_307
+    const/4 v3, 0x1
+
+    const/4 v4, 0x1
+
+    :goto_309
+    const/4 v8, 0x4
+
+    goto :goto_311
+
+    :cond_30b
+    const/4 v8, 0x4
+
+    const/4 v3, 0x0
+
+    const/4 v5, 0x3
+
+    const/4 v6, 0x1
+
+    move v4, v2
+
+    const/4 v2, 0x0
+
+    :goto_311
+    if-eqz v7, :cond_317
+
+    iget-boolean v3, v7, Ll/۫ܿۢ;->ܶ:Z
+
+    if-nez v3, :cond_359
+
+    :cond_317
+    if-nez v12, :cond_359
+
+    sget-object v3, Ll/ۨܿۢ;->۟:Ljava/util/Set;
+
+    invoke-interface {v3, v10}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_359
+
+    const-string v3, "xml:space"
+
+    invoke-interface {v1, v3}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v3
+
+    const-string v11, "preserve"
+
+    invoke-virtual {v11, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_359
+
+    const-string v3, "style"
+
+    invoke-interface {v1, v3}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/String;
+
+    if-eqz v1, :cond_356
+
+    const/16 v3, 0x5c
+
+    invoke-virtual {v1, v3}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v3
+
+    if-gez v3, :cond_359
+
+    const/16 v3, 0x26
+
+    invoke-virtual {v1, v3}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v3
+
+    if-gez v3, :cond_359
+
+    invoke-static {v1}, Ll/۬ܿۢ;->֫(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v3, "white-space"
+
+    invoke-virtual {v1, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_356
+
+    goto :goto_359
+
+    :cond_356
+    const/4 v1, 0x0
+
+    const/4 v11, 0x0
+
+    goto :goto_35b
+
+    :cond_359
+    :goto_359
+    const/4 v1, 0x1
+
+    const/4 v11, 0x1
+
+    :goto_35b
+    new-instance v13, Ll/۫ܿۢ;
+
+    const/4 v1, 0x2
+
+    if-ne v12, v1, :cond_3a4
+
+    const/4 v3, 0x5
+
+    new-array v14, v3, [Ljava/lang/Object;
+
+    const-string v15, "mi"
+
+    aput-object v15, v14, v2
+
+    const-string v2, "mo"
+
+    aput-object v2, v14, v6
+
+    const-string v2, "mn"
+
+    aput-object v2, v14, v1
+
+    const-string v1, "ms"
+
+    aput-object v1, v14, v5
+
+    const-string v1, "mtext"
+
+    aput-object v1, v14, v8
+
+    new-instance v1, Ljava/util/HashSet;
+
+    invoke-direct {v1, v3}, Ljava/util/HashSet;-><init>(I)V
+
+    const/4 v2, 0x0
+
+    :goto_37d
+    if-ge v2, v3, :cond_397
+
+    aget-object v5, v14, v2
+
+    invoke-static {v5}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v1, v5}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_38d
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_37d
+
+    :cond_38d
+    new-instance v1, Ljava/lang/IllegalArgumentException;
+
+    invoke-static {v9, v5}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_397
+    invoke-static {v1}, Ll/֫ܿ᩸;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v1
+
+    invoke-interface {v1, v10}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_3a4
+
+    const/4 v1, 0x1
+
+    const/4 v5, 0x1
+
+    goto :goto_3a6
+
+    :cond_3a4
+    const/4 v1, 0x0
+
+    const/4 v5, 0x0
+
+    :goto_3a6
+    iget-object v14, v0, Ll/ۨܿۢ;->֫:Ljava/util/ArrayList;
+
+    invoke-virtual {v14}, Ljava/util/ArrayList;->size()I
+
+    move-result v8
+
+    move-object v1, v13
+
+    move-object/from16 v2, p1
+
+    move v3, v12
+
+    move v6, v11
+
+    move-object/from16 v9, p4
+
+    invoke-direct/range {v1 .. v9}, Ll/۫ܿۢ;-><init>(Ljava/lang/String;IZZZLl/۫ܿۢ;ILjava/lang/Object;)V
+
+    if-nez v12, :cond_3c1
+
+    sget-object v1, Ll/ۨܿۢ;->۫:Ljava/util/Set;
+
+    invoke-interface {v1, v10}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_3c3
+
+    goto :goto_3d7
+
+    :cond_3c1
+    if-nez p3, :cond_3d7
+
+    :cond_3c3
+    invoke-virtual {v14}, Ljava/util/ArrayList;->size()I
+
+    move-result v1
+
+    const/16 v2, 0x200
+
+    if-ge v1, v2, :cond_3cf
+
+    invoke-virtual {v14, v13}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    return-object v13
+
+    :cond_3cf
+    new-instance v1, Ljava/lang/IllegalArgumentException;
+
+    const-string v2, "Source nesting exceeds formatter limit"
+
+    invoke-direct {v1, v2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_3d7
+    :goto_3d7
+    return-object v13
+.end method

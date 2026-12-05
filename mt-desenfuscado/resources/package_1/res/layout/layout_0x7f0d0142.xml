@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<l.ۨ᩸ android:layout_width="fill_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginLeft="5.0dp"
+      android:layout_marginTop="5.0dp"
+      android:layout_marginRight="5.0dp"
+      android:foreground="?android:attr/selectableItemBackground"
+      app:attr_0x7f0400a8="4.0dp"
+      app:attr_0x7f0400a9="2.0dp"
+      app:attr_0x7f0400ac="false"
+      app:attr_0x7f0400ad="true" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <LinearLayout android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+    <ImageView android:id="@id/icon"
+               android:layout_width="50.0dp"
+               android:layout_height="50.0dp"
+               android:layout_margin="10.0dp" />
+    <LinearLayout android:orientation="vertical"
+                  android:paddingTop="5.0dp"
+                  android:paddingBottom="5.0dp"
+                  android:layout_width="0.0dp"
+                  android:layout_height="wrap_content"
+                  android:layout_weight="1.0">
+      <LinearLayout android:orientation="horizontal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+        <TextView android:textSize="18.0sp"
+                  android:id="@id/id_0x7f0a0484"
+                  android:layout_width="wrap_content"
+                  android:layout_height="wrap_content"
+                  android:layout_weight="1.0" />
+        <TextView android:textSize="13.0sp"
+                  android:textColor="?android:attr/textColorSecondary"
+                  android:id="@id/id_0x7f0a06c9"
+                  android:paddingLeft="5.0dp"
+                  android:layout_width="wrap_content"
+                  android:layout_height="wrap_content"
+                  android:paddingStart="5.0dp" />
+      </LinearLayout>
+      <TextView android:textSize="13.0sp"
+                android:textColor="?android:attr/textColorSecondary"
+                android:ellipsize="end"
+                android:id="@id/id_0x7f0a0146"
+                android:paddingTop="2.0dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxLines="3"
+                android:minLines="1" />
+    </LinearLayout>
+    <l.۠ܰ android:id="@id/id_0x7f0a0486"
+          android:padding="5.0dp"
+          android:layout_width="wrap_content"
+          android:layout_height="fill_parent" />
+  </LinearLayout>
+</l.ۨ᩸>

@@ -1,0 +1,49 @@
+.class public final Ll/ۚۡ֫;
+.super Ll/ۜۡ֫;
+.source "NB43"
+
+
+# instance fields
+.field public final synthetic ֫:Landroid/util/FloatProperty;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Landroid/util/FloatProperty;)V
+    .registers 3
+
+    iput-object p2, p0, Ll/ۚۡ֫;->֫:Landroid/util/FloatProperty;
+
+    invoke-direct {p0, p1}, Ll/ۜۡ֫;-><init>(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getValue(Ljava/lang/Object;)F
+    .registers 3
+
+    iget-object v0, p0, Ll/ۚۡ֫;->֫:Landroid/util/FloatProperty;
+
+    invoke-virtual {v0, p1}, Landroid/util/FloatProperty;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Float;
+
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final setValue(Ljava/lang/Object;F)V
+    .registers 4
+
+    iget-object v0, p0, Ll/ۚۡ֫;->֫:Landroid/util/FloatProperty;
+
+    invoke-virtual {v0, p1, p2}, Landroid/util/FloatProperty;->setValue(Ljava/lang/Object;F)V
+
+    return-void
+.end method

@@ -1,0 +1,323 @@
+.class public final Ll/ܺ᩶ۛ;
+.super Ljava/lang/Object;
+.source "43ZE"
+
+
+# instance fields
+.field public ֨:I
+
+.field public ֫:[B
+
+
+# direct methods
+.method public constructor <init>(I)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-array p1, p1, [B
+
+    iput-object p1, p0, Ll/ܺ᩶ۛ;->֫:[B
+
+    const/4 p1, 0x0
+
+    iput p1, p0, Ll/ܺ᩶ۛ;->֨:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨(I)V
+    .registers 5
+
+    iget-object v0, p0, Ll/ܺ᩶ۛ;->֫:[B
+
+    iget v1, p0, Ll/ܺ᩶ۛ;->֨:I
+
+    add-int/lit8 v1, v1, 0x1
+
+    invoke-static {v1, v0}, Ll/ᩴ۬ۜ;->֫(I[B)[B
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ܺ᩶ۛ;->֫:[B
+
+    iget v1, p0, Ll/ܺ᩶ۛ;->֨:I
+
+    shr-int/lit8 v2, p1, 0x8
+
+    and-int/lit16 v2, v2, 0xff
+
+    int-to-byte v2, v2
+
+    aput-byte v2, v0, v1
+
+    add-int/lit8 v2, v1, 0x1
+
+    and-int/lit16 p1, p1, 0xff
+
+    int-to-byte p1, p1
+
+    aput-byte p1, v0, v2
+
+    add-int/lit8 v1, v1, 0x2
+
+    iput v1, p0, Ll/ܺ᩶ۛ;->֨:I
+
+    return-void
+.end method
+
+.method public final ֫(I)V
+    .registers 5
+
+    iget-object v0, p0, Ll/ܺ᩶ۛ;->֫:[B
+
+    iget v1, p0, Ll/ܺ᩶ۛ;->֨:I
+
+    invoke-static {v1, v0}, Ll/ᩴ۬ۜ;->֫(I[B)[B
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ܺ᩶ۛ;->֫:[B
+
+    iget v1, p0, Ll/ܺ᩶ۛ;->֨:I
+
+    add-int/lit8 v2, v1, 0x1
+
+    iput v2, p0, Ll/ܺ᩶ۛ;->֨:I
+
+    int-to-byte p1, p1
+
+    aput-byte p1, v0, v1
+
+    return-void
+.end method
+
+.method public final ֫(II[B)V
+    .registers 6
+
+    iget-object v0, p0, Ll/ܺ᩶ۛ;->֫:[B
+
+    iget v1, p0, Ll/ܺ᩶ۛ;->֨:I
+
+    add-int/2addr v1, p2
+
+    invoke-static {v1, v0}, Ll/ᩴ۬ۜ;->֫(I[B)[B
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ܺ᩶ۛ;->֫:[B
+
+    iget v1, p0, Ll/ܺ᩶ۛ;->֨:I
+
+    invoke-static {p3, p1, v0, v1, p2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    iget p1, p0, Ll/ܺ᩶ۛ;->֨:I
+
+    add-int/2addr p1, p2
+
+    iput p1, p0, Ll/ܺ᩶ۛ;->֨:I
+
+    return-void
+.end method
+
+.method public final ֫(Ljava/io/InputStream;)V
+    .registers 6
+
+    :try_start_0
+    iget v0, p0, Ll/ܺ᩶ۛ;->֨:I
+
+    invoke-virtual {p1}, Ljava/io/InputStream;->available()I
+
+    move-result v1
+
+    iget-object v2, p0, Ll/ܺ᩶ۛ;->֫:[B
+
+    iget v3, p0, Ll/ܺ᩶ۛ;->֨:I
+
+    add-int/2addr v3, v1
+
+    invoke-static {v3, v2}, Ll/ᩴ۬ۜ;->֫(I[B)[B
+
+    move-result-object v2
+
+    iput-object v2, p0, Ll/ܺ᩶ۛ;->֫:[B
+
+    invoke-virtual {p1, v2, v0, v1}, Ljava/io/InputStream;->read([BII)I
+
+    move-result v1
+
+    :goto_15
+    const/4 v2, -0x1
+
+    if-eq v1, v2, :cond_28
+
+    add-int/2addr v0, v1
+
+    iget-object v1, p0, Ll/ܺ᩶ۛ;->֫:[B
+
+    invoke-static {v0, v1}, Ll/ᩴ۬ۜ;->֫(I[B)[B
+
+    move-result-object v1
+
+    iput-object v1, p0, Ll/ܺ᩶ۛ;->֫:[B
+
+    array-length v2, v1
+
+    sub-int/2addr v2, v0
+
+    invoke-virtual {p1, v1, v0, v2}, Ljava/io/InputStream;->read([BII)I
+
+    move-result v1
+    :try_end_27
+    .catchall {:try_start_0 .. :try_end_27} :catchall_2c
+
+    goto :goto_15
+
+    :cond_28
+    :try_start_28
+    invoke-virtual {p1}, Ljava/io/InputStream;->close()V
+    :try_end_2b
+    .catch Ljava/io/IOException; {:try_start_28 .. :try_end_2b} :catch_2b
+
+    :catch_2b
+    return-void
+
+    :catchall_2c
+    move-exception v0
+
+    :try_start_2d
+    invoke-virtual {p1}, Ljava/io/InputStream;->close()V
+    :try_end_30
+    .catch Ljava/io/IOException; {:try_start_2d .. :try_end_30} :catch_30
+
+    :catch_30
+    throw v0
+.end method
+
+.method public final ۙ(I)I
+    .registers 5
+
+    iget-object v0, p0, Ll/ܺ᩶ۛ;->֫:[B
+
+    aget-byte v1, v0, p1
+
+    and-int/lit16 v1, v1, 0xff
+
+    shl-int/lit8 v1, v1, 0x18
+
+    add-int/lit8 v2, p1, 0x1
+
+    aget-byte v2, v0, v2
+
+    and-int/lit16 v2, v2, 0xff
+
+    shl-int/lit8 v2, v2, 0x10
+
+    add-int/2addr v1, v2
+
+    add-int/lit8 v2, p1, 0x2
+
+    aget-byte v2, v0, v2
+
+    and-int/lit16 v2, v2, 0xff
+
+    shl-int/lit8 v2, v2, 0x8
+
+    add-int/2addr v1, v2
+
+    add-int/lit8 p1, p1, 0x3
+
+    aget-byte p1, v0, p1
+
+    and-int/lit16 p1, p1, 0xff
+
+    add-int/2addr v1, p1
+
+    return v1
+.end method
+
+.method public final ۟(I)C
+    .registers 4
+
+    iget-object v0, p0, Ll/ܺ᩶ۛ;->֫:[B
+
+    aget-byte v1, v0, p1
+
+    and-int/lit16 v1, v1, 0xff
+
+    shl-int/lit8 v1, v1, 0x8
+
+    add-int/lit8 p1, p1, 0x1
+
+    aget-byte p1, v0, p1
+
+    and-int/lit16 p1, p1, 0xff
+
+    add-int/2addr v1, p1
+
+    int-to-char p1, v1
+
+    return p1
+.end method
+
+.method public final ۡ(I)V
+    .registers 6
+
+    iget-object v0, p0, Ll/ܺ᩶ۛ;->֫:[B
+
+    iget v1, p0, Ll/ܺ᩶ۛ;->֨:I
+
+    add-int/lit8 v1, v1, 0x3
+
+    invoke-static {v1, v0}, Ll/ᩴ۬ۜ;->֫(I[B)[B
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ܺ᩶ۛ;->֫:[B
+
+    iget v1, p0, Ll/ܺ᩶ۛ;->֨:I
+
+    shr-int/lit8 v2, p1, 0x18
+
+    and-int/lit16 v2, v2, 0xff
+
+    int-to-byte v2, v2
+
+    aput-byte v2, v0, v1
+
+    add-int/lit8 v2, v1, 0x1
+
+    shr-int/lit8 v3, p1, 0x10
+
+    and-int/lit16 v3, v3, 0xff
+
+    int-to-byte v3, v3
+
+    aput-byte v3, v0, v2
+
+    add-int/lit8 v2, v1, 0x2
+
+    shr-int/lit8 v3, p1, 0x8
+
+    and-int/lit16 v3, v3, 0xff
+
+    int-to-byte v3, v3
+
+    aput-byte v3, v0, v2
+
+    add-int/lit8 v2, v1, 0x3
+
+    and-int/lit16 p1, p1, 0xff
+
+    int-to-byte p1, p1
+
+    aput-byte p1, v0, v2
+
+    add-int/lit8 v1, v1, 0x4
+
+    iput v1, p0, Ll/ܺ᩶ۛ;->֨:I
+
+    return-void
+.end method

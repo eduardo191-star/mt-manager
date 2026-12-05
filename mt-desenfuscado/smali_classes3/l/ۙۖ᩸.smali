@@ -1,0 +1,141 @@
+.class public Ll/ۙۖ᩸;
+.super Ll/ۙܰ᩸;
+.source "N673"
+
+
+# instance fields
+.field public final h:Ll/ܳ۬᩸;
+
+.field public final i:Ljava/util/function/LongFunction;
+
+.field public final j:Ljava/util/function/BinaryOperator;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۙۖ᩸;Ll/᩷ܿ᩸;)V
+    .registers 3
+
+    invoke-direct {p0, p1, p2}, Ll/ۙܰ᩸;-><init>(Ll/ۙܰ᩸;Ll/᩷ܿ᩸;)V
+
+    iget-object p2, p1, Ll/ۙۖ᩸;->h:Ll/ܳ۬᩸;
+
+    iput-object p2, p0, Ll/ۙۖ᩸;->h:Ll/ܳ۬᩸;
+
+    iget-object p2, p1, Ll/ۙۖ᩸;->i:Ljava/util/function/LongFunction;
+
+    iput-object p2, p0, Ll/ۙۖ᩸;->i:Ljava/util/function/LongFunction;
+
+    iget-object p1, p1, Ll/ۙۖ᩸;->j:Ljava/util/function/BinaryOperator;
+
+    iput-object p1, p0, Ll/ۙۖ᩸;->j:Ljava/util/function/BinaryOperator;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/ܳ۬᩸;Ll/᩷ܿ᩸;Ljava/util/function/LongFunction;Ljava/util/function/BinaryOperator;)V
+    .registers 5
+
+    invoke-direct {p0, p1, p2}, Ll/ۙܰ᩸;-><init>(Ll/ܳ۬᩸;Ll/᩷ܿ᩸;)V
+
+    iput-object p1, p0, Ll/ۙۖ᩸;->h:Ll/ܳ۬᩸;
+
+    iput-object p3, p0, Ll/ۙۖ᩸;->i:Ljava/util/function/LongFunction;
+
+    iput-object p4, p0, Ll/ۙۖ᩸;->j:Ljava/util/function/BinaryOperator;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic a()Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/ۙۖ᩸;->f()Ll/ܶ᩻᩸;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public c(Ll/᩷ܿ᩸;)Ll/ۙܰ᩸;
+    .registers 3
+
+    new-instance v0, Ll/ۙۖ᩸;
+
+    invoke-direct {v0, p0, p1}, Ll/ۙۖ᩸;-><init>(Ll/ۙۖ᩸;Ll/᩷ܿ᩸;)V
+
+    return-object v0
+.end method
+
+.method public final f()Ll/ܶ᩻᩸;
+    .registers 4
+
+    iget-object v0, p0, Ll/ۙۖ᩸;->i:Ljava/util/function/LongFunction;
+
+    iget-object v1, p0, Ll/ۙۖ᩸;->h:Ll/ܳ۬᩸;
+
+    iget-object v2, p0, Ll/ۙܰ᩸;->b:Ll/᩷ܿ᩸;
+
+    invoke-virtual {v1, v2}, Ll/ܳ۬᩸;->R(Ll/᩷ܿ᩸;)J
+
+    move-result-wide v1
+
+    invoke-interface {v0, v1, v2}, Ljava/util/function/LongFunction;->apply(J)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ۛ۬᩸;
+
+    iget-object v1, p0, Ll/ۙۖ᩸;->h:Ll/ܳ۬᩸;
+
+    iget-object v2, p0, Ll/ۙܰ᩸;->b:Ll/᩷ܿ᩸;
+
+    invoke-virtual {v1, v2, v0}, Ll/ܳ۬᩸;->f0(Ll/᩷ܿ᩸;Ll/᩵ۚ᩸;)Ll/᩵ۚ᩸;
+
+    invoke-interface {v0}, Ll/ۛ۬᩸;->build()Ll/ܶ᩻᩸;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final onCompletion(Ljava/util/concurrent/CountedCompleter;)V
+    .registers 5
+
+    iget-object v0, p0, Ll/ۙܰ᩸;->d:Ll/ۙܰ᩸;
+
+    if-nez v0, :cond_5
+
+    goto :goto_1d
+
+    :cond_5
+    iget-object v1, p0, Ll/ۙۖ᩸;->j:Ljava/util/function/BinaryOperator;
+
+    check-cast v0, Ll/ۙۖ᩸;
+
+    iget-object v0, v0, Ll/ۙܰ᩸;->f:Ljava/lang/Object;
+
+    check-cast v0, Ll/ܶ᩻᩸;
+
+    iget-object v2, p0, Ll/ۙܰ᩸;->e:Ll/ۙܰ᩸;
+
+    check-cast v2, Ll/ۙۖ᩸;
+
+    iget-object v2, v2, Ll/ۙܰ᩸;->f:Ljava/lang/Object;
+
+    check-cast v2, Ll/ܶ᩻᩸;
+
+    invoke-interface {v1, v0, v2}, Ljava/util/function/BinaryOperator;->apply(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/ܶ᩻᩸;
+
+    iput-object v0, p0, Ll/ۙܰ᩸;->f:Ljava/lang/Object;
+
+    :goto_1d
+    invoke-super {p0, p1}, Ll/ۙܰ᩸;->onCompletion(Ljava/util/concurrent/CountedCompleter;)V
+
+    return-void
+.end method

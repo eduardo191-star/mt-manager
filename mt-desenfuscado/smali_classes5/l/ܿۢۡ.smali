@@ -1,0 +1,153 @@
+.class public final Ll/ܿۢۡ;
+.super Ljava/lang/Object;
+.source "A63D"
+
+# interfaces
+.implements Ll/۟ۨۡ;
+
+
+# virtual methods
+.method public final ֫(Ll/ۙ۬ۡ;)V
+    .registers 11
+
+    new-instance v0, Ll/᩹۫ۡ;
+
+    invoke-direct {v0}, Ll/᩹۫ۡ;-><init>()V
+
+    :try_start_5
+    invoke-virtual {p1}, Ll/ۙ۬ۡ;->֨()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/᩹۫ۡ;
+
+    invoke-virtual {v1}, Ll/᩹۫ۡ;->ۨ()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ll/۟֡ۡ;
+
+    invoke-virtual {v1}, Ll/۟֡ۡ;->ۙ()I
+
+    move-result v2
+
+    int-to-long v2, v2
+
+    const-wide/16 v4, 0xff
+
+    and-long/2addr v2, v4
+
+    invoke-virtual {v1}, Ll/۟֡ۡ;->ۙ()I
+
+    move-result v6
+
+    int-to-long v6, v6
+
+    and-long/2addr v6, v4
+
+    const/16 v8, 0x8
+
+    shl-long/2addr v6, v8
+
+    or-long/2addr v2, v6
+
+    invoke-virtual {v1}, Ll/۟֡ۡ;->ۙ()I
+
+    move-result v6
+
+    int-to-long v6, v6
+
+    and-long/2addr v6, v4
+
+    const/16 v8, 0x10
+
+    shl-long/2addr v6, v8
+
+    or-long/2addr v2, v6
+
+    invoke-virtual {v1}, Ll/۟֡ۡ;->ۙ()I
+
+    move-result v6
+
+    int-to-long v6, v6
+
+    and-long/2addr v6, v4
+
+    const/16 v8, 0x18
+
+    shl-long/2addr v6, v8
+
+    or-long/2addr v2, v6
+
+    invoke-virtual {v1}, Ll/۟֡ۡ;->ۙ()I
+
+    move-result v6
+
+    int-to-long v6, v6
+
+    and-long/2addr v6, v4
+
+    const/16 v8, 0x20
+
+    shl-long/2addr v6, v8
+
+    or-long/2addr v2, v6
+
+    invoke-virtual {v1}, Ll/۟֡ۡ;->ۙ()I
+
+    move-result v6
+
+    int-to-long v6, v6
+
+    and-long/2addr v6, v4
+
+    const/16 v8, 0x28
+
+    shl-long/2addr v6, v8
+
+    or-long/2addr v2, v6
+
+    invoke-virtual {v1}, Ll/۟֡ۡ;->ۙ()I
+
+    move-result v6
+
+    int-to-long v6, v6
+
+    and-long/2addr v6, v4
+
+    const/16 v8, 0x30
+
+    shl-long/2addr v6, v8
+
+    or-long/2addr v2, v6
+
+    invoke-virtual {v1}, Ll/۟֡ۡ;->ۙ()I
+
+    move-result v1
+
+    int-to-long v6, v1
+
+    and-long/2addr v4, v6
+
+    const/16 v1, 0x38
+
+    shl-long/2addr v4, v1
+
+    or-long v1, v2, v4
+
+    invoke-virtual {v0, v1, v2}, Ll/᩹۫ۡ;->֫(J)V
+    :try_end_63
+    .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_63} :catch_64
+
+    goto :goto_69
+
+    :catch_64
+    const-wide/16 v1, 0x0
+
+    invoke-virtual {v0, v1, v2}, Ll/᩹۫ۡ;->֫(J)V
+
+    :goto_69
+    invoke-virtual {p1, v0}, Ll/ۙ۬ۡ;->֫(Ll/᩹۫ۡ;)V
+
+    return-void
+.end method

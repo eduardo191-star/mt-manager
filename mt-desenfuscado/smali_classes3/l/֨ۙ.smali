@@ -1,0 +1,270 @@
+.class public Ll/֨ۙ;
+.super Ljava/lang/Object;
+.source "43T5"
+
+# interfaces
+.implements Ll/ۚ֨֫;
+
+
+# instance fields
+.field public final ۗ:Ll/ܽ֨֫;
+
+.field public ܽ:Z
+
+.field public ᩴ:Landroid/graphics/drawable/Drawable;
+
+.field public ᩶:Ll/ۜܶ;
+
+.field public final ᩹:Ll/ᩳ۟;
+
+
+# direct methods
+.method public constructor <init>(Ll/֡᩶۫;Ll/ܽ֨֫;Ll/ܰ᩻;)V
+    .registers 5
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Ll/֨ۙ;->ܽ:Z
+
+    if-eqz p3, :cond_18
+
+    new-instance p1, Ll/֫ۙ;
+
+    invoke-direct {p1, p3}, Ll/֫ۙ;-><init>(Ll/ܰ᩻;)V
+
+    iput-object p1, p0, Ll/֨ۙ;->᩹:Ll/ᩳ۟;
+
+    new-instance p1, Ll/᩷۟;
+
+    invoke-direct {p1, p0}, Ll/᩷۟;-><init>(Ll/֨ۙ;)V
+
+    invoke-virtual {p3, p1}, Ll/ܰ᩻;->setNavigationOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    goto :goto_1e
+
+    :cond_18
+    invoke-interface {p1}, Ll/ܳ۟;->ܿ()Ll/ᩳ۟;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/֨ۙ;->᩹:Ll/ᩳ۟;
+
+    :goto_1e
+    iput-object p2, p0, Ll/֨ۙ;->ۗ:Ll/ܽ֨֫;
+
+    new-instance p1, Ll/ۜܶ;
+
+    iget-object p2, p0, Ll/֨ۙ;->᩹:Ll/ᩳ۟;
+
+    invoke-interface {p2}, Ll/ᩳ۟;->֫()Landroid/content/Context;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2}, Ll/ۜܶ;-><init>(Landroid/content/Context;)V
+
+    iput-object p1, p0, Ll/֨ۙ;->᩶:Ll/ۜܶ;
+
+    iget-object p1, p0, Ll/֨ۙ;->᩹:Ll/ᩳ۟;
+
+    invoke-interface {p1}, Ll/ᩳ۟;->ۡ()Landroid/graphics/drawable/Drawable;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/֨ۙ;->ᩴ:Landroid/graphics/drawable/Drawable;
+
+    return-void
+.end method
+
+.method private ֫(F)V
+    .registers 4
+
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    iget-object v1, p0, Ll/֨ۙ;->᩶:Ll/ۜܶ;
+
+    cmpl-float v0, p1, v0
+
+    if-nez v0, :cond_d
+
+    const/4 v0, 0x1
+
+    invoke-virtual {v1, v0}, Ll/ۜܶ;->֫(Z)V
+
+    goto :goto_16
+
+    :cond_d
+    const/4 v0, 0x0
+
+    cmpl-float v0, p1, v0
+
+    if-nez v0, :cond_16
+
+    const/4 v0, 0x0
+
+    invoke-virtual {v1, v0}, Ll/ۜܶ;->֫(Z)V
+
+    :cond_16
+    :goto_16
+    invoke-virtual {v1, p1}, Ll/ۜܶ;->֫(F)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onDrawerClosed(Landroid/view/View;)V
+    .registers 3
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1}, Ll/֨ۙ;->֫(F)V
+
+    const/4 p1, 0x0
+
+    iget-object v0, p0, Ll/֨ۙ;->᩹:Ll/ᩳ۟;
+
+    invoke-interface {v0, p1}, Ll/ᩳ۟;->֫(I)V
+
+    return-void
+.end method
+
+.method public onDrawerOpened(Landroid/view/View;)V
+    .registers 3
+
+    const/high16 p1, 0x3f800000    # 1.0f
+
+    invoke-direct {p0, p1}, Ll/֨ۙ;->֫(F)V
+
+    const/4 p1, 0x0
+
+    iget-object v0, p0, Ll/֨ۙ;->᩹:Ll/ᩳ۟;
+
+    invoke-interface {v0, p1}, Ll/ᩳ۟;->֫(I)V
+
+    return-void
+.end method
+
+.method public onDrawerSlide(Landroid/view/View;F)V
+    .registers 4
+
+    const/high16 p1, 0x3f800000    # 1.0f
+
+    const/4 v0, 0x0
+
+    invoke-static {v0, p2}, Ljava/lang/Math;->max(FF)F
+
+    move-result p2
+
+    invoke-static {p1, p2}, Ljava/lang/Math;->min(FF)F
+
+    move-result p1
+
+    invoke-direct {p0, p1}, Ll/֨ۙ;->֫(F)V
+
+    return-void
+.end method
+
+.method public final onDrawerStateChanged(I)V
+    .registers 2
+
+    return-void
+.end method
+
+.method public final ֨()V
+    .registers 4
+
+    iget-object v0, p0, Ll/֨ۙ;->ۗ:Ll/ܽ֨֫;
+
+    const v1, 0x800003
+
+    invoke-virtual {v0, v1}, Ll/ܽ֨֫;->۟(I)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_11
+
+    const/high16 v2, 0x3f800000    # 1.0f
+
+    invoke-direct {p0, v2}, Ll/֨ۙ;->֫(F)V
+
+    goto :goto_15
+
+    :cond_11
+    const/4 v2, 0x0
+
+    invoke-direct {p0, v2}, Ll/֨ۙ;->֫(F)V
+
+    :goto_15
+    invoke-virtual {v0, v1}, Ll/ܽ֨֫;->۟(I)Z
+
+    iget-boolean v0, p0, Ll/֨ۙ;->ܽ:Z
+
+    iget-object v1, p0, Ll/֨ۙ;->᩹:Ll/ᩳ۟;
+
+    if-nez v0, :cond_27
+
+    invoke-interface {v1}, Ll/ᩳ۟;->֨()Z
+
+    move-result v0
+
+    if-nez v0, :cond_27
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/֨ۙ;->ܽ:Z
+
+    :cond_27
+    iget-object v0, p0, Ll/֨ۙ;->᩶:Ll/ۜܶ;
+
+    const/4 v2, 0x0
+
+    invoke-interface {v1, v0, v2}, Ll/ᩳ۟;->֫(Landroid/graphics/drawable/Drawable;I)V
+
+    return-void
+.end method
+
+.method public final ֫()Ll/ۜܶ;
+    .registers 2
+
+    iget-object v0, p0, Ll/֨ۙ;->᩶:Ll/ۜܶ;
+
+    return-object v0
+.end method
+
+.method public final ۡ()V
+    .registers 5
+
+    iget-object v0, p0, Ll/֨ۙ;->ۗ:Ll/ܽ֨֫;
+
+    const v1, 0x800003
+
+    invoke-virtual {v0, v1}, Ll/ܽ֨֫;->ۡ(I)I
+
+    move-result v2
+
+    invoke-virtual {v0, v1}, Ll/ܽ֨֫;->ۙ(I)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_16
+
+    const/4 v3, 0x2
+
+    if-eq v2, v3, :cond_16
+
+    invoke-virtual {v0, v1}, Ll/ܽ֨֫;->֫(I)V
+
+    return-void
+
+    :cond_16
+    const/4 v3, 0x1
+
+    if-eq v2, v3, :cond_1c
+
+    invoke-virtual {v0, v1}, Ll/ܽ֨֫;->᩵(I)V
+
+    :cond_1c
+    return-void
+.end method

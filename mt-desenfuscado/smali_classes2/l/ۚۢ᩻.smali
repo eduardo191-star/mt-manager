@@ -1,0 +1,23 @@
+.class public abstract Ll/ۚۢ᩻;
+.super Ljava/lang/Object;
+.source "S8VI"
+
+
+# direct methods
+.method public static ֫()Ll/ۚۢ᩻;
+    .registers 1
+
+    new-instance v0, Ll/ᩴۢ᩻;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public abstract ֨(Ll/᩺ۢ᩻;)V
+.end method
+
+.method public abstract ֫(Ll/᩺ۢ᩻;)V
+.end method

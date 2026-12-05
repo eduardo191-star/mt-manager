@@ -1,0 +1,49 @@
+.class public Lcom/amazonaws/internal/config/InternalConfig$Factory;
+.super Ljava/lang/Object;
+.source "InternalConfig.java"
+
+
+# static fields
+.field public static final ֫:Lcom/amazonaws/internal/config/InternalConfig;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 3
+
+    :try_start_0
+    new-instance v0, Lcom/amazonaws/internal/config/InternalConfig;
+
+    invoke-direct {v0}, Lcom/amazonaws/internal/config/InternalConfig;-><init>()V
+    :try_end_5
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_5} :catch_11
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_5} :catch_8
+
+    sput-object v0, Lcom/amazonaws/internal/config/InternalConfig$Factory;->֫:Lcom/amazonaws/internal/config/InternalConfig;
+
+    return-void
+
+    :catch_8
+    move-exception v0
+
+    new-instance v1, Ljava/lang/IllegalStateException;
+
+    const-string v2, "Fatal: Failed to load the internal config for AWS Android SDK"
+
+    invoke-direct {v1, v2, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw v1
+
+    :catch_11
+    move-exception v0
+
+    throw v0
+.end method
+
+.method public static ֫()Lcom/amazonaws/internal/config/InternalConfig;
+    .registers 1
+
+    sget-object v0, Lcom/amazonaws/internal/config/InternalConfig$Factory;->֫:Lcom/amazonaws/internal/config/InternalConfig;
+
+    return-object v0
+.end method

@@ -1,0 +1,18 @@
+.class public final synthetic Ll/ۖ۬۟;
+.super Ljava/lang/Object;
+.source "MAK5"
+
+# interfaces
+.implements Ll/᩻ܺۚ;
+
+
+# virtual methods
+.method public final ֫(Ljava/lang/reflect/Method;[Ljava/lang/Object;)Ljava/lang/String;
+    .registers 3
+
+    invoke-static {}, Ll/᩺۬۟;->֨()Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+.end method

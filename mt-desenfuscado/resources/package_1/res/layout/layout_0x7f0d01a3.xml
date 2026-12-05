@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<TextView android:gravity="bottom|center|start"
+          android:id="@id/id_0x7f0a040c"
+          android:paddingBottom="@dimen/dimen_0x7f0702c6"
+          android:layout_width="fill_parent"
+          android:layout_height="wrap_content"
+          app:attr_0x7f04004b="id_0x7f0a06ae"
+          app:attr_0x7f0401fd="@dimen/dimen_0x7f0702ca"
+          app:attr_0x7f0402f6="@dimen/dimen_0x7f0702bb"
+          style="?attr/attr_0x7f040321" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

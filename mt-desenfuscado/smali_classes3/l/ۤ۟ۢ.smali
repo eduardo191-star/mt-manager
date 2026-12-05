@@ -1,0 +1,121 @@
+.class public final Ll/ۤ۟ۢ;
+.super Ljava/lang/Object;
+.source "D6O1"
+
+
+# direct methods
+.method public static ֫(Ll/᩷۬᩺;Ll/᩷۬᩺;)Z
+    .registers 8
+
+    if-eqz p0, :cond_62
+
+    if-nez p1, :cond_5
+
+    goto :goto_62
+
+    :cond_5
+    invoke-interface {p0}, Ll/᩷۬᩺;->getText()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-interface {p1}, Ll/᩷۬᩺;->getText()Ljava/lang/String;
+
+    move-result-object v1
+
+    new-instance v2, Ll/᩻۟ۢ;
+
+    new-instance v3, Ll/ۧܿۢ;
+
+    invoke-static {v0, v1}, Ll/᩹ܺ᩸;->֫(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-direct {v3, v4}, Ll/ۧܿۢ;-><init>(Ljava/lang/CharSequence;)V
+
+    invoke-direct {v2, v3}, Ll/᩻۟ۢ;-><init>(Ll/ۧܿۢ;)V
+
+    invoke-virtual {v2}, Ll/ܺ۬᩺;->ۨ()V
+
+    invoke-virtual {v2}, Ll/᩸۟ۢ;->nextToken()Ll/᩷۬᩺;
+
+    move-result-object v3
+
+    invoke-interface {v3}, Ll/᩷۬᩺;->getType()I
+
+    move-result v4
+
+    invoke-interface {p0}, Ll/᩷۬᩺;->getType()I
+
+    move-result p0
+
+    const/4 v5, 0x1
+
+    if-ne v4, p0, :cond_61
+
+    invoke-interface {v3}, Ll/᩷۬᩺;->ۙ()I
+
+    move-result p0
+
+    add-int/2addr p0, v5
+
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
+
+    move-result v3
+
+    if-eq p0, v3, :cond_39
+
+    goto :goto_61
+
+    :cond_39
+    invoke-virtual {v2}, Ll/᩸۟ۢ;->nextToken()Ll/᩷۬᩺;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ll/᩷۬᩺;->getType()I
+
+    move-result v2
+
+    invoke-interface {p1}, Ll/᩷۬᩺;->getType()I
+
+    move-result p1
+
+    if-ne v2, p1, :cond_61
+
+    invoke-interface {p0}, Ll/᩷۬᩺;->۟()I
+
+    move-result p1
+
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    if-ne p1, v2, :cond_61
+
+    invoke-interface {p0}, Ll/᩷۬᩺;->ۙ()I
+
+    move-result p0
+
+    add-int/2addr p0, v5
+
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
+
+    move-result p1
+
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    add-int/2addr v0, p1
+
+    if-eq p0, v0, :cond_62
+
+    :cond_61
+    :goto_61
+    return v5
+
+    :cond_62
+    :goto_62
+    const/4 p0, 0x0
+
+    return p0
+.end method

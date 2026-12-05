@@ -1,0 +1,111 @@
+.class public final Ll/ܶۢۖ;
+.super Ljava/lang/Object;
+.source "M6BR"
+
+# interfaces
+.implements Ll/ۜ᩹᩸;
+
+
+# instance fields
+.field public final ֨:Ll/ۙۢۖ;
+
+.field public final ֫:Ll/۟ۢۖ;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/Map;)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ll/ۙۢۖ;
+
+    invoke-direct {v0}, Ll/۬ᩴ᩸;-><init>()V
+
+    iput-object v0, p0, Ll/ܶۢۖ;->֨:Ll/ۙۢۖ;
+
+    new-instance v1, Ll/۟ۢۖ;
+
+    invoke-direct {v1, v0}, Ll/۟ۢۖ;-><init>(Ll/ۙۢۖ;)V
+
+    iput-object v1, p0, Ll/ܶۢۖ;->֫:Ll/۟ۢۖ;
+
+    invoke-virtual {v0, p1}, Ll/۬ᩴ᩸;->֫(Ljava/util/Map;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ljava/util/List;)Ll/ۛ᩹᩸;
+    .registers 3
+
+    iget-object v0, p0, Ll/ܶۢۖ;->֫:Ll/۟ۢۖ;
+
+    invoke-virtual {v0, p1}, Ll/۟ۢۖ;->֫(Ljava/util/List;)Ljava/util/List;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Ljava/util/List;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_f
+
+    sget-object p1, Ll/ۘۗ᩸;->᩹:Ll/ۘۗ᩸;
+
+    return-object p1
+
+    :cond_f
+    new-instance v0, Ll/ܿۢۖ;
+
+    invoke-direct {v0, p1}, Ll/ܿۢۖ;-><init>(Ljava/util/List;)V
+
+    return-object v0
+.end method
+
+.method public final ֫([B)Ll/ܿۢۖ;
+    .registers 4
+
+    const-string v0, "input.dex"
+
+    iget-object v1, p0, Ll/ܶۢۖ;->֫:Ll/۟ۢۖ;
+
+    invoke-virtual {v1, v0, p1}, Ll/۟ۢۖ;->֫(Ljava/lang/String;[B)Ljava/util/List;
+
+    move-result-object p1
+
+    new-instance v0, Ll/ܿۢۖ;
+
+    invoke-direct {v0, p1}, Ll/ܿۢۖ;-><init>(Ljava/util/List;)V
+
+    return-object v0
+.end method
+
+.method public final ֫()Ll/᩶ۨۡ;
+    .registers 3
+
+    new-instance v0, Ll/᩶ۨۡ;
+
+    const/4 v1, 0x4
+
+    invoke-direct {v0, v1}, Ll/᩶ۨۡ;-><init>(I)V
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/۠ܿۖ;)V
+    .registers 3
+
+    iget-object v0, p0, Ll/ܶۢۖ;->֨:Ll/ۙۢۖ;
+
+    invoke-virtual {p1, v0}, Ll/۠ܿۖ;->֫(Ll/ܶᩴ᩸;)V
+
+    new-instance v0, Ll/᩵ۢۖ;
+
+    invoke-direct {v0, p0}, Ll/᩵ۢۖ;-><init>(Ll/ܶۢۖ;)V
+
+    invoke-virtual {p1, v0}, Ll/۠ܿۖ;->֫(Ll/᩵ۢۖ;)V
+
+    return-void
+.end method

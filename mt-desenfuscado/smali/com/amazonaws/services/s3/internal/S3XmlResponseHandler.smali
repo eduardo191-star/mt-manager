@@ -1,0 +1,100 @@
+.class public Lcom/amazonaws/services/s3/internal/S3XmlResponseHandler;
+.super Lcom/amazonaws/services/s3/internal/AbstractS3ResponseHandler;
+.source "S3XmlResponseHandler.java"
+
+
+# static fields
+.field public static final ۙ:Lcom/amazonaws/logging/Log;
+
+
+# instance fields
+.field public ۟:Lcom/amazonaws/transform/Unmarshaller;
+
+.field public ۡ:Ljava/util/Map;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    const-string v0, "com.amazonaws.request"
+
+    invoke-static {v0}, Lcom/amazonaws/logging/LogFactory;->֫(Ljava/lang/String;)Lcom/amazonaws/logging/Log;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/amazonaws/services/s3/internal/S3XmlResponseHandler;->ۙ:Lcom/amazonaws/logging/Log;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/amazonaws/transform/Unmarshaller;)V
+    .registers 2
+
+    invoke-direct {p0}, Lcom/amazonaws/services/s3/internal/AbstractS3ResponseHandler;-><init>()V
+
+    iput-object p1, p0, Lcom/amazonaws/services/s3/internal/S3XmlResponseHandler;->۟:Lcom/amazonaws/transform/Unmarshaller;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨()Ljava/util/Map;
+    .registers 2
+
+    iget-object v0, p0, Lcom/amazonaws/services/s3/internal/S3XmlResponseHandler;->ۡ:Ljava/util/Map;
+
+    return-object v0
+.end method
+
+.method public ֫(Lcom/amazonaws/http/HttpResponse;)Lcom/amazonaws/AmazonWebServiceResponse;
+    .registers 6
+
+    invoke-static {p1}, Lcom/amazonaws/services/s3/internal/AbstractS3ResponseHandler;->֨(Lcom/amazonaws/http/HttpResponse;)Lcom/amazonaws/AmazonWebServiceResponse;
+
+    move-result-object v0
+
+    invoke-virtual {p1}, Lcom/amazonaws/http/HttpResponse;->֨()Ljava/util/Map;
+
+    move-result-object v1
+
+    iput-object v1, p0, Lcom/amazonaws/services/s3/internal/S3XmlResponseHandler;->ۡ:Ljava/util/Map;
+
+    iget-object v1, p0, Lcom/amazonaws/services/s3/internal/S3XmlResponseHandler;->۟:Lcom/amazonaws/transform/Unmarshaller;
+
+    if-eqz v1, :cond_25
+
+    const-string v2, "Beginning to parse service response XML"
+
+    sget-object v3, Lcom/amazonaws/services/s3/internal/S3XmlResponseHandler;->ۙ:Lcom/amazonaws/logging/Log;
+
+    invoke-interface {v3, v2}, Lcom/amazonaws/logging/Log;->ۙ(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Lcom/amazonaws/http/HttpResponse;->֫()Ljava/io/InputStream;
+
+    move-result-object p1
+
+    invoke-interface {v1, p1}, Lcom/amazonaws/transform/Unmarshaller;->֫(Ljava/io/InputStream;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    const-string v1, "Done parsing service response XML"
+
+    invoke-interface {v3, v1}, Lcom/amazonaws/logging/Log;->ۙ(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p1}, Lcom/amazonaws/AmazonWebServiceResponse;->֫(Ljava/lang/Object;)V
+
+    :cond_25
+    return-object v0
+.end method
+
+.method public bridge synthetic ֫(Lcom/amazonaws/http/HttpResponse;)Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0, p1}, Lcom/amazonaws/services/s3/internal/S3XmlResponseHandler;->֫(Lcom/amazonaws/http/HttpResponse;)Lcom/amazonaws/AmazonWebServiceResponse;
+
+    move-result-object p1
+
+    return-object p1
+.end method

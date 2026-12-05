@@ -1,0 +1,30 @@
+.class public final Ll/᩵۫᩸;
+.super Ljava/lang/Object;
+.source "N673"
+
+# interfaces
+.implements Ljava/util/function/Consumer;
+
+
+# instance fields
+.field public a:Ljava/lang/Object;
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/᩵۫᩸;->a:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final synthetic andThen(Ljava/util/function/Consumer;)Ljava/util/function/Consumer;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/᩺ۨ᩸;->$default$andThen(Ljava/util/function/Consumer;Ljava/util/function/Consumer;)Ljava/util/function/Consumer;
+
+    move-result-object p1
+
+    return-object p1
+.end method

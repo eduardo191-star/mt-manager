@@ -1,0 +1,131 @@
+.class public final Ll/ܺܶܿ;
+.super Ljava/lang/Object;
+.source "Z76C"
+
+
+# instance fields
+.field public ֨:Z
+
+.field public ֫:Ll/ᩴ֡ۡ;
+
+
+# virtual methods
+.method public final ֫()V
+    .registers 3
+
+    iget-object v0, p0, Ll/ܺܶܿ;->֫:Ll/ᩴ֡ۡ;
+
+    if-eqz v0, :cond_11
+
+    iget-boolean v1, p0, Ll/ܺܶܿ;->֨:Z
+
+    if-eqz v1, :cond_10
+
+    const/16 v1, 0xa
+
+    invoke-virtual {v0, v1}, Ll/ᩴ֡ۡ;->append(C)V
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Ll/ܺܶܿ;->֨:Z
+
+    :cond_10
+    return-void
+
+    :cond_11
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    const-string v1, "Output builder is not set"
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final ֫(C)V
+    .registers 4
+
+    iget-object v0, p0, Ll/ܺܶܿ;->֫:Ll/ᩴ֡ۡ;
+
+    if-eqz v0, :cond_21
+
+    iget-boolean v1, p0, Ll/ܺܶܿ;->֨:Z
+
+    if-eqz v1, :cond_13
+
+    const/16 v1, 0xa
+
+    invoke-virtual {v0, v1}, Ll/ᩴ֡ۡ;->append(C)V
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Ll/ܺܶܿ;->֨:Z
+
+    if-ne p1, v1, :cond_13
+
+    return-void
+
+    :cond_13
+    const/16 v0, 0xd
+
+    if-ne p1, v0, :cond_1b
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Ll/ܺܶܿ;->֨:Z
+
+    return-void
+
+    :cond_1b
+    iget-object v0, p0, Ll/ܺܶܿ;->֫:Ll/ᩴ֡ۡ;
+
+    invoke-virtual {v0, p1}, Ll/ᩴ֡ۡ;->append(C)V
+
+    return-void
+
+    :cond_21
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "Output builder is not set"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final ֫(Ljava/lang/CharSequence;II)V
+    .registers 5
+
+    if-nez p1, :cond_4
+
+    const-string p1, "null"
+
+    :cond_4
+    :goto_4
+    if-ge p2, p3, :cond_10
+
+    invoke-interface {p1, p2}, Ljava/lang/CharSequence;->charAt(I)C
+
+    move-result v0
+
+    invoke-virtual {p0, v0}, Ll/ܺܶܿ;->֫(C)V
+
+    add-int/lit8 p2, p2, 0x1
+
+    goto :goto_4
+
+    :cond_10
+    return-void
+.end method
+
+.method public final ֫(Ll/ᩴ֡ۡ;)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ܺܶܿ;->֫:Ll/ᩴ֡ۡ;
+
+    const/4 p1, 0x0
+
+    iput-boolean p1, p0, Ll/ܺܶܿ;->֨:Z
+
+    return-void
+.end method

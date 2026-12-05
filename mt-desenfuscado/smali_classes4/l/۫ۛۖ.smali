@@ -1,0 +1,152 @@
+.class public final Ll/۫ۛۖ;
+.super Ll/ۘۜۖ;
+.source "L9VN"
+
+
+# instance fields
+.field public ۙ֨:I
+
+
+# direct methods
+.method public constructor <init>(Ll/ܿۖۖ;I)V
+    .registers 5
+
+    const/16 v0, 0x32
+
+    const/4 v1, 0x3
+
+    invoke-direct {p0, p1, v0, v1}, Ll/ۘۜۖ;-><init>(Ll/ܿۖۖ;BB)V
+
+    iput p2, p0, Ll/۫ۛۖ;->ۙ֨:I
+
+    const/4 p1, 0x2
+
+    iput p1, p0, Ll/ۘۜۖ;->ۡ֨:I
+
+    const/4 p1, 0x0
+
+    iput p1, p0, Ll/ۘۜۖ;->֨֨:I
+
+    iput p1, p0, Ll/ۘۜۖ;->᩶֫:I
+
+    const/16 p1, 0x320
+
+    iput p1, p0, Ll/ۘۜۖ;->ᩴ֫:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .registers 5
+
+    new-instance v0, Ljava/lang/String;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "Trans2QueryFSInformation["
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-super {p0}, Ll/ۘۜۖ;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, ",informationLevel=0x"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v2, p0, Ll/۫ۛۖ;->ۙ֨:I
+
+    const/4 v3, 0x3
+
+    invoke-static {v2, v3}, Ll/ۚ᩶ۖ;->֫(II)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "]"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/lang/String;-><init>(Ljava/lang/String;)V
+
+    return-object v0
+.end method
+
+.method public final ۡ([B)I
+    .registers 5
+
+    const/4 v0, -0x1
+
+    iget v1, p0, Ll/۫ۛۖ;->ۙ֨:I
+
+    if-eq v1, v0, :cond_13
+
+    const/4 v0, 0x3
+
+    if-ne v1, v0, :cond_b
+
+    const/16 v0, 0x103
+
+    goto :goto_14
+
+    :cond_b
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "Unhandled information level"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_13
+    const/4 v0, 0x1
+
+    :goto_14
+    int-to-long v0, v0
+
+    const/4 v2, 0x0
+
+    invoke-static {v0, v1, v2, p1}, Ll/᩶᩹ۖ;->֫(JI[B)V
+
+    const/4 p1, 0x2
+
+    return p1
+.end method
+
+.method public final ۫(I[B)I
+    .registers 5
+
+    add-int/lit8 v0, p1, 0x1
+
+    invoke-virtual {p0}, Ll/ۘۜۖ;->ۢ֫()B
+
+    move-result v1
+
+    aput-byte v1, p2, p1
+
+    const/4 p1, 0x0
+
+    aput-byte p1, p2, v0
+
+    const/4 p1, 0x2
+
+    return p1
+.end method
+
+.method public final ܿ(I[B)I
+    .registers 3
+
+    const/4 p1, 0x0
+
+    return p1
+.end method

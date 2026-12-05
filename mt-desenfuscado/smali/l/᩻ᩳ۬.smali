@@ -1,0 +1,109 @@
+.class public Ll/᩻ᩳ۬;
+.super Ll/ۚᩳ۬;
+.source "TB7B"
+
+
+# instance fields
+.field public ֨:F
+
+.field public final synthetic ֫:Ll/ۛᩳ۬;
+
+.field public ۡ:F
+
+
+# direct methods
+.method public constructor <init>(Ll/ۛᩳ۬;FF)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/᩻ᩳ۬;->֫:Ll/ۛᩳ۬;
+
+    iput p2, p0, Ll/᩻ᩳ۬;->֨:F
+
+    iput p3, p0, Ll/᩻ᩳ۬;->ۡ:F
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public ֫(Ljava/lang/String;)V
+    .registers 7
+
+    iget-object v0, p0, Ll/᩻ᩳ۬;->֫:Ll/ۛᩳ۬;
+
+    invoke-static {v0}, Ll/ۛᩳ۬;->ۡ(Ll/ۛᩳ۬;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_3a
+
+    invoke-static {v0}, Ll/ۛᩳ۬;->֨(Ll/ۛᩳ۬;)Ll/ۖᩳ۬;
+
+    move-result-object v1
+
+    iget-boolean v1, v1, Ll/ۖᩳ۬;->֨:Z
+
+    if-eqz v1, :cond_21
+
+    invoke-static {v0}, Ll/ۛᩳ۬;->֫(Ll/ۛᩳ۬;)Landroid/graphics/Canvas;
+
+    move-result-object v1
+
+    iget v2, p0, Ll/᩻ᩳ۬;->֨:F
+
+    iget v3, p0, Ll/᩻ᩳ۬;->ۡ:F
+
+    invoke-static {v0}, Ll/ۛᩳ۬;->֨(Ll/ۛᩳ۬;)Ll/ۖᩳ۬;
+
+    move-result-object v4
+
+    iget-object v4, v4, Ll/ۖᩳ۬;->֫:Landroid/graphics/Paint;
+
+    invoke-virtual {v1, p1, v2, v3, v4}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    :cond_21
+    invoke-static {v0}, Ll/ۛᩳ۬;->֨(Ll/ۛᩳ۬;)Ll/ۖᩳ۬;
+
+    move-result-object v1
+
+    iget-boolean v1, v1, Ll/ۖᩳ۬;->ۡ:Z
+
+    if-eqz v1, :cond_3a
+
+    invoke-static {v0}, Ll/ۛᩳ۬;->֫(Ll/ۛᩳ۬;)Landroid/graphics/Canvas;
+
+    move-result-object v1
+
+    iget v2, p0, Ll/᩻ᩳ۬;->֨:F
+
+    iget v3, p0, Ll/᩻ᩳ۬;->ۡ:F
+
+    invoke-static {v0}, Ll/ۛᩳ۬;->֨(Ll/ۛᩳ۬;)Ll/ۖᩳ۬;
+
+    move-result-object v4
+
+    iget-object v4, v4, Ll/ۖᩳ۬;->ۙ:Landroid/graphics/Paint;
+
+    invoke-virtual {v1, p1, v2, v3, v4}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    :cond_3a
+    iget v1, p0, Ll/᩻ᩳ۬;->֨:F
+
+    invoke-static {v0}, Ll/ۛᩳ۬;->֨(Ll/ۛᩳ۬;)Ll/ۖᩳ۬;
+
+    move-result-object v0
+
+    iget-object v0, v0, Ll/ۖᩳ۬;->֫:Landroid/graphics/Paint;
+
+    invoke-virtual {v0, p1}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    move-result p1
+
+    add-float/2addr p1, v1
+
+    iput p1, p0, Ll/᩻ᩳ۬;->֨:F
+
+    return-void
+.end method

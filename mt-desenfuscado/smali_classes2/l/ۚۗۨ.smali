@@ -1,0 +1,43 @@
+.class public final Ll/ۚۗۨ;
+.super Ljava/lang/Object;
+.source "U9SC"
+
+
+# instance fields
+.field public final ֨:Ljava/lang/CharSequence;
+
+.field public final ֫:Ljava/lang/CharSequence;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/String;II)V
+    .registers 6
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {p3, p1, p4}, Ll/ۜۗۨ;->֫(Ljava/lang/String;Ljava/lang/CharSequence;I)Ljava/lang/CharSequence;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ۚۗۨ;->֨:Ljava/lang/CharSequence;
+
+    invoke-static {p3, p2, p5}, Ll/ۜۗۨ;->֫(Ljava/lang/String;Ljava/lang/CharSequence;I)Ljava/lang/CharSequence;
+
+    move-result-object p1
+
+    iput-object p1, p0, Ll/ۚۗۨ;->֫:Ljava/lang/CharSequence;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۚۗۨ;->֨:Ljava/lang/CharSequence;
+
+    iput-object p2, p0, Ll/ۚۗۨ;->֫:Ljava/lang/CharSequence;
+
+    return-void
+.end method

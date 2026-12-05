@@ -1,0 +1,168 @@
+.class public final synthetic Ll/᩻ۖ᩵;
+.super Ljava/lang/Object;
+.source "969A"
+
+# interfaces
+.implements Ljava/util/function/Function;
+
+
+# instance fields
+.field public final synthetic ᩹:I
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .registers 2
+
+    iput p1, p0, Ll/᩻ۖ᩵;->᩹:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public synthetic andThen(Ljava/util/function/Function;)Ljava/util/function/Function;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۜۨ᩸;->$default$andThen(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/function/Function;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 4
+
+    iget v0, p0, Ll/᩻ۖ᩵;->᩹:I
+
+    packed-switch v0, :pswitch_data_58
+
+    check-cast p1, Ll/ۨۢۜ;
+
+    invoke-virtual {p1}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+
+    :pswitch_c
+    check-cast p1, Ljava/lang/Integer;
+
+    const/4 v0, 0x1
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    const/4 v1, 0x0
+
+    aput-object p1, v0, v1
+
+    const-string p1, "??? Invalid constant_pool reference #%d"
+
+    invoke-static {p1, v0}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+
+    :pswitch_1b
+    check-cast p1, Ljava/util/Map$Entry;
+
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/CharSequence;
+
+    return-object p1
+
+    :pswitch_24
+    check-cast p1, Lcom/google/android/material/color/utilities/DynamicScheme;
+
+    invoke-static {p1}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->$r8$lambda$XsSkJqmaRHXWUEA8u0xI8M1e6-A(Lcom/google/android/material/color/utilities/DynamicScheme;)Ljava/lang/Double;
+
+    move-result-object p1
+
+    return-object p1
+
+    :pswitch_2b
+    check-cast p1, Lcom/google/android/material/color/utilities/DynamicScheme;
+
+    invoke-static {p1}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->$r8$lambda$MgBD7oJBcx6upN6eRuMJj5xwXv8(Lcom/google/android/material/color/utilities/DynamicScheme;)Ljava/lang/Double;
+
+    move-result-object p1
+
+    return-object p1
+
+    :pswitch_32
+    check-cast p1, Lcom/google/android/material/color/utilities/DynamicScheme;
+
+    invoke-static {p1}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->$r8$lambda$UYTtgMKDlM81iLvDgzjUYqkWlBo(Lcom/google/android/material/color/utilities/DynamicScheme;)Ljava/lang/Double;
+
+    move-result-object p1
+
+    return-object p1
+
+    :pswitch_39
+    check-cast p1, Ll/ۤ᩸᩵;
+
+    check-cast p1, Ll/ۤᩳܶ;
+
+    return-object p1
+
+    :pswitch_3e
+    check-cast p1, Ljava/lang/String;
+
+    new-instance p1, Ll/᩵۟ܶ;
+
+    invoke-direct {p1}, Ll/᩵۟ܶ;-><init>()V
+
+    return-object p1
+
+    :pswitch_46
+    check-cast p1, Ll/ۤ᩷᩺;
+
+    invoke-virtual {p1}, Ll/ۤ᩷᩺;->֫()Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+
+    :pswitch_4d
+    check-cast p1, Ll/ۗۚ᩵;
+
+    invoke-virtual {p1}, Ll/ۗۚ᩵;->֨()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+
+    :pswitch_data_58
+    .packed-switch 0x0
+        :pswitch_4d
+        :pswitch_46
+        :pswitch_3e
+        :pswitch_39
+        :pswitch_32
+        :pswitch_2b
+        :pswitch_24
+        :pswitch_1b
+        :pswitch_c
+    .end packed-switch
+.end method
+
+.method public synthetic compose(Ljava/util/function/Function;)Ljava/util/function/Function;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۜۨ᩸;->$default$compose(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/function/Function;
+
+    move-result-object p1
+
+    return-object p1
+.end method

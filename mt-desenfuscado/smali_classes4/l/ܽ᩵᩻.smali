@@ -1,0 +1,357 @@
+.class public final Ll/ܽ᩵᩻;
+.super Ljava/lang/Object;
+.source "Q917"
+
+# interfaces
+.implements Landroid/text/style/LeadingMarginSpan;
+
+
+# instance fields
+.field public final ۗ:Ll/ۡ᩵᩻;
+
+.field public final ܽ:Ll/᩵᩵᩻;
+
+.field public final ᩴ:Ljava/lang/String;
+
+.field public final ᩶:Landroid/graphics/Paint;
+
+.field public ᩹:I
+
+
+# direct methods
+.method public constructor <init>(Ll/᩵᩵᩻;Ljava/lang/String;Ll/ۡ᩵᩻;)V
+    .registers 5
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {}, Ll/᩶᩵᩻;->֫()Landroid/graphics/Paint;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ll/ܽ᩵᩻;->᩶:Landroid/graphics/Paint;
+
+    iput-object p1, p0, Ll/ܽ᩵᩻;->ܽ:Ll/᩵᩵᩻;
+
+    iput-object p2, p0, Ll/ܽ᩵᩻;->ᩴ:Ljava/lang/String;
+
+    iput-object p3, p0, Ll/ܽ᩵᩻;->ۗ:Ll/ۡ᩵᩻;
+
+    return-void
+.end method
+
+.method public static ֫(Landroid/widget/TextView;Landroid/text/SpannableStringBuilder;)V
+    .registers 9
+
+    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
+
+    move-result v0
+
+    const-class v1, Ll/ܽ᩵᩻;
+
+    const/4 v2, 0x0
+
+    invoke-interface {p1, v2, v0, v1}, Landroid/text/Spanned;->getSpans(IILjava/lang/Class;)[Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, [Ll/ܽ᩵᩻;
+
+    if-eqz p1, :cond_46
+
+    invoke-virtual {p0}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
+
+    move-result-object p0
+
+    const-string v0, "8"
+
+    invoke-virtual {p0, v0}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    move-result v0
+
+    const-string v1, "."
+
+    invoke-virtual {p0, v1}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    move-result v1
+
+    const-string v3, " "
+
+    invoke-virtual {p0, v3}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    move-result p0
+
+    array-length v3, p1
+
+    :goto_26
+    if-ge v2, v3, :cond_46
+
+    aget-object v4, p1, v2
+
+    iget-object v5, v4, Ll/ܽ᩵᩻;->ۗ:Ll/ۡ᩵᩻;
+
+    invoke-interface {v5}, Ll/ۡ᩵᩻;->֫()I
+
+    move-result v5
+
+    invoke-static {v5}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Ljava/lang/String;->length()I
+
+    move-result v5
+
+    int-to-float v5, v5
+
+    mul-float v5, v5, v0
+
+    add-float/2addr v5, v1
+
+    add-float/2addr v5, p0
+
+    const/high16 v6, 0x3f000000    # 0.5f
+
+    add-float/2addr v5, v6
+
+    float-to-int v5, v5
+
+    iput v5, v4, Ll/ܽ᩵᩻;->᩹:I
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_26
+
+    :cond_46
+    return-void
+.end method
+
+
+# virtual methods
+.method public final drawLeadingMargin(Landroid/graphics/Canvas;Landroid/graphics/Paint;IIIIILjava/lang/CharSequence;IIZLandroid/text/Layout;)V
+    .registers 32
+
+    move-object/from16 v0, p0
+
+    move/from16 v1, p6
+
+    move-object/from16 v2, p8
+
+    if-eqz p11, :cond_b2
+
+    instance-of v3, v2, Landroid/text/Spanned;
+
+    if-eqz v3, :cond_b2
+
+    check-cast v2, Landroid/text/Spanned;
+
+    invoke-interface {v2, v0}, Landroid/text/Spanned;->getSpanStart(Ljava/lang/Object;)I
+
+    move-result v2
+
+    move/from16 v3, p9
+
+    if-ne v2, v3, :cond_b2
+
+    iget-object v2, v0, Ll/ܽ᩵᩻;->᩶:Landroid/graphics/Paint;
+
+    move-object/from16 v3, p2
+
+    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->set(Landroid/graphics/Paint;)V
+
+    iget-object v3, v0, Ll/ܽ᩵᩻;->ܽ:Ll/᩵᩵᩻;
+
+    invoke-virtual {v3, v2}, Ll/᩵᩵᩻;->ۡ(Landroid/graphics/Paint;)V
+
+    const-string v4, "8"
+
+    invoke-virtual {v2, v4}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    move-result v10
+
+    const-string v11, "."
+
+    invoke-virtual {v2, v11}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    move-result v12
+
+    const-string v4, " "
+
+    invoke-virtual {v2, v4}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    move-result v4
+
+    iget-object v5, v0, Ll/ܽ᩵᩻;->ᩴ:Ljava/lang/String;
+
+    invoke-virtual {v5}, Ljava/lang/String;->length()I
+
+    move-result v6
+
+    int-to-float v6, v6
+
+    mul-float v6, v6, v10
+
+    add-float/2addr v6, v12
+
+    add-float/2addr v6, v4
+
+    const/high16 v7, 0x3f000000    # 0.5f
+
+    add-float/2addr v6, v7
+
+    float-to-int v6, v6
+
+    iget-object v8, v0, Ll/ܽ᩵᩻;->ۗ:Ll/ۡ᩵᩻;
+
+    invoke-interface {v8}, Ll/ۡ᩵᩻;->֫()I
+
+    move-result v8
+
+    invoke-static {v8}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-virtual {v8}, Ljava/lang/String;->length()I
+
+    move-result v8
+
+    int-to-float v8, v8
+
+    mul-float v8, v8, v10
+
+    add-float/2addr v8, v12
+
+    add-float/2addr v8, v4
+
+    add-float/2addr v8, v7
+
+    float-to-int v4, v8
+
+    invoke-virtual {v3}, Ll/᩵᩵᩻;->֫()I
+
+    move-result v3
+
+    const/4 v7, 0x0
+
+    if-le v4, v3, :cond_62
+
+    iput v4, v0, Ll/ܽ᩵᩻;->᩹:I
+
+    goto :goto_65
+
+    :cond_62
+    iput v7, v0, Ll/ܽ᩵᩻;->᩹:I
+
+    move v4, v3
+
+    :goto_65
+    if-lez p4, :cond_6d
+
+    mul-int v4, v4, p4
+
+    add-int v4, v4, p3
+
+    sub-int/2addr v4, v6
+
+    goto :goto_73
+
+    :cond_6d
+    mul-int v3, v4, p4
+
+    add-int v3, v3, p3
+
+    sub-int/2addr v4, v6
+
+    add-int/2addr v4, v3
+
+    :goto_73
+    int-to-float v3, v4
+
+    invoke-virtual {v2}, Landroid/graphics/Paint;->getTextAlign()Landroid/graphics/Paint$Align;
+
+    move-result-object v13
+
+    sget-object v4, Landroid/graphics/Paint$Align;->CENTER:Landroid/graphics/Paint$Align;
+
+    invoke-virtual {v2, v4}, Landroid/graphics/Paint;->setTextAlign(Landroid/graphics/Paint$Align;)V
+
+    const/high16 v14, 0x40000000    # 2.0f
+
+    div-float v15, v10, v14
+
+    add-float/2addr v3, v15
+
+    invoke-virtual {v5}, Ljava/lang/String;->length()I
+
+    move-result v9
+
+    const/4 v4, 0x0
+
+    move/from16 v16, v3
+
+    const/4 v5, 0x0
+
+    :goto_8a
+    if-ge v5, v9, :cond_a4
+
+    add-int/lit8 v17, v5, 0x1
+
+    int-to-float v8, v1
+
+    iget-object v4, v0, Ll/ܽ᩵᩻;->ᩴ:Ljava/lang/String;
+
+    move-object/from16 v3, p1
+
+    move/from16 v6, v17
+
+    move/from16 v7, v16
+
+    move/from16 v18, v9
+
+    move-object v9, v2
+
+    invoke-virtual/range {v3 .. v9}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;IIFFLandroid/graphics/Paint;)V
+
+    add-float v16, v16, v10
+
+    move/from16 v5, v17
+
+    move/from16 v9, v18
+
+    goto :goto_8a
+
+    :cond_a4
+    sub-float v16, v16, v15
+
+    div-float/2addr v12, v14
+
+    add-float v12, v12, v16
+
+    int-to-float v1, v1
+
+    move-object/from16 v3, p1
+
+    invoke-virtual {v3, v11, v12, v1, v2}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    invoke-virtual {v2, v13}, Landroid/graphics/Paint;->setTextAlign(Landroid/graphics/Paint$Align;)V
+
+    :cond_b2
+    return-void
+.end method
+
+.method public final getLeadingMargin(Z)I
+    .registers 3
+
+    iget p1, p0, Ll/ܽ᩵᩻;->᩹:I
+
+    iget-object v0, p0, Ll/ܽ᩵᩻;->ܽ:Ll/᩵᩵᩻;
+
+    invoke-virtual {v0}, Ll/᩵᩵᩻;->֫()I
+
+    move-result v0
+
+    invoke-static {p1, v0}, Ljava/lang/Math;->max(II)I
+
+    move-result p1
+
+    return p1
+.end method

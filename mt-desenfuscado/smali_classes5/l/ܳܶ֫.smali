@@ -1,0 +1,131 @@
+.class public final Ll/ܳܶ֫;
+.super Ljava/lang/Object;
+.source "O5NM"
+
+# interfaces
+.implements Ll/ۢ۟;
+
+
+# instance fields
+.field public final synthetic ֫:Ll/᩸ܿ֫;
+
+
+# direct methods
+.method public constructor <init>(Ll/᩸ܿ֫;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܳܶ֫;->֫:Ll/᩸ܿ֫;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ljava/lang/Object;)V
+    .registers 6
+
+    check-cast p1, Ljava/util/Map;
+
+    invoke-interface {p1}, Ljava/util/Map;->keySet()Ljava/util/Set;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    new-array v1, v1, [Ljava/lang/String;
+
+    invoke-interface {v0, v1}, Ljava/util/Set;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [Ljava/lang/String;
+
+    new-instance v1, Ljava/util/ArrayList;
+
+    invoke-interface {p1}, Ljava/util/Map;->values()Ljava/util/Collection;
+
+    move-result-object p1
+
+    invoke-direct {v1, p1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
+
+    move-result p1
+
+    new-array p1, p1, [I
+
+    const/4 v2, 0x0
+
+    :goto_1f
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
+
+    move-result v3
+
+    if-ge v2, v3, :cond_39
+
+    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ljava/lang/Boolean;
+
+    invoke-virtual {v3}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_33
+
+    const/4 v3, 0x0
+
+    goto :goto_34
+
+    :cond_33
+    const/4 v3, -0x1
+
+    :goto_34
+    aput v3, p1, v2
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_1f
+
+    :cond_39
+    iget-object v1, p0, Ll/ܳܶ֫;->֫:Ll/᩸ܿ֫;
+
+    iget-object v2, v1, Ll/᩸ܿ֫;->᩸:Ljava/util/ArrayDeque;
+
+    invoke-virtual {v2}, Ljava/util/ArrayDeque;->pollFirst()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ll/۬ܿ֫;
+
+    if-nez v2, :cond_46
+
+    goto :goto_54
+
+    :cond_46
+    iget-object v3, v2, Ll/۬ܿ֫;->ۗ:Ljava/lang/String;
+
+    iget v2, v2, Ll/۬ܿ֫;->᩹:I
+
+    invoke-static {v1}, Ll/᩸ܿ֫;->֫(Ll/᩸ܿ֫;)Ll/۠ܿ֫;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v3}, Ll/۠ܿ֫;->۟(Ljava/lang/String;)Ll/ۨܶ֫;
+
+    move-result-object v1
+
+    if-nez v1, :cond_55
+
+    :goto_54
+    return-void
+
+    :cond_55
+    invoke-virtual {v1, v2, v0, p1}, Ll/ۨܶ֫;->onRequestPermissionsResult(I[Ljava/lang/String;[I)V
+
+    return-void
+.end method

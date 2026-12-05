@@ -1,0 +1,25 @@
+.class public final Ll/ܳᩳ;
+.super Ljava/lang/Object;
+.source "44RH"
+
+
+# direct methods
+.method public static ֨(Landroid/view/accessibility/AccessibilityNodeInfo;)Z
+    .registers 1
+
+    invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->isTextSelectable()Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static ֫(Landroid/view/accessibility/AccessibilityNodeInfo;)Ljava/lang/String;
+    .registers 1
+
+    invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->getUniqueId()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

@@ -1,0 +1,33 @@
+.class public final Ll/֨ᩴ᩵;
+.super Landroid/text/SpannableString;
+.source "OAYY"
+
+
+# instance fields
+.field public final ᩹:I
+
+
+# direct methods
+.method public constructor <init>(Ll/֫ᩴ᩵;I)V
+    .registers 3
+
+    invoke-virtual {p1}, Ll/֫ᩴ᩵;->ۙ()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Landroid/text/SpannableString;-><init>(Ljava/lang/CharSequence;)V
+
+    iput p2, p0, Ll/֨ᩴ᩵;->᩹:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫()I
+    .registers 2
+
+    iget v0, p0, Ll/֨ᩴ᩵;->᩹:I
+
+    return v0
+.end method

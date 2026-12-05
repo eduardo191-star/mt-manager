@@ -1,0 +1,710 @@
+.class public Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;
+.super Ljava/lang/Object;
+.source "ZstdDirectBufferCompressingStreamNoFinalizer.java"
+
+# interfaces
+.implements Ljava/io/Closeable;
+.implements Ljava/io/Flushable;
+
+
+# instance fields
+.field public closed:Z
+
+.field public consumed:I
+
+.field public dict:[B
+
+.field public fastDict:Lcom/github/luben/zstd/ZstdDictCompress;
+
+.field public initialized:Z
+
+.field public level:I
+
+.field public produced:I
+
+.field public final stream:J
+
+.field public target:Ljava/nio/ByteBuffer;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 0
+
+    invoke-static {}, Lcom/github/luben/zstd/util/Native;->load()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/nio/ByteBuffer;I)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->consumed:I
+
+    iput v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->produced:I
+
+    iput-boolean v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->closed:Z
+
+    iput-boolean v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->initialized:Z
+
+    invoke-static {}, Lcom/github/luben/zstd/Zstd;->defaultCompressionLevel()I
+
+    move-result v0
+
+    iput v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->level:I
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->dict:[B
+
+    iput-object v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->fastDict:Lcom/github/luben/zstd/ZstdDictCompress;
+
+    invoke-virtual {p1}, Ljava/nio/ByteBuffer;->isDirect()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_28
+
+    iput-object p1, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    iput p2, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->level:I
+
+    invoke-static {}, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->createCStream()J
+
+    move-result-wide p1
+
+    iput-wide p1, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->stream:J
+
+    return-void
+
+    :cond_28
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string p2, "Target buffer should be a direct buffer"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method private native compressDirectByteBuffer(JLjava/nio/ByteBuffer;IILjava/nio/ByteBuffer;II)J
+.end method
+
+.method public static native createCStream()J
+.end method
+
+.method private native endStream(JLjava/nio/ByteBuffer;II)J
+.end method
+
+.method private native flushStream(JLjava/nio/ByteBuffer;II)J
+.end method
+
+.method public static native freeCStream(J)J
+.end method
+
+.method private native initCStream(JI)J
+.end method
+
+.method private native initCStreamWithDict(J[BII)J
+.end method
+
+.method private native initCStreamWithFastDict(JLcom/github/luben/zstd/ZstdDictCompress;)J
+.end method
+
+.method public static native recommendedCOutSize()J
+.end method
+
+.method public static recommendedOutputBufferSize()I
+    .registers 2
+
+    invoke-static {}, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->recommendedCOutSize()J
+
+    move-result-wide v0
+
+    long-to-int v1, v0
+
+    return v1
+.end method
+
+
+# virtual methods
+.method public close()V
+    .registers 11
+
+    iget-boolean v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->closed:Z
+
+    if-nez v0, :cond_80
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x1
+
+    :try_start_7
+    iget-boolean v3, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->initialized:Z
+
+    if-eqz v3, :cond_68
+
+    :cond_b
+    iget-wide v5, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->stream:J
+
+    iget-object v7, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v7}, Ljava/nio/Buffer;->position()I
+
+    move-result v8
+
+    iget-object v3, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v3}, Ljava/nio/Buffer;->remaining()I
+
+    move-result v9
+
+    move-object v4, p0
+
+    invoke-direct/range {v4 .. v9}, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->endStream(JLjava/nio/ByteBuffer;II)J
+
+    move-result-wide v3
+
+    invoke-static {v3, v4}, Lcom/github/luben/zstd/Zstd;->isError(J)Z
+
+    move-result v5
+
+    if-nez v5, :cond_60
+
+    iget-object v5, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v5}, Ljava/nio/Buffer;->position()I
+
+    move-result v6
+
+    iget v7, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->produced:I
+
+    add-int/2addr v6, v7
+
+    invoke-virtual {v5, v6}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
+
+    iget-object v5, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {p0, v5}, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->flushBuffer(Ljava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;
+
+    move-result-object v5
+
+    iput-object v5, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v5}, Ljava/nio/ByteBuffer;->isDirect()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_58
+
+    const-wide/16 v5, 0x0
+
+    cmp-long v7, v3, v5
+
+    if-lez v7, :cond_55
+
+    iget-object v3, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v3}, Ljava/nio/Buffer;->hasRemaining()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_4d
+
+    goto :goto_55
+
+    :cond_4d
+    new-instance v3, Ljava/io/IOException;
+
+    const-string v4, "The target buffer has no more space, even after flushing, and there are still bytes to compress"
+
+    invoke-direct {v3, v4}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v3
+
+    :cond_55
+    :goto_55
+    if-gtz v7, :cond_b
+
+    goto :goto_68
+
+    :cond_58
+    new-instance v3, Ljava/lang/IllegalArgumentException;
+
+    const-string v4, "Target buffer should be a direct buffer"
+
+    invoke-direct {v3, v4}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v3
+
+    :cond_60
+    new-instance v5, Lcom/github/luben/zstd/ZstdIOException;
+
+    invoke-direct {v5, v3, v4}, Lcom/github/luben/zstd/ZstdIOException;-><init>(J)V
+
+    throw v5
+    :try_end_66
+    .catchall {:try_start_7 .. :try_end_66} :catchall_66
+
+    :catchall_66
+    move-exception v3
+
+    goto :goto_74
+
+    :cond_68
+    :goto_68
+    iget-wide v3, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->stream:J
+
+    invoke-static {v3, v4}, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->freeCStream(J)J
+
+    iput-boolean v2, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->closed:Z
+
+    iput-boolean v1, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->initialized:Z
+
+    iput-object v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    return-void
+
+    :goto_74
+    iget-wide v4, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->stream:J
+
+    invoke-static {v4, v5}, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->freeCStream(J)J
+
+    iput-boolean v2, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->closed:Z
+
+    iput-boolean v1, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->initialized:Z
+
+    iput-object v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    throw v3
+
+    :cond_80
+    return-void
+.end method
+
+.method public compress(Ljava/nio/ByteBuffer;)V
+    .registers 12
+
+    invoke-virtual {p1}, Ljava/nio/ByteBuffer;->isDirect()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_c8
+
+    iget-boolean v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->closed:Z
+
+    if-nez v0, :cond_c0
+
+    iget-boolean v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->initialized:Z
+
+    if-nez v0, :cond_4b
+
+    iget-object v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->fastDict:Lcom/github/luben/zstd/ZstdDictCompress;
+
+    if-eqz v0, :cond_24
+
+    invoke-virtual {v0}, Lcom/github/luben/zstd/AutoCloseBase;->acquireSharedLock()V
+
+    :try_start_15
+    iget-wide v1, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->stream:J
+
+    invoke-direct {p0, v1, v2, v0}, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->initCStreamWithFastDict(JLcom/github/luben/zstd/ZstdDictCompress;)J
+
+    move-result-wide v1
+    :try_end_1b
+    .catchall {:try_start_15 .. :try_end_1b} :catchall_1f
+
+    invoke-virtual {v0}, Lcom/github/luben/zstd/AutoCloseBase;->releaseSharedLock()V
+
+    goto :goto_3b
+
+    :catchall_1f
+    move-exception p1
+
+    invoke-virtual {v0}, Lcom/github/luben/zstd/AutoCloseBase;->releaseSharedLock()V
+
+    throw p1
+
+    :cond_24
+    iget-object v4, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->dict:[B
+
+    if-eqz v4, :cond_33
+
+    iget-wide v2, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->stream:J
+
+    array-length v5, v4
+
+    iget v6, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->level:I
+
+    move-object v1, p0
+
+    invoke-direct/range {v1 .. v6}, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->initCStreamWithDict(J[BII)J
+
+    move-result-wide v1
+
+    goto :goto_3b
+
+    :cond_33
+    iget-wide v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->stream:J
+
+    iget v2, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->level:I
+
+    invoke-direct {p0, v0, v1, v2}, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->initCStream(JI)J
+
+    move-result-wide v1
+
+    :goto_3b
+    invoke-static {v1, v2}, Lcom/github/luben/zstd/Zstd;->isError(J)Z
+
+    move-result v0
+
+    if-nez v0, :cond_45
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->initialized:Z
+
+    goto :goto_4b
+
+    :cond_45
+    new-instance p1, Lcom/github/luben/zstd/ZstdIOException;
+
+    invoke-direct {p1, v1, v2}, Lcom/github/luben/zstd/ZstdIOException;-><init>(J)V
+
+    throw p1
+
+    :cond_4b
+    :goto_4b
+    invoke-virtual {p1}, Ljava/nio/Buffer;->hasRemaining()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_bf
+
+    iget-object v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/Buffer;->hasRemaining()Z
+
+    move-result v0
+
+    if-nez v0, :cond_80
+
+    iget-object v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {p0, v0}, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->flushBuffer(Ljava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/ByteBuffer;->isDirect()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_78
+
+    iget-object v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/Buffer;->hasRemaining()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_70
+
+    goto :goto_80
+
+    :cond_70
+    new-instance p1, Ljava/io/IOException;
+
+    const-string v0, "The target buffer has no more space, even after flushing, and there are still bytes to compress"
+
+    invoke-direct {p1, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_78
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "Target buffer should be a direct buffer"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_80
+    :goto_80
+    iget-wide v2, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->stream:J
+
+    iget-object v4, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v4}, Ljava/nio/Buffer;->position()I
+
+    move-result v5
+
+    iget-object v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/Buffer;->remaining()I
+
+    move-result v6
+
+    invoke-virtual {p1}, Ljava/nio/Buffer;->position()I
+
+    move-result v8
+
+    invoke-virtual {p1}, Ljava/nio/Buffer;->remaining()I
+
+    move-result v9
+
+    move-object v1, p0
+
+    move-object v7, p1
+
+    invoke-direct/range {v1 .. v9}, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->compressDirectByteBuffer(JLjava/nio/ByteBuffer;IILjava/nio/ByteBuffer;II)J
+
+    move-result-wide v0
+
+    invoke-static {v0, v1}, Lcom/github/luben/zstd/Zstd;->isError(J)Z
+
+    move-result v2
+
+    if-nez v2, :cond_b9
+
+    iget-object v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/Buffer;->position()I
+
+    move-result v1
+
+    iget v2, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->produced:I
+
+    add-int/2addr v1, v2
+
+    invoke-virtual {v0, v1}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
+
+    invoke-virtual {p1}, Ljava/nio/Buffer;->position()I
+
+    move-result v0
+
+    iget v1, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->consumed:I
+
+    add-int/2addr v0, v1
+
+    invoke-virtual {p1, v0}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
+
+    goto :goto_4b
+
+    :cond_b9
+    new-instance p1, Lcom/github/luben/zstd/ZstdIOException;
+
+    invoke-direct {p1, v0, v1}, Lcom/github/luben/zstd/ZstdIOException;-><init>(J)V
+
+    throw p1
+
+    :cond_bf
+    return-void
+
+    :cond_c0
+    new-instance p1, Ljava/io/IOException;
+
+    const-string v0, "Stream closed"
+
+    invoke-direct {p1, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_c8
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "Source buffer should be a direct buffer"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public flush()V
+    .registers 8
+
+    iget-boolean v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->closed:Z
+
+    if-nez v0, :cond_64
+
+    iget-boolean v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->initialized:Z
+
+    if-eqz v0, :cond_63
+
+    :cond_8
+    iget-wide v2, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->stream:J
+
+    iget-object v4, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v4}, Ljava/nio/Buffer;->position()I
+
+    move-result v5
+
+    iget-object v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/Buffer;->remaining()I
+
+    move-result v6
+
+    move-object v1, p0
+
+    invoke-direct/range {v1 .. v6}, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->flushStream(JLjava/nio/ByteBuffer;II)J
+
+    move-result-wide v0
+
+    invoke-static {v0, v1}, Lcom/github/luben/zstd/Zstd;->isError(J)Z
+
+    move-result v2
+
+    if-nez v2, :cond_5d
+
+    iget-object v2, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v2}, Ljava/nio/Buffer;->position()I
+
+    move-result v3
+
+    iget v4, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->produced:I
+
+    add-int/2addr v3, v4
+
+    invoke-virtual {v2, v3}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
+
+    iget-object v2, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {p0, v2}, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->flushBuffer(Ljava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;
+
+    move-result-object v2
+
+    iput-object v2, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v2}, Ljava/nio/ByteBuffer;->isDirect()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_55
+
+    const-wide/16 v2, 0x0
+
+    cmp-long v4, v0, v2
+
+    if-lez v4, :cond_52
+
+    iget-object v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->target:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/Buffer;->hasRemaining()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_4a
+
+    goto :goto_52
+
+    :cond_4a
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "The target buffer has no more space, even after flushing, and there are still bytes to compress"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_52
+    :goto_52
+    if-gtz v4, :cond_8
+
+    goto :goto_63
+
+    :cond_55
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    const-string v1, "Target buffer should be a direct buffer"
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_5d
+    new-instance v2, Lcom/github/luben/zstd/ZstdIOException;
+
+    invoke-direct {v2, v0, v1}, Lcom/github/luben/zstd/ZstdIOException;-><init>(J)V
+
+    throw v2
+
+    :cond_63
+    :goto_63
+    return-void
+
+    :cond_64
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Already closed"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public flushBuffer(Ljava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;
+    .registers 2
+
+    return-object p1
+.end method
+
+.method public setDict(Lcom/github/luben/zstd/ZstdDictCompress;)Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;
+    .registers 3
+
+    iget-boolean v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->initialized:Z
+
+    if-nez v0, :cond_a
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->dict:[B
+
+    iput-object p1, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->fastDict:Lcom/github/luben/zstd/ZstdDictCompress;
+
+    return-object p0
+
+    :cond_a
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "Change of parameter on initialized stream"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public setDict([B)Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;
+    .registers 3
+
+    iget-boolean v0, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->initialized:Z
+
+    if-nez v0, :cond_a
+
+    iput-object p1, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->dict:[B
+
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Lcom/github/luben/zstd/ZstdDirectBufferCompressingStreamNoFinalizer;->fastDict:Lcom/github/luben/zstd/ZstdDictCompress;
+
+    return-object p0
+
+    :cond_a
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "Change of parameter on initialized stream"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method

@@ -1,0 +1,415 @@
+.class public final Ll/ܿܿ֨;
+.super Landroid/opengl/GLSurfaceView;
+.source "M8S0"
+
+
+# static fields
+.field public static final synthetic ᩳ:I
+
+
+# instance fields
+.field public ۗ:Z
+
+.field public final ۘ:Landroid/hardware/SensorManager;
+
+.field public ۠:Landroid/view/Surface;
+
+.field public ۤ:Z
+
+.field public final ۧ:Ll/ۙܿ֨;
+
+.field public ܺ:Landroid/graphics/SurfaceTexture;
+
+.field public final ܽ:Landroid/hardware/Sensor;
+
+.field public final ᩴ:Landroid/os/Handler;
+
+.field public final ᩶:Ll/ۤܶ֨;
+
+.field public final ᩷:Ljava/util/concurrent/CopyOnWriteArrayList;
+
+.field public ᩹:Z
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .registers 3
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, p1, v0}, Ll/ܿܿ֨;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .registers 8
+
+    invoke-direct {p0, p1, p2}, Landroid/opengl/GLSurfaceView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+
+    new-instance p2, Ljava/util/concurrent/CopyOnWriteArrayList;
+
+    invoke-direct {p2}, Ljava/util/concurrent/CopyOnWriteArrayList;-><init>()V
+
+    iput-object p2, p0, Ll/ܿܿ֨;->᩷:Ljava/util/concurrent/CopyOnWriteArrayList;
+
+    new-instance p2, Landroid/os/Handler;
+
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    move-result-object v0
+
+    invoke-direct {p2, v0}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    iput-object p2, p0, Ll/ܿܿ֨;->ᩴ:Landroid/os/Handler;
+
+    const-string p2, "sensor"
+
+    invoke-virtual {p1, p2}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    check-cast p2, Landroid/hardware/SensorManager;
+
+    iput-object p2, p0, Ll/ܿܿ֨;->ۘ:Landroid/hardware/SensorManager;
+
+    const/16 v0, 0xf
+
+    invoke-virtual {p2, v0}, Landroid/hardware/SensorManager;->getDefaultSensor(I)Landroid/hardware/Sensor;
+
+    move-result-object v0
+
+    if-nez v0, :cond_30
+
+    const/16 v0, 0xb
+
+    invoke-virtual {p2, v0}, Landroid/hardware/SensorManager;->getDefaultSensor(I)Landroid/hardware/Sensor;
+
+    move-result-object v0
+
+    :cond_30
+    iput-object v0, p0, Ll/ܿܿ֨;->ܽ:Landroid/hardware/Sensor;
+
+    new-instance p2, Ll/ۙܿ֨;
+
+    invoke-direct {p2}, Ll/ۙܿ֨;-><init>()V
+
+    iput-object p2, p0, Ll/ܿܿ֨;->ۧ:Ll/ۙܿ֨;
+
+    new-instance v0, Ll/᩵ܿ֨;
+
+    invoke-direct {v0, p0, p2}, Ll/᩵ܿ֨;-><init>(Ll/ܿܿ֨;Ll/ۙܿ֨;)V
+
+    new-instance p2, Ll/ۨܿ֨;
+
+    invoke-direct {p2, p1, v0}, Ll/ۨܿ֨;-><init>(Landroid/content/Context;Ll/۫ܿ֨;)V
+
+    const-string v1, "window"
+
+    invoke-virtual {p1, v1}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Landroid/view/WindowManager;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-interface {p1}, Landroid/view/WindowManager;->getDefaultDisplay()Landroid/view/Display;
+
+    move-result-object p1
+
+    new-instance v1, Ll/ۤܶ֨;
+
+    const/4 v2, 0x2
+
+    new-array v3, v2, [Ll/ܺܶ֨;
+
+    const/4 v4, 0x0
+
+    aput-object p2, v3, v4
+
+    const/4 v4, 0x1
+
+    aput-object v0, v3, v4
+
+    invoke-direct {v1, p1, v3}, Ll/ۤܶ֨;-><init>(Landroid/view/Display;[Ll/ܺܶ֨;)V
+
+    iput-object v1, p0, Ll/ܿܿ֨;->᩶:Ll/ۤܶ֨;
+
+    iput-boolean v4, p0, Ll/ܿܿ֨;->ۤ:Z
+
+    invoke-virtual {p0, v2}, Landroid/opengl/GLSurfaceView;->setEGLContextClientVersion(I)V
+
+    invoke-virtual {p0, v0}, Landroid/opengl/GLSurfaceView;->setRenderer(Landroid/opengl/GLSurfaceView$Renderer;)V
+
+    invoke-virtual {p0, p2}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
+
+    return-void
+.end method
+
+.method public static ֨(Ll/ܿܿ֨;Landroid/graphics/SurfaceTexture;)V
+    .registers 5
+
+    iget-object v0, p0, Ll/ܿܿ֨;->ᩴ:Landroid/os/Handler;
+
+    new-instance v1, Ll/ۨᩳ۫;
+
+    const/4 v2, 0x1
+
+    invoke-direct {v1, v2, p0, p1}, Ll/ۨᩳ۫;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    return-void
+.end method
+
+.method public static ֫(Ll/ܿܿ֨;)V
+    .registers 4
+
+    iget-object v0, p0, Ll/ܿܿ֨;->۠:Landroid/view/Surface;
+
+    if-eqz v0, :cond_1a
+
+    iget-object v1, p0, Ll/ܿܿ֨;->᩷:Ljava/util/concurrent/CopyOnWriteArrayList;
+
+    invoke-virtual {v1}, Ljava/util/concurrent/CopyOnWriteArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :goto_a
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1a
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ll/ܶܿ֨;
+
+    invoke-interface {v2}, Ll/ܶܿ֨;->֨()V
+
+    goto :goto_a
+
+    :cond_1a
+    iget-object v1, p0, Ll/ܿܿ֨;->ܺ:Landroid/graphics/SurfaceTexture;
+
+    if-eqz v1, :cond_21
+
+    invoke-virtual {v1}, Landroid/graphics/SurfaceTexture;->release()V
+
+    :cond_21
+    if-eqz v0, :cond_26
+
+    invoke-virtual {v0}, Landroid/view/Surface;->release()V
+
+    :cond_26
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Ll/ܿܿ֨;->ܺ:Landroid/graphics/SurfaceTexture;
+
+    iput-object v0, p0, Ll/ܿܿ֨;->۠:Landroid/view/Surface;
+
+    return-void
+.end method
+
+.method public static ֫(Ll/ܿܿ֨;Landroid/graphics/SurfaceTexture;)V
+    .registers 5
+
+    iget-object v0, p0, Ll/ܿܿ֨;->ܺ:Landroid/graphics/SurfaceTexture;
+
+    iget-object v1, p0, Ll/ܿܿ֨;->۠:Landroid/view/Surface;
+
+    new-instance v2, Landroid/view/Surface;
+
+    invoke-direct {v2, p1}, Landroid/view/Surface;-><init>(Landroid/graphics/SurfaceTexture;)V
+
+    iput-object p1, p0, Ll/ܿܿ֨;->ܺ:Landroid/graphics/SurfaceTexture;
+
+    iput-object v2, p0, Ll/ܿܿ֨;->۠:Landroid/view/Surface;
+
+    iget-object p0, p0, Ll/ܿܿ֨;->᩷:Ljava/util/concurrent/CopyOnWriteArrayList;
+
+    invoke-virtual {p0}, Ljava/util/concurrent/CopyOnWriteArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :goto_13
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_23
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ll/ܶܿ֨;
+
+    invoke-interface {p1, v2}, Ll/ܶܿ֨;->֫(Landroid/view/Surface;)V
+
+    goto :goto_13
+
+    :cond_23
+    if-eqz v0, :cond_28
+
+    invoke-virtual {v0}, Landroid/graphics/SurfaceTexture;->release()V
+
+    :cond_28
+    if-eqz v1, :cond_2d
+
+    invoke-virtual {v1}, Landroid/view/Surface;->release()V
+
+    :cond_2d
+    return-void
+.end method
+
+.method private ۟()V
+    .registers 6
+
+    iget-boolean v0, p0, Ll/ܿܿ֨;->ۤ:Z
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_b
+
+    iget-boolean v0, p0, Ll/ܿܿ֨;->ۗ:Z
+
+    if-eqz v0, :cond_b
+
+    const/4 v0, 0x1
+
+    goto :goto_c
+
+    :cond_b
+    const/4 v0, 0x0
+
+    :goto_c
+    iget-object v2, p0, Ll/ܿܿ֨;->ܽ:Landroid/hardware/Sensor;
+
+    if-eqz v2, :cond_24
+
+    iget-boolean v3, p0, Ll/ܿܿ֨;->᩹:Z
+
+    if-ne v0, v3, :cond_15
+
+    goto :goto_24
+
+    :cond_15
+    iget-object v3, p0, Ll/ܿܿ֨;->᩶:Ll/ۤܶ֨;
+
+    iget-object v4, p0, Ll/ܿܿ֨;->ۘ:Landroid/hardware/SensorManager;
+
+    if-eqz v0, :cond_1f
+
+    invoke-virtual {v4, v3, v2, v1}, Landroid/hardware/SensorManager;->registerListener(Landroid/hardware/SensorEventListener;Landroid/hardware/Sensor;I)Z
+
+    goto :goto_22
+
+    :cond_1f
+    invoke-virtual {v4, v3}, Landroid/hardware/SensorManager;->unregisterListener(Landroid/hardware/SensorEventListener;)V
+
+    :goto_22
+    iput-boolean v0, p0, Ll/ܿܿ֨;->᩹:Z
+
+    :cond_24
+    :goto_24
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onDetachedFromWindow()V
+    .registers 3
+
+    invoke-super {p0}, Landroid/opengl/GLSurfaceView;->onDetachedFromWindow()V
+
+    new-instance v0, Ll/۫ۡ;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, p0, v1}, Ll/۫ۡ;-><init>(Landroid/view/KeyEvent$Callback;I)V
+
+    iget-object v1, p0, Ll/ܿܿ֨;->ᩴ:Landroid/os/Handler;
+
+    invoke-virtual {v1, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    return-void
+.end method
+
+.method public final onPause()V
+    .registers 2
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Ll/ܿܿ֨;->ۗ:Z
+
+    invoke-direct {p0}, Ll/ܿܿ֨;->۟()V
+
+    invoke-super {p0}, Landroid/opengl/GLSurfaceView;->onPause()V
+
+    return-void
+.end method
+
+.method public final onResume()V
+    .registers 2
+
+    invoke-super {p0}, Landroid/opengl/GLSurfaceView;->onResume()V
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Ll/ܿܿ֨;->ۗ:Z
+
+    invoke-direct {p0}, Ll/ܿܿ֨;->۟()V
+
+    return-void
+.end method
+
+.method public final ֨()Ll/ۙܶ֨;
+    .registers 2
+
+    iget-object v0, p0, Ll/ܿܿ֨;->ۧ:Ll/ۙܿ֨;
+
+    return-object v0
+.end method
+
+.method public final ֨(Ll/ܶܿ֨;)V
+    .registers 3
+
+    iget-object v0, p0, Ll/ܿܿ֨;->᩷:Ljava/util/concurrent/CopyOnWriteArrayList;
+
+    invoke-virtual {v0, p1}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
+
+    return-void
+.end method
+
+.method public final ֫()Ll/ۧܶ֨;
+    .registers 2
+
+    iget-object v0, p0, Ll/ܿܿ֨;->ۧ:Ll/ۙܿ֨;
+
+    return-object v0
+.end method
+
+.method public final ֫(Ll/ܶܿ֨;)V
+    .registers 3
+
+    iget-object v0, p0, Ll/ܿܿ֨;->᩷:Ljava/util/concurrent/CopyOnWriteArrayList;
+
+    invoke-virtual {v0, p1}, Ljava/util/concurrent/CopyOnWriteArrayList;->add(Ljava/lang/Object;)Z
+
+    return-void
+.end method
+
+.method public final ۡ()Landroid/view/Surface;
+    .registers 2
+
+    iget-object v0, p0, Ll/ܿܿ֨;->۠:Landroid/view/Surface;
+
+    return-object v0
+.end method

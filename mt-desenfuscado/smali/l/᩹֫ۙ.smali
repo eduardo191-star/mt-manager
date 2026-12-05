@@ -1,0 +1,318 @@
+.class public final Ll/᩹֫ۙ;
+.super Ljava/lang/Object;
+.source "C60Q"
+
+# interfaces
+.implements Ljava/lang/Cloneable;
+
+
+# instance fields
+.field public ۗ:I
+
+.field public ᩴ:I
+
+.field public ᩶:Z
+
+.field public ᩹:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(III)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-virtual {p0, p1, p2, p3}, Ll/᩹֫ۙ;->֫(III)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic clone()Ljava/lang/Object;
+    .registers 2
+
+    invoke-virtual {p0}, Ll/᩹֫ۙ;->clone()Ll/᩹֫ۙ;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final clone()Ll/᩹֫ۙ;
+    .registers 3
+
+    :try_start_0
+    invoke-super {p0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/᩹֫ۙ;
+    :try_end_6
+    .catch Ljava/lang/CloneNotSupportedException; {:try_start_0 .. :try_end_6} :catch_7
+
+    return-object v0
+
+    :catch_7
+    move-exception v0
+
+    new-instance v1, Ljava/lang/RuntimeException;
+
+    invoke-direct {v1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw v1
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 4
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "Line("
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v1, p0, Ll/᩹֫ۙ;->ᩴ:I
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ", "
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v2, p0, Ll/᩹֫ۙ;->᩹:I
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v1, p0, Ll/᩹֫ۙ;->ۗ:I
+
+    const-string v2, ")"
+
+    invoke-static {v1, v2, v0}, Ll/᩺᩻ۨ;->֫(ILjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ֨()Z
+    .registers 3
+
+    iget-boolean v0, p0, Ll/᩹֫ۙ;->᩶:Z
+
+    if-eqz v0, :cond_10
+
+    iget v0, p0, Ll/᩹֫ۙ;->᩹:I
+
+    iget v1, p0, Ll/᩹֫ۙ;->ᩴ:I
+
+    sub-int/2addr v0, v1
+
+    const v1, 0x493e0
+
+    if-le v0, v1, :cond_10
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_10
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ֫(Ljava/lang/CharSequence;Ll/ܿܿ۬;)F
+    .registers 7
+
+    invoke-virtual {p0}, Ll/᩹֫ۙ;->֨()Z
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_10
+
+    iget v0, p0, Ll/᩹֫ۙ;->ᩴ:I
+
+    iget v2, p0, Ll/᩹֫ۙ;->᩹:I
+
+    invoke-virtual {p2, p1, v0, v2, v1}, Ll/ܿܿ۬;->ۡ(Ljava/lang/CharSequence;IIF)F
+
+    move-result p1
+
+    return p1
+
+    :cond_10
+    const v0, 0x7f1202eb
+
+    invoke-static {v0}, Ll/ۗ֨ۨ;->֨(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    iget v2, p0, Ll/᩹֫ۙ;->ᩴ:I
+
+    const v3, 0x493e0
+
+    add-int/2addr v3, v2
+
+    invoke-virtual {p2, p1, v2, v3, v1}, Ll/ܿܿ۬;->ۡ(Ljava/lang/CharSequence;IIF)F
+
+    move-result p1
+
+    iget-object p2, p2, Ll/ܿܿ۬;->᩷:Ll/ۘ۬ۡ;
+
+    invoke-virtual {p2, v0}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    move-result p2
+
+    add-float/2addr p2, p1
+
+    return p2
+.end method
+
+.method public final ֫()I
+    .registers 3
+
+    invoke-virtual {p0}, Ll/᩹֫ۙ;->֨()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_d
+
+    iget v0, p0, Ll/᩹֫ۙ;->ᩴ:I
+
+    const v1, 0x493e0
+
+    add-int/2addr v0, v1
+
+    return v0
+
+    :cond_d
+    iget v0, p0, Ll/᩹֫ۙ;->᩹:I
+
+    return v0
+.end method
+
+.method public final ֫(III)V
+    .registers 4
+
+    iput p1, p0, Ll/᩹֫ۙ;->ᩴ:I
+
+    iput p2, p0, Ll/᩹֫ۙ;->᩹:I
+
+    iput p3, p0, Ll/᩹֫ۙ;->ۗ:I
+
+    return-void
+.end method
+
+.method public final ֫(Ll/᩵ᩴ۟;)V
+    .registers 8
+
+    iget v0, p0, Ll/᩹֫ۙ;->ᩴ:I
+
+    iget v1, p0, Ll/᩹֫ۙ;->᩹:I
+
+    sub-int v2, v1, v0
+
+    const v3, 0x493e0
+
+    const/4 v4, 0x0
+
+    if-gt v2, v3, :cond_d
+
+    goto :goto_3c
+
+    :cond_d
+    const v3, 0x55730
+
+    if-le v2, v3, :cond_13
+
+    goto :goto_37
+
+    :cond_13
+    const/4 v2, 0x0
+
+    :goto_14
+    if-ge v0, v1, :cond_3c
+
+    invoke-virtual {p1, v0}, Ll/᩵ᩴ۟;->charAt(I)C
+
+    move-result v3
+
+    const/16 v5, 0x7f
+
+    if-gt v3, v5, :cond_1f
+
+    goto :goto_39
+
+    :cond_1f
+    const/16 v5, 0x4e00
+
+    if-gt v5, v3, :cond_29
+
+    const v5, 0x9fa5
+
+    if-gt v3, v5, :cond_29
+
+    goto :goto_39
+
+    :cond_29
+    invoke-static {v3}, Ll/ܺܶ۬;->ۡ(I)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_30
+
+    goto :goto_39
+
+    :cond_30
+    add-int/lit8 v2, v2, 0x1
+
+    const v3, 0x124f8
+
+    if-le v2, v3, :cond_39
+
+    :goto_37
+    const/4 v4, 0x1
+
+    goto :goto_3c
+
+    :cond_39
+    :goto_39
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_14
+
+    :cond_3c
+    :goto_3c
+    iput-boolean v4, p0, Ll/᩹֫ۙ;->᩶:Z
+
+    return-void
+.end method
+
+.method public final ֫(Z)V
+    .registers 2
+
+    iput-boolean p1, p0, Ll/᩹֫ۙ;->᩶:Z
+
+    return-void
+.end method
+
+.method public final ۡ()Z
+    .registers 2
+
+    iget-boolean v0, p0, Ll/᩹֫ۙ;->᩶:Z
+
+    return v0
+.end method

@@ -1,0 +1,535 @@
+.class public Ll/ᩳܿܶ;
+.super Ll/۬֫ۢ;
+.source "21XP"
+
+
+# static fields
+.field public static final synthetic ܰ֫:I
+
+
+# instance fields
+.field public ֡֫:Ll/֨᩺ۙ;
+
+.field public ۬֫:Ll/֨᩺ۙ;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ll/۬֫ۢ;-><init>()V
+
+    return-void
+.end method
+
+.method private ֫(Ljava/util/List;)V
+    .registers 5
+
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x1
+
+    if-le v0, v2, :cond_9
+
+    goto :goto_a
+
+    :cond_9
+    const/4 v2, 0x0
+
+    :goto_a
+    if-eqz v2, :cond_15
+
+    const v0, 0x7f120a3c
+
+    invoke-virtual {p0, v0}, Ll/ۧᩳۨ;->ۢ(I)V
+
+    invoke-virtual {p0, v1}, Ll/ۧᩳۨ;->ۨ(I)V
+
+    :cond_15
+    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :goto_19
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_32
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ll/֨᩺ۙ;
+
+    if-eqz v2, :cond_2e
+
+    invoke-virtual {v0}, Ll/֨᩺ۙ;->getName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v1}, Ll/ۧᩳۨ;->֫(Ljava/lang/CharSequence;)V
+
+    :cond_2e
+    invoke-virtual {v0}, Ll/֨᩺ۙ;->ۧ()Z
+
+    goto :goto_19
+
+    :cond_32
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨(Ll/᩺ᩳۨ;)V
+    .registers 2
+
+    iget-object p1, p0, Ll/ᩳܿܶ;->֡֫:Ll/֨᩺ۙ;
+
+    if-eqz p1, :cond_7
+
+    invoke-virtual {p1}, Ll/֨᩺ۙ;->ۧ()Z
+
+    :cond_7
+    invoke-static {}, Ll/ۚۡۨ;->֨()V
+
+    return-void
+.end method
+
+.method public final ֫(Lbin/mt/plus/Main;Ll/᩷᩺᩵;Ll/᩷᩺᩵;Ll/᩺ᩳۨ;)V
+    .registers 5
+
+    invoke-virtual {p4}, Ll/᩺ᩳۨ;->۟()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1b
+
+    invoke-virtual {p0, p2}, Ll/ۧᩳۨ;->֨(Ll/᩷᩺᩵;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1b
+
+    invoke-virtual {p2}, Ll/᩷᩺᩵;->᩵()V
+
+    iget-object p1, p0, Ll/ᩳܿܶ;->۬֫:Ll/֨᩺ۙ;
+
+    invoke-virtual {p1}, Ll/֨᩺ۙ;->getName()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p2, p1}, Ll/᩷᩺᩵;->۟(Ljava/lang/String;)V
+
+    invoke-virtual {p2}, Ll/᩷᩺᩵;->֡֫()V
+
+    :cond_1b
+    return-void
+.end method
+
+.method public final ۜ()Ll/᩺᩶۫;
+    .registers 2
+
+    sget-object v0, Ll/᩹ܳۨ;->֡:Ll/᩺᩶۫;
+
+    return-object v0
+.end method
+
+.method public final ۨ()Ll/᩺ᩳۨ;
+    .registers 12
+
+    const-string v0, "ARG_PATHS"
+
+    invoke-virtual {p0, v0}, Ll/ۧᩳۨ;->᩸(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/ܳܶ᩸;->stream([Ljava/lang/Object;)Ll/ۖ۬᩸;
+
+    move-result-object v0
+
+    new-instance v1, Ll/᩷ܿܶ;
+
+    const/4 v2, 0x0
+
+    invoke-direct {v1, v2}, Ll/᩷ܿܶ;-><init>(I)V
+
+    invoke-interface {v0, v1}, Ll/ۖ۬᩸;->map(Ljava/util/function/Function;)Ll/ۖ۬᩸;
+
+    move-result-object v0
+
+    invoke-static {}, Ll/۫۬᩸;->toList()Ll/ܿ۬᩸;
+
+    move-result-object v1
+
+    invoke-interface {v0, v1}, Ll/ۖ۬᩸;->collect(Ll/ܿ۬᩸;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/util/List;
+
+    const/16 v1, 0xf
+
+    invoke-static {v1}, Ll/ۙᩳ᩺;->֨(I)Ll/ۙᩳ᩺;
+
+    move-result-object v1
+
+    invoke-interface {v0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :cond_28
+    :goto_28
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_55
+
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ll/֨᩺ۙ;
+
+    invoke-virtual {v3}, Ll/֨᩺ۙ;->֨֨()Ljava/io/BufferedInputStream;
+
+    move-result-object v3
+
+    :try_start_38
+    invoke-static {v3}, Ll/ۢܰۚ;->֫(Ljava/io/InputStream;)I
+
+    move-result v4
+
+    invoke-static {v4}, Ll/ۙᩳ᩺;->۟(I)Ll/ۙᩳ᩺;
+
+    move-result-object v4
+    :try_end_40
+    .catchall {:try_start_38 .. :try_end_40} :catchall_4b
+
+    invoke-virtual {v3}, Ljava/io/InputStream;->close()V
+
+    iget v3, v1, Ll/ۙᩳ᩺;->֫:I
+
+    iget v5, v4, Ll/ۙᩳ᩺;->֫:I
+
+    if-ge v3, v5, :cond_28
+
+    move-object v1, v4
+
+    goto :goto_28
+
+    :catchall_4b
+    move-exception v0
+
+    :try_start_4c
+    invoke-virtual {v3}, Ljava/io/InputStream;->close()V
+    :try_end_4f
+    .catchall {:try_start_4c .. :try_end_4f} :catchall_50
+
+    goto :goto_54
+
+    :catchall_50
+    move-exception v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_54
+    throw v0
+
+    :cond_55
+    sget-object v2, Ll/֡ᩴ۫;->᩶:Ll/ۘ۫۬;
+
+    const-string v3, "delete_dex_files_after_merged"
+
+    const/4 v4, 0x0
+
+    invoke-interface {v2, v3, v4}, Ll/ۘ۫۬;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result v2
+
+    new-instance v3, Ll/᩷ۖۚ;
+
+    invoke-direct {v3, v1}, Ll/᩷ۖۚ;-><init>(Ll/ۙᩳ᩺;)V
+
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :goto_67
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_109
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Ll/֨᩺ۙ;
+
+    invoke-virtual {p0, v4}, Ll/ۧᩳۨ;->ۨ(I)V
+
+    invoke-virtual {v5}, Ll/֨᩺ۙ;->getName()Ljava/lang/String;
+
+    move-result-object v6
+
+    filled-new-array {v6}, [Ljava/lang/String;
+
+    move-result-object v6
+
+    const v7, 0x7f120967
+
+    invoke-static {v7, v6}, Ll/ۗ֨ۨ;->֫(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-virtual {p0, v6}, Ll/ۧᩳۨ;->֫(Ljava/lang/CharSequence;)V
+
+    invoke-virtual {v5}, Ll/֨᩺ۙ;->ۨ֨()Ljava/io/InputStream;
+
+    move-result-object v5
+
+    :try_start_8c
+    invoke-static {v5}, Ll/ۢۡۚ;->֫(Ljava/io/InputStream;)Ll/ۢۡۚ;
+
+    move-result-object v6
+
+    invoke-virtual {v6}, Ll/ۢۡۚ;->᩵()I
+
+    move-result v7
+
+    invoke-virtual {v6}, Ll/ۢۡۚ;->֨()Ljava/util/Set;
+
+    move-result-object v6
+
+    check-cast v6, Ll/᩷᩵ۚ;
+
+    invoke-virtual {v6}, Ll/᩷᩵ۚ;->iterator()Ljava/util/Iterator;
+
+    move-result-object v6
+
+    const/4 v8, 0x0
+
+    :goto_9f
+    invoke-interface {v6}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v9
+
+    if-eqz v9, :cond_f8
+
+    invoke-interface {v6}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v9
+
+    check-cast v9, Ll/۟ۡۚ;
+
+    invoke-virtual {p0}, Ll/ۧᩳۨ;->ܶ()Z
+
+    move-result v10
+
+    if-eqz v10, :cond_b9
+
+    invoke-static {}, Ll/᩺ᩳۨ;->ۙ()Ll/᩺ᩳۨ;
+
+    move-result-object v0
+    :try_end_b5
+    .catchall {:try_start_8c .. :try_end_b5} :catchall_fd
+
+    invoke-virtual {v5}, Ljava/io/InputStream;->close()V
+
+    return-object v0
+
+    :cond_b9
+    :try_start_b9
+    div-int v10, v8, v7
+
+    invoke-virtual {p0, v10}, Ll/ۧᩳۨ;->ۨ(I)V
+
+    invoke-virtual {v3, v9}, Ll/᩷ۖۚ;->֫(Ll/ۘܶۚ;)Ll/ᩳ᩻ۚ;
+
+    add-int/lit8 v8, v8, 0x64
+
+    iget-object v9, v3, Ll/۟᩻ۚ;->᩶:Ll/ܿۖۚ;
+
+    invoke-virtual {v9}, Ll/ܿۖۚ;->getItemCount()I
+
+    move-result v9
+
+    const/high16 v10, 0x10000
+
+    if-gt v9, v10, :cond_ef
+
+    iget-object v9, v3, Ll/۟᩻ۚ;->᩺:Ll/ܺ᩸ۚ;
+
+    invoke-virtual {v9}, Ll/ܺ᩸ۚ;->getItemCount()I
+
+    move-result v9
+
+    if-gt v9, v10, :cond_e6
+
+    iget-object v9, v3, Ll/۟᩻ۚ;->ܶ֫:Ll/᩹ۖۚ;
+
+    invoke-virtual {v9}, Ll/᩹ۖۚ;->getItemCount()I
+
+    move-result v9
+
+    if-gt v9, v10, :cond_de
+
+    goto :goto_9f
+
+    :cond_de
+    new-instance v0, Ll/֫ۨ۬;
+
+    const-string v1, "Merge failed, too many type references in Dex, you can try to merge fewer dex files."
+
+    invoke-direct {v0, v1}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_e6
+    new-instance v0, Ll/֫ۨ۬;
+
+    const v1, 0x7f12028b
+
+    invoke-direct {v0, v1}, Ll/֫ۨ۬;-><init>(I)V
+
+    throw v0
+
+    :cond_ef
+    new-instance v0, Ll/֫ۨ۬;
+
+    const v1, 0x7f12028c
+
+    invoke-direct {v0, v1}, Ll/֫ۨ۬;-><init>(I)V
+
+    throw v0
+    :try_end_f8
+    .catchall {:try_start_b9 .. :try_end_f8} :catchall_fd
+
+    :cond_f8
+    invoke-virtual {v5}, Ljava/io/InputStream;->close()V
+
+    goto/16 :goto_67
+
+    :catchall_fd
+    move-exception v0
+
+    if-eqz v5, :cond_108
+
+    :try_start_100
+    invoke-virtual {v5}, Ljava/io/InputStream;->close()V
+    :try_end_103
+    .catchall {:try_start_100 .. :try_end_103} :catchall_104
+
+    goto :goto_108
+
+    :catchall_104
+    move-exception v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :cond_108
+    :goto_108
+    throw v0
+
+    :cond_109
+    const v1, 0x7f120d53
+
+    invoke-virtual {p0, v1}, Ll/ۧᩳۨ;->ۙ(I)V
+
+    const-string v1, "outputPath"
+
+    invoke-virtual {p0, v1}, Ll/ۧᩳۨ;->᩻(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    new-array v4, v4, [Ljava/lang/String;
+
+    invoke-static {v1, v4}, Ll/᩹᩺ۙ;->֫(Ljava/lang/String;[Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object v1
+
+    iput-object v1, p0, Ll/ᩳܿܶ;->۬֫:Ll/֨᩺ۙ;
+
+    if-eqz v2, :cond_13e
+
+    invoke-virtual {v1}, Ll/֨᩺ۙ;->۠()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_13e
+
+    iget-object v1, p0, Ll/ᩳܿܶ;->۬֫:Ll/֨᩺ۙ;
+
+    const-string v2, ".tmp"
+
+    invoke-virtual {v1, v2}, Ll/֨᩺ۙ;->᩵(Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object v1
+
+    iput-object v1, p0, Ll/ᩳܿܶ;->֡֫:Ll/֨᩺ۙ;
+
+    invoke-virtual {v3, v1}, Ll/۟᩻ۚ;->֫(Ll/֨᩺ۙ;)V
+
+    invoke-direct {p0, v0}, Ll/ᩳܿܶ;->֫(Ljava/util/List;)V
+
+    iget-object v0, p0, Ll/ᩳܿܶ;->֡֫:Ll/֨᩺ۙ;
+
+    iget-object v1, p0, Ll/ᩳܿܶ;->۬֫:Ll/֨᩺ۙ;
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v1, v2}, Ll/֨᩺ۙ;->֫(Ll/֨᩺ۙ;Ljava/lang/Runnable;)V
+
+    goto :goto_148
+
+    :cond_13e
+    iget-object v1, p0, Ll/ᩳܿܶ;->۬֫:Ll/֨᩺ۙ;
+
+    invoke-virtual {v3, v1}, Ll/۟᩻ۚ;->֫(Ll/֨᩺ۙ;)V
+
+    if-eqz v2, :cond_148
+
+    invoke-direct {p0, v0}, Ll/ᩳܿܶ;->֫(Ljava/util/List;)V
+
+    :cond_148
+    :goto_148
+    invoke-static {}, Ll/᩺ᩳۨ;->᩵()Ll/᩺ᩳۨ;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ۫()V
+    .registers 2
+
+    const v0, 0x7f12078a
+
+    invoke-virtual {p0, v0}, Ll/ۧᩳۨ;->ۢ(I)V
+
+    const v0, 0x7f12057b
+
+    invoke-virtual {p0, v0}, Ll/ۧᩳۨ;->ۙ(I)V
+
+    return-void
+.end method
+
+.method public final ܰ֫()Ljava/lang/CharSequence;
+    .registers 2
+
+    const v0, 0x7f12078a
+
+    invoke-static {v0}, Ll/ۗ֨ۨ;->֨(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

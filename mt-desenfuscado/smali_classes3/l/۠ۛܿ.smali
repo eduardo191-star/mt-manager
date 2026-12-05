@@ -1,0 +1,165 @@
+.class public final Ll/۠ۛܿ;
+.super Ljava/lang/Object;
+.source "A6ZJ"
+
+
+# instance fields
+.field public final ֨:Z
+
+.field public final ֫:Ll/ܽۛܿ;
+
+.field public final ۟:Ll/ۙۗܿ;
+
+.field public final ۡ:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ll/ۙۗܿ;Ll/ܽۛܿ;Z)V
+    .registers 6
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const-string v0, "path"
+
+    invoke-static {p1, v0}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    iput-object p1, p0, Ll/۠ۛܿ;->ۡ:Ljava/lang/String;
+
+    const-string p1, "targetType"
+
+    invoke-static {p2, p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    iput-object p2, p0, Ll/۠ۛܿ;->۟:Ll/ۙۗܿ;
+
+    const-string p1, "access"
+
+    invoke-static {p3, p1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    iput-object p3, p0, Ll/۠ۛܿ;->֫:Ll/ܽۛܿ;
+
+    iput-boolean p4, p0, Ll/۠ۛܿ;->֨:Z
+
+    return-void
+.end method
+
+.method public static ֫(Ljava/util/List;)V
+    .registers 7
+
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_50
+
+    new-instance v0, Ljava/util/HashSet;
+
+    invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
+
+    const/4 v1, 0x0
+
+    :goto_c
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    move-result v2
+
+    if-ge v1, v2, :cond_4f
+
+    invoke-interface {p0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ll/۠ۛܿ;
+
+    iget-object v3, v2, Ll/۠ۛܿ;->ۡ:Ljava/lang/String;
+
+    invoke-virtual {v0, v3}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_47
+
+    invoke-virtual {v2}, Ll/۠ۛܿ;->֫()Z
+
+    move-result v3
+
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    move-result v4
+
+    const/4 v5, 0x1
+
+    sub-int/2addr v4, v5
+
+    if-ne v1, v4, :cond_2d
+
+    goto :goto_2e
+
+    :cond_2d
+    const/4 v5, 0x0
+
+    :goto_2e
+    if-ne v3, v5, :cond_3f
+
+    invoke-virtual {v2}, Ll/۠ۛܿ;->֫()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_3c
+
+    iget-object v2, v2, Ll/۠ۛܿ;->۟:Ll/ۙۗܿ;
+
+    sget-object v3, Ll/ۙۗܿ;->ᩴ:Ll/ۙۗܿ;
+
+    if-ne v2, v3, :cond_3f
+
+    :cond_3c
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_c
+
+    :cond_3f
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "Root directory rule must be last"
+
+    invoke-direct {p0, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_47
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "Duplicate file access rule path"
+
+    invoke-direct {p0, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_4f
+    return-void
+
+    :cond_50
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "Root rule is required"
+
+    invoke-direct {p0, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+
+# virtual methods
+.method public final ֫()Z
+    .registers 3
+
+    iget-object v0, p0, Ll/۠ۛܿ;->ۡ:Ljava/lang/String;
+
+    const-string v1, "/"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    return v0
+.end method

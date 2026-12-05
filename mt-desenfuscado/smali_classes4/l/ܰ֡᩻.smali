@@ -1,0 +1,107 @@
+.class public abstract Ll/ܰ֡᩻;
+.super Ljava/lang/Object;
+.source "KCC7"
+
+# interfaces
+.implements Ll/ۢܰ᩻;
+.implements Ljava/io/Serializable;
+
+
+# static fields
+.field public static final serialVersionUID:J = -0x44907a65b4c385f2L
+
+
+# virtual methods
+.method public final andThen(Ljava/util/function/Function;)Ljava/util/function/Function;
+    .registers 2
+
+    new-instance p1, Ljava/lang/NoSuchMethodError;
+
+    invoke-direct {p1}, Ljava/lang/NoSuchMethodError;-><init>()V
+
+    throw p1
+.end method
+
+.method public synthetic andThen(Ljava/util/function/IntUnaryOperator;)Ljava/util/function/IntUnaryOperator;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۗۨ᩸;->$default$andThen(Ljava/util/function/IntUnaryOperator;Ljava/util/function/IntUnaryOperator;)Ljava/util/function/IntUnaryOperator;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 2
+
+    invoke-interface {p0, p1}, Ll/ۗ۬᩻;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final applyAsInt(I)I
+    .registers 2
+
+    invoke-static {p1}, Ll/᩷ܽ۬;->֨(I)C
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Ll/ۢܰ᩻;->֨(C)C
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final compose(Ljava/util/function/Function;)Ljava/util/function/Function;
+    .registers 2
+
+    new-instance p1, Ljava/lang/NoSuchMethodError;
+
+    invoke-direct {p1}, Ljava/lang/NoSuchMethodError;-><init>()V
+
+    throw p1
+.end method
+
+.method public synthetic compose(Ljava/util/function/IntUnaryOperator;)Ljava/util/function/IntUnaryOperator;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۗۨ᩸;->$default$compose(Ljava/util/function/IntUnaryOperator;Ljava/util/function/IntUnaryOperator;)Ljava/util/function/IntUnaryOperator;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public synthetic get(Ljava/lang/Object;)Ljava/lang/Character;
+    .registers 2
+
+    invoke-static {p0, p1}, Ll/ۨܰ᩻;->֫(Ll/ܰ֡᩻;Ljava/lang/Object;)Ljava/lang/Character;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public bridge synthetic get(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 2
+
+    invoke-interface {p0, p1}, Ll/ۢܰ᩻;->get(Ljava/lang/Object;)Ljava/lang/Character;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public ֫(CC)C
+    .registers 3
+
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {p1}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    throw p1
+.end method

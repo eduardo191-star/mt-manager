@@ -1,0 +1,116 @@
+.class public final Ll/ܰ۬ۛ;
+.super Ll/ᩳ۬ۛ;
+.source "K7QT"
+
+
+# instance fields
+.field public final synthetic ᩵:Ll/֨֡ۛ;
+
+
+# direct methods
+.method public constructor <init>(Ll/֨֡ۛ;)V
+    .registers 6
+
+    iput-object p1, p0, Ll/ܰ۬ۛ;->᩵:Ll/֨֡ۛ;
+
+    sget-object v0, Ll/ۚܺۛ;->ܽ:Ll/ۚܺۛ;
+
+    const/4 v1, 0x1
+
+    new-array v1, v1, [Ll/ܽۚۛ;
+
+    sget-object v2, Ll/ܽۚۛ;->ۙ֫:Ll/ܽۚۛ;
+
+    const/4 v3, 0x0
+
+    aput-object v2, v1, v3
+
+    invoke-direct {p0, p1, v0, v1}, Ll/ᩳ۬ۛ;-><init>(Ll/֨֡ۛ;Ll/ۢܺۛ;[Ll/ܽۚۛ;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨()Ljava/util/Collection;
+    .registers 2
+
+    iget-object v0, p0, Ll/ᩳ۬ۛ;->۟:Ljava/util/Collection;
+
+    if-nez v0, :cond_8
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, v0}, Ll/ᩳ۬ۛ;->֫(Ljava/lang/Iterable;)V
+
+    :cond_8
+    iget-object v0, p0, Ll/ᩳ۬ۛ;->۟:Ljava/util/Collection;
+
+    return-object v0
+.end method
+
+.method public final ܶ()Ll/᩷۬ۛ;
+    .registers 3
+
+    const-string v0, "env.class.path"
+
+    invoke-static {v0}, Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    if-nez v0, :cond_16
+
+    const-string v1, "application.home"
+
+    invoke-static {v1}, Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    if-nez v1, :cond_16
+
+    const-string v0, "java.class.path"
+
+    invoke-static {v0}, Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    :cond_16
+    if-nez v0, :cond_1a
+
+    const-string v0, "."
+
+    :cond_1a
+    invoke-virtual {p0}, Ll/ܰ۬ۛ;->ܿ()Ll/᩷۬ۛ;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v0}, Ll/᩷۬ۛ;->֫(Ljava/lang/String;)V
+
+    return-object v1
+.end method
+
+.method public final ܿ()Ll/᩷۬ۛ;
+    .registers 5
+
+    new-instance v0, Ll/᩷۬ۛ;
+
+    iget-object v1, p0, Ll/ܰ۬ۛ;->᩵:Ll/֨֡ۛ;
+
+    invoke-direct {v0, v1}, Ll/᩷۬ۛ;-><init>(Ll/֨֡ۛ;)V
+
+    invoke-virtual {v0}, Ll/᩷۬ۛ;->֨()V
+
+    const/4 v2, 0x0
+
+    new-array v2, v2, [Ljava/lang/String;
+
+    const-string v3, "."
+
+    invoke-virtual {v1, v3, v2}, Ll/֨֡ۛ;->֫(Ljava/lang/String;[Ljava/lang/String;)Ll/ۜܳ᩻;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ll/᩷۬ۛ;->֫(Ll/ۜܳ᩻;)V
+
+    return-object v0
+.end method

@@ -1,0 +1,524 @@
+.class public Lcom/google/android/material/bottomnavigation/BottomNavigationMenuView;
+.super Lcom/google/android/material/navigation/NavigationBarMenuView;
+.source "BottomNavigationMenuView.java"
+
+
+# instance fields
+.field public final activeItemMaxWidth:I
+
+.field public final activeItemMinWidth:I
+
+.field public final inactiveItemMaxWidth:I
+
+.field public final inactiveItemMinWidth:I
+
+.field public itemHorizontalTranslationEnabled:Z
+
+.field public final tempChildWidths:Ljava/util/List;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .registers 3
+
+    invoke-direct {p0, p1}, Lcom/google/android/material/navigation/NavigationBarMenuView;-><init>(Landroid/content/Context;)V
+
+    new-instance p1, Ljava/util/ArrayList;
+
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object p1, p0, Lcom/google/android/material/bottomnavigation/BottomNavigationMenuView;->tempChildWidths:Ljava/util/List;
+
+    new-instance p1, Landroid/widget/FrameLayout$LayoutParams;
+
+    const/4 v0, -0x2
+
+    invoke-direct {p1, v0, v0}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
+
+    const/16 v0, 0x11
+
+    iput v0, p1, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
+
+    invoke-virtual {p0, p1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p1
+
+    sget v0, Ll/֡ܳ۬;->ܳ֨:I
+
+    invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v0
+
+    iput v0, p0, Lcom/google/android/material/bottomnavigation/BottomNavigationMenuView;->inactiveItemMaxWidth:I
+
+    sget v0, Ll/֡ܳ۬;->֫ۡ:I
+
+    invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v0
+
+    iput v0, p0, Lcom/google/android/material/bottomnavigation/BottomNavigationMenuView;->inactiveItemMinWidth:I
+
+    sget v0, Ll/֡ܳ۬;->ۘ֨:I
+
+    invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v0
+
+    iput v0, p0, Lcom/google/android/material/bottomnavigation/BottomNavigationMenuView;->activeItemMaxWidth:I
+
+    sget v0, Ll/֡ܳ۬;->۠֨:I
+
+    invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result p1
+
+    iput p1, p0, Lcom/google/android/material/bottomnavigation/BottomNavigationMenuView;->activeItemMinWidth:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public createNavigationBarItemView(Landroid/content/Context;)Lcom/google/android/material/navigation/NavigationBarItemView;
+    .registers 3
+
+    new-instance v0, Lcom/google/android/material/bottomnavigation/BottomNavigationItemView;
+
+    invoke-direct {v0, p1}, Lcom/google/android/material/bottomnavigation/BottomNavigationItemView;-><init>(Landroid/content/Context;)V
+
+    return-object v0
+.end method
+
+.method public isItemHorizontalTranslationEnabled()Z
+    .registers 2
+
+    iget-boolean v0, p0, Lcom/google/android/material/bottomnavigation/BottomNavigationMenuView;->itemHorizontalTranslationEnabled:Z
+
+    return v0
+.end method
+
+.method public onLayout(ZIIII)V
+    .registers 10
+
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    move-result p1
+
+    sub-int/2addr p4, p2
+
+    sub-int/2addr p5, p3
+
+    const/4 p2, 0x0
+
+    const/4 p3, 0x0
+
+    const/4 v0, 0x0
+
+    :goto_9
+    if-ge p3, p1, :cond_3d
+
+    invoke-virtual {p0, p3}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/view/View;->getVisibility()I
+
+    move-result v2
+
+    const/16 v3, 0x8
+
+    if-ne v2, v3, :cond_18
+
+    goto :goto_3a
+
+    :cond_18
+    sget v2, Ll/۟᩷;->֫:I
+
+    invoke-virtual {p0}, Landroid/view/View;->getLayoutDirection()I
+
+    move-result v2
+
+    const/4 v3, 0x1
+
+    if-ne v2, v3, :cond_2d
+
+    sub-int v2, p4, v0
+
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v3
+
+    sub-int v3, v2, v3
+
+    invoke-virtual {v1, v3, p2, v2, p5}, Landroid/view/View;->layout(IIII)V
+
+    goto :goto_35
+
+    :cond_2d
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v2
+
+    add-int/2addr v2, v0
+
+    invoke-virtual {v1, v0, p2, v2, p5}, Landroid/view/View;->layout(IIII)V
+
+    :goto_35
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v1
+
+    add-int/2addr v0, v1
+
+    :goto_3a
+    add-int/lit8 p3, p3, 0x1
+
+    goto :goto_9
+
+    :cond_3d
+    return-void
+.end method
+
+.method public onMeasure(II)V
+    .registers 14
+
+    invoke-virtual {p0}, Lcom/google/android/material/navigation/NavigationBarMenuView;->getMenu()Ll/ۘܿ;
+
+    move-result-object v0
+
+    invoke-static {p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
+
+    move-result p1
+
+    invoke-virtual {v0}, Ll/ۘܿ;->getVisibleItems()Ljava/util/ArrayList;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    move-result v1
+
+    iget-object v2, p0, Lcom/google/android/material/bottomnavigation/BottomNavigationMenuView;->tempChildWidths:Ljava/util/List;
+
+    invoke-interface {v2}, Ljava/util/List;->clear()V
+
+    invoke-static {p2}, Landroid/view/View$MeasureSpec;->getSize(I)I
+
+    move-result p2
+
+    const/high16 v2, 0x40000000    # 2.0f
+
+    invoke-static {p2, v2}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result v3
+
+    invoke-virtual {p0}, Lcom/google/android/material/navigation/NavigationBarMenuView;->getLabelVisibilityMode()I
+
+    move-result v4
+
+    invoke-virtual {p0, v4, v0}, Lcom/google/android/material/navigation/NavigationBarMenuView;->isShifting(II)Z
+
+    move-result v4
+
+    const/16 v5, 0x8
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x1
+
+    if-eqz v4, :cond_ae
+
+    invoke-virtual {p0}, Lcom/google/android/material/bottomnavigation/BottomNavigationMenuView;->isItemHorizontalTranslationEnabled()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_ae
+
+    invoke-virtual {p0}, Lcom/google/android/material/navigation/NavigationBarMenuView;->getSelectedItemPosition()I
+
+    move-result v4
+
+    invoke-virtual {p0, v4}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v4
+
+    iget v8, p0, Lcom/google/android/material/bottomnavigation/BottomNavigationMenuView;->activeItemMinWidth:I
+
+    invoke-virtual {v4}, Landroid/view/View;->getVisibility()I
+
+    move-result v9
+
+    if-eq v9, v5, :cond_5a
+
+    iget v9, p0, Lcom/google/android/material/bottomnavigation/BottomNavigationMenuView;->activeItemMaxWidth:I
+
+    const/high16 v10, -0x80000000
+
+    invoke-static {v9, v10}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result v9
+
+    invoke-virtual {v4, v9, v3}, Landroid/view/View;->measure(II)V
+
+    invoke-virtual {v4}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v9
+
+    invoke-static {v8, v9}, Ljava/lang/Math;->max(II)I
+
+    move-result v8
+
+    :cond_5a
+    invoke-virtual {v4}, Landroid/view/View;->getVisibility()I
+
+    move-result v4
+
+    if-eq v4, v5, :cond_62
+
+    const/4 v4, 0x1
+
+    goto :goto_63
+
+    :cond_62
+    const/4 v4, 0x0
+
+    :goto_63
+    sub-int/2addr v0, v4
+
+    iget v4, p0, Lcom/google/android/material/bottomnavigation/BottomNavigationMenuView;->inactiveItemMinWidth:I
+
+    mul-int v4, v4, v0
+
+    sub-int v4, p1, v4
+
+    iget v9, p0, Lcom/google/android/material/bottomnavigation/BottomNavigationMenuView;->activeItemMaxWidth:I
+
+    invoke-static {v8, v9}, Ljava/lang/Math;->min(II)I
+
+    move-result v8
+
+    invoke-static {v4, v8}, Ljava/lang/Math;->min(II)I
+
+    move-result v4
+
+    sub-int/2addr p1, v4
+
+    if-nez v0, :cond_78
+
+    goto :goto_79
+
+    :cond_78
+    move v7, v0
+
+    :goto_79
+    div-int v7, p1, v7
+
+    iget v8, p0, Lcom/google/android/material/bottomnavigation/BottomNavigationMenuView;->inactiveItemMaxWidth:I
+
+    invoke-static {v7, v8}, Ljava/lang/Math;->min(II)I
+
+    move-result v7
+
+    mul-int v0, v0, v7
+
+    sub-int/2addr p1, v0
+
+    const/4 v0, 0x0
+
+    :goto_85
+    if-ge v0, v1, :cond_e0
+
+    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v8
+
+    invoke-virtual {v8}, Landroid/view/View;->getVisibility()I
+
+    move-result v8
+
+    if-eq v8, v5, :cond_a1
+
+    invoke-virtual {p0}, Lcom/google/android/material/navigation/NavigationBarMenuView;->getSelectedItemPosition()I
+
+    move-result v8
+
+    if-ne v0, v8, :cond_99
+
+    move v8, v4
+
+    goto :goto_9a
+
+    :cond_99
+    move v8, v7
+
+    :goto_9a
+    if-lez p1, :cond_a2
+
+    add-int/lit8 v8, v8, 0x1
+
+    add-int/lit8 p1, p1, -0x1
+
+    goto :goto_a2
+
+    :cond_a1
+    const/4 v8, 0x0
+
+    :cond_a2
+    :goto_a2
+    iget-object v9, p0, Lcom/google/android/material/bottomnavigation/BottomNavigationMenuView;->tempChildWidths:Ljava/util/List;
+
+    invoke-static {v8}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v8
+
+    invoke-interface {v9, v8}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_85
+
+    :cond_ae
+    if-nez v0, :cond_b1
+
+    goto :goto_b2
+
+    :cond_b1
+    move v7, v0
+
+    :goto_b2
+    div-int v4, p1, v7
+
+    iget v7, p0, Lcom/google/android/material/bottomnavigation/BottomNavigationMenuView;->activeItemMaxWidth:I
+
+    invoke-static {v4, v7}, Ljava/lang/Math;->min(II)I
+
+    move-result v4
+
+    mul-int v0, v0, v4
+
+    sub-int/2addr p1, v0
+
+    const/4 v0, 0x0
+
+    :goto_be
+    if-ge v0, v1, :cond_e0
+
+    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v7
+
+    invoke-virtual {v7}, Landroid/view/View;->getVisibility()I
+
+    move-result v7
+
+    if-eq v7, v5, :cond_d3
+
+    if-lez p1, :cond_d1
+
+    add-int/lit8 v7, v4, 0x1
+
+    add-int/lit8 p1, p1, -0x1
+
+    goto :goto_d4
+
+    :cond_d1
+    move v7, v4
+
+    goto :goto_d4
+
+    :cond_d3
+    const/4 v7, 0x0
+
+    :goto_d4
+    iget-object v8, p0, Lcom/google/android/material/bottomnavigation/BottomNavigationMenuView;->tempChildWidths:Ljava/util/List;
+
+    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v7
+
+    invoke-interface {v8, v7}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_be
+
+    :cond_e0
+    const/4 p1, 0x0
+
+    :goto_e1
+    if-ge v6, v1, :cond_114
+
+    invoke-virtual {p0, v6}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+
+    move-result v4
+
+    if-ne v4, v5, :cond_ee
+
+    goto :goto_111
+
+    :cond_ee
+    iget-object v4, p0, Lcom/google/android/material/bottomnavigation/BottomNavigationMenuView;->tempChildWidths:Ljava/util/List;
+
+    invoke-interface {v4, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ljava/lang/Integer;
+
+    invoke-virtual {v4}, Ljava/lang/Integer;->intValue()I
+
+    move-result v4
+
+    invoke-static {v4, v2}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result v4
+
+    invoke-virtual {v0, v4, v3}, Landroid/view/View;->measure(II)V
+
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v4
+
+    invoke-virtual {v0}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v7
+
+    iput v7, v4, Landroid/view/ViewGroup$LayoutParams;->width:I
+
+    invoke-virtual {v0}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v0
+
+    add-int/2addr v0, p1
+
+    move p1, v0
+
+    :goto_111
+    add-int/lit8 v6, v6, 0x1
+
+    goto :goto_e1
+
+    :cond_114
+    invoke-virtual {p0, p1, p2}, Landroid/view/View;->setMeasuredDimension(II)V
+
+    return-void
+.end method
+
+.method public setItemHorizontalTranslationEnabled(Z)V
+    .registers 2
+
+    iput-boolean p1, p0, Lcom/google/android/material/bottomnavigation/BottomNavigationMenuView;->itemHorizontalTranslationEnabled:Z
+
+    return-void
+.end method

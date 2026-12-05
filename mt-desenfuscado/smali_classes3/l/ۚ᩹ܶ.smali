@@ -1,0 +1,93 @@
+.class public final Ll/ۚ᩹ܶ;
+.super Ll/ۜ᩹ܶ;
+.source "H88G"
+
+
+# static fields
+.field public static final ֫:Ll/ۚ᩹ܶ;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Ll/ۚ᩹ܶ;
+
+    invoke-direct {v0}, Ll/ۜ᩹ܶ;-><init>()V
+
+    sput-object v0, Ll/ۚ᩹ܶ;->֫:Ll/ۚ᩹ܶ;
+
+    return-void
+.end method
+
+.method public static bridge synthetic ܶ()Ll/ۚ᩹ܶ;
+    .registers 1
+
+    sget-object v0, Ll/ۚ᩹ܶ;->֫:Ll/ۚ᩹ܶ;
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final ֨()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "Secret Key"
+
+    return-object v0
+.end method
+
+.method public final ֫()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "Access Key"
+
+    return-object v0
+.end method
+
+.method public final ֫(Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+    .registers 3
+
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {p1}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    throw p1
+.end method
+
+.method public final ۙ()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "s3"
+
+    return-object v0
+.end method
+
+.method public final ۟()I
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final ۡ()Ljava/lang/String;
+    .registers 2
+
+    const v0, 0x7f12010e
+
+    invoke-static {v0}, Ll/ۗ֨ۨ;->֨(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final ᩵()Z
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method

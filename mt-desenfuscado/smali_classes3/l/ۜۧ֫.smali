@@ -1,0 +1,262 @@
+.class public final Ll/ۜۧ֫;
+.super Ljava/lang/Object;
+.source "H8RW"
+
+
+# direct methods
+.method public static ֨(Landroid/media/AudioManager;Ll/ᩴܰ֫;)Ll/ۘۧ֫;
+    .registers 3
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p1}, Ll/ᩴܰ֫;->֫()Ll/ۗܰ֫;
+
+    move-result-object p1
+
+    iget-object p1, p1, Ll/ۗܰ֫;->֫:Landroid/media/AudioAttributes;
+
+    invoke-virtual {p0, p1}, Landroid/media/AudioManager;->getAudioDevicesForAttributes(Landroid/media/AudioAttributes;)Ljava/util/List;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_15
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_15
+    new-instance p1, Ll/ۘۧ֫;
+
+    const/4 v0, 0x0
+
+    invoke-interface {p0, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ll/ۡ᩷۫;->֫(Ljava/lang/Object;)Landroid/media/AudioDeviceInfo;
+
+    move-result-object p0
+
+    invoke-direct {p1, p0}, Ll/ۘۧ֫;-><init>(Landroid/media/AudioDeviceInfo;)V
+
+    return-object p1
+.end method
+
+.method public static ֫(Landroid/media/AudioManager;Ll/ᩴܰ֫;)Ll/᩹ۧ֫;
+    .registers 9
+
+    invoke-virtual {p1}, Ll/ᩴܰ֫;->֫()Ll/ۗܰ֫;
+
+    move-result-object p1
+
+    iget-object p1, p1, Ll/ۗܰ֫;->֫:Landroid/media/AudioAttributes;
+
+    invoke-virtual {p0, p1}, Landroid/media/AudioManager;->getDirectProfilesForAttributes(Landroid/media/AudioAttributes;)Ljava/util/List;
+
+    move-result-object p0
+
+    new-instance p1, Ll/᩹ۧ֫;
+
+    new-instance v0, Ljava/util/HashMap;
+
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+
+    const/4 v1, 0x2
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    new-instance v2, Ljava/util/HashSet;
+
+    const/16 v3, 0xc
+
+    filled-new-array {v3}, [I
+
+    move-result-object v3
+
+    invoke-static {v3}, Ll/ᩴ۬֡;->֫([I)Ljava/util/List;
+
+    move-result-object v3
+
+    invoke-direct {v2, v3}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
+
+    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    :goto_2a
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    move-result v3
+
+    if-ge v2, v3, :cond_8f
+
+    invoke-interface {p0, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Landroid/media/AudioProfile;
+
+    invoke-virtual {v3}, Landroid/media/AudioProfile;->getEncapsulationType()I
+
+    move-result v4
+
+    const/4 v5, 0x1
+
+    if-ne v4, v5, :cond_3e
+
+    goto :goto_8c
+
+    :cond_3e
+    invoke-virtual {v3}, Landroid/media/AudioProfile;->getFormat()I
+
+    move-result v4
+
+    invoke-static {v4}, Ll/ᩳ᩺֫;->ܿ(I)Z
+
+    move-result v5
+
+    if-nez v5, :cond_55
+
+    sget-object v5, Ll/᩹ۧ֫;->ۡ:Ll/֡ܶ֡;
+
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v6
+
+    invoke-virtual {v5, v6}, Ll/֡ܶ֡;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_55
+
+    goto :goto_8c
+
+    :cond_55
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v5
+
+    invoke-virtual {v0, v5}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_78
+
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    invoke-virtual {v0, v4}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ljava/util/Set;
+
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {v3}, Landroid/media/AudioProfile;->getChannelMasks()[I
+
+    move-result-object v3
+
+    invoke-static {v3}, Ll/ᩴ۬֡;->֫([I)Ljava/util/List;
+
+    move-result-object v3
+
+    invoke-interface {v4, v3}, Ljava/util/Set;->addAll(Ljava/util/Collection;)Z
+
+    goto :goto_8c
+
+    :cond_78
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    new-instance v5, Ljava/util/HashSet;
+
+    invoke-virtual {v3}, Landroid/media/AudioProfile;->getChannelMasks()[I
+
+    move-result-object v3
+
+    invoke-static {v3}, Ll/ᩴ۬֡;->֫([I)Ljava/util/List;
+
+    move-result-object v3
+
+    invoke-direct {v5, v3}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
+
+    invoke-virtual {v0, v4, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :goto_8c
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_2a
+
+    :cond_8f
+    sget p0, Ll/۫ܶ֡;->ۗ:I
+
+    new-instance p0, Ll/۟ܶ֡;
+
+    invoke-direct {p0}, Ll/۟ܶ֡;-><init>()V
+
+    invoke-virtual {v0}, Ljava/util/HashMap;->entrySet()Ljava/util/Set;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :goto_9e
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_c3
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/util/Map$Entry;
+
+    new-instance v3, Ll/ۛۧ֫;
+
+    invoke-interface {v2}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ljava/lang/Integer;
+
+    invoke-virtual {v4}, Ljava/lang/Integer;->intValue()I
+
+    move-result v4
+
+    invoke-interface {v2}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/util/Set;
+
+    invoke-direct {v3, v4, v2}, Ll/ۛۧ֫;-><init>(ILjava/util/Set;)V
+
+    invoke-virtual {p0, v3}, Ll/ᩳ᩵֡;->֨(Ljava/lang/Object;)V
+
+    goto :goto_9e
+
+    :cond_c3
+    invoke-virtual {p0}, Ll/۟ܶ֡;->֫()Ll/۫ܶ֡;
+
+    move-result-object p0
+
+    invoke-direct {p1, v1, p0}, Ll/᩹ۧ֫;-><init>(ILjava/util/List;)V
+
+    return-object p1
+.end method

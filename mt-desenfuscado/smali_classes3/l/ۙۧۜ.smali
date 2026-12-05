@@ -1,0 +1,77 @@
+.class public final Ll/ۙۧۜ;
+.super Ll/۫۠ۜ;
+.source "X43L"
+
+
+# instance fields
+.field public final synthetic ᩹:Ll/ۢ۠ۜ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۢ۠ۜ;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۙۧۜ;->᩹:Ll/ۢ۠ۜ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֫(Ljava/lang/Object;Ll/۟ܽۜ;)Ljava/lang/Object;
+    .registers 5
+
+    check-cast p1, Ljava/lang/Void;
+
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    instance-of p1, p2, Ll/۫᩶ۜ;
+
+    if-nez p1, :cond_26
+
+    iget-object p1, p0, Ll/ۙۧۜ;->᩹:Ll/ۢ۠ۜ;
+
+    invoke-virtual {p1, p2}, Ll/ۢ۠ۜ;->᩹(Ll/۟ܽۜ;)Ll/۟ܽۜ;
+
+    move-result-object v0
+
+    sget-object v1, Ll/۟ܽۜ;->᩶:Ll/ۨ᩶ۜ;
+
+    if-eq v0, v1, :cond_21
+
+    if-eq v0, p2, :cond_21
+
+    if-nez v0, :cond_18
+
+    goto :goto_21
+
+    :cond_18
+    invoke-virtual {p1, p2}, Ll/ۢ۠ۜ;->֡(Ll/۟ܽۜ;)Ll/᩹ۧۛ;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v0}, Ll/᩹ۧۛ;->֨(Ljava/lang/Object;)Ll/᩹ۧۛ;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_21
+    :goto_21
+    invoke-virtual {p1, p2}, Ll/ۢ۠ۜ;->֡(Ll/۟ܽۜ;)Ll/᩹ۧۛ;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_26
+    check-cast p2, Ll/۫᩶ۜ;
+
+    invoke-virtual {p2}, Ll/۫᩶ۜ;->ۘ֫()Ll/᩹ۧۛ;
+
+    move-result-object p1
+
+    return-object p1
+.end method

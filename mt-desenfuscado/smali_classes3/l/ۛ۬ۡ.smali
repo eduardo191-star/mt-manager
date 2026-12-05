@@ -1,0 +1,18 @@
+.class public final Ll/ۛ۬ۡ;
+.super Ll/᩹۬ۡ;
+.source "W5XG"
+
+# interfaces
+.implements Ljava/lang/Iterable;
+
+
+# virtual methods
+.method public final iterator()Ljava/util/Iterator;
+    .registers 2
+
+    new-instance v0, Ll/ۜ۬ۡ;
+
+    invoke-direct {v0, p0}, Ll/ۜ۬ۡ;-><init>(Ll/ۛ۬ۡ;)V
+
+    return-object v0
+.end method

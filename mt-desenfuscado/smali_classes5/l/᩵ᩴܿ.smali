@@ -1,0 +1,55 @@
+.class public final Ll/᩵ᩴܿ;
+.super Ljava/lang/Object;
+.source "D6X3"
+
+
+# instance fields
+.field public final ֨:J
+
+.field public final ֫:Z
+
+.field public final ۡ:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(JLjava/lang/String;Z)V
+    .registers 5
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-boolean p4, p0, Ll/᩵ᩴܿ;->֫:Z
+
+    iput-wide p1, p0, Ll/᩵ᩴܿ;->֨:J
+
+    iput-object p3, p0, Ll/᩵ᩴܿ;->ۡ:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public static ֫()Ll/᩵ᩴܿ;
+    .registers 5
+
+    new-instance v0, Ll/᩵ᩴܿ;
+
+    const-wide/16 v1, 0x0
+
+    const-string v3, "missing"
+
+    const/4 v4, 0x0
+
+    invoke-direct {v0, v1, v2, v3, v4}, Ll/᩵ᩴܿ;-><init>(JLjava/lang/String;Z)V
+
+    return-object v0
+.end method
+
+.method public static ֫(JLjava/lang/String;)Ll/᩵ᩴܿ;
+    .registers 5
+
+    new-instance v0, Ll/᩵ᩴܿ;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, p0, p1, p2, v1}, Ll/᩵ᩴܿ;-><init>(JLjava/lang/String;Z)V
+
+    return-object v0
+.end method

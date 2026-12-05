@@ -1,0 +1,308 @@
+.class public Lnet/engio/mbassy/bus/MessagePublication;
+.super Ljava/lang/Object;
+.source "MessagePublication.java"
+
+# interfaces
+.implements Lnet/engio/mbassy/bus/IMessagePublication;
+
+
+# instance fields
+.field public volatile dispatched:Z
+
+.field public error:Lnet/engio/mbassy/bus/error/PublicationError;
+
+.field public final message:Ljava/lang/Object;
+
+.field public final runtime:Lnet/engio/mbassy/bus/BusRuntime;
+
+.field public volatile state:Lnet/engio/mbassy/bus/MessagePublication$State;
+
+.field public final subscriptions:Ljava/util/Collection;
+
+
+# direct methods
+.method public constructor <init>(Lnet/engio/mbassy/bus/BusRuntime;Ljava/util/Collection;Ljava/lang/Object;Lnet/engio/mbassy/bus/MessagePublication$State;)V
+    .registers 6
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    sget-object v0, Lnet/engio/mbassy/bus/MessagePublication$State;->Initial:Lnet/engio/mbassy/bus/MessagePublication$State;
+
+    iput-object v0, p0, Lnet/engio/mbassy/bus/MessagePublication;->state:Lnet/engio/mbassy/bus/MessagePublication$State;
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Lnet/engio/mbassy/bus/MessagePublication;->dispatched:Z
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lnet/engio/mbassy/bus/MessagePublication;->error:Lnet/engio/mbassy/bus/error/PublicationError;
+
+    iput-object p1, p0, Lnet/engio/mbassy/bus/MessagePublication;->runtime:Lnet/engio/mbassy/bus/BusRuntime;
+
+    iput-object p2, p0, Lnet/engio/mbassy/bus/MessagePublication;->subscriptions:Ljava/util/Collection;
+
+    iput-object p3, p0, Lnet/engio/mbassy/bus/MessagePublication;->message:Ljava/lang/Object;
+
+    iput-object p4, p0, Lnet/engio/mbassy/bus/MessagePublication;->state:Lnet/engio/mbassy/bus/MessagePublication$State;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public add(Lnet/engio/mbassy/subscription/Subscription;)Z
+    .registers 3
+
+    iget-object v0, p0, Lnet/engio/mbassy/bus/MessagePublication;->subscriptions:Ljava/util/Collection;
+
+    invoke-interface {v0, p1}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public execute()V
+    .registers 4
+
+    sget-object v0, Lnet/engio/mbassy/bus/MessagePublication$State;->Running:Lnet/engio/mbassy/bus/MessagePublication$State;
+
+    iput-object v0, p0, Lnet/engio/mbassy/bus/MessagePublication;->state:Lnet/engio/mbassy/bus/MessagePublication$State;
+
+    iget-object v0, p0, Lnet/engio/mbassy/bus/MessagePublication;->subscriptions:Ljava/util/Collection;
+
+    invoke-interface {v0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :goto_a
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1c
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lnet/engio/mbassy/subscription/Subscription;
+
+    iget-object v2, p0, Lnet/engio/mbassy/bus/MessagePublication;->message:Ljava/lang/Object;
+
+    invoke-virtual {v1, p0, v2}, Lnet/engio/mbassy/subscription/Subscription;->publish(Lnet/engio/mbassy/bus/MessagePublication;Ljava/lang/Object;)V
+
+    goto :goto_a
+
+    :cond_1c
+    sget-object v0, Lnet/engio/mbassy/bus/MessagePublication$State;->Finished:Lnet/engio/mbassy/bus/MessagePublication$State;
+
+    iput-object v0, p0, Lnet/engio/mbassy/bus/MessagePublication;->state:Lnet/engio/mbassy/bus/MessagePublication$State;
+
+    iget-boolean v0, p0, Lnet/engio/mbassy/bus/MessagePublication;->dispatched:Z
+
+    if-nez v0, :cond_57
+
+    invoke-virtual {p0}, Lnet/engio/mbassy/bus/MessagePublication;->isFilteredMessage()Z
+
+    move-result v0
+
+    if-nez v0, :cond_41
+
+    invoke-virtual {p0}, Lnet/engio/mbassy/bus/MessagePublication;->isDeadMessage()Z
+
+    move-result v0
+
+    if-nez v0, :cond_41
+
+    iget-object v0, p0, Lnet/engio/mbassy/bus/MessagePublication;->runtime:Lnet/engio/mbassy/bus/BusRuntime;
+
+    invoke-virtual {v0}, Lnet/engio/mbassy/bus/BusRuntime;->getProvider()Lnet/engio/mbassy/bus/common/PubSubSupport;
+
+    move-result-object v0
+
+    new-instance v1, Lnet/engio/mbassy/bus/common/FilteredMessage;
+
+    iget-object v2, p0, Lnet/engio/mbassy/bus/MessagePublication;->message:Ljava/lang/Object;
+
+    invoke-direct {v1, v2}, Lnet/engio/mbassy/bus/common/FilteredMessage;-><init>(Ljava/lang/Object;)V
+
+    invoke-interface {v0, v1}, Lnet/engio/mbassy/bus/common/PubSubSupport;->publish(Ljava/lang/Object;)Lnet/engio/mbassy/bus/IMessagePublication;
+
+    return-void
+
+    :cond_41
+    invoke-virtual {p0}, Lnet/engio/mbassy/bus/MessagePublication;->isDeadMessage()Z
+
+    move-result v0
+
+    if-nez v0, :cond_57
+
+    iget-object v0, p0, Lnet/engio/mbassy/bus/MessagePublication;->runtime:Lnet/engio/mbassy/bus/BusRuntime;
+
+    invoke-virtual {v0}, Lnet/engio/mbassy/bus/BusRuntime;->getProvider()Lnet/engio/mbassy/bus/common/PubSubSupport;
+
+    move-result-object v0
+
+    new-instance v1, Lnet/engio/mbassy/bus/common/DeadMessage;
+
+    iget-object v2, p0, Lnet/engio/mbassy/bus/MessagePublication;->message:Ljava/lang/Object;
+
+    invoke-direct {v1, v2}, Lnet/engio/mbassy/bus/common/DeadMessage;-><init>(Ljava/lang/Object;)V
+
+    invoke-interface {v0, v1}, Lnet/engio/mbassy/bus/common/PubSubSupport;->publish(Ljava/lang/Object;)Lnet/engio/mbassy/bus/IMessagePublication;
+
+    :cond_57
+    return-void
+.end method
+
+.method public getError()Lnet/engio/mbassy/bus/error/PublicationError;
+    .registers 2
+
+    iget-object v0, p0, Lnet/engio/mbassy/bus/MessagePublication;->error:Lnet/engio/mbassy/bus/error/PublicationError;
+
+    return-object v0
+.end method
+
+.method public getMessage()Ljava/lang/Object;
+    .registers 2
+
+    iget-object v0, p0, Lnet/engio/mbassy/bus/MessagePublication;->message:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public hasError()Z
+    .registers 2
+
+    iget-object v0, p0, Lnet/engio/mbassy/bus/MessagePublication;->error:Lnet/engio/mbassy/bus/error/PublicationError;
+
+    if-eqz v0, :cond_6
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_6
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public isDeadMessage()Z
+    .registers 3
+
+    iget-object v0, p0, Lnet/engio/mbassy/bus/MessagePublication;->message:Ljava/lang/Object;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    const-class v1, Lnet/engio/mbassy/bus/common/DeadMessage;
+
+    invoke-virtual {v1, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public isFilteredMessage()Z
+    .registers 3
+
+    iget-object v0, p0, Lnet/engio/mbassy/bus/MessagePublication;->message:Ljava/lang/Object;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    const-class v1, Lnet/engio/mbassy/bus/common/FilteredMessage;
+
+    invoke-virtual {v1, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public isFinished()Z
+    .registers 3
+
+    iget-object v0, p0, Lnet/engio/mbassy/bus/MessagePublication;->state:Lnet/engio/mbassy/bus/MessagePublication$State;
+
+    sget-object v1, Lnet/engio/mbassy/bus/MessagePublication$State;->Finished:Lnet/engio/mbassy/bus/MessagePublication$State;
+
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public isRunning()Z
+    .registers 3
+
+    iget-object v0, p0, Lnet/engio/mbassy/bus/MessagePublication;->state:Lnet/engio/mbassy/bus/MessagePublication$State;
+
+    sget-object v1, Lnet/engio/mbassy/bus/MessagePublication$State;->Running:Lnet/engio/mbassy/bus/MessagePublication$State;
+
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public isScheduled()Z
+    .registers 3
+
+    iget-object v0, p0, Lnet/engio/mbassy/bus/MessagePublication;->state:Lnet/engio/mbassy/bus/MessagePublication$State;
+
+    sget-object v1, Lnet/engio/mbassy/bus/MessagePublication$State;->Scheduled:Lnet/engio/mbassy/bus/MessagePublication$State;
+
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public markDispatched()V
+    .registers 2
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lnet/engio/mbassy/bus/MessagePublication;->dispatched:Z
+
+    return-void
+.end method
+
+.method public markError(Lnet/engio/mbassy/bus/error/PublicationError;)V
+    .registers 2
+
+    iput-object p1, p0, Lnet/engio/mbassy/bus/MessagePublication;->error:Lnet/engio/mbassy/bus/error/PublicationError;
+
+    return-void
+.end method
+
+.method public markScheduled()Lnet/engio/mbassy/bus/MessagePublication;
+    .registers 3
+
+    iget-object v0, p0, Lnet/engio/mbassy/bus/MessagePublication;->state:Lnet/engio/mbassy/bus/MessagePublication$State;
+
+    sget-object v1, Lnet/engio/mbassy/bus/MessagePublication$State;->Initial:Lnet/engio/mbassy/bus/MessagePublication$State;
+
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_e
+
+    sget-object v0, Lnet/engio/mbassy/bus/MessagePublication$State;->Scheduled:Lnet/engio/mbassy/bus/MessagePublication$State;
+
+    iput-object v0, p0, Lnet/engio/mbassy/bus/MessagePublication;->state:Lnet/engio/mbassy/bus/MessagePublication$State;
+
+    :cond_e
+    return-object p0
+.end method

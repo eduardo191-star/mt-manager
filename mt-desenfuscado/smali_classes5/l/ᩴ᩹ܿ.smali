@@ -1,0 +1,2202 @@
+.class public final Ll/ᩴ᩹ܿ;
+.super Ljava/lang/Object;
+.source "M6XL"
+
+
+# instance fields
+.field public final ֨:Ll/֨ᩴܿ;
+
+.field public final ֫:Ll/ܳ᩵᩵;
+
+
+# direct methods
+.method public constructor <init>(Ll/֨ᩴܿ;)V
+    .registers 4
+
+    new-instance v0, Ll/ܳ᩵᩵;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1}, Ll/ܳ᩵᩵;-><init>(I)V
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const-string v1, "support"
+
+    invoke-static {p1, v1}, Ll/֡ܿ᩸;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    iput-object p1, p0, Ll/ᩴ᩹ܿ;->֨:Ll/֨ᩴܿ;
+
+    iput-object v0, p0, Ll/ᩴ᩹ܿ;->֫:Ll/ܳ᩵᩵;
+
+    return-void
+.end method
+
+.method public static ֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+    .registers 16
+
+    const/4 v7, 0x1
+
+    invoke-static {}, Lbin/mt/json/JSON;->array()Lbin/mt/json/JSONArray;
+
+    move-result-object v8
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    move-object v0, p2
+
+    move-object v1, p3
+
+    move-object v2, p4
+
+    move-object v3, p5
+
+    move-object v4, p6
+
+    invoke-static/range {v0 .. v8}, Ll/ᩴ᩹ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;ZLbin/mt/json/JSONArray;)Lbin/mt/json/JSONObject;
+
+    move-result-object p2
+
+    const-string p3, "FILE_NOT_FOUND"
+
+    invoke-virtual {p3, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p3
+
+    const/4 p4, 0x0
+
+    const-string v0, "missing"
+
+    if-eqz p3, :cond_29
+
+    const-string p3, "source_stat"
+
+    invoke-virtual {p3, p5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p3
+
+    if-eqz p3, :cond_29
+
+    invoke-virtual {v0, p6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p3
+
+    if-nez p3, :cond_78
+
+    :cond_29
+    const-string p3, "FILE_NOT_REGULAR"
+
+    invoke-virtual {p3, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p3
+
+    if-eqz p3, :cond_41
+
+    const-string p3, "destination_stat"
+
+    invoke-virtual {p3, p5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p3
+
+    if-eqz p3, :cond_41
+
+    const-string p3, "directory"
+
+    invoke-virtual {p3, p6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p3
+
+    if-nez p3, :cond_78
+
+    :cond_41
+    const-string p3, "source_parent_stat"
+
+    invoke-virtual {p3, p5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p3
+
+    if-nez p3, :cond_51
+
+    const-string p3, "destination_parent_stat"
+
+    invoke-virtual {p3, p5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p3
+
+    if-eqz p3, :cond_70
+
+    :cond_51
+    const-string p3, "FILE_PARENT_NOT_FOUND"
+
+    invoke-virtual {p3, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p3
+
+    if-eqz p3, :cond_5f
+
+    invoke-virtual {v0, p6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p3
+
+    if-nez p3, :cond_78
+
+    :cond_5f
+    const-string p3, "FILE_NOT_DIRECTORY"
+
+    invoke-virtual {p3, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p3
+
+    if-eqz p3, :cond_70
+
+    const-string p3, "file"
+
+    invoke-virtual {p3, p6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p3
+
+    if-eqz p3, :cond_70
+
+    goto :goto_78
+
+    :cond_70
+    const-string p3, "FILE_ALREADY_EXISTS"
+
+    invoke-virtual {p3, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p3
+
+    if-eqz p3, :cond_7f
+
+    :cond_78
+    :goto_78
+    const-string p3, "warning"
+
+    invoke-static {p0, p1, p3, p4, p2}, Ll/ۘ᩵ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lbin/mt/json/JSONArray;Lbin/mt/json/JSONObject;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_7f
+    const-string p3, "fatal"
+
+    invoke-static {p0, p1, p3, p4, p2}, Ll/ۘ᩵ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lbin/mt/json/JSONArray;Lbin/mt/json/JSONObject;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private ֨(Ljava/lang/String;Ljava/lang/String;Ll/֨᩺ۙ;Ljava/lang/String;Ljava/lang/String;)V
+    .registers 7
+
+    new-instance v0, Ll/ۜ᩹ܿ;
+
+    invoke-direct {v0, p1, p2, p4, p5}, Ll/ۜ᩹ܿ;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object p1, p0, Ll/ᩴ᩹ܿ;->֨:Ll/֨ᩴܿ;
+
+    invoke-virtual {p1, p3, v0}, Ll/֨ᩴܿ;->֫(Ll/֨᩺ۙ;Ll/֫ᩴܿ;)V
+
+    return-void
+.end method
+
+.method public static ֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;ZLbin/mt/json/JSONArray;)Lbin/mt/json/JSONObject;
+    .registers 11
+
+    const-string v0, "path"
+
+    const-string v1, "targetPath"
+
+    invoke-static {v0, p0, v1, p1}, Ll/֨᩵ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object p0
+
+    const-string p1, "policyRevision"
+
+    invoke-virtual {p0, p1, p2}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object p0
+
+    const-string p1, "operation"
+
+    invoke-virtual {p0, p1, p3}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object p0
+
+    const-string p1, "backendReason"
+
+    invoke-virtual {p0, p1, p4}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Ljava/lang/String;)Lbin/mt/json/JSONObject;
+
+    move-result-object p0
+
+    const-string p1, "changed"
+
+    invoke-virtual {p0, p1, p5}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Z)Lbin/mt/json/JSONObject;
+
+    move-result-object p0
+
+    if-nez p6, :cond_25
+
+    sget-object p1, Lbin/mt/json/JSON;->NULL:Lbin/mt/json/JSONValue;
+
+    goto :goto_29
+
+    :cond_25
+    invoke-static {p6}, Lbin/mt/json/JSON;->value(Ljava/lang/String;)Lbin/mt/json/JSONValue;
+
+    move-result-object p1
+
+    :goto_29
+    const-string p2, "operationMode"
+
+    invoke-virtual {p0, p2, p1}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object p0
+
+    const-string p1, "stateKnown"
+
+    invoke-virtual {p0, p1, p7}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Z)Lbin/mt/json/JSONObject;
+
+    move-result-object p0
+
+    new-instance p1, Lbin/mt/json/JSONArray;
+
+    invoke-direct {p1, p8}, Lbin/mt/json/JSONArray;-><init>(Lbin/mt/json/JSONArray;)V
+
+    const-string p2, "warnings"
+
+    invoke-virtual {p0, p2, p1}, Lbin/mt/json/JSONObject;->add(Ljava/lang/String;Lbin/mt/json/JSONValue;)Lbin/mt/json/JSONObject;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static ֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .registers 12
+
+    :try_start_0
+    const-string v0, "sourcePath"
+
+    invoke-static {p0, v0}, Ll/᩶᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+    :try_end_6
+    .catch Ll/ۘ᩵ܿ; {:try_start_0 .. :try_end_6} :catch_1d
+
+    invoke-static {p0, p1}, Ll/᩶᩹ܿ;->֫(Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_d
+
+    return-object p0
+
+    :cond_d
+    const-string v6, "source_tree"
+
+    const-string v7, "entry_outside_source"
+
+    const-string v1, "FILE_MOVE_FAILED"
+
+    const-string v2, "The storage backend returned an entry outside the source directory."
+
+    move-object v3, p1
+
+    move-object v4, p2
+
+    move-object v5, p3
+
+    invoke-static/range {v1 .. v7}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    throw p0
+
+    :catch_1d
+    const-string v5, "source_tree"
+
+    const-string v6, "invalid_entry_path"
+
+    const-string v0, "FILE_MOVE_FAILED"
+
+    const-string v1, "The storage backend returned an invalid directory entry path."
+
+    move-object v2, p1
+
+    move-object v3, p2
+
+    move-object v4, p3
+
+    invoke-static/range {v0 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    throw p0
+.end method
+
+.method public static ֫(Ljava/lang/String;Ljava/lang/String;Ll/֨᩺ۙ;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .registers 13
+
+    invoke-virtual {p2}, Ll/֨᩺ۙ;->getParent()Ljava/lang/String;
+
+    move-result-object p2
+
+    if-eqz p2, :cond_7
+
+    return-object p2
+
+    :cond_7
+    const-string p2, "The "
+
+    const-string v0, " path has no parent directory."
+
+    invoke-static {p2, p4, v0}, Ll/᩹ܽ֫;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    const-string p2, "_parent_stat"
+
+    invoke-virtual {p4, p2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v6
+
+    const-string v7, "parent_missing"
+
+    const-string v1, "FILE_PARENT_NOT_FOUND"
+
+    move-object v3, p0
+
+    move-object v4, p1
+
+    move-object v5, p3
+
+    invoke-static/range {v1 .. v7}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    throw p0
+.end method
+
+.method public static ֫(Ll/ܶ᩺ۙ;)Ljava/lang/String;
+    .registers 2
+
+    sget-object v0, Ll/ۛ᩹ܿ;->֫:[I
+
+    invoke-virtual {p0}, Ljava/lang/Enum;->ordinal()I
+
+    move-result p0
+
+    aget p0, v0, p0
+
+    const/4 v0, 0x1
+
+    if-eq p0, v0, :cond_29
+
+    const/4 v0, 0x2
+
+    if-eq p0, v0, :cond_26
+
+    const/4 v0, 0x3
+
+    if-eq p0, v0, :cond_23
+
+    const/4 v0, 0x4
+
+    if-eq p0, v0, :cond_20
+
+    const/4 v0, 0x5
+
+    if-ne p0, v0, :cond_1a
+
+    const-string p0, "other"
+
+    return-object p0
+
+    :cond_1a
+    new-instance p0, Ljava/lang/IncompatibleClassChangeError;
+
+    invoke-direct {p0}, Ljava/lang/IncompatibleClassChangeError;-><init>()V
+
+    throw p0
+
+    :cond_20
+    const-string p0, "link"
+
+    return-object p0
+
+    :cond_23
+    const-string p0, "missing"
+
+    return-object p0
+
+    :cond_26
+    const-string p0, "directory"
+
+    return-object p0
+
+    :cond_29
+    const-string p0, "file"
+
+    return-object p0
+.end method
+
+.method private ֫(Ll/ܺۛܿ;Ljava/lang/String;Ljava/lang/String;Z)Ll/ۗ᩹ܿ;
+    .registers 35
+
+    move-object/from16 v7, p0
+
+    move-object/from16 v0, p1
+
+    move-object/from16 v8, p2
+
+    move-object/from16 v9, p3
+
+    const-string v10, "File move notification could not be completed."
+
+    iget-object v11, v7, Ll/ᩴ᩹ܿ;->֫:Ll/ܳ᩵᩵;
+
+    iget-object v1, v0, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    iget-object v12, v7, Ll/ᩴ᩹ܿ;->֨:Ll/֨ᩴܿ;
+
+    invoke-virtual {v12, v8}, Ll/֨ᩴܿ;->ۡ(Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object v13
+
+    invoke-virtual {v12, v9}, Ll/֨ᩴܿ;->ۡ(Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object v14
+
+    invoke-direct {v7, v13}, Ll/ᩴ᩹ܿ;->֫(Ll/֨᩺ۙ;)Ll/۫᩺ۙ;
+
+    move-result-object v15
+
+    invoke-direct {v7, v14}, Ll/ᩴ᩹ܿ;->֫(Ll/֨᩺ۙ;)Ll/۫᩺ۙ;
+
+    move-result-object v16
+
+    iget-object v4, v0, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    sget-object v2, Ll/ۛ᩹ܿ;->֫:[I
+
+    invoke-virtual {v15}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v3
+
+    aget v3, v2, v3
+
+    const/4 v5, 0x3
+
+    if-eq v3, v5, :cond_4e3
+
+    const/4 v5, 0x4
+
+    if-eq v3, v5, :cond_4d2
+
+    const/4 v5, 0x5
+
+    if-eq v3, v5, :cond_4c1
+
+    iget-object v4, v0, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    invoke-virtual {v15}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v3
+
+    sget-object v5, Ll/ܶ᩺ۙ;->ۗ:Ll/ܶ᩺ۙ;
+
+    const/4 v6, 0x1
+
+    if-ne v3, v5, :cond_b0
+
+    if-nez p4, :cond_9f
+
+    invoke-virtual/range {v16 .. v16}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v3
+
+    aget v2, v2, v3
+
+    if-eq v2, v6, :cond_8e
+
+    const/4 v3, 0x2
+
+    if-eq v2, v3, :cond_7d
+
+    const/4 v3, 0x4
+
+    if-eq v2, v3, :cond_6c
+
+    const/4 v3, 0x5
+
+    if-eq v2, v3, :cond_5b
+
+    goto/16 :goto_11e
+
+    :cond_5b
+    const-string v5, "destination_stat"
+
+    const-string v6, "other"
+
+    const-string v0, "FILE_UNSUPPORTED_TYPE"
+
+    const-string v1, "The destination node type cannot be replaced by the generic file tool."
+
+    move-object/from16 v2, p2
+
+    move-object/from16 v3, p3
+
+    invoke-static/range {v0 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_6c
+    const-string v5, "destination_stat"
+
+    const-string v6, "link"
+
+    const-string v0, "FILE_IS_SYMLINK"
+
+    const-string v1, "Symbolic links cannot be replaced by the generic file tool."
+
+    move-object/from16 v2, p2
+
+    move-object/from16 v3, p3
+
+    invoke-static/range {v0 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_7d
+    const-string v5, "destination_stat"
+
+    const-string v6, "directory"
+
+    const-string v0, "FILE_DIRECTORY_MERGE_UNSUPPORTED"
+
+    const-string v1, "Directory merging is not supported by the generic file tool."
+
+    move-object/from16 v2, p2
+
+    move-object/from16 v3, p3
+
+    invoke-static/range {v0 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_8e
+    const-string v5, "destination_stat"
+
+    const-string v6, "file"
+
+    const-string v0, "FILE_ALREADY_EXISTS"
+
+    const-string v1, "The destination of a directory move must not already exist."
+
+    move-object/from16 v2, p2
+
+    move-object/from16 v3, p3
+
+    invoke-static/range {v0 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_9f
+    const-string v5, "prepare"
+
+    const-string v6, "directory_overwrite_unsupported"
+
+    const-string v0, "FILE_DIRECTORY_MERGE_UNSUPPORTED"
+
+    const-string v1, "Directory moves require overwrite=false and never replace a target."
+
+    move-object/from16 v2, p2
+
+    move-object/from16 v3, p3
+
+    invoke-static/range {v0 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_b0
+    if-nez p4, :cond_d2
+
+    invoke-virtual/range {v16 .. v16}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v2
+
+    sget-object v3, Ll/ܶ᩺ۙ;->᩶:Ll/ܶ᩺ۙ;
+
+    if-ne v2, v3, :cond_bb
+
+    goto :goto_d2
+
+    :cond_bb
+    invoke-virtual/range {v16 .. v16}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ll/ᩴ᩹ܿ;->֫(Ll/ܶ᩺ۙ;)Ljava/lang/String;
+
+    move-result-object v6
+
+    const-string v0, "FILE_ALREADY_EXISTS"
+
+    const-string v1, "The destination already exists and overwrite is false."
+
+    const-string v5, "destination_stat"
+
+    move-object/from16 v2, p2
+
+    move-object/from16 v3, p3
+
+    invoke-static/range {v0 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_d2
+    :goto_d2
+    if-eqz p4, :cond_11e
+
+    invoke-virtual/range {v16 .. v16}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v2
+
+    sget-object v3, Ll/ܶ᩺ۙ;->ᩴ:Ll/ܶ᩺ۙ;
+
+    if-eq v2, v3, :cond_10d
+
+    invoke-virtual/range {v16 .. v16}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v2
+
+    sget-object v3, Ll/ܶ᩺ۙ;->ܽ:Ll/ܶ᩺ۙ;
+
+    if-eq v2, v3, :cond_fc
+
+    invoke-virtual/range {v16 .. v16}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v2
+
+    if-eq v2, v5, :cond_eb
+
+    goto :goto_11e
+
+    :cond_eb
+    const-string v5, "destination_stat"
+
+    const-string v6, "directory"
+
+    const-string v0, "FILE_NOT_REGULAR"
+
+    const-string v1, "A regular file cannot replace a directory."
+
+    move-object/from16 v2, p2
+
+    move-object/from16 v3, p3
+
+    invoke-static/range {v0 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_fc
+    const-string v5, "destination_stat"
+
+    const-string v6, "other"
+
+    const-string v0, "FILE_UNSUPPORTED_TYPE"
+
+    const-string v1, "The destination node type cannot be replaced by the generic file tool."
+
+    move-object/from16 v2, p2
+
+    move-object/from16 v3, p3
+
+    invoke-static/range {v0 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_10d
+    const-string v5, "destination_stat"
+
+    const-string v6, "link"
+
+    const-string v0, "FILE_IS_SYMLINK"
+
+    const-string v1, "Symbolic links cannot be replaced by the generic file tool."
+
+    move-object/from16 v2, p2
+
+    move-object/from16 v3, p3
+
+    invoke-static/range {v0 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_11e
+    :goto_11e
+    invoke-virtual {v15}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v2
+
+    if-ne v2, v5, :cond_13e
+
+    invoke-static {v9, v8}, Ll/᩶᩹ܿ;->֫(Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_12b
+
+    goto :goto_13e
+
+    :cond_12b
+    iget-object v4, v0, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    const-string v5, "prepare"
+
+    const-string v6, "destination_is_descendant"
+
+    const-string v0, "FILE_MOVE_INTO_DESCENDANT"
+
+    const-string v1, "A directory cannot be moved into itself or one of its descendants."
+
+    move-object/from16 v2, p2
+
+    move-object/from16 v3, p3
+
+    invoke-static/range {v0 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_13e
+    :goto_13e
+    const-string v2, "source"
+
+    invoke-static {v8, v9, v13, v1, v2}, Ll/ᩴ᩹ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ll/֨᩺ۙ;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v6
+
+    const-string v2, "destination"
+
+    invoke-static {v8, v9, v14, v1, v2}, Ll/ᩴ᩹ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ll/֨᩺ۙ;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v0, v6}, Ll/ܺۛܿ;->۟(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v5}, Ll/ܺۛܿ;->۟(Ljava/lang/String;)V
+
+    iget-object v4, v0, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    const-string v17, "source"
+
+    move-object/from16 v1, p0
+
+    move-object/from16 v2, p2
+
+    move-object/from16 v3, p3
+
+    move-object/from16 v18, v4
+
+    move-object v4, v6
+
+    move-object/from16 p4, v5
+
+    move-object/from16 v5, v18
+
+    move-object/from16 v18, v10
+
+    move-object v10, v6
+
+    move-object/from16 v6, v17
+
+    invoke-direct/range {v1 .. v6}, Ll/ᩴ᩹ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v5, v0, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    const-string v6, "destination"
+
+    move-object/from16 v4, p4
+
+    invoke-direct/range {v1 .. v6}, Ll/ᩴ᩹ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v5, v0, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    const-string v6, "source_parent_links"
+
+    move-object v4, v13
+
+    invoke-direct/range {v1 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ll/֨᩺ۙ;Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v5, v0, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    const-string v6, "destination_parent_links"
+
+    move-object v4, v14
+
+    invoke-direct/range {v1 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ll/֨᩺ۙ;Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual/range {v16 .. v16}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v1
+
+    sget-object v2, Ll/ܶ᩺ۙ;->᩶:Ll/ܶ᩺ۙ;
+
+    if-ne v1, v2, :cond_18d
+
+    sget-object v1, Ll/ܿ᩺ۙ;->ۘ:Ll/ܿ᩺ۙ;
+
+    goto :goto_18f
+
+    :cond_18d
+    sget-object v1, Ll/ܿ᩺ۙ;->۠:Ll/ܿ᩺ۙ;
+
+    :goto_18f
+    move-object v14, v1
+
+    invoke-virtual {v13}, Ll/֨᩺ۙ;->ۗ()Ll/ۨ᩺ۙ;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v14}, Ll/ۨ᩺ۙ;->֫(Ll/ܿ᩺ۙ;)Ll/᩵᩺ۙ;
+
+    move-result-object v1
+
+    sget-object v2, Ll/᩵᩺ۙ;->ܽ:Ll/᩵᩺ۙ;
+
+    if-eq v1, v2, :cond_4a6
+
+    :goto_19c
+    invoke-virtual {v12}, Ll/֨ᩴܿ;->֫()Ll/ܺۛܿ;
+
+    move-result-object v13
+
+    invoke-virtual {v13, v8}, Ll/ܺۛܿ;->۟(Ljava/lang/String;)V
+
+    iget-object v6, v13, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    invoke-virtual {v13, v8}, Ll/ܺۛܿ;->֨(Ljava/lang/String;)V
+
+    invoke-virtual {v13, v9}, Ll/ܺۛܿ;->۟(Ljava/lang/String;)V
+
+    invoke-virtual {v13, v9}, Ll/ܺۛܿ;->֨(Ljava/lang/String;)V
+
+    invoke-virtual {v13, v10}, Ll/ܺۛܿ;->۟(Ljava/lang/String;)V
+
+    move-object/from16 v5, p4
+
+    invoke-virtual {v13, v5}, Ll/ܺۛܿ;->۟(Ljava/lang/String;)V
+
+    invoke-virtual {v12, v8}, Ll/֨ᩴܿ;->ۡ(Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object v4
+
+    invoke-virtual {v12, v9}, Ll/֨ᩴܿ;->ۡ(Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object v3
+
+    invoke-direct {v7, v4}, Ll/ᩴ᩹ܿ;->֫(Ll/֨᩺ۙ;)Ll/۫᩺ۙ;
+
+    move-result-object v2
+
+    invoke-direct {v7, v3}, Ll/ᩴ᩹ܿ;->֫(Ll/֨᩺ۙ;)Ll/۫᩺ۙ;
+
+    move-result-object v17
+
+    iget-object v1, v13, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    move-object/from16 v0, p2
+
+    move-object/from16 v19, v1
+
+    move-object/from16 v1, p3
+
+    move-object/from16 p1, v2
+
+    move-object v2, v15
+
+    move-object/from16 v20, v3
+
+    move-object/from16 v3, v16
+
+    move-object/from16 v21, v4
+
+    move-object/from16 v4, p1
+
+    move-object/from16 v22, v5
+
+    move-object/from16 v5, v17
+
+    move-object/from16 v17, v11
+
+    move-object v11, v6
+
+    move-object/from16 v6, v19
+
+    invoke-static/range {v0 .. v6}, Ll/ᩴ᩹ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ll/۫᩺ۙ;Ll/۫᩺ۙ;Ll/۫᩺ۙ;Ll/۫᩺ۙ;Ljava/lang/String;)V
+
+    iget-object v5, v13, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    const-string v6, "source"
+
+    move-object/from16 v1, p0
+
+    move-object/from16 v2, p2
+
+    move-object/from16 v3, p3
+
+    move-object v4, v10
+
+    invoke-direct/range {v1 .. v6}, Ll/ᩴ᩹ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v5, v13, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    const-string v6, "destination"
+
+    move-object/from16 v4, v22
+
+    invoke-direct/range {v1 .. v6}, Ll/ᩴ᩹ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v5, v13, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    const-string v6, "source_parent_links"
+
+    move-object/from16 v4, v21
+
+    invoke-direct/range {v1 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ll/֨᩺ۙ;Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v5, v13, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    const-string v6, "destination_parent_links"
+
+    move-object/from16 v4, v20
+
+    invoke-direct/range {v1 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ll/֨᩺ۙ;Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual/range {p1 .. p1}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v0
+
+    sget-object v1, Ll/ܶ᩺ۙ;->ۗ:Ll/ܶ᩺ۙ;
+
+    if-ne v0, v1, :cond_2c4
+
+    new-instance v0, Ljava/util/ArrayDeque;
+
+    invoke-direct {v0}, Ljava/util/ArrayDeque;-><init>()V
+
+    new-instance v1, Ljava/util/HashSet;
+
+    invoke-direct {v1}, Ljava/util/HashSet;-><init>()V
+
+    move-object/from16 v2, p1
+
+    invoke-virtual {v0, v2}, Ljava/util/ArrayDeque;->add(Ljava/lang/Object;)Z
+
+    :cond_225
+    :goto_225
+    invoke-virtual {v0}, Ljava/util/ArrayDeque;->isEmpty()Z
+
+    move-result v2
+
+    if-nez v2, :cond_2c4
+
+    invoke-virtual {v0}, Ljava/util/ArrayDeque;->removeFirst()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ll/۫᩺ۙ;
+
+    invoke-virtual {v2}, Ll/۫᩺ۙ;->֫()Ll/֨᩺ۙ;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ll/֨᩺ۙ;->۬֫()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {v3, v8, v9, v11}, Ll/ᩴ᩹ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v1, v3}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_244
+
+    goto :goto_225
+
+    :cond_244
+    invoke-virtual {v2}, Ll/۫᩺ۙ;->֫()Ll/֨᩺ۙ;
+
+    move-result-object v3
+
+    :try_start_248
+    invoke-virtual {v3}, Ll/֨᩺ۙ;->ۗ()Ll/ۨ᩺ۙ;
+
+    move-result-object v3
+
+    invoke-virtual {v3, v2}, Ll/ۨ᩺ۙ;->֫(Ll/۫᩺ۙ;)Ljava/util/List;
+
+    move-result-object v2
+    :try_end_250
+    .catch Ll/۟᩺ۙ; {:try_start_248 .. :try_end_250} :catch_2be
+
+    invoke-interface {v2}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :goto_254
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_225
+
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ll/۫᩺ۙ;
+
+    invoke-virtual {v3}, Ll/۫᩺ۙ;->֫()Ll/֨᩺ۙ;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Ll/֨᩺ۙ;->۬֫()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v4, v8, v9, v11}, Ll/ᩴ᩹ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static/range {p3 .. p3}, Ll/ۡ᩷۫;->֫(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v5
+
+    invoke-virtual/range {p2 .. p2}, Ljava/lang/String;->length()I
+
+    move-result v6
+
+    invoke-virtual {v4, v6}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v3}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v6
+
+    move-object/from16 p1, v1
+
+    sget-object v1, Ll/ܶ᩺ۙ;->᩶:Ll/ܶ᩺ۙ;
+
+    if-ne v6, v1, :cond_28a
+
+    goto :goto_2bb
+
+    :cond_28a
+    invoke-virtual {v13, v4}, Ll/ܺۛܿ;->۟(Ljava/lang/String;)V
+
+    invoke-virtual {v13, v5}, Ll/ܺۛܿ;->۟(Ljava/lang/String;)V
+
+    sget-object v1, Ll/ۛ᩹ܿ;->֫:[I
+
+    invoke-virtual {v3}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v6
+
+    invoke-virtual {v6}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v6
+
+    aget v1, v1, v6
+
+    const/4 v6, 0x2
+
+    if-eq v1, v6, :cond_2b8
+
+    const/4 v3, 0x5
+
+    if-eq v1, v3, :cond_2a3
+
+    goto :goto_2bb
+
+    :cond_2a3
+    iget-object v0, v13, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    const-string v28, "source_tree"
+
+    const-string v29, "other"
+
+    const-string v23, "FILE_UNSUPPORTED_TYPE"
+
+    const-string v24, "A directory move cannot include an unsupported special node."
+
+    move-object/from16 v25, v4
+
+    move-object/from16 v26, v5
+
+    move-object/from16 v27, v0
+
+    invoke-static/range {v23 .. v29}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_2b8
+    invoke-virtual {v0, v3}, Ljava/util/ArrayDeque;->addLast(Ljava/lang/Object;)V
+
+    :goto_2bb
+    move-object/from16 v1, p1
+
+    goto :goto_254
+
+    :catch_2be
+    move-exception v0
+
+    invoke-static {v0}, Ll/֨ᩴܿ;->֫(Ll/۟᩺ۙ;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_2c4
+    invoke-virtual {v12}, Ll/֨ᩴܿ;->֫()Ll/ܺۛܿ;
+
+    move-result-object v13
+
+    iget-object v0, v13, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    invoke-virtual {v11, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2d6
+
+    move-object/from16 v11, v17
+
+    move-object/from16 p4, v22
+
+    goto/16 :goto_19c
+
+    :cond_2d6
+    invoke-virtual {v12, v8}, Ll/֨ᩴܿ;->ۡ(Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object v11
+
+    invoke-virtual {v12, v9}, Ll/֨ᩴܿ;->ۡ(Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object v6
+
+    invoke-direct {v7, v11}, Ll/ᩴ᩹ܿ;->֫(Ll/֨᩺ۙ;)Ll/۫᩺ۙ;
+
+    move-result-object v4
+
+    invoke-direct {v7, v6}, Ll/ᩴ᩹ܿ;->֫(Ll/֨᩺ۙ;)Ll/۫᩺ۙ;
+
+    move-result-object v5
+
+    iget-object v3, v13, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    move-object/from16 v0, p2
+
+    move-object/from16 v1, p3
+
+    move-object v2, v15
+
+    move-object/from16 v19, v3
+
+    move-object/from16 v3, v16
+
+    move-object/from16 p1, v6
+
+    move-object/from16 v6, v19
+
+    invoke-static/range {v0 .. v6}, Ll/ᩴ᩹ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ll/۫᩺ۙ;Ll/۫᩺ۙ;Ll/۫᩺ۙ;Ll/۫᩺ۙ;Ljava/lang/String;)V
+
+    iget-object v5, v13, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    const-string v6, "source"
+
+    move-object/from16 v1, p0
+
+    move-object/from16 v2, p2
+
+    move-object/from16 v3, p3
+
+    move-object v4, v10
+
+    invoke-direct/range {v1 .. v6}, Ll/ᩴ᩹ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v5, v13, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    const-string v6, "destination"
+
+    move-object/from16 v4, v22
+
+    invoke-direct/range {v1 .. v6}, Ll/ᩴ᩹ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v5, v13, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    const-string v6, "source_parent_links"
+
+    move-object v4, v11
+
+    invoke-direct/range {v1 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ll/֨᩺ۙ;Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v5, v13, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    const-string v6, "destination_parent_links"
+
+    move-object/from16 v4, p1
+
+    invoke-direct/range {v1 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ll/֨᩺ۙ;Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v11}, Ll/֨᩺ۙ;->ۗ()Ll/ۨ᩺ۙ;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v14}, Ll/ۨ᩺ۙ;->֫(Ll/ܿ᩺ۙ;)Ll/᩵᩺ۙ;
+
+    move-result-object v1
+
+    sget-object v2, Ll/᩵᩺ۙ;->ܽ:Ll/᩵᩺ۙ;
+
+    if-eq v1, v2, :cond_48b
+
+    sget-object v2, Ll/᩵᩺ۙ;->ۗ:Ll/᩵᩺ۙ;
+
+    if-ne v1, v2, :cond_333
+
+    const-string v2, "atomic"
+
+    goto :goto_335
+
+    :cond_333
+    const-string v2, "best_effort"
+
+    :goto_335
+    invoke-static {}, Lbin/mt/json/JSON;->array()Lbin/mt/json/JSONArray;
+
+    move-result-object v3
+
+    const/4 v4, 0x0
+
+    :try_start_33a
+    sget-object v5, Ll/ܿ᩺ۙ;->۠:Ll/ܿ᩺ۙ;
+
+    if-ne v14, v5, :cond_344
+
+    move-object/from16 v5, p1
+
+    invoke-virtual {v0, v5}, Ll/ۨ᩺ۙ;->֨(Ll/֨᩺ۙ;)V
+
+    goto :goto_349
+
+    :cond_344
+    move-object/from16 v5, p1
+
+    invoke-virtual {v0, v5}, Ll/ۨ᩺ۙ;->֫(Ll/֨᩺ۙ;)V
+    :try_end_349
+    .catch Ll/۟᩺ۙ; {:try_start_33a .. :try_end_349} :catch_386
+
+    :goto_349
+    invoke-virtual {v15}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v0
+
+    sget-object v1, Ll/ܶ᩺ۙ;->ۗ:Ll/ܶ᩺ۙ;
+
+    if-ne v0, v1, :cond_353
+
+    const/4 v0, 0x1
+
+    goto :goto_354
+
+    :cond_353
+    const/4 v0, 0x0
+
+    :goto_354
+    :try_start_354
+    invoke-virtual/range {v17 .. v17}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {}, Ll/ۨۙܿ;->֫()Ll/ۨۙܿ;
+
+    if-eqz v0, :cond_363
+
+    invoke-static/range {p2 .. p2}, Ll/ۙ۟ܶ;->ۙ(Ljava/lang/String;)V
+
+    invoke-static {v9, v4}, Ll/ۙ۟ܶ;->֫(Ljava/lang/String;Z)V
+
+    goto :goto_36a
+
+    :cond_363
+    invoke-static/range {p2 .. p2}, Ll/ۙ۟ܶ;->۟(Ljava/lang/String;)V
+
+    const/4 v0, 0x1
+
+    invoke-static {v9, v0}, Ll/ۙ۟ܶ;->֫(Ljava/lang/String;Z)V
+
+    :goto_36a
+    invoke-static {}, Ll/ۙ֨ܿ;->֫()V
+    :try_end_36d
+    .catch Ljava/lang/RuntimeException; {:try_start_354 .. :try_end_36d} :catch_36e
+
+    goto :goto_373
+
+    :catch_36e
+    move-object/from16 v5, v18
+
+    invoke-virtual {v3, v5}, Lbin/mt/json/JSONArray;->add(Ljava/lang/String;)Lbin/mt/json/JSONArray;
+
+    :goto_373
+    new-instance v0, Ll/ۗ᩹ܿ;
+
+    invoke-virtual {v15}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v1
+
+    invoke-static {v1}, Ll/ᩴ᩹ܿ;->֫(Ll/ܶ᩺ۙ;)Ljava/lang/String;
+
+    move-result-object v1
+
+    new-instance v2, Lbin/mt/json/JSONArray;
+
+    invoke-direct {v2, v3}, Lbin/mt/json/JSONArray;-><init>(Lbin/mt/json/JSONArray;)V
+
+    invoke-direct {v0, v2, v8, v9, v1}, Ll/ۗ᩹ܿ;-><init>(Lbin/mt/json/JSONArray;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    return-object v0
+
+    :catch_386
+    move-exception v0
+
+    move-object/from16 v5, v18
+
+    sget-object v6, Ll/᩵᩺ۙ;->ۗ:Ll/᩵᩺ۙ;
+
+    if-ne v1, v6, :cond_392
+
+    invoke-static {v4}, Ll/᩹᩹ܿ;->֫(Z)Ll/᩹᩹ܿ;
+
+    move-result-object v1
+
+    goto :goto_3d8
+
+    :cond_392
+    invoke-virtual {v15}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v1
+
+    :try_start_396
+    invoke-virtual {v12, v8}, Ll/֨ᩴܿ;->ۡ(Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object v6
+
+    invoke-virtual {v12, v9}, Ll/֨ᩴܿ;->ۡ(Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object v10
+
+    invoke-virtual {v6}, Ll/֨᩺ۙ;->ۗ()Ll/ۨ᩺ۙ;
+
+    move-result-object v6
+
+    invoke-virtual {v6}, Ll/ۨ᩺ۙ;->ܿ()Ll/۫᩺ۙ;
+
+    move-result-object v6
+
+    invoke-virtual {v6}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v6
+
+    invoke-virtual {v10}, Ll/֨᩺ۙ;->ۗ()Ll/ۨ᩺ۙ;
+
+    move-result-object v10
+
+    invoke-virtual {v10}, Ll/ۨ᩺ۙ;->ܿ()Ll/۫᩺ۙ;
+
+    move-result-object v10
+
+    invoke-virtual {v10}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v10
+
+    sget-object v11, Ll/ܶ᩺ۙ;->᩶:Ll/ܶ᩺ۙ;
+
+    if-ne v6, v11, :cond_3c2
+
+    if-ne v10, v1, :cond_3c2
+
+    const/4 v1, 0x1
+
+    invoke-static {v1}, Ll/᩹᩹ܿ;->֫(Z)Ll/᩹᩹ܿ;
+
+    move-result-object v1
+
+    goto :goto_3d8
+
+    :cond_3c2
+    sget-object v12, Ll/ܿ᩺ۙ;->ۘ:Ll/ܿ᩺ۙ;
+
+    if-ne v14, v12, :cond_3cf
+
+    if-ne v6, v1, :cond_3cf
+
+    if-ne v10, v11, :cond_3cf
+
+    invoke-static {v4}, Ll/᩹᩹ܿ;->֫(Z)Ll/᩹᩹ܿ;
+
+    move-result-object v1
+
+    goto :goto_3d8
+
+    :cond_3cf
+    invoke-static {}, Ll/᩹᩹ܿ;->֫()Ll/᩹᩹ܿ;
+
+    move-result-object v1
+    :try_end_3d3
+    .catch Ll/۟᩺ۙ; {:try_start_396 .. :try_end_3d3} :catch_3d4
+    .catch Ljava/lang/RuntimeException; {:try_start_396 .. :try_end_3d3} :catch_3d4
+
+    goto :goto_3d8
+
+    :catch_3d4
+    invoke-static {}, Ll/᩹᩹ܿ;->֫()Ll/᩹᩹ܿ;
+
+    move-result-object v1
+
+    :goto_3d8
+    iget-boolean v6, v1, Ll/᩹᩹ܿ;->֨:Z
+
+    iget-boolean v10, v1, Ll/᩹᩹ܿ;->֫:Z
+
+    invoke-virtual {v15}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v11
+
+    sget-object v12, Ll/ܶ᩺ۙ;->ۗ:Ll/ܶ᩺ۙ;
+
+    if-ne v11, v12, :cond_3e6
+
+    const/4 v11, 0x1
+
+    goto :goto_3e7
+
+    :cond_3e6
+    const/4 v11, 0x0
+
+    :goto_3e7
+    if-nez v10, :cond_3ec
+
+    if-eqz v6, :cond_3ec
+
+    goto :goto_409
+
+    :cond_3ec
+    :try_start_3ec
+    invoke-virtual/range {v17 .. v17}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {}, Ll/ۨۙܿ;->֫()Ll/ۨۙܿ;
+
+    if-eqz v11, :cond_3fb
+
+    invoke-static/range {p2 .. p2}, Ll/ۙ۟ܶ;->ۙ(Ljava/lang/String;)V
+
+    invoke-static {v9, v4}, Ll/ۙ۟ܶ;->֫(Ljava/lang/String;Z)V
+
+    goto :goto_402
+
+    :cond_3fb
+    invoke-static/range {p2 .. p2}, Ll/ۙ۟ܶ;->۟(Ljava/lang/String;)V
+
+    const/4 v4, 0x1
+
+    invoke-static {v9, v4}, Ll/ۙ۟ܶ;->֫(Ljava/lang/String;Z)V
+
+    :goto_402
+    invoke-static {}, Ll/ۙ֨ܿ;->֫()V
+    :try_end_405
+    .catch Ljava/lang/RuntimeException; {:try_start_3ec .. :try_end_405} :catch_406
+
+    goto :goto_409
+
+    :catch_406
+    invoke-virtual {v3, v5}, Lbin/mt/json/JSONArray;->add(Ljava/lang/String;)Lbin/mt/json/JSONArray;
+
+    :goto_409
+    const/4 v4, 0x0
+
+    if-nez v10, :cond_44f
+
+    if-eqz v6, :cond_44f
+
+    invoke-virtual {v0}, Ll/۟᩺ۙ;->ۡ()Ll/ۡ᩺ۙ;
+
+    move-result-object v5
+
+    sget-object v6, Ll/ۡ᩺ۙ;->ᩴ:Ll/ۡ᩺ۙ;
+
+    if-eq v5, v6, :cond_41f
+
+    invoke-virtual {v0}, Ll/۟᩺ۙ;->ۡ()Ll/ۡ᩺ۙ;
+
+    move-result-object v5
+
+    sget-object v6, Ll/ۡ᩺ۙ;->ۤ:Ll/ۡ᩺ۙ;
+
+    if-eq v5, v6, :cond_41f
+
+    goto :goto_44f
+
+    :cond_41f
+    iget-object v10, v13, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    invoke-virtual {v0}, Ll/۟᩺ۙ;->ۡ()Ll/ۡ᩺ۙ;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
+    move-result-object v0
+
+    sget-object v1, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v12
+
+    invoke-virtual {v14}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v11
+
+    const/4 v13, 0x0
+
+    const/4 v15, 0x1
+
+    move-object/from16 v8, p2
+
+    move-object/from16 v9, p3
+
+    move-object v14, v2
+
+    move-object/from16 v16, v3
+
+    invoke-static/range {v8 .. v16}, Ll/ᩴ᩹ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;ZLbin/mt/json/JSONArray;)Lbin/mt/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v1, "FILE_DIRECT_MOVE_UNSUPPORTED"
+
+    const-string v2, "The storage backend cannot perform this move as a direct operation."
+
+    const-string v3, "fatal"
+
+    invoke-static {v1, v2, v3, v4, v0}, Ll/ۘ᩵ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lbin/mt/json/JSONArray;Lbin/mt/json/JSONObject;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_44f
+    :goto_44f
+    iget-object v10, v13, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    invoke-virtual {v0}, Ll/۟᩺ۙ;->ۡ()Ll/ۡ᩺ۙ;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
+    move-result-object v0
+
+    sget-object v5, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {v0, v5}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v12
+
+    iget-boolean v13, v1, Ll/᩹᩹ܿ;->֫:Z
+
+    iget-boolean v15, v1, Ll/᩹᩹ܿ;->֨:Z
+
+    if-eqz v15, :cond_468
+
+    const-string v0, "FILE_MOVE_FAILED"
+
+    goto :goto_46a
+
+    :cond_468
+    const-string v0, "FILE_OPERATION_STATE_UNKNOWN"
+
+    :goto_46a
+    if-eqz v15, :cond_46f
+
+    const-string v1, "The direct file move failed."
+
+    goto :goto_471
+
+    :cond_46f
+    const-string v1, "The direct file move failed and its final state is unknown."
+
+    :goto_471
+    invoke-virtual {v14}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-virtual {v6, v5}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v11
+
+    move-object/from16 v8, p2
+
+    move-object/from16 v9, p3
+
+    move-object v14, v2
+
+    move-object/from16 v16, v3
+
+    invoke-static/range {v8 .. v16}, Ll/ᩴ᩹ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;ZLbin/mt/json/JSONArray;)Lbin/mt/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v3, "warning"
+
+    invoke-static {v0, v1, v3, v4, v2}, Ll/ۘ᩵ܿ;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lbin/mt/json/JSONArray;Lbin/mt/json/JSONObject;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_48b
+    iget-object v4, v13, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    invoke-virtual {v14}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
+    move-result-object v0
+
+    sget-object v1, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v5
+
+    const-string v6, "unsupported"
+
+    const-string v0, "FILE_DIRECT_MOVE_UNSUPPORTED"
+
+    const-string v1, "The storage backend cannot perform this move as a direct operation."
+
+    move-object/from16 v2, p2
+
+    move-object/from16 v3, p3
+
+    invoke-static/range {v0 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_4a6
+    iget-object v4, v0, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    invoke-virtual {v14}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
+    move-result-object v0
+
+    sget-object v1, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v5
+
+    const-string v6, "unsupported"
+
+    const-string v0, "FILE_DIRECT_MOVE_UNSUPPORTED"
+
+    const-string v1, "The storage backend cannot perform this move as a direct operation."
+
+    move-object/from16 v2, p2
+
+    move-object/from16 v3, p3
+
+    invoke-static/range {v0 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_4c1
+    const-string v5, "source_stat"
+
+    const-string v6, "other"
+
+    const-string v0, "FILE_UNSUPPORTED_TYPE"
+
+    const-string v1, "The source node type cannot be moved by the generic file tool."
+
+    move-object/from16 v2, p2
+
+    move-object/from16 v3, p3
+
+    invoke-static/range {v0 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_4d2
+    const-string v5, "source_stat"
+
+    const-string v6, "link"
+
+    const-string v0, "FILE_IS_SYMLINK"
+
+    const-string v1, "Symbolic links cannot be moved by the generic file tool."
+
+    move-object/from16 v2, p2
+
+    move-object/from16 v3, p3
+
+    invoke-static/range {v0 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_4e3
+    const-string v5, "source_stat"
+
+    const-string v6, "missing"
+
+    const-string v0, "FILE_NOT_FOUND"
+
+    const-string v1, "The source path does not exist."
+
+    move-object/from16 v2, p2
+
+    move-object/from16 v3, p3
+
+    invoke-static/range {v0 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object v0
+
+    throw v0
+.end method
+
+.method public static synthetic ֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+    .registers 16
+
+    const-string v0, "parent_missing"
+
+    invoke-virtual {v0, p6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    const-string v1, "The existing parent chain could not be verified safely."
+
+    if-nez v0, :cond_20
+
+    const-string v0, "ancestor_missing"
+
+    invoke-virtual {v0, p6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_13
+
+    goto :goto_20
+
+    :cond_13
+    const-string v0, "FILE_NOT_DIRECTORY"
+
+    invoke-virtual {v0, p4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1c
+
+    goto :goto_25
+
+    :cond_1c
+    move-object v2, p4
+
+    move-object v3, p5
+
+    move-object v8, p6
+
+    goto :goto_28
+
+    :cond_20
+    :goto_20
+    const-string p4, "FILE_LINK_CHECK_FAILED"
+
+    const-string p5, "missing"
+
+    move-object p6, p5
+
+    :goto_25
+    move-object v2, p4
+
+    move-object v8, p6
+
+    move-object v3, v1
+
+    :goto_28
+    move-object v4, p0
+
+    move-object v5, p1
+
+    move-object v6, p2
+
+    move-object v7, p3
+
+    invoke-static/range {v2 .. v8}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private ֫(Ll/֨᩺ۙ;)Ll/۫᩺ۙ;
+    .registers 3
+
+    :try_start_0
+    invoke-virtual {p1}, Ll/֨᩺ۙ;->ۗ()Ll/ۨ᩺ۙ;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ll/ۨ᩺ۙ;->ܿ()Ll/۫᩺ۙ;
+
+    move-result-object p1
+    :try_end_8
+    .catch Ll/۟᩺ۙ; {:try_start_0 .. :try_end_8} :catch_9
+
+    return-object p1
+
+    :catch_9
+    move-exception p1
+
+    iget-object v0, p0, Ll/ᩴ᩹ܿ;->֨:Ll/֨ᩴܿ;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {p1}, Ll/֨ᩴܿ;->֫(Ll/۟᩺ۙ;)Ll/ۘ᩵ܿ;
+
+    move-result-object p1
+
+    throw p1
+.end method
+
+.method private ֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    .registers 20
+
+    move-object v0, p0
+
+    move-object/from16 v1, p5
+
+    iget-object v2, v0, Ll/ᩴ᩹ܿ;->֨:Ll/֨ᩴܿ;
+
+    move-object/from16 v3, p3
+
+    invoke-virtual {v2, v3}, Ll/֨ᩴܿ;->ۡ(Ljava/lang/String;)Ll/֨᩺ۙ;
+
+    move-result-object v2
+
+    invoke-direct {p0, v2}, Ll/ᩴ᩹ܿ;->֫(Ll/֨᩺ۙ;)Ll/۫᩺ۙ;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v3
+
+    sget-object v4, Ll/ܶ᩺ۙ;->᩶:Ll/ܶ᩺ۙ;
+
+    const-string v5, "_parent_stat"
+
+    const-string v6, "The "
+
+    if-eq v3, v4, :cond_5e
+
+    invoke-virtual {v2}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v3
+
+    sget-object v4, Ll/ܶ᩺ۙ;->ᩴ:Ll/ܶ᩺ۙ;
+
+    if-eq v3, v4, :cond_4a
+
+    invoke-virtual {v2}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v3
+
+    sget-object v4, Ll/ܶ᩺ۙ;->ۗ:Ll/ܶ᩺ۙ;
+
+    if-ne v3, v4, :cond_2c
+
+    return-void
+
+    :cond_2c
+    const-string v3, " parent is not a directory."
+
+    invoke-static {v6, v1, v3}, Ll/᩹ܽ֫;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-virtual {v1, v5}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v12
+
+    invoke-virtual {v2}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object v1
+
+    invoke-static {v1}, Ll/ᩴ᩹ܿ;->֫(Ll/ܶ᩺ۙ;)Ljava/lang/String;
+
+    move-result-object v13
+
+    const-string v7, "FILE_NOT_DIRECTORY"
+
+    move-object v9, p1
+
+    move-object/from16 v10, p2
+
+    move-object/from16 v11, p4
+
+    invoke-static/range {v7 .. v13}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object v1
+
+    throw v1
+
+    :cond_4a
+    invoke-virtual {v1, v5}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v7
+
+    const-string v8, "parent_is_link"
+
+    const-string v2, "FILE_IS_SYMLINK"
+
+    const-string v3, "A symbolic-link parent cannot be traversed by a destructive file tool."
+
+    move-object v4, p1
+
+    move-object/from16 v5, p2
+
+    move-object/from16 v6, p4
+
+    invoke-static/range {v2 .. v8}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object v1
+
+    throw v1
+
+    :cond_5e
+    const-string v2, " parent directory does not exist."
+
+    invoke-static {v6, v1, v2}, Ll/᩹ܽ֫;->֫(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-virtual {v1, v5}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v12
+
+    const-string v13, "missing"
+
+    const-string v7, "FILE_PARENT_NOT_FOUND"
+
+    move-object v9, p1
+
+    move-object/from16 v10, p2
+
+    move-object/from16 v11, p4
+
+    invoke-static/range {v7 .. v13}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object v1
+
+    throw v1
+.end method
+
+.method public static ֫(Ljava/lang/String;Ljava/lang/String;Ll/۫᩺ۙ;Ll/۫᩺ۙ;Ll/۫᩺ۙ;Ll/۫᩺ۙ;Ljava/lang/String;)V
+    .registers 14
+
+    invoke-virtual {p2}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object p2
+
+    invoke-virtual {p4}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object p4
+
+    if-ne p2, p4, :cond_15
+
+    invoke-virtual {p3}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object p2
+
+    invoke-virtual {p5}, Ll/۫᩺ۙ;->ۙ()Ll/ܶ᩺ۙ;
+
+    move-result-object p3
+
+    if-ne p2, p3, :cond_15
+
+    return-void
+
+    :cond_15
+    const-string v5, "pre_move_stat"
+
+    const-string v6, "node_type_changed"
+
+    const-string v0, "FILE_MOVE_FAILED"
+
+    const-string v1, "A source or destination node changed during move validation."
+
+    move-object v2, p0
+
+    move-object v3, p1
+
+    move-object v4, p6
+
+    invoke-static/range {v0 .. v6}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object p0
+
+    throw p0
+.end method
+
+
+# virtual methods
+.method public final ֫(Ljava/lang/String;Ljava/lang/String;Z)Ll/ۗ᩹ܿ;
+    .registers 14
+
+    iget-object v0, p0, Ll/ᩴ᩹ܿ;->֨:Ll/֨ᩴܿ;
+
+    invoke-virtual {v0}, Ll/֨ᩴܿ;->֫()Ll/ܺۛܿ;
+
+    move-result-object v1
+
+    const-string v2, "sourcePath"
+
+    invoke-static {p1, v1, v2}, Ll/֨ᩴܿ;->֨(Ljava/lang/String;Ll/ܺۛܿ;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    const-string p1, "destinationPath"
+
+    invoke-static {p2, v1, p1}, Ll/֨ᩴܿ;->֨(Ljava/lang/String;Ll/ܺۛܿ;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-virtual {v5, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_36
+
+    filled-new-array {v5, v6}, [Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Ll/֨ᩴܿ;->֫(Ljava/util/List;)Ll/ۧᩴܿ;
+
+    move-result-object p1
+
+    :try_start_24
+    invoke-direct {p0, v1, v5, v6, p3}, Ll/ᩴ᩹ܿ;->֫(Ll/ܺۛܿ;Ljava/lang/String;Ljava/lang/String;Z)Ll/ۗ᩹ܿ;
+
+    move-result-object p2
+    :try_end_28
+    .catchall {:try_start_24 .. :try_end_28} :catchall_2c
+
+    invoke-virtual {p1}, Ll/ۧᩴܿ;->close()V
+
+    return-object p2
+
+    :catchall_2c
+    move-exception p2
+
+    :try_start_2d
+    invoke-virtual {p1}, Ll/ۧᩴܿ;->close()V
+    :try_end_30
+    .catchall {:try_start_2d .. :try_end_30} :catchall_31
+
+    goto :goto_35
+
+    :catchall_31
+    move-exception p1
+
+    invoke-virtual {p2, p1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_35
+    throw p2
+
+    :cond_36
+    iget-object v7, v1, Ll/ܺۛܿ;->۟:Ljava/lang/String;
+
+    const-string v8, "prepare"
+
+    const-string v9, "same_path"
+
+    const-string v3, "FILE_MOVE_FAILED"
+
+    const-string v4, "Source and destination must identify different paths."
+
+    invoke-static/range {v3 .. v9}, Ll/ᩴ᩹ܿ;->֨(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ll/ۘ᩵ܿ;
+
+    move-result-object p1
+
+    throw p1
+.end method

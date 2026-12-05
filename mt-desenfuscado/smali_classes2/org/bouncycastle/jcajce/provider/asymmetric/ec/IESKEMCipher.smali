@@ -1,0 +1,1037 @@
+.class public Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;
+.super Lorg/bouncycastle/jcajce/provider/asymmetric/util/BaseCipherSpi;
+
+
+# static fields
+.field public static final converter:Lorg/bouncycastle/asn1/x9/X9IntegerConverter;
+
+
+# instance fields
+.field public final agreement:Lorg/bouncycastle/crypto/agreement/ECDHCBasicAgreement;
+
+.field public buffer:Ljava/io/ByteArrayOutputStream;
+
+.field public dhaesMode:Z
+
+.field public engine:Lorg/bouncycastle/crypto/engines/IESEngine;
+
+.field public engineParam:Ljava/security/AlgorithmParameters;
+
+.field public engineSpec:Lorg/bouncycastle/jcajce/spec/IESKEMParameterSpec;
+
+.field public final hMac:Lorg/bouncycastle/crypto/Mac;
+
+.field public final helper:Lorg/bouncycastle/jcajce/util/JcaJceHelper;
+
+.field public ivLength:I
+
+.field public final kdf:Lorg/bouncycastle/crypto/generators/KDF2BytesGenerator;
+
+.field public key:Lorg/bouncycastle/crypto/params/AsymmetricKeyParameter;
+
+.field public final macKeyLength:I
+
+.field public final macLength:I
+
+.field public otherKeyParameter:Lorg/bouncycastle/crypto/params/AsymmetricKeyParameter;
+
+.field public random:Ljava/security/SecureRandom;
+
+.field public state:I
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Lorg/bouncycastle/asn1/x9/X9IntegerConverter;
+
+    invoke-direct {v0}, Lorg/bouncycastle/asn1/x9/X9IntegerConverter;-><init>()V
+
+    sput-object v0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->converter:Lorg/bouncycastle/asn1/x9/X9IntegerConverter;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lorg/bouncycastle/crypto/agreement/ECDHCBasicAgreement;Lorg/bouncycastle/crypto/generators/KDF2BytesGenerator;Lorg/bouncycastle/crypto/Mac;II)V
+    .registers 8
+
+    invoke-direct {p0}, Lorg/bouncycastle/jcajce/provider/asymmetric/util/BaseCipherSpi;-><init>()V
+
+    new-instance v0, Lorg/bouncycastle/jcajce/util/BCJcaJceHelper;
+
+    invoke-direct {v0}, Lorg/bouncycastle/jcajce/util/BCJcaJceHelper;-><init>()V
+
+    iput-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->helper:Lorg/bouncycastle/jcajce/util/JcaJceHelper;
+
+    const/4 v0, -0x1
+
+    iput v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->state:I
+
+    new-instance v0, Ljava/io/ByteArrayOutputStream;
+
+    invoke-direct {v0}, Ljava/io/ByteArrayOutputStream;-><init>()V
+
+    iput-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->buffer:Ljava/io/ByteArrayOutputStream;
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->engineParam:Ljava/security/AlgorithmParameters;
+
+    iput-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->engineSpec:Lorg/bouncycastle/jcajce/spec/IESKEMParameterSpec;
+
+    const/4 v1, 0x0
+
+    iput-boolean v1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->dhaesMode:Z
+
+    iput-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->otherKeyParameter:Lorg/bouncycastle/crypto/params/AsymmetricKeyParameter;
+
+    iput-object p1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->agreement:Lorg/bouncycastle/crypto/agreement/ECDHCBasicAgreement;
+
+    iput-object p2, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->kdf:Lorg/bouncycastle/crypto/generators/KDF2BytesGenerator;
+
+    iput-object p3, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->hMac:Lorg/bouncycastle/crypto/Mac;
+
+    iput p4, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->macKeyLength:I
+
+    iput p5, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->macLength:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public engineDoFinal([BII[BI)I
+    .registers 6
+
+    invoke-virtual {p0, p1, p2, p3}, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->engineDoFinal([BII)[B
+
+    move-result-object p1
+
+    const/4 p2, 0x0
+
+    array-length p3, p1
+
+    invoke-static {p1, p2, p4, p5, p3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    array-length p1, p1
+
+    return p1
+.end method
+
+.method public engineDoFinal([BII)[B
+    .registers 13
+
+    if-eqz p3, :cond_7
+
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->buffer:Ljava/io/ByteArrayOutputStream;
+
+    invoke-virtual {v0, p1, p2, p3}, Ljava/io/ByteArrayOutputStream;->write([BII)V
+
+    :cond_7
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->buffer:Ljava/io/ByteArrayOutputStream;
+
+    invoke-virtual {v0}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
+
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->buffer:Ljava/io/ByteArrayOutputStream;
+
+    invoke-virtual {v0}, Ljava/io/ByteArrayOutputStream;->reset()V
+
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->key:Lorg/bouncycastle/crypto/params/AsymmetricKeyParameter;
+
+    check-cast v0, Lorg/bouncycastle/crypto/params/ECKeyParameters;
+
+    invoke-virtual {v0}, Lorg/bouncycastle/crypto/params/ECKeyParameters;->getParameters()Lorg/bouncycastle/crypto/params/ECDomainParameters;
+
+    move-result-object v0
+
+    iget v1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->state:I
+
+    const/4 v2, 0x1
+
+    const/4 v3, 0x0
+
+    if-eq v1, v2, :cond_e6
+
+    const/4 v4, 0x3
+
+    if-ne v1, v4, :cond_24
+
+    goto/16 :goto_e6
+
+    :cond_24
+    const/4 v4, 0x4
+
+    const/4 v5, 0x2
+
+    if-eq v1, v5, :cond_33
+
+    if-ne v1, v4, :cond_2b
+
+    goto :goto_33
+
+    :cond_2b
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string p2, "cipher not initialised"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_33
+    :goto_33
+    iget-object v1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->key:Lorg/bouncycastle/crypto/params/AsymmetricKeyParameter;
+
+    check-cast v1, Lorg/bouncycastle/crypto/params/ECPrivateKeyParameters;
+
+    invoke-virtual {v1}, Lorg/bouncycastle/crypto/params/ECKeyParameters;->getParameters()Lorg/bouncycastle/crypto/params/ECDomainParameters;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Lorg/bouncycastle/crypto/params/ECDomainParameters;->getCurve()Lorg/bouncycastle/math/ec/ECCurve;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Lorg/bouncycastle/math/ec/ECCurve;->getFieldSize()I
+
+    move-result v6
+
+    add-int/lit8 v6, v6, 0x7
+
+    div-int/lit8 v6, v6, 0x8
+
+    aget-byte v7, p1, p2
+
+    if-ne v7, v4, :cond_4d
+
+    mul-int/lit8 v6, v6, 0x2
+
+    :cond_4d
+    add-int/2addr v6, v2
+
+    iget v2, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->macLength:I
+
+    add-int/2addr v2, v6
+
+    sub-int v2, p3, v2
+
+    add-int/2addr v6, p2
+
+    invoke-static {p1, p2, v6}, Lorg/bouncycastle/util/Arrays;->copyOfRange([BII)[B
+
+    move-result-object v4
+
+    invoke-virtual {v5, v4}, Lorg/bouncycastle/math/ec/ECCurve;->decodePoint([B)Lorg/bouncycastle/math/ec/ECPoint;
+
+    move-result-object v4
+
+    iget-object v5, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->agreement:Lorg/bouncycastle/crypto/agreement/ECDHCBasicAgreement;
+
+    iget-object v7, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->key:Lorg/bouncycastle/crypto/params/AsymmetricKeyParameter;
+
+    invoke-virtual {v5, v7}, Lorg/bouncycastle/crypto/agreement/ECDHCBasicAgreement;->init(Lorg/bouncycastle/crypto/CipherParameters;)V
+
+    sget-object v5, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->converter:Lorg/bouncycastle/asn1/x9/X9IntegerConverter;
+
+    iget-object v7, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->agreement:Lorg/bouncycastle/crypto/agreement/ECDHCBasicAgreement;
+
+    new-instance v8, Lorg/bouncycastle/crypto/params/ECPublicKeyParameters;
+
+    invoke-virtual {v1}, Lorg/bouncycastle/crypto/params/ECKeyParameters;->getParameters()Lorg/bouncycastle/crypto/params/ECDomainParameters;
+
+    move-result-object v1
+
+    invoke-direct {v8, v4, v1}, Lorg/bouncycastle/crypto/params/ECPublicKeyParameters;-><init>(Lorg/bouncycastle/math/ec/ECPoint;Lorg/bouncycastle/crypto/params/ECDomainParameters;)V
+
+    invoke-virtual {v7, v8}, Lorg/bouncycastle/crypto/agreement/ECDHCBasicAgreement;->calculateAgreement(Lorg/bouncycastle/crypto/CipherParameters;)Ljava/math/BigInteger;
+
+    move-result-object v1
+
+    invoke-virtual {v0}, Lorg/bouncycastle/crypto/params/ECDomainParameters;->getCurve()Lorg/bouncycastle/math/ec/ECCurve;
+
+    move-result-object v0
+
+    invoke-virtual {v5, v0}, Lorg/bouncycastle/asn1/x9/X9IntegerConverter;->getByteLength(Lorg/bouncycastle/math/ec/ECCurve;)I
+
+    move-result v0
+
+    invoke-virtual {v5, v1, v0}, Lorg/bouncycastle/asn1/x9/X9IntegerConverter;->integerToBytes(Ljava/math/BigInteger;I)[B
+
+    move-result-object v0
+
+    iget v1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->macKeyLength:I
+
+    add-int/2addr v1, v2
+
+    new-array v4, v1, [B
+
+    iget-object v5, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->kdf:Lorg/bouncycastle/crypto/generators/KDF2BytesGenerator;
+
+    new-instance v7, Lorg/bouncycastle/crypto/params/KDFParameters;
+
+    iget-object v8, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->engineSpec:Lorg/bouncycastle/jcajce/spec/IESKEMParameterSpec;
+
+    invoke-virtual {v8}, Lorg/bouncycastle/jcajce/spec/IESKEMParameterSpec;->getRecipientInfo()[B
+
+    move-result-object v8
+
+    invoke-direct {v7, v0, v8}, Lorg/bouncycastle/crypto/params/KDFParameters;-><init>([B[B)V
+
+    invoke-virtual {v5, v7}, Lorg/bouncycastle/crypto/generators/BaseKDFBytesGenerator;->init(Lorg/bouncycastle/crypto/DerivationParameters;)V
+
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->kdf:Lorg/bouncycastle/crypto/generators/KDF2BytesGenerator;
+
+    invoke-virtual {v0, v4, v3, v1}, Lorg/bouncycastle/crypto/generators/BaseKDFBytesGenerator;->generateBytes([BII)I
+
+    new-array v0, v2, [B
+
+    const/4 v5, 0x0
+
+    :goto_9d
+    if-eq v5, v2, :cond_ac
+
+    add-int v7, v6, v5
+
+    aget-byte v7, p1, v7
+
+    aget-byte v8, v4, v5
+
+    xor-int/2addr v7, v8
+
+    int-to-byte v7, v7
+
+    aput-byte v7, v0, v5
+
+    add-int/lit8 v5, v5, 0x1
+
+    goto :goto_9d
+
+    :cond_ac
+    new-instance v5, Lorg/bouncycastle/crypto/params/KeyParameter;
+
+    sub-int/2addr v1, v2
+
+    invoke-direct {v5, v4, v2, v1}, Lorg/bouncycastle/crypto/params/KeyParameter;-><init>([BII)V
+
+    iget-object v1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->hMac:Lorg/bouncycastle/crypto/Mac;
+
+    invoke-interface {v1, v5}, Lorg/bouncycastle/crypto/Mac;->init(Lorg/bouncycastle/crypto/CipherParameters;)V
+
+    iget-object v1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->hMac:Lorg/bouncycastle/crypto/Mac;
+
+    invoke-interface {v1, p1, v6, v2}, Lorg/bouncycastle/crypto/Mac;->update([BII)V
+
+    iget-object v1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->hMac:Lorg/bouncycastle/crypto/Mac;
+
+    invoke-interface {v1}, Lorg/bouncycastle/crypto/Mac;->getMacSize()I
+
+    move-result v1
+
+    new-array v1, v1, [B
+
+    iget-object v2, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->hMac:Lorg/bouncycastle/crypto/Mac;
+
+    invoke-interface {v2, v1, v3}, Lorg/bouncycastle/crypto/Mac;->doFinal([BI)I
+
+    invoke-virtual {v5}, Lorg/bouncycastle/crypto/params/KeyParameter;->getKey()[B
+
+    move-result-object v2
+
+    invoke-static {v2}, Lorg/bouncycastle/util/Arrays;->clear([B)V
+
+    invoke-static {v4}, Lorg/bouncycastle/util/Arrays;->clear([B)V
+
+    iget v2, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->macLength:I
+
+    sub-int/2addr p3, v2
+
+    add-int/2addr p3, p2
+
+    invoke-static {v2, v1, v3, p1, p3}, Lorg/bouncycastle/util/Arrays;->constantTimeAreEqual(I[BI[BI)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_de
+
+    return-object v0
+
+    :cond_de
+    new-instance p1, Ljavax/crypto/BadPaddingException;
+
+    const-string p2, "mac field"
+
+    invoke-direct {p1, p2}, Ljavax/crypto/BadPaddingException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_e6
+    :goto_e6
+    new-instance v1, Lorg/bouncycastle/crypto/generators/ECKeyPairGenerator;
+
+    invoke-direct {v1}, Lorg/bouncycastle/crypto/generators/ECKeyPairGenerator;-><init>()V
+
+    new-instance v2, Lorg/bouncycastle/crypto/params/ECKeyGenerationParameters;
+
+    iget-object v4, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->random:Ljava/security/SecureRandom;
+
+    invoke-direct {v2, v0, v4}, Lorg/bouncycastle/crypto/params/ECKeyGenerationParameters;-><init>(Lorg/bouncycastle/crypto/params/ECDomainParameters;Ljava/security/SecureRandom;)V
+
+    invoke-virtual {v1, v2}, Lorg/bouncycastle/crypto/generators/ECKeyPairGenerator;->init(Lorg/bouncycastle/crypto/KeyGenerationParameters;)V
+
+    iget-object v2, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->engineSpec:Lorg/bouncycastle/jcajce/spec/IESKEMParameterSpec;
+
+    invoke-virtual {v2}, Lorg/bouncycastle/jcajce/spec/IESKEMParameterSpec;->hasUsePointCompression()Z
+
+    move-result v2
+
+    new-instance v4, Lorg/bouncycastle/crypto/generators/EphemeralKeyPairGenerator;
+
+    new-instance v5, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher$1;
+
+    invoke-direct {v5, p0, v2}, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher$1;-><init>(Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;Z)V
+
+    invoke-direct {v4, v1, v5}, Lorg/bouncycastle/crypto/generators/EphemeralKeyPairGenerator;-><init>(Lorg/bouncycastle/crypto/AsymmetricCipherKeyPairGenerator;Lorg/bouncycastle/crypto/KeyEncoder;)V
+
+    invoke-virtual {v4}, Lorg/bouncycastle/crypto/generators/EphemeralKeyPairGenerator;->generate()Lorg/bouncycastle/crypto/EphemeralKeyPair;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->agreement:Lorg/bouncycastle/crypto/agreement/ECDHCBasicAgreement;
+
+    invoke-virtual {v1}, Lorg/bouncycastle/crypto/EphemeralKeyPair;->getKeyPair()Lorg/bouncycastle/crypto/AsymmetricCipherKeyPair;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Lorg/bouncycastle/crypto/AsymmetricCipherKeyPair;->getPrivate()Lorg/bouncycastle/crypto/params/AsymmetricKeyParameter;
+
+    move-result-object v4
+
+    invoke-virtual {v2, v4}, Lorg/bouncycastle/crypto/agreement/ECDHCBasicAgreement;->init(Lorg/bouncycastle/crypto/CipherParameters;)V
+
+    sget-object v2, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->converter:Lorg/bouncycastle/asn1/x9/X9IntegerConverter;
+
+    iget-object v4, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->agreement:Lorg/bouncycastle/crypto/agreement/ECDHCBasicAgreement;
+
+    iget-object v5, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->key:Lorg/bouncycastle/crypto/params/AsymmetricKeyParameter;
+
+    invoke-virtual {v4, v5}, Lorg/bouncycastle/crypto/agreement/ECDHCBasicAgreement;->calculateAgreement(Lorg/bouncycastle/crypto/CipherParameters;)Ljava/math/BigInteger;
+
+    move-result-object v4
+
+    invoke-virtual {v0}, Lorg/bouncycastle/crypto/params/ECDomainParameters;->getCurve()Lorg/bouncycastle/math/ec/ECCurve;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v0}, Lorg/bouncycastle/asn1/x9/X9IntegerConverter;->getByteLength(Lorg/bouncycastle/math/ec/ECCurve;)I
+
+    move-result v0
+
+    invoke-virtual {v2, v4, v0}, Lorg/bouncycastle/asn1/x9/X9IntegerConverter;->integerToBytes(Ljava/math/BigInteger;I)[B
+
+    move-result-object v0
+
+    iget v2, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->macKeyLength:I
+
+    add-int/2addr v2, p3
+
+    new-array v4, v2, [B
+
+    iget-object v5, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->kdf:Lorg/bouncycastle/crypto/generators/KDF2BytesGenerator;
+
+    new-instance v6, Lorg/bouncycastle/crypto/params/KDFParameters;
+
+    iget-object v7, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->engineSpec:Lorg/bouncycastle/jcajce/spec/IESKEMParameterSpec;
+
+    invoke-virtual {v7}, Lorg/bouncycastle/jcajce/spec/IESKEMParameterSpec;->getRecipientInfo()[B
+
+    move-result-object v7
+
+    invoke-direct {v6, v0, v7}, Lorg/bouncycastle/crypto/params/KDFParameters;-><init>([B[B)V
+
+    invoke-virtual {v5, v6}, Lorg/bouncycastle/crypto/generators/BaseKDFBytesGenerator;->init(Lorg/bouncycastle/crypto/DerivationParameters;)V
+
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->kdf:Lorg/bouncycastle/crypto/generators/KDF2BytesGenerator;
+
+    invoke-virtual {v0, v4, v3, v2}, Lorg/bouncycastle/crypto/generators/BaseKDFBytesGenerator;->generateBytes([BII)I
+
+    iget v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->macLength:I
+
+    add-int/2addr v0, p3
+
+    new-array v0, v0, [B
+
+    const/4 v5, 0x0
+
+    :goto_14c
+    if-eq v5, p3, :cond_15b
+
+    add-int v6, p2, v5
+
+    aget-byte v6, p1, v6
+
+    aget-byte v7, v4, v5
+
+    xor-int/2addr v6, v7
+
+    int-to-byte v6, v6
+
+    aput-byte v6, v0, v5
+
+    add-int/lit8 v5, v5, 0x1
+
+    goto :goto_14c
+
+    :cond_15b
+    new-instance p1, Lorg/bouncycastle/crypto/params/KeyParameter;
+
+    sub-int/2addr v2, p3
+
+    invoke-direct {p1, v4, p3, v2}, Lorg/bouncycastle/crypto/params/KeyParameter;-><init>([BII)V
+
+    iget-object p2, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->hMac:Lorg/bouncycastle/crypto/Mac;
+
+    invoke-interface {p2, p1}, Lorg/bouncycastle/crypto/Mac;->init(Lorg/bouncycastle/crypto/CipherParameters;)V
+
+    iget-object p2, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->hMac:Lorg/bouncycastle/crypto/Mac;
+
+    invoke-interface {p2, v0, v3, p3}, Lorg/bouncycastle/crypto/Mac;->update([BII)V
+
+    iget-object p2, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->hMac:Lorg/bouncycastle/crypto/Mac;
+
+    invoke-interface {p2}, Lorg/bouncycastle/crypto/Mac;->getMacSize()I
+
+    move-result p2
+
+    new-array p2, p2, [B
+
+    iget-object v2, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->hMac:Lorg/bouncycastle/crypto/Mac;
+
+    invoke-interface {v2, p2, v3}, Lorg/bouncycastle/crypto/Mac;->doFinal([BI)I
+
+    invoke-virtual {p1}, Lorg/bouncycastle/crypto/params/KeyParameter;->getKey()[B
+
+    move-result-object p1
+
+    invoke-static {p1}, Lorg/bouncycastle/util/Arrays;->clear([B)V
+
+    invoke-static {v4}, Lorg/bouncycastle/util/Arrays;->clear([B)V
+
+    iget p1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->macLength:I
+
+    invoke-static {p2, v3, v0, p3, p1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    invoke-virtual {v1}, Lorg/bouncycastle/crypto/EphemeralKeyPair;->getEncodedPublicKey()[B
+
+    move-result-object p1
+
+    invoke-static {p1, v0}, Lorg/bouncycastle/util/Arrays;->concatenate([B[B)[B
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public engineGetBlockSize()I
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public engineGetIV()[B
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public engineGetKeySize(Ljava/security/Key;)I
+    .registers 3
+
+    instance-of v0, p1, Lorg/bouncycastle/jce/interfaces/ECKey;
+
+    if-eqz v0, :cond_13
+
+    check-cast p1, Lorg/bouncycastle/jce/interfaces/ECKey;
+
+    invoke-interface {p1}, Lorg/bouncycastle/jce/interfaces/ECKey;->getParameters()Lorg/bouncycastle/jce/spec/ECParameterSpec;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lorg/bouncycastle/jce/spec/ECParameterSpec;->getCurve()Lorg/bouncycastle/math/ec/ECCurve;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lorg/bouncycastle/math/ec/ECCurve;->getFieldSize()I
+
+    move-result p1
+
+    return p1
+
+    :cond_13
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "not an EC key"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public engineGetOutputSize(I)I
+    .registers 10
+
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->key:Lorg/bouncycastle/crypto/params/AsymmetricKeyParameter;
+
+    const-string v1, "cipher not initialised"
+
+    if-eqz v0, :cond_7b
+
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->engine:Lorg/bouncycastle/crypto/engines/IESEngine;
+
+    invoke-virtual {v0}, Lorg/bouncycastle/crypto/engines/IESEngine;->getMac()Lorg/bouncycastle/crypto/Mac;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Lorg/bouncycastle/crypto/Mac;->getMacSize()I
+
+    move-result v0
+
+    iget-object v2, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->otherKeyParameter:Lorg/bouncycastle/crypto/params/AsymmetricKeyParameter;
+
+    const/4 v3, 0x2
+
+    if-nez v2, :cond_2c
+
+    iget-object v2, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->key:Lorg/bouncycastle/crypto/params/AsymmetricKeyParameter;
+
+    check-cast v2, Lorg/bouncycastle/crypto/params/ECKeyParameters;
+
+    invoke-virtual {v2}, Lorg/bouncycastle/crypto/params/ECKeyParameters;->getParameters()Lorg/bouncycastle/crypto/params/ECDomainParameters;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Lorg/bouncycastle/crypto/params/ECDomainParameters;->getCurve()Lorg/bouncycastle/math/ec/ECCurve;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Lorg/bouncycastle/math/ec/ECCurve;->getFieldSize()I
+
+    move-result v2
+
+    add-int/lit8 v2, v2, 0x7
+
+    div-int/lit8 v2, v2, 0x8
+
+    mul-int/lit8 v2, v2, 0x2
+
+    goto :goto_2d
+
+    :cond_2c
+    const/4 v2, 0x0
+
+    :goto_2d
+    iget-object v4, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->buffer:Ljava/io/ByteArrayOutputStream;
+
+    invoke-virtual {v4}, Ljava/io/ByteArrayOutputStream;->size()I
+
+    move-result v4
+
+    add-int/2addr v4, p1
+
+    iget-object p1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->engine:Lorg/bouncycastle/crypto/engines/IESEngine;
+
+    invoke-virtual {p1}, Lorg/bouncycastle/crypto/engines/IESEngine;->getCipher()Lorg/bouncycastle/crypto/BufferedBlockCipher;
+
+    move-result-object p1
+
+    const/4 v5, 0x4
+
+    const/4 v6, 0x3
+
+    const/4 v7, 0x1
+
+    if-nez p1, :cond_40
+
+    goto :goto_65
+
+    :cond_40
+    iget p1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->state:I
+
+    if-eq p1, v7, :cond_5b
+
+    if-ne p1, v6, :cond_47
+
+    goto :goto_5b
+
+    :cond_47
+    if-eq p1, v3, :cond_52
+
+    if-ne p1, v5, :cond_4c
+
+    goto :goto_52
+
+    :cond_4c
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    invoke-direct {p1, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_52
+    :goto_52
+    iget-object p1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->engine:Lorg/bouncycastle/crypto/engines/IESEngine;
+
+    invoke-virtual {p1}, Lorg/bouncycastle/crypto/engines/IESEngine;->getCipher()Lorg/bouncycastle/crypto/BufferedBlockCipher;
+
+    move-result-object p1
+
+    sub-int/2addr v4, v0
+
+    sub-int/2addr v4, v2
+
+    goto :goto_61
+
+    :cond_5b
+    :goto_5b
+    iget-object p1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->engine:Lorg/bouncycastle/crypto/engines/IESEngine;
+
+    invoke-virtual {p1}, Lorg/bouncycastle/crypto/engines/IESEngine;->getCipher()Lorg/bouncycastle/crypto/BufferedBlockCipher;
+
+    move-result-object p1
+
+    :goto_61
+    invoke-virtual {p1, v4}, Lorg/bouncycastle/crypto/BufferedBlockCipher;->getOutputSize(I)I
+
+    move-result v4
+
+    :goto_65
+    iget p1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->state:I
+
+    if-eq p1, v7, :cond_78
+
+    if-ne p1, v6, :cond_6c
+
+    goto :goto_78
+
+    :cond_6c
+    if-eq p1, v3, :cond_77
+
+    if-ne p1, v5, :cond_71
+
+    goto :goto_77
+
+    :cond_71
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    invoke-direct {p1, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_77
+    :goto_77
+    return v4
+
+    :cond_78
+    :goto_78
+    add-int/2addr v0, v2
+
+    add-int/2addr v0, v4
+
+    return v0
+
+    :cond_7b
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    invoke-direct {p1, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public engineGetParameters()Ljava/security/AlgorithmParameters;
+    .registers 3
+
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->engineParam:Ljava/security/AlgorithmParameters;
+
+    if-nez v0, :cond_23
+
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->engineSpec:Lorg/bouncycastle/jcajce/spec/IESKEMParameterSpec;
+
+    if-eqz v0, :cond_23
+
+    :try_start_8
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->helper:Lorg/bouncycastle/jcajce/util/JcaJceHelper;
+
+    const-string v1, "IES"
+
+    invoke-interface {v0, v1}, Lorg/bouncycastle/jcajce/util/JcaJceHelper;->createAlgorithmParameters(Ljava/lang/String;)Ljava/security/AlgorithmParameters;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->engineParam:Ljava/security/AlgorithmParameters;
+
+    iget-object v1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->engineSpec:Lorg/bouncycastle/jcajce/spec/IESKEMParameterSpec;
+
+    invoke-virtual {v0, v1}, Ljava/security/AlgorithmParameters;->init(Ljava/security/spec/AlgorithmParameterSpec;)V
+    :try_end_17
+    .catch Ljava/lang/Exception; {:try_start_8 .. :try_end_17} :catch_18
+
+    goto :goto_23
+
+    :catch_18
+    move-exception v0
+
+    new-instance v1, Ljava/lang/RuntimeException;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {v1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_23
+    :goto_23
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->engineParam:Ljava/security/AlgorithmParameters;
+
+    return-object v0
+.end method
+
+.method public engineInit(ILjava/security/Key;Ljava/security/AlgorithmParameters;Ljava/security/SecureRandom;)V
+    .registers 6
+
+    if-eqz p3, :cond_1b
+
+    :try_start_2
+    const-class v0, Lorg/bouncycastle/jce/spec/IESParameterSpec;
+
+    invoke-virtual {p3, v0}, Ljava/security/AlgorithmParameters;->getParameterSpec(Ljava/lang/Class;)Ljava/security/spec/AlgorithmParameterSpec;
+
+    move-result-object v0
+    :try_end_8
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_8} :catch_9
+
+    goto :goto_1c
+
+    :catch_9
+    move-exception p1
+
+    new-instance p2, Ljava/security/InvalidAlgorithmParameterException;
+
+    new-instance p3, Ljava/lang/StringBuilder;
+
+    const-string p4, "cannot recognise parameters: "
+
+    invoke-direct {p3, p4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {p1, p3}, Lorg/bouncycastle/asn1/ASN1BMPString$$ExternalSyntheticOutline0;->m(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p2, p1}, Ljava/security/InvalidAlgorithmParameterException;-><init>(Ljava/lang/String;)V
+
+    throw p2
+
+    :cond_1b
+    const/4 v0, 0x0
+
+    :goto_1c
+    iput-object p3, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->engineParam:Ljava/security/AlgorithmParameters;
+
+    invoke-virtual {p0, p1, p2, v0, p4}, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->engineInit(ILjava/security/Key;Ljava/security/spec/AlgorithmParameterSpec;Ljava/security/SecureRandom;)V
+
+    return-void
+.end method
+
+.method public engineInit(ILjava/security/Key;Ljava/security/SecureRandom;)V
+    .registers 5
+
+    const/4 v0, 0x0
+
+    :try_start_1
+    invoke-virtual {p0, p1, p2, v0, p3}, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->engineInit(ILjava/security/Key;Ljava/security/spec/AlgorithmParameterSpec;Ljava/security/SecureRandom;)V
+    :try_end_4
+    .catch Ljava/security/InvalidAlgorithmParameterException; {:try_start_1 .. :try_end_4} :catch_5
+
+    return-void
+
+    :catch_5
+    move-exception p1
+
+    new-instance p2, Ljava/lang/IllegalArgumentException;
+
+    new-instance p3, Ljava/lang/StringBuilder;
+
+    const-string v0, "cannot handle supplied parameter spec: "
+
+    invoke-direct {p3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p2, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p2
+.end method
+
+.method public engineInit(ILjava/security/Key;Ljava/security/spec/AlgorithmParameterSpec;Ljava/security/SecureRandom;)V
+    .registers 6
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->otherKeyParameter:Lorg/bouncycastle/crypto/params/AsymmetricKeyParameter;
+
+    check-cast p3, Lorg/bouncycastle/jcajce/spec/IESKEMParameterSpec;
+
+    iput-object p3, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->engineSpec:Lorg/bouncycastle/jcajce/spec/IESKEMParameterSpec;
+
+    const/4 p3, 0x1
+
+    if-eq p1, p3, :cond_30
+
+    const/4 p3, 0x3
+
+    if-ne p1, p3, :cond_e
+
+    goto :goto_30
+
+    :cond_e
+    const/4 p3, 0x2
+
+    if-eq p1, p3, :cond_1d
+
+    const/4 p3, 0x4
+
+    if-ne p1, p3, :cond_15
+
+    goto :goto_1d
+
+    :cond_15
+    new-instance p1, Ljava/security/InvalidKeyException;
+
+    const-string p2, "must be passed EC key"
+
+    invoke-direct {p1, p2}, Ljava/security/InvalidKeyException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_1d
+    :goto_1d
+    instance-of p3, p2, Ljava/security/PrivateKey;
+
+    if-eqz p3, :cond_28
+
+    check-cast p2, Ljava/security/PrivateKey;
+
+    invoke-static {p2}, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/ECUtils;->generatePrivateKeyParameter(Ljava/security/PrivateKey;)Lorg/bouncycastle/crypto/params/AsymmetricKeyParameter;
+
+    move-result-object p2
+
+    goto :goto_3a
+
+    :cond_28
+    new-instance p1, Ljava/security/InvalidKeyException;
+
+    const-string p2, "must be passed recipient\'s private EC key for decryption"
+
+    invoke-direct {p1, p2}, Ljava/security/InvalidKeyException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_30
+    :goto_30
+    instance-of p3, p2, Ljava/security/PublicKey;
+
+    if-eqz p3, :cond_46
+
+    check-cast p2, Ljava/security/PublicKey;
+
+    invoke-static {p2}, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/ECUtils;->generatePublicKeyParameter(Ljava/security/PublicKey;)Lorg/bouncycastle/crypto/params/AsymmetricKeyParameter;
+
+    move-result-object p2
+
+    :goto_3a
+    iput-object p2, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->key:Lorg/bouncycastle/crypto/params/AsymmetricKeyParameter;
+
+    iput-object p4, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->random:Ljava/security/SecureRandom;
+
+    iput p1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->state:I
+
+    iget-object p1, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->buffer:Ljava/io/ByteArrayOutputStream;
+
+    invoke-virtual {p1}, Ljava/io/ByteArrayOutputStream;->reset()V
+
+    return-void
+
+    :cond_46
+    new-instance p1, Ljava/security/InvalidKeyException;
+
+    const-string p2, "must be passed recipient\'s public EC key for encryption"
+
+    invoke-direct {p1, p2}, Ljava/security/InvalidKeyException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public engineSetMode(Ljava/lang/String;)V
+    .registers 4
+
+    new-instance v0, Ljava/security/NoSuchAlgorithmException;
+
+    const-string v1, "can\'t support mode "
+
+    invoke-static {v1, p1}, Ll/ۢۖ۟;->֫(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/security/NoSuchAlgorithmException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public engineSetPadding(Ljava/lang/String;)V
+    .registers 3
+
+    new-instance p1, Ljavax/crypto/NoSuchPaddingException;
+
+    const-string v0, "padding not available with IESCipher"
+
+    invoke-direct {p1, v0}, Ljavax/crypto/NoSuchPaddingException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public engineUpdate([BII[BI)I
+    .registers 6
+
+    iget-object p4, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->buffer:Ljava/io/ByteArrayOutputStream;
+
+    invoke-virtual {p4, p1, p2, p3}, Ljava/io/ByteArrayOutputStream;->write([BII)V
+
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public engineUpdate([BII)[B
+    .registers 5
+
+    iget-object v0, p0, Lorg/bouncycastle/jcajce/provider/asymmetric/ec/IESKEMCipher;->buffer:Ljava/io/ByteArrayOutputStream;
+
+    invoke-virtual {v0, p1, p2, p3}, Ljava/io/ByteArrayOutputStream;->write([BII)V
+
+    const/4 p1, 0x0
+
+    return-object p1
+.end method

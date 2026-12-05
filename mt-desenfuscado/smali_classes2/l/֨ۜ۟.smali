@@ -1,0 +1,94 @@
+.class public final synthetic Ll/֨ۜ۟;
+.super Ljava/lang/Object;
+.source "3B3L"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnClickListener;
+
+
+# instance fields
+.field public final synthetic ۗ:Ljava/lang/Object;
+
+.field public final synthetic ᩴ:Ljava/lang/Object;
+
+.field public final synthetic ᩹:I
+
+
+# direct methods
+.method public synthetic constructor <init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    .registers 4
+
+    iput p1, p0, Ll/֨ۜ۟;->᩹:I
+
+    iput-object p2, p0, Ll/֨ۜ۟;->ۗ:Ljava/lang/Object;
+
+    iput-object p3, p0, Ll/֨ۜ۟;->ᩴ:Ljava/lang/Object;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/content/DialogInterface;I)V
+    .registers 6
+
+    iget p1, p0, Ll/֨ۜ۟;->᩹:I
+
+    iget-object v0, p0, Ll/֨ۜ۟;->ᩴ:Ljava/lang/Object;
+
+    iget-object v1, p0, Ll/֨ۜ۟;->ۗ:Ljava/lang/Object;
+
+    packed-switch p1, :pswitch_data_34
+
+    check-cast v1, Ll/֫ۛ۫;
+
+    check-cast v0, Lbin/mt/plugin/api/ui/dialog/PluginDialog$OnClickListener;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-interface {v0, v1, p2}, Lbin/mt/plugin/api/ui/dialog/PluginDialog$OnClickListener;->onClick(Lbin/mt/plugin/api/ui/dialog/PluginDialog;I)V
+
+    return-void
+
+    :pswitch_14
+    check-cast v1, Ll/ܽ᩹۟;
+
+    check-cast v0, Landroid/view/MenuItem;
+
+    invoke-interface {v0}, Landroid/view/MenuItem;->isChecked()Z
+
+    move-result p1
+
+    const/4 p2, 0x1
+
+    xor-int/2addr p1, p2
+
+    invoke-interface {v0, p1}, Landroid/view/MenuItem;->setChecked(Z)Landroid/view/MenuItem;
+
+    invoke-interface {v0}, Landroid/view/MenuItem;->isChecked()Z
+
+    move-result p1
+
+    sget v0, Ll/ᩴۚ۟;->᩶֨:I
+
+    sget-object v0, Ll/֡ᩴ۫;->᩶:Ll/ۘ۫۬;
+
+    const-string v2, "axml_id_2_name"
+
+    invoke-static {v0, v2, p1}, Ll/ۚܳ᩵;->֫(Ll/ۘ۫۬;Ljava/lang/String;Z)V
+
+    const/4 p1, 0x0
+
+    const/4 v0, -0x1
+
+    invoke-virtual {v1, v0, p1, p2}, Ll/ܽ᩹۟;->֫(IZZ)V
+
+    return-void
+
+    :pswitch_data_34
+    .packed-switch 0x0
+        :pswitch_14
+    .end packed-switch
+.end method

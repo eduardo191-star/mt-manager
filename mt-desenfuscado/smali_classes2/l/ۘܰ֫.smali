@@ -1,0 +1,145 @@
+.class public final Ll/ۘܰ֫;
+.super Ljava/lang/Object;
+.source "18KP"
+
+
+# instance fields
+.field public ֨:I
+
+.field public ֫:I
+
+.field public ۙ:[B
+
+.field public ۟:I
+
+.field public ۡ:I
+
+.field public ᩵:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, -0x1
+
+    iput v0, p0, Ll/ۘܰ֫;->ۡ:I
+
+    iput v0, p0, Ll/ۘܰ֫;->֨:I
+
+    iput v0, p0, Ll/ۘܰ֫;->۟:I
+
+    iput v0, p0, Ll/ۘܰ֫;->᩵:I
+
+    iput v0, p0, Ll/ۘܰ֫;->֫:I
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll/۠ܰ֫;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iget v0, p1, Ll/۠ܰ֫;->ۡ:I
+
+    iput v0, p0, Ll/ۘܰ֫;->ۡ:I
+
+    iget v0, p1, Ll/۠ܰ֫;->֨:I
+
+    iput v0, p0, Ll/ۘܰ֫;->֨:I
+
+    iget v0, p1, Ll/۠ܰ֫;->۟:I
+
+    iput v0, p0, Ll/ۘܰ֫;->۟:I
+
+    iget-object v0, p1, Ll/۠ܰ֫;->᩵:[B
+
+    iput-object v0, p0, Ll/ۘܰ֫;->ۙ:[B
+
+    iget v0, p1, Ll/۠ܰ֫;->ܶ:I
+
+    iput v0, p0, Ll/ۘܰ֫;->᩵:I
+
+    iget p1, p1, Ll/۠ܰ֫;->֫:I
+
+    iput p1, p0, Ll/ۘܰ֫;->֫:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ֨(I)V
+    .registers 2
+
+    iput p1, p0, Ll/ۘܰ֫;->֨:I
+
+    return-void
+.end method
+
+.method public final ֫()Ll/۠ܰ֫;
+    .registers 9
+
+    new-instance v7, Ll/۠ܰ֫;
+
+    iget v1, p0, Ll/ۘܰ֫;->ۡ:I
+
+    iget v2, p0, Ll/ۘܰ֫;->֨:I
+
+    iget v3, p0, Ll/ۘܰ֫;->۟:I
+
+    iget-object v4, p0, Ll/ۘܰ֫;->ۙ:[B
+
+    iget v5, p0, Ll/ۘܰ֫;->᩵:I
+
+    iget v6, p0, Ll/ۘܰ֫;->֫:I
+
+    move-object v0, v7
+
+    invoke-direct/range {v0 .. v6}, Ll/۠ܰ֫;-><init>(III[BII)V
+
+    return-object v7
+.end method
+
+.method public final ֫(I)V
+    .registers 2
+
+    iput p1, p0, Ll/ۘܰ֫;->֫:I
+
+    return-void
+.end method
+
+.method public final ֫([B)V
+    .registers 2
+
+    iput-object p1, p0, Ll/ۘܰ֫;->ۙ:[B
+
+    return-void
+.end method
+
+.method public final ۙ(I)V
+    .registers 2
+
+    iput p1, p0, Ll/ۘܰ֫;->᩵:I
+
+    return-void
+.end method
+
+.method public final ۟(I)V
+    .registers 2
+
+    iput p1, p0, Ll/ۘܰ֫;->۟:I
+
+    return-void
+.end method
+
+.method public final ۡ(I)V
+    .registers 2
+
+    iput p1, p0, Ll/ۘܰ֫;->ۡ:I
+
+    return-void
+.end method

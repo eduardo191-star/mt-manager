@@ -1,0 +1,75 @@
+.class public final synthetic Ll/ۘ᩷ܿ;
+.super Ljava/lang/Object;
+.source "X8B6"
+
+# interfaces
+.implements Ljava/lang/reflect/InvocationHandler;
+
+
+# instance fields
+.field public final synthetic ۗ:I
+
+.field public final synthetic ᩹:Ll/ܰᩳܿ;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ll/ܰᩳܿ;I)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۘ᩷ܿ;->᩹:Ll/ܰᩳܿ;
+
+    iput p2, p0, Ll/ۘ᩷ܿ;->ۗ:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/reflect/Method;[Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 4
+
+    sget p1, Ll/ܰᩳܿ;->ܺ֨:I
+
+    invoke-virtual {p2}, Ljava/lang/reflect/Method;->getName()Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string p2, "onTranslucentConversionComplete"
+
+    invoke-virtual {p1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_27
+
+    if-eqz p3, :cond_27
+
+    sget-object p1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    const/4 p2, 0x0
+
+    aget-object p2, p3, p2
+
+    invoke-virtual {p1, p2}, Ljava/lang/Boolean;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_27
+
+    new-instance p1, Ll/ܺ᩷ܿ;
+
+    iget-object p2, p0, Ll/ۘ᩷ܿ;->᩹:Ll/ܰᩳܿ;
+
+    iget p3, p0, Ll/ۘ᩷ܿ;->ۗ:I
+
+    invoke-direct {p1, p2, p3}, Ll/ܺ᩷ܿ;-><init>(Ll/ܰᩳܿ;I)V
+
+    invoke-virtual {p2, p1}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
+
+    :cond_27
+    const/4 p1, 0x0
+
+    return-object p1
+.end method

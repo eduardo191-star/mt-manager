@@ -1,0 +1,13 @@
+.class public abstract Ll/ۚᩴ᩺;
+.super Ll/᩻ᩴ᩺;
+.source "66KS"
+
+
+# virtual methods
+.method public final ֫(Ll/֡᩶᩺;)V
+    .registers 2
+
+    invoke-interface {p1, p0}, Ll/֡᩶᩺;->֫(Ll/ۚᩴ᩺;)V
+
+    return-void
+.end method

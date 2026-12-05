@@ -1,0 +1,68 @@
+.class public final Ll/ۨܽ֫;
+.super Ljava/lang/Object;
+.source "98TD"
+
+# interfaces
+.implements Ll/۠᩶֫;
+
+
+# instance fields
+.field public ֨:I
+
+.field public final ֫:Ljava/util/ArrayList;
+
+.field public final ۙ:Ljava/lang/Object;
+
+.field public final ۟:Ll/ۧ֫֨;
+
+.field public ۡ:Z
+
+
+# direct methods
+.method public constructor <init>(Ll/ܳ֫֨;Z)V
+    .registers 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ll/ۧ֫֨;
+
+    invoke-direct {v0, p1, p2}, Ll/ۧ֫֨;-><init>(Ll/ܳ֫֨;Z)V
+
+    iput-object v0, p0, Ll/ۨܽ֫;->۟:Ll/ۧ֫֨;
+
+    new-instance p1, Ljava/util/ArrayList;
+
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object p1, p0, Ll/ۨܽ֫;->֫:Ljava/util/ArrayList;
+
+    new-instance p1, Ljava/lang/Object;
+
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ۨܽ֫;->ۙ:Ljava/lang/Object;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getUid()Ljava/lang/Object;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۨܽ֫;->ۙ:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public final ֫()Ll/ۢ᩸֫;
+    .registers 2
+
+    iget-object v0, p0, Ll/ۨܽ֫;->۟:Ll/ۧ֫֨;
+
+    invoke-virtual {v0}, Ll/ۧ֫֨;->۬()Ll/ۢ᩸֫;
+
+    move-result-object v0
+
+    return-object v0
+.end method

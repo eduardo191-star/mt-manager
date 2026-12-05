@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <FrameLayout android:orientation="horizontal"
+               android:paddingLeft="?attr/attr_0x7f04018a"
+               android:paddingTop="8.0dp"
+               android:paddingRight="?attr/attr_0x7f04018a"
+               android:layout_width="fill_parent"
+               android:layout_height="wrap_content">
+    <TextView android:ellipsize="end"
+              android:gravity="start"
+              android:id="@id/title"
+              android:paddingTop="10.0dp"
+              android:paddingBottom="5.0dp"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:singleLine="true"
+              android:textAlignment="viewStart"
+              style="?android:attr/windowTitleStyle" />
+    <l.ᩳᩴۢ android:layout_gravity="center|end"
+           android:id="@id/searchView"
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content" />
+  </FrameLayout>
+  <FrameLayout android:layout_width="fill_parent"
+               android:layout_height="wrap_content">
+    <View android:layout_gravity="top"
+          android:id="@id/id_0x7f0a051a"
+          android:background="?attr/attr_0x7f0400fd"
+          android:visibility="gone"
+          android:layout_width="fill_parent"
+          android:layout_height="1.0dp" />
+    <l.ۙᩴۢ android:id="@id/id_0x7f0a0301"
+           android:layout_width="fill_parent"
+           android:layout_height="wrap_content" />
+    <View android:layout_gravity="bottom"
+          android:id="@id/id_0x7f0a0519"
+          android:background="?attr/attr_0x7f0400fd"
+          android:visibility="gone"
+          android:layout_width="fill_parent"
+          android:layout_height="1.0dp" />
+  </FrameLayout>
+</LinearLayout>

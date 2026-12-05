@@ -1,0 +1,112 @@
+.class public final Ll/۟ۛ᩸;
+.super Ll/۟۬᩸;
+.source "N673"
+
+# interfaces
+.implements Ljava/util/SortedMap;
+
+
+# static fields
+.field public static final serialVersionUID:J = -0x7a37d6d72c5a28f6L
+
+
+# instance fields
+.field public final e:Ljava/util/SortedMap;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/SortedMap;)V
+    .registers 2
+
+    invoke-direct {p0, p1}, Ll/۟۬᩸;-><init>(Ljava/util/Map;)V
+
+    iput-object p1, p0, Ll/۟ۛ᩸;->e:Ljava/util/SortedMap;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final comparator()Ljava/util/Comparator;
+    .registers 2
+
+    iget-object v0, p0, Ll/۟ۛ᩸;->e:Ljava/util/SortedMap;
+
+    invoke-interface {v0}, Ljava/util/SortedMap;->comparator()Ljava/util/Comparator;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final firstKey()Ljava/lang/Object;
+    .registers 2
+
+    iget-object v0, p0, Ll/۟ۛ᩸;->e:Ljava/util/SortedMap;
+
+    invoke-interface {v0}, Ljava/util/SortedMap;->firstKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final headMap(Ljava/lang/Object;)Ljava/util/SortedMap;
+    .registers 4
+
+    new-instance v0, Ll/۟ۛ᩸;
+
+    iget-object v1, p0, Ll/۟ۛ᩸;->e:Ljava/util/SortedMap;
+
+    invoke-interface {v1, p1}, Ljava/util/SortedMap;->headMap(Ljava/lang/Object;)Ljava/util/SortedMap;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ll/۟ۛ᩸;-><init>(Ljava/util/SortedMap;)V
+
+    return-object v0
+.end method
+
+.method public final lastKey()Ljava/lang/Object;
+    .registers 2
+
+    iget-object v0, p0, Ll/۟ۛ᩸;->e:Ljava/util/SortedMap;
+
+    invoke-interface {v0}, Ljava/util/SortedMap;->lastKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final subMap(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/SortedMap;
+    .registers 5
+
+    new-instance v0, Ll/۟ۛ᩸;
+
+    iget-object v1, p0, Ll/۟ۛ᩸;->e:Ljava/util/SortedMap;
+
+    invoke-interface {v1, p1, p2}, Ljava/util/SortedMap;->subMap(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/SortedMap;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ll/۟ۛ᩸;-><init>(Ljava/util/SortedMap;)V
+
+    return-object v0
+.end method
+
+.method public final tailMap(Ljava/lang/Object;)Ljava/util/SortedMap;
+    .registers 4
+
+    new-instance v0, Ll/۟ۛ᩸;
+
+    iget-object v1, p0, Ll/۟ۛ᩸;->e:Ljava/util/SortedMap;
+
+    invoke-interface {v1, p1}, Ljava/util/SortedMap;->tailMap(Ljava/lang/Object;)Ljava/util/SortedMap;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ll/۟ۛ᩸;-><init>(Ljava/util/SortedMap;)V
+
+    return-object v0
+.end method

@@ -1,0 +1,67 @@
+.class public final Ll/۠ۤ᩺;
+.super Ll/᩹ۤ᩺;
+.source "Q4SY"
+
+
+# static fields
+.field public static final ᩹:Ll/۠ۤ᩺;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Ll/۠ۤ᩺;
+
+    invoke-direct {v0}, Ll/᩹ۤ᩺;-><init>()V
+
+    sput-object v0, Ll/۠ۤ᩺;->᩹:Ll/۠ۤ᩺;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final hashCode()I
+    .registers 2
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final ֡()Ll/ᩳۤ᩺;
+    .registers 2
+
+    sget-object v0, Ll/ᩳۤ᩺;->֨֫:Ll/ᩳۤ᩺;
+
+    return-object v0
+.end method
+
+.method public final ֨(Ll/᩹ۤ᩺;)I
+    .registers 2
+
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final ֫(I)I
+    .registers 2
+
+    add-int/lit8 p1, p1, 0x1
+
+    return p1
+.end method
+
+.method public final ֫(Ll/ۜ᩷᩺;)V
+    .registers 3
+
+    sget-object v0, Ll/ᩳۤ᩺;->֨֫:Ll/ᩳۤ᩺;
+
+    iget-byte v0, v0, Ll/ᩳۤ᩺;->᩹:B
+
+    invoke-virtual {p1, v0}, Ll/ۜ᩷᩺;->֨(I)V
+
+    return-void
+.end method
