@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<CheckedTextView android:textSize="14.0sp"
+                 android:textColor="?attr/attr_0x7f0404d7"
+                 android:ellipsize="end"
+                 android:gravity="center_vertical"
+                 android:id="@android:id/text1"
+                 android:paddingLeft="20.0dp"
+                 android:paddingRight="?attr/attr_0x7f04018a"
+                 android:layout_width="fill_parent"
+                 android:layout_height="wrap_content"
+                 android:minHeight="?attr/attr_0x7f040303"
+                 android:singleLine="true"
+                 android:drawableLeft="?android:attr/listChoiceIndicatorMultiple"
+                 android:drawablePadding="10.0dp"
+                 android:drawableStart="?android:attr/listChoiceIndicatorMultiple"
+                 android:paddingStart="20.0dp"
+                 android:paddingEnd="?attr/attr_0x7f04018a" xmlns:android="http://schemas.android.com/apk/res/android" />

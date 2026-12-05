@@ -1,0 +1,53 @@
+/*
+ * MTKit - unified APK toolkit for the MT Manager protected APK.
+ *
+ * Bundles ARSCLib (resources / binary XML / arsc) and smali (dexlib2,
+ * baksmali, smali) plus apksig into a single executable jar.
+ */
+plugins {
+    id 'java'
+}
+
+repositories {
+    mavenCentral()
+    maven { url 'https://maven.google.com' }
+}
+
+dependencies {
+    implementation project(':ARSCLib')
+    implementation 'com.android.tools.smali:util:3.0.10'
+    implementation 'com.android.tools.smali:dexlib2:3.0.10'
+    implementation 'com.android.tools.smali:baksmali:3.0.10'
+    implementation 'com.android.tools.smali:smali:3.0.10'
+    implementation 'com.android.tools.build:apksig:8.7.3'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_11
+    targetCompatibility = JavaVersion.VERSION_11
+}
+
+// Explicitly build the included smali jars before packaging: keeps the fat jar
+// in sync with any modification made to the smali sources.
+def smaliJarTasks = [
+        gradle.includedBuild('smali').task(':util:jar'),
+        gradle.includedBuild('smali').task(':dexlib2:jar'),
+        gradle.includedBuild('smali').task(':baksmali:jar'),
+        gradle.includedBuild('smali').task(':smali:jar'),
+]
+tasks.matching { it.name == 'compileJava' || it.name == 'jar' }.configureEach {
+    dependsOn smaliJarTasks
+}
+
+jar {
+    archiveFileName = 'MTKit.jar'
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    manifest {
+        attributes 'Main-Class': 'mtkit.Main'
+    }
+    from {
+        configurations.runtimeClasspath.collect { it.isDirectory() ? it : zipTree(it) }
+    }
+    exclude 'META-INF/*.SF', 'META-INF/*.RSA', 'META-INF/*.DSA'
+    exclude 'module-info.class', 'META-INF/versions/**/module-info.class'
+}

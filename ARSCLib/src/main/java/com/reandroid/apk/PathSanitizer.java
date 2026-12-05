@@ -216,7 +216,37 @@ public class PathSanitizer {
         if (ext.length() != 0 && !StringsUtil.isAzOrDigitsOr(ext, new char[]{'.'})) {
             ext = "";
         }
-        return HexUtil.toHex8("alias_", name.hashCode()) + ext;
+        String prefix = "alias_";
+        if (containsInvisibleCharacter(name)) {
+            // Obfuscated entry (e.g. MT Manager hides resource file names behind
+            // invisible combining characters): use a dedicated readable prefix.
+            prefix = "mt_";
+        }
+        return HexUtil.toHex8(prefix, name.hashCode()) + ext;
+    }
+
+    private static boolean containsInvisibleCharacter(String name) {
+        if (name == null) {
+            return false;
+        }
+        int length = name.length();
+        for (int i = 0; i < length; i++) {
+            char ch = name.charAt(i);
+            if ((ch >= 0x200B && ch <= 0x200F)
+                    || (ch >= 0x2060 && ch <= 0x2064)
+                    || ch == 0xFEFF
+                    || (ch >= 0xFE00 && ch <= 0xFE0F)) {
+                return true;
+            }
+            int type = Character.getType(ch);
+            if (type == Character.NON_SPACING_MARK
+                    || type == Character.ENCLOSING_MARK
+                    || type == Character.COMBINING_SPACING_MARK
+                    || type == Character.FORMAT) {
+                return true;
+            }
+        }
+        return false;
     }
     private static String createUniquePath(String path) {
         String dir = FileUtil.getParent(path);

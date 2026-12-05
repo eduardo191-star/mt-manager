@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:background="#20888888"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <View android:background="@color/color_0x7f060052"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0px" />
+  <TextView android:textSize="15.0sp"
+            android:textColor="?android:attr/textColorSecondary"
+            android:ellipsize="end"
+            android:id="@id/textView"
+            android:paddingLeft="10.0dp"
+            android:paddingTop="5.0dp"
+            android:paddingRight="10.0dp"
+            android:paddingBottom="5.0dp"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:maxLines="5" />
+  <View android:background="@color/color_0x7f060052"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0px" />
+</LinearLayout>

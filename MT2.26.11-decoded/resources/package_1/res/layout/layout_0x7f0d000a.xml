@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:id="@id/id_0x7f0a0690"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <LinearLayout android:gravity="center|start"
+                android:orientation="horizontal"
+                android:id="@id/id_0x7f0a0687"
+                android:paddingLeft="?attr/attr_0x7f04018a"
+                android:paddingTop="@dimen/dimen_0x7f070025"
+                android:paddingRight="?attr/attr_0x7f04018a"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+    <ImageView android:id="@android:id/icon"
+               android:layout_width="32.0dp"
+               android:layout_height="32.0dp"
+               android:layout_marginRight="8.0dp"
+               android:src="@null"
+               android:scaleType="fitCenter"
+               android:layout_marginEnd="8.0dp" />
+    <l.ۜ۬ android:ellipsize="end"
+          android:layout_gravity="start"
+          android:id="@id/id_0x7f0a0067"
+          android:layout_width="fill_parent"
+          android:layout_height="wrap_content"
+          android:singleLine="true"
+          android:textAlignment="viewStart"
+          style="?android:attr/windowTitleStyle" />
+  </LinearLayout>
+  <android.widget.Space android:id="@id/id_0x7f0a0682"
+                        android:visibility="gone"
+                        android:layout_width="fill_parent"
+                        android:layout_height="@dimen/dimen_0x7f070026" />
+</LinearLayout>

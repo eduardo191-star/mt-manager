@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+  <objectAnimator android:interpolator="?attr/attr_0x7f040370"
+                  android:duration="?attr/attr_0x7f040366"
+                  android:startOffset="0"
+                  android:propertyName="width" />
+  <objectAnimator android:interpolator="?attr/attr_0x7f040370"
+                  android:duration="?attr/attr_0x7f040366"
+                  android:startOffset="0"
+                  android:propertyName="height" />
+  <objectAnimator android:interpolator="?attr/attr_0x7f040370"
+                  android:duration="?attr/attr_0x7f040366"
+                  android:startOffset="0"
+                  android:propertyName="paddingStart" />
+  <objectAnimator android:interpolator="?attr/attr_0x7f040370"
+                  android:duration="?attr/attr_0x7f040366"
+                  android:startOffset="0"
+                  android:propertyName="paddingEnd" />
+  <objectAnimator android:interpolator="?attr/attr_0x7f040370"
+                  android:duration="?attr/attr_0x7f040368"
+                  android:startOffset="?attr/attr_0x7f040367"
+                  android:propertyName="labelOpacity" />
+</set>

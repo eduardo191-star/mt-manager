@@ -1,0 +1,150 @@
+.class public final synthetic Ll/ܶ֡᩻;
+.super Ljava/lang/Object;
+.source "RAPC"
+
+# interfaces
+.implements Ll/ۢ֡᩻;
+
+
+# instance fields
+.field public final synthetic ᩹:Ljava/util/function/IntPredicate;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/util/function/IntPredicate;)V
+    .registers 2
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/ܶ֡᩻;->᩹:Ljava/util/function/IntPredicate;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic and(Ljava/util/function/IntPredicate;)Ljava/util/function/IntPredicate;
+    .registers 2
+
+    .line 35
+    invoke-static {p0, p1}, Ll/ۨ֡᩻;->֫(Ll/ۢ֡᩻;Ljava/util/function/IntPredicate;)Ll/ۢ֡᩻;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final and(Ljava/util/function/Predicate;)Ljava/util/function/Predicate;
+    .registers 2
+
+    .line 103
+    invoke-static {p0, p1}, Ll/ۧۨ᩸;->$default$and(Ljava/util/function/Predicate;Ljava/util/function/Predicate;)Ljava/util/function/Predicate;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final negate()Ljava/util/function/IntPredicate;
+    .registers 2
+
+    .line 109
+    new-instance v0, Ll/᩵֡᩻;
+
+    invoke-direct {v0, p0}, Ll/᩵֡᩻;-><init>(Ll/ۢ֡᩻;)V
+
+    return-object v0
+.end method
+
+.method public final negate()Ljava/util/function/Predicate;
+    .registers 2
+
+    .line 109
+    new-instance v0, Ll/᩵֡᩻;
+
+    invoke-direct {v0, p0}, Ll/᩵֡᩻;-><init>(Ll/ۢ֡᩻;)V
+
+    return-object v0
+.end method
+
+.method public final synthetic or(Ljava/util/function/IntPredicate;)Ljava/util/function/IntPredicate;
+    .registers 2
+
+    .line 35
+    invoke-static {p0, p1}, Ll/ۨ֡᩻;->֨(Ll/ۢ֡᩻;Ljava/util/function/IntPredicate;)Ll/ۢ֡᩻;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final or(Ljava/util/function/Predicate;)Ljava/util/function/Predicate;
+    .registers 2
+
+    .line 148
+    invoke-static {p0, p1}, Ll/ۧۨ᩸;->$default$or(Ljava/util/function/Predicate;Ljava/util/function/Predicate;)Ljava/util/function/Predicate;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final synthetic test(I)Z
+    .registers 2
+
+    .line 0
+    invoke-static {p0, p1}, Ll/ۨ֡᩻;->֫(Ll/ۢ֡᩻;I)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final synthetic test(Ljava/lang/Object;)Z
+    .registers 2
+
+    .line 35
+    check-cast p1, Ljava/lang/Byte;
+
+    invoke-static {p0, p1}, Ll/ۨ֡᩻;->֫(Ll/ۢ֡᩻;Ljava/lang/Byte;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final ֨(Ll/ۢ֡᩻;)Ll/ܿ֡᩻;
+    .registers 3
+
+    .line 126
+    new-instance v0, Ll/ܿ֡᩻;
+
+    invoke-direct {v0, p0, p1}, Ll/ܿ֡᩻;-><init>(Ll/ۢ֡᩻;Ll/ۢ֡᩻;)V
+
+    return-object v0
+.end method
+
+.method public final ֨(B)Z
+    .registers 3
+
+    .line 0
+    iget-object v0, p0, Ll/ܶ֡᩻;->᩹:Ljava/util/function/IntPredicate;
+
+    invoke-interface {v0, p1}, Ljava/util/function/IntPredicate;->test(I)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final ֫(Ll/ۢ֡᩻;)Ll/۫֡᩻;
+    .registers 3
+
+    .line 81
+    new-instance v0, Ll/۫֡᩻;
+
+    invoke-direct {v0, p0, p1}, Ll/۫֡᩻;-><init>(Ll/ۢ֡᩻;Ll/ۢ֡᩻;)V
+
+    return-object v0
+.end method

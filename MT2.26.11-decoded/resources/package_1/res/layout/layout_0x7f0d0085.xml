@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <TextView android:ellipsize="end"
+            android:gravity="start"
+            android:id="@id/title"
+            android:paddingLeft="?attr/attr_0x7f04018a"
+            android:paddingTop="@dimen/dimen_0x7f070025"
+            android:paddingRight="?attr/attr_0x7f04018a"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/string_0x7f1207b7"
+            android:singleLine="true"
+            android:textAlignment="viewStart"
+            style="?android:attr/windowTitleStyle" />
+  <ScrollView android:layout_width="fill_parent"
+              android:layout_height="fill_parent">
+    <LinearLayout android:orientation="vertical"
+                  android:paddingLeft="?attr/attr_0x7f04018a"
+                  android:paddingRight="?attr/attr_0x7f04018a"
+                  android:layout_width="fill_parent"
+                  android:layout_height="wrap_content">
+      <TextView android:paddingTop="@dimen/dimen_0x7f070025"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/string_0x7f120ab5"
+                style="@style/style_0x7f130025" />
+      <l.֡ۧۢ android:id="@id/id_0x7f0a0186"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content"
+             app:attr_0x7f040381="true" />
+      <TextView android:paddingTop="10.0dp"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/string_0x7f120a55"
+                style="@style/style_0x7f130025" />
+      <l.֡ۧۢ android:id="@id/editText2"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content"
+             app:attr_0x7f040381="true" />
+      <LinearLayout android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:id="@id/linearLayout"
+                    android:paddingTop="10.0dp"
+                    android:paddingBottom="10.0dp"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content">
+        <TextView android:gravity="center_vertical"
+                  android:layout_width="wrap_content"
+                  android:layout_height="wrap_content"
+                  android:text="@string/string_0x7f120ac9"
+                  style="@style/style_0x7f130025" />
+        <Spinner android:entries="@array/array_0x7f030002"
+                 android:id="@id/spinner"
+                 android:layout_width="fill_parent"
+                 android:layout_height="wrap_content" />
+      </LinearLayout>
+      <CheckBox android:id="@id/id_0x7f0a00e2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/string_0x7f1205a5" />
+      <CheckBox android:id="@id/checkBox2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/string_0x7f1209be" />
+      <CheckBox android:id="@id/id_0x7f0a00e7"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/string_0x7f120312" />
+    </LinearLayout>
+  </ScrollView>
+</LinearLayout>

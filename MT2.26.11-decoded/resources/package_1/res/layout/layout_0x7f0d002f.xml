@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:id="@id/id_0x7f0a052e"
+              android:background="?attr/attr_0x7f040085"
+              android:visibility="gone"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <View android:background="?attr/attr_0x7f040081"
+        android:layout_width="fill_parent"
+        android:layout_height="?attr/attr_0x7f040082" />
+  <LinearLayout android:orientation="horizontal"
+                android:id="@id/id_0x7f0a0521"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:baselineAligned="false">
+    <Space android:id="@id/id_0x7f0a0522"
+           android:visibility="gone"
+           android:layout_width="@dimen/dimen_0x7f0700c9"
+           android:layout_height="wrap_content" />
+    <TextView android:id="@id/id_0x7f0a0205"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="@string/string_0x7f1203e8"
+              android:layout_weight="1.0"
+              style="@style/style_0x7f130145" />
+    <TextView android:id="@id/id_0x7f0a0204"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="@string/string_0x7f1203e6"
+              android:layout_weight="1.0"
+              style="@style/style_0x7f130145" />
+    <TextView android:id="@id/id_0x7f0a04fc"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="@string/string_0x7f120a59"
+              android:layout_weight="1.0"
+              style="@style/style_0x7f130145" />
+    <TextView android:id="@id/id_0x7f0a04fd"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="@string/string_0x7f120a53"
+              android:layout_weight="1.0"
+              style="@style/style_0x7f130145" />
+    <TextView android:id="@id/id_0x7f0a010a"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="@string/string_0x7f12018e"
+              style="@style/style_0x7f130145" />
+  </LinearLayout>
+</LinearLayout>

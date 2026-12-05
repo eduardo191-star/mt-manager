@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<l.۬᩹ android:orientation="vertical"
+      android:paddingLeft="?attr/attr_0x7f04018a"
+      android:paddingRight="?attr/attr_0x7f04018a"
+      android:layout_width="fill_parent"
+      android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <TextView android:ellipsize="end"
+            android:gravity="start"
+            android:id="@id/title"
+            android:paddingTop="@dimen/dimen_0x7f070025"
+            android:layout_width="0.0dp"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:textAlignment="viewStart"
+            app:attr_0x7f0402c4="id_0x7f0a0469"
+            app:attr_0x7f0402d7="id_0x7f0a0469"
+            app:attr_0x7f0402db="id_0x7f0a0469"
+            style="?android:attr/windowTitleStyle" />
+  <TextView android:textSize="12.0sp"
+            android:textColor="?attr/attr_0x7f0400f3"
+            android:id="@id/id_0x7f0a03f7"
+            android:paddingTop="8.0dp"
+            android:visibility="gone"
+            android:layout_width="0.0dp"
+            android:layout_height="wrap_content"
+            app:attr_0x7f0402c4="id_0x7f0a0469"
+            app:attr_0x7f0402d7="id_0x7f0a0469"
+            app:attr_0x7f0402da="@id/title"
+            style="@style/style_0x7f130025" />
+  <l.۫ۤ۟ android:id="@id/id_0x7f0a02ba"
+         android:layout_width="0.0dp"
+         android:layout_height="wrap_content"
+         app:attr_0x7f04024b="false"
+         app:attr_0x7f04027e="false"
+         app:attr_0x7f0402c4="id_0x7f0a0469"
+         app:attr_0x7f0402d7="id_0x7f0a0469"
+         app:attr_0x7f0402da="@id/id_0x7f0a03f7">
+    <l.᩻ۤ۟ android:id="@id/id_0x7f0a0186"
+           android:layout_width="fill_parent"
+           android:layout_height="wrap_content"
+           android:maxLines="8"
+           android:singleLine="true"
+           app:attr_0x7f04044d="true">
+      <requestFocus />
+    </l.᩻ۤ۟>
+  </l.۫ۤ۟>
+  <TextView android:id="@id/id_0x7f0a03f4"
+            android:visibility="gone"
+            android:layout_width="0.0dp"
+            android:layout_height="wrap_content"
+            app:attr_0x7f0402c4="id_0x7f0a0469"
+            app:attr_0x7f0402d7="id_0x7f0a0469"
+            app:attr_0x7f0402da="@id/id_0x7f0a02ba"
+            style="@style/style_0x7f130025" />
+  <FrameLayout android:id="@id/id_0x7f0a0116"
+               android:visibility="gone"
+               android:layout_width="0.0dp"
+               android:layout_height="wrap_content"
+               app:attr_0x7f0402c4="id_0x7f0a0469"
+               app:attr_0x7f0402d7="id_0x7f0a0469"
+               app:attr_0x7f0402da="@id/id_0x7f0a03f4" />
+</l.۬᩹>

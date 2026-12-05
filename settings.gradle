@@ -1,0 +1,19 @@
+rootProject.name = 'mt-manager-toolkit'
+
+// ARSCLib: resource table / binary XML decode & encode (regular subproject).
+include 'ARSCLib'
+
+// smali toolchain (util, dexlib2, baksmali, smali): composite build so that the
+// smali root project configuration (versions, shared deps, code generation)
+// keeps working unmodified.
+includeBuild('smali') {
+    dependencySubstitution {
+        substitute(module('com.android.tools.smali:util')).using(project(':util'))
+        substitute(module('com.android.tools.smali:dexlib2')).using(project(':dexlib2'))
+        substitute(module('com.android.tools.smali:baksmali')).using(project(':baksmali'))
+        substitute(module('com.android.tools.smali:smali')).using(project(':smali'))
+    }
+}
+
+// The unified CLI that produces MTKit.jar.
+include 'mtkit'

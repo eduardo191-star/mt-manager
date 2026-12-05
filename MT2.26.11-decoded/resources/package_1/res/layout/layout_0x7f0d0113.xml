@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<ScrollView android:layout_width="fill_parent"
+            android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <LinearLayout android:orientation="vertical"
+                android:paddingLeft="?attr/attr_0x7f04018a"
+                android:paddingRight="?attr/attr_0x7f04018a"
+                android:paddingBottom="16.0dp"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+    <TextView android:ellipsize="end"
+              android:gravity="start"
+              android:id="@id/title"
+              android:paddingTop="@dimen/dimen_0x7f070025"
+              android:paddingBottom="15.0dp"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content"
+              android:text="@string/string_0x7f120cef"
+              android:singleLine="true"
+              android:textAlignment="viewStart"
+              style="?android:attr/windowTitleStyle" />
+    <com.google.android.material.textfield.TextInputLayout android:id="@id/id_0x7f0a0620"
+                          android:layout_width="fill_parent"
+                          android:layout_height="wrap_content"
+                          android:hint="@string/string_0x7f120cbf">
+      <EditText android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:maxLength="24"
+                android:inputType="text">
+        <requestFocus />
+      </EditText>
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout android:id="@id/id_0x7f0a0622"
+                          android:layout_width="fill_parent"
+                          android:layout_height="wrap_content"
+                          android:hint="@string/string_0x7f120cbe"
+                          app:attr_0x7f0403a8="true">
+      <EditText android:id="@id/editText2"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:maxLength="32"
+                android:inputType="textPassword" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout android:id="@id/textInputLayout4"
+                          android:layout_width="fill_parent"
+                          android:layout_height="wrap_content"
+                          android:hint="@string/string_0x7f120cb7">
+      <EditText android:id="@id/editText4"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:inputType="textEmailAddress" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <Button android:id="@id/button1"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10.0dp"
+            android:text="@string/string_0x7f120cf0"
+            style="@style/style_0x7f13000d" />
+  </LinearLayout>
+</ScrollView>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<l.ܰᩴۢ android:layout_width="wrap_content"
+       android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <l.ۜ᩷ۙ android:layout_width="@dimen/dimen_0x7f07035e"
+         android:layout_height="@dimen/dimen_0x7f07035e" />
+  <l.۬᩹ android:layout_width="@dimen/dimen_0x7f07035e"
+        android:layout_height="@dimen/dimen_0x7f07035e">
+    <TextView android:textSize="12.0sp"
+              android:textColor="#ddd"
+              android:layout_gravity="bottom|center"
+              android:id="@id/id_0x7f0a03d9"
+              android:background="@drawable/drawable_0x7f080100"
+              android:paddingLeft="5.0dp"
+              android:paddingTop="3.0dp"
+              android:paddingRight="5.0dp"
+              android:paddingBottom="3.0dp"
+              android:visibility="gone"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              app:attr_0x7f0402be="id_0x7f0a0469"
+              app:attr_0x7f0402c4="id_0x7f0a0469"
+              app:attr_0x7f0402d7="id_0x7f0a0469"
+              app:attr_0x7f0402db="@id/id_0x7f0a024f" />
+    <l.ܽ᩹ android:orientation="horizontal"
+          android:id="@id/id_0x7f0a024f"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          app:attr_0x7f0402c8="0.45" />
+  </l.۬᩹>
+</l.ܰᩴۢ>

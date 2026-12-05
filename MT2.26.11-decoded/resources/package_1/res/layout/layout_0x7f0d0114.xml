@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<ScrollView android:layout_width="fill_parent"
+            android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <FrameLayout android:layout_width="fill_parent"
+               android:layout_height="wrap_content">
+    <include layout="@layout/layout_0x7f0d0115" />
+    <FrameLayout android:id="@id/id_0x7f0a0306"
+                 android:background="@color/color_0x7f060051"
+                 android:focusable="true"
+                 android:focusableInTouchMode="true"
+                 android:visibility="gone"
+                 android:clickable="true"
+                 android:layout_width="fill_parent"
+                 android:layout_height="fill_parent">
+      <ProgressBar android:layout_gravity="center"
+                   android:layout_width="60.0dp"
+                   android:layout_height="60.0dp"
+                   style="@style/style_0x7f1303a0" />
+    </FrameLayout>
+  </FrameLayout>
+</ScrollView>

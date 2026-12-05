@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:paddingLeft="?attr/attr_0x7f04018a"
+              android:paddingRight="?attr/attr_0x7f04018a"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <TextView android:ellipsize="end"
+            android:gravity="start"
+            android:id="@id/title"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_0x7f070025"
+            android:text="@string/string_0x7f1204c0"
+            android:singleLine="true"
+            android:textAlignment="viewStart"
+            style="?android:attr/windowTitleStyle" />
+  <ScrollView android:layout_gravity="center_horizontal"
+              android:paddingTop="8.0dp"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content">
+    <TextView android:id="@id/id_0x7f0a03f4"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content"
+              style="@style/style_0x7f130025" />
+  </ScrollView>
+  <RadioButton android:textSize="16.0sp"
+               android:id="@id/id_0x7f0a04c5"
+               android:layout_width="fill_parent"
+               android:layout_height="wrap_content"
+               android:layout_marginTop="6.0dp"
+               android:checked="true"
+               android:text="@string/string_0x7f120c83" />
+  <RadioButton android:textSize="16.0sp"
+               android:id="@id/id_0x7f0a04c6"
+               android:layout_width="fill_parent"
+               android:layout_height="wrap_content"
+               android:text="@string/string_0x7f120c84" />
+  <RadioButton android:textSize="16.0sp"
+               android:id="@id/radioButton3"
+               android:layout_width="fill_parent"
+               android:layout_height="wrap_content"
+               android:text="@string/string_0x7f120c82" />
+  <RadioButton android:textSize="16.0sp"
+               android:id="@id/radioButton4"
+               android:visibility="gone"
+               android:layout_width="fill_parent"
+               android:layout_height="wrap_content"
+               android:text="@string/string_0x7f120c81" />
+</LinearLayout>

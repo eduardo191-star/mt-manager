@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:orientation="vertical"
+              android:layout_width="fill_parent"
+              android:layout_height="fill_parent" xmlns:android="http://schemas.android.com/apk/res/android">
+  <l.ܰ᩻ android:id="@id/id_0x7f0a068a"
+        android:background="?attr/attr_0x7f04011a"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content" />
+  <FrameLayout android:layout_width="fill_parent"
+               android:layout_height="fill_parent">
+    <View android:background="@drawable/drawable_0x7f0802c2"
+          android:layout_width="fill_parent"
+          android:layout_height="3.0dp"
+          android:alpha="?attr/attr_0x7f04043d" />
+    <ScrollView android:layout_width="fill_parent"
+                android:layout_height="fill_parent">
+      <TextView android:textSize="16.0sp"
+                android:textColor="?android:attr/textColorPrimary"
+                android:id="@id/textView"
+                android:padding="12.0dp"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingMultiplier="1.1"
+                android:textIsSelectable="true" />
+    </ScrollView>
+  </FrameLayout>
+</LinearLayout>

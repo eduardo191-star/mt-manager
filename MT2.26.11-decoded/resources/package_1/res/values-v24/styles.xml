@@ -1,0 +1,209 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<resources>
+  <style name="style_0x7f130056" parent="@android:style/TextAppearance.Material.Widget.Button.Borderless.Colored" />
+  <style name="style_0x7f130057" parent="@android:style/TextAppearance.Material.Widget.Button.Colored" />
+  <style name="style_0x7f130075" parent="@style/style_0x7f1300d0" />
+  <style name="style_0x7f130077" parent="@style/style_0x7f1300d1" />
+  <style name="style_0x7f13007b" parent="@style/style_0x7f1300d2" />
+  <style name="style_0x7f13007d" parent="@style/style_0x7f1300d3" />
+  <style name="style_0x7f1300b0" parent="@style/style_0x7f1300b1">
+    <item name="android:colorBackground">@color/color_0x7f06006a</item>
+    <item name="android:buttonBarButtonStyle">?attr/attr_0x7f040097</item>
+    <item name="android:timePickerDialogTheme">@style/style_0x7f13034e</item>
+    <item name="android:datePickerDialogTheme">@style/style_0x7f13034e</item>
+    <item name="android:contextPopupMenuStyle">@style/style_0x7f1304bf</item>
+    <item name="attr_0x7f040002">@style/style_0x7f13034b</item>
+    <item name="attr_0x7f040003">@dimen/dimen_0x7f07033d</item>
+    <item name="attr_0x7f040005">@style/style_0x7f13046c</item>
+    <item name="attr_0x7f040009">@style/style_0x7f130342</item>
+    <item name="attr_0x7f04001c">@style/style_0x7f13046d</item>
+    <item name="attr_0x7f040020">@style/style_0x7f1304c1</item>
+    <item name="attr_0x7f04002f">@style/style_0x7f13034f</item>
+    <item name="attr_0x7f04003d">@style/style_0x7f130470</item>
+    <item name="attr_0x7f04007e">@style/style_0x7f130482</item>
+    <item name="attr_0x7f040086">@style/style_0x7f130479</item>
+    <item name="attr_0x7f040087">@style/style_0x7f13034a</item>
+    <item name="attr_0x7f040097">@style/style_0x7f130482</item>
+    <item name="attr_0x7f0400b6">@style/style_0x7f130496</item>
+    <item name="attr_0x7f0400f3">?attr/attr_0x7f040123</item>
+    <item name="attr_0x7f0400ff">@color/color_0x7f06006b</item>
+    <item name="attr_0x7f04011a">@color/color_0x7f060071</item>
+    <item name="attr_0x7f04011c">@color/color_0x7f060072</item>
+    <item name="attr_0x7f04020a">@style/style_0x7f13049b</item>
+    <item name="attr_0x7f040300">@style/style_0x7f1304c0</item>
+    <item name="attr_0x7f040313">@style/style_0x7f130353</item>
+    <item name="attr_0x7f04031c">@style/style_0x7f13035b</item>
+    <item name="attr_0x7f040326">@style/style_0x7f13049f</item>
+    <item name="attr_0x7f040327">@style/style_0x7f13035a</item>
+    <item name="attr_0x7f04033e">@style/style_0x7f130361</item>
+    <item name="attr_0x7f040387">@style/style_0x7f1304bd</item>
+    <item name="attr_0x7f0403bf">@style/style_0x7f1304be</item>
+    <item name="attr_0x7f0403ea">@style/style_0x7f130497</item>
+    <item name="attr_0x7f04044a">@style/style_0x7f130487</item>
+    <item name="attr_0x7f04044b">@style/style_0x7f1304c5</item>
+    <item name="attr_0x7f04044c">@style/style_0x7f1304c7</item>
+    <item name="attr_0x7f04048b">@style/style_0x7f130498</item>
+    <item name="attr_0x7f0404a9">@style/style_0x7f1304c8</item>
+    <item name="attr_0x7f0404c8">?attr/attr_0x7f0404d2</item>
+    <item name="attr_0x7f0404d1">?attr/attr_0x7f0404d2</item>
+    <item name="attr_0x7f0404da">@style/style_0x7f1304d0</item>
+    <item name="attr_0x7f0404db">@style/style_0x7f1304d2</item>
+    <item name="attr_0x7f0404dc">@style/style_0x7f1304cf</item>
+    <item name="attr_0x7f0404de">@style/style_0x7f1304d4</item>
+    <item name="attr_0x7f0404df">@style/style_0x7f1304d6</item>
+    <item name="attr_0x7f0404e0">@style/style_0x7f1304d3</item>
+    <item name="attr_0x7f0404e1">@style/style_0x7f1304cf</item>
+    <item name="attr_0x7f040519">@style/style_0x7f1304e2</item>
+    <item name="attr_0x7f040548">com.google.android.material.theme.MaterialComponentsViewInflater</item>
+  </style>
+  <style name="style_0x7f1300b2" parent="@style/style_0x7f1300b3">
+    <item name="android:colorBackground">@color/color_0x7f06006a</item>
+    <item name="android:contextPopupMenuStyle">@style/style_0x7f1304bf</item>
+    <item name="attr_0x7f040002">@style/style_0x7f13034b</item>
+    <item name="attr_0x7f040003">@dimen/dimen_0x7f07033d</item>
+    <item name="attr_0x7f040005">@style/style_0x7f13046c</item>
+    <item name="attr_0x7f040009">@style/style_0x7f130342</item>
+    <item name="attr_0x7f04001c">@style/style_0x7f13046d</item>
+    <item name="attr_0x7f040020">@style/style_0x7f1304c1</item>
+    <item name="attr_0x7f04002f">@style/style_0x7f13034f</item>
+    <item name="attr_0x7f04003d">@style/style_0x7f130470</item>
+    <item name="attr_0x7f04007e">@style/style_0x7f130482</item>
+    <item name="attr_0x7f040086">@style/style_0x7f130479</item>
+    <item name="attr_0x7f040097">@style/style_0x7f130484</item>
+    <item name="attr_0x7f0400b6">@style/style_0x7f130496</item>
+    <item name="attr_0x7f0400f3">?attr/attr_0x7f040123</item>
+    <item name="attr_0x7f0400ff">@color/color_0x7f06006b</item>
+    <item name="attr_0x7f04011a">@color/color_0x7f060071</item>
+    <item name="attr_0x7f04011c">@color/color_0x7f060072</item>
+    <item name="attr_0x7f040123">@color/color_0x7f060074</item>
+    <item name="attr_0x7f04020a">@style/style_0x7f13049b</item>
+    <item name="attr_0x7f040300">@style/style_0x7f1304c0</item>
+    <item name="attr_0x7f040313">@style/style_0x7f130353</item>
+    <item name="attr_0x7f040387">@style/style_0x7f1304bd</item>
+    <item name="attr_0x7f0403bf">@style/style_0x7f1304be</item>
+    <item name="attr_0x7f0403ea">@style/style_0x7f130497</item>
+    <item name="attr_0x7f04044a">@style/style_0x7f130487</item>
+    <item name="attr_0x7f04044b">@style/style_0x7f1304c5</item>
+    <item name="attr_0x7f04044c">@style/style_0x7f1304c7</item>
+    <item name="attr_0x7f04048b">@style/style_0x7f130498</item>
+    <item name="attr_0x7f0404a9">@style/style_0x7f1304c8</item>
+    <item name="attr_0x7f0404c8">?attr/attr_0x7f0404d2</item>
+    <item name="attr_0x7f0404d1">?attr/attr_0x7f0404d2</item>
+    <item name="attr_0x7f0404da">@style/style_0x7f1304d0</item>
+    <item name="attr_0x7f0404db">@style/style_0x7f1304d2</item>
+    <item name="attr_0x7f0404dc">@style/style_0x7f1304cf</item>
+    <item name="attr_0x7f0404de">@style/style_0x7f1304d4</item>
+    <item name="attr_0x7f0404df">@style/style_0x7f1304d6</item>
+    <item name="attr_0x7f0404e0">@style/style_0x7f1304d3</item>
+    <item name="attr_0x7f0404e1">@style/style_0x7f1304cf</item>
+    <item name="attr_0x7f040519">@style/style_0x7f1304e2</item>
+    <item name="attr_0x7f040548">com.google.android.material.theme.MaterialComponentsViewInflater</item>
+  </style>
+  <style name="style_0x7f1300b4" parent="@style/style_0x7f1300b5">
+    <item name="android:colorBackground">@color/color_0x7f060077</item>
+    <item name="android:buttonBarButtonStyle">?attr/attr_0x7f040097</item>
+    <item name="android:timePickerDialogTheme">@style/style_0x7f13034e</item>
+    <item name="android:datePickerDialogTheme">@style/style_0x7f13034e</item>
+    <item name="android:contextPopupMenuStyle">@style/style_0x7f1304bf</item>
+    <item name="attr_0x7f040002">@style/style_0x7f130351</item>
+    <item name="attr_0x7f040003">@dimen/dimen_0x7f07033d</item>
+    <item name="attr_0x7f040005">@style/style_0x7f13049c</item>
+    <item name="attr_0x7f04001c">@style/style_0x7f13046d</item>
+    <item name="attr_0x7f040020">@style/style_0x7f1304c1</item>
+    <item name="attr_0x7f04002f">@style/style_0x7f13034f</item>
+    <item name="attr_0x7f04003d">@style/style_0x7f13046e</item>
+    <item name="attr_0x7f04007e">@style/style_0x7f130482</item>
+    <item name="attr_0x7f040086">@style/style_0x7f130479</item>
+    <item name="attr_0x7f040087">@style/style_0x7f13034a</item>
+    <item name="attr_0x7f040097">@style/style_0x7f130482</item>
+    <item name="attr_0x7f0400b6">@style/style_0x7f130496</item>
+    <item name="attr_0x7f0400f3">?attr/attr_0x7f040123</item>
+    <item name="attr_0x7f0400ff">@color/color_0x7f060078</item>
+    <item name="attr_0x7f04011a">@color/color_0x7f06007e</item>
+    <item name="attr_0x7f04011c">@color/color_0x7f06007f</item>
+    <item name="attr_0x7f04020a">@style/style_0x7f13049b</item>
+    <item name="attr_0x7f040300">@style/style_0x7f1304c0</item>
+    <item name="attr_0x7f040313">@style/style_0x7f130353</item>
+    <item name="attr_0x7f04031c">@style/style_0x7f13035b</item>
+    <item name="attr_0x7f040326">@style/style_0x7f13049f</item>
+    <item name="attr_0x7f040327">@style/style_0x7f13035a</item>
+    <item name="attr_0x7f04033e">@style/style_0x7f130361</item>
+    <item name="attr_0x7f040387">@style/style_0x7f1304bd</item>
+    <item name="attr_0x7f0403bf">@style/style_0x7f1304be</item>
+    <item name="attr_0x7f0403ea">@style/style_0x7f130497</item>
+    <item name="attr_0x7f04044a">@style/style_0x7f130487</item>
+    <item name="attr_0x7f04044b">@style/style_0x7f1304c5</item>
+    <item name="attr_0x7f04044c">@style/style_0x7f1304c7</item>
+    <item name="attr_0x7f04048b">@style/style_0x7f130498</item>
+    <item name="attr_0x7f0404a9">@style/style_0x7f1304c8</item>
+    <item name="attr_0x7f0404c8">?attr/attr_0x7f0404d2</item>
+    <item name="attr_0x7f0404d1">?attr/attr_0x7f0404d2</item>
+    <item name="attr_0x7f0404da">@style/style_0x7f1304d0</item>
+    <item name="attr_0x7f0404db">@style/style_0x7f1304d2</item>
+    <item name="attr_0x7f0404dc">@style/style_0x7f1304cf</item>
+    <item name="attr_0x7f0404de">@style/style_0x7f1304d4</item>
+    <item name="attr_0x7f0404df">@style/style_0x7f1304d6</item>
+    <item name="attr_0x7f0404e0">@style/style_0x7f1304d3</item>
+    <item name="attr_0x7f0404e1">@style/style_0x7f1304cf</item>
+    <item name="attr_0x7f040519">@style/style_0x7f1304e2</item>
+    <item name="attr_0x7f040548">com.google.android.material.theme.MaterialComponentsViewInflater</item>
+  </style>
+  <style name="style_0x7f1300b7" parent="@style/style_0x7f1300b8">
+    <item name="android:colorBackground">@color/color_0x7f060077</item>
+    <item name="android:contextPopupMenuStyle">@style/style_0x7f1304bf</item>
+    <item name="attr_0x7f040002">@style/style_0x7f130351</item>
+    <item name="attr_0x7f040003">@dimen/dimen_0x7f07033d</item>
+    <item name="attr_0x7f040005">@style/style_0x7f13049c</item>
+    <item name="attr_0x7f04001c">@style/style_0x7f13046d</item>
+    <item name="attr_0x7f040020">@style/style_0x7f1304c1</item>
+    <item name="attr_0x7f04002f">@style/style_0x7f13034f</item>
+    <item name="attr_0x7f04003d">@style/style_0x7f13046e</item>
+    <item name="attr_0x7f04007e">@style/style_0x7f130482</item>
+    <item name="attr_0x7f040086">@style/style_0x7f130479</item>
+    <item name="attr_0x7f040097">@style/style_0x7f130484</item>
+    <item name="attr_0x7f0400b6">@style/style_0x7f130496</item>
+    <item name="attr_0x7f0400f3">?attr/attr_0x7f040123</item>
+    <item name="attr_0x7f0400ff">@color/color_0x7f060078</item>
+    <item name="attr_0x7f04011a">@color/color_0x7f06007e</item>
+    <item name="attr_0x7f04011c">@color/color_0x7f06007f</item>
+    <item name="attr_0x7f040123">@color/color_0x7f060081</item>
+    <item name="attr_0x7f04020a">@style/style_0x7f13049b</item>
+    <item name="attr_0x7f040300">@style/style_0x7f1304c0</item>
+    <item name="attr_0x7f040313">@style/style_0x7f130353</item>
+    <item name="attr_0x7f040387">@style/style_0x7f1304bd</item>
+    <item name="attr_0x7f0403bf">@style/style_0x7f1304be</item>
+    <item name="attr_0x7f0403ea">@style/style_0x7f130497</item>
+    <item name="attr_0x7f04044a">@style/style_0x7f130487</item>
+    <item name="attr_0x7f04044b">@style/style_0x7f1304c5</item>
+    <item name="attr_0x7f04044c">@style/style_0x7f1304c7</item>
+    <item name="attr_0x7f04048b">@style/style_0x7f130498</item>
+    <item name="attr_0x7f0404a9">@style/style_0x7f1304c8</item>
+    <item name="attr_0x7f0404c8">?attr/attr_0x7f0404d2</item>
+    <item name="attr_0x7f0404d1">?attr/attr_0x7f0404d2</item>
+    <item name="attr_0x7f0404da">@style/style_0x7f1304d0</item>
+    <item name="attr_0x7f0404db">@style/style_0x7f1304d2</item>
+    <item name="attr_0x7f0404dc">@style/style_0x7f1304cf</item>
+    <item name="attr_0x7f0404de">@style/style_0x7f1304d4</item>
+    <item name="attr_0x7f0404df">@style/style_0x7f1304d6</item>
+    <item name="attr_0x7f0404e0">@style/style_0x7f1304d3</item>
+    <item name="attr_0x7f0404e1">@style/style_0x7f1304cf</item>
+    <item name="attr_0x7f040519">@style/style_0x7f1304e2</item>
+    <item name="attr_0x7f040548">com.google.android.material.theme.MaterialComponentsViewInflater</item>
+  </style>
+  <style name="style_0x7f1300d0" parent="@style/style_0x7f1300a8">
+    <item name="android:contextPopupMenuStyle">@style/style_0x7f130441</item>
+  </style>
+  <style name="style_0x7f1300d1" parent="@style/style_0x7f1300aa">
+    <item name="android:contextPopupMenuStyle">@style/style_0x7f130441</item>
+  </style>
+  <style name="style_0x7f1300d2" parent="@style/style_0x7f1300ac">
+    <item name="android:contextPopupMenuStyle">@style/style_0x7f130441</item>
+  </style>
+  <style name="style_0x7f1300d3" parent="@style/style_0x7f1300ae">
+    <item name="android:contextPopupMenuStyle">@style/style_0x7f130441</item>
+  </style>
+  <style name="style_0x7f13023d" parent="@style/style_0x7f13023c" />
+  <style name="style_0x7f130240" parent="@style/style_0x7f13023b" />
+  <style name="style_0x7f130242" parent="@style/style_0x7f130241" />
+  <style name="style_0x7f130244" parent="@style/style_0x7f130243" />
+</resources>

@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<LinearLayout android:gravity="center_vertical"
+              android:orientation="vertical"
+              android:id="@id/id_0x7f0a0300"
+              android:layout_width="fill_parent"
+              android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <CheckBox android:id="@id/id_0x7f0a00e7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4.0dp"
+            android:checked="true"
+            android:text="@string/string_0x7f120a49" />
+  <LinearLayout android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4.0dp">
+    <CheckBox android:id="@id/id_0x7f0a00e1"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:checked="true"
+              android:text="@string/string_0x7f120a47"
+              android:layout_weight="1.0"
+              app:attr_0x7f0402d7="id_0x7f0a0469"
+              app:attr_0x7f0402da="@id/id_0x7f0a00e7" />
+    <TextView android:textSize="17.0sp"
+              android:textStyle="bold"
+              android:gravity="center"
+              android:id="@id/help"
+              android:background="?attr/attr_0x7f040414"
+              android:paddingLeft="8.0dp"
+              android:paddingRight="8.0dp"
+              android:focusable="true"
+              android:clickable="true"
+              android:layout_width="wrap_content"
+              android:layout_height="fill_parent"
+              android:text="?" />
+  </LinearLayout>
+  <LinearLayout android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4.0dp">
+    <CheckBox android:id="@id/checkBox2"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:checked="true"
+              android:text="@string/string_0x7f1207ed"
+              android:layout_weight="1.0" />
+    <TextView android:textSize="17.0sp"
+              android:textStyle="bold"
+              android:gravity="center"
+              android:id="@id/id_0x7f0a026a"
+              android:background="?attr/attr_0x7f040414"
+              android:paddingLeft="8.0dp"
+              android:paddingRight="8.0dp"
+              android:focusable="true"
+              android:clickable="true"
+              android:layout_width="wrap_content"
+              android:layout_height="fill_parent"
+              android:text="?" />
+  </LinearLayout>
+</LinearLayout>

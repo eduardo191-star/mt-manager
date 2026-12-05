@@ -1,0 +1,17 @@
+# Gradle
+.gradle/
+build/
+*/build/
+smali/*/build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Outputs of the toolkit runs
+out/
+*.keystore
+
+# The decoded APK is committed unzipped (issue #9): never ignore its contents
+!MT2.26.11-decoded/**

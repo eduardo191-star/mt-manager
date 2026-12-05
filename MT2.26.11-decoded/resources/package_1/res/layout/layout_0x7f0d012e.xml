@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<ScrollView android:layout_width="fill_parent"
+            android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <LinearLayout android:orientation="vertical"
+                android:paddingTop="10.0dp"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="?attr/attr_0x7f04018a"
+                android:paddingEnd="?attr/attr_0x7f04018a">
+    <l.۫ۤ۟ android:id="@id/id_0x7f0a0285"
+           android:layout_width="fill_parent"
+           android:layout_height="wrap_content"
+           android:hint="@string/string_0x7f1203b8">
+      <l.᩻ۤ۟ android:id="@id/id_0x7f0a0284"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content"
+             android:singleLine="true"
+             android:inputType="text"
+             android:imeOptions="actionNext" />
+    </l.۫ۤ۟>
+    <l.۫ۤ۟ android:id="@id/id_0x7f0a0283"
+           android:layout_width="fill_parent"
+           android:layout_height="wrap_content"
+           android:layout_marginTop="8.0dp"
+           android:hint="@string/string_0x7f12047d"
+           app:attr_0x7f0401c2="false"
+           app:attr_0x7f0401c3="@string/string_0x7f120ae6"
+           app:attr_0x7f0401c4="@drawable/drawable_0x7f08023e"
+           app:attr_0x7f0401c6="id_0x7f0a0129"
+           app:attr_0x7f0401c8="?attr/attr_0x7f0400fe">
+      <l.᩻ۤ۟ android:id="@id/id_0x7f0a0282"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content"
+             android:singleLine="true"
+             android:inputType="text"
+             android:imeOptions="actionDone" />
+    </l.۫ۤ۟>
+  </LinearLayout>
+</ScrollView>

@@ -237,6 +237,74 @@ public class ClassFileNameHandler {
         return System.getProperty("os.name").startsWith("Windows");
     }
 
+    /**
+     * Replaces invisible/combining characters (used by obfuscators such as MT Manager to
+     * hide class and member names: Hebrew, Arabic, Syriac and Tai Tham combining marks,
+     * zero-width and variation-selector characters, i.e. any Unicode Mn/Me/Mc/Cf char)
+     * with a short, deterministic and readable marker, so the generated file names stay
+     * readable and portable while the smali content itself keeps the original (invisible)
+     * identifiers intact.
+     *
+     * The marker is derived from the logical name hash, so distinct logical names map to distinct
+     * physical names in practice; any remaining collision is resolved by the numeric suffix logic.
+     */
+    @Nonnull
+    static String sanitizeInvisibleCharacters(@Nonnull String name) {
+        if (!containsInvisibleCharacter(name)) {
+            return name;
+        }
+        // The logical name includes the file extension (e.g. "name.smali");
+        // keep the extension as-is and sanitize only the stem.
+        String stem = name;
+        String ext = "";
+        int dot = name.lastIndexOf('.');
+        if (dot >= 0) {
+            stem = name.substring(0, dot);
+            ext = name.substring(dot);
+        }
+        StringBuilder sb = new StringBuilder(stem.length());
+        for (int i = 0; i < stem.length(); i++) {
+            char ch = stem.charAt(i);
+            if (!isInvisibleObfuscationChar(ch)) {
+                sb.append(ch);
+            }
+        }
+        String base = sb.toString();
+        while (base.startsWith(".")) {
+            base = base.substring(1);
+        }
+        if (base.isEmpty()) {
+            base = "obf";
+        }
+        return base + "_i" + Integer.toHexString(name.hashCode()) + ext;
+    }
+
+    static boolean containsInvisibleCharacter(@Nonnull String name) {
+        for (int i = 0; i < name.length(); i++) {
+            if (isInvisibleObfuscationChar(name.charAt(i))) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    static boolean isInvisibleObfuscationChar(char ch) {
+        if ((ch >= 0x200B && ch <= 0x200F)   // zero-width space..RTL mark
+                || (ch >= 0x2060 && ch <= 0x2064) // word joiner, invisible operators
+                || ch == 0xFEFF                    // zero width no-break space (BOM)
+                || (ch >= 0xFE00 && ch <= 0xFE0F)) { // variation selectors
+            return true;
+        }
+        // Any combining mark (Hebrew points, Arabic marks, Syriac marks, Tai Tham
+        // signs, etc.) or format character renders as nothing on its own and is
+        // what obfuscators use to hide identifiers.
+        int type = Character.getType(ch);
+        return type == Character.NON_SPACING_MARK
+                || type == Character.ENCLOSING_MARK
+                || type == Character.COMBINING_SPACING_MARK
+                || type == Character.FORMAT;
+    }
+
     private static Pattern reservedFileNameRegex = Pattern.compile("^(CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])(\\..*)?$",
             Pattern.CASE_INSENSITIVE);
     private static boolean isReservedFileName(String className) {
@@ -258,6 +326,8 @@ public class ClassFileNameHandler {
             if (!preserveCase && parent != null && !parent.isCaseSensitive()) {
                 elementName = elementName.toLowerCase();
             }
+
+            elementName = sanitizeInvisibleCharacters(elementName);
 
             if (modifyWindowsReservedFilenames && isReservedFileName(elementName)) {
                 elementName = addSuffixBeforeExtension(elementName, "#");

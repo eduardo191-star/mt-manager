@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<ScrollView android:layout_width="fill_parent"
+            android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <LinearLayout android:orientation="vertical"
+                android:paddingLeft="?attr/attr_0x7f04018a"
+                android:paddingTop="8.0dp"
+                android:paddingRight="?attr/attr_0x7f04018a"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+    <l.۫ۤ۟ android:id="@id/id_0x7f0a0620"
+           android:layout_width="fill_parent"
+           android:layout_height="wrap_content">
+      <l.᩻ۤ۟ android:id="@id/id_0x7f0a0186"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content"
+             android:hint="@string/string_0x7f1203b8"
+             android:singleLine="true"
+             android:inputType="text">
+        <requestFocus />
+      </l.᩻ۤ۟>
+    </l.۫ۤ۟>
+    <l.۫ۤ۟ android:id="@id/id_0x7f0a0622"
+           android:layout_width="fill_parent"
+           android:layout_height="wrap_content">
+      <l.᩻ۤ۟ android:id="@id/editText2"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content"
+             android:hint="@string/string_0x7f120979"
+             android:singleLine="true"
+             android:inputType="text" />
+    </l.۫ۤ۟>
+    <l.۫ۤ۟ android:id="@id/id_0x7f0a0623"
+           android:layout_width="fill_parent"
+           android:layout_height="wrap_content">
+      <l.᩻ۤ۟ android:id="@id/editText3"
+             android:layout_width="fill_parent"
+             android:layout_height="wrap_content"
+             android:hint="@string/string_0x7f120973"
+             android:singleLine="true"
+             android:inputType="text" />
+    </l.۫ۤ۟>
+  </LinearLayout>
+</ScrollView>
